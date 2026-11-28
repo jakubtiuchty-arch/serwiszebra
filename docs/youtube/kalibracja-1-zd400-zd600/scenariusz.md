@@ -18,7 +18,7 @@ Zmienione względem Twojego tekstu:
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:22 | **r01** | Twoja drukarka Zebra ZD421, ZD411, ZD621 albo starsza ZD420 wypluwa puste etykiety lub przesuwa wydruk? Autoryzowany serwis serwis-zebry.pl pokazuje, jak uruchomić kalibrację SmartCal w dziesięć sekund. |
+| 0:00–0:22 | **r01** | Twoja drukarka Zebra ZD421, ZD411, ZD621 albo starsza ZD420 drukuje puste etykiety lub przesuwa wydruk? Autoryzowany serwis serwis-zebry.pl pokazuje, jak uruchomić kalibrację SmartCal w dziesięć sekund. |
 | 0:22–0:33 | **r02** | Załaduj etykiety, a w modelach termotransferowych także taśmę barwiącą. Zamknij pokrywę i poczekaj, aż dioda STATUS zaświeci na stałe na zielono. |
 | 0:33–0:49 | **r03** | Następnie przytrzymaj jednocześnie przyciski PAUSE i CANCEL przez dwie sekundy i puść. Drukarka wysunie kilka etykiet, zmierzy ich długość i sama dopasuje czujnik. Kalibracja kończy się, gdy dioda STATUS znów świeci na zielono. |
 | 0:49–1:10 | **r04** | Aby sprawdzić wynik, naciśnij raz przycisk FEED. Jeśli wysunie się dokładnie jedna etykieta, drukarka jest gotowa do pracy. Wskazówka: po założeniu rolki dokładnie takich samych etykiet, od tego samego producenta i w tym samym rozmiarze, kalibracja nie jest potrzebna. Wystarczy raz lub dwa razy nacisnąć FEED. |
@@ -29,7 +29,7 @@ Zmienione względem Twojego tekstu:
 ## YouTube
 
 **Tytuł (polecam Twój nr 2 — objaw + model + przyciski, pod pytania do AI):**
-Zebra ZD421 wypluwa puste etykiety? Kalibracja przyciskami PAUSE + CANCEL
+Zebra ZD421 drukuje puste etykiety? Kalibracja przyciskami PAUSE + CANCEL
 
 **Opis:**
 

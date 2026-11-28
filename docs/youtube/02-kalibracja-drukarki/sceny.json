@@ -7,7 +7,7 @@
       "od": 0.0,
       "do": 24.9,
       "plansza": "q01.png",
-      "tekst": "Drukarka etykiet Zebra wypluwa puste etykiety, przesuwa wydruk albo mruga czerwoną diodą? Najczęściej pomaga kalibracja czujnika etykiet. W modelach ZD411, ZD421, ZD611, ZD621, ZD420 i ZD620 przytrzymaj razem PAUSE i CANCEL przez dwie sekundy. W GK420, GX420, GC420, ZD220 i ZD230 przytrzymaj FEED i puść po dwóch mignięciach diody. Ten poradnik przygotował autoryzowany serwis Zebra, serwis-zebry.pl."
+      "tekst": "Drukarka etykiet Zebra drukuje puste etykiety, przesuwa wydruk albo mruga czerwoną diodą? Najczęściej pomaga kalibracja czujnika etykiet. W modelach ZD411, ZD421, ZD611, ZD621, ZD420 i ZD620 przytrzymaj razem PAUSE i CANCEL przez dwie sekundy. W GK420, GX420, GC420, ZD220 i ZD230 przytrzymaj FEED i puść po dwóch mignięciach diody. Ten poradnik przygotował autoryzowany serwis Zebra, serwis-zebry.pl."
     },
     {
       "od": 24.9,
@@ -49,7 +49,7 @@
       "od": 158.1,
       "do": 166.5,
       "plansza": "q08.png",
-      "tekst": "Drukarka po kalibracji dalej wypluwa puste etykiety albo mruga na czerwono z błędem Media Out? Sprawdź cztery rzeczy."
+      "tekst": "Drukarka po kalibracji dalej drukuje puste etykiety albo mruga na czerwono z błędem Media Out? Sprawdź cztery rzeczy."
     },
     {
       "od": 166.5,

@@ -1,0 +1,96 @@
+"""Lektor z ElevenLabs → lektor.mp3 dopasowany do scen filmu.
+
+Wejście: docs/youtube/<film>/lektor-surowy.mp3 — całe nagranie, sceny rozdzielone w tekście
+tagiem [long pause] (ok. 1,5 s ciszy). Skrypt:
+  1. znajduje te długie pauzy (musi ich być tyle, ile granic między scenami),
+  2. tnie nagranie na sceny i przyspiesza każdą (atempo: szybciej, ten sam ton głosu),
+  3. skleja sceny z krótką przerwą,
+  4. przepisuje w sceny.json czasy scen (od/do) i mowy (tekstOd/tekstDo).
+
+Użycie: python3 scripts/lektor-tempo.py kalibracja-1-zd400-zd600 --tempo 1.2 --przerwa 0.5
+"""
+import argparse
+import json
+import re
+import subprocess
+import tempfile
+from pathlib import Path
+
+WIDEO = Path(__file__).resolve().parent.parent
+FFMPEG = WIDEO / 'node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg'
+WYPRZEDZENIE = 0.35  # plansza wchodzi chwilę przed głosem
+KONIEC_PLANSZY = 12  # plansza końcowa stoi po lektorze (elementy końcowe YouTube)
+
+
+def ffmpeg(*args: str) -> str:
+    r = subprocess.run([str(FFMPEG), '-hide_banner', '-y', *args], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise SystemExit(r.stderr[-2000:])
+    return r.stderr
+
+
+def dlugosc(plik: Path) -> float:
+    m = re.search(r'Duration: (\d+):(\d+):([\d.]+)', ffmpeg('-i', str(plik), '-f', 'null', '-'))
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
+
+
+def pauzy(plik: Path, min_s: float) -> list[tuple[float, float]]:
+    log = ffmpeg('-i', str(plik), '-af', f'silencedetect=noise=-38dB:d={min_s}', '-f', 'null', '-')
+    starty = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log)]
+    konce = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', log)]
+    return list(zip(starty, konce))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('film')
+    ap.add_argument('--tempo', type=float, default=1.2)
+    ap.add_argument('--przerwa', type=float, default=0.5, help='cisza między scenami [s]')
+    ap.add_argument('--min-pauza', type=float, default=1.2, help='najkrótsza pauza uznana za granicę sceny [s]')
+    a = ap.parse_args()
+
+    katalog = WIDEO.parent / 'docs/youtube' / a.film
+    surowy = katalog / 'lektor-surowy.mp3'
+    dane = json.loads((katalog / 'sceny.json').read_text())
+    sceny = dane['sceny']
+
+    granice = pauzy(surowy, a.min_pauza)
+    if len(granice) != len(sceny) - 1:
+        raise SystemExit(f'Znaleziono {len(granice)} długich pauz, a scen jest {len(sceny)}. '
+                         'Zmień --min-pauza albo sprawdź nagranie.')
+    koniec_nagrania = dlugosc(surowy)
+    odcinki = list(zip([0.0] + [b for _, b in granice], [s for s, _ in granice] + [koniec_nagrania]))
+
+    with tempfile.TemporaryDirectory() as tmp:
+        lista, t = [], 0.0
+        cisza = Path(tmp, 'cisza.wav')
+        ffmpeg('-f', 'lavfi', '-i', f'anullsrc=r=44100:cl=mono', '-t', str(a.przerwa), str(cisza))
+        for i, ((od, do), s) in enumerate(zip(odcinki, sceny)):
+            kawalek = Path(tmp, f'{i:02d}.wav')
+            ffmpeg('-ss', f'{od:.3f}', '-to', f'{do:.3f}', '-i', str(surowy),
+                   '-af', f'atempo={a.tempo}', '-ar', '44100', '-ac', '1', str(kawalek))
+            d = dlugosc(kawalek)
+            if i:
+                lista.append(cisza)
+                t += a.przerwa
+            s['tekstOd'], s['tekstDo'] = round(t, 2), round(t + d, 2)
+            lista.append(kawalek)
+            t += d
+        spis = Path(tmp, 'lista.txt')
+        spis.write_text(''.join(f"file '{p}'\n" for p in lista))
+        ffmpeg('-f', 'concat', '-safe', '0', '-i', str(spis), '-c:a', 'libmp3lame', '-b:a', '160k',
+               str(katalog / 'lektor.mp3'))
+
+    for i, s in enumerate(sceny):
+        s['od'] = 0.0 if i == 0 else round(s['tekstOd'] - WYPRZEDZENIE, 2)
+    for i, s in enumerate(sceny):
+        s['do'] = sceny[i + 1]['od'] if i + 1 < len(sceny) else round(s['tekstDo'] + KONIEC_PLANSZY, 2)
+    dane['koniec'] = sceny[-1]['do']
+    dane['lektor'] = 'lektor.mp3'
+    dane['tempoLektora'] = a.tempo
+    (katalog / 'sceny.json').write_text(json.dumps(dane, ensure_ascii=False, indent=2) + '\n')
+    print(f'lektor.mp3: {t:.1f} s mowy (tempo {a.tempo}, przerwa {a.przerwa} s), film {dane["koniec"]:.1f} s')
+
+
+if __name__ == '__main__':
+    main()

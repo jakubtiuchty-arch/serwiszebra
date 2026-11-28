@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:02,857
-Drukarka etykiet Zebra wypluwa puste etykiety,
+Drukarka etykiet Zebra drukuje puste etykiety,
 
 2
 00:00:02,907 --> 00:00:05,511
@@ -188,7 +188,7 @@ zamknij głowicę i znowu naciśnij PAUSE.
 
 48
 00:02:38,100 --> 00:02:44,113
-Drukarka po kalibracji dalej wypluwa puste etykiety albo mruga na czerwono z błędem
+Drukarka po kalibracji dalej drukuje puste etykiety albo mruga na czerwono z błędem
 
 49
 00:02:44,163 --> 00:02:44,843
