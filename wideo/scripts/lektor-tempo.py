@@ -46,7 +46,7 @@ def main() -> None:
     ap.add_argument('film')
     ap.add_argument('--tempo', type=float, default=1.2)
     ap.add_argument('--przerwa', type=float, default=0.5, help='cisza między scenami [s]')
-    ap.add_argument('--min-pauza', type=float, default=1.2, help='najkrótsza pauza uznana za granicę sceny [s]')
+    ap.add_argument('--min-pauza', type=float, default=0.6, help='krótsze pauzy w ogóle nie są brane pod uwagę [s]')
     a = ap.parse_args()
 
     katalog = WIDEO.parent / 'docs/youtube' / a.film
@@ -54,10 +54,19 @@ def main() -> None:
     dane = json.loads((katalog / 'sceny.json').read_text())
     sceny = dane['sceny']
 
-    granice = pauzy(surowy, a.min_pauza)
-    if len(granice) != len(sceny) - 1:
-        raise SystemExit(f'Znaleziono {len(granice)} długich pauz, a scen jest {len(sceny)}. '
-                         'Zmień --min-pauza albo sprawdź nagranie.')
+    # Granice scen = tyle najdłuższych pauz, ile jest przejść między scenami. ElevenLabs nie trzyma
+    # stałej długości [long pause] (1,1–1,9 s), a w środku sceny zdarzają się pauzy ok. 1 s.
+    wszystkie = pauzy(surowy, a.min_pauza)
+    n = len(sceny) - 1
+    if len(wszystkie) < n:
+        raise SystemExit(f'Znaleziono {len(wszystkie)} pauz, a potrzeba {n}. Sprawdź nagranie.')
+    wg_dlugosci = sorted(wszystkie, key=lambda p: p[1] - p[0], reverse=True)
+    granice = sorted(wg_dlugosci[:n])
+    if len(wg_dlugosci) > n:
+        najkrotsza = wg_dlugosci[n - 1][1] - wg_dlugosci[n - 1][0]
+        nastepna = wg_dlugosci[n][1] - wg_dlugosci[n][0]
+        print(f'Granice scen: pauzy od {najkrotsza:.2f} s; najdłuższa pominięta: {nastepna:.2f} s'
+              + ('  ⚠ mały odstęp — sprawdź podział scen' if najkrotsza - nastepna < 0.1 else ''))
     koniec_nagrania = dlugosc(surowy)
     odcinki = list(zip([0.0] + [b for _, b in granice], [s for s, _ in granice] + [koniec_nagrania]))
 
