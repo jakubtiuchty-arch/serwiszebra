@@ -1,95 +1,95 @@
 {
   "tytul": "Kalibracja Zebra GK420 / GX420 / GC420",
   "uwagi": "Kalibracja 2/5. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
-  "koniec": 91.99,
+  "koniec": 92.35,
   "sceny": [
     {
       "od": 0.0,
-      "do": 9.9,
+      "do": 9.89,
       "plansza": "g01.png",
       "tekst": "Zebra GK420 wysuwa puste etykiety lub przesuwa wydruk? Kalibracja przyciskiem FEED załatwia to w dziesięć sekund — ale łatwo przy niej przypadkiem zresetować drukarkę.",
       "tekstOd": 0.0,
-      "tekstDo": 9.75
+      "tekstDo": 9.74
     },
     {
-      "od": 9.9,
-      "do": 16.86,
+      "od": 9.89,
+      "do": 16.85,
       "plansza": "g02.png",
       "tekst": "Sprawdź, czy etykiety leżą równo, i dokładnie zatrzaśnij pokrywę. Włącz drukarkę i poczekaj na stałe zielone światło diody.",
-      "tekstOd": 10.25,
-      "tekstDo": 16.71
+      "tekstOd": 10.24,
+      "tekstDo": 16.7
     },
     {
-      "od": 16.86,
-      "do": 24.3,
+      "od": 16.85,
+      "do": 24.27,
       "plansza": "g03.png",
       "tekst": "Teraz przytrzymaj przycisk FEED. Jedno mignięcie to wydruk konfiguracji — trzymaj dalej. Dwa mignięcia pod rząd — natychmiast puść.",
-      "tekstOd": 17.21,
-      "tekstDo": 24.15
+      "tekstOd": 17.2,
+      "tekstDo": 24.12
     },
     {
-      "od": 24.3,
-      "do": 29.78,
+      "od": 24.27,
+      "do": 29.74,
       "plansza": "g04.png",
       "tekst": "Drukarka wysunie od jednej do czterech etykiet, zmierzy przerwy i zapisze ustawienia czujnika mediów.",
-      "tekstOd": 24.65,
-      "tekstDo": 29.63
+      "tekstOd": 24.62,
+      "tekstDo": 29.59
     },
     {
-      "od": 29.78,
-      "do": 38.26,
+      "od": 29.74,
+      "do": 38.2,
       "plansza": "g05.png",
       "tekst": "Dwie pułapki, przez które najczęściej kasuje się konfigurację. Po pierwsze: nie trzymaj przycisku do czterech mignięć — puszczenie go wtedy przywraca ustawienia fabryczne.",
-      "tekstOd": 30.13,
-      "tekstDo": 38.11
+      "tekstOd": 30.09,
+      "tekstDo": 38.05
     },
     {
-      "od": 38.26,
-      "do": 46.19,
+      "od": 38.2,
+      "do": 46.1,
       "plansza": "g06.png",
       "tekst": "Po drugie: nigdy nie włączaj drukarki z wciśniętym przyciskiem FEED. To nie kalibracja, tylko tryb wgrywania firmware albo diagnostyka komunikacji.",
-      "tekstOd": 38.61,
-      "tekstDo": 46.04
+      "tekstOd": 38.55,
+      "tekstDo": 45.95
     },
     {
-      "od": 46.19,
-      "do": 56.58,
+      "od": 46.1,
+      "do": 56.47,
       "plansza": "g07.png",
       "tekst": "Masz etykiety z nadrukiem wstępnym lub trudnym podkładem i zwykła kalibracja nie wystarcza? Przytrzymaj FEED aż do siedmiu mignięć — drukarka zrobi pełną kalibrację ręczną i wydrukuje profil sensora.",
-      "tekstOd": 46.54,
-      "tekstDo": 56.43
+      "tekstOd": 46.45,
+      "tekstDo": 56.32
     },
     {
-      "od": 56.58,
-      "do": 62.62,
+      "od": 56.47,
+      "do": 62.49,
       "plansza": "g08.png",
       "tekst": "Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go ręcznie.",
-      "tekstOd": 56.93,
-      "tekstDo": 62.47
+      "tekstOd": 56.82,
+      "tekstDo": 62.34
     },
     {
-      "od": 62.62,
-      "do": 71.22,
+      "od": 62.49,
+      "do": 71.06,
       "plansza": "g09.png",
       "tekst": "Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420.",
-      "tekstOd": 62.97,
-      "tekstDo": 71.07
+      "tekstOd": 62.84,
+      "tekstDo": 70.91
     },
     {
-      "od": 71.22,
-      "do": 76.96,
+      "od": 71.06,
+      "do": 76.79,
       "plansza": "g10.png",
       "tekst": "Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.",
-      "tekstOd": 71.57,
-      "tekstDo": 76.81
+      "tekstOd": 71.41,
+      "tekstDo": 76.64
     },
     {
-      "od": 76.96,
-      "do": 91.99,
+      "od": 76.79,
+      "do": 92.35,
       "plansza": "g11.png",
-      "tekst": "Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą.",
-      "tekstOd": 77.31,
-      "tekstDo": 86.99
+      "tekst": "Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. Link masz w opisie.",
+      "tekstOd": 77.14,
+      "tekstDo": 87.35
     }
   ],
   "lektor": "lektor.mp3",

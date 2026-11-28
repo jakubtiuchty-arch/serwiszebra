@@ -1,7 +1,7 @@
 # Kalibracja 2/5 — seria GK / GX / GC (GK420d, GK420t, GX420d, GX420t, GC420d, GC420t)
 
 **Źródło:** Twój scenariusz + wpis [Kalibracja drukarki Zebra](https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku), sekcja „Seria GK, GX i GC”, i wpis o serwisie GK420/GC420 (reset fabryczny = 4 mignięcia)
-**Format:** 16:9, 1:31 (213 słów lektora + 5 s ekranu końcowego)
+**Format:** 16:9, 1:32 (217 słów lektora + 5 s ekranu końcowego)
 **Plansze:** `plansze/g01.png` … `g11.png` (4K) · źródło: `plansze/plansze.html` · zdjęcie GK420d od Ciebie (`plansze/gk420d.jpg`, 554×554)
 **Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2, tempo 1,25×, **−14 LUFS**) · **Napisy:** `napisy-pl.srt`
 
@@ -14,6 +14,7 @@ Tekst lektora: Twoja druga wersja (28.11.2026), bez zmian w treści. Technicznie
 2. **Ostatnia scena podzielona na 3 plansze** (g09 modele, g10 czerwona dioda i film, g11 serwis + 5 s ekranu końcowego) — jedna plansza stała 29 s. ElevenLabs i tak zrobił między tymi zdaniami pauzy 1,5 s, więc każde zdanie jest osobną sceną; nagranie bez zmian.
 3. **Plansze** dopasowane do tekstu: „Kalibracja w 10 s”, „Sprawdź, czy etykiety leżą równo”, „Pułapka 1 / 2”, „2 mignięcia — natychmiast PUŚĆ”, „nie przesuwa się go ręcznie”.
 4. **Tytuł 2:** „wypluwa” → „wysuwa” (Twoja zasada).
+5. **„Link masz w opisie.”** na końcu sceny g11, po „serwis-zebry.pl” (Twoja zasada z 28.11; scena nagrana od nowa i wklejona), na planszy żółty dopisek „Link masz w opisie ↓”.
 
 Do Twojej decyzji (zostawione jak u Ciebie):
 - **„w dziesięć sekund”** — wpis o kalibracji podaje w FAQ, że auto-kalibracja trwa „30 sekund do 2 minut w zależności od modelu” (w filmie 1/5 też jest „dziesięć sekund”).
@@ -36,7 +37,7 @@ Czasy z nagrania lektora. Lektor czyta z polską wymową z `docs/youtube/wymowa.
 | 0:56–1:02 | **g08** | Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go ręcznie. |
 | 1:02–1:11 | **g09** | Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420. |
 | 1:11–1:16 | **g10** | Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. |
-| 1:16–1:31 | **g11** | Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. |
+| 1:16–1:32 | **g11** | Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. Link masz w opisie. |
 
 ## YouTube
 
@@ -65,7 +66,7 @@ https://www.serwis-zebry.pl
 0:10 Kalibracja: przytrzymaj FEED, puść po 2 mignięciach
 0:30 Dwie pułapki: 4 mignięcia i włączanie z wciśniętym FEED
 0:46 7 mignięć – kalibracja ręczna i profil sensora
-0:57 Czujnik stały w GK420 i co dalej – serwis Zebra
+0:56 Czujnik stały w GK420 i co dalej – serwis Zebra
 
 🖨️ Obsługiwane modele: Zebra GK420d, GK420t, GX420d, GX420t, GC420d, GC420t (wersje termiczne d i termotransferowe t).
 Autoryzowany serwis Zebra (Zebra Premier Partner Repair Specialist).
