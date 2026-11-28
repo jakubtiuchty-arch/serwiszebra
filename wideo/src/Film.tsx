@@ -9,6 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion'
+import { BanerSubskrypcji, banerLogo } from './BanerSubskrypcji'
 import { napisySceny } from './napisy'
 import type { DaneFilmu, Scena } from './typy'
 
@@ -77,6 +78,15 @@ export const Film: React.FC<FilmProps> = ({ katalog, dane, napisy, lektor }) => 
         )
       })}
       {napisy && <Napisy sceny={dane.sceny} />}
+      {dane.baner && (() => {
+        const s = dane.sceny.find((x) => x.plansza === dane.baner!.plansza)
+        if (!s) return null
+        return (
+          <Sequence from={Math.round((s.od + dane.baner.start) * fps)} durationInFrames={Math.round(dane.baner.dlugosc * fps)} name="baner subskrypcji">
+            <BanerSubskrypcji logo={banerLogo(katalog)} />
+          </Sequence>
+        )
+      })()}
       {lektor && <Audio src={staticFile(`${katalog}/${lektor}`)} />}
     </AbsoluteFill>
   )

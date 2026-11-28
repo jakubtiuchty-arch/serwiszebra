@@ -4,16 +4,16 @@ Aby skalibrować drukarkę Zebra ZT411, ZT421, ZT610 lub ZT620 z ekranem dotykow
 https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku
 
 🔧 Kalibracja ZT nie pomaga albo drukarka zgłasza brak nośnika?
-Zgłoś naprawę w autoryzowanym serwisie Zebra (bezpłatny odbiór kurierem + darmowa wycena przed naprawą):
+Zgłoś naprawę w autoryzowanym serwisie Zebra (odbiór kurierem + darmowa wycena przed naprawą):
 https://www.serwis-zebry.pl
 
 ⏱️ Rozdziały:
 00:00 Kalibracja Zebra ZT411, ZT421, ZT610, ZT620 – puste etykiety i przesunięty wydruk
-00:14 Kalibracja ręczna: Menu › Print › Sensors › Manual Calibration › Start Calibration
-00:43 Ruchomy czujnik – wąskie etykiety i znacznik poza środkiem
-01:02 Kalibracja automatyczna po włączeniu lub zamknięciu głowicy (Power Up / Head Close Action)
-01:17 ZT610 i ZT620 bez ekranu dotykowego (TOOLS › MEDIA/RIBBON CAL) i obsługiwane modele
-01:36 Kalibracja nie pomaga – serwis Zebra
+00:13 Kalibracja ręczna: Menu › Print › Sensors › Manual Calibration › Start Calibration
+00:37 Ruchomy czujnik – czarny znacznik przy krawędzi i wąskie etykiety
+00:56 Kalibracja automatyczna po włączeniu lub zamknięciu głowicy (Power Up / Head Close Action)
+01:10 ZT610 i ZT620 bez ekranu dotykowego (TOOLS › MEDIA/RIBBON CAL) i obsługiwane modele
+01:30 Kalibracja nie pomaga – serwis Zebra
 
 🖨️ Obsługiwane modele:
 Zebra ZT411, ZT421, ZT610, ZT620 (wersje z ekranem dotykowym).

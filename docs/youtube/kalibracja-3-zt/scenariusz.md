@@ -1,10 +1,18 @@
 # Kalibracja 3/5 — seria ZT z ekranem dotykowym (ZT411, ZT421, ZT610, ZT620)
 
 **Źródło:** procedura od Jakuba (Menu → Print → Sensors → Manual Calibration → Start Calibration) + wpis [Kalibracja drukarki Zebra](https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku), sekcja „Seria przemysłowa ZT”, „Pozycja sensora” i Power Up / Head Close Action, oraz instrukcje PL ZT411 i ZT421 (kroki kreatora). **Tekst lektora napisany przez Claude** — do Twojej akceptacji.
-**Format:** 16:9, 2:00 (246 słów lektora + 5 s ekranu końcowego)
+**Format:** 16:9, 1:53 (241 słów lektora + 5 s ekranu końcowego)
 **Plansze:** `plansze/z01.png` … `z12.png` (4K) · źródło: `plansze/plansze.html` · zdjęcia ZT411 i ZT610 ze sklepu (`public/sklep_photo/urzadzenia/`), na ZT411 zaznaczone ekran, Menu, PAUSE i FEED
 **Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2, tempo 1,25×, −14 LUFS) · **Napisy:** `napisy-pl.srt`
 **Miniatura:** `miniatura.jpg` (1280×720) · źródło: `miniatura/plansze.html` — styl jak Twoja miniatura GK420 (żółta etykieta, „KALIBRACJA”, prawdziwe zdjęcie z podświetlonym ekranem)
+
+## Poprawki Jakuba (28.11, wieczór)
+
+1. **Wstęp bez listy modeli** — „Drukarka Zebra ZT wysuwa puste etykiety…” (było: wszystkie cztery modele słownie, 14 s → 8 s). Modele zostają na planszy z01 i w scenie z10.
+2. **Banerek „Subskrybuj + dzwonek”** bez lektora: 0:13,8–0:18,3 na planszy z03 (ścieżka menu). Animacja w `wideo/src/BanerSubskrypcji.tsx`, czas w `sceny.json` → `baner`.
+3. **Zbliżenie na przyciski i ekran:** z03 i z05 pokazują duży wycinek panelu ZT411 (`plansze/panel-zt411.png` — wycinek zdjęcia ze sklepu powiększony w AI (Higgsfield, 2 kredyty), napis „Wizards” na ekranie poprawiony ręcznie, bo AI zrobiło „Whards”).
+4. **Grafika czujnika (z06)** przerobiona: dwa obrazki „✗ Czujnik na środku — znaczniki przechodzą obok” / „✓ Czujnik pod znacznikiem”, z podpisami (czujnik, czarny znacznik, szyna czujnika, kierunek etykiet).
+5. **„Odbiór kurierem”** bez „bezpłatny” (lektor, plansza z12, opis) — tylko od tego filmu, poprzednich nie przerabiamy.
 
 ## Sprawdzone z treścią strony
 
@@ -23,18 +31,18 @@
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:14 | **z01** | Drukarka Zebra ZT411, ZT421, ZT610 albo ZT620 wysuwa puste etykiety lub przesuwa wydruk? W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu dotknięciach. |
-| 0:14–0:18 | **z02** | Najpierw załóż etykiety, a przy druku termotransferowym także taśmę barwiącą. |
-| 0:18–0:26 | **z03** | Na ekranie dotykowym wybierz Menu, potem Print, Sensors i Manual Calibration, a następnie dotknij Start Calibration. |
-| 0:26–0:35 | **z04** | Dalej drukarka prowadzi cię krok po kroku: otwórz głowicę, ustaw etykietę nad czujnikiem i zamknij głowicę. Każdy krok zatwierdzasz przyciskiem Next. |
-| 0:35–0:43 | **z05** | Drukarka przeprowadzi kalibrację. Na koniec naciśnij PAUSE, żeby wznowić drukowanie, i raz FEED — powinna wysunąć się dokładnie jedna etykieta. |
-| 0:43–0:51 | **z06** | Masz wąskie etykiety albo nacięcie lub czarny znacznik poza środkiem? Ustaw ruchomy czujnik tak, żeby trafiał w przerwę, nacięcie albo znacznik. |
-| 0:51–1:02 | **z07** | W ZT411 i ZT421 przesuwasz go regulatorem położenia, a w ZT610 i ZT620 kółkiem regulacyjnym. Potem powtórz kalibrację. |
-| 1:02–1:16 | **z08** | Drukarki ZT mogą też kalibrować się same po włączeniu albo po zamknięciu głowicy. W ZT411 i ZT421 ustawisz to w Menu, System, Settings: w Power Up Action albo Head Close Action wybierz CALIBRATE. |
-| 1:16–1:26 | **z09** | Starsze ZT610 i ZT620 bez ekranu dotykowego kalibrujesz z menu TOOLS, MEDIA/RIBBON CAL albo przytrzymując PAUSE i CANCEL przez dwie sekundy. |
-| 1:26–1:36 | **z10** | Ta sama procedura działa w modelach ZT411, ZT421 oraz ZT610 i ZT620 z ekranem dotykowym. |
-| 1:36–1:43 | **z11** | Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. |
-| 1:43–2:00 | **z12** | Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. Link masz w opisie. |
+| 0:00–0:08 | **z01** | Drukarka Zebra ZT wysuwa puste etykiety lub przesuwa wydruk? W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu dotknięciach. |
+| 0:08–0:12 | **z02** | Najpierw załóż etykiety, a przy druku termotransferowym także taśmę barwiącą. |
+| 0:12–0:20 | **z03** | Na ekranie dotykowym wybierz Menu, potem Print, Sensors i Manual Calibration, a następnie dotknij Start Calibration. |
+| 0:20–0:28 | **z04** | Dalej drukarka prowadzi cię krok po kroku: otwórz głowicę, ustaw etykietę nad czujnikiem i zamknij głowicę. Każdy krok zatwierdzasz przyciskiem Next. |
+| 0:28–0:37 | **z05** | Drukarka przeprowadzi kalibrację. Na koniec naciśnij PAUSE, żeby wznowić drukowanie, i raz FEED — powinna wysunąć się dokładnie jedna etykieta. |
+| 0:37–0:45 | **z06** | Masz wąskie etykiety albo nacięcie lub czarny znacznik poza środkiem? Ustaw ruchomy czujnik tak, żeby trafiał w przerwę, nacięcie albo znacznik. |
+| 0:45–0:56 | **z07** | W ZT411 i ZT421 przesuwasz go regulatorem położenia, a w ZT610 i ZT620 kółkiem regulacyjnym. Potem powtórz kalibrację. |
+| 0:56–1:10 | **z08** | Drukarki ZT mogą też kalibrować się same po włączeniu albo po zamknięciu głowicy. W ZT411 i ZT421 ustawisz to w Menu, System, Settings: w Power Up Action albo Head Close Action wybierz CALIBRATE. |
+| 1:10–1:20 | **z09** | Starsze ZT610 i ZT620 bez ekranu dotykowego kalibrujesz z menu TOOLS, MEDIA/RIBBON CAL albo przytrzymując PAUSE i CANCEL przez dwie sekundy. |
+| 1:20–1:29 | **z10** | Ta sama procedura działa w modelach ZT411, ZT421 oraz ZT610 i ZT620 z ekranem dotykowym. |
+| 1:29–1:37 | **z11** | Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. |
+| 1:37–1:53 | **z12** | Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór kurierem i darmowa wycena przed naprawą. Link masz w opisie. |
 
 ## YouTube
 

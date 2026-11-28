@@ -84,6 +84,11 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Plansza najwyżej ~10–15 s** (28.11: „29 sekund to za dużo”). Długą scenę dziel na zdania — osobna plansza na każde, ostatnia może mieć +5 s ekranu końcowego.
 - **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
 - **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
+- **„Odbiór kurierem”, nie „bezpłatny odbiór kurierem”** (28.11) — odbiór nie jest bezpłatny; od filmu 3/5 w lektorze, na planszach i w opisach. Starszych filmów nie przerabiamy. Uwaga: strona w kilkunastu miejscach nadal pisze „Bezpłatny odbiór kurierem”.
+- **Wstęp bez wyliczania modeli** (28.11) — „Drukarka Zebra ZT wysuwa…”; modele na planszy i pod koniec filmu.
+- **Banerek „Subskrybuj + dzwonek”** w środku filmu, w najważniejszym momencie, bez lektora: `"baner": {"plansza": "z03.png", "start": 1.0, "dlugosc": 4.5}` w `sceny.json` (komponent `wideo/src/BanerSubskrypcji.tsx`, lewy dolny róg — tam plansza musi mieć wolne miejsce).
+- **Przyciski i ekran zawsze w zbliżeniu**, gdy lektor o nich mówi (duży wycinek zdjęcia, w razie potrzeby powiększony w AI i sprawdzony — AI potrafi przekręcić napisy).
+- **Grafiki mają być zrozumiałe dla klienta** — schemat „źle / dobrze” z podpisami zamiast samych kształtów.
 - **„Link masz w opisie”:** gdy lektor mówi „serwis-zebry.pl”, dodaje „Link masz w opisie” (28.11), a plansza ma dopisek „Link masz w opisie ↓”. W Shortach nie — tam linki w opisie nie są klikalne (klikalny jest tylko „Powiązany film”).
 - **Rozdziały YouTube:** pierwszy od 0:00, co najmniej 3, każdy ≥ 10 s — inaczej YouTube nie pokaże żadnego.
 - **Belka marki** na każdej planszy (prawy górny róg): znak TAKMA (kula, `logo-takma.png`) + „TAKMA Autoryzowany Serwis” (bez przecinka) + logo Zebra.
