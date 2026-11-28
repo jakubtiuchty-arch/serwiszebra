@@ -137,6 +137,13 @@
   .realpanel .tag { position: absolute; font-size: 34px; font-weight: 800; padding: 6px 20px; border-radius: 12px; color: var(--navy); }
   .realpanel .tag.c { background: var(--cyan); } .realpanel .tag.g { background: var(--green); }
   .realpanel .clock { position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 52px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .grid-models { display: grid; grid-template-columns: repeat(3, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .txt-red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
 </style>
 </head>
 <body>
@@ -261,14 +268,37 @@
   </div>
 </section>
 
-<!-- r07 KONIEC (lewa połowa wolna na elementy końcowe YouTube) -->
+<!-- r07 TA SAMA PROCEDURA -->
 <section class="slide" id="r07">
+  <div class="top"><div class="kicker">Ta sama procedura</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>Działa w całej<br><span class="hl">serii ZD400 / ZD600</span></h2>
+      <div class="grid-models">
+        <span>ZD411</span><span>ZD421</span><span>ZD611</span><span>ZD621</span><span>ZD420</span><span>ZD620</span>
+      </div>
+    </div>
+    <div class="photo" style="width:600px;height:600px"><img src="zd421t_1.webp" alt="Zebra ZD421t"></div>
+  </div></div>
+</section>
+
+<!-- r08 CZERWONA DIODA → FILM (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="r08">
   <div class="top"><div class="kicker">Kalibracja nie pomogła?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
   <div class="body" style="align-items:flex-end;text-align:right">
-    <div class="models" style="margin:0 0 40px auto">ZD411 · ZD421 · ZD611 · ZD621 · ZD420 · ZD620</div>
-    <h2>Dalej puste etykiety<br>albo czerwona dioda?</h2>
+    <div class="led-red"><i></i><i></i><i></i></div>
+    <h2>Dalej puste etykiety<br>albo <span class="txt-red">czerwona dioda</span>?</h2>
     <p class="sub" style="text-align:right">Czyszczenie czujnika i Zebra Setup Utilities — w kolejnym filmie</p>
-    <div class="url">serwis-zebry.pl</div>
+  </div>
+</section>
+
+<!-- r09 SERWIS (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="r09">
+  <div class="top"><div class="kicker">Uszkodzony sensor?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="models" style="margin:0 0 40px auto">ZD411 · ZD421 · ZD611 · ZD621 · ZD420 · ZD620</div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url" style="margin-top:0">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
     <p class="sub" style="text-align:right;font-size:32px">Bezpłatny odbiór kurierem · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p>
   </div>
 </section>

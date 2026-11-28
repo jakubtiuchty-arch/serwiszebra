@@ -27,7 +27,7 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 |---|---|---|
 | `docs/youtube/01-skaner-enter-tab/` | Skaner Zebra: Enter/Tab po skanie (kody do skanowania z ekranu) | plansze + scenariusz + SRT, **bez lektora** |
 | `docs/youtube/02-kalibracja-drukarki/` | Kalibracja wszystkich serii w jednym filmie | **zastąpiony** filmami per seria; zostaje jako materiał |
-| `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38. Głośność −24,7 LUFS (cicho, YouTube nie podgłaśnia); rozdziały w opisie: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie) |
+| `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy, wersja 2**: 1:39, −14 LUFS, końcówka na 3 planszach (r07–r09), „Link masz w opisie”; rozdziały: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie). Wersję 1 (36 s jednej planszy, −24,7 LUFS) trzeba podmienić na YouTube |
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
 | — | Kalibracja 3/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
@@ -80,7 +80,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Tempo:** przyspieszenie **1,25×** (atempo, ton bez zmian), przerwy między scenami 0,5 s, plansza wchodzi 0,35 s przed głosem.
 - **Koniec:** ostatnia plansza stoi **5 s** po lektorze (minimum na ekran końcowy YouTube); lewa połowa ostatniej planszy pusta na elementy końcowe.
 - **Bez napisów w obrazie.** SRT tylko do wgrania na YouTube.
-- **Plansza najwyżej ~10–15 s** (28.11: „29 sekund to za dużo”). Długą scenę dziel na zdania — osobna plansza na każde, ostatnia może mieć +5 s ekranu końcowego. Kalibracja 1/5: r07 stoi 36 s (do poprawy).
+- **Plansza najwyżej ~10–15 s** (28.11: „29 sekund to za dużo”). Długą scenę dziel na zdania — osobna plansza na każde, ostatnia może mieć +5 s ekranu końcowego.
 - **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
 - **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
 - **„Link masz w opisie”:** gdy lektor mówi „serwis-zebry.pl”, dodaje „Link masz w opisie” (28.11), a plansza ma dopisek „Link masz w opisie ↓”. W Shortach nie — tam linki w opisie nie są klikalne (klikalny jest tylko „Powiązany film”).
