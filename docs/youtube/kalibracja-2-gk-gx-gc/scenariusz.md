@@ -1,7 +1,7 @@
 # Kalibracja 2/5 — seria GK / GX / GC (GK420d, GK420t, GX420d, GX420t, GC420d, GC420t)
 
 **Źródło:** Twój scenariusz + wpis [Kalibracja drukarki Zebra](https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku), sekcja „Seria GK, GX i GC”, i wpis o serwisie GK420/GC420 (reset fabryczny = 4 mignięcia)
-**Format:** 16:9, 1:37 (225 słów lektora + 5 s ekranu końcowego)
+**Format:** 16:9, 1:31 (213 słów lektora + 5 s ekranu końcowego)
 **Plansze:** `plansze/g01.png` … `g09.png` (4K) · źródło: `plansze/plansze.html` · zdjęcie GK420d od Ciebie (`plansze/gk420d.jpg`, 554×554)
 **Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2, tempo 1,25×, **−14 LUFS**) · **Napisy:** `napisy-pl.srt`
 
@@ -9,14 +9,16 @@
 
 Zgadza się ze wpisem o kalibracji: FEED przy włączonej drukarce, 1 mignięcie = konfiguracja, 2 = kalibracja (puść), od jednej do czterech etykiet, 4 mignięcia = ustawienia fabryczne, włączenie z wciśniętym FEED = wgrywanie firmware albo diagnostyka komunikacji, 7 mignięć = kalibracja ręczna i profil sensora, w GK420 czujnik stały (GX420: opcjonalny ruchomy czujnik czarnej linii).
 
-Zmienione względem Twojego tekstu:
-1. **Lektor: „GK420d, GK420t” → „GK420”.** Literka d/t nie jest czytana, więc lektor powiedziałby dwa razy „GK czterysta dwadzieścia”. Wersje d i t są na planszach i w opisie.
-2. **„Dioda wokół przycisku FEED” → „dioda”.** Strona nie opisuje, gdzie dokładnie jest dioda, więc lektor nie mówi o położeniu.
-3. **„Po jednym mignięciu drukarka drukuje raport konfiguracji — trzymaj dalej” → „Jedno mignięcie to wydruk konfiguracji — nie puszczaj, trzymaj dalej”.** Funkcja z danego mignięcia uruchamia się po puszczeniu przycisku; gdy trzymasz dalej, konfiguracja się nie drukuje, a widz czekałby na wydruk.
+Tekst lektora: Twoja druga wersja (28.11.2026), bez zmian w treści. Technicznie:
+1. **Wymowa „GK420d, GK420t”** w scenie g09: w `wymowa.json` dopisane „GK czterysta dwadzieścia de / te”, bo bez tego lektor powiedziałby dwa razy to samo (literka d/t jest pomijana). W pozostałych miejscach „GK420” czytane jak dotąd. Wcześniej dopisane: firmware → firmłer.
+2. **Nagranie:** ElevenLabs zrobił dodatkowe pauzy po 1,5 s w scenie g09 (po „…GC420.” i po „…nieudanej kalibracji.”), tak samo długie jak przerwy między scenami. Skrócone ręcznie do 0,5 s, inaczej podział scen się rozjeżdżał.
+3. **Plansze** dopasowane do tekstu: „Kalibracja w 10 s”, „Sprawdź, czy etykiety leżą równo”, „Pułapka 1 / 2”, „2 mignięcia — natychmiast PUŚĆ”, „nie przesuwa się go ręcznie”.
 4. **Tytuł 2:** „wypluwa” → „wysuwa” (Twoja zasada).
-5. `wymowa.json`: firmware → firmłer.
 
-Zostawione jak u Ciebie: „darmowa wycena” (na planszy „wycena przed naprawą”), „film na ekranie końcowym” (zadziała po publikacji filmu 5/5; lewa połowa planszy g09 jest na to pusta), „jeden błąd” we wstępie, choć dalej są „dwie krytyczne uwagi”.
+Do Twojej decyzji (zostawione jak u Ciebie):
+- **„w dziesięć sekund”** — wpis o kalibracji podaje w FAQ, że auto-kalibracja trwa „30 sekund do 2 minut w zależności od modelu” (w filmie 1/5 też jest „dziesięć sekund”).
+- **„Dwie pułapki, przez które najczęściej kasuje się konfigurację”** — kasuje ją tylko pierwsza (4 mignięcia); włączenie z FEED uruchamia tryb firmware, konfiguracji nie kasuje.
+- „Darmowa wycena” (na planszy „wycena przed naprawą”) i „kliknij film na ekranie” (zadziała po publikacji filmu 5/5; lewa połowa planszy g09 jest na to pusta).
 
 ## Scenariusz
 
@@ -24,15 +26,15 @@ Czasy z nagrania lektora. Lektor czyta z polską wymową z `docs/youtube/wymowa.
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:15 | **g01** | Drukarka Zebra GK420, GX420 albo GC420 wysuwa puste etykiety lub przesuwa wydruk? Autoryzowany serwis serwis-zebry.pl pokazuje kalibrację przyciskiem FEED — oraz jeden błąd, przez który łatwo ją zresetować. |
-| 0:15–0:23 | **g02** | Upewnij się, że etykiety są poprawnie założone, a pokrywa dokładnie zatrzaśnięta. Włącz drukarkę i poczekaj, aż dioda zaświeci na stałe na zielono. |
-| 0:23–0:34 | **g03** | Teraz przytrzymaj przycisk FEED. Dioda zacznie migać seriami. Jedno mignięcie to wydruk konfiguracji — nie puszczaj, trzymaj dalej. Gdy dioda mignie dwa razy pod rząd, natychmiast puść przycisk FEED. |
-| 0:34–0:40 | **g04** | Drukarka wysunie od jednej do czterech etykiet, zmierzy przerwy i zapisze ustawienia czujnika mediów. |
-| 0:40–0:53 | **g05** | Dwie krytyczne uwagi, przez które użytkownicy GK420 najczęściej psują konfigurację. Po pierwsze: nie przetrzymuj przycisku do czterech mignięć. Puszczenie go po czterech mignięciach przywraca ustawienia fabryczne i kasuje konfigurację. |
-| 0:53–1:02 | **g06** | Po drugie: nigdy nie włączaj drukarki z już wciśniętym przyciskiem FEED. Taka kombinacja nie uruchamia kalibracji, tylko tryb wgrywania firmware albo diagnostykę komunikacji. |
-| 1:02–1:13 | **g07** | Jeśli używasz etykiet z nadrukiem wstępnym albo trudnym podkładem i zwykła kalibracja nie wystarcza, przytrzymaj FEED aż do siedmiu mignięć. Drukarka wykona wtedy pełną kalibrację ręczną i wydrukuje profil sensora. |
-| 1:13–1:19 | **g08** | W GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go fizycznie. |
-| 1:19–1:37 | **g09** | Jeśli po kalibracji dioda dalej mruga na czerwono, obejrzyj nasz film o czterech przyczynach nieudanej kalibracji na ekranie końcowym. W razie usterki sensora lub zużytego wałka dociskowego zgłoś naprawę z darmową wyceną i kurierem na serwis-zebry.pl. |
+| 0:00–0:09 | **g01** | Zebra GK420 wysuwa puste etykiety lub przesuwa wydruk? Kalibracja przyciskiem FEED załatwia to w dziesięć sekund — ale łatwo przy niej przypadkiem zresetować drukarkę. |
+| 0:09–0:16 | **g02** | Sprawdź, czy etykiety leżą równo, i dokładnie zatrzaśnij pokrywę. Włącz drukarkę i poczekaj na stałe zielone światło diody. |
+| 0:16–0:24 | **g03** | Teraz przytrzymaj przycisk FEED. Jedno mignięcie to wydruk konfiguracji — trzymaj dalej. Dwa mignięcia pod rząd — natychmiast puść. |
+| 0:24–0:29 | **g04** | Drukarka wysunie od jednej do czterech etykiet, zmierzy przerwy i zapisze ustawienia czujnika mediów. |
+| 0:29–0:38 | **g05** | Dwie pułapki, przez które najczęściej kasuje się konfigurację. Po pierwsze: nie trzymaj przycisku do czterech mignięć — puszczenie go wtedy przywraca ustawienia fabryczne. |
+| 0:38–0:46 | **g06** | Po drugie: nigdy nie włączaj drukarki z wciśniętym przyciskiem FEED. To nie kalibracja, tylko tryb wgrywania firmware albo diagnostyka komunikacji. |
+| 0:46–0:56 | **g07** | Masz etykiety z nadrukiem wstępnym lub trudnym podkładem i zwykła kalibracja nie wystarcza? Przytrzymaj FEED aż do siedmiu mignięć — drukarka zrobi pełną kalibrację ręczną i wydrukuje profil sensora. |
+| 0:56–1:02 | **g08** | Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go ręcznie. |
+| 1:02–1:31 | **g09** | Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420. Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. |
 
 ## YouTube
 
@@ -58,10 +60,10 @@ https://www.serwis-zebry.pl
 
 ⏱️ Rozdziały:
 0:00 Kalibracja Zebra GK420, GX420 i GC420 – przycisk FEED
-0:16 Kalibracja: przytrzymaj FEED, puść po 2 mignięciach
-0:40 Dwa błędy: 4 mignięcia i włączanie z wciśniętym FEED
-1:03 7 mignięć – kalibracja ręczna i profil sensora
-1:14 Czujnik stały w GK420 i co dalej – serwis Zebra
+0:10 Kalibracja: przytrzymaj FEED, puść po 2 mignięciach
+0:30 Dwie pułapki: 4 mignięcia i włączanie z wciśniętym FEED
+0:46 7 mignięć – kalibracja ręczna i profil sensora
+0:57 Czujnik stały w GK420 i co dalej – serwis Zebra
 
 🖨️ Obsługiwane modele: Zebra GK420d, GK420t, GX420d, GX420t, GC420d, GC420t (wersje termiczne d i termotransferowe t).
 Autoryzowany serwis Zebra (Zebra Premier Partner Repair Specialist).

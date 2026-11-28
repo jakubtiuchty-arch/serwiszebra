@@ -55,6 +55,9 @@ python3 scripts/lektor-podmien.py <film> nowe.mp3 3 5
 # 4. przytnij, przyspiesz, przelicz czasy scen w sceny.json:
 python3 scripts/lektor-tempo.py <film> --tempo 1.25            # film (5 s planszy końcowej)
 python3 scripts/lektor-tempo.py <short> --tempo 1.25 --koniec 1 --lufs -14   # Short
+#    ⚠ „mały odstęp — sprawdź podział scen”: ElevenLabs bywa, że zrobi pauzę 1,5 s także w środku sceny
+#    (kalibracja 2/5, scena 9). Sprawdź długości odcinków między pauzami z liczbą słów scen, skróć
+#    nadmiarowe pauzy w lektor-surowy.mp3 do ~0,5 s (ffmpeg atrim + concat) i uruchom skrypt ponownie.
 # 5. napisy SRT:
 node scripts/napisy-srt.mjs <film>
 # 6. render:

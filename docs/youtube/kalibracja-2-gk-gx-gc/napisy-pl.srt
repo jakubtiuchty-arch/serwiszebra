@@ -1,103 +1,107 @@
 1
-00:00:00,000 --> 00:00:06,045
-Drukarka Zebra GK420, GX420 albo GC420 wysuwa puste etykiety lub przesuwa wydruk?
+00:00:00,000 --> 00:00:03,144
+Zebra GK420 wysuwa puste etykiety lub przesuwa wydruk?
 
 2
-00:00:06,095 --> 00:00:11,989
-Autoryzowany serwis serwis-zebry.pl pokazuje kalibrację przyciskiem FEED — oraz
+00:00:03,194 --> 00:00:07,817
+Kalibracja przyciskiem FEED załatwia to w dziesięć sekund — ale łatwo przy niej
 
 3
-00:00:12,039 --> 00:00:15,300
-jeden błąd, przez który łatwo ją zresetować.
+00:00:07,867 --> 00:00:09,710
+przypadkiem zresetować drukarkę.
 
 4
-00:00:15,850 --> 00:00:20,122
-Upewnij się, że etykiety są poprawnie założone, a pokrywa dokładnie zatrzaśnięta.
+00:00:10,260 --> 00:00:13,652
+Sprawdź, czy etykiety leżą równo, i dokładnie zatrzaśnij pokrywę.
 
 5
-00:00:20,172 --> 00:00:23,590
-Włącz drukarkę i poczekaj, aż dioda zaświeci na stałe na zielono.
+00:00:13,702 --> 00:00:16,670
+Włącz drukarkę i poczekaj na stałe zielone światło diody.
 
 6
-00:00:24,140 --> 00:00:25,808
+00:00:17,220 --> 00:00:18,892
 Teraz przytrzymaj przycisk FEED.
 
 7
-00:00:25,858 --> 00:00:27,310
-Dioda zacznie migać seriami.
+00:00:18,942 --> 00:00:21,850
+Jedno mignięcie to wydruk konfiguracji — trzymaj dalej.
 
 8
-00:00:27,360 --> 00:00:31,014
-Jedno mignięcie to wydruk konfiguracji — nie puszczaj, trzymaj dalej.
+00:00:21,900 --> 00:00:24,110
+Dwa mignięcia pod rząd — natychmiast puść.
 
 9
-00:00:31,064 --> 00:00:34,610
-Gdy dioda mignie dwa razy pod rząd, natychmiast puść przycisk FEED.
-
-10
-00:00:35,160 --> 00:00:37,455
+00:00:24,660 --> 00:00:26,951
 Drukarka wysunie od jednej do czterech etykiet,
 
-11
-00:00:37,505 --> 00:00:40,100
+10
+00:00:27,001 --> 00:00:29,590
 zmierzy przerwy i zapisze ustawienia czujnika mediów.
 
+11
+00:00:30,140 --> 00:00:33,018
+Dwie pułapki, przez które najczęściej kasuje się konfigurację.
+
 12
-00:00:40,650 --> 00:00:45,029
-Dwie krytyczne uwagi, przez które użytkownicy GK420 najczęściej psują konfigurację.
+00:00:33,068 --> 00:00:36,606
+Po pierwsze: nie trzymaj przycisku do czterech mignięć — puszczenie go wtedy
 
 13
-00:00:45,079 --> 00:00:48,177
-Po pierwsze: nie przetrzymuj przycisku do czterech mignięć.
+00:00:36,656 --> 00:00:38,070
+przywraca ustawienia fabryczne.
 
 14
-00:00:48,227 --> 00:00:52,286
-Puszczenie go po czterech mignięciach przywraca ustawienia fabryczne i kasuje
+00:00:38,620 --> 00:00:42,026
+Po drugie: nigdy nie włączaj drukarki z wciśniętym przyciskiem FEED.
 
 15
-00:00:52,336 --> 00:00:52,980
-konfigurację.
+00:00:42,076 --> 00:00:45,990
+To nie kalibracja, tylko tryb wgrywania firmware albo diagnostyka komunikacji.
 
 16
-00:00:53,530 --> 00:00:57,172
-Po drugie: nigdy nie włączaj drukarki z już wciśniętym przyciskiem FEED.
+00:00:46,540 --> 00:00:50,527
+Masz etykiety z nadrukiem wstępnym lub trudnym podkładem i zwykła kalibracja nie
 
 17
-00:00:57,222 --> 00:00:59,275
-Taka kombinacja nie uruchamia kalibracji,
+00:00:50,577 --> 00:00:51,031
+wystarcza?
 
 18
-00:00:59,325 --> 00:01:02,300
-tylko tryb wgrywania firmware albo diagnostykę komunikacji.
+00:00:51,081 --> 00:00:55,119
+Przytrzymaj FEED aż do siedmiu mignięć — drukarka zrobi pełną kalibrację ręczną i
 
 19
-00:01:02,850 --> 00:01:06,573
-Jeśli używasz etykiet z nadrukiem wstępnym albo trudnym podkładem i zwykła
+00:00:55,169 --> 00:00:56,380
+wydrukuje profil sensora.
 
 20
-00:01:06,623 --> 00:01:09,888
-kalibracja nie wystarcza, przytrzymaj FEED aż do siedmiu mignięć.
+00:00:56,930 --> 00:01:01,546
+Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa
 
 21
-00:01:09,938 --> 00:01:13,610
-Drukarka wykona wtedy pełną kalibrację ręczną i wydrukuje profil sensora.
+00:01:01,596 --> 00:01:02,410
+się go ręcznie.
 
 22
-00:01:14,160 --> 00:01:18,810
-W GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go fizycznie.
+00:01:02,960 --> 00:01:07,450
+Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420.
 
 23
-00:01:19,360 --> 00:01:21,983
-Jeśli po kalibracji dioda dalej mruga na czerwono,
+00:01:07,500 --> 00:01:09,307
+Dalej mruga czerwona dioda?
 
 24
-00:01:22,033 --> 00:01:26,421
-obejrzyj nasz film o czterech przyczynach nieudanej kalibracji na ekranie końcowym.
+00:01:09,357 --> 00:01:14,879
+Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.
 
 25
-00:01:26,471 --> 00:01:30,592
-W razie usterki sensora lub zużytego wałka dociskowego zgłoś naprawę z darmową
+00:01:14,929 --> 00:01:19,831
+Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do
 
 26
-00:01:30,642 --> 00:01:32,570
-wyceną i kurierem na serwis-zebry.pl.
+00:01:19,881 --> 00:01:25,265
+autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa
+
+27
+00:01:25,315 --> 00:01:26,710
+wycena przed naprawą.
