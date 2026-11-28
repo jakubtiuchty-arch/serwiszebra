@@ -95,8 +95,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
    - instrukcja ZT610 na stronie raz pisze „LCD z przyciskami”, raz „kolorowy ekran dotykowy”,
    - PAUSE + FEED + CANCEL dla ZT411/ZT421 jest tylko we wpisie, instrukcje tego nie mają,
    - wpis o konfiguracji skanera obiecuje QR/DataMatrix na LI2208/LI4278 — to skanery tylko 1D.
-   - wpis `zebra-gk420-czerwona-dioda-diagnostyka`: reset fabryczny „po 6 mignięciach” (wpis o kalibracji i wpis o serwisie GK420/GC420: 4)
-     i w FAQ kalibracja „włącz drukarkę trzymając FEED, puść po 2 mignięciach” (wpis o kalibracji: tak uruchamia się firmware/diagnostyka, nie kalibracja).
+   - ~~wpis `zebra-gk420-czerwona-dioda-diagnostyka`: reset „po 6 mignięciach” i kalibracja przez włączanie z FEED~~ — poprawione 28.11.2026 (commit 864c99e).
 5. **Film 01 (skaner):** przed publikacją sprawdzić na prawdziwym skanerze kod „Tab Key” i skanowanie kodów z wgranego filmu w 1080p.
 6. **Prompt na miniaturę** (styl v4, bez tekstu) jest w `docs/youtube/01-skaner-enter-tab/scenariusz.md`; miniatur jeszcze nie generowano.
 
