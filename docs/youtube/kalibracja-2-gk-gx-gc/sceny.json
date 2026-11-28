@@ -1,0 +1,82 @@
+{
+  "tytul": "Kalibracja Zebra GK420 / GX420 / GC420",
+  "uwagi": "Kalibracja 2/5. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
+  "koniec": 97.62,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 15.5,
+      "plansza": "g01.png",
+      "tekst": "Drukarka Zebra GK420, GX420 albo GC420 wysuwa puste etykiety lub przesuwa wydruk? Autoryzowany serwis serwis-zebry.pl pokazuje kalibrację przyciskiem FEED — oraz jeden błąd, przez który łatwo ją zresetować.",
+      "tekstOd": 0.0,
+      "tekstDo": 15.35
+    },
+    {
+      "od": 15.5,
+      "do": 23.79,
+      "plansza": "g02.png",
+      "tekst": "Upewnij się, że etykiety są poprawnie założone, a pokrywa dokładnie zatrzaśnięta. Włącz drukarkę i poczekaj, aż dioda zaświeci na stałe na zielono.",
+      "tekstOd": 15.85,
+      "tekstDo": 23.64
+    },
+    {
+      "od": 23.79,
+      "do": 34.81,
+      "plansza": "g03.png",
+      "tekst": "Teraz przytrzymaj przycisk FEED. Dioda zacznie migać seriami. Jedno mignięcie to wydruk konfiguracji — nie puszczaj, trzymaj dalej. Gdy dioda mignie dwa razy pod rząd, natychmiast puść przycisk FEED.",
+      "tekstOd": 24.14,
+      "tekstDo": 34.66
+    },
+    {
+      "od": 34.81,
+      "do": 40.3,
+      "plansza": "g04.png",
+      "tekst": "Drukarka wysunie od jednej do czterech etykiet, zmierzy przerwy i zapisze ustawienia czujnika mediów.",
+      "tekstOd": 35.16,
+      "tekstDo": 40.15
+    },
+    {
+      "od": 40.3,
+      "do": 53.18,
+      "plansza": "g05.png",
+      "tekst": "Dwie krytyczne uwagi, przez które użytkownicy GK420 najczęściej psują konfigurację. Po pierwsze: nie przetrzymuj przycisku do czterech mignięć. Puszczenie go po czterech mignięciach przywraca ustawienia fabryczne i kasuje konfigurację.",
+      "tekstOd": 40.65,
+      "tekstDo": 53.03
+    },
+    {
+      "od": 53.18,
+      "do": 62.5,
+      "plansza": "g06.png",
+      "tekst": "Po drugie: nigdy nie włączaj drukarki z już wciśniętym przyciskiem FEED. Taka kombinacja nie uruchamia kalibracji, tylko tryb wgrywania firmware albo diagnostykę komunikacji.",
+      "tekstOd": 53.53,
+      "tekstDo": 62.35
+    },
+    {
+      "od": 62.5,
+      "do": 73.81,
+      "plansza": "g07.png",
+      "tekst": "Jeśli używasz etykiet z nadrukiem wstępnym albo trudnym podkładem i zwykła kalibracja nie wystarcza, przytrzymaj FEED aż do siedmiu mignięć. Drukarka wykona wtedy pełną kalibrację ręczną i wydrukuje profil sensora.",
+      "tekstOd": 62.85,
+      "tekstDo": 73.66
+    },
+    {
+      "od": 73.81,
+      "do": 79.01,
+      "plansza": "g08.png",
+      "tekst": "W GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go fizycznie.",
+      "tekstOd": 74.16,
+      "tekstDo": 78.86
+    },
+    {
+      "od": 79.01,
+      "do": 97.62,
+      "plansza": "g09.png",
+      "tekst": "Jeśli po kalibracji dioda dalej mruga na czerwono, obejrzyj nasz film o czterech przyczynach nieudanej kalibracji na ekranie końcowym. W razie usterki sensora lub zużytego wałka dociskowego zgłoś naprawę z darmową wyceną i kurierem na serwis-zebry.pl.",
+      "tekstOd": 79.36,
+      "tekstDo": 92.62
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

@@ -29,7 +29,8 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/02-kalibracja-drukarki/` | Kalibracja wszystkich serii w jednym filmie | **zastąpiony** filmami per seria; zostaje jako materiał |
 | `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38. Głośność −24,7 LUFS (cicho, YouTube nie podgłaśnia); rozdziały w opisie: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie) |
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
-| — | Kalibracja 2/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
+| `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
+| — | Kalibracja 3/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
 
 Każdy katalog filmu:
 - `plansze/plansze.html` → `plansze/*.png` (4K) — źródło plansz, edytujesz HTML, generujesz PNG,
@@ -94,6 +95,8 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
    - instrukcja ZT610 na stronie raz pisze „LCD z przyciskami”, raz „kolorowy ekran dotykowy”,
    - PAUSE + FEED + CANCEL dla ZT411/ZT421 jest tylko we wpisie, instrukcje tego nie mają,
    - wpis o konfiguracji skanera obiecuje QR/DataMatrix na LI2208/LI4278 — to skanery tylko 1D.
+   - wpis `zebra-gk420-czerwona-dioda-diagnostyka`: reset fabryczny „po 6 mignięciach” (wpis o kalibracji i wpis o serwisie GK420/GC420: 4)
+     i w FAQ kalibracja „włącz drukarkę trzymając FEED, puść po 2 mignięciach” (wpis o kalibracji: tak uruchamia się firmware/diagnostyka, nie kalibracja).
 5. **Film 01 (skaner):** przed publikacją sprawdzić na prawdziwym skanerze kod „Tab Key” i skanowanie kodów z wgranego filmu w 1080p.
 6. **Prompt na miniaturę** (styl v4, bez tekstu) jest w `docs/youtube/01-skaner-enter-tab/scenariusz.md`; miniatur jeszcze nie generowano.
 
