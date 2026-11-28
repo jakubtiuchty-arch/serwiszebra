@@ -93,7 +93,11 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 
 1. **„Darmowa wycena”** w r07 kalibracji 1/5 — Jakub zostawił świadomie. Regulamin/cennik: diagnostyka bezpłatna tylko przy zleceniu naprawy, przy rezygnacji 99 zł netto (`app/serwis-drukarek-zebra/page.tsx:697`, `app/regulamin`).
 2. **„Kliknij film na ekranie”** w r07 — działa dopiero po publikacji filmu 5/5 i podpięciu go w ekranie końcowym.
-3. **Wgrywanie na YouTube** — brak konektora YouTube. Na razie ręcznie w YouTube Studio: MP4, tytuł/opis/tagi ze `scenariusz.md`, napisy `napisy-pl.srt`. Opcja: Zapier (akcja YouTube „Upload Video”, wymaga publicznego linku do MP4).
+3. **Wgrywanie na YouTube** — Claude robi to przez Claude in Chrome w YouTube Studio Jakuba (28.11: film 2/5):
+   - **kanał:** przełącz na „TAKMA - Autoryzowany Serwis Zebra” (@serwis-zebry) — Studio otwiera się na prywatnym „Jakub T.”,
+   - **plik:** narzędzie przyjmuje do 10 MB → `ffmpeg -i film.mp4 -c:v libx265 -preset slow -b:v 680k` (2 przebiegi) `-tag:v hvc1 -c:a aac -b:a 96k -ac 1` daje ~9 MB przy SSIM ~0,996,
+   - miniatura JPG 1280×720, napisy przez ukryte pole pliku (nie klikać „Dalej” w oknie napisów — otwiera systemowy wybór pliku),
+   - rozdziały w opisie zawsze z czasów plansz w `sceny.json` (każdy ≥ 10 s), ekran końcowy na lewej połowie ostatnich plansz, publikacja „Zaplanuj”, strefa GMT+1.
 4. **Sprzeczności na stronie** wykryte przy sprawdzaniu (do ujednolicenia osobno):
    - wpis o diodach mówi „przytrzymaj FEED przy włączaniu”, wpis o kalibracji przed tym ostrzega (tryb serwisowy),
    - ceny wymiany czujnika w różnych wpisach: od 100–200 zł do 150–550 zł,

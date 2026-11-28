@@ -41,6 +41,9 @@ Czasy z nagrania lektora. Lektor czyta z polską wymową z `docs/youtube/wymowa.
 
 ## YouTube
 
+**Wgrane 28.11.2026:** https://youtu.be/JSZGhg0Z3Fw — kanał TAKMA - Autoryzowany Serwis Zebra (@serwis-zebry), **zaplanowane jako publiczne 29.11.2026 08:00 (GMT+1)**. Tytuł Jakuba „Zebra GK420 wysuwa puste etykiety lub przesuwa wydruk? Kalibracja w 10 sekund”, opis Jakuba z rozdziałami przeliczonymi na czasy z filmu (`opis-youtube.txt`), miniatura Jakuba (`miniatura.jpg`, 1280×720), napisy PL z `napisy-pl.srt`, tagi z listy niżej, język polski, kategoria Nauka i technika, nie dla dzieci, „AI w sposób z listy YouTube”: nie. Ekran końcowy 1:12–1:32: film „dopasowany do widza” + subskrypcja, oba na lewej połowie (po publikacji 5/5 podmienić film na 5/5). Wgrany plik: HEVC 9 MB (narzędzie Chrome przyjmuje do 10 MB), SSIM 0,996 względem renderu.
+
+
 **Tytuł (polecam Twój nr 2 — objaw + model + przyciski, jak w filmie 1/5):**
 Zebra GK420d wysuwa puste etykiety – kalibracja krok po kroku [2 vs 7 mignięć]
 
