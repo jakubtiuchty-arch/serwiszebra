@@ -1,0 +1,106 @@
+{
+  "tytul": "Kalibracja Zebra ZT411 / ZT421 / ZT610 / ZT620",
+  "uwagi": "Kalibracja 3/5. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
+  "koniec": 120.18,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 14.29,
+      "plansza": "z01.png",
+      "tekst": "Drukarka Zebra ZT411, ZT421, ZT610 albo ZT620 wysuwa puste etykiety lub przesuwa wydruk? W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu dotknięciach.",
+      "tekstOd": 0.0,
+      "tekstDo": 14.14
+    },
+    {
+      "od": 14.29,
+      "do": 18.93,
+      "plansza": "z02.png",
+      "tekst": "Najpierw załóż etykiety, a przy druku termotransferowym także taśmę barwiącą.",
+      "tekstOd": 14.64,
+      "tekstDo": 18.78
+    },
+    {
+      "od": 18.93,
+      "do": 26.45,
+      "plansza": "z03.png",
+      "tekst": "Na ekranie dotykowym wybierz Menu, potem Print, Sensors i Manual Calibration, a następnie dotknij Start Calibration.",
+      "tekstOd": 19.28,
+      "tekstDo": 26.3
+    },
+    {
+      "od": 26.45,
+      "do": 35.16,
+      "plansza": "z04.png",
+      "tekst": "Dalej drukarka prowadzi cię krok po kroku: otwórz głowicę, ustaw etykietę nad czujnikiem i zamknij głowicę. Każdy krok zatwierdzasz przyciskiem Next.",
+      "tekstOd": 26.8,
+      "tekstDo": 35.01
+    },
+    {
+      "od": 35.16,
+      "do": 43.48,
+      "plansza": "z05.png",
+      "tekst": "Drukarka przeprowadzi kalibrację. Na koniec naciśnij PAUSE, żeby wznowić drukowanie, i raz FEED — powinna wysunąć się dokładnie jedna etykieta.",
+      "tekstOd": 35.51,
+      "tekstDo": 43.33
+    },
+    {
+      "od": 43.48,
+      "do": 51.4,
+      "plansza": "z06.png",
+      "tekst": "Masz wąskie etykiety albo nacięcie lub czarny znacznik poza środkiem? Ustaw ruchomy czujnik tak, żeby trafiał w przerwę, nacięcie albo znacznik.",
+      "tekstOd": 43.83,
+      "tekstDo": 51.25
+    },
+    {
+      "od": 51.4,
+      "do": 62.31,
+      "plansza": "z07.png",
+      "tekst": "W ZT411 i ZT421 przesuwasz go regulatorem położenia, a w ZT610 i ZT620 kółkiem regulacyjnym. Potem powtórz kalibrację.",
+      "tekstOd": 51.75,
+      "tekstDo": 62.16
+    },
+    {
+      "od": 62.31,
+      "do": 76.54,
+      "plansza": "z08.png",
+      "tekst": "Drukarki ZT mogą też kalibrować się same po włączeniu albo po zamknięciu głowicy. W ZT411 i ZT421 ustawisz to w Menu, System, Settings: w Power Up Action albo Head Close Action wybierz CALIBRATE.",
+      "tekstOd": 62.66,
+      "tekstDo": 76.39
+    },
+    {
+      "od": 76.54,
+      "do": 86.99,
+      "plansza": "z09.png",
+      "tekst": "Starsze ZT610 i ZT620 bez ekranu dotykowego kalibrujesz z menu TOOLS, MEDIA/RIBBON CAL albo przytrzymując PAUSE i CANCEL przez dwie sekundy.",
+      "tekstOd": 76.89,
+      "tekstDo": 86.84
+    },
+    {
+      "od": 86.99,
+      "do": 96.23,
+      "plansza": "z10.png",
+      "tekst": "Ta sama procedura działa w modelach ZT411, ZT421 oraz ZT610 i ZT620 z ekranem dotykowym.",
+      "tekstOd": 87.34,
+      "tekstDo": 96.08
+    },
+    {
+      "od": 96.23,
+      "do": 103.96,
+      "plansza": "z11.png",
+      "tekst": "Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.",
+      "tekstOd": 96.58,
+      "tekstDo": 103.81
+    },
+    {
+      "od": 103.96,
+      "do": 120.18,
+      "plansza": "z12.png",
+      "tekst": "Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. Link masz w opisie.",
+      "tekstOd": 104.31,
+      "tekstDo": 115.18
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

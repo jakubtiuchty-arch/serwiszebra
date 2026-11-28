@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:02,293
+Drukarka Zebra ZT411, ZT421,
+
+2
+00:00:02,343 --> 00:00:07,229
+ZT610 albo ZT620 wysuwa puste etykiety lub przesuwa wydruk?
+
+3
+00:00:07,279 --> 00:00:14,090
+W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu dotknięciach.
+
+4
+00:00:14,640 --> 00:00:18,730
+Najpierw załóż etykiety, a przy druku termotransferowym także taśmę barwiącą.
+
+5
+00:00:19,280 --> 00:00:23,930
+Na ekranie dotykowym wybierz Menu, potem Print, Sensors i Manual Calibration,
+
+6
+00:00:23,980 --> 00:00:26,250
+a następnie dotknij Start Calibration.
+
+7
+00:00:26,800 --> 00:00:29,989
+Dalej drukarka prowadzi cię krok po kroku: otwórz głowicę,
+
+8
+00:00:30,039 --> 00:00:32,670
+ustaw etykietę nad czujnikiem i zamknij głowicę.
+
+9
+00:00:32,720 --> 00:00:34,960
+Każdy krok zatwierdzasz przyciskiem Next.
+
+10
+00:00:35,510 --> 00:00:37,290
+Drukarka przeprowadzi kalibrację.
+
+11
+00:00:37,340 --> 00:00:40,063
+Na koniec naciśnij PAUSE, żeby wznowić drukowanie,
+
+12
+00:00:40,113 --> 00:00:43,280
+i raz FEED — powinna wysunąć się dokładnie jedna etykieta.
+
+13
+00:00:43,830 --> 00:00:47,360
+Masz wąskie etykiety albo nacięcie lub czarny znacznik poza środkiem?
+
+14
+00:00:47,410 --> 00:00:51,200
+Ustaw ruchomy czujnik tak, żeby trafiał w przerwę, nacięcie albo znacznik.
+
+15
+00:00:51,750 --> 00:00:56,367
+W ZT411 i ZT421 przesuwasz go regulatorem położenia,
+
+16
+00:00:56,417 --> 00:00:59,866
+a w ZT610 i ZT620 kółkiem regulacyjnym.
+
+17
+00:00:59,916 --> 00:01:02,110
+Potem powtórz kalibrację.
+
+18
+00:01:02,660 --> 00:01:08,372
+Drukarki ZT mogą też kalibrować się same po włączeniu albo po zamknięciu głowicy.
+
+19
+00:01:08,422 --> 00:01:11,431
+W ZT411 i ZT421 ustawisz to w Menu, System,
+
+20
+00:01:11,481 --> 00:01:16,340
+Settings: w Power Up Action albo Head Close Action wybierz CALIBRATE.
+
+21
+00:01:16,890 --> 00:01:21,779
+Starsze ZT610 i ZT620 bez ekranu dotykowego kalibrujesz z menu TOOLS,
+
+22
+00:01:21,829 --> 00:01:26,790
+MEDIA/RIBBON CAL albo przytrzymując PAUSE i CANCEL przez dwie sekundy.
+
+23
+00:01:27,340 --> 00:01:31,509
+Ta sama procedura działa w modelach ZT411,
+
+24
+00:01:31,559 --> 00:01:36,030
+ZT421 oraz ZT610 i ZT620 z ekranem dotykowym.
+
+25
+00:01:36,580 --> 00:01:39,693
+Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika?
+
+26
+00:01:39,743 --> 00:01:43,760
+Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.
+
+27
+00:01:44,310 --> 00:01:48,358
+Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do
+
+28
+00:01:48,408 --> 00:01:52,854
+autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa
+
+29
+00:01:52,904 --> 00:01:54,049
+wycena przed naprawą.
+
+30
+00:01:54,099 --> 00:01:55,130
+Link masz w opisie.

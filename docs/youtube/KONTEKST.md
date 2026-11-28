@@ -30,7 +30,8 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy, wersja 2**: 1:39, −14 LUFS, końcówka na 3 planszach (r07–r09), „Link masz w opisie”; rozdziały: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie). Wersję 1 (36 s jednej planszy, −24,7 LUFS) trzeba podmienić na YouTube |
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
-| — | Kalibracja 3/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
+| `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | gotowy: 2:00, −14 LUFS, tekst lektora napisany przez Claude ze strony i instrukcji PL, miniatura w stylu GK420 (`miniatura/plansze.html`); czeka na akceptację i wgranie |
+| — | Kalibracja 4/5 … 5/5 | 4/5 — do ustalenia (np. ZT230/ZT410/ZT420/ZT510, ZD220/ZD230); 5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities |
 
 Każdy katalog filmu:
 - `plansze/plansze.html` → `plansze/*.png` (4K) — źródło plansz, edytujesz HTML, generujesz PNG,

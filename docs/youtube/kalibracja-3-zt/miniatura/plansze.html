@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Miniatura — kalibracja ZT (styl jak miniatura GK420)</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #111; }
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden;
+    background: radial-gradient(900px 700px at 72% 45%, #0e2a3a 0%, #071019 55%, #04070c 100%); }
+  svg.blyski { position: absolute; inset: 0; }
+  .lewa { position: absolute; left: 70px; top: 120px; z-index: 2; }
+  .pill { display: inline-block; background: #facc15; color: #0a0a0a; font-family: 'Anton', sans-serif; font-size: 104px; line-height: 1; padding: 18px 40px 14px; border-radius: 34px; border: 6px solid #0a0a0a; box-shadow: 0 0 0 4px #facc15; letter-spacing: 1px; }
+  .duzy { font-family: 'Anton', sans-serif; font-size: 222px; line-height: 0.98; letter-spacing: -1px; margin-top: 26px;
+    -webkit-text-stroke: 10px #0a0a0a; paint-order: stroke fill; text-shadow: 0 14px 30px rgba(0,0,0,0.6); }
+  .bialy { color: #fff; }
+  .zolty { color: #facc15; }
+  .foto { position: absolute; right: 60px; top: 110px; width: 820px; height: 820px; border-radius: 40px; overflow: hidden; background: #fff; z-index: 1;
+    box-shadow: 0 0 0 6px rgba(34,211,238,0.9), 0 0 90px rgba(34,211,238,0.55), 0 0 160px rgba(163,230,53,0.25); }
+  .foto img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; transform: scale(1.55); transform-origin: 27% 42%; }
+  .ring { position: absolute; border: 10px solid #a3e635; border-radius: 22px; box-shadow: 0 0 40px #a3e635, inset 0 0 30px rgba(163,230,53,0.6); z-index: 3; }
+  svg.strzalka { position: absolute; inset: 0; z-index: 4; }
+</style>
+</head>
+<body>
+<section class="slide" id="miniatura">
+  <svg class="blyski" viewBox="0 0 1920 1080">
+    <defs>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <g filter="url(#glow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="1040,0 1010,90 1060,130 1000,240 1050,280 990,400" stroke="#22d3ee" stroke-width="5"/>
+      <polyline points="1900,40 1820,120 1860,170 1760,260 1800,300 1700,380" stroke="#22d3ee" stroke-width="5"/>
+      <polyline points="1920,620 1840,660 1870,720 1780,760 1810,820 1720,880" stroke="#a3e635" stroke-width="5"/>
+      <polyline points="0,980 140,940 120,1000 300,960 280,1030 520,980" stroke="#a3e635" stroke-width="6"/>
+      <polyline points="980,1080 1040,1000 1010,960 1100,900" stroke="#22d3ee" stroke-width="4"/>
+      <polyline points="1200,0 1230,70 1190,110 1250,190" stroke="#a3e635" stroke-width="4"/>
+    </g>
+  </svg>
+  <div class="lewa">
+    <div class="pill">ZEBRA ZT411</div>
+    <div class="duzy bialy">KALIBRACJA</div>
+    <div class="duzy zolty">5 DOTKNIĘĆ</div>
+  </div>
+  <div class="foto"><img src="../plansze/zt411_3.webp" alt="Zebra ZT411"></div>
+  <!-- pierścień na ekranie dotykowym (ekran w zt411_3: x290–450, y360–625 z 1200 → na miniaturze x1225–1394, y302–582) -->
+  <div class="ring" style="left:1213px;top:290px;width:194px;height:304px"></div>
+  <svg class="strzalka" viewBox="0 0 1920 1080">
+    <defs><marker id="grot" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6z" fill="#a3e635"/></marker>
+      <filter id="g2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <path d="M1000 600 C 1070 520, 1120 470, 1185 450" stroke="#a3e635" stroke-width="26" fill="none" marker-end="url(#grot)" filter="url(#g2)" stroke-linecap="round"/>
+  </svg>
+</section>
+</body>
+</html>
