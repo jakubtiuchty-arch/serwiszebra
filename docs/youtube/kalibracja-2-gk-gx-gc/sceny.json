@@ -1,54 +1,54 @@
 {
   "tytul": "Kalibracja Zebra GK420 / GX420 / GC420",
   "uwagi": "Kalibracja 2/5. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
-  "koniec": 91.76,
+  "koniec": 91.99,
   "sceny": [
     {
       "od": 0.0,
-      "do": 9.91,
+      "do": 9.9,
       "plansza": "g01.png",
       "tekst": "Zebra GK420 wysuwa puste etykiety lub przesuwa wydruk? Kalibracja przyciskiem FEED załatwia to w dziesięć sekund — ale łatwo przy niej przypadkiem zresetować drukarkę.",
       "tekstOd": 0.0,
-      "tekstDo": 9.76
+      "tekstDo": 9.75
     },
     {
-      "od": 9.91,
-      "do": 16.87,
+      "od": 9.9,
+      "do": 16.86,
       "plansza": "g02.png",
       "tekst": "Sprawdź, czy etykiety leżą równo, i dokładnie zatrzaśnij pokrywę. Włącz drukarkę i poczekaj na stałe zielone światło diody.",
-      "tekstOd": 10.26,
-      "tekstDo": 16.72
+      "tekstOd": 10.25,
+      "tekstDo": 16.71
     },
     {
-      "od": 16.87,
-      "do": 24.31,
+      "od": 16.86,
+      "do": 24.3,
       "plansza": "g03.png",
       "tekst": "Teraz przytrzymaj przycisk FEED. Jedno mignięcie to wydruk konfiguracji — trzymaj dalej. Dwa mignięcia pod rząd — natychmiast puść.",
-      "tekstOd": 17.22,
-      "tekstDo": 24.16
+      "tekstOd": 17.21,
+      "tekstDo": 24.15
     },
     {
-      "od": 24.31,
-      "do": 29.79,
+      "od": 24.3,
+      "do": 29.78,
       "plansza": "g04.png",
       "tekst": "Drukarka wysunie od jednej do czterech etykiet, zmierzy przerwy i zapisze ustawienia czujnika mediów.",
-      "tekstOd": 24.66,
-      "tekstDo": 29.64
+      "tekstOd": 24.65,
+      "tekstDo": 29.63
     },
     {
-      "od": 29.79,
-      "do": 38.27,
+      "od": 29.78,
+      "do": 38.26,
       "plansza": "g05.png",
       "tekst": "Dwie pułapki, przez które najczęściej kasuje się konfigurację. Po pierwsze: nie trzymaj przycisku do czterech mignięć — puszczenie go wtedy przywraca ustawienia fabryczne.",
-      "tekstOd": 30.14,
-      "tekstDo": 38.12
+      "tekstOd": 30.13,
+      "tekstDo": 38.11
     },
     {
-      "od": 38.27,
+      "od": 38.26,
       "do": 46.19,
       "plansza": "g06.png",
       "tekst": "Po drugie: nigdy nie włączaj drukarki z wciśniętym przyciskiem FEED. To nie kalibracja, tylko tryb wgrywania firmware albo diagnostyka komunikacji.",
-      "tekstOd": 38.62,
+      "tekstOd": 38.61,
       "tekstDo": 46.04
     },
     {
@@ -61,19 +61,35 @@
     },
     {
       "od": 56.58,
-      "do": 62.61,
+      "do": 62.62,
       "plansza": "g08.png",
       "tekst": "Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go ręcznie.",
       "tekstOd": 56.93,
-      "tekstDo": 62.46
+      "tekstDo": 62.47
     },
     {
-      "od": 62.61,
-      "do": 91.76,
+      "od": 62.62,
+      "do": 71.22,
       "plansza": "g09.png",
-      "tekst": "Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420. Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą.",
-      "tekstOd": 62.96,
-      "tekstDo": 86.76
+      "tekst": "Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420.",
+      "tekstOd": 62.97,
+      "tekstDo": 71.07
+    },
+    {
+      "od": 71.22,
+      "do": 76.96,
+      "plansza": "g10.png",
+      "tekst": "Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.",
+      "tekstOd": 71.57,
+      "tekstDo": 76.81
+    },
+    {
+      "od": 76.96,
+      "do": 91.99,
+      "plansza": "g11.png",
+      "tekst": "Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą.",
+      "tekstOd": 77.31,
+      "tekstDo": 86.99
     }
   ],
   "lektor": "lektor.mp3",

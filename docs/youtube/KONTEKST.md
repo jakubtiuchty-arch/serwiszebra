@@ -56,8 +56,8 @@ python3 scripts/lektor-podmien.py <film> nowe.mp3 3 5
 python3 scripts/lektor-tempo.py <film> --tempo 1.25            # film (5 s planszy końcowej)
 python3 scripts/lektor-tempo.py <short> --tempo 1.25 --koniec 1 --lufs -14   # Short
 #    ⚠ „mały odstęp — sprawdź podział scen”: ElevenLabs bywa, że zrobi pauzę 1,5 s także w środku sceny
-#    (kalibracja 2/5, scena 9). Sprawdź długości odcinków między pauzami z liczbą słów scen, skróć
-#    nadmiarowe pauzy w lektor-surowy.mp3 do ~0,5 s (ffmpeg atrim + concat) i uruchom skrypt ponownie.
+#    (kalibracja 2/5, ostatnia scena). Porównaj długości odcinków między pauzami z liczbą słów scen:
+#    albo podziel scenę w tym miejscu na dwie plansze (tak zrobione w 2/5), albo skróć pauzę do ~0,5 s.
 # 5. napisy SRT:
 node scripts/napisy-srt.mjs <film>
 # 6. render:
@@ -80,6 +80,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Tempo:** przyspieszenie **1,25×** (atempo, ton bez zmian), przerwy między scenami 0,5 s, plansza wchodzi 0,35 s przed głosem.
 - **Koniec:** ostatnia plansza stoi **5 s** po lektorze (minimum na ekran końcowy YouTube); lewa połowa ostatniej planszy pusta na elementy końcowe.
 - **Bez napisów w obrazie.** SRT tylko do wgrania na YouTube.
+- **Plansza najwyżej ~10–15 s** (28.11: „29 sekund to za dużo”). Długą scenę dziel na zdania — osobna plansza na każde, ostatnia może mieć +5 s ekranu końcowego. Kalibracja 1/5: r07 stoi 36 s (do poprawy).
 - **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
 - **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
 - **Rozdziały YouTube:** pierwszy od 0:00, co najmniej 3, każdy ≥ 10 s — inaczej YouTube nie pokaże żadnego.

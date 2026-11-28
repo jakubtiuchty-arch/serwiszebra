@@ -2,7 +2,7 @@
 
 **Źródło:** Twój scenariusz + wpis [Kalibracja drukarki Zebra](https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku), sekcja „Seria GK, GX i GC”, i wpis o serwisie GK420/GC420 (reset fabryczny = 4 mignięcia)
 **Format:** 16:9, 1:31 (213 słów lektora + 5 s ekranu końcowego)
-**Plansze:** `plansze/g01.png` … `g09.png` (4K) · źródło: `plansze/plansze.html` · zdjęcie GK420d od Ciebie (`plansze/gk420d.jpg`, 554×554)
+**Plansze:** `plansze/g01.png` … `g11.png` (4K) · źródło: `plansze/plansze.html` · zdjęcie GK420d od Ciebie (`plansze/gk420d.jpg`, 554×554)
 **Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2, tempo 1,25×, **−14 LUFS**) · **Napisy:** `napisy-pl.srt`
 
 ## Sprawdzone z treścią strony
@@ -11,7 +11,7 @@ Zgadza się ze wpisem o kalibracji: FEED przy włączonej drukarce, 1 mignięcie
 
 Tekst lektora: Twoja druga wersja (28.11.2026), bez zmian w treści. Technicznie:
 1. **Wymowa „GK420d, GK420t”** w scenie g09: w `wymowa.json` dopisane „GK czterysta dwadzieścia de / te”, bo bez tego lektor powiedziałby dwa razy to samo (literka d/t jest pomijana). W pozostałych miejscach „GK420” czytane jak dotąd. Wcześniej dopisane: firmware → firmłer.
-2. **Nagranie:** ElevenLabs zrobił dodatkowe pauzy po 1,5 s w scenie g09 (po „…GC420.” i po „…nieudanej kalibracji.”), tak samo długie jak przerwy między scenami. Skrócone ręcznie do 0,5 s, inaczej podział scen się rozjeżdżał.
+2. **Ostatnia scena podzielona na 3 plansze** (g09 modele, g10 czerwona dioda i film, g11 serwis + 5 s ekranu końcowego) — jedna plansza stała 29 s. ElevenLabs i tak zrobił między tymi zdaniami pauzy 1,5 s, więc każde zdanie jest osobną sceną; nagranie bez zmian.
 3. **Plansze** dopasowane do tekstu: „Kalibracja w 10 s”, „Sprawdź, czy etykiety leżą równo”, „Pułapka 1 / 2”, „2 mignięcia — natychmiast PUŚĆ”, „nie przesuwa się go ręcznie”.
 4. **Tytuł 2:** „wypluwa” → „wysuwa” (Twoja zasada).
 
@@ -34,7 +34,9 @@ Czasy z nagrania lektora. Lektor czyta z polską wymową z `docs/youtube/wymowa.
 | 0:38–0:46 | **g06** | Po drugie: nigdy nie włączaj drukarki z wciśniętym przyciskiem FEED. To nie kalibracja, tylko tryb wgrywania firmware albo diagnostyka komunikacji. |
 | 0:46–0:56 | **g07** | Masz etykiety z nadrukiem wstępnym lub trudnym podkładem i zwykła kalibracja nie wystarcza? Przytrzymaj FEED aż do siedmiu mignięć — drukarka zrobi pełną kalibrację ręczną i wydrukuje profil sensora. |
 | 0:56–1:02 | **g08** | Pamiętaj też, że w GK420 czujnik przerwy jest zamontowany na stałe — nie przesuwa się go ręcznie. |
-| 1:02–1:31 | **g09** | Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420. Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. |
+| 1:02–1:11 | **g09** | Ta sama procedura działa w modelach GK420d, GK420t, GX420 i GC420. |
+| 1:11–1:16 | **g10** | Dalej mruga czerwona dioda? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. |
+| 1:16–1:31 | **g11** | Przy uszkodzonym sensorze lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą. |
 
 ## YouTube
 

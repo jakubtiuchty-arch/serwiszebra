@@ -154,6 +154,12 @@
   .gkphoto .tag.g { background: var(--green); }
   .bigwarn { font-size: 84px; font-weight: 800; line-height: 1.05; color: #fca5a5; }
   .labels-out { display: flex; flex-direction: column; align-items: center; }
+  .grid-models { display: grid; grid-template-columns: repeat(3, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .red { color: #f87171; }
 </style>
 </head>
 <body>
@@ -283,13 +289,36 @@
   </div></div>
 </section>
 
-<!-- g09 KONIEC (lewa połowa wolna na elementy końcowe YouTube) -->
+<!-- g09 TA SAMA PROCEDURA -->
 <section class="slide" id="g09">
+  <div class="top"><div class="kicker">Ta sama procedura</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>Działa w całej serii<br><span class="hl">GK / GX / GC</span></h2>
+      <div class="grid-models">
+        <span>GK420d</span><span>GK420t</span><span>GX420d</span><span>GX420t</span><span>GC420d</span><span>GC420t</span>
+      </div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:560px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div></div>
+  </div></div>
+</section>
+
+<!-- g10 CZERWONA DIODA → FILM (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="g10">
   <div class="top"><div class="kicker">Kalibracja nie pomogła?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
   <div class="body" style="align-items:flex-end;text-align:right">
-    <div class="models" style="margin:0 0 40px auto">GK420d/t · GX420d/t · GC420d/t</div>
-    <h2>Dalej mruga<br>czerwona dioda?</h2>
+    <div class="led-red"><i></i><i></i><i></i></div>
+    <h2>Dalej mruga<br><span class="red">czerwona dioda</span>?</h2>
     <p class="sub" style="text-align:right">4 przyczyny nieudanej kalibracji — w kolejnym filmie</p>
+  </div>
+</section>
+
+<!-- g11 SERWIS (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="g11">
+  <div class="top"><div class="kicker">Uszkodzony sensor lub wałek?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="models" style="margin:0 0 40px auto">GK420d/t · GX420d/t · GC420d/t</div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
     <div class="url">serwis-zebry.pl</div>
     <p class="sub" style="text-align:right;font-size:32px">Bezpłatny odbiór kurierem · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p>
   </div>
