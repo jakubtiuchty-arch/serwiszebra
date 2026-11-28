@@ -41,7 +41,7 @@ Zebra dalej wysuwa puste etykiety po kalibracji? Sprawdź 3 rzeczy
 ```
 Drukarka Zebra po kalibracji dalej wysuwa puste etykiety albo mruga na czerwono? Zanim oddasz ją do serwisu:
 1. Odwróć rolkę — czarne paski od spodu = tryb czujnika Black Mark, nie Gap.
-2. Wyłącz drukarkę i przedmuchaj czujnik sprężonym powietrzem albo przetrzyj wacikiem z 99-procentowym alkoholem izopropylowym.
+2. Wyłącz drukarkę i przedmuchaj czujnik sprężonym powietrzem albo przetrzyj wacikiem z 99-procentowym alkoholem.
 3. Etykiety transparentne skalibruj ręcznie w Zebra Setup Utilities (Open Printer Tools › Action › Calibrate Media).
 
 📖 Pełny poradnik kalibracji: https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku
