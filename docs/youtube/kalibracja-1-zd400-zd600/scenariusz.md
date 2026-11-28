@@ -10,8 +10,8 @@
 Wszystkie kroki zgadzają się z wpisem o kalibracji (sekcja „Seria ZD”) i instrukcją ZD621: PAUSE + CANCEL 2 s, koniec przy zielonej diodzie STATUS, test FEED, wskazówka o tej samej rolce, ścieżka Menu › Print › Sensors › Manual Calibration, czujnik na środku dla etykiet z przerwą.
 
 Zmienione względem Twojego tekstu:
-1. **„Darmowa wycena”** → „wycenę dostaniesz przed naprawą” (lektor, plansza i opis). Diagnostyka jest bezpłatna tylko przy zleceniu naprawy, przy rezygnacji 99 zł netto.
-2. **„Kliknij w film diagnostyczny na ekranie”** → „obejrzyj nasz film o tym, co zrobić, gdy kalibracja nie działa”. Film 5 jeszcze nie istnieje. Po jego publikacji podepniesz go jako element ekranu końcowego (lewa połowa planszy r07 jest na to pusta; plansza stoi 5 s po lektorze — minimum dla ekranu końcowego), a lektor dalej pasuje.
+1. **„Darmowa wycena”** → „wycena przed naprawą” na planszy r07 i w opisie. Lektor mówi „darmowa wycena” — Twoja decyzja. Diagnostyka jest bezpłatna tylko przy zleceniu naprawy, przy rezygnacji 99 zł netto.
+2. **„Kliknij w film diagnostyczny na ekranie”** → na planszy r07 „w kolejnym filmie”. Lektor mówi „kliknij film na ekranie” — Twoja decyzja; zadziała po publikacji filmu 5/5 i podpięciu go jako elementu ekranu końcowego (lewa połowa planszy r07 jest na to pusta; plansza stoi 5 s po lektorze — minimum dla ekranu końcowego).
 3. **Opis:** „Zebra Premier Partner, Printer Repair Specialist” → „Zebra Premier Partner Repair Specialist”, tak jak w opisie firmy na stronie.
 
 ## Scenariusz
@@ -46,7 +46,7 @@ https://www.serwis-zebry.pl
 
 ⏱️ Rozdziały:
 0:00 Kalibracja serii Zebra ZD400 i ZD600 – kiedy wykonać
-0:07 Auto-kalibracja SmartCal (PAUSE + CANCEL przez 2 sekundy)
+0:15 Auto-kalibracja SmartCal (PAUSE + CANCEL przez 2 sekundy)
 0:38 Kalibracja ręczna ZD621 (ekran dotykowy) i ustawienie ruchomego sensora
 1:02 Co zrobić, gdy kalibracja nie działa – serwis Zebra
 
@@ -54,6 +54,6 @@ https://www.serwis-zebry.pl
 Autoryzowany serwis Zebra (Zebra Premier Partner Repair Specialist).
 ```
 
-Czasy rozdziałów są z nagrania lektora.
+Czasy rozdziałów są z nagrania lektora. Każdy rozdział musi trwać co najmniej 10 s — przy krótszym YouTube w ogóle nie pokazuje rozdziałów (dlatego SmartCal od 0:15, czyli od planszy r03, a nie od 0:07).
 
 **Tagi:** kalibracja zebra zd421, zd421 puste etykiety, zebra smartcal, zd411 kalibracja, zd621 kalibracja, zd420 kalibracja, zebra pause cancel, zebra czerwona dioda, czujnik etykiet zebra, kalibracja drukarki zebra

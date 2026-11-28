@@ -10,9 +10,14 @@ tagiem [long pause] (ok. 1,5 s ciszy). Skrypt:
 Użycie: python3 scripts/lektor-tempo.py kalibracja-1-zd400-zd600 [--tempo auto|1.2] [--przerwa 0.5]
 --tempo auto dobiera przyspieszenie tak, żeby lektor mówił --slow-na-s słów na sekundę (domyślnie
 2,7 — tempo zaakceptowane w filmie Kalibracja 1/5); różne głosy ElevenLabs mówią w różnym tempie.
+--koniec: ile sekund ostatnia plansza stoi po lektorze (film: 5 s na ekran końcowy; Short: ok. 1 s).
+--lufs: wyrównanie głośności lektora (np. -14 jak na YouTube; bez tej opcji głośność z ElevenLabs,
+ok. -25 LUFS — YouTube cichego dźwięku nie podgłaśnia).
+Short: python3 scripts/lektor-tempo.py short-kalibracja-nie-pomaga --tempo 1.25 --koniec 1 --lufs -14
 """
 import argparse
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -23,12 +28,15 @@ WIDEO = Path(__file__).resolve().parent.parent
 # ffmpeg z Remotion (Linux w chmurze, macOS lokalnie), a gdy go nie ma — systemowy
 _KOMPOZYTORY = sorted(WIDEO.glob('node_modules/@remotion/compositor-*/ffmpeg'))
 FFMPEG = _KOMPOZYTORY[0] if _KOMPOZYTORY else Path(shutil.which('ffmpeg') or 'ffmpeg')
+# Na macOS ffmpeg z Remotion szuka swoich bibliotek (libavdevice.dylib…) tylko przez
+# DYLD_LIBRARY_PATH — bez tego kończy się błędem dyld. Na Linuxie ta zmienna nic nie zmienia.
+_ENV = {**os.environ, 'DYLD_LIBRARY_PATH': str(FFMPEG.parent)} if _KOMPOZYTORY else None
 WYPRZEDZENIE = 0.35  # plansza wchodzi chwilę przed głosem
 KONIEC_PLANSZY = 5  # plansza końcowa stoi po lektorze: minimum na elementy końcowe YouTube (5 s)
 
 
 def ffmpeg(*args: str) -> str:
-    r = subprocess.run([str(FFMPEG), '-hide_banner', '-y', *args], capture_output=True, text=True)
+    r = subprocess.run([str(FFMPEG), '-hide_banner', '-y', *args], capture_output=True, text=True, env=_ENV)
     if r.returncode != 0:
         raise SystemExit(r.stderr[-2000:])
     return r.stderr
@@ -53,6 +61,8 @@ def main() -> None:
     ap.add_argument('--slow-na-s', type=float, default=2.7, help='docelowe tempo przy --tempo auto')
     ap.add_argument('--przerwa', type=float, default=0.5, help='cisza między scenami [s]')
     ap.add_argument('--min-pauza', type=float, default=0.6, help='krótsze pauzy w ogóle nie są brane pod uwagę [s]')
+    ap.add_argument('--koniec', type=float, default=KONIEC_PLANSZY, help='ostatnia plansza po lektorze [s]')
+    ap.add_argument('--lufs', type=float, default=None, help='docelowa głośność lektora, np. -14')
     a = ap.parse_args()
 
     katalog = WIDEO.parent / 'docs/youtube' / a.film
@@ -101,16 +111,29 @@ def main() -> None:
             t += d
         spis = Path(tmp, 'lista.txt')
         spis.write_text(''.join(f"file '{p}'\n" for p in lista))
-        ffmpeg('-f', 'concat', '-safe', '0', '-i', str(spis), '-c:a', 'libmp3lame', '-b:a', '160k',
-               str(katalog / 'lektor.mp3'))
+        razem = Path(tmp, 'razem.wav')
+        ffmpeg('-f', 'concat', '-safe', '0', '-i', str(spis), str(razem))
+        filtr = []
+        if a.lufs is not None:
+            # loudnorm w dwóch przejściach: pomiar, potem liniowe wzmocnienie (bez zmiany dynamiki głosu)
+            cel = f'I={a.lufs}:TP=-1.5:LRA=11'
+            log = ffmpeg('-i', str(razem), '-af', f'loudnorm={cel}:print_format=json', '-f', 'null', '-')
+            m = json.loads(log[log.rindex('{'):log.rindex('}') + 1])
+            filtr = ['-af', f"loudnorm={cel}:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+                            f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}"
+                            f":offset={m['target_offset']}:linear=true", '-ar', '44100']
+            print(f"Głośność lektora: {m['input_i']} LUFS → {a.lufs} LUFS")
+        ffmpeg('-i', str(razem), *filtr, '-c:a', 'libmp3lame', '-b:a', '160k', str(katalog / 'lektor.mp3'))
 
     for i, s in enumerate(sceny):
         s['od'] = 0.0 if i == 0 else round(s['tekstOd'] - WYPRZEDZENIE, 2)
     for i, s in enumerate(sceny):
-        s['do'] = sceny[i + 1]['od'] if i + 1 < len(sceny) else round(s['tekstDo'] + KONIEC_PLANSZY, 2)
+        s['do'] = sceny[i + 1]['od'] if i + 1 < len(sceny) else round(s['tekstDo'] + a.koniec, 2)
     dane['koniec'] = sceny[-1]['do']
     dane['lektor'] = 'lektor.mp3'
     dane['tempoLektora'] = a.tempo
+    if a.lufs is not None:
+        dane['glosnoscLektora'] = a.lufs
     (katalog / 'sceny.json').write_text(json.dumps(dane, ensure_ascii=False, indent=2) + '\n')
     print(f'lektor.mp3: {t:.1f} s mowy (tempo {a.tempo}, przerwa {a.przerwa} s), film {dane["koniec"]:.1f} s')
 

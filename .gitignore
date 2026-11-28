@@ -38,3 +38,6 @@ next-env.d.ts
 google-cloud-key.json
 # Filmy Remotion: wyrenderowane pliki
 /wideo/out/
+
+# Python: pliki tymczasowe skryptów
+__pycache__/
