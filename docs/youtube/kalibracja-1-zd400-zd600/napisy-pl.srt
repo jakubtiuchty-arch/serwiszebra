@@ -1,103 +1,107 @@
 1
-00:00:00,000 --> 00:00:07,237
-Zebra ZD421, ZD411, ZD621 albo starsza ZD420 wysuwa puste etykiety lub przesuwa
+00:00:00,000 --> 00:00:03,759
+Drukarka Zebra serii ZD wysuwa puste etykiety lub przesuwa wydruk?
 
 2
-00:00:07,287 --> 00:00:07,883
-wydruk?
-
-3
-00:00:07,933 --> 00:00:12,680
+00:00:03,809 --> 00:00:06,760
 Kalibracja SmartCal rozwiązuje to w dziesięć sekund.
 
-4
-00:00:13,230 --> 00:00:16,851
+3
+00:00:07,310 --> 00:00:10,926
 Załaduj etykiety, a w wersji termotransferowej także taśmę barwiącą.
 
-5
-00:00:16,901 --> 00:00:20,360
+4
+00:00:10,976 --> 00:00:14,430
 Zamknij pokrywę i poczekaj na stałe zielone światło diody STATUS.
 
-6
-00:00:20,910 --> 00:00:25,041
+5
+00:00:14,980 --> 00:00:19,111
 Teraz przytrzymaj jednocześnie PAUSE i CANCEL przez dwie sekundy i puść.
 
-7
-00:00:25,091 --> 00:00:28,815
+6
+00:00:19,161 --> 00:00:22,885
 Drukarka wysunie kilka etykiet, zmierzy je i sama ustawi czujnik.
 
-8
-00:00:28,865 --> 00:00:31,660
+7
+00:00:22,935 --> 00:00:25,730
 Gdy dioda STATUS znów świeci na zielono — gotowe.
 
-9
-00:00:32,210 --> 00:00:33,871
+8
+00:00:26,280 --> 00:00:27,941
 Szybki test: naciśnij raz FEED.
 
-10
-00:00:33,921 --> 00:00:35,968
+9
+00:00:27,991 --> 00:00:30,038
 Wysunęła się dokładnie jedna etykieta?
 
-11
-00:00:36,018 --> 00:00:36,851
+10
+00:00:30,088 --> 00:00:30,921
 Możesz drukować.
 
-12
-00:00:36,901 --> 00:00:40,769
+11
+00:00:30,971 --> 00:00:34,839
 A gdy następnym razem założysz identyczną rolkę tego samego producenta,
 
-13
-00:00:40,819 --> 00:00:44,080
+12
+00:00:34,889 --> 00:00:38,150
 nie musisz kalibrować — wystarczy raz lub dwa nacisnąć FEED.
 
-14
-00:00:44,630 --> 00:00:47,688
+13
+00:00:38,700 --> 00:00:41,752
 Masz model z ekranem dotykowym, jak Zebra ZD621?
 
-15
-00:00:47,738 --> 00:00:51,315
+14
+00:00:41,802 --> 00:00:45,372
 Uruchom kalibrację ręczną: wejdź w Menu, Print, Sensors,
 
-16
-00:00:51,365 --> 00:00:55,200
+15
+00:00:45,422 --> 00:00:49,250
 Manual Calibration i postępuj według komunikatów na ekranie.
 
-17
-00:00:55,750 --> 00:00:58,963
+16
+00:00:49,800 --> 00:00:53,010
 Zwróć jeszcze uwagę na ruchomy czujnik mediów w całej serii ZD.
 
-18
-00:00:59,013 --> 00:01:01,707
+17
+00:00:53,060 --> 00:00:55,752
 Przy zwykłych etykietach z przerwą zostaje na środku.
 
-19
-00:01:01,757 --> 00:01:04,763
+18
+00:00:55,802 --> 00:00:58,805
 Jeśli masz czarny znacznik Black Mark albo nacięcie z boku,
 
-20
-00:01:04,813 --> 00:01:07,870
+19
+00:00:58,855 --> 00:01:01,910
 przesuń czujnik dokładnie pod znacznik i powtórz kalibrację.
 
+20
+00:01:02,460 --> 00:01:06,259
+Ta sama procedura działa w modelach ZD411, ZD421, ZD611,
+
 21
-00:01:08,420 --> 00:01:12,041
-Dalej mruga czerwona dioda albo drukarka wysuwa puste etykiety?
+00:01:06,309 --> 00:01:08,665
+ZD621 oraz starszych ZD420 i ZD620.
 
 22
-00:01:12,091 --> 00:01:16,936
-Kliknij film na ekranie — pokazujemy w nim czyszczenie czujnika i kalibrację w Zebra
+00:01:08,715 --> 00:01:14,027
+Jeśli mimo kalibracji dioda dalej mruga na czerwono albo drukarka wysuwa puste
 
 23
-00:01:16,986 --> 00:01:17,868
-Setup Utilities.
+00:01:14,077 --> 00:01:19,182
+etykiety, kliknij film na ekranie — pokazujemy w nim czyszczenie czujnika i
 
 24
-00:01:17,918 --> 00:01:19,674
-Podejrzewasz uszkodzony sensor?
+00:01:19,232 --> 00:01:21,588
+kalibrację w Zebra Setup Utilities.
 
 25
-00:01:19,724 --> 00:01:24,219
-Zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym
+00:01:21,638 --> 00:01:23,719
+Podejrzewasz uszkodzony sensor?
 
 26
-00:01:24,269 --> 00:01:26,550
+00:01:23,769 --> 00:01:29,080
+Zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym
+
+27
+00:01:29,130 --> 00:01:31,830
 kurierem i darmowa wycena przed naprawą.
