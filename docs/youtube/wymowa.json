@@ -1,9 +1,16 @@
 {
-  "uwagi": "Jak lektor ma wymawiać słowa. Działa tylko na tekst wysyłany do ElevenLabs (wideo/scripts/tekst-lektora.py); plansze i napisy SRT zostają z oryginalnymi nazwami. Numery modeli (ZD411, ZT230, DS2208…) zamieniane są automatycznie na „ZD czterysta jedenaście” itd.",
+  "uwagi": "Jak lektor ma wymawiać słowa. Działa tylko na tekst wysyłany do ElevenLabs (wideo/scripts/tekst-lektora.py); plansze i napisy SRT zostają z oryginalnymi nazwami. Numery modeli (ZD411, ZT230, DS2208…) zamieniane są automatycznie na „ZD czterysta jedenaście” itd. Angielskie słowa zapisane tak, jak czyta je Polak; dłuższe frazy zamieniane przed krótszymi.",
   "slowa": {
     "PAUSE": "pauzę",
     "FEED": "fid",
     "Sensors": "sensor",
-    "CANCEL": "kancel"
+    "CANCEL": "kancel",
+    "SmartCal": "smartkal",
+    "STATUS": "status",
+    "Manual Calibration": "menual kalibrejszyn",
+    "Print": "print",
+    "Black Mark": "blek mark",
+    "Zebra Setup Utilities": "Zebra setap jutilitis",
+    "serwis-zebry.pl": "serwis zebry kropka pe el"
   }
 }

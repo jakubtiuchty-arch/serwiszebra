@@ -41,7 +41,7 @@ def slownie(n: int) -> str:
 
 
 def wymowa(tekst: str, slowa: dict[str, str]) -> str:
-    for slowo, jak in slowa.items():
+    for slowo, jak in sorted(slowa.items(), key=lambda kv: -len(kv[0])):
         tekst = re.sub(rf'\b{re.escape(slowo)}\b', jak, tekst)
     # ZD411, ZT230, DS2208, GK420d… → litery + liczba słownie (sufiks d/t/R odpada z wymowy)
     return re.sub(r'\b([A-Z]{2,3})(\d{3,4})[a-zA-Z]?\b', lambda m: f'{m[1]} {slownie(int(m[2]))}', tekst)
