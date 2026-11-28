@@ -1,0 +1,8 @@
+{
+  "uwagi": "Jak lektor ma wymawiać słowa. Działa tylko na tekst wysyłany do ElevenLabs (wideo/scripts/tekst-lektora.py); plansze i napisy SRT zostają z oryginalnymi nazwami. Numery modeli (ZD411, ZT230, DS2208…) zamieniane są automatycznie na „ZD czterysta jedenaście” itd.",
+  "slowa": {
+    "PAUSE": "pauzę",
+    "FEED": "fid",
+    "Sensors": "sensor"
+  }
+}
