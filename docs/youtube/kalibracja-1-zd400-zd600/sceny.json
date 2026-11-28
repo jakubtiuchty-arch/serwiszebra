@@ -1,7 +1,7 @@
 {
   "tytul": "Kalibracja Zebra ZD400 / ZD600",
   "uwagi": "Czasy z nagrania lektora (ElevenLabs, głos Dawid, eleven_v4, wersja 1 z 2): granice scen = długie pauzy w nagraniu. tekstOd/tekstDo = kiedy lektor mówi (napisy). kod=true: plansza z kodem stoi nieruchomo.",
-  "koniec": 103.88,
+  "koniec": 105.65,
   "sceny": [
     {
       "od": 0.0,
@@ -13,51 +13,51 @@
     },
     {
       "od": 6.96,
-      "do": 14.63,
+      "do": 14.6,
       "plansza": "r02.png",
       "tekst": "Załaduj etykiety, a w wersji termotransferowej także taśmę barwiącą. Zamknij pokrywę i poczekaj na stałe zielone światło diody STATUS.",
       "tekstOd": 7.31,
-      "tekstDo": 14.48
+      "tekstDo": 14.45
     },
     {
-      "od": 14.63,
-      "do": 25.93,
+      "od": 14.6,
+      "do": 25.75,
       "plansza": "r03.png",
       "tekst": "Teraz przytrzymaj jednocześnie PAUSE i CANCEL przez dwie sekundy i puść. Drukarka wysunie kilka etykiet, zmierzy je i sama ustawi czujnik. Gdy dioda STATUS znów świeci na zielono — gotowe.",
-      "tekstOd": 14.98,
-      "tekstDo": 25.78
+      "tekstOd": 14.95,
+      "tekstDo": 25.6
     },
     {
-      "od": 25.93,
-      "do": 38.35,
+      "od": 25.75,
+      "do": 38.12,
       "plansza": "r04.png",
       "tekst": "Szybki test: naciśnij raz FEED. Wysunęła się dokładnie jedna etykieta? Możesz drukować. A gdy następnym razem założysz identyczną rolkę tego samego producenta, nie musisz kalibrować — wystarczy raz lub dwa nacisnąć FEED.",
-      "tekstOd": 26.28,
-      "tekstDo": 38.2
+      "tekstOd": 26.1,
+      "tekstDo": 37.97
     },
     {
-      "od": 38.35,
-      "do": 49.45,
+      "od": 38.12,
+      "do": 49.31,
       "plansza": "r05.png",
       "tekst": "Masz model z ekranem dotykowym, jak Zebra ZD621? Uruchom kalibrację ręczną: wejdź w Menu, Print, Sensors, Manual Calibration i postępuj według komunikatów na ekranie.",
-      "tekstOd": 38.7,
-      "tekstDo": 49.3
+      "tekstOd": 38.47,
+      "tekstDo": 49.16
     },
     {
-      "od": 49.45,
-      "do": 62.11,
+      "od": 49.31,
+      "do": 61.95,
       "plansza": "r06.png",
       "tekst": "Zwróć jeszcze uwagę na ruchomy czujnik mediów w całej serii ZD. Przy zwykłych etykietach z przerwą zostaje na środku. Jeśli masz czarny znacznik Black Mark albo nacięcie z boku, przesuń czujnik dokładnie pod znacznik i powtórz kalibrację.",
-      "tekstOd": 49.8,
-      "tekstDo": 61.96
+      "tekstOd": 49.66,
+      "tekstDo": 61.8
     },
     {
-      "od": 62.11,
-      "do": 103.88,
+      "od": 61.95,
+      "do": 105.65,
       "plansza": "r07.png",
       "tekst": "Ta sama procedura działa w modelach ZD411, ZD421, ZD611, ZD621 oraz starszych ZD420 i ZD620. Jeśli mimo kalibracji dioda dalej mruga na czerwono albo drukarka wysuwa puste etykiety, kliknij film na ekranie — pokazujemy w nim czyszczenie czujnika i kalibrację w Zebra Setup Utilities. Podejrzewasz uszkodzony sensor? Zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór bezpłatnym kurierem i darmowa wycena przed naprawą.",
-      "tekstDo": 91.88,
-      "tekstOd": 62.46
+      "tekstDo": 93.65,
+      "tekstOd": 62.3
     }
   ],
   "lektor": "lektor.mp3",
