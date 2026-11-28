@@ -3,6 +3,7 @@
   "slowa": {
     "PAUSE": "pauzę",
     "FEED": "fid",
-    "Sensors": "sensor"
+    "Sensors": "sensor",
+    "CANCEL": "kancel"
   }
 }

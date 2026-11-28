@@ -21,7 +21,7 @@ from pathlib import Path
 WIDEO = Path(__file__).resolve().parent.parent
 FFMPEG = WIDEO / 'node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg'
 WYPRZEDZENIE = 0.35  # plansza wchodzi chwilę przed głosem
-KONIEC_PLANSZY = 12  # plansza końcowa stoi po lektorze (elementy końcowe YouTube)
+KONIEC_PLANSZY = 5  # plansza końcowa stoi po lektorze: minimum na elementy końcowe YouTube (5 s)
 
 
 def ffmpeg(*args: str) -> str:
