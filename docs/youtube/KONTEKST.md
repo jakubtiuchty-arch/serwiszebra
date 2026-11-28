@@ -28,7 +28,7 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/01-skaner-enter-tab/` | Skaner Zebra: Enter/Tab po skanie (kody do skanowania z ekranu) | plansze + scenariusz + SRT, **bez lektora** |
 | `docs/youtube/02-kalibracja-drukarki/` | Kalibracja wszystkich serii w jednym filmie | **zastąpiony** filmami per seria; zostaje jako materiał |
 | `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38. Głośność −24,7 LUFS (cicho, YouTube nie podgłaśnia); rozdziały w opisie: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie) |
-| `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:36, −14 LUFS, do wgrania z powiązanym filmem |
+| `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | — | Kalibracja 2/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
 
 Każdy katalog filmu:
@@ -67,7 +67,7 @@ Nowy film: katalog w `docs/youtube/`, `sceny.json` jak w kalibracji 1/5, wpis w 
 Plansze: `plansze-png.mjs` wczytuje Inter i JetBrains Mono z Google Fonts (lokalnie nie są zainstalowane).
 
 **Short 9:16:** wpis w `FILMY` z `pionowy: true` (kompozycja 1080×1920), plansze `.slide` 1080×1920 (PNG 2160×3840).
-Treść w strefie x 90–950, y 330–1390: nad nią pasek Shorts, pod nią tytuł, kanał i link do powiązanego filmu,
+Treść w strefie x 70–970, y 280–1520 (dół ~400 px zostaje pusty): nad nią pasek Shorts, pod nią tytuł, kanał i link do powiązanego filmu,
 po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. Głośność `--lufs -14`, koniec `--koniec 1`.
 
 ## 4. Ustalenia Jakuba (obowiązują w kolejnych filmach)
