@@ -19,11 +19,12 @@ function napisySceny(s) {
     }
     kawalki.push(z)
   }
+  const start = s.tekstOd ?? s.od
   const koniec = s.tekstDo ?? s.do
   const razem = kawalki.reduce((a, k) => a + k.length, 0)
-  let t = s.od
+  let t = start
   return kawalki.map((k) => {
-    const d = ((koniec - s.od) * k.length) / razem
+    const d = ((koniec - start) * k.length) / razem
     const n = { od: t, do: t + d, tekst: k }
     t += d
     return n

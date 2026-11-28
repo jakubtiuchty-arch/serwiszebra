@@ -25,7 +25,7 @@ export const Root: React.FC = () => (
         fps={FPS}
         width={1920}
         height={1080}
-        defaultProps={{ katalog: f.katalog, dane: f.dane, napisy: true, lektor: null } satisfies FilmProps}
+        defaultProps={{ katalog: f.katalog, dane: f.dane, napisy: true, lektor: f.dane.lektor ?? null } satisfies FilmProps}
       />
     ))}
   </>
