@@ -1,0 +1,96 @@
+# Kontekst pracy — kanał YouTube serwis-zebry.pl (stan na 28.11.2026)
+
+Przekazanie z sesji w chmurze do pracy lokalnej. Wszystko poniżej jest na branchu
+**`claude/fervent-curie-0rsro8`** (GitHub: jakubtiuchty-arch/serwiszebra), jeszcze **nie na `main`**.
+
+```bash
+git fetch origin && git checkout claude/fervent-curie-0rsro8
+cd wideo && npm install && cd ..
+npx playwright install chromium        # raz, do generowania plansz PNG
+```
+
+## 1. Co jest na branchu, a nie ma na `main`
+
+| Zmiana | Pliki | Do zrobienia |
+|---|---|---|
+| **Poprawka na stronie:** pliki `Enable QR Code.png` i `Enable DataMatrix.png` miały zamienioną zawartość — wpis o konfiguracji skanera i czat AI pokazywały zły kod przy włączaniu QR | `public/Enable QR Code.png`, `public/Enable DataMatrix.png` (commit f8f73a7) | **Wypchnąć na main** (to błąd widoczny dla klientów) |
+| Projekt filmów w Remotion | `wideo/` (osobny `package.json`), `tsconfig.json` (wykluczone `wideo`), `.gitignore` (`/wideo/out/`) | razem z resztą |
+| Materiały filmów | `docs/youtube/` | razem z resztą |
+
+Badge ChatGPT / hero i komunikat czatu przy braku środków OpenAI są już na `main` (cherry-pick).
+Branch zawiera merge commity — najprościej `git checkout main && git merge claude/fervent-curie-0rsro8`
+albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Next go nie buduje).
+
+## 2. Filmy
+
+| Katalog | Co | Stan |
+|---|---|---|
+| `docs/youtube/01-skaner-enter-tab/` | Skaner Zebra: Enter/Tab po skanie (kody do skanowania z ekranu) | plansze + scenariusz + SRT, **bez lektora** |
+| `docs/youtube/02-kalibracja-drukarki/` | Kalibracja wszystkich serii w jednym filmie | **zastąpiony** filmami per seria; zostaje jako materiał |
+| `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38, do wgrania na YT |
+| — | Kalibracja 2/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
+
+Każdy katalog filmu:
+- `plansze/plansze.html` → `plansze/*.png` (4K) — źródło plansz, edytujesz HTML, generujesz PNG,
+- `sceny.json` — sceny: plansza, tekst lektora (w zapisie „jak na drukarce”), czasy `od/do`, `tekstOd/tekstDo`, `kod: true` = plansza nieruchoma,
+- `lektor-surowy.mp3` (z ElevenLabs) → `lektor.mp3` (przycięty i przyspieszony),
+- `napisy-pl.srt` — napisy na YouTube (w filmie napisów **nie ma**, decyzja Jakuba),
+- `scenariusz.md` — tabela scen, tytuł, opis z rozdziałami, tagi.
+
+Gotowych MP4 nie ma w repo (`wideo/out/` jest w .gitignore) — renderuje się je od nowa w kilka minut.
+
+## 3. Przepis na film (kolejność)
+
+```bash
+cd wideo
+# 1. plansze: edytuj docs/youtube/<film>/plansze/plansze.html, potem:
+node scripts/plansze-png.mjs <film>
+# 2. tekst dla ElevenLabs (z polską wymową, sceny rozdzielone [long pause]):
+python3 scripts/tekst-lektora.py <film>            # albo numery scen, np. 3 5
+# 3. wygeneruj mowę w ElevenLabs (głos i model niżej), zapisz jako docs/youtube/<film>/lektor-surowy.mp3
+#    poprawka tylko kilku scen: nagraj je razem i wklej:
+python3 scripts/lektor-podmien.py <film> nowe.mp3 3 5
+# 4. przytnij, przyspiesz, przelicz czasy scen w sceny.json:
+python3 scripts/lektor-tempo.py <film> --tempo 1.25
+# 5. napisy SRT:
+node scripts/napisy-srt.mjs <film>
+# 6. render:
+npx remotion render src/index.ts <IdKompozycji> out/<film>.mp4
+# podgląd: npm run studio
+```
+
+Nowy film: katalog w `docs/youtube/`, `sceny.json` jak w kalibracji 1/5, wpis w tablicy `FILMY` w `wideo/src/Root.tsx`
+(np. `{ id: 'Kalibracja2-…', katalog: 'kalibracja-2-…', dane: kalibracja2 }`).
+`ffmpeg` skrypty biorą z `wideo/node_modules/@remotion/compositor-*` (działa na Linuxie i macOS), a gdy go nie ma — systemowy.
+
+## 4. Ustalenia Jakuba (obowiązują w kolejnych filmach)
+
+- **Głos:** ElevenLabs „Piotr” `o2xdfKUpc1Bwq7RchZuW`, model `eleven_v4`, generowane 2 wersje, brana pierwsza.
+- **Tempo:** przyspieszenie **1,25×** (atempo, ton bez zmian), przerwy między scenami 0,5 s, plansza wchodzi 0,35 s przed głosem.
+- **Koniec:** ostatnia plansza stoi **5 s** po lektorze (minimum na ekran końcowy YouTube); lewa połowa ostatniej planszy pusta na elementy końcowe.
+- **Bez napisów w obrazie.** SRT tylko do wgrania na YouTube.
+- **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
+- **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
+- **Belka marki** na każdej planszy (prawy górny róg): znak TAKMA (kula, `logo-takma.png`) + „TAKMA Autoryzowany Serwis” (bez przecinka) + logo Zebra.
+- **Plansze:** granat + cyjan/zieleń/żółć jak miniatury v4, font Inter, **prawdziwe zdjęcia urządzeń** z `public/sklep_photo/urzadzenia/` (brak GK420). Zbliżenie panelu ZD621 poprawione przez Jakuba w AI: `plansze/panel-zd621.png` (2000×778, kadr 18:7 — obwódki przycisków zależą od kadru).
+- **Każdy scenariusz sprawdzać z treścią strony** (wpis `kalibracja-drukarki-zebra-poradnik-krok-po-kroku` w `lib/blog.ts`, instrukcje w `lib/polish-manuals.ts`) — lektor AI powtórzy każdy błąd.
+
+## 5. Otwarte sprawy
+
+1. **„Darmowa wycena”** w r07 kalibracji 1/5 — Jakub zostawił świadomie. Regulamin/cennik: diagnostyka bezpłatna tylko przy zleceniu naprawy, przy rezygnacji 99 zł netto (`app/serwis-drukarek-zebra/page.tsx:697`, `app/regulamin`).
+2. **„Kliknij film na ekranie”** w r07 — działa dopiero po publikacji filmu 5/5 i podpięciu go w ekranie końcowym.
+3. **Wgrywanie na YouTube** — brak konektora YouTube. Na razie ręcznie w YouTube Studio: MP4, tytuł/opis/tagi ze `scenariusz.md`, napisy `napisy-pl.srt`. Opcja: Zapier (akcja YouTube „Upload Video”, wymaga publicznego linku do MP4).
+4. **Sprzeczności na stronie** wykryte przy sprawdzaniu (do ujednolicenia osobno):
+   - wpis o diodach mówi „przytrzymaj FEED przy włączaniu”, wpis o kalibracji przed tym ostrzega (tryb serwisowy),
+   - ceny wymiany czujnika w różnych wpisach: od 100–200 zł do 150–550 zł,
+   - instrukcja ZT610 na stronie raz pisze „LCD z przyciskami”, raz „kolorowy ekran dotykowy”,
+   - PAUSE + FEED + CANCEL dla ZT411/ZT421 jest tylko we wpisie, instrukcje tego nie mają,
+   - wpis o konfiguracji skanera obiecuje QR/DataMatrix na LI2208/LI4278 — to skanery tylko 1D.
+5. **Film 01 (skaner):** przed publikacją sprawdzić na prawdziwym skanerze kod „Tab Key” i skanowanie kodów z wgranego filmu w 1080p.
+6. **Prompt na miniaturę** (styl v4, bez tekstu) jest w `docs/youtube/01-skaner-enter-tab/scenariusz.md`; miniatur jeszcze nie generowano.
+
+## 6. Środowisko chmurowe (gdyby wracać do chmury)
+
+Utworzone osobne środowisko „serwiszebra” z dostępem do `elevenlabsusercontent.com` (pobieranie nagrań).
+W chmurze brak `.env.local` — `npm run build` strony nie przechodzi; strona `serwis-zebry.pl` i YouTube są zablokowane w sieci sesji.
+ElevenLabs flow z nagraniami: https://elevenlabs.io/app/flows/QWiYgzBNONJWrCoyd2SZ

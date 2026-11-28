@@ -14,12 +14,15 @@ Użycie: python3 scripts/lektor-tempo.py kalibracja-1-zd400-zd600 [--tempo auto|
 import argparse
 import json
 import re
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
 
 WIDEO = Path(__file__).resolve().parent.parent
-FFMPEG = WIDEO / 'node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg'
+# ffmpeg z Remotion (Linux w chmurze, macOS lokalnie), a gdy go nie ma — systemowy
+_KOMPOZYTORY = sorted(WIDEO.glob('node_modules/@remotion/compositor-*/ffmpeg'))
+FFMPEG = _KOMPOZYTORY[0] if _KOMPOZYTORY else Path(shutil.which('ffmpeg') or 'ffmpeg')
 WYPRZEDZENIE = 0.35  # plansza wchodzi chwilę przed głosem
 KONIEC_PLANSZY = 5  # plansza końcowa stoi po lektorze: minimum na elementy końcowe YouTube (5 s)
 
