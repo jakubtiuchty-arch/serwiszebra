@@ -15,7 +15,7 @@
 4. Zostaje Twoje „pełna diagnostyka w powiązanym filmie” i „darmowa wycena” (na planszy jest „wycena przed naprawą”, jak w filmie 1/5).
 
 Nowe słowo w `wymowa.json`: Gap Sensor → gep sensor.
-5. Bez nazwy „IPA” — lektor mówi „z alkoholem dziewięćdziesiąt dziewięć procent”, plansza s03 „Wacik + alkohol 99%” (Twoja decyzja; scena 3 nagrana od nowa i wklejona skryptem lektor-podmien.py).
+5. Bez nazwy „IPA” — lektor mówi „z alkoholem dziewięćdziesiąt dziewięć procent”, plansza s03 „Wacik + alkohol 99%” (Twoja decyzja; scena 3 nagrana od nowa i wklejona skryptem lektor-podmien.py). Przerwa między „alkoholem” a „dziewięćdziesiąt” wycięta ręcznie (0,22 s ciszy i przeciągniętej końcówki), żeby brzmiało ciągle.
 
 ## Scenariusz
 

@@ -1,7 +1,7 @@
 {
   "tytul": "Short: kalibracja nie pomaga — 3 rzeczy",
   "uwagi": "Short 9:16 do filmu Kalibracja 1/5. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
-  "koniec": 35.09,
+  "koniec": 34.88,
   "sceny": [
     {
       "od": 0.0,
@@ -13,35 +13,35 @@
     },
     {
       "od": 7.13,
-      "do": 13.84,
+      "do": 13.82,
       "plansza": "s02.png",
       "tekst": "Pierwsza: odwróć rolkę. Jeśli od spodu są czarne paski, drukarka musi być w trybie Black Mark, a nie Gap Sensor.",
       "tekstOd": 7.48,
-      "tekstDo": 13.69
+      "tekstDo": 13.67
     },
     {
-      "od": 13.84,
-      "do": 22.41,
+      "od": 13.82,
+      "do": 22.21,
       "plansza": "s03.png",
       "tekst": "Druga: przedmuchaj czujnik mediów sprężonym powietrzem albo przetrzyj wacikiem z alkoholem dziewięćdziesiąt dziewięć procent — pył z etykiet często blokuje światło.",
-      "tekstOd": 14.19,
-      "tekstDo": 22.26
+      "tekstOd": 14.17,
+      "tekstDo": 22.06
     },
     {
-      "od": 22.41,
-      "do": 27.11,
+      "od": 22.21,
+      "do": 26.9,
       "plansza": "s04.png",
       "tekst": "Trzecia: przy transparentnych etykietach zrób kalibrację w Zebra Setup Utilities.",
-      "tekstOd": 22.76,
-      "tekstDo": 26.96
+      "tekstOd": 22.56,
+      "tekstDo": 26.75
     },
     {
-      "od": 27.11,
-      "do": 35.09,
+      "od": 26.9,
+      "do": 34.88,
       "plansza": "s05.png",
       "tekst": "Nadal nie widzi nośnika? Zobacz pełną diagnostykę w powiązanym filmie lub zgłoś darmową wycenę na serwis-zebry.pl.",
-      "tekstOd": 27.46,
-      "tekstDo": 34.09
+      "tekstOd": 27.25,
+      "tekstDo": 33.88
     }
   ],
   "lektor": "lektor.mp3",
