@@ -7,7 +7,9 @@ tagiem [long pause] (ok. 1,5 s ciszy). Skrypt:
   3. skleja sceny z krótką przerwą,
   4. przepisuje w sceny.json czasy scen (od/do) i mowy (tekstOd/tekstDo).
 
-Użycie: python3 scripts/lektor-tempo.py kalibracja-1-zd400-zd600 --tempo 1.2 --przerwa 0.5
+Użycie: python3 scripts/lektor-tempo.py kalibracja-1-zd400-zd600 [--tempo auto|1.2] [--przerwa 0.5]
+--tempo auto dobiera przyspieszenie tak, żeby lektor mówił --slow-na-s słów na sekundę (domyślnie
+2,7 — tempo zaakceptowane w filmie Kalibracja 1/5); różne głosy ElevenLabs mówią w różnym tempie.
 """
 import argparse
 import json
@@ -44,7 +46,8 @@ def pauzy(plik: Path, min_s: float) -> list[tuple[float, float]]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('film')
-    ap.add_argument('--tempo', type=float, default=1.2)
+    ap.add_argument('--tempo', default='auto', help="'auto' albo mnożnik, np. 1.2")
+    ap.add_argument('--slow-na-s', type=float, default=2.7, help='docelowe tempo przy --tempo auto')
     ap.add_argument('--przerwa', type=float, default=0.5, help='cisza między scenami [s]')
     ap.add_argument('--min-pauza', type=float, default=0.6, help='krótsze pauzy w ogóle nie są brane pod uwagę [s]')
     a = ap.parse_args()
@@ -69,6 +72,14 @@ def main() -> None:
               + ('  ⚠ mały odstęp — sprawdź podział scen' if najkrotsza - nastepna < 0.1 else ''))
     koniec_nagrania = dlugosc(surowy)
     odcinki = list(zip([0.0] + [b for _, b in granice], [s for s, _ in granice] + [koniec_nagrania]))
+
+    if a.tempo == 'auto':
+        slowa = sum(len(s['tekst'].split()) for s in sceny)
+        mowa = sum(do - od for od, do in odcinki)
+        a.tempo = round(min(1.35, max(1.0, a.slow_na_s * mowa / slowa)), 2)
+        print(f'Surowe tempo: {slowa / mowa:.2f} słowa/s → przyspieszenie {a.tempo}')
+    else:
+        a.tempo = float(a.tempo)
 
     with tempfile.TemporaryDirectory() as tmp:
         lista, t = [], 0.0
