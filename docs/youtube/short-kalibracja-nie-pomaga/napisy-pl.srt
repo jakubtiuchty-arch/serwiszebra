@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:01,400
+Kalibrujesz drukarkę Zebra,
+
+2
+00:00:01,450 --> 00:00:04,460
+a ona dalej wysuwa puste etykiety albo mruga na czerwono?
+
+3
+00:00:04,510 --> 00:00:06,930
+Sprawdź te trzy rzeczy, zanim zamówisz serwis.
+
+4
+00:00:07,480 --> 00:00:08,731
+Pierwsza: odwróć rolkę.
+
+5
+00:00:08,781 --> 00:00:12,689
+Jeśli od spodu są czarne paski, drukarka musi być w trybie Black Mark,
+
+6
+00:00:12,739 --> 00:00:13,650
+a nie Gap Sensor.
+
+7
+00:00:14,200 --> 00:00:18,290
+Druga: przedmuchaj czujnik mediów sprężonym powietrzem albo przetrzyj wacikiem z
+
+8
+00:00:18,340 --> 00:00:22,326
+alkoholem IPA dziewięćdziesiąt dziewięć procent — pył z etykiet często blokuje
+
+9
+00:00:22,376 --> 00:00:22,740
+światło.
+
+10
+00:00:23,290 --> 00:00:27,460
+Trzecia: przy transparentnych etykietach zrób kalibrację w Zebra Setup Utilities.
+
+11
+00:00:28,010 --> 00:00:29,389
+Nadal nie widzi nośnika?
+
+12
+00:00:29,439 --> 00:00:33,677
+Zobacz pełną diagnostykę w powiązanym filmie lub zgłoś darmową wycenę na
+
+13
+00:00:33,727 --> 00:00:34,630
+serwis-zebry.pl.

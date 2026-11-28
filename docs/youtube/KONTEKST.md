@@ -1,4 +1,4 @@
-# Kontekst pracy — kanał YouTube serwis-zebry.pl (stan na 28.11.2026)
+# Kontekst pracy — kanał YouTube serwis-zebry.pl (stan na 28.11.2026, wieczór: Short)
 
 Przekazanie z sesji w chmurze do pracy lokalnej. Wszystko poniżej jest na branchu
 **`claude/fervent-curie-0rsro8`** (GitHub: jakubtiuchty-arch/serwiszebra), jeszcze **nie na `main`**.
@@ -27,7 +27,8 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 |---|---|---|
 | `docs/youtube/01-skaner-enter-tab/` | Skaner Zebra: Enter/Tab po skanie (kody do skanowania z ekranu) | plansze + scenariusz + SRT, **bez lektora** |
 | `docs/youtube/02-kalibracja-drukarki/` | Kalibracja wszystkich serii w jednym filmie | **zastąpiony** filmami per seria; zostaje jako materiał |
-| `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38, do wgrania na YT |
+| `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy**: lektor, 1:38. Głośność −24,7 LUFS (cicho, YouTube nie podgłaśnia); rozdziały w opisie: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie) |
+| `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:36, −14 LUFS, do wgrania z powiązanym filmem |
 | — | Kalibracja 2/5 … 5/5 | czekają na scenariusze Jakuba (5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities) |
 
 Każdy katalog filmu:
@@ -51,7 +52,8 @@ python3 scripts/tekst-lektora.py <film>            # albo numery scen, np. 3 5
 #    poprawka tylko kilku scen: nagraj je razem i wklej:
 python3 scripts/lektor-podmien.py <film> nowe.mp3 3 5
 # 4. przytnij, przyspiesz, przelicz czasy scen w sceny.json:
-python3 scripts/lektor-tempo.py <film> --tempo 1.25
+python3 scripts/lektor-tempo.py <film> --tempo 1.25            # film (5 s planszy końcowej)
+python3 scripts/lektor-tempo.py <short> --tempo 1.25 --koniec 1 --lufs -14   # Short
 # 5. napisy SRT:
 node scripts/napisy-srt.mjs <film>
 # 6. render:
@@ -61,7 +63,12 @@ npx remotion render src/index.ts <IdKompozycji> out/<film>.mp4
 
 Nowy film: katalog w `docs/youtube/`, `sceny.json` jak w kalibracji 1/5, wpis w tablicy `FILMY` w `wideo/src/Root.tsx`
 (np. `{ id: 'Kalibracja2-…', katalog: 'kalibracja-2-…', dane: kalibracja2 }`).
-`ffmpeg` skrypty biorą z `wideo/node_modules/@remotion/compositor-*` (działa na Linuxie i macOS), a gdy go nie ma — systemowy.
+`ffmpeg` skrypty biorą z `wideo/node_modules/@remotion/compositor-*` (na macOS z `DYLD_LIBRARY_PATH`, bez tego błąd dyld), a gdy go nie ma — systemowy.
+Plansze: `plansze-png.mjs` wczytuje Inter i JetBrains Mono z Google Fonts (lokalnie nie są zainstalowane).
+
+**Short 9:16:** wpis w `FILMY` z `pionowy: true` (kompozycja 1080×1920), plansze `.slide` 1080×1920 (PNG 2160×3840).
+Treść w strefie x 90–950, y 330–1390: nad nią pasek Shorts, pod nią tytuł, kanał i link do powiązanego filmu,
+po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. Głośność `--lufs -14`, koniec `--koniec 1`.
 
 ## 4. Ustalenia Jakuba (obowiązują w kolejnych filmach)
 
@@ -71,6 +78,7 @@ Nowy film: katalog w `docs/youtube/`, `sceny.json` jak w kalibracji 1/5, wpis w 
 - **Bez napisów w obrazie.** SRT tylko do wgrania na YouTube.
 - **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
 - **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
+- **Rozdziały YouTube:** pierwszy od 0:00, co najmniej 3, każdy ≥ 10 s — inaczej YouTube nie pokaże żadnego.
 - **Belka marki** na każdej planszy (prawy górny róg): znak TAKMA (kula, `logo-takma.png`) + „TAKMA Autoryzowany Serwis” (bez przecinka) + logo Zebra.
 - **Plansze:** granat + cyjan/zieleń/żółć jak miniatury v4, font Inter, **prawdziwe zdjęcia urządzeń** z `public/sklep_photo/urzadzenia/` (brak GK420). Zbliżenie panelu ZD621 poprawione przez Jakuba w AI: `plansze/panel-zd621.png` (2000×778, kadr 18:7 — obwódki przycisków zależą od kadru).
 - **Każdy scenariusz sprawdzać z treścią strony** (wpis `kalibracja-drukarki-zebra-poradnik-krok-po-kroku` w `lib/blog.ts`, instrukcje w `lib/polish-manuals.ts`) — lektor AI powtórzy każdy błąd.

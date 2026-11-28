@@ -4,14 +4,16 @@ import { Film, type FilmProps } from './Film'
 import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
 import film02 from '../../docs/youtube/02-kalibracja-drukarki/sceny.json'
 import kalibracja1 from '../../docs/youtube/kalibracja-1-zd400-zd600/sceny.json'
+import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
 
 const FPS = 30
 
-// Każdy film: katalog w docs/youtube/ z plansze/*.png i sceny.json
-const FILMY: { id: string; katalog: string; dane: FilmProps['dane'] }[] = [
+// Każdy film: katalog w docs/youtube/ z plansze/*.png i sceny.json; pionowy = Short 9:16 (1080×1920)
+const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: boolean }[] = [
   { id: 'Film01-SkanerEnterTab', katalog: '01-skaner-enter-tab', dane: film01 },
   { id: 'Film02-KalibracjaDrukarki', katalog: '02-kalibracja-drukarki', dane: film02 },
   { id: 'Kalibracja1-ZD400-ZD600', katalog: 'kalibracja-1-zd400-zd600', dane: kalibracja1 },
+  { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
 ]
 
 export const Root: React.FC = () => (
@@ -23,8 +25,8 @@ export const Root: React.FC = () => (
         component={Film}
         durationInFrames={Math.round(f.dane.koniec * FPS)}
         fps={FPS}
-        width={1920}
-        height={1080}
+        width={f.pionowy ? 1080 : 1920}
+        height={f.pionowy ? 1920 : 1080}
         defaultProps={{ katalog: f.katalog, dane: f.dane, napisy: false, lektor: f.dane.lektor ?? null } satisfies FilmProps}
       />
     ))}
