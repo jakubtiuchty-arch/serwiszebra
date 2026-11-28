@@ -9781,7 +9781,7 @@ W tym artykule wyjaśniamy wszystkie możliwe stany diody i jak naprawić każdy
 | **Migająca czerwona** | Brak papieru (Media Out) | Załaduj nową rolkę etykiet |
 | **Czerwona + żółta** | Przegrzanie głowicy | Wyłącz drukarkę na 15 min |
 | **Szybkie miganie** | Błąd pamięci/firmware | Reset do ustawień fabrycznych |
-| **2x mignięcie** | Błąd kalibracji | Wykonaj kalibrację Smart Cal |
+| **Podwójne zielone mignięcie** | Pauza | Naciśnij Feed |
 | **Ciągła zielona** | Drukarka gotowa | Brak błędu ✓ |
 
 ---
@@ -9830,12 +9830,14 @@ Drukarka nie wykrywa etykiet. Może to oznaczać:
 
 To najważniejsza procedura dla serii GK420!
 
-1. Upewnij się, że etykiety są załadowane
-2. Wyłącz drukarkę
-3. **Przytrzymaj przycisk Feed**
-4. Włącz drukarkę trzymając przycisk
-5. Gdy dioda mignie **2 razy** - puść przycisk
-6. Drukarka wykalibruje czujnik automatycznie
+1. Upewnij się, że etykiety są załadowane, a pokrywa zamknięta
+2. **Włącz** drukarkę i poczekaj, aż dioda zaświeci na zielono
+3. **Przytrzymaj przycisk Feed** - dioda zacznie migać seriami
+4. Po **1 mignięciu** (wydruk konfiguracji) trzymaj dalej
+5. Gdy dioda mignie **2 razy** - od razu puść przycisk
+6. Drukarka wysunie od jednej do czterech etykiet i ustawi czujnik
+
+> **⚠️ Ważne:** Nie włączaj drukarki z wciśniętym Feed - ta kombinacja uruchamia wgrywanie firmware albo diagnostykę komunikacji, a nie kalibrację. Nie trzymaj też przycisku do **4 mignięć**, bo wtedy drukarka wraca do ustawień fabrycznych.
 
 **Krok 3: Sprawdź typ etykiet**
 
@@ -9891,13 +9893,12 @@ Drukarka napotkała błąd systemowy. Może to być:
 
 **Krok 2: Reset do ustawień fabrycznych**
 
-1. Wyłącz drukarkę
-2. **Przytrzymaj przycisk Feed**
-3. Włącz drukarkę trzymając przycisk
-4. Gdy dioda mignie **6 razy** - puść przycisk
-5. Drukarka przywróci ustawienia domyślne
+1. Włącz drukarkę i zamknij pokrywę
+2. **Przytrzymaj przycisk Feed** - dioda zacznie migać seriami
+3. Gdy dioda mignie **4 razy** - puść przycisk
+4. Drukarka przywróci ustawienia fabryczne
 
-> **⚠️ Uwaga:** Po resecie konieczna będzie ponowna konfiguracja (prędkość, ciemność, typ etykiet).
+> **⚠️ Uwaga:** Po resecie konieczna będzie ponowna konfiguracja (prędkość, ciemność, typ etykiet) i kalibracja (Feed, puść po 2 mignięciach). Nie włączaj drukarki z wciśniętym Feed - tak uruchamia się wgrywanie firmware, a nie reset.
 
 **Krok 3: Aktualizacja firmware**
 - Pobierz najnowszy firmware ze strony Zebra
@@ -10000,7 +10001,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 Prawdopodobnie uszkodzony jest mikrostyk czujnika otwarcia głowicy. To częsty problem w starszych drukarkach. Wymaga naprawy serwisowej (koszt ok. 100-200 zł).
 
 ### Jak wykonać kalibrację w GK420d?
-Wyłącz drukarkę, przytrzymaj przycisk Feed, włącz drukarkę trzymając przycisk, puść gdy dioda mignie 2 razy. Drukarka automatycznie skalibruje czujniki.
+Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk Feed i puść go zaraz po dwóch mignięciach diody (po pierwszym mignięciu trzymaj dalej). Drukarka wysunie od jednej do czterech etykiet i ustawi czujnik. Nie włączaj drukarki z wciśniętym Feed - tak uruchamia się wgrywanie firmware, a nie kalibracja.
 
 ### Czy mogę używać zamiennika zasilacza do GK420?
 Nie zalecamy. Zasilacze zamienniki często mają niższą moc, co skutkuje bladym wydrukiem i przegrzewaniem. Oryginalny zasilacz Zebra to 20V/2.5A.
