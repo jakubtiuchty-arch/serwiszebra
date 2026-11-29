@@ -59,6 +59,7 @@ const STRONY_STATYCZNE: Array<[string, string, Czestosc, number]> = [
   ['/serwis-tabletow-zebra', '2026-04-04', 'monthly', 0.9],
   ['/faq', '2026-02-08', 'monthly', 0.7],
   ['/sterowniki', '2026-08-28', 'monthly', 0.8],
+  ['/podglad-zpl', '2026-11-29', 'monthly', 0.8],
   ['/poradniki-wideo', '2026-02-02', 'monthly', 0.9],
   ['/instrukcje', '2026-01-07', 'weekly', 0.9],
 ]

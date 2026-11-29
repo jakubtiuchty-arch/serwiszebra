@@ -143,6 +143,7 @@ export default function Footer() {
                   { href: '/sklep/drukarki-kart-zebra', label: 'Drukarki kart Zebra', external: false },
                   { href: '/blog', label: 'Blog', external: false },
                   { href: '/sterowniki', label: 'Sterowniki', external: false },
+                  { href: '/podglad-zpl', label: 'Podgląd ZPL', external: false },
                   { href: '/faq', label: 'FAQ', external: false },
                   { href: '/o-nas', label: 'O nas', external: false },
                   { href: '/kontakt', label: 'Kontakt', external: false },

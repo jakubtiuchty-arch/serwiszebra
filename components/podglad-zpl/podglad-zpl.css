@@ -1,0 +1,340 @@
+/* Podgląd etykiet ZPL – style ograniczone do .zpl-tool (prosto i czytelnie, bez ozdobników). */
+
+@font-face {
+  font-family: 'DejaVu Sans Mono ZPL';
+  src: url('/fonts/DejaVuSansMono-zpl.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+.zpl-tool {
+  --zpl-ink: #0a1228;
+  --zpl-muted: #586174;
+  --zpl-line: #d6d6d0;
+  --zpl-line-strong: #b9b9b1;
+  --zpl-desk: #e6e5df;
+  --zpl-focus: #0e7490;
+  --zpl-error: #b42318;
+  --zpl-warning: #9a6700;
+  --zpl-info: #0e7490;
+  color: var(--zpl-ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.zpl-tool h2,
+.zpl-tool h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.zpl-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+}
+
+.zpl-col {
+  background: #fff;
+  border: 1px solid var(--zpl-line);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: min(760px, max(560px, calc(100vh - 120px)));
+}
+
+.zpl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--zpl-line);
+}
+
+.zpl-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.zpl-settings label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--zpl-muted);
+}
+
+.zpl-size[hidden] {
+  display: none;
+}
+
+.zpl-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--zpl-muted);
+}
+
+.zpl-size input {
+  width: 68px;
+}
+
+.zpl-tool select,
+.zpl-tool input[type='number'],
+.zpl-btn {
+  height: 32px;
+  border: 1px solid var(--zpl-line-strong);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--zpl-ink);
+  font: inherit;
+  font-size: 14px;
+}
+
+.zpl-tool select,
+.zpl-tool input[type='number'] {
+  padding: 0 8px;
+}
+
+.zpl-tool select {
+  padding-right: 28px;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #586174 50%), linear-gradient(135deg, #586174 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 9px) 50%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.zpl-btn {
+  padding: 0 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.zpl-btn:hover {
+  background: #f1f1ee;
+}
+
+.zpl-btn.zpl-primary {
+  background: var(--zpl-ink);
+  border-color: var(--zpl-ink);
+  color: #fff;
+  font-weight: 600;
+}
+
+.zpl-btn.zpl-primary:hover {
+  background: #1c2847;
+}
+
+.zpl-btn.zpl-small {
+  height: 28px;
+  padding: 0 9px;
+  font-size: 13px;
+}
+
+.zpl-btn[aria-pressed='true'] {
+  background: var(--zpl-ink);
+  border-color: var(--zpl-ink);
+  color: #fff;
+}
+
+.zpl-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.zpl-tool select:focus-visible,
+.zpl-tool input:focus-visible,
+.zpl-btn:focus-visible {
+  outline: 2px solid var(--zpl-focus);
+  outline-offset: 1px;
+}
+
+/* ---------- edytor ---------- */
+
+.zpl-editor {
+  flex: 1;
+  min-height: 0;
+  border-bottom: 1px solid var(--zpl-line);
+  overflow: hidden;
+}
+
+.zpl-tool .cmd-tip {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 8px;
+  max-width: 340px;
+  font-size: 13px;
+}
+
+.zpl-tool .cmd-tip code,
+.zpl-tool .cmd-tip span {
+  color: var(--zpl-muted);
+}
+
+.zpl-tool .cmd-tip code {
+  font-family: 'DejaVu Sans Mono ZPL', ui-monospace, monospace;
+}
+
+/* ---------- uwagi ---------- */
+
+.zpl-notes {
+  padding: 10px 12px 12px;
+}
+
+.zpl-notes h3 {
+  margin-bottom: 4px;
+}
+
+.zpl-count {
+  font-weight: 400;
+  color: var(--zpl-muted);
+}
+
+.zpl-notes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 132px;
+  overflow: auto;
+}
+
+.zpl-notes li {
+  display: flex;
+  gap: 10px;
+  padding: 4px 0;
+  font-size: 14px;
+  border-top: 1px solid #eeeeea;
+}
+
+.zpl-notes li:first-child {
+  border-top: none;
+}
+
+.zpl-notes li button {
+  flex: none;
+  width: 76px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--zpl-muted);
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--zpl-line-strong);
+  cursor: pointer;
+}
+
+.zpl-notes .kind {
+  font-weight: 600;
+}
+
+.zpl-notes .error .kind {
+  color: var(--zpl-error);
+}
+
+.zpl-notes .warning .kind {
+  color: var(--zpl-warning);
+}
+
+.zpl-notes .info .kind {
+  color: var(--zpl-info);
+}
+
+.zpl-notes li.empty {
+  color: var(--zpl-muted);
+}
+
+/* ---------- etykieta ---------- */
+
+.zpl-stage {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: var(--zpl-desk);
+  border-bottom: 1px solid var(--zpl-line);
+}
+
+.zpl-stage canvas {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--zpl-line-strong);
+  box-shadow: 0 1px 2px rgba(10, 18, 40, 0.12);
+}
+
+.zpl-stage.zoomed {
+  overflow: auto;
+  place-items: start;
+}
+
+.zpl-stage.zoomed canvas {
+  margin: auto;
+  image-rendering: pixelated;
+}
+
+.zpl-under {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px 12px 4px;
+}
+
+.zpl-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.zpl-group[hidden] {
+  display: none;
+}
+
+.zpl-page {
+  min-width: 110px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.zpl-status {
+  margin: 0;
+  padding: 2px 12px 12px;
+  font-size: 13px;
+  color: var(--zpl-muted);
+}
+
+@media (max-width: 1000px) {
+  .zpl-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .zpl-col {
+    height: auto;
+  }
+
+  .zpl-editor {
+    flex: none;
+    height: 50vh;
+  }
+
+  .zpl-stage {
+    flex: none;
+    height: 60vh;
+    min-height: 260px;
+  }
+}
