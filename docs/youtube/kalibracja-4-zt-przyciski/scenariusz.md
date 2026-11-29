@@ -46,6 +46,8 @@ Czasy z nagrania lektora. Lektor czyta z polską wymową z `docs/youtube/wymowa.
 
 ## YouTube
 
+**Opublikowane 29.11.2026 (od razu, publicznie — decyzja Jakuba):** https://youtu.be/n4E6Zw6AymI — kanał TAKMA - Autoryzowany Serwis Zebra (@serwis-zebry). Tytuł niżej, opis z `opis-youtube.txt` (rozdziały 0:00, 0:15, 0:37, 0:51, 1:10, 1:26), miniatura `miniatura.jpg`, napisy PL z `napisy-pl.srt`, 10 tagów z listy niżej, język polski, kategoria Nauka i technika, nie dla dzieci, bez płatnej promocji, „AI w sposób z listy YouTube”: nie. Ekran końcowy 1:29–1:49 zaimportowany z filmu 3/5 (subskrypcja + film „dopasowany do widza” na lewej połowie; po publikacji 5/5 podmienić na 5/5). Wgrany plik: HEVC 9,3 MB (590 kb/s, audio AAC 80 kb/s mono), SSIM 0,995.
+
 **Tytuł (propozycja):**
 Zebra ZT410 / ZT230 / ZT510 wysuwa puste etykiety? Kalibracja przyciskami PAUSE + CANCEL
 
