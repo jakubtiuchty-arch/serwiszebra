@@ -1,7 +1,7 @@
 {
   "tytul": "Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje? [Cennik 2026]",
   "uwagi": "Film o wymianie głowicy. Scenariusz Jakuba (29.11, gl01–gl07), sprawdzony z wpisem wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje; ceny głowic ze sklepu serwis-zebry.pl (29.11.2026, netto, decyzja Jakuba: „Ceny ze sklepu”). Etykiety z Labelary, wady wydruku nałożone w PIL. Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
-  "koniec": 187,
+  "koniec": 186.06,
   "baner": {
     "plansza": "g05.png",
     "start": 1,
@@ -13,135 +13,135 @@
   },
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14,
+  "glosnoscLektora": -14.0,
   "sceny": [
     {
-      "od": 0,
-      "do": 9.66,
+      "od": 0.0,
+      "do": 9.67,
       "plansza": "g01.png",
       "tekst": "Czy na etykietach z drukarki Zebra pojawiły się pionowe białe pasy albo przerywany kod kreskowy? Zobacz, kiedy wystarczy czyszczenie, kiedy głowica jest do wymiany i ile to realnie kosztuje.",
-      "tekstOd": 0,
-      "tekstDo": 9.51
+      "tekstOd": 0.0,
+      "tekstDo": 9.52
     },
     {
-      "od": 9.66,
-      "do": 19.62,
+      "od": 9.67,
+      "do": 19.61,
       "plansza": "g02.png",
       "tekst": "Najpierw szybki test, żeby nie wydawać pieniędzy niepotrzebnie. Jeśli wydruk jest tylko lekko blady albo nierówny, dokładnie wyczyść głowicę alkoholem izopropylowym 99%.",
-      "tekstOd": 10.01,
-      "tekstDo": 19.47
+      "tekstOd": 10.02,
+      "tekstDo": 19.46
     },
     {
-      "od": 19.62,
-      "do": 31.64,
+      "od": 19.61,
+      "do": 31.62,
       "plansza": "g03.png",
       "tekst": "Kiedy wymiana jest już nieunikniona? Gdy na całej długości etykiety idą pionowe białe linie, wydruk przerywa zawsze w tym samym miejscu, widzisz rysy na listwie grzejnej albo dwa, trzy dokładne czyszczenia nic nie zmieniają.",
-      "tekstOd": 19.97,
-      "tekstDo": 31.49
+      "tekstOd": 19.96,
+      "tekstDo": 31.47
     },
     {
-      "od": 31.64,
-      "do": 39.53,
+      "od": 31.62,
+      "do": 39.5,
       "plansza": "g04.png",
       "tekst": "W dziewięciu przypadkach na dziesięć pionowe białe pasy oznaczają wypalone punkty grzejne. Tego nie da się naprawić: pomoże tylko nowa głowica.",
-      "tekstOd": 31.99,
-      "tekstDo": 39.38
+      "tekstOd": 31.97,
+      "tekstDo": 39.35
     },
     {
-      "od": 39.53,
-      "do": 50.93,
+      "od": 39.5,
+      "do": 50.89,
       "plansza": "g05.png",
       "tekst": "Głowica to część eksploatacyjna. W drukarkach biurkowych wytrzymuje zwykle od jednego do dwóch milionów centymetrów wydruku, w przemysłowych od dwóch do czterech milionów, a w mobilnych od pół do jednego miliona.",
-      "tekstOd": 39.88,
-      "tekstDo": 50.78
+      "tekstOd": 39.85,
+      "tekstDo": 50.74
     },
     {
-      "od": 50.93,
-      "do": 62.38,
+      "od": 50.89,
+      "do": 62.33,
       "plansza": "g06.png",
       "tekst": "Przebieg swojej głowicy sprawdzisz w liczniku drukarki, czyli Odometer. Najszybciej w Zebra Setup Utilities: komenda getvar odometer.headnew pokaże, ile drukarka wydrukowała od wymiany głowicy.",
-      "tekstOd": 51.28,
-      "tekstDo": 62.23
+      "tekstOd": 51.24,
+      "tekstDo": 62.18
     },
     {
-      "od": 62.38,
-      "do": 68.1,
+      "od": 62.33,
+      "do": 68.08,
       "plansza": "g07a.png",
       "tekst": "Ile to kosztuje? Podaję orientacyjne ceny netto oryginalnych głowic 203 dpi z naszego sklepu.",
-      "tekstOd": 62.73,
-      "tekstDo": 68.02
+      "tekstOd": 62.68,
+      "tekstDo": 67.95
     },
     {
-      "od": 68.1,
-      "do": 80,
+      "od": 68.08,
+      "do": 79.95,
       "plansza": "g07.png",
       "tekst": "Do biurkowych ZD220, ZD230 i GK420d to około pięciuset złotych, a do ZD421 i ZD621 około pięciuset dwudziestu.",
-      "tekstOd": 68.25,
-      "tekstDo": 79.85
+      "tekstOd": 68.2,
+      "tekstDo": 79.8
     },
     {
-      "od": 80,
-      "do": 93.86,
+      "od": 79.95,
+      "do": 93.81,
       "plansza": "g08.png",
       "tekst": "W przemysłowych: do ZT411 około tysiąca dziewięciuset trzydziestu złotych, a do ZT610 około dwóch tysięcy dwustu dziewięćdziesięciu. Głowice trzysta i sześćset dpi są droższe, a aktualną cenę zawsze sprawdzisz w sklepie.",
-      "tekstOd": 80.35,
-      "tekstDo": 93.71
+      "tekstOd": 80.3,
+      "tekstDo": 93.66
     },
     {
-      "od": 93.86,
-      "do": 104.88,
+      "od": 93.81,
+      "do": 104.81,
       "plansza": "g09.png",
       "tekst": "Czy warto oszczędzać na zamienniku? Zamienniki są tańsze o trzydzieści do pięćdziesięciu procent, ale nie mają gwarancji Zebra, krócej wytrzymują i mogą uszkodzić drukarkę. W firmie to pozorna oszczędność.",
-      "tekstOd": 94.21,
-      "tekstDo": 104.73
+      "tekstOd": 94.16,
+      "tekstDo": 104.66
     },
     {
-      "od": 104.88,
-      "do": 115.43,
+      "od": 104.81,
+      "do": 115.33,
       "plansza": "g10.png",
       "tekst": "Jeśli wymieniasz głowicę we własnym dziale IT lub utrzymania ruchu, oryginalne głowice Zebra do drukarek biurkowych i przemysłowych kupisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 105.23,
-      "tekstDo": 115.28
+      "tekstOd": 105.16,
+      "tekstDo": 115.18
     },
     {
-      "od": 115.43,
-      "do": 126.99,
+      "od": 115.33,
+      "do": 126.88,
       "plansza": "g11.png",
       "tekst": "Przed montażem wyłącz drukarkę z prądu, ostrożnie podłącz przewody głowicy, a po wymianie zrób kalibrację. Błąd montażu potrafi uszkodzić płytę główną, a jej naprawa to pięćset do tysiąca pięciuset złotych.",
-      "tekstOd": 115.78,
-      "tekstDo": 126.84
+      "tekstOd": 115.68,
+      "tekstDo": 126.73
     },
     {
-      "od": 126.99,
-      "do": 137.81,
+      "od": 126.88,
+      "do": 137.7,
       "plansza": "g12.png",
       "tekst": "Jak sprawić, żeby nowa głowica wytrzymała jak najdłużej? Cztery zasady. Czyść ją alkoholem izopropylowym: w biurkowych co tydzień lub dwa, w przemysłowych codziennie przy intensywnym druku.",
-      "tekstOd": 127.34,
-      "tekstDo": 137.66
+      "tekstOd": 127.23,
+      "tekstDo": 137.55
     },
     {
-      "od": 137.81,
-      "do": 147.99,
+      "od": 137.7,
+      "do": 147.87,
       "plansza": "g13.png",
       "tekst": "Unikaj najtańszych, szorstkich etykiet i zawsze dobieraj taśmę barwiącą do materiału. Nie podkręcaj bez potrzeby zaczernienia, czyli parametru Darkness, i ogranicz kurz wokół stanowiska.",
-      "tekstOd": 138.16,
-      "tekstDo": 147.84
+      "tekstOd": 138.05,
+      "tekstDo": 147.72
     },
     {
-      "od": 147.99,
-      "do": 153.57,
+      "od": 147.87,
+      "do": 153.43,
       "plansza": "g14a.png",
       "tekst": "Na serwis-zebry.pl masz dwie proste opcje. Oryginalną głowicę zamówisz w naszym sklepie:",
-      "tekstOd": 148.34,
-      "tekstDo": 153.46
+      "tekstOd": 148.22,
+      "tekstDo": 153.32
     },
     {
-      "od": 153.57,
-      "do": 165.43,
+      "od": 153.43,
+      "do": 165.31,
       "plansza": "g14.png",
       "tekst": "do biurkowych ZD220, ZD421 i ZD621 oraz przemysłowych ZT411, ZT421 i ZT610.",
-      "tekstOd": 153.68,
-      "tekstDo": 165.28,
+      "tekstOd": 153.54,
+      "tekstDo": 165.16,
       "elementy": [
         {
           "src": "plansze/anim/g14-1.png",
@@ -188,12 +188,12 @@
       ]
     },
     {
-      "od": 165.43,
-      "do": 187,
+      "od": 165.31,
+      "do": 186.06,
       "plansza": "g15.png",
-      "tekst": "A jeśli wolisz pewny montaż, kalibrację i dwanaście miesięcy gwarancji, zgłoś drukarkę do autoryzowanego serwisu Zebra. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Po wcześniejszym ustaleniu możliwy jest też tryb ekspresowy: dwadzieścia cztery do czterdziestu ośmiu godzin. Link masz w opisie.",
-      "tekstOd": 165.78,
-      "tekstDo": 182
+      "tekst": "A jeśli wolisz pewny montaż, kalibrację i sześć miesięcy gwarancji, zgłoś drukarkę do autoryzowanego serwisu Zebra. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Po wcześniejszym ustaleniu możliwy jest też tryb ekspresowy: dwadzieścia cztery do czterdziestu ośmiu godzin. Link masz w opisie.",
+      "tekstOd": 165.66,
+      "tekstDo": 181.06
     }
   ]
 }

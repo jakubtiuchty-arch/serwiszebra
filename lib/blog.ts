@@ -9620,7 +9620,7 @@ Głowice 600 DPI: do ZT610 ok. 3260 zł, do ZT411 ok. 5930 zł.
 **Zalety:**
 - Profesjonalny montaż
 - Kalibracja po wymianie
-- Gwarancja 12 miesięcy
+- Gwarancja 6 miesięcy na wymianę głowicy
 - Oryginalne części Zebra
 - Kompleksowy przegląd drukarki
 
@@ -9684,7 +9684,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Diagnostyka** problemu*  
 [CHECK] **Oryginalne głowice** Zebra
 [CHECK] **Profesjonalny montaż** + kalibracja
-[CHECK] **Gwarancja 12 miesięcy** na naprawę
+[CHECK] **Gwarancja 6 miesięcy** na wymianę głowicy
 [CHECK] **Odbiór kurierem** z całej Polski
 
 *Diagnostyka bezpłatna w przypadku realizacji naprawy w naszym serwisie. W innym przypadku koszt diagnostyki wynosi 99 zł + VAT.
@@ -24212,6 +24212,7 @@ Czas nie obejmuje transportu — warto uwzględnić 1-2 dni na dostawę kuriersk
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-22',
+    updatedAt: '2026-11-29', // link do /podglad-zpl zamiast labelary.com
     readingTime: 12,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -24508,7 +24509,7 @@ Jeśli Zebra Designer nie spełnia Twoich wymagań, rozważ:
 | **NiceLabel** | od 2000 zł | Enterprise, zaawansowane |
 | **BarTender** | od 3000 zł | Korporacje, automatyzacja |
 | **ZebraDesigner for XML** | Darmowy | Programiści, integracje |
-| **Labelary** | Darmowy (online) | Testy ZPL, proste etykiety |
+| **[Podgląd ZPL](/podglad-zpl)** | Online, bez instalacji | Testy kodu ZPL bez drukarki |
 
 ---
 
@@ -25824,6 +25825,7 @@ Wszystkie modele wymienione w tym artykule są dostępne w sprzedaży:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-26',
+    updatedAt: '2026-11-29', // link do /podglad-zpl zamiast labelary.com
     readingTime: 20,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26118,10 +26120,10 @@ Drukuje 3 kopie etykiety
 |-----------|------|
 | **Zebra Setup Utilities** | Wysyłanie plików ZPL na drukarkę |
 | **ZebraDesigner** | Projektowanie etykiet z eksportem do ZPL |
-| **Labelary.com** | Podgląd etykiet ZPL online (bez drukarki!) |
+| **[Podgląd ZPL](/podglad-zpl)** | Podgląd etykiety w przeglądarce, bez drukarki |
 | **VS Code / Notatnik** | Edycja kodu ZPL |
 
-> **💡 Wskazówka:** Na **labelary.com/viewer.html** możesz testować kod ZPL bez drukarki!
+> **💡 Wskazówka:** Kod ZPL przetestujesz bez drukarki w naszym [podglądzie ZPL](/podglad-zpl): wklejasz kod i od razu widzisz etykietę. Kod nie trafia na żaden serwer.
 
 ---
 
