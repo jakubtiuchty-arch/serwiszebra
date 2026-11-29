@@ -55,6 +55,8 @@
 
 ## YouTube
 
+**Wgrane 29.11.2026:** https://youtu.be/-2zZ8mEn7Ro — kanał TAKMA - Autoryzowany Serwis Zebra (@serwis-zebry), **zaplanowane jako publiczne 30.11.2026 17:00 (GMT+1)** (godzina od Jakuba). Tytuł niżej, opis z `opis-youtube.txt`, miniatura `miniatura.jpg` („5 KROKÓW”), napisy PL z `napisy-pl.srt`, 10 tagów z listy niżej, język polski, kategoria Nauka i technika, nie dla dzieci, bez płatnej promocji, „AI w sposób z listy YouTube”: nie. Ekran końcowy 1:32–1:52 zaimportowany z filmu 2/5: subskrypcja + film „dopasowany do widza” na lewej połowie (po publikacji 5/5 podmienić film na 5/5). Wgrany plik: HEVC 9,3 MB (570 kb/s, audio AAC 80 kb/s mono — przy 680 kb/s wychodziło 11 MB, ponad limit narzędzia), SSIM 0,996 względem renderu.
+
 **Tytuł (propozycja, w stylu Twojego tytułu do GK420):**
 Zebra ZT411 / ZT421 / ZT610 wysuwa puste etykiety? Kalibracja w 5 krokach
 

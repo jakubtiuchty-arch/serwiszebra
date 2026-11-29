@@ -30,7 +30,7 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy, wersja 2**: 1:39, −14 LUFS, końcówka na 3 planszach (r07–r09), „Link masz w opisie”; rozdziały: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie). Wersję 1 (36 s jednej planszy, −24,7 LUFS) trzeba podmienić na YouTube |
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
-| `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | wersja 29.11: 1:53, −14 LUFS, wstęp jako pytanie („Czy twoja drukarka…?”), „5 kroków”, banerek z dźwiękami; grafika panelu poprawiona (Idle, gładki ekran, górny pasek); **gotowy do wgrania** |
+| `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | wersja 29.11: 1:53, −14 LUFS, wstęp jako pytanie („Czy twoja drukarka…?”), „5 kroków”, banerek z dźwiękami; grafika panelu poprawiona (Idle, gładki ekran, górny pasek); **wgrany 29.11: https://youtu.be/-2zZ8mEn7Ro, publikacja 30.11.2026 17:00** |
 | — | Kalibracja 4/5 … 5/5 | 4/5 — do ustalenia (np. ZT230/ZT410/ZT420/ZT510, ZD220/ZD230); 5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities |
 
 Każdy katalog filmu:
@@ -105,7 +105,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 2. **„Kliknij film na ekranie”** w r07 — działa dopiero po publikacji filmu 5/5 i podpięciu go w ekranie końcowym.
 3. **Wgrywanie na YouTube** — Claude robi to przez Claude in Chrome w YouTube Studio Jakuba (28.11: film 2/5):
    - **kanał:** przełącz na „TAKMA - Autoryzowany Serwis Zebra” (@serwis-zebry) — Studio otwiera się na prywatnym „Jakub T.”,
-   - **plik:** narzędzie przyjmuje do 10 MB → `ffmpeg -i film.mp4 -c:v libx265 -preset slow -b:v 680k` (2 przebiegi) `-tag:v hvc1 -c:a aac -b:a 96k -ac 1` daje ~9 MB przy SSIM ~0,996,
+   - **plik:** narzędzie przyjmuje do 10 MB → `ffmpeg -i film.mp4 -c:v libx265 -preset slow -b:v 680k` (2 przebiegi) `-tag:v hvc1 -c:a aac -b:a 96k -ac 1` daje ~9 MB przy SSIM ~0,996 (film 1:30); **dłuższy film → niższy bitrate**: 1:53 → `-b:v 570k`, audio `80k` = 9,3 MB (cel ≈ 9,3 MB · 8 / długość w s = łączny kb/s),
    - miniatura JPG 1280×720, napisy przez ukryte pole pliku (nie klikać „Dalej” w oknie napisów — otwiera systemowy wybór pliku),
    - rozdziały w opisie zawsze z czasów plansz w `sceny.json` (każdy ≥ 10 s), ekran końcowy na lewej połowie ostatnich plansz, publikacja „Zaplanuj”, strefa GMT+1.
 4. **Sprzeczności na stronie** wykryte przy sprawdzaniu (do ujednolicenia osobno):
