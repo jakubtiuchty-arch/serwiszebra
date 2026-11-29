@@ -8,6 +8,8 @@ export interface Scena {
   // kiedy lektor mówi w tej scenie; bez nich napisy zajmują całą scenę
   tekstOd?: number
   tekstDo?: number
+  // elementy planszy wycięte przez scripts/elementy-png.mjs (data-anim) — po kolei lekko się powiększają
+  elementy?: { src: string; x: number; y: number; w: number; h: number }[]
 }
 
 export interface DaneFilmu {

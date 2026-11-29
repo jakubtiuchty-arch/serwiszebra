@@ -11,8 +11,8 @@ https://www.serwis-zebry.pl
 00:00 Kalibracja Zebra ZT220, ZT230, ZT410, ZT420, ZT510 – przytrzymaj PAUSE + CANCEL
 00:15 Pomiar samego podkładu, potem etykieta pod czujnikiem
 00:37 Test PAUSE i FEED, wyświetlacz i diody ZT220
-00:52 Czujnik: stały w ZT220, ZT230, ZT410, ZT420, ruchomy w ZT510
-01:11 Kalibracja automatyczna (Power Up / Head Close Action) i starsze ZT610, ZT620
+00:51 Czujnik: stały w ZT220, ZT230, ZT410, ZT420, ruchomy w ZT510
+01:10 Kalibracja automatyczna (Power Up / Head Close Action) i starsze ZT610, ZT620
 01:26 Kalibracja nie pomaga – serwis Zebra
 
 🖨️ Obsługiwane modele:

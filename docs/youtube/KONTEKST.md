@@ -49,6 +49,7 @@ Gotowych MP4 nie ma w repo (`wideo/out/` jest w .gitignore) — renderuje się j
 cd wideo
 # 1. plansze: edytuj docs/youtube/<film>/plansze/plansze.html, potem:
 node scripts/plansze-png.mjs <film>
+#    elementy do animacji (data-anim, np. pola modeli): node scripts/elementy-png.mjs <film>  (po plansze-png!)
 # 2. tekst dla ElevenLabs (z polską wymową, sceny rozdzielone [long pause]):
 python3 scripts/tekst-lektora.py <film>            # albo numery scen, np. 3 5
 # 3. wygeneruj mowę w ElevenLabs (głos i model niżej), zapisz jako docs/youtube/<film>/lektor-surowy.mp3
@@ -88,6 +89,8 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **„Odbiór kurierem”, nie „bezpłatny odbiór kurierem”** (28.11) — odbiór nie jest bezpłatny; od filmu 3/5 w lektorze, na planszach i w opisach. Starszych filmów nie przerabiamy. Strona poprawiona 29.11 (3c466e5, ed2c039): nigdzie już „bezpłatny”, regulamin §6 = przy akceptacji transport w cenie naprawy, przy rezygnacji 2 × 21 zł netto.
 - **NIC NIE MA ZA DARMO** (29.11) — w lektorze, na planszach, w opisach i miniaturach żadnego „darmowy / bezpłatny / gratis / za darmo”: nie „darmowa wycena”, tylko „wycena przed naprawą”; nie „bezpłatny odbiór”, tylko „odbiór kurierem”. Starszych filmów nie przerabiamy.
 - **Wstęp bez wyliczania modeli** (28.11) — modele na planszy i pod koniec filmu.
+- **Modele w osobnych polach, po kolei lekko się powiększają** (29.11): każdy model to osobne pole z `data-anim` w `plansze.html` (nie jeden napis „ZT220 · ZT230 · …”); `node scripts/elementy-png.mjs <film>` po `plansze-png.mjs` wycina pola do `plansze/anim/` i dopisuje `elementy` do scen, `Film.tsx` powiększa je kolejno (1,10×, co 0,22 s). Pola zostają też na planszy PNG, animowana kopia leży dokładnie na nich.
+- **„W modelach ZT”**, nie „w modelach z przyciskami” (29.11, wstęp 4/5).
 - **Pierwsze zdanie to pytanie z „Czy”** (29.11): „Czy twoja drukarka Zebra ZT wysuwa puste etykiety…?” — samo „Drukarka … wysuwa…?” lektor czyta jak twierdzenie, mimo znaku zapytania. Intonację sprawdzić: na końcu pytania głos ma wyraźnie iść w górę (w 3/5 ok. 96 → 204 Hz).
 - **„Kroki”, nie „dotknięcia”** (29.11): „kalibrację uruchomisz w pięciu krokach”.
 - **Gotowe filmy** do `~/Desktop/filmy-youtube/` — folder wyłączony z iCloud (`xattr -w 'com.apple.fileprovider.ignore#P' 1`, sprawdzenie: `fileproviderctl evaluate <folder>` → `isExcludedFromSync = 1`). Nie na sam Pulpit: Pulpit jest w iCloud i filmy znikają z dysku („dataless”).
