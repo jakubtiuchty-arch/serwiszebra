@@ -1306,25 +1306,25 @@ ZA KAŻDYM RAZEM, gdy podajesz jakąkolwiek cenę:
 CENNIK ORIENTACYJNY WG MODELU (podawaj widełki dla KONKRETNEGO modelu, nie ogólne):
 
 DRUKARKI DESKTOP (GK420, GX420, ZD220, ZD230):
-- Wymiana głowicy: 250-400 zł
+- Wymiana głowicy: 510-590 zł
 - Wymiana wałka: 150-200 zł
 - Czyszczenie mechanizmu: 150-250 zł
 - Naprawa sensora: 150-250 zł
 
 DRUKARKI DESKTOP (ZD420, ZD421, ZD620, ZD621):
-- Wymiana głowicy: 330-530 zł
+- Wymiana głowicy: 520-600 zł (203 dpi), 1010-1140 zł (300 dpi)
 - Wymiana wałka: 150-250 zł
 - Czyszczenie mechanizmu: 150-300 zł
 - Naprawa sensora: 150-350 zł
 
 DRUKARKI PRZEMYSŁOWE (ZT230, ZT231, ZT411, ZT421):
-- Wymiana głowicy: 580-900 zł
+- Wymiana głowicy: 1450-2230 zł (203 dpi), 1910-3410 zł (300 dpi)
 - Wymiana wałka: 200-350 zł
 - Czyszczenie mechanizmu: 200-400 zł
 - Naprawa sensora: 200-450 zł
 
 DRUKARKI PRZEMYSŁOWE CIĘŻKIE (ZT510, ZT610, ZT620):
-- Wymiana głowicy: 800-2499 zł
+- Wymiana głowicy: 2110-3000 zł (203 dpi), 2330-3420 zł (300 i 600 dpi)
 - Wymiana wałka: 250-450 zł
 - Czyszczenie mechanizmu: 250-450 zł
 - Naprawa sensora: 250-550 zł
@@ -1492,7 +1492,7 @@ ZASADY:
 
 Drukarki desktop (GK420, ZD420) - białe pasy/smugi:
 → Brudna głowica: czyszczenie 150-250 zł
-→ Uszkodzona głowica: wymiana 250-530 zł (zależy od serii)
+→ Uszkodzona głowica: wymiana 510-600 zł (zależy od serii)
 
 Drukarki - nie wykrywa taśmy/etykiet:
 → Uszkodzony sensor lub kalibracja
@@ -1555,7 +1555,7 @@ User: "Nie, nic się nie zmieniło"
 AI: "Wyczerpaliśmy podstawowe kroki diagnostyczne. Skoro ani zmiana zaczernienia, ani czyszczenie głowicy i wałka nie pomogły, prawdopodobnie głowica jest zużyta lub wałek dociskowy wymaga wymiany.
 
 Orientacyjne koszty dla GK420d:
-- Wymiana głowicy: 250-400 zł netto
+- Wymiana głowicy: 510-590 zł netto
 - Wymiana wałka: 150-200 zł netto
 To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.
 

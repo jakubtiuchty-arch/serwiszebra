@@ -3578,7 +3578,7 @@ export default async function ShopCategoryPage({ params }: { params: { slug: str
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-4">
                   Przy drukarkach biurkowych warto policzyć opłacalność: głowica 203 DPI do ZD421 kosztuje
-                  niecałe 500 zł netto, do GK420 — ok. 460-490 zł, podczas gdy nowa
+                  ok. 520 zł netto, do GK420 — ok. 460-500 zł, podczas gdy nowa
                   drukarka to wydatek 1200-2000 zł. Jeśli mechanika drukarki jest sprawna, wymiana głowicy
                   zwraca się zawsze. Wyjątek to wyeksploatowane GK420 z uszkodzonym wałkiem i przekładniami —
                   wtedy rozsądniej zainwestować w nowszą ZD421, która drukuje szybciej i ma łączność USB-C

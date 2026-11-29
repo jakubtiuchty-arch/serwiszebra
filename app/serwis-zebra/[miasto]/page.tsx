@@ -337,7 +337,7 @@ function getFAQ(cityNameLocative: string, region: string) {
   return [
     {
       question: `Ile kosztuje naprawa drukarki Zebra w ${cityNameLocative}?`,
-      answer: `Ceny napraw zależą od typu usterki. Orientacyjnie: wymiana głowicy od 250 do 2499 zł, naprawa mechanizmu od 150 do 1200 zł netto, zależnie od modelu (w drukarkach kart: głowica 580–1500 zł, mechanizm 350–850 zł). Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Obsługujemy firmy ${wMiescie(cityNameLocative)} i z całego ${region}.`
+      answer: `Ceny napraw zależą od typu usterki. Orientacyjnie: wymiana głowicy od 510 do ok. 3000 zł (głowice 203 dpi; 300 i 600 dpi są droższe), naprawa mechanizmu od 150 do 1200 zł netto, zależnie od modelu (w drukarkach kart: głowica 580–1500 zł, mechanizm 350–850 zł). Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Obsługujemy firmy ${wMiescie(cityNameLocative)} i z całego ${region}.`
     },
     {
       question: `Jak długo trwa naprawa urządzenia Zebra?`,
