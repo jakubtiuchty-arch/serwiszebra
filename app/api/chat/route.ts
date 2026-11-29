@@ -1024,8 +1024,8 @@ Pamiętaj, że nasi klienci to często:
    prowadź diagnostykę. Wysyłanie go wtedy do ZSU po komendy ip.port to strata czasu obu stron.
 
    **CO ROBIĆ (dokładnie w tej kolejności):**
-   - Podłącz drukarkę kablem **USB** do komputera → **Zebra Setup Utilities** → Open Printer →
-     Direct Communication. Jeśli aktywny jest protected mode, ZSU poprosi o nadanie hasła.
+   - Podłącz drukarkę kablem **USB** do komputera → **Zebra Setup Utilities** → przycisk
+     **Open Communication With Printer**. Jeśli aktywny jest protected mode, ZSU poprosi o nadanie hasła.
    - Sprawdź firmware i stan usług:
      ! U1 getvar "appl.name"
      ! U1 getvar "device.protected_mode"

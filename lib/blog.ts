@@ -27190,8 +27190,8 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
           'Zaakceptuj licencję i zainstaluj program',
           'Podłącz drukarkę kablem USB lub przez sieć',
           'Uruchom ZSU i kliknij Refresh',
-          'Wybierz drukarkę i kliknij Configure Printer Settings',
-          'Skonfiguruj sieć, kalibrację lub inne ustawienia',
+          'Wybierz drukarkę: sieć ustawisz w Configure Printer Connectivity, ustawienia druku w Configure Printer Settings',
+          'Kalibrację uruchomisz w Open Printer Tools → Action → Calibrate Media',
           'Kliknij Apply aby zapisać zmiany'
         ]
       },
@@ -27210,7 +27210,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
         },
         {
           question: 'Jak skonfigurować IP statyczne w drukarce Zebra?',
-          answer: 'W Zebra Setup Utilities wybierz drukarkę, kliknij Configure Printer Settings, przejdź do zakładki Network. Wyłącz DHCP i wpisz: IP Address (np. 192.168.1.100), Subnet Mask (255.255.255.0), Gateway (192.168.1.1). Kliknij Apply.'
+          answer: 'W Zebra Setup Utilities wybierz drukarkę i kliknij Configure Printer Connectivity (osobny przycisk w oknie głównym). Wybierz połączenie przewodowe (Wired), wyłącz DHCP i wpisz: IP Address (np. 192.168.1.100), Subnet Mask (255.255.255.0), Default Gateway (192.168.1.1), a potem wyślij ustawienia do drukarki. Po restarcie dodaj drukarkę w systemie pod nowym adresem IP.'
         },
         {
           question: 'Jak zaktualizować firmware drukarki Zebra przez ZSU?',
@@ -27226,7 +27226,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
         },
         {
           question: 'Jak wysłać komendę ZPL przez Zebra Setup Utilities?',
-          answer: 'Wybierz drukarkę → Open Printer Tools → zakładka Direct Communication. Wpisz komendę ZPL (np. ~WC dla strony testowej) i kliknij Send. Zaznacz Enable Bi-directional Communication aby widzieć odpowiedzi drukarki.'
+          answer: 'Wybierz drukarkę i kliknij Open Communication With Printer (osobny przycisk w oknie głównym ZSU). W górnym polu wpisz komendę ZPL lub SGD (np. ~WC — etykieta konfiguracyjna) i kliknij Send To Printer. Odpowiedź drukarki pojawi się w dolnym polu.'
         },
         {
           question: 'Czy TAKMA pomaga w konfiguracji drukarek Zebra zdalnie?',
@@ -27327,8 +27327,10 @@ Po uruchomieniu Zebra Setup Utilities zobaczysz główne okno programu.
 |---------|------|
 | **Lista drukarek** | Wykryte drukarki USB i sieciowe |
 | **Install New Printer** | Dodaj nową drukarkę |
-| **Configure Printer** | Konfiguruj wybraną drukarkę |
-| **Open Printer Tools** | Zaawansowane narzędzia |
+| **Configure Printer Settings** | Ustawienia druku (nośnik, tryb, szerokość) |
+| **Configure Printer Connectivity** | Sieć: przewodowa, Wi-Fi, Bluetooth, IP |
+| **Open Printer Tools** | Narzędzia: kalibracja, wysyłanie plików, etykieta konfiguracyjna |
+| **Open Communication With Printer** | Wysyłanie komend ZPL/SGD i odczyt odpowiedzi |
 | **Refresh** | Odśwież listę drukarek |
 
 ---
@@ -27364,9 +27366,9 @@ Drukarki z DHCP mogą zmieniać IP po restarcie, co powoduje problemy z drukowan
 
 **Krok 1:** Wybierz drukarkę z listy
 
-**Krok 2:** Kliknij **Configure Printer Settings**
+**Krok 2:** Kliknij **Configure Printer Connectivity** (osobny przycisk w oknie głównym — nie zakładka w Configure Printer Settings)
 
-**Krok 3:** Przejdź do zakładki **Network** (lub **Connectivity**)
+**Krok 3:** Wybierz połączenie przewodowe (**Wired**) i wyłącz DHCP
 
 **Krok 4:** Ustaw parametry:
 
@@ -27469,13 +27471,13 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 
 ## 8. Wysyłanie komend ZPL
 
-### Direct Communication:
+### Open Communication With Printer:
 
-**Krok 1:** Wybierz drukarkę → **Open Printer Tools**
+**Krok 1:** Wybierz drukarkę na liście
 
-**Krok 2:** Przejdź do zakładki **Direct Communication**
+**Krok 2:** Kliknij **Open Communication With Printer** (osobny przycisk w oknie głównym)
 
-**Krok 3:** Wpisz komendę ZPL w polu tekstowym
+**Krok 3:** Wpisz komendę ZPL lub SGD w górnym polu
 
 **Krok 4:** Kliknij **Send to Printer**
 
@@ -27485,16 +27487,16 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 |---------|-----------|
 | \`~WC\` | Wydrukuj etykietę konfiguracyjną |
 | \`^XA^JUS^XZ\` | Zapisz ustawienia do pamięci |
-| \`^XA^JUN^XZ\` | Przywróć ustawienia fabryczne |
+| \`^XA^JUF^XZ\` | Przywróć ustawienia fabryczne drukarki |
+| \`^XA^JUN^XZ\` | Przywróć fabryczne ustawienia sieci |
 | \`~HD\` | Wyświetl diagnostic info |
 | \`! U1 getvar "appl.name"\` | Sprawdź wersję firmware |
 | \`! U1 getvar "ip.addr"\` | Sprawdź IP drukarki |
 
 ### Odbieranie odpowiedzi:
 
-1. Zaznacz **Enable Bi-directional Communication**
-2. Wyślij komendę
-3. Odpowiedź pojawi się w polu poniżej
+1. Wyślij komendę (np. \`! U1 getvar "ip.addr"\`)
+2. Odpowiedź drukarki pojawi się w dolnym polu okna
 
 ---
 
@@ -27577,10 +27579,11 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 
 | Akcja | Jak zrobić? |
 |-------|-------------|
-| **Szybki test druku** | Direct Comm → \`~WC\` → Send |
-| **Reset do fabrycznych** | Direct Comm → \`^XA^JUN^XZ\` → Send |
-| **Sprawdź IP** | Direct Comm → \`! U1 getvar "ip.addr"\` |
-| **Sprawdź firmware** | Direct Comm → \`! U1 getvar "appl.name"\` |
+| **Szybki test druku** | Open Communication → \`~WC\` → Send |
+| **Reset do fabrycznych** | Open Communication → \`^XA^JUF^XZ\` → Send |
+| **Reset samej sieci** | Open Communication → \`^XA^JUN^XZ\` → Send |
+| **Sprawdź IP** | Open Communication → \`! U1 getvar "ip.addr"\` |
+| **Sprawdź firmware** | Open Communication → \`! U1 getvar "appl.name"\` |
 
 ### Przydatne skróty klawiszowe:
 
@@ -27615,14 +27618,15 @@ Zebra oferuje również inne narzędzia do zarządzania drukarkami:
 |-----------|--------------|-----------|
 | **Zebra Setup Utilities** | Pełna konfiguracja, firmware, ZPL | Windows |
 | **Zebra Browser Print** | Drukowanie z przeglądarki | Windows, Mac, Linux |
-| **Zebra PrintConnect** | Zarządzanie flotą drukarek (enterprise) | Windows |
-| **Link-OS Printer Profile Manager** | Backup/przywracanie profili | Windows |
+| **Zebra PrintConnect** | Druk z aplikacji mobilnych | Android |
+| **Printer Profile Manager Enterprise (PPME)** | Zarządzanie flotą drukarek w firmie: konfiguracja, firmware, profile | Serwer Windows, przeglądarka |
 | **ZebraDesigner 3** | Projektowanie etykiet | Windows |
 
 > **💡 Kiedy wybrać co?**
 > - **ZSU** – pełna konfiguracja pojedynczej drukarki
 > - **Browser Print** – druk z aplikacji webowych
-> - **PrintConnect** – zarządzanie wieloma drukarkami w firmie
+> - **PrintConnect** – druk z urządzeń z Androidem
+> - **PPME** – zarządzanie wieloma drukarkami w firmie
 
 ---
 
@@ -27947,7 +27951,9 @@ Przy włączonej drukarce przytrzymaj FEED i puść zaraz po serii trzech migni�
 
 **Komenda ZPL:**
 
-    ^XA^JUN^XZ
+    ^XA^JUF^XZ
+
+(\`^XA^JUN^XZ\` resetuje tylko ustawienia sieci.)
 
 > **⚠️ UWAGA:** Reset kasuje WSZYSTKIE ustawienia! Po resecie musisz ponownie skonfigurować drukarkę.
 
@@ -28075,7 +28081,7 @@ Sprawdź czy taśma jest prawidłowo podłączona do **rolki odbiorczej** (take-
 | 4 | Wyczyść czujnik ribbona | ⬜ |
 | 5 | Sprawdź szerokość taśmy | ⬜ |
 | 6 | Skalibruj drukarkę (~JC) | ⬜ |
-| 7 | Reset do fabrycznych (^JUN) | ⬜ |
+| 7 | Reset do fabrycznych (^JUF) | ⬜ |
 | 8 | **Jeśli błąd pozostaje → SERWIS** | ⬜ |
 
 ---
