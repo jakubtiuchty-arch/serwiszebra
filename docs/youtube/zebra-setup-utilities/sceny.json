@@ -1,7 +1,7 @@
 {
   "tytul": "Zebra Setup Utilities — instrukcja krok po kroku (instalacja, stałe IP, kalibracja, ZPL, firmware)",
   "uwagi": "Film-hub o ZSU. Scenariusz Jakuba sprawdzony z dokumentacją Zebra (artykuł 000015720, przewodnik ZT200) i SOTI; poprawki: pytanie z „Czy”, dodawanie drukarki przez Add Port, kreator sieci Wired → Internal Print Server → Static, restart po zmianie IP, etykieta konfiguracyjna w zakładce Print, bez „Store/Restore” (nie ma go w ZSU), bez „ponad stu modeli”. Plansze z prawdziwych zrzutów ekranu (Zebra Technologies, SOTI). Czasy z lektora (ElevenLabs Piotr, eleven_v4, wersja 1 z 2), lektor-tempo.py.",
-  "koniec": 198.56,
+  "koniec": 200.27,
   "sceny": [
     {
       "od": 0,
@@ -13,163 +13,163 @@
     },
     {
       "od": 9.74,
-      "do": 20,
+      "do": 21.97,
       "plansza": "u02.png",
-      "tekst": "Zacznij od instalacji na Windowsie 10 lub 11. Pobierz instalator ze strony Zebry albo z linku w opisie i uruchom go jako administrator. W pakiecie są też sterowniki ZDesigner.",
+      "tekst": "Zacznij od instalacji na Windowsie 10 lub 11. Pobierz instalator z zakładki Sterowniki na serwis-zebry.pl. Link masz w opisie. Uruchom go jako administrator. W pakiecie są też sterowniki ZDesigner.",
       "tekstOd": 10.09,
-      "tekstDo": 19.85
+      "tekstDo": 21.82
     },
     {
-      "od": 20,
-      "do": 29.11,
+      "od": 21.97,
+      "do": 31.08,
       "plansza": "u03.png",
       "tekst": "Po uruchomieniu zobaczysz listę drukarek, a pod nią sześć przycisków konfiguracji. Najpierw zaznacz drukarkę na liście: przyciski działają zawsze dla zaznaczonej drukarki.",
-      "tekstOd": 20.35,
-      "tekstDo": 28.96
+      "tekstOd": 22.32,
+      "tekstDo": 30.93
     },
     {
-      "od": 29.11,
-      "do": 36.64,
+      "od": 31.08,
+      "do": 38.6,
       "plansza": "u04.png",
       "tekst": "Jak dodać drukarkę? Przez USB wystarczy ją podłączyć, włączyć i kliknąć Refresh Printer List. Pojawi się na liście sama.",
-      "tekstOd": 29.46,
-      "tekstDo": 36.49
+      "tekstOd": 31.43,
+      "tekstDo": 38.45
     },
     {
-      "od": 36.64,
-      "do": 42.85,
+      "od": 38.6,
+      "do": 44.81,
       "plansza": "u05.png",
       "tekst": "Drukarkę sieciową dodasz przyciskiem Install New Printer. Wybierz Install Printer, a potem model drukarki z listy.",
-      "tekstOd": 36.99,
-      "tekstDo": 42.7
+      "tekstOd": 38.95,
+      "tekstDo": 44.66
     },
     {
-      "od": 42.85,
-      "do": 49.6,
+      "od": 44.81,
+      "do": 51.54,
       "plansza": "u06.png",
       "tekst": "W kolejnym oknie kliknij Add Port, wpisz adres IP drukarki, zostaw port 9100 i zakończ kreator.",
-      "tekstOd": 43.2,
-      "tekstDo": 49.45
+      "tekstOd": 45.16,
+      "tekstDo": 51.39
     },
     {
-      "od": 49.6,
-      "do": 56.64,
+      "od": 51.54,
+      "do": 58.57,
       "plansza": "u07.png",
       "tekst": "Dwie najczęściej używane funkcje to sieć i kalibracja. Stałe IP sprawia, że drukarka nie zmieni adresu po restarcie routera.",
-      "tekstOd": 49.95,
-      "tekstDo": 56.49
+      "tekstOd": 51.89,
+      "tekstDo": 58.42
     },
     {
-      "od": 56.64,
-      "do": 60.11,
+      "od": 58.57,
+      "do": 62.02,
       "plansza": "u08.png",
       "tekst": "Zaznacz drukarkę i kliknij Configure Printer Connectivity.",
-      "tekstOd": 56.99,
-      "tekstDo": 59.96
+      "tekstOd": 58.92,
+      "tekstDo": 61.87
     },
     {
-      "od": 60.11,
-      "do": 64.9,
+      "od": 62.02,
+      "do": 66.79,
       "plansza": "u09.png",
       "tekst": "W kreatorze wybierz Wired, czyli kabel sieciowy, a potem Internal Print Server.",
-      "tekstOd": 60.46,
-      "tekstDo": 64.75
+      "tekstOd": 62.37,
+      "tekstDo": 66.64
     },
     {
-      "od": 64.9,
-      "do": 70.63,
+      "od": 66.79,
+      "do": 72.51,
       "plansza": "u10.png",
       "tekst": "Zaznacz Static zamiast DHCP i wpisz adres IP, maskę podsieci oraz bramę domyślną.",
-      "tekstOd": 65.25,
-      "tekstDo": 70.48
+      "tekstOd": 67.14,
+      "tekstDo": 72.36
     },
     {
-      "od": 70.63,
-      "do": 79.9,
+      "od": 72.51,
+      "do": 81.74,
       "plansza": "u11.png",
       "tekst": "Na końcu kreator pokaże gotowe komendy. Wyślij je do drukarki, a potem wyłącz ją i włącz ponownie. Po zmianie adresu dodaj drukarkę w systemie jeszcze raz, pod nowym IP.",
-      "tekstOd": 70.98,
-      "tekstDo": 79.75
+      "tekstOd": 72.86,
+      "tekstDo": 81.59
     },
     {
-      "od": 79.9,
-      "do": 88.52,
+      "od": 81.74,
+      "do": 90.36,
       "plansza": "u12.png",
       "tekst": "Druga rzecz to kalibracja czujnika z poziomu komputera, bez szukania kombinacji przycisków na drukarce. Kliknij Open Printer Tools i przejdź do zakładki Action.",
-      "tekstOd": 80.25,
-      "tekstDo": 88.37
+      "tekstOd": 82.09,
+      "tekstDo": 90.21
     },
     {
-      "od": 88.52,
-      "do": 97.73,
+      "od": 90.36,
+      "do": 99.58,
       "plansza": "u13.png",
       "tekst": "Wybierz Calibrate Media i kliknij Send. Drukarka wysunie kilka etykiet i zapamięta ich długość. Etykietę konfiguracyjną wydrukujesz w sąsiedniej zakładce Print.",
-      "tekstOd": 88.87,
-      "tekstDo": 97.58
+      "tekstOd": 90.71,
+      "tekstDo": 99.43
     },
     {
-      "od": 97.73,
-      "do": 108.65,
+      "od": 99.58,
+      "do": 110.48,
       "plansza": "u14.png",
       "tekst": "Do szybkiej diagnostyki służy przycisk Open Communication With Printer. W górnym polu wpisujesz komendę ZPL lub SGD, klikasz Send To Printer, a w dolnym widzisz odpowiedź drukarki.",
-      "tekstOd": 98.08,
-      "tekstDo": 108.5
+      "tekstOd": 99.93,
+      "tekstDo": 110.33
     },
     {
-      "od": 108.65,
-      "do": 120.24,
+      "od": 110.48,
+      "do": 122.06,
       "plansza": "u15.png",
       "tekst": "Najważniejsze komendy: ~WC drukuje etykietę konfiguracyjną, ^XA^JUS^XZ zapisuje ustawienia w pamięci, ^XA^JUF^XZ przywraca ustawienia fabryczne, a ^XA^JUN^XZ tylko ustawienia sieci.",
-      "tekstOd": 109,
-      "tekstDo": 120.09
+      "tekstOd": 110.83,
+      "tekstDo": 121.91
     },
     {
-      "od": 120.24,
-      "do": 126.14,
+      "od": 122.06,
+      "do": 127.95,
       "plansza": "u16.png",
       "tekst": "Adres IP i wersję firmware odczytasz komendą getvar. Gotowe komendy do skopiowania masz w opisie.",
-      "tekstOd": 120.59,
-      "tekstDo": 125.99
+      "tekstOd": 122.41,
+      "tekstDo": 127.8
     },
     {
-      "od": 126.14,
-      "do": 137.89,
+      "od": 127.95,
+      "do": 139.69,
       "plansza": "u17.png",
       "tekst": "W tej samej zakładce Action wgrasz firmware. Najpierw wydrukuj etykietę konfiguracyjną, żeby mieć zapis obecnych ustawień. Załaduj etykiety, wybierz Send file, wskaż plik firmware i kliknij Send.",
-      "tekstOd": 126.49,
-      "tekstDo": 137.74
+      "tekstOd": 128.3,
+      "tekstDo": 139.54
     },
     {
-      "od": 137.89,
-      "do": 145.17,
+      "od": 139.69,
+      "do": 146.95,
       "plansza": "u18.png",
       "tekst": "Podczas wgrywania i restartu nie wyłączaj drukarki z prądu. Na koniec drukarka sama się zrestartuje i wydrukuje raport konfiguracji.",
-      "tekstOd": 138.24,
-      "tekstDo": 145.02
+      "tekstOd": 140.04,
+      "tekstDo": 146.8
     },
     {
-      "od": 145.17,
-      "do": 155.86,
+      "od": 146.95,
+      "do": 157.62,
       "plansza": "u19.png",
       "tekst": "Co zrobić, gdy Zebra Setup Utilities nie widzi drukarki? Przy USB zainstaluj aktualny sterownik ZDesigner, zmień kabel i podłącz go bezpośrednio do komputera, a nie do huba.",
-      "tekstOd": 145.52,
-      "tekstDo": 155.71
+      "tekstOd": 147.3,
+      "tekstDo": 157.47
     },
     {
-      "od": 155.86,
-      "do": 165.28,
+      "od": 157.62,
+      "do": 167.01,
       "plansza": "u20.png",
       "tekst": "Przy połączeniu sieciowym sprawdź adres IP na etykiecie konfiguracyjnej. Komputer i drukarka muszą być w tej samej podsieci, a zapora nie może blokować portu 9100.",
-      "tekstOd": 156.21,
-      "tekstDo": 165.13
+      "tekstOd": 157.97,
+      "tekstDo": 166.86
     },
     {
-      "od": 165.28,
-      "do": 180.81,
+      "od": 167.01,
+      "do": 182.53,
       "plansza": "u21.png",
       "tekst": "Zebra Setup Utilities obsługuje drukarki biurkowe, przemysłowe i mobilne: między innymi ZD421, ZD220 i GK420, ZT411 i ZT610 oraz ZQ630.",
-      "tekstOd": 165.63,
-      "tekstDo": 180.66,
+      "tekstOd": 167.36,
+      "tekstDo": 182.38,
       "elementy": [
         {
           "src": "plansze/anim/u21-1.png",
@@ -216,12 +216,12 @@
       ]
     },
     {
-      "od": 180.81,
-      "do": 198.56,
+      "od": 182.53,
+      "do": 200.27,
       "plansza": "u22.png",
       "tekst": "Jeśli drukarka mimo poprawnej konfiguracji nie łączy się z komputerem albo aktualizacja firmware została przerwana, zgłoś ją na serwis-zebry.pl. Link masz w opisie. Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski.",
-      "tekstOd": 181.16,
-      "tekstDo": 193.56
+      "tekstOd": 182.88,
+      "tekstDo": 195.27
     }
   ],
   "baner": {

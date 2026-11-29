@@ -3,8 +3,8 @@ Zebra Setup Utilities (ZSU) to oficjalny, bezpłatny program Zebra Technologies 
 📖 Pełny poradnik Zebra Setup Utilities + link do pobrania i tabela narzędzi:
 https://www.serwis-zebry.pl/blog/zebra-setup-utilities-poradnik-konfiguracja
 
-⬇️ Pobieranie programu (strona Zebra):
-https://www.zebra.com/setup
+⬇️ Pobierz Zebra Setup Utilities i sterowniki ZDesigner:
+https://www.serwis-zebry.pl/sterowniki
 
 🔧 ZSU nie widzi drukarki, nie możesz ustawić sieci albo przerwana aktualizacja zablokowała urządzenie?
 Zgłoś zdalną pomoc lub naprawę w autoryzowanym serwisie Zebra (odbiór kurierem z całej Polski):
@@ -22,13 +22,13 @@ https://www.serwis-zebry.pl
 
 ⏱️ Rozdziały:
 00:00 Co zrobisz w Zebra Setup Utilities i instalacja na Windows 10/11
-00:20 Okno programu i dodawanie drukarki (USB i TCP/IP, port 9100)
-00:50 Ustawienie stałego IP (Configure Printer Connectivity)
-01:20 Kalibracja z komputera (Calibrate media)
-01:38 Komendy ZPL i SGD w Open Communication With Printer
-02:06 Aktualizacja firmware (Send file)
-02:25 ZSU nie widzi drukarki USB lub sieciowej (kabel, podsieć, port 9100)
-02:45 Obsługiwane modele i autoryzowany serwis Zebra
+00:22 Okno programu i dodawanie drukarki (USB i TCP/IP, port 9100)
+00:52 Ustawienie stałego IP (Configure Printer Connectivity)
+01:22 Kalibracja z komputera (Calibrate media)
+01:40 Komendy ZPL i SGD w Open Communication With Printer
+02:08 Aktualizacja firmware (Send file)
+02:27 ZSU nie widzi drukarki USB lub sieciowej (kabel, podsieć, port 9100)
+02:47 Obsługiwane modele i autoryzowany serwis Zebra
 
 🖨️ Obsługiwane modele (m.in.):
 Biurkowe: ZD421, ZD411, ZD621, ZD420, ZD620, ZD220, ZD230, GK420d/t, GX420, GC420.
