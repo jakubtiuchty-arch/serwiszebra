@@ -23,7 +23,7 @@ const steps = [
   },
   {
     name: 'Krok 4: Naprawa i odesłanie',
-    description: 'Po akceptacji wyceny naprawiamy oryginalnymi częściami Zebra i odsyłamy kurierem na nasz koszt.',
+    description: 'Po akceptacji wyceny naprawiamy oryginalnymi częściami Zebra i odsyłamy kurierem.',
     icon: Wrench,
   },
 ]

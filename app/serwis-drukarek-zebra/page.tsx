@@ -195,7 +195,7 @@ const faq = [
   },
   {
     question: 'Jak długo trwa naprawa drukarki Zebra?',
-    answer: 'Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. Kurier odbiera drukarkę bezpłatnie z dowolnego adresu w Polsce.',
+    answer: 'Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. Kurier odbiera drukarkę z dowolnego adresu w Polsce.',
     link: '/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu',
     linkText: 'Zobacz pełny cennik →'
   },
@@ -243,7 +243,7 @@ const faq = [
   },
   {
     question: 'Czy mogę zamówić odbiór drukarki kurierem?',
-    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze drukarkę bezpłatnie z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy drukarkę kurierem na nasz koszt. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
+    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze drukarkę z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy drukarkę kurierem. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
     link: '/#formularz',
     linkText: 'Zgłoś naprawę online →'
   },
@@ -754,7 +754,7 @@ export default function DrukarkiPage() {
               </div>
               <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-lg">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Cała Polska — kurier 24h</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">Kurier DPD odbierze drukarkę z dowolnego miejsca w Polsce w ciągu 24h. Po naprawie odsyłamy na nasz koszt.</p>
+                <p className="text-sm text-gray-600 leading-relaxed">Kurier DPD odbierze drukarkę z dowolnego miejsca w Polsce w ciągu 24h. Po naprawie odsyłamy ją kurierem.</p>
               </div>
               <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-lg">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Polskojęzyczna obsługa</h3>

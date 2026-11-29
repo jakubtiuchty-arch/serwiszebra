@@ -126,7 +126,7 @@ const faq: { question: string; answer: string; link: string | null; linkText: st
   },
   {
     question: 'Jak długo trwa naprawa terminala Zebra?',
-    answer: 'Standardowy czas naprawy to 2-5 dni roboczych. Oferujemy też naprawy ekspresowe w 24-48h (dopłata 50 zł). Kurier odbierze terminal bezpłatnie z Twojej firmy w całej Polsce.',
+    answer: 'Standardowy czas naprawy to 2-5 dni roboczych. Oferujemy też naprawy ekspresowe w 24-48h (dopłata 50 zł). Kurier odbierze terminal z Twojej firmy w całej Polsce.',
     link: null,
     linkText: null
   },
@@ -204,7 +204,7 @@ const faq: { question: string; answer: string; link: string | null; linkText: st
   },
   {
     question: 'Czy mogę zamówić odbiór terminala kurierem?',
-    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze terminal bezpłatnie z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy terminal kurierem na nasz koszt. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
+    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze terminal z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy terminal kurierem. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
     link: '/#formularz',
     linkText: 'Zgłoś naprawę online →'
   },

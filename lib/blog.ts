@@ -641,7 +641,7 @@ Każda seria ma dziesiątki kombinacji, których nie sposób wyczerpać w jednym
         },
         {
           question: 'Czy serwisujecie Zebra TC201 i TC22?',
-          answer: 'Tak. Jako autoryzowany serwis Zebra naprawiamy zarówno bestsellerowe TC22/TC27, jak i nową generację TC201 — wymiana ekranów, okna skanera, baterii, złączy ładowania, diagnostyka. Kurier odbiera sprzęt bezpłatnie.'
+          answer: 'Tak. Jako autoryzowany serwis Zebra naprawiamy zarówno bestsellerowe TC22/TC27, jak i nową generację TC201 — wymiana ekranów, okna skanera, baterii, złączy ładowania, diagnostyka. Kurier odbiera sprzęt z podanego adresu.'
         }
       ]
     },
@@ -703,7 +703,7 @@ Niezawodność to jedno, ale dla floty równie ważne jest, **ile kosztuje jej u
 
 Praktyczne wnioski z perspektywy serwisu:
 
-- **Masz flotę TC22?** Pracuj na niej dalej — to sprawdzony, bezawaryjny model. Naprawy (bateria, ekran, okno skanera) wykonujemy na bieżąco, a kurier odbiera sprzęt bezpłatnie.
+- **Masz flotę TC22?** Pracuj na niej dalej — to sprawdzony, bezawaryjny model. Naprawy (bateria, ekran, okno skanera) wykonujemy na bieżąco, a kurier odbiera sprzęt z podanego adresu.
 - **Planujesz nowe wdrożenie albo rozbudowę?** TC201 to naturalny kierunek — trwalszy, szybszy, z Wi-Fi 7 i 5G, a dzięki zgodności akcesoriów tańszy na starcie, niż się wydaje.
 - **Migrujesz stopniowo?** Możesz mieszać TC22 i TC201 na tych samych ładowarkach i bateriach, wymieniając urządzenia partiami.
 
@@ -1492,7 +1492,7 @@ Naprawa nieopłacalna lub potrzebujesz dodatkowe urządzenie? W sklepie **TAKMA*
 Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ naprawionych urządzeń.
 
 - **Bezpłatna diagnostyka** — wycenimy naprawę przed rozpoczęciem
-- **Odbiór kurierem 24h** z całej Polski (bezpłatnie)
+- **Odbiór kurierem 24h** z całej Polski
 - **Naprawa 2-5 dni** roboczych (ekspres 24-48h za dopłatą)
 - **6 miesięcy gwarancji** na każdą naprawę
 
@@ -1984,7 +1984,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 | Enterprise/Factory Reset | 80-120 zł | 80-120 zł | — |
 | **Naprawa płyty głównej** | 500-900 zł | 600-1100 zł | 6 mies. |
 
-> Ceny netto. Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. Odbiór kurierem w całej Polsce.
 
 ---
 
@@ -2012,7 +2012,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist) oferujemy:
 
 - **Bezpłatna diagnostyka** — wycenimy zanim naprawimy
-- **Bezpłatny odbiór kurierem** z całej Polski (UPS/DPD)
+- **Odbiór kurierem** z całej Polski (UPS/DPD)
 - **Naprawa 3-5 dni** roboczych (tryb express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Oryginalne części Zebra** — certyfikowane podzespoły
@@ -2338,7 +2338,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 | **MC3300x** | 400-650 zł | 300-450 zł | 6 mies. |
 | **MC3400 / MC3450** | 400-700 zł | 300-500 zł | 6 mies. |
 
-> Ceny netto. **Diagnostyka bezpłatna.** Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. **Diagnostyka bezpłatna.** Odbiór kurierem w całej Polsce.
 
 ### Samodzielna wymiana vs serwis
 
@@ -2387,7 +2387,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist):
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana ekranu jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę ekranu
 - **Oryginalne części Zebra** — certyfikowane moduły ekranowe
@@ -3028,7 +3028,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 | Wymiana triggera (Gun) | 200-300 zł | 200-350 zł | 6 mies. |
 | Naprawa podświetlenia | 150-250 zł | 150-250 zł | 6 mies. |
 
-> Ceny netto. Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. Odbiór kurierem w całej Polsce.
 
 > **Wymiana nieopłacalna?** Nowy [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) ma klawisze 12% większe i IP65/IP67. Sprawdź [MC3300x](https://www.takma.com.pl/produkt/zebra-mc3300x) w promocji.
 
@@ -3051,7 +3051,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę klawiatury
 - **Oryginalne klawiatury Zebra** — wszystkie 3 typy w magazynie
@@ -4062,7 +4062,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
 **TAKMA — Autoryzowany Serwis Zebra**
 
 - **Bezpłatna diagnostyka** — sprawdzimy i wycenimy przed naprawą
-- **Bezpłatny kurier** — odbieramy z całej Polski
+- **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny dla pilnych zgłoszeń
 - **Oryginalne części** Zebra na stanie
@@ -4590,7 +4590,7 @@ Dla administratorów IT: Settings → RxLogger → Start. Logi zapisywane w /sdc
 **TAKMA — Autoryzowany Serwis Zebra**
 
 - **Bezpłatna diagnostyka** — sprawdzimy i wycenimy
-- **Bezpłatny kurier** — odbieramy z całej Polski
+- **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny
 - **Oryginalne części** Zebra na stanie
@@ -6940,7 +6940,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Czy diagnostyka drukarki Zebra jest płatna?',
-          answer: 'Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem (odbiór również bezpłatny) otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
+          answer: 'Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
         },
         {
           question: 'Ile trwa naprawa drukarki Zebra?',
@@ -6964,11 +6964,11 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Jak zamówić naprawę drukarki Zebra?',
-          answer: 'Proces naprawy: 1) Wypełnij formularz online lub zadzwoń. 2) Kurier odbierze drukarkę bezpłatnie (24-48h). 3) Otrzymasz wycenę w 24-48h. 4) Po akceptacji wyceny naprawa trwa 5–7 dni roboczych. 5) Odsyłamy naprawione urządzenie bezpłatnie.'
+          answer: 'Proces naprawy: 1) Wypełnij formularz online lub zadzwoń. 2) Kurier odbierze drukarkę z podanego adresu (24-48h). 3) Otrzymasz wycenę w 24-48h. 4) Po akceptacji wyceny naprawa trwa 5–7 dni roboczych. 5) Odsyłamy naprawione urządzenie kurierem.'
         },
         {
           question: 'Gdzie naprawić drukarkę Zebra?',
-          answer: 'TAKMA to autoryzowany serwis Zebra z 25-letnim doświadczeniem. Adres: ul. Poświęcka 1a, 51-128 Wrocław. Tel: +48 601 619 898. Obsługujemy całą Polskę - bezpłatny odbiór kurierem.'
+          answer: 'TAKMA to autoryzowany serwis Zebra z 25-letnim doświadczeniem. Adres: ul. Poświęcka 1a, 51-128 Wrocław. Tel: +48 601 619 898. Obsługujemy całą Polskę - odbiór kurierem.'
         }
       ]
     },
@@ -7118,11 +7118,11 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 ### Krok po kroku:
 
 1. **Zgłoszenie** — wypełnij [formularz online](/#formularz) lub zadzwoń
-2. **Odbiór kurierem** — bezpłatny, w ciągu 24-48h
+2. **Odbiór kurierem** — z podanego adresu, w ciągu 24-48h
 3. **Diagnostyka** — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h
 4. **Akceptacja wyceny** — decyzja należy do Ciebie
 5. **Naprawa** — 5–7 dni roboczych
-6. **Odesłanie** — bezpłatna wysyłka z gwarancją
+6. **Odesłanie** — kurierem, z gwarancją na naprawę
 
 ### Co zawiera cena naprawy?
 
@@ -7162,7 +7162,7 @@ Diagnostyka jest **bezpłatna przy zleceniu naprawy**. Przy rezygnacji z naprawy
 
 ### Czy diagnostyka jest płatna?
 
-Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę bezpłatnie. Po diagnostyce przekazujemy szczegółową wycenę.
+Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę z podanego adresu. Po diagnostyce przekazujemy szczegółową wycenę.
 
 ### Ile trwa naprawa drukarki Zebra?
 
@@ -7200,7 +7200,7 @@ Przy cenie nowej ZT411 (~8000 zł) naprawy są prawie zawsze opłacalne.
 **TAKMA** to autoryzowany serwis Zebra z 25-letnim doświadczeniem:
 - Adres: ul. Poświęcka 1a, 51-128 Wrocław
 - Tel: +48 601 619 898
-- **Obsługujemy całą Polskę** - bezpłatny odbiór kurierem
+- **Obsługujemy całą Polskę** - odbiór kurierem
 
 [Zgłoś naprawę online →](/#formularz)
 
@@ -7211,7 +7211,7 @@ Przy cenie nowej ZT411 (~8000 zł) naprawy są prawie zawsze opłacalne.
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę (głowica 6 mies., inne 12 mies.)
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -7610,7 +7610,7 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja 6-12 miesięcy** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -8128,7 +8128,7 @@ Profilaktyka:
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -8562,7 +8562,7 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -20197,7 +20197,7 @@ Przed kontaktem z serwisem sprawdź:
 
 Jeśli powyższe rozwiązania nie pomogły lub błąd wymaga serwisu:
 
-> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), wysyłka kurierem na nasz koszt.
+> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), odbiór kurierem z całej Polski.
 
 > 📞 **Pilna sprawa?** Zadzwoń: **+48 601 619 898** — serwis drukarek kart Zebra w całej Polsce.
 
@@ -24028,7 +24028,7 @@ Jako **Zebra Premier Partner** i **Authorized Repair Center** oferujemy:
 - Naprawy na oryginalnych częściach z gwarancją producenta
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
 - Bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
-- Darmowy transport kurierski
+- Odbiór kurierem z całej Polski
 - Indywidualne umowy serwisowe dla firm
 
 ---
@@ -24165,7 +24165,7 @@ Tak, alternatywą jest **indywidualna umowa serwisowa** z autoryzowanym serwisem
 - Naprawy na oryginalnych częściach z gwarancją
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
 - Bezpłatną diagnostykę przy zleceniu naprawy (99 zł netto przy rezygnacji)
-- Darmowy transport kurierski
+- Odbiór kurierem z całej Polski
 - Elastyczne warunki umowy
 - Pełna komunikacja po polsku
 
@@ -30494,7 +30494,7 @@ Oddaj do serwisu gdy:
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** z całej Polski
+- ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra
 - ✅ **Gwarancja 12 miesięcy** na naprawę
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -30964,7 +30964,7 @@ Oddaj do serwisu gdy:
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** z całej Polski
+- ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra (baterie, głowice, moduły)
 - ✅ **Gwarancja 12 miesięcy** na naprawę
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -34056,7 +34056,7 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 
 Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
-> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Wysyłka drukarki kurierem na nasz koszt. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ---
 
@@ -35298,7 +35298,7 @@ USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel 
         },
         {
           question: 'Jak długo trwa naprawa terminala TC21/TC26?',
-          answer: 'Standardowa naprawa TC21/TC26 trwa 2-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa skanera: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Odbiór kurierem z całej Polski w cenie.'
+          answer: 'Standardowa naprawa TC21/TC26 trwa 2-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa skanera: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Odbiór kurierem z całej Polski.'
         }
       ]
     },
@@ -35734,7 +35734,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
 ## Zgłoś naprawę TC21/TC26
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 2-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 12 miesięcy** na każdą naprawę
 - **Oryginalne części Zebra** w magazynie
@@ -38928,7 +38928,7 @@ Przesuń paznokciem po powierzchni materiału:
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -39474,7 +39474,7 @@ ZT510 obsługuje 6 trybów:
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -40036,7 +40036,7 @@ TC501 obsługuje **Bluetooth 6.0** z BLE Audio 5.3. Problemy z parowaniem skaner
 | Czyszczenie po zalaniu | 300-500 zł | 3 mies. |
 | **Express (24-48h)** | **+50% do ceny** | Jak wyżej |
 
-> Ceny netto. Odbiór kurierem w całej Polsce bezpłatny. Czas naprawy: 3-5 dni roboczych.
+> Ceny netto. Odbiór kurierem w całej Polsce. Czas naprawy: 3-5 dni roboczych.
 
 ---
 
@@ -40059,7 +40059,7 @@ TC501 jest nowym urządzeniem, więc naprawa prawie zawsze się opłaca. Orienta
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka** i wycena
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **3-5 dni** czas naprawy

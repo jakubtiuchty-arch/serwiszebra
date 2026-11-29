@@ -133,12 +133,12 @@ const faqItems: FAQItem[] = [
   // WYSYŁKA
   {
     question: 'Jak wysłać urządzenie do serwisu?',
-    answer: 'Wypełnij formularz zgłoszenia na stronie głównej. Możesz zamówić bezpłatny odbiór kurierem (DPD, InPost) lub wysłać samodzielnie na nasz adres. Po wypełnieniu formularza otrzymasz etykietę wysyłkową i instrukcje pakowania. Kurier odbierze paczkę w ciągu 24h.',
+    answer: 'Wypełnij formularz zgłoszenia na stronie głównej. Możesz zamówić odbiór kurierem (DPD, InPost) lub wysłać samodzielnie na nasz adres. Po wypełnieniu formularza otrzymasz etykietę wysyłkową i instrukcje pakowania. Kurier odbierze paczkę w ciągu 24h.',
     category: 'wysylka'
   },
   {
-    question: 'Czy odbiór kurierem jest bezpłatny?',
-    answer: 'Tak! Odbiór kurierem jest bezpłatny przy zgłoszeniu przez formularz online. Kurier (DPD lub InPost) odbierze urządzenie z podanego adresu w ciągu 24h w dni robocze. Zwrot naprawionego urządzenia również jest bezpłatny.',
+    question: 'Jak działa odbiór kurierem?',
+    answer: 'Kurier (DPD lub InPost) odbierze urządzenie z podanego adresu w ciągu 24h w dni robocze. Szczegóły wysyłki ustalamy po przyjęciu zgłoszenia, a naprawione urządzenie odsyłamy kurierem na wskazany adres.',
     category: 'wysylka'
   },
   {

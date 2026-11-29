@@ -640,7 +640,7 @@ export default async function CityServicePage({ params }: { params: { miasto: st
                 <li><strong>Oryginalne części</strong> – gwarancja jakości i trwałości</li>
                 <li><strong>Szybka realizacja</strong> – standardowo 5–7 dni roboczych</li>
                 <li><strong>Bezpłatna diagnostyka przy zleceniu naprawy</strong> – przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto</li>
-                <li><strong>Darmowa wysyłka</strong> – kurier odbiera i dostarcza</li>
+                <li><strong>Odbiór kurierem</strong> – kurier odbiera sprzęt i odwozi go po naprawie</li>
               </ul>
 
               <h3 className="text-lg font-semibold text-gray-900 mt-6 mb-3">Kontakt z serwisem</h3>
