@@ -10107,18 +10107,19 @@ Głowica drukująca nie nagrzewa się wystarczająco, szczególnie przy:
 
 **Krok 1:** Sprawdź parametry zasilacza
 
-| Model drukarki | Wymagany zasilacz |
-|----------------|-------------------|
-| GK420d/GK420t | 20V / 2.5A (50W) |
-| ZD420/ZD421 | 24V / 2.5A (60W) |
-| ZD620/ZD621 | 24V / 2.5A (60W) |
-| ZT411/ZT421 | 24V / 4.17A (100W) |
+| Model drukarki | Oryginalny zasilacz Zebra |
+|----------------|---------------------------|
+| GK420d/GK420t | 24 V / 60 W — P1025950-042 |
+| ZD411/ZD421/ZD621 | 24 V — P1079903-026 |
+| ZD220/ZD230 | P1080383-704 |
 
-**Krok 2:** Porównaj z etykietą na zasilaczu
+Drukarki przemysłowe serii ZT (ZT230, ZT411, ZT421, ZT610) mają **zasilacz wewnętrzny** — podłączasz je zwykłym kablem sieciowym 230 V, więc problem zamiennika zasilacza ich nie dotyczy.
+
+**Krok 2:** Porównaj z tabliczką na zasilaczu — napięcie i moc muszą się zgadzać z oryginałem
 
 **Krok 3:** Jeśli parametry się nie zgadzają - wymień na oryginalny zasilacz Zebra
 
-> **💡 Pro tip:** Oryginalny zasilacz Zebra kosztuje ok. 150-250 zł. To niewielka inwestycja w porównaniu do kosztów uszkodzonej głowicy (520-3000 zł).
+> **💡 Pro tip:** Oryginalny zasilacz do biurkowej drukarki Zebra kosztuje ok. 460–600 zł netto ([zasilacze w sklepie](/sklep/zasilacze), ceny z listopada 2026). Sprawdź zasilacz, zanim kupisz nową głowicę: jeśli winny jest słaby zamiennik, nowa głowica nie poprawi wydruku.
 
 ---
 
@@ -10149,7 +10150,7 @@ Wałek dociskowy to gumowy element, który dociska etykietę do głowicy drukuj�
    - Nie ma nacięć ani rowków
 
 **Wymiana wałka:**
-- Koszt części: 80-150 zł
+- Koszt oryginalnego wałka: ok. 80 zł netto do biurkowych ZD, ok. 220–340 zł netto do przemysłowych ZT (ceny ze sklepu, listopad 2026)
 - Koszt wymiany w serwisie: 150-290 zł
 - Zalecana wymiana co 2-3 lata przy intensywnym użytkowaniu
 
@@ -10167,14 +10168,14 @@ Ustawienie **Darkness** (Zaczernienie/Temperatura) w sterowniku ZDesigner lub Se
 
 ### Rozwiązanie krok po kroku
 
-**Windows - Sterownik ZDesigner:**
+**Windows - Sterownik ZDesigner (V8 / V10):**
 
 1. Otwórz **Panel sterowania** → **Urządzenia i drukarki**
 2. Kliknij prawym na drukarkę Zebra → **Preferencje drukowania**
-3. Zakładka **Opcje** lub **Options**
-4. Znajdź suwak **Darkness** lub **Zaczernienie**
-5. Zwiększ wartość (zalecane: 20-25 dla większości etykiet)
-6. Kliknij **OK** i wydrukuj testową etykietę
+3. Zakładka **Print Options** (w starszym sterowniku V5: **Options**)
+4. Rozwiń listę **Darkness** — skala ma zakres **0–30**
+5. Zwiększ wartość o 2–3 (zalecane: 20-25 dla większości etykiet)
+6. Kliknij **Zastosuj** i **OK**, potem wydrukuj testową etykietę
 
 **Bezpośrednio na drukarce (modele z wyświetlaczem):**
 
@@ -10189,9 +10190,11 @@ Ustawienie **Darkness** (Zaczernienie/Temperatura) w sterowniku ZDesigner lub Se
 | Papierowe termiczne | 18-22 | 4-6 ips |
 | Papierowe termotransferowe | 20-25 | 3-5 ips |
 | Syntetyczne (PP, PE) | 25-30 | 2-4 ips |
-| Tekstylne | 28-32 | 2-3 ips |
+| Tekstylne | 25-30 | 2-3 ips |
 
-> **💡 Pro tip:** Zmniejszenie prędkości druku (Print Speed) może poprawić jakość wydruku **bez zwiększania temperatury**. To oszczędza żywotność głowicy!
+Skala Darkness w drukarkach Zebra kończy się na 30 — wartości w tabeli są orientacyjne i zależą od etykiet oraz taśmy.
+
+> **💡 Pro tip:** Zmniejszenie prędkości druku (Speed w zakładce Print Options) może poprawić jakość wydruku **bez zwiększania temperatury**. To oszczędza żywotność głowicy!
 
 ---
 
