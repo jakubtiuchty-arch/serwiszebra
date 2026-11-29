@@ -19,7 +19,7 @@
 1. Filmy w `~/Desktop/filmy-youtube` (folder wyłączony z iCloud: xattr `com.apple.fileprovider.ignore#P`).
 2. Pierwsze zdanie jako pytanie: „Czy twoja drukarka Zebra ZT wysuwa…?” — samo „Drukarka … ?” lektor czytał jak twierdzenie.
 3. „w pięciu **krokach**”, nie „dotknięciach” (lektor, plansze z02/z03, miniatura, tytuł).
-4. Grafika panelu ZT411 do poprawy jakości u Jakuba: `~/Desktop/filmy-youtube/grafika-do-poprawy/` — po jej powrocie podmienić `plansze/panel-zt411.png` i wyrenderować.
+4. Grafika panelu ZT411 (po AI) poprawiona przez Claude na prośbę Jakuba: „Inlo” → „Idle” jak na zdjęciu, tło ekranu bez kropek, górny pasek bez uciętych napisów (skrypt jednorazowy: maska błękitu r<100, g>200, b>230 + drobinki otoczone błękitem; napis Arial Narrow Bold). Kopia w `~/Desktop/filmy-youtube/grafika-do-poprawy/`.
 5. Banerek z dźwiękiem kliknięcia (Subskrybuj) i dzwonka.
 6. „Wycena przed naprawą” bez „darmowa” — lektor z12 i opis.
 
