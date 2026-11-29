@@ -32,7 +32,7 @@ Najważniejsze komendy:
 01:29 Prędkość (^PR), liczba kopii (^PQ) i numeracja seryjna (^SN)
 01:50 Szablony w pamięci drukarki (^DF, ^XF, ^FN)
 02:08 Testowanie kodu bez drukarki, wysyłka przez ZSU i najczęstsze błędy ZPL
-02:39 Obsługiwane drukarki Zebra i wsparcie techniczne serwis-zebry.pl
+02:41 Obsługiwane drukarki Zebra i wsparcie techniczne serwis-zebry.pl
 
 🖨️ Kompatybilne drukarki Zebra (ZPL II):
 Biurkowe: ZD421, ZD411, ZD621, ZD420, ZD620, ZD220, ZD230, GK420d/t, GX420, GC420.

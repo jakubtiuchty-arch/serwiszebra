@@ -1,8 +1,8 @@
 # Język ZPL od podstaw — komendy, kody kreskowe, QR i szablony (film-przewodnik)
 
 **Źródło:** strategia, scenariusz (zpl01–zpl08), tytuły i opis Jakuba (29.11), sprawdzone z wpisem [Język ZPL – poradnik](https://www.serwis-zebry.pl/blog/jezyk-zpl-poradnik-komendy-przyklady) i specyfikacją ZPL.
-**Format:** 16:9, 3:13 (452 słowa lektora + 5 s ekranu końcowego), 21 plansz `plansze/p01.png` … `p21.png` (każda ≤ ~15 s; długie sceny Jakuba podzielone).
-**Wygląd (wg strategii):** „kod po lewej → etykieta po prawej”: edytor w stylu VS Code z podświetlaną linią i składnią ZPL, obok **prawdziwy podgląd etykiety z Labelary** (api.labelary.com, 203 dpi) wyrenderowany z dokładnie tego kodu (`plansze/etykiety/`). Zrzut labelary.com/viewer.html z naszym kodem (permalink, `plansze/labelary.png`), okno ZSU Direct Communication z filmu o ZSU.
+**Format:** 16:9, 3:15 (od 29.11 wieczorem; wcześniej 3:13; 457 słów lektora + 5 s ekranu końcowego), 21 plansz `plansze/p01.png` … `p21.png` (każda ≤ ~15 s; długie sceny Jakuba podzielone).
+**Wygląd (wg strategii):** „kod po lewej → etykieta po prawej”: edytor w stylu VS Code z podświetlaną linią i składnią ZPL, obok **prawdziwy podgląd etykiety z Labelary** (api.labelary.com, 203 dpi) wyrenderowany z dokładnie tego kodu (`plansze/etykiety/`). Na p16 (od 29.11 wieczorem) zrzut **własnego podglądu** https://www.serwis-zebry.pl/podglad-zpl z kodem ze ściągawki (`plansze/podglad-zpl.png`, Playwright 2,5×; wcześniej zrzut labelary.com, `plansze/labelary.png`), okno ZSU Direct Communication z filmu o ZSU.
 **Lektor:** `lektor.mp3` (ElevenLabs Piotr, eleven_v4, wersja 1 z 2; pytanie na początku idzie w górę ≈80 → 220 Hz; tempo 1,25×, −14 LUFS) · **Napisy:** `napisy-pl.srt` (z pełnym zapisem ^XA, ^FO…).
 **Wymowa:** „daszek” raz na początku, potem same litery komend (^XA → „iks a”, ^FO → „ef o”, ^BC → „be ce”, ^SN001,1,Y → „es en, zero zero jeden, przecinek jeden, przecinek igrek”, 203 dpi → „dwieście trzy depei” (Jakub 29.11: „depei”, sceny p06–p07 nagrane ponownie)) — `wymowa.json`.
 **Banerek:** p06 (DPI) z dźwiękami (`dzwieki/`, tylko lokalnie) · **Modele:** p20 — 6 pól powiększanych w rytm lektora.
@@ -15,7 +15,8 @@
 4. „Trzy komendy kontrolne” rozdzielone na dwie plansze (^PR + ^PQ, potem ^SN z ^PQ5 → 001…005).
 5. Szablony: przykład z `E:` (trwała) i wspomniana `R:` (robocza); wywołanie ^XF z danymi ^FN1/^FN2 i podgląd gotowej etykiety.
 6. Modele: „ZPL działa na drukarkach etykiet Zebra” (nie „na wszystkich drukarkach Zebra” — drukarki kart ZC nie używają ZPL); mobilne jako ZQ630.
-7. Koniec: „Link masz w opisie”, bez „bezpłatnego”. „Darmową stronę Labelary” zostawione — to obca strona, słowa Jakuba.
+7. Koniec: „Link masz w opisie”, bez „bezpłatnego”.
+9. **p16 (29.11 wieczorem, Jakub: „podlinkuj to w filmie o ZPL zamiast Labelary”, „Tak, popraw film”):** zamiast „Wklej go na darmową stronę Labelary.com…” lektor mówi „Wklej go do podglądu ZPL na serwis-zebry.pl, a od razu zobaczysz etykietę w przeglądarce. Link masz w opisie.” (nagrana tylko ta scena, `lektor-podmien.py … 16`; sceny od p17 przesunięte o ok. 1,7 s). Podglądy etykiet na pozostałych planszach nadal z Labelary (podpis na planszach i w opisie).
 8. **Poprawione na stronie (29.11):** wpis o ZPL — 200 dpi → **203 dpi** (tabela i przelicznik, 1 cal = 203 punkty) oraz opis prefiksu „QA,”.
 
 ## Scenariusz
@@ -37,12 +38,12 @@
 | 1:38–1:50 | **p13** | Trzecia to ^SN, czyli numeracja seryjna zamiast ^FD. ^SN001,1,Y razem z ^PQ5 ponumeruje etykiety od 001 do 005. |
 | 1:50–2:02 | **p14** | Przy dużych ilościach nie wysyłaj za każdym razem całego projektu. Zapisz układ w pamięci drukarki komendą ^DF: w pamięci trwałej E albo w roboczej R, a zmienne miejsca oznacz polami ^FN1 i ^FN2. |
 | 2:02–2:08 | **p15** | Potem system wysyła tylko krótkie wywołanie ^XF z danymi do tych pól, a drukarka drukuje od razu. |
-| 2:08–2:15 | **p16** | Jak testować kod bez marnowania etykiet? Wklej go na darmową stronę Labelary.com, a od razu zobaczysz podgląd w przeglądarce. |
-| 2:15–2:21 | **p17** | Gotowy kod wyślesz na drukarkę z Zebra Setup Utilities, w oknie Open Communication With Printer. |
-| 2:21–2:32 | **p18** | Etykieta się nie drukuje? Sprawdź, czy na końcu jest ^XZ, a po każdym polu ^FS, czy współrzędne ^FO nie wychodzą poza etykietę i czy drukarka pracuje w trybie ZPL, a nie w starszym EPL. |
-| 2:32–2:39 | **p19** | Kod kreskowy się nie skanuje? Zwiększ jego wysokość do co najmniej stu punktów i zostaw czysty margines po bokach. |
-| 2:39–2:54 | **p20** | ZPL działa na drukarkach etykiet Zebra: od biurkowych ZD421, ZD621 i GK420, przez przemysłowe ZT411 i ZT610, po mobilne ZQ630. |
-| 2:54–3:13 | **p21** | Gotowe przykłady etykiet magazynowych i kodów QR znajdziesz w poradniku na serwis-zebry.pl. Potrzebujesz pomocy z integracją drukarek z ERP lub WMS, szablonem albo diagnostyką? Napisz do autoryzowanego serwisu Zebra. Link masz w opisie. |
+| 2:08–2:17 | **p16** | Jak testować kod bez marnowania etykiet? Wklej go do podglądu ZPL na serwis-zebry.pl, a od razu zobaczysz etykietę w przeglądarce. Link masz w opisie. |
+| 2:17–2:23 | **p17** | Gotowy kod wyślesz na drukarkę z Zebra Setup Utilities, w oknie Open Communication With Printer. |
+| 2:23–2:34 | **p18** | Etykieta się nie drukuje? Sprawdź, czy na końcu jest ^XZ, a po każdym polu ^FS, czy współrzędne ^FO nie wychodzą poza etykietę i czy drukarka pracuje w trybie ZPL, a nie w starszym EPL. |
+| 2:34–2:40 | **p19** | Kod kreskowy się nie skanuje? Zwiększ jego wysokość do co najmniej stu punktów i zostaw czysty margines po bokach. |
+| 2:40–2:55 | **p20** | ZPL działa na drukarkach etykiet Zebra: od biurkowych ZD421, ZD621 i GK420, przez przemysłowe ZT411 i ZT610, po mobilne ZQ630. |
+| 2:55–3:15 | **p21** | Gotowe przykłady etykiet magazynowych i kodów QR znajdziesz w poradniku na serwis-zebry.pl. Potrzebujesz pomocy z integracją drukarek z ERP lub WMS, szablonem albo diagnostyką? Napisz do autoryzowanego serwisu Zebra. Link masz w opisie. |
 
 ## Tytuł (propozycja 1 Jakuba)
 
@@ -52,15 +53,13 @@ Opis z rozdziałami: `opis-youtube.txt`. Karty: film o Zebra Setup Utilities (pr
 
 ## Publikacja
 
-**Wgrany 29.11.2026, zaplanowany na środę 2.12.2026, 9:00 (GMT+1, publiczny):** https://youtu.be/-usafOVB8-E — kanał TAKMA (@serwis-zebry).
-**29.11.2026, wieczorem:** opis na YouTube podmieniony na wersję z `opis-youtube.txt`: link do własnego podglądu
-https://www.serwis-zebry.pl/podglad-zpl zamiast labelary.com, rozdział 02:08 „Testowanie kodu bez drukarki…”
-(polecenie Jakuba: „podlinkuj to w filmie o ZPL zamiast Labelary”). Lektor (2:08–2:15), napisy i plansza p16
-nadal mówią o Labelary.com — zmiana wymagałaby nowego zdania lektora, przerenderowania i ponownego wgrania filmu.
+**Wersja 2 (29.11.2026 wieczorem), zaplanowana na środę 2.12.2026, 9:00 (GMT+1, publiczna):** https://youtu.be/VYdq8-LKiq4 — kanał TAKMA (@serwis-zebry).
+Nowe zdanie lektora na p16 i zrzut własnego podglądu (patrz „Zmiany”, pkt 9); film 3:15, sceny od p17 o ok. 1,7 s później.
+**Wersja 1** (https://youtu.be/-usafOVB8-E, z Labelary.com w lektorze): ustawiona jako **prywatna**, harmonogram zdjęty, tytuł z dopiskiem „[STARA WERSJA]” — do usunięcia przez Jakuba (nie usuwałem trwale).
 **Miniatura Jakuba** (`miniatura.jpg` = `~/Downloads/zpl.png` → 1280×720: „ZEBRA / PROGRAMOWANIE ETYKIET / ZPL” + kod i etykieta).
 Tytuł (propozycja 1 Jakuba), opis z `opis-youtube.txt`, napisy PL, 10 tagów, polski, Nauka i technika, nie dla dzieci, bez płatnej promocji, AI: nie.
-**Karty:** 2:16 → „Zebra Setup Utilities – instrukcja krok po kroku” („Poradnik ZSU krok po kroku”; do 1.12 film ZSU jest prywatny, więc karta pokaże się po jego publikacji), 2:22 → „Drukarka Zebra nie drukuje etykiet? 7 przyczyn” („Nie drukuje? 7 przyczyn”).
-**Ekran końcowy:** import z filmu o ZSU, 2:56–3:13 (lewa połowa p21).
-Plik HEVC 9,3 MB (315 kb/s, audio mono 64 kb/s).
+**Karty:** 2:18 → „Zebra Setup Utilities – instrukcja krok po kroku” („Poradnik ZSU krok po kroku”; do 1.12 film ZSU jest prywatny, więc karta pokaże się po jego publikacji), 2:24 → „Drukarka Zebra nie drukuje etykiet? 7 przyczyn” („Nie drukuje? 7 przyczyn”).
+**Ekran końcowy:** import ze starej wersji (pierwotnie z filmu o ZSU), 2:57–3:15 (lewa połowa p21).
+Plik HEVC 9,3 MB (wersja 2: 310 kb/s, audio mono 64 kb/s, SSIM 0,994; `~/Desktop/filmy-youtube/jezyk-zpl-yt.mp4`, pełna jakość `jezyk-zpl.mp4`, wersja 1 jako `jezyk-zpl-v1-labelary.mp4`).
 
 **Tagi:** język zpl, zpl zebra, komendy zpl, zpl poradnik, programowanie etykiet zebra, zpl kod kreskowy, zpl kod qr, zpl przykłady, zebra programming language, labelary zpl
