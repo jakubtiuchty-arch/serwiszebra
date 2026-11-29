@@ -1,227 +1,227 @@
 1
-00:00:00,000 --> 00:00:04,120
+00:00:00,000 --> 00:00:04,125
 Czy na etykietach z drukarki Zebra pojawiły się pionowe białe pasy albo przerywany
 
 2
-00:00:04,170 --> 00:00:04,781
+00:00:04,175 --> 00:00:04,786
 kod kreskowy?
 
 3
-00:00:04,831 --> 00:00:06,612
+00:00:04,836 --> 00:00:06,619
 Zobacz, kiedy wystarczy czyszczenie,
 
 4
-00:00:06,662 --> 00:00:09,460
+00:00:06,669 --> 00:00:09,470
 kiedy głowica jest do wymiany i ile to realnie kosztuje.
 
 5
-00:00:10,010 --> 00:00:13,517
+00:00:10,020 --> 00:00:13,524
 Najpierw szybki test, żeby nie wydawać pieniędzy niepotrzebnie.
 
 6
-00:00:13,567 --> 00:00:16,341
+00:00:13,574 --> 00:00:16,344
 Jeśli wydruk jest tylko lekko blady albo nierówny,
 
 7
-00:00:16,391 --> 00:00:19,390
+00:00:16,394 --> 00:00:19,390
 dokładnie wyczyść głowicę alkoholem izopropylowym 99%.
 
 8
-00:00:19,940 --> 00:00:21,772
+00:00:19,940 --> 00:00:21,770
 Kiedy wymiana jest już nieunikniona?
 
 9
-00:00:21,822 --> 00:00:24,647
+00:00:21,820 --> 00:00:24,643
 Gdy na całej długości etykiety idą pionowe białe linie,
 
 10
-00:00:24,697 --> 00:00:26,895
+00:00:24,693 --> 00:00:26,888
 wydruk przerywa zawsze w tym samym miejscu,
 
 11
-00:00:26,945 --> 00:00:29,090
+00:00:26,938 --> 00:00:29,082
 widzisz rysy na listwie grzejnej albo dwa,
 
 12
-00:00:29,140 --> 00:00:31,390
+00:00:29,132 --> 00:00:31,380
 trzy dokładne czyszczenia nic nie zmieniają.
 
 13
-00:00:31,940 --> 00:00:36,124
+00:00:31,930 --> 00:00:36,102
 W dziewięciu przypadkach na dziesięć pionowe białe pasy oznaczają wypalone punkty
 
 14
-00:00:36,174 --> 00:00:36,542
+00:00:36,152 --> 00:00:36,519
 grzejne.
 
 15
-00:00:36,592 --> 00:00:39,260
+00:00:36,569 --> 00:00:39,230
 Tego nie da się naprawić: pomoże tylko nowa głowica.
 
 16
-00:00:39,810 --> 00:00:41,426
+00:00:39,780 --> 00:00:41,391
 Głowica to część eksploatacyjna.
 
 17
-00:00:41,476 --> 00:00:45,695
+00:00:41,441 --> 00:00:45,648
 W drukarkach biurkowych wytrzymuje zwykle od jednego do dwóch milionów centymetrów
 
 18
-00:00:45,745 --> 00:00:48,558
+00:00:45,698 --> 00:00:48,503
 wydruku, w przemysłowych od dwóch do czterech milionów,
 
 19
-00:00:48,608 --> 00:00:50,640
+00:00:48,553 --> 00:00:50,580
 a w mobilnych od pół do jednego miliona.
 
 20
-00:00:51,190 --> 00:00:55,199
+00:00:51,130 --> 00:00:55,136
 Przebieg swojej głowicy sprawdzisz w liczniku drukarki, czyli Odometer.
 
 21
-00:00:55,249 --> 00:00:59,544
+00:00:55,186 --> 00:00:59,477
 Najszybciej w Zebra Setup Utilities: komenda getvar odometer.headnew pokaże,
 
 22
-00:00:59,594 --> 00:01:02,060
+00:00:59,527 --> 00:01:01,990
 ile drukarka wydrukowała od wymiany głowicy.
 
 23
-00:01:02,610 --> 00:01:03,505
+00:01:02,540 --> 00:01:03,436
 Ile to kosztuje?
 
 24
-00:01:03,555 --> 00:01:08,053
+00:01:03,486 --> 00:01:07,990
 Na ekranie widzisz poglądowe ceny netto oryginalnych głowic z naszego sklepu,
 
 25
-00:01:08,103 --> 00:01:10,120
+00:01:08,040 --> 00:01:10,060
 według stanu na listopad 2026 roku.
 
 26
-00:01:10,670 --> 00:01:14,849
-Głowice do drukarek przemysłowych oraz wersje trzysta i sześćset dpi są droższe.
+00:01:10,610 --> 00:01:12,757
+Głowice do drukarek przemysłowych są droższe.
 
 27
-00:01:14,899 --> 00:01:17,756
+00:01:12,807 --> 00:01:15,442
 Ceny się zmieniają, więc aktualną sprawdzisz w sklepie.
 
 28
-00:01:17,806 --> 00:01:18,760
+00:01:15,492 --> 00:01:16,370
 Link masz w opisie.
 
 29
-00:01:19,310 --> 00:01:21,076
+00:01:16,920 --> 00:01:18,688
 Czy warto oszczędzać na zamienniku?
 
 30
-00:01:21,126 --> 00:01:24,241
+00:01:18,738 --> 00:01:21,855
 Zamienniki są tańsze o trzydzieści do pięćdziesięciu procent,
 
 31
-00:01:24,291 --> 00:01:28,080
+00:01:21,905 --> 00:01:25,698
 ale nie mają gwarancji Zebra, krócej wytrzymują i mogą uszkodzić drukarkę.
 
 32
-00:01:28,130 --> 00:01:29,740
+00:01:25,748 --> 00:01:27,360
 W firmie to pozorna oszczędność.
 
 33
-00:01:30,290 --> 00:01:33,737
+00:01:27,910 --> 00:01:31,350
 Jeśli wymieniasz głowicę we własnym dziale IT lub utrzymania ruchu,
 
 34
-00:01:33,787 --> 00:01:37,859
+00:01:31,400 --> 00:01:35,464
 oryginalne głowice Zebra do drukarek biurkowych i przemysłowych kupisz w naszym
 
 35
-00:01:37,909 --> 00:01:39,268
+00:01:35,514 --> 00:01:36,870
 sklepie na serwis-zebry.pl.
 
 36
-00:01:39,318 --> 00:01:40,260
+00:01:36,920 --> 00:01:37,860
 Link masz w opisie.
 
 37
-00:01:40,810 --> 00:01:44,839
+00:01:38,410 --> 00:01:42,431
 Przed montażem wyłącz drukarkę z prądu, ostrożnie podłącz przewody głowicy,
 
 38
-00:01:44,889 --> 00:01:46,470
+00:01:42,481 --> 00:01:44,060
 a po wymianie zrób kalibrację.
 
 39
-00:01:46,520 --> 00:01:48,863
+00:01:44,110 --> 00:01:46,449
 Błąd montażu potrafi uszkodzić płytę główną,
 
 40
-00:01:48,913 --> 00:01:51,800
+00:01:46,499 --> 00:01:49,380
 a jej naprawa to pięćset do tysiąca pięciuset złotych.
 
 41
-00:01:52,350 --> 00:01:55,404
+00:01:49,930 --> 00:01:52,981
 Jak sprawić, żeby nowa głowica wytrzymała jak najdłużej?
 
 42
-00:01:55,454 --> 00:01:56,180
+00:01:53,031 --> 00:01:53,756
 Cztery zasady.
 
 43
-00:01:56,230 --> 00:01:59,838
+00:01:53,806 --> 00:01:57,411
 Czyść ją alkoholem izopropylowym: w biurkowych co tydzień lub dwa,
 
 44
-00:01:59,888 --> 00:02:02,610
+00:01:57,461 --> 00:02:00,180
 w przemysłowych codziennie przy intensywnym druku.
 
 45
-00:02:03,160 --> 00:02:07,020
+00:02:00,730 --> 00:02:04,582
 Unikaj najtańszych, szorstkich etykiet i zawsze dobieraj taśmę barwiącą do
 
 46
-00:02:07,070 --> 00:02:07,549
+00:02:04,632 --> 00:02:05,110
 materiału.
 
 47
-00:02:07,599 --> 00:02:11,036
+00:02:05,160 --> 00:02:08,590
 Nie podkręcaj bez potrzeby zaczernienia, czyli parametru Darkness,
 
 48
-00:02:11,086 --> 00:02:12,780
+00:02:08,640 --> 00:02:10,330
 i ogranicz kurz wokół stanowiska.
 
 49
-00:02:13,330 --> 00:02:15,587
+00:02:10,880 --> 00:02:13,131
 Na serwis-zebry.pl masz dwie proste opcje.
 
 50
-00:02:15,637 --> 00:02:18,938
+00:02:13,181 --> 00:02:16,473
 Pierwsza: oryginalną głowicę Zebra zamówisz w naszym sklepie,
 
 51
-00:02:18,988 --> 00:02:21,080
+00:02:16,523 --> 00:02:18,610
 do drukarek biurkowych i przemysłowych.
 
 52
-00:02:21,630 --> 00:02:24,864
+00:02:19,160 --> 00:02:22,392
 A jeśli wolisz pewny montaż, kalibrację i sześć miesięcy gwarancji,
 
 53
-00:02:24,914 --> 00:02:27,167
+00:02:22,442 --> 00:02:24,694
 zgłoś drukarkę do autoryzowanego serwisu Zebra.
 
 54
-00:02:27,217 --> 00:02:30,745
+00:02:24,744 --> 00:02:28,269
 Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.
 
 55
-00:02:30,795 --> 00:02:34,764
+00:02:28,319 --> 00:02:32,286
 Po wcześniejszym ustaleniu możliwy jest też tryb ekspresowy: dwadzieścia cztery do
 
 56
-00:02:34,814 --> 00:02:36,039
+00:02:32,336 --> 00:02:33,559
 czterdziestu ośmiu godzin.
 
 57
-00:02:36,089 --> 00:02:36,970
+00:02:33,609 --> 00:02:34,490
 Link masz w opisie.
