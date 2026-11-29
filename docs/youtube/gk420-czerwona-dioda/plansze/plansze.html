@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — czerwona dioda Zebra GK420</title>
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1920px; height:1080px; position:relative; overflow:hidden;
+    background: radial-gradient(900px 600px at 78% 30%, rgba(34,211,238,0.16), transparent 70%),
+                radial-gradient(700px 500px at 12% 92%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color:var(--text); padding:96px 120px; display:flex; flex-direction:column; margin-bottom:40px; }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(115deg, transparent 0 86%, rgba(34,211,238,0.55) 86.2%, transparent 86.6%),
+                linear-gradient(100deg, transparent 0 91%, rgba(163,230,53,0.45) 91.15%, transparent 91.5%),
+                linear-gradient(125deg, transparent 0 95%, rgba(250,204,21,0.4) 95.1%, transparent 95.4%); }
+  .top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+  .kicker { font-size:26px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  .brand { display:flex; align-items:center; gap:16px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 22px; font-size:22px; font-weight:600; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:36px; padding-left:18px; border-left:2px solid #e5e7eb; }
+  .body { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:1; }
+  .row { display:flex; gap:70px; align-items:center; }
+  .badge { align-self:flex-start; width:fit-content; font-size:30px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:14px; padding:10px 24px; margin-bottom:30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); } .badge.y { background:var(--yellow); } .badge.s { background:#e5e7eb; }
+  h1 { font-size:92px; font-weight:800; line-height:1.04; letter-spacing:-0.02em; }
+  h2 { font-size:72px; font-weight:800; line-height:1.08; letter-spacing:-0.015em; }
+  .sub { font-size:38px; line-height:1.4; color:var(--muted); margin-top:26px; max-width:1500px; }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.8em; background:#fff; color:var(--navy); border-radius:10px; padding:4px 14px; box-shadow:0 4px 0 #94a3b8; }
+  ul.list { list-style:none; margin-top:36px; display:flex; flex-direction:column; gap:22px; }
+  ul.list li { font-size:42px; line-height:1.3; display:flex; gap:22px; align-items:baseline; }
+  ul.list li::before { content:''; width:18px; height:18px; border-radius:50%; background:var(--cyan); flex-shrink:0; transform:translateY(-6px); }
+  ul.list.r li::before { background:#ef4444; } ul.list.a li::before { background:var(--amber); }
+  ol.steps { list-style:none; counter-reset:s; margin-top:34px; display:flex; flex-direction:column; gap:24px; }
+  ol.steps li { counter-increment:s; font-size:42px; line-height:1.32; display:flex; gap:24px; align-items:baseline; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:54px; height:54px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:30px; transform:translateY(-4px); }
+  .box { border-radius:26px; padding:34px 40px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size:42px; font-weight:800; margin-bottom:12px; } .box p { font-size:32px; line-height:1.4; color:var(--muted); }
+  .box.r { border-color:rgba(248,113,113,0.65); background:rgba(239,68,68,0.08); } .box.r h3 { color:#fca5a5; }
+  .box.g { border-color:rgba(163,230,53,0.6); background:rgba(163,230,53,0.08); } .box.g h3 { color:var(--green); }
+  .box.a { border-color:rgba(245,158,11,0.65); background:rgba(245,158,11,0.08); } .box.a h3 { color:#fcd34d; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:40px; }
+  .photo { background:#fff; border-radius:26px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); flex-shrink:0; }
+  .photo img { width:100%; height:100%; object-fit:contain; }
+  .gkphoto { position:relative; flex-shrink:0; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .gfx { display:flex; flex-direction:column; align-items:center; gap:34px; flex-shrink:0; }
+  .rytm { display:flex; gap:16px; align-items:center; padding:20px 28px; border-radius:22px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,52px); height:var(--d,52px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,52px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:24px; color:var(--muted); font-weight:600; margin-left:10px; white-space:nowrap; }
+  .cheat { display:grid; grid-template-columns:1fr 1fr; gap:16px 30px; margin-top:6px; }
+  .ch { display:flex; align-items:center; gap:20px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.12); border-radius:18px; padding:12px 20px; }
+  .ch .rytm { padding:8px 12px; gap:8px; border-radius:14px; width:240px; justify-content:flex-start; --d:28px; }
+  .ch .rytm i { border-width:2px; }
+  .ch .t { flex:1; } .ch .t b { display:block; font-size:27px; font-weight:800; } .ch .t span { font-size:23px; color:var(--muted); }
+  .ch .k { font-size:20px; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; padding:6px 14px; border-radius:10px; white-space:nowrap; }
+  .k.ok { background:rgba(163,230,53,0.2); color:var(--green); } .k.sam { background:rgba(34,211,238,0.18); color:var(--cyan); }
+  .k.czek { background:rgba(245,158,11,0.2); color:#fcd34d; } .k.serw { background:rgba(239,68,68,0.22); color:#fca5a5; }
+  .src { font-size:22px; color:var(--muted); margin-top:18px; }
+  .seq { display:flex; flex-direction:column; gap:26px; margin-top:34px; }
+  .seqrow { display:flex; align-items:center; gap:34px; }
+  .seqrow .txt { font-size:40px; font-weight:700; line-height:1.25; } .seqrow .txt span { display:block; font-size:30px; font-weight:500; color:var(--muted); }
+  .warn { border:6px solid #ef4444; border-radius:30px; padding:34px 44px; background:rgba(239,68,68,0.08); box-shadow:0 0 70px rgba(239,68,68,0.22); }
+  .warn.a { border-color:var(--amber); background:rgba(245,158,11,0.08); box-shadow:0 0 70px rgba(245,158,11,0.22); }
+  .bk { display:flex; gap:28px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:20px 28px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:12px; width:120px; } .bk .dots i { width:40px; height:40px; border-radius:50%; background:#84cc16; box-shadow:0 0 22px #84cc16; }
+  .bk b { display:block; font-size:40px; } .bk.go b { color:var(--green); } .bk span { font-size:30px; color:var(--muted); }
+  .blinks { margin-top:34px; display:flex; flex-direction:column; gap:20px; }
+  .chips { display:flex; gap:16px; flex-wrap:wrap; margin-top:34px; max-width:1000px; }
+  .chips span { font-size:30px; font-weight:600; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:10px 24px; display:flex; align-items:center; gap:12px; }
+  .chips span i { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .models { font-size:34px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 28px; margin-top:36px; letter-spacing:0.03em; width:fit-content; box-shadow:0 0 40px rgba(34,211,238,0.35); }
+  .grid-models { display:grid; grid-template-columns:repeat(2, auto); gap:22px; margin-top:44px; width:fit-content; }
+  .grid-models span { font-size:46px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:16px 34px; text-align:center; }
+  .url { font-family:'JetBrains Mono',monospace; font-size:34px; color:var(--cyan); background:rgba(34,211,238,0.10); border:2px solid rgba(34,211,238,0.5); border-radius:16px; padding:18px 28px; display:inline-block; }
+  .linkopis { font-size:32px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:14px 24px; white-space:nowrap; }
+  .prod { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 30px 20px 20px; }
+  .prod .ph { width:230px; height:190px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .prod .ph img { width:100%; height:100%; object-fit:contain; }
+  .prod b { display:block; font-size:38px; } .prod span { font-size:28px; color:var(--muted); }
+  .cardhint { position:absolute; right:120px; top:190px; display:flex; align-items:center; gap:16px; font-size:30px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:16px; padding:14px 24px; box-shadow:0 0 40px rgba(250,204,21,0.4); z-index:2; }
+  .ok { color:var(--green); }
+</style>
+</head>
+<body>
+
+<!-- d01 -->
+<section class="slide" id="d01">
+  <div class="top"><div class="kicker">Zebra GK420 · dekoder diody</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h1>Mruga <span class="hl-r">czerwona dioda</span><br>w Zebra GK420?</h1>
+      <p class="sub" style="margin-top:22px">Jedna lampka, kilka sygnałów — co znaczą i jak naprawić błąd</p>
+      <div class="chips"><span><i style="background:#ef4444"></i>Migająca czerwona</span><span><i style="background:#f59e0b"></i>Pomarańczowa</span><span><i style="background:linear-gradient(90deg,#ef4444 50%,#84cc16 50%)"></i>Sekwencje kolorów</span><span><i style="background:#374151"></i>Brak światła</span></div>
+      <div class="models">GK420d · GK420t · GX420d · GX420t</div>
+    </div>
+    <div class="gkphoto" style="width:600px;height:600px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="glow" style="left:56%;top:52%;width:12%;height:12%;background:radial-gradient(circle,#ef4444 0 28%,rgba(239,68,68,0.55) 40%,transparent 70%)"></i><i class="ring" style="left:59.4%;top:55.4%;width:5.6%;height:5.6%;border-radius:50%;border-color:#ef4444;box-shadow:0 0 30px rgba(239,68,68,0.9)"></i><b class="tag r" style="left:50%;top:64.5%">Dioda statusu</b></div>
+  </div></div>
+</section>
+<!-- d02 -->
+<section class="slide" id="d02">
+  <div class="top"><div class="kicker">Ściągawka · dioda GK420</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="justify-content:flex-start;padding-top:34px">
+    <h2 style="font-size:58px;margin-bottom:26px">Wszystkie sygnały diody <span class="hl">GK420</span></h2>
+    <div class="cheat"><div class="ch"><div class="rytm" style="--d:24px"><b class="bar" style="width:168px;background:#84cc16;box-shadow:0 0 24px #84cc16"></b></div><div class="t"><b>Ciągła zielona</b><span>Gotowa do pracy</span></div><div class="k ok">OK</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i></div><div class="t"><b>Migająca zielona</b><span>Odbiera dane</span></div><div class="k ok">OK</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i></div><div class="t"><b>Podwójne zielone mignięcia</b><span>Pauza → naciśnij FEED</span></div><div class="k sam">Sam</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i></div><div class="t"><b>Migająca czerwona</b><span>Brak etykiet / taśmy, otwarta pokrywa</span></div><div class="k sam">Sam</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i></div><div class="t"><b>Migająca pomarańczowa</b><span>Przegrzana głowica → poczekaj</span></div><div class="k czek">Czekaj</div></div><div class="ch"><div class="rytm" style="--d:24px"><b class="bar" style="width:168px;background:#f59e0b;box-shadow:0 0 24px #f59e0b"></b></div><div class="t"><b>Ciągła pomarańczowa</b><span>Start ~10 s · dłużej: test, pamięć</span></div><div class="k czek">Sprawdź</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i></div><div class="t"><b>Zielona ↔ czerwona</b><span>Pamięć flash niezaprogramowana</span></div><div class="k serw">Serwis</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i></div><div class="t"><b>Czerw., czerw., zielona</b><span>Awaria głowicy lub silnika</span></div><div class="k serw">Serwis</div></div><div class="ch"><div class="rytm" style="--d:24px"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i></div><div class="t"><b>Czerw., pomarańcz., zielona</b><span>Porządkuje pamięć → nie wyłączaj</span></div><div class="k czek">Czekaj</div></div><div class="ch"><div class="rytm" style="--d:24px"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="t"><b>Brak światła</b><span>Brak zasilania</span></div><div class="k sam">Sprawdź</div></div></div>
+    <p class="src">Źródło: instrukcja Zebra GK420d / GK420t — tabela „Status Light Descriptions and Error Resolutions”</p></div>
+</section>
+<!-- d03 -->
+<section class="slide" id="d03">
+  <div class="top"><div class="kicker">1 · Migająca czerwona</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge r">Migająca czerwona</div>
+      <h2>Drukarka się <span class="hl-r">zatrzymała</span></h2>
+      <ul class="list r">
+        <li><span>Skończyły się etykiety <span style="color:var(--muted);font-size:30px">(Media Out)</span></span></li>
+        <li><span>GK420t: skończyła się taśma barwiąca <span style="color:var(--muted);font-size:30px">(Ribbon Out)</span></span></li>
+        <li><span>Pokrywa nie jest domknięta <span style="color:var(--muted);font-size:30px">(Head Open)</span></span></li>
+      </ul>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="700" height="276">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#ef4444" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#ef4444" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#ef4444" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><span class="cap">miga</span></div></div>
+  </div></div>
+</section>
+<!-- d04 -->
+<section class="slide" id="d04">
+  <div class="top"><div class="kicker">1 · Migająca czerwona — co zrobić</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Wznów druk</h2>
+      <ol class="steps">
+        <li><span>Załóż nową rolkę etykiet<br><span style="color:var(--muted);font-size:34px">GK420t: także taśmę barwiącą</span></span></li>
+        <li><span>Zatrzaśnij pokrywę, <b class="hl">aż kliknie</b></span></li>
+        <li><span>Naciśnij <kbd>FEED</kbd> — druk ruszy dalej</span></li>
+      </ol>
+    </div>
+    <div class="gkphoto" style="width:580px;height:580px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="ring" style="left:63.4%;top:51.0%;width:12%;height:9.8%"></i><b class="tag" style="left:62.5%;top:41.5%">FEED</b></div>
+  </div></div>
+</section>
+<!-- d05 -->
+<section class="slide" id="d05">
+  <div class="top"><div class="kicker">1 · Etykiety są, a dalej mruga?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge">Czujnik rozkalibrowany</div>
+      <h2>Zrób kalibrację</h2>
+      <p class="sub" style="margin-top:14px">Przy <b style="color:#fff">włączonej</b> drukarce przytrzymaj <kbd>FEED</kbd></p>
+      <div class="blinks">
+        <div class="bk"><div class="dots"><i></i></div><div><b>1 mignięcie</b><span>trzymaj dalej</span></div></div>
+        <div class="bk go"><div class="dots"><i></i><i></i></div><div><b>2 mignięcia — PUŚĆ</b><span>kalibracja: wysunie 1–4 etykiety</span></div></div>
+      </div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:560px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="ring" style="left:63.4%;top:51.0%;width:12%;height:9.8%"></i><b class="tag" style="left:62.5%;top:41.5%">FEED</b></div>
+  </div></div>
+</section>
+<!-- d06 -->
+<section class="slide" id="d06">
+  <div class="top"><div class="kicker">1 · Kalibracja i czarny znacznik</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="cardhint" style="position:static;align-self:flex-end;margin-bottom:34px">Film: kalibracja GK420 krok po kroku ↗</div>
+    <div class="split" style="grid-template-columns:1fr 1fr;margin-top:0">
+      <div class="box" style="border-color:rgba(34,211,238,0.6)"><h3 class="hl" style="font-size:48px">Kalibracja krok po kroku</h3><p style="font-size:36px">Cała procedura, pułapki (4 mignięcia = reset fabryczny) i kalibracja ręczna — w osobnym filmie. <b style="color:#fff">Kliknij kartę w rogu ekranu.</b></p></div>
+      <div class="box"><h3 style="font-size:48px">Czarny znacznik zamiast przerw?</h3><p style="font-size:36px">Etykiety mają czarną linię na spodzie? W sterowniku ustaw czujnik na <b style="color:#fff">Mark Sensing</b>.</p>
+        <svg viewBox="0 0 400 120" width="400" height="120" style="margin-top:20px"><rect x="0" y="10" width="400" height="100" rx="10" fill="#e9dfc7"/><rect x="14" y="22" width="170" height="76" rx="8" fill="#fff"/><rect x="216" y="22" width="170" height="76" rx="8" fill="#fff"/><rect x="190" y="10" width="20" height="100" fill="#111"/></svg></div>
+    </div></div>
+</section>
+<!-- d07 -->
+<section class="slide" id="d07">
+  <div class="top"><div class="kicker">1 · Pokrywa zamknięta, a dalej miga?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Pokrywa domknięta,<br>etykiety leżą dobrze…</h2>
+      <p class="sub">…a dioda dalej mruga na czerwono? Może być uszkodzony <b style="color:#fff">czujnik otwarcia głowicy</b> (wewnątrz drukarki).</p>
+      <div class="badge r" style="margin-top:36px;margin-bottom:0">Naprawa w serwisie</div>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="640" height="253">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#ef4444" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#ef4444" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#ef4444" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><span class="cap">miga</span></div></div>
+  </div></div>
+</section>
+<!-- d08 -->
+<section class="slide" id="d08">
+  <div class="top"><div class="kicker">2 · Migająca pomarańczowa</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge a">Migająca pomarańczowa</div>
+      <h2>Przegrzana <span class="hl-a">głowica</span></h2>
+      <p class="sub">Drukarka sama wstrzyma druk i wznowi go, gdy głowica ostygnie.</p>
+      <p class="sub" style="color:#fff;font-weight:700">Poczekaj — nic nie wyłączaj.</p>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="700" height="276">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#f59e0b" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#f59e0b" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#f59e0b" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i></i><span class="cap">miga</span></div></div>
+  </div></div>
+</section>
+<!-- d09 -->
+<section class="slide" id="d09">
+  <div class="top"><div class="kicker">2 · Przegrzewa się często?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="align-items:flex-start;margin-top:-120px">
+    <div style="flex:1">
+      <h2>Jeśli to się powtarza</h2>
+      <ul class="list a">
+        <li><span>Obniż zaczernienie <b>Darkness</b> w sterowniku</span></li>
+        <li>Zmniejsz prędkość druku</li>
+        <li>Nie przy grzejniku i nie w pełnym słońcu</li>
+      </ul>
+    </div>
+    <div class="gfx" style="margin-top:40px"><svg viewBox="0 0 760 300" width="620" height="245">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#f59e0b" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#f59e0b" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#f59e0b" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg></div>
+  </div></div>
+</section>
+<!-- d10 -->
+<section class="slide" id="d10">
+  <div class="top"><div class="kicker">3 · Ciągła pomarańczowa</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge a">Ciągła pomarańczowa</div>
+      <div class="split" style="grid-template-columns:1fr;gap:26px;margin-top:6px">
+        <div class="box g"><h3>~10 s po włączeniu</h3><p>Normalny start — potem dioda zmienia się na zieloną.</p></div>
+        <div class="box r"><h3>Nie gaśnie po włączeniu</h3><p>Drukarka nie przeszła testu startowego (POST) → <b style="color:#fff">serwis</b>.</p></div>
+      </div>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="640" height="253">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#f59e0b" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#f59e0b" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#f59e0b" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><b class="bar" style="width:364px;background:#f59e0b;box-shadow:0 0 24px #f59e0b"></b><span class="cap">świeci</span></div></div>
+  </div></div>
+</section>
+<!-- d11 -->
+<section class="slide" id="d11">
+  <div class="top"><div class="kicker">3 · Ciągła pomarańczowa po drukowaniu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Zaświeciła się<br><span class="hl-a">po drukowaniu?</span></h2>
+      <p class="sub" style="margin-top:14px">Błąd pamięci albo za gorąca głowica</p>
+      <ol class="steps">
+        <li><span>Wyłącz drukarkę na <b class="hl">min. 5 minut</b></span></li>
+        <li><span>Włącz ponownie</span></li>
+        <li><span>Dalej świeci na pomarańczowo → <b class="hl-r">serwis</b></span></li>
+      </ol>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="600" height="237">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#f59e0b" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#f59e0b" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#f59e0b" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg></div>
+  </div></div>
+</section>
+<!-- d12 -->
+<section class="slide" id="d12">
+  <div class="top"><div class="kicker">4 · Sekwencje kolorów</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge r">Naprawa w serwisie</div>
+    <h2>Dwie sekwencje = <span class="hl-r">serwis</span></h2>
+    <div class="seq">
+      <div class="seqrow"><div class="rytm"><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i></div><div class="txt">Zielona ↔ czerwona na przemian<span>pamięć flash nie jest zaprogramowana</span></div></div>
+      <div class="seqrow"><div class="rytm"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i></div><div class="txt">Czerwona, czerwona, zielona<span>krytyczna awaria głowicy albo silnika</span></div></div>
+    </div></div>
+</section>
+<!-- d13 -->
+<section class="slide" id="d13">
+  <div class="top"><div class="kicker">4 · Zanim wyślesz do serwisu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Ktoś włączył drukarkę<br>z wciśniętym <kbd>FEED</kbd>?</h2>
+    <div class="seq" style="margin-top:44px">
+      <div class="seqrow"><div class="rytm" style="--d:34px"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i></div><div class="txt">Najpierw: szybko miga na czerwono</div></div>
+      <div class="seqrow"><div class="rytm" style="--d:44px"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i></div><div class="txt">Potem: powoli, na przemian<br>czerwona i zielona</div></div>
+    </div></div>
+</section>
+<!-- d14 -->
+<section class="slide" id="d14">
+  <div class="top"><div class="kicker">4 · Tryb wgrywania firmware</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge g">To nie awaria</div>
+      <h2>Tryb wgrywania<br><span class="hl">firmware</span></h2>
+      <ol class="steps">
+        <li><span>Wyłącz drukarkę</span></li>
+        <li><span>Włącz ją ponownie — <b class="hl-g">bez trzymania FEED</b></span></li>
+      </ol>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="620" height="245">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  <circle cx="520" cy="160" r="74" fill="#84cc16" opacity="0.40" filter="url(#bl)"/><circle cx="520" cy="160" r="40" fill="#84cc16" opacity="0.85" filter="url(#bl)"/>
+  <circle cx="520" cy="160" r="23" fill="#84cc16" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><b class="bar" style="width:364px;background:#84cc16;box-shadow:0 0 24px #84cc16"></b><span class="cap">gotowa</span></div></div>
+  </div></div>
+</section>
+<!-- d15 -->
+<section class="slide" id="d15">
+  <div class="top"><div class="kicker">4 · Czerwona, pomarańczowa, zielona</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="seqrow"><div class="rytm"><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i><i class="on" style="background:#ef4444;box-shadow:0 0 20px #ef4444"></i><i class="on" style="background:#f59e0b;box-shadow:0 0 20px #f59e0b"></i><i class="on" style="background:#84cc16;box-shadow:0 0 20px #84cc16"></i><i></i></div><div class="txt">Czerwona, pomarańczowa, zielona po kolei<span>drukarka porządkuje pamięć (np. po resecie fabrycznym)</span></div></div>
+    <div class="warn a" style="margin-top:46px">
+      <h2 style="font-size:64px">Nie wyłączaj drukarki!</h2>
+      <p class="sub" style="margin-top:14px">Przerwanie może ją uszkodzić. <b style="color:#fff">Poczekaj — nawet kilka minut.</b></p>
+    </div></div>
+</section>
+<!-- d16 -->
+<section class="slide" id="d16">
+  <div class="top"><div class="kicker">5 · Dioda nie świeci</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <div class="badge s">Brak światła</div>
+      <h2>Drukarka nie dostaje prądu</h2>
+      <ol class="steps">
+        <li><span>Włącznik z tyłu drukarki</span></li>
+        <li><span>Kabel w gniazdku i w zasilaczu</span></li>
+        <li><span>Wtyk zasilacza w drukarce</span></li>
+        <li><span>Odłącz kabel na <b class="hl">30 s</b> i spróbuj ponownie</span></li>
+      </ol>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 760 300" width="600" height="237">
+  <defs><filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2b2e33"/></linearGradient></defs>
+  <rect x="8" y="8" width="744" height="284" rx="42" fill="url(#hs)" stroke="#5b616b" stroke-width="4"/>
+  <rect x="40" y="56" width="680" height="188" rx="24" fill="#373b41" stroke="#23262a" stroke-width="3"/>
+  <rect x="72" y="108" width="62" height="84" rx="8" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M84 118 l20 26 M96 116 l26 34 M84 150 l30 36 M108 172 l14 18" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="172" font-family="Inter, sans-serif" font-size="56" font-weight="500" fill="#e5e7eb">GK420d</text>
+  
+  <circle cx="520" cy="160" r="23" fill="#4b5563" stroke="#1f2937" stroke-opacity="1" stroke-width="3"/>
+  <text x="520" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9ca3af" letter-spacing="2">DIODA</text>
+  <rect x="582" y="98" width="112" height="112" rx="16" fill="#2a2d31" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="606" y="118" width="64" height="30" rx="5" fill="none" stroke="#5eead4" stroke-width="5"/>
+  <path d="M638 156 v28 M624 172 l14 14 l14 -14" stroke="#5eead4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#cbd5e1" letter-spacing="3">FEED</text>
+</svg><div class="rytm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="cap">zgaszona</span></div></div>
+  </div></div>
+</section>
+<!-- d17 -->
+<section class="slide" id="d17">
+  <div class="top"><div class="kicker">5 · Nadal nic?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Często winny jest<br><span class="hl">zasilacz</span></h2>
+      <p class="sub">To zewnętrzna kostka — wymienisz ją sam, <b style="color:#fff">bez otwierania drukarki</b>.</p>
+      <p class="sub" style="font-size:32px">Używaj oryginalnego zasilacza Zebra do GK420.</p>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 520 360" width="520" height="360">
+  <rect x="120" y="90" width="300" height="170" rx="26" fill="#1f2329" stroke="#4b5563" stroke-width="4"/>
+  <rect x="150" y="120" width="140" height="22" rx="6" fill="#374151"/><rect x="150" y="156" width="96" height="14" rx="5" fill="#374151"/>
+  <circle cx="380" cy="132" r="9" fill="#84cc16"/>
+  <path d="M120 200 C 60 200, 50 280, 0 290" stroke="#111827" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M420 190 C 480 190, 470 300, 520 310" stroke="#111827" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <text x="270" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#9ca3af">ZEBRA</text>
+</svg></div>
+  </div></div>
+</section>
+<!-- d18 -->
+<section class="slide" id="d18">
+  <div class="top"><div class="kicker">Te same sygnały diody</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Cała seria<br><span class="hl">GK420 i GX420</span></h2>
+      <div class="grid-models"><span data-anim>GK420d</span><span data-anim>GK420t</span><span data-anim>GX420d</span><span data-anim>GX420t</span></div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:560px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div></div>
+  </div></div>
+</section>
+<!-- d19 -->
+<section class="slide" id="d19">
+  <div class="top"><div class="kicker">Części do GK420</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge y">Seria wycofana z produkcji</div>
+    <h2>Nadal naprawiamy <span class="hl">GK420</span></h2>
+    <p class="sub" style="margin-top:14px">Oryginalne części Zebra zamówisz w sklepie serwis-zebry.pl</p>
+    <div class="split" style="margin-top:36px;gap:34px">
+      <div class="prod"><div class="ph"><img src="glowica-gk420.png" alt="Głowica GK420"></div><div><b>Głowica 203 dpi</b><span>GK420d / GX420d · 105934-037<br>GK420t / GX420t · 105934-038</span></div></div>
+      <div class="prod"><div class="ph" style="background:#e5e7eb"><svg viewBox="0 0 520 360" width="220" height="152">
+  <rect x="120" y="90" width="300" height="170" rx="26" fill="#1f2329" stroke="#4b5563" stroke-width="4"/>
+  <rect x="150" y="120" width="140" height="22" rx="6" fill="#374151"/><rect x="150" y="156" width="96" height="14" rx="5" fill="#374151"/>
+  <circle cx="380" cy="132" r="9" fill="#84cc16"/>
+  <path d="M120 200 C 60 200, 50 280, 0 290" stroke="#111827" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M420 190 C 480 190, 470 300, 520 310" stroke="#111827" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <text x="270" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#9ca3af">ZEBRA</text>
+</svg></div><div><b>Zasilacz 60 W</b><span>GK420 · P1025950-042</span></div></div>
+    </div>
+    <div style="margin-top:34px"><span class="linkopis">Link do sklepu masz w opisie ↓</span></div></div>
+</section>
+<!-- d20 -->
+<section class="slide" id="d20">
+  <div class="top"><div class="kicker">Dioda nie gaśnie?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="models" style="margin:0 0 40px auto">GK420d · GK420t · GX420d · GX420t</div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Odbiór kurierem z całej Polski · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p></div>
+</section>
+
+</body>
+</html>

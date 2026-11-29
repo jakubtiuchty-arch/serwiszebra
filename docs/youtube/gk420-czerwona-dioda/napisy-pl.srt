@@ -1,0 +1,251 @@
+1
+00:00:00,000 --> 00:00:03,288
+Czy w twojej drukarce Zebra GK420 mruga czerwona dioda?
+
+2
+00:00:03,338 --> 00:00:06,140
+Ta drukarka ma tylko jedną lampkę, więc zobacz,
+
+3
+00:00:06,190 --> 00:00:09,720
+co znaczą jej kolory i mignięcia i jak naprawić każdy błąd.
+
+4
+00:00:10,270 --> 00:00:13,556
+Na ekranie masz ściągawkę wszystkich sygnałów z instrukcji Zebry.
+
+5
+00:00:13,606 --> 00:00:16,070
+Omówimy je po kolei, zaczynając od najczęstszego.
+
+6
+00:00:16,620 --> 00:00:20,205
+Migająca czerwona dioda oznacza, że drukarka się zatrzymała.
+
+7
+00:00:20,255 --> 00:00:23,961
+Skończyły się etykiety, w GK420t skończyła się taśma barwiąca,
+
+8
+00:00:24,011 --> 00:00:25,900
+albo pokrywa nie jest domknięta.
+
+9
+00:00:26,450 --> 00:00:29,285
+Załóż nową rolkę, a w GK420t także taśmę.
+
+10
+00:00:29,335 --> 00:00:34,000
+Zatrzaśnij pokrywę, aż kliknie, i naciśnij FEED, żeby wznowić druk.
+
+11
+00:00:34,550 --> 00:00:36,396
+Etykiety są, a dioda dalej mruga?
+
+12
+00:00:36,446 --> 00:00:38,637
+Czujnik etykiet mógł się rozkalibrować.
+
+13
+00:00:38,687 --> 00:00:42,831
+Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch
+
+14
+00:00:42,881 --> 00:00:43,520
+mignięciach.
+
+15
+00:00:44,070 --> 00:00:46,570
+Kalibrację krok po kroku pokazujemy w osobnym filmie,
+
+16
+00:00:46,620 --> 00:00:48,350
+znajdziesz go w karcie w rogu ekranu.
+
+17
+00:00:48,900 --> 00:00:51,552
+Masz etykiety z czarnym znacznikiem zamiast przerw?
+
+18
+00:00:51,602 --> 00:00:53,830
+W sterowniku ustaw czujnik na Mark Sensing.
+
+19
+00:00:54,380 --> 00:00:57,129
+A jeśli pokrywa jest domknięta, etykiety leżą dobrze,
+
+20
+00:00:57,179 --> 00:01:01,247
+a dioda dalej mruga na czerwono, może być uszkodzony czujnik otwarcia głowicy.
+
+21
+00:01:01,297 --> 00:01:02,620
+To już naprawa w serwisie.
+
+22
+00:01:03,170 --> 00:01:05,877
+Migająca pomarańczowa dioda to przegrzana głowica.
+
+23
+00:01:05,927 --> 00:01:09,296
+Drukarka sama wstrzyma druk i wznowi go, gdy głowica ostygnie,
+
+24
+00:01:09,346 --> 00:01:10,620
+więc po prostu poczekaj.
+
+25
+00:01:11,170 --> 00:01:14,852
+Jeśli to się powtarza, obniż w sterowniku zaczernienie, czyli Darkness,
+
+26
+00:01:14,902 --> 00:01:15,746
+i prędkość druku.
+
+27
+00:01:15,796 --> 00:01:18,900
+Nie stawiaj też drukarki przy grzejniku ani w pełnym słońcu.
+
+28
+00:01:19,450 --> 00:01:23,378
+Ciągła pomarańczowa dioda przez około dziesięć sekund po włączeniu to normalny
+
+29
+00:01:23,428 --> 00:01:23,684
+start.
+
+30
+00:01:23,734 --> 00:01:25,520
+Jeśli nie gaśnie zaraz po włączeniu,
+
+31
+00:01:25,570 --> 00:01:28,580
+drukarka nie przeszła testu startowego i potrzebuje serwisu.
+
+32
+00:01:29,130 --> 00:01:30,685
+Zaświeciła się po drukowaniu?
+
+33
+00:01:30,735 --> 00:01:32,844
+To błąd pamięci albo za gorąca głowica.
+
+34
+00:01:32,894 --> 00:01:36,109
+Wyłącz drukarkę na co najmniej pięć minut i włącz ponownie.
+
+35
+00:01:36,159 --> 00:01:38,600
+Jeśli światło zostaje, potrzebny jest serwis.
+
+36
+00:01:39,150 --> 00:01:41,569
+Dwie sekwencje oznaczają naprawę w serwisie.
+
+37
+00:01:41,619 --> 00:01:45,441
+Zielona i czerwona na przemian: pamięć flash nie jest zaprogramowana.
+
+38
+00:01:45,491 --> 00:01:49,200
+Czerwona, czerwona, zielona: krytyczna awaria głowicy albo silnika.
+
+39
+00:01:49,750 --> 00:01:51,738
+Zanim wyślesz drukarkę, sprawdź jedno.
+
+40
+00:01:51,788 --> 00:01:56,028
+Jeśli ktoś włączył ją z wciśniętym FEED, dioda najpierw szybko miga na czerwono,
+
+41
+00:01:56,078 --> 00:01:58,710
+a potem powoli, na przemian na czerwono i zielono.
+
+42
+00:01:59,260 --> 00:02:01,650
+To nie awaria, tylko tryb wgrywania firmware.
+
+43
+00:02:01,700 --> 00:02:05,500
+Wyłącz drukarkę i włącz ją ponownie, tym razem bez trzymania przycisku.
+
+44
+00:02:06,050 --> 00:02:09,271
+Czerwona, pomarańczowa i zielona po kolei to też nie awaria.
+
+45
+00:02:09,321 --> 00:02:13,361
+Drukarka porządkuje pamięć, na przykład po resecie do ustawień fabrycznych.
+
+46
+00:02:13,411 --> 00:02:15,923
+Nie wyłączaj jej wtedy, bo możesz ją uszkodzić.
+
+47
+00:02:15,973 --> 00:02:17,450
+Poczekaj, nawet kilka minut.
+
+48
+00:02:18,000 --> 00:02:19,305
+Dioda w ogóle nie świeci?
+
+49
+00:02:19,355 --> 00:02:20,769
+Drukarka nie dostaje prądu.
+
+50
+00:02:20,819 --> 00:02:24,563
+Sprawdź włącznik z tyłu, kabel w gniazdku i wtyk zasilacza w drukarce.
+
+51
+00:02:24,613 --> 00:02:27,490
+Odłącz kabel na trzydzieści sekund i spróbuj ponownie.
+
+52
+00:02:28,040 --> 00:02:28,554
+Nadal nic?
+
+53
+00:02:28,604 --> 00:02:30,416
+Wtedy często winny jest zasilacz.
+
+54
+00:02:30,466 --> 00:02:34,310
+To zewnętrzna kostka, więc wymienisz ją sam, bez otwierania drukarki.
+
+55
+00:02:34,860 --> 00:02:38,997
+Te same sygnały diody mają wszystkie drukarki z tej serii, także GX420.
+
+56
+00:02:39,047 --> 00:02:40,530
+Modele widzisz na ekranie.
+
+57
+00:02:41,080 --> 00:02:45,082
+Zebra zakończyła już produkcję serii GK420, ale nadal ją naprawiamy,
+
+58
+00:02:45,132 --> 00:02:48,718
+a oryginalną głowicę albo zasilacz zamówisz w naszym sklepie.
+
+59
+00:02:48,768 --> 00:02:49,850
+Link masz w opisie.
+
+60
+00:02:50,400 --> 00:02:51,697
+A gdy dioda nie gaśnie,
+
+61
+00:02:51,747 --> 00:02:55,562
+zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl.
+
+62
+00:02:55,612 --> 00:02:59,837
+Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.
+
+63
+00:02:59,887 --> 00:03:00,950
+Link masz w opisie.

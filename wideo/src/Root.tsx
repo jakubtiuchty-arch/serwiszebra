@@ -11,6 +11,7 @@ import nieDrukuje from '../../docs/youtube/drukarka-nie-drukuje-7-przyczyn/sceny
 import zsu from '../../docs/youtube/zebra-setup-utilities/sceny.json'
 import jezykZpl from '../../docs/youtube/jezyk-zpl/sceny.json'
 import wymianaGlowicy from '../../docs/youtube/wymiana-glowicy/sceny.json'
+import gk420Dioda from '../../docs/youtube/gk420-czerwona-dioda/sceny.json'
 import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
 
 const FPS = 30
@@ -27,6 +28,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'ZebraSetupUtilities', katalog: 'zebra-setup-utilities', dane: zsu },
   { id: 'JezykZPL', katalog: 'jezyk-zpl', dane: jezykZpl },
   { id: 'WymianaGlowicy', katalog: 'wymiana-glowicy', dane: wymianaGlowicy },
+  { id: 'GK420-CzerwonaDioda', katalog: 'gk420-czerwona-dioda', dane: gk420Dioda },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
 ]
 
