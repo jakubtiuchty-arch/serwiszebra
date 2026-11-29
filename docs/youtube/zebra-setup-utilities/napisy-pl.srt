@@ -1,0 +1,223 @@
+1
+00:00:00,000 --> 00:00:03,313
+Czy chcesz ustawić stałe IP, skalibrować drukarkę Zebra,
+
+2
+00:00:03,363 --> 00:00:05,656
+wysłać komendę ZPL albo wgrać firmware?
+
+3
+00:00:05,706 --> 00:00:09,800
+Zrobisz to wszystko jednym darmowym programem: Zebra Setup Utilities.
+
+4
+00:00:10,350 --> 00:00:12,859
+Zacznij od instalacji na Windowsie 10 lub 11.
+
+5
+00:00:12,909 --> 00:00:17,066
+Pobierz instalator ze strony Zebry albo z linku w opisie i uruchom go jako
+
+6
+00:00:17,116 --> 00:00:17,862
+administrator.
+
+7
+00:00:17,912 --> 00:00:20,080
+W pakiecie są też sterowniki ZDesigner.
+
+8
+00:00:20,630 --> 00:00:24,772
+Po uruchomieniu zobaczysz listę drukarek, a pod nią sześć przycisków konfiguracji.
+
+9
+00:00:24,822 --> 00:00:28,760
+Najpierw zaznacz drukarkę na liście: przyciski działają zawsze dla zaznaczonej
+
+10
+00:00:28,810 --> 00:00:29,220
+drukarki.
+
+11
+00:00:29,770 --> 00:00:30,855
+Jak dodać drukarkę?
+
+12
+00:00:30,905 --> 00:00:35,217
+Przez USB wystarczy ją podłączyć, włączyć i kliknąć Refresh Printer List.
+
+13
+00:00:35,267 --> 00:00:36,770
+Pojawi się na liście sama.
+
+14
+00:00:37,320 --> 00:00:40,246
+Drukarkę sieciową dodasz przyciskiem Install New Printer.
+
+15
+00:00:40,296 --> 00:00:43,170
+Wybierz Install Printer, a potem model drukarki z listy.
+
+16
+00:00:43,720 --> 00:00:47,662
+W kolejnym oknie kliknij Add Port, wpisz adres IP drukarki,
+
+17
+00:00:47,712 --> 00:00:50,030
+zostaw port 9100 i zakończ kreator.
+
+18
+00:00:50,580 --> 00:00:53,445
+Dwie najczęściej używane funkcje to sieć i kalibracja.
+
+19
+00:00:53,495 --> 00:00:57,170
+Stałe IP sprawia, że drukarka nie zmieni adresu po restarcie routera.
+
+20
+00:00:57,720 --> 00:01:00,660
+Zaznacz drukarkę i kliknij Configure Printer Connectivity.
+
+21
+00:01:01,210 --> 00:01:05,470
+W kreatorze wybierz Wired, czyli kabel sieciowy, a potem Internal Print Server.
+
+22
+00:01:06,020 --> 00:01:11,450
+Zaznacz Static zamiast DHCP i wpisz adres IP, maskę podsieci oraz bramę domyślną.
+
+23
+00:01:12,000 --> 00:01:14,024
+Na końcu kreator pokaże gotowe komendy.
+
+24
+00:01:14,074 --> 00:01:17,108
+Wyślij je do drukarki, a potem wyłącz ją i włącz ponownie.
+
+25
+00:01:17,158 --> 00:01:20,830
+Po zmianie adresu dodaj drukarkę w systemie jeszcze raz, pod nowym IP.
+
+26
+00:01:21,380 --> 00:01:24,174
+Druga rzecz to kalibracja czujnika z poziomu komputera,
+
+27
+00:01:24,224 --> 00:01:26,604
+bez szukania kombinacji przycisków na drukarce.
+
+28
+00:01:26,654 --> 00:01:29,500
+Kliknij Open Printer Tools i przejdź do zakładki Action.
+
+29
+00:01:30,050 --> 00:01:32,157
+Wybierz Calibrate Media i kliknij Send.
+
+30
+00:01:32,207 --> 00:01:35,200
+Drukarka wysunie kilka etykiet i zapamięta ich długość.
+
+31
+00:01:35,250 --> 00:01:38,740
+Etykietę konfiguracyjną wydrukujesz w sąsiedniej zakładce Print.
+
+32
+00:01:39,290 --> 00:01:43,456
+Do szybkiej diagnostyki służy przycisk Open Communication With Printer.
+
+33
+00:01:43,506 --> 00:01:47,553
+W górnym polu wpisujesz komendę ZPL lub SGD, klikasz Send To Printer,
+
+34
+00:01:47,603 --> 00:01:49,810
+a w dolnym widzisz odpowiedź drukarki.
+
+35
+00:01:50,360 --> 00:01:53,975
+Najważniejsze komendy: ~WC drukuje etykietę konfiguracyjną,
+
+36
+00:01:54,025 --> 00:01:59,194
+^XA^JUS^XZ zapisuje ustawienia w pamięci, ^XA^JUF^XZ przywraca ustawienia fabryczne,
+
+37
+00:01:59,244 --> 00:02:01,430
+a ^XA^JUN^XZ tylko ustawienia sieci.
+
+38
+00:02:01,980 --> 00:02:04,931
+Adres IP i wersję firmware odczytasz komendą getvar.
+
+39
+00:02:04,981 --> 00:02:07,470
+Gotowe komendy do skopiowania masz w opisie.
+
+40
+00:02:08,020 --> 00:02:10,542
+W tej samej zakładce Action wgrasz firmware.
+
+41
+00:02:10,592 --> 00:02:15,042
+Najpierw wydrukuj etykietę konfiguracyjną, żeby mieć zapis obecnych ustawień.
+
+42
+00:02:15,092 --> 00:02:19,250
+Załaduj etykiety, wybierz Send file, wskaż plik firmware i kliknij Send.
+
+43
+00:02:19,800 --> 00:02:22,808
+Podczas wgrywania i restartu nie wyłączaj drukarki z prądu.
+
+44
+00:02:22,858 --> 00:02:26,540
+Na koniec drukarka sama się zrestartuje i wydrukuje raport konfiguracji.
+
+45
+00:02:27,090 --> 00:02:30,387
+Co zrobić, gdy Zebra Setup Utilities nie widzi drukarki?
+
+46
+00:02:30,437 --> 00:02:33,315
+Przy USB zainstaluj aktualny sterownik ZDesigner,
+
+47
+00:02:33,365 --> 00:02:37,260
+zmień kabel i podłącz go bezpośrednio do komputera, a nie do huba.
+
+48
+00:02:37,810 --> 00:02:41,883
+Przy połączeniu sieciowym sprawdź adres IP na etykiecie konfiguracyjnej.
+
+49
+00:02:41,933 --> 00:02:44,804
+Komputer i drukarka muszą być w tej samej podsieci,
+
+50
+00:02:44,854 --> 00:02:46,980
+a zapora nie może blokować portu 9100.
+
+51
+00:02:47,530 --> 00:02:53,099
+Zebra Setup Utilities obsługuje drukarki biurkowe,
+
+52
+00:02:53,149 --> 00:03:02,540
+przemysłowe i mobilne: między innymi ZD421, ZD220 i GK420, ZT411 i ZT610 oraz ZQ630.
+
+53
+00:03:03,090 --> 00:03:07,074
+Jeśli drukarka mimo poprawnej konfiguracji nie łączy się z komputerem albo
+
+54
+00:03:07,124 --> 00:03:10,836
+aktualizacja firmware została przerwana, zgłoś ją na serwis-zebry.pl.
+
+55
+00:03:10,886 --> 00:03:11,872
+Link masz w opisie.
+
+56
+00:03:11,922 --> 00:03:15,470
+Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski.

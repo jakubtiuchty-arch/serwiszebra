@@ -1,0 +1,239 @@
+{
+  "tytul": "Zebra Setup Utilities — instrukcja krok po kroku (instalacja, stałe IP, kalibracja, ZPL, firmware)",
+  "uwagi": "Film-hub o ZSU. Scenariusz Jakuba sprawdzony z dokumentacją Zebra (artykuł 000015720, przewodnik ZT200) i SOTI; poprawki: pytanie z „Czy”, dodawanie drukarki przez Add Port, kreator sieci Wired → Internal Print Server → Static, restart po zmianie IP, etykieta konfiguracyjna w zakładce Print, bez „Store/Restore” (nie ma go w ZSU), bez „ponad stu modeli”. Plansze z prawdziwych zrzutów ekranu (Zebra Technologies, SOTI). Czasy z lektora (ElevenLabs Piotr, eleven_v4, wersja 1 z 2), lektor-tempo.py.",
+  "koniec": 200.52,
+  "sceny": [
+    {
+      "od": 0,
+      "do": 10,
+      "plansza": "u01.png",
+      "tekst": "Czy chcesz ustawić stałe IP, skalibrować drukarkę Zebra, wysłać komendę ZPL albo wgrać firmware? Zrobisz to wszystko jednym darmowym programem: Zebra Setup Utilities.",
+      "tekstOd": 0,
+      "tekstDo": 9.85
+    },
+    {
+      "od": 10,
+      "do": 20.28,
+      "plansza": "u02.png",
+      "tekst": "Zacznij od instalacji na Windowsie 10 lub 11. Pobierz instalator ze strony Zebry albo z linku w opisie i uruchom go jako administrator. W pakiecie są też sterowniki ZDesigner.",
+      "tekstOd": 10.35,
+      "tekstDo": 20.13
+    },
+    {
+      "od": 20.28,
+      "do": 29.42,
+      "plansza": "u03.png",
+      "tekst": "Po uruchomieniu zobaczysz listę drukarek, a pod nią sześć przycisków konfiguracji. Najpierw zaznacz drukarkę na liście: przyciski działają zawsze dla zaznaczonej drukarki.",
+      "tekstOd": 20.63,
+      "tekstDo": 29.27
+    },
+    {
+      "od": 29.42,
+      "do": 36.97,
+      "plansza": "u04.png",
+      "tekst": "Jak dodać drukarkę? Przez USB wystarczy ją podłączyć, włączyć i kliknąć Refresh Printer List. Pojawi się na liście sama.",
+      "tekstOd": 29.77,
+      "tekstDo": 36.82
+    },
+    {
+      "od": 36.97,
+      "do": 43.37,
+      "plansza": "u05.png",
+      "tekst": "Drukarkę sieciową dodasz przyciskiem Install New Printer. Wybierz Install Printer, a potem model drukarki z listy.",
+      "tekstOd": 37.32,
+      "tekstDo": 43.22
+    },
+    {
+      "od": 43.37,
+      "do": 50.23,
+      "plansza": "u06.png",
+      "tekst": "W kolejnym oknie kliknij Add Port, wpisz adres IP drukarki, zostaw port 9100 i zakończ kreator.",
+      "tekstOd": 43.72,
+      "tekstDo": 50.08
+    },
+    {
+      "od": 50.23,
+      "do": 57.37,
+      "plansza": "u07.png",
+      "tekst": "Dwie najczęściej używane funkcje to sieć i kalibracja. Stałe IP sprawia, że drukarka nie zmieni adresu po restarcie routera.",
+      "tekstOd": 50.58,
+      "tekstDo": 57.22
+    },
+    {
+      "od": 57.37,
+      "do": 60.86,
+      "plansza": "u08.png",
+      "tekst": "Zaznacz drukarkę i kliknij Configure Printer Connectivity.",
+      "tekstOd": 57.72,
+      "tekstDo": 60.71
+    },
+    {
+      "od": 60.86,
+      "do": 65.67,
+      "plansza": "u09.png",
+      "tekst": "W kreatorze wybierz Wired, czyli kabel sieciowy, a potem Internal Print Server.",
+      "tekstOd": 61.21,
+      "tekstDo": 65.52
+    },
+    {
+      "od": 65.67,
+      "do": 71.65,
+      "plansza": "u10.png",
+      "tekst": "Zaznacz Static zamiast DHCP i wpisz adres IP, maskę podsieci oraz bramę domyślną.",
+      "tekstOd": 66.02,
+      "tekstDo": 71.5
+    },
+    {
+      "od": 71.65,
+      "do": 81.03,
+      "plansza": "u11.png",
+      "tekst": "Na końcu kreator pokaże gotowe komendy. Wyślij je do drukarki, a potem wyłącz ją i włącz ponownie. Po zmianie adresu dodaj drukarkę w systemie jeszcze raz, pod nowym IP.",
+      "tekstOd": 72,
+      "tekstDo": 80.88
+    },
+    {
+      "od": 81.03,
+      "do": 89.7,
+      "plansza": "u12.png",
+      "tekst": "Druga rzecz to kalibracja czujnika z poziomu komputera, bez szukania kombinacji przycisków na drukarce. Kliknij Open Printer Tools i przejdź do zakładki Action.",
+      "tekstOd": 81.38,
+      "tekstDo": 89.55
+    },
+    {
+      "od": 89.7,
+      "do": 98.94,
+      "plansza": "u13.png",
+      "tekst": "Wybierz Calibrate Media i kliknij Send. Drukarka wysunie kilka etykiet i zapamięta ich długość. Etykietę konfiguracyjną wydrukujesz w sąsiedniej zakładce Print.",
+      "tekstOd": 90.05,
+      "tekstDo": 98.79
+    },
+    {
+      "od": 98.94,
+      "do": 110.01,
+      "plansza": "u14.png",
+      "tekst": "Do szybkiej diagnostyki służy przycisk Open Communication With Printer. W górnym polu wpisujesz komendę ZPL lub SGD, klikasz Send To Printer, a w dolnym widzisz odpowiedź drukarki.",
+      "tekstOd": 99.29,
+      "tekstDo": 109.86
+    },
+    {
+      "od": 110.01,
+      "do": 121.63,
+      "plansza": "u15.png",
+      "tekst": "Najważniejsze komendy: ~WC drukuje etykietę konfiguracyjną, ^XA^JUS^XZ zapisuje ustawienia w pamięci, ^XA^JUF^XZ przywraca ustawienia fabryczne, a ^XA^JUN^XZ tylko ustawienia sieci.",
+      "tekstOd": 110.36,
+      "tekstDo": 121.48
+    },
+    {
+      "od": 121.63,
+      "do": 127.67,
+      "plansza": "u16.png",
+      "tekst": "Adres IP i wersję firmware odczytasz komendą getvar. Gotowe komendy do skopiowania masz w opisie.",
+      "tekstOd": 121.98,
+      "tekstDo": 127.52
+    },
+    {
+      "od": 127.67,
+      "do": 139.45,
+      "plansza": "u17.png",
+      "tekst": "W tej samej zakładce Action wgrasz firmware. Najpierw wydrukuj etykietę konfiguracyjną, żeby mieć zapis obecnych ustawień. Załaduj etykiety, wybierz Send file, wskaż plik firmware i kliknij Send.",
+      "tekstOd": 128.02,
+      "tekstDo": 139.3
+    },
+    {
+      "od": 139.45,
+      "do": 146.74,
+      "plansza": "u18.png",
+      "tekst": "Podczas wgrywania i restartu nie wyłączaj drukarki z prądu. Na koniec drukarka sama się zrestartuje i wydrukuje raport konfiguracji.",
+      "tekstOd": 139.8,
+      "tekstDo": 146.59
+    },
+    {
+      "od": 146.74,
+      "do": 157.46,
+      "plansza": "u19.png",
+      "tekst": "Co zrobić, gdy Zebra Setup Utilities nie widzi drukarki? Przy USB zainstaluj aktualny sterownik ZDesigner, zmień kabel i podłącz go bezpośrednio do komputera, a nie do huba.",
+      "tekstOd": 147.09,
+      "tekstDo": 157.31
+    },
+    {
+      "od": 157.46,
+      "do": 167.18,
+      "plansza": "u20.png",
+      "tekst": "Przy połączeniu sieciowym sprawdź adres IP na etykiecie konfiguracyjnej. Komputer i drukarka muszą być w tej samej podsieci, a zapora nie może blokować portu 9100.",
+      "tekstOd": 157.81,
+      "tekstDo": 167.03
+    },
+    {
+      "od": 167.18,
+      "do": 182.74,
+      "plansza": "u21.png",
+      "tekst": "Zebra Setup Utilities obsługuje drukarki biurkowe, przemysłowe i mobilne: między innymi ZD421, ZD220 i GK420, ZT411 i ZT610 oraz ZQ630.",
+      "tekstOd": 167.53,
+      "tekstDo": 182.59,
+      "elementy": [
+        {
+          "src": "plansze/anim/u21-1.png",
+          "x": 80,
+          "y": 329.38,
+          "w": 275.39,
+          "h": 159
+        },
+        {
+          "src": "plansze/anim/u21-2.png",
+          "x": 291.39,
+          "y": 329.38,
+          "w": 283.77,
+          "h": 159
+        },
+        {
+          "src": "plansze/anim/u21-3.png",
+          "x": 511.16,
+          "y": 329.38,
+          "w": 289.67,
+          "h": 159
+        },
+        {
+          "src": "plansze/anim/u21-4.png",
+          "x": 736.83,
+          "y": 329.38,
+          "w": 260.45,
+          "h": 159
+        },
+        {
+          "src": "plansze/anim/u21-5.png",
+          "x": 933.28,
+          "y": 329.38,
+          "w": 273.19,
+          "h": 159
+        },
+        {
+          "src": "plansze/anim/u21-6.png",
+          "x": 1142.47,
+          "y": 329.38,
+          "w": 286.66,
+          "h": 159
+        }
+      ]
+    },
+    {
+      "od": 182.74,
+      "do": 200.52,
+      "plansza": "u22.png",
+      "tekst": "Jeśli drukarka mimo poprawnej konfiguracji nie łączy się z komputerem albo aktualizacja firmware została przerwana, zgłoś ją na serwis-zebry.pl. Link masz w opisie. Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski.",
+      "tekstOd": 183.09,
+      "tekstDo": 195.52
+    }
+  ],
+  "baner": {
+    "plansza": "u07.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

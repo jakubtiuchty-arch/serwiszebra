@@ -8,6 +8,7 @@ import kalibracja2 from '../../docs/youtube/kalibracja-2-gk-gx-gc/sceny.json'
 import kalibracja3 from '../../docs/youtube/kalibracja-3-zt/sceny.json'
 import kalibracja4 from '../../docs/youtube/kalibracja-4-zt-przyciski/sceny.json'
 import nieDrukuje from '../../docs/youtube/drukarka-nie-drukuje-7-przyczyn/sceny.json'
+import zsu from '../../docs/youtube/zebra-setup-utilities/sceny.json'
 import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
 
 const FPS = 30
@@ -21,6 +22,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'Kalibracja3-ZT', katalog: 'kalibracja-3-zt', dane: kalibracja3 },
   { id: 'Kalibracja4-ZT-Przyciski', katalog: 'kalibracja-4-zt-przyciski', dane: kalibracja4 },
   { id: 'NieDrukuje-7-Przyczyn', katalog: 'drukarka-nie-drukuje-7-przyczyn', dane: nieDrukuje },
+  { id: 'ZebraSetupUtilities', katalog: 'zebra-setup-utilities', dane: zsu },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
 ]
 
