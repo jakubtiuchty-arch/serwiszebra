@@ -31,7 +31,8 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
 | `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | wersja 29.11: 1:53, −14 LUFS, wstęp jako pytanie („Czy twoja drukarka…?”), „5 kroków”, banerek z dźwiękami; grafika panelu poprawiona (Idle, gładki ekran, górny pasek); **wgrany 29.11: https://youtu.be/-2zZ8mEn7Ro, publikacja 30.11.2026 17:00** |
-| — | Kalibracja 4/5 … 5/5 | 4/5 — do ustalenia (np. ZT230/ZT410/ZT420/ZT510, ZD220/ZD230); 5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities |
+| `docs/youtube/kalibracja-4-zt-przyciski/` | **Kalibracja 4/5 — ZT220, ZT230, ZT410, ZT420, ZT510 (PAUSE + CANCEL)** | gotowy 29.11: 1:50, −14 LUFS, tekst lektora przez Claude ze wpisu i instrukcji na stronie, zbliżenie panelu ZT510 (AI + poprawione napisy), banerek z dźwiękami; czeka na akceptację Jakuba i wgranie |
+| — | Kalibracja 5/5 | „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities; po publikacji podmienić film w ekranach końcowych 2/5, 3/5, 4/5 |
 
 Każdy katalog filmu:
 - `plansze/plansze.html` → `plansze/*.png` (4K) — źródło plansz, edytujesz HTML, generujesz PNG,

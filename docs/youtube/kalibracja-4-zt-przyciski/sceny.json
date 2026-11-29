@@ -1,0 +1,123 @@
+{
+  "tytul": "Kalibracja Zebra ZT220 / ZT230 / ZT410 / ZT420 / ZT510",
+  "uwagi": "Kalibracja 4/5. Tekst lektora napisany przez Claude ze wpisu o kalibracji i instrukcji ZT220/ZT230/ZT510 na stronie. Czasy z nagrania lektora (ElevenLabs, głos Piotr, eleven_v4, wersja 1 z 2), przeliczane przez wideo/scripts/lektor-tempo.py.",
+  "koniec": 109.73,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 8.72,
+      "plansza": "t01.png",
+      "tekst": "Czy twoja drukarka Zebra ZT wysuwa puste etykiety albo przesuwa wydruk? W modelach z przyciskami uruchomisz kalibrację ręczną, przytrzymując PAUSE i CANCEL.",
+      "tekstOd": 0.0,
+      "tekstDo": 8.57
+    },
+    {
+      "od": 8.72,
+      "do": 15.34,
+      "plansza": "t02.png",
+      "tekst": "Drukarka musi być gotowa do pracy, z założonymi etykietami. Przytrzymaj jednocześnie PAUSE i CANCEL przez dwie sekundy.",
+      "tekstOd": 9.07,
+      "tekstDo": 15.19
+    },
+    {
+      "od": 15.34,
+      "do": 22.14,
+      "plansza": "t03.png",
+      "tekst": "Otwórz głowicę i wysuń około dwudziestu centymetrów etykiet. Z tego odcinka zdejmij etykiety, żeby został sam podkład.",
+      "tekstOd": 15.69,
+      "tekstDo": 21.99
+    },
+    {
+      "od": 22.14,
+      "do": 30.72,
+      "plansza": "t04.png",
+      "tekst": "Cofnij nośnik tak, żeby między czujnikami był sam podkład. Wyjmij taśmę barwiącą, zamknij głowicę i naciśnij PAUSE — drukarka zmierzy podkład.",
+      "tekstOd": 22.49,
+      "tekstDo": 30.57
+    },
+    {
+      "od": 30.72,
+      "do": 37.47,
+      "plansza": "t05.png",
+      "tekst": "Otwórz głowicę i przesuń nośnik tak, żeby pod czujnikiem była etykieta. Załóż taśmę barwiącą i zamknij głowicę.",
+      "tekstOd": 31.07,
+      "tekstDo": 37.32
+    },
+    {
+      "od": 37.47,
+      "do": 43.34,
+      "plansza": "t06.png",
+      "tekst": "Naciśnij PAUSE, żeby wznowić drukowanie, i raz FEED — powinna wysunąć się dokładnie jedna etykieta.",
+      "tekstOd": 37.82,
+      "tekstDo": 43.19
+    },
+    {
+      "od": 43.34,
+      "do": 51.69,
+      "plansza": "t07.png",
+      "tekst": "Modele z wyświetlaczem pokazują kolejne polecenia na ekranie. ZT220 nie ma wyświetlacza, więc etapy kalibracji pokazuje diodami na panelu.",
+      "tekstOd": 43.69,
+      "tekstDo": 51.54
+    },
+    {
+      "od": 51.69,
+      "do": 60.44,
+      "plansza": "t08.png",
+      "tekst": "We wszystkich tych modelach poza ZT510 czujnik jest stały: jedenaście milimetrów od wewnętrznej krawędzi ścieżki nośnika, więc nie trzeba go ustawiać.",
+      "tekstOd": 52.04,
+      "tekstDo": 60.29
+    },
+    {
+      "od": 60.44,
+      "do": 70.53,
+      "plansza": "t09.png",
+      "tekst": "W ZT510 czujnik jest ruchomy. Górny przesuwasz w szczelinie nad przerwę, nacięcie albo znacznik, a dolny ustawiasz dokładnie pod nim. Potem powtórz kalibrację.",
+      "tekstOd": 60.79,
+      "tekstDo": 70.38
+    },
+    {
+      "od": 70.53,
+      "do": 80.11,
+      "plansza": "t10.png",
+      "tekst": "Drukarki z wyświetlaczem mogą też kalibrować się same po włączeniu albo po zamknięciu głowicy: w ustawieniu Power Up Action albo Head Close Action wybierz CALIBRATE.",
+      "tekstOd": 70.88,
+      "tekstDo": 79.96
+    },
+    {
+      "od": 80.11,
+      "do": 86.3,
+      "plansza": "t11.png",
+      "tekst": "Tak samo skalibrujesz też starsze ZT610 i ZT620 bez ekranu dotykowego.",
+      "tekstOd": 80.46,
+      "tekstDo": 86.15
+    },
+    {
+      "od": 86.3,
+      "do": 94.24,
+      "plansza": "t12.png",
+      "tekst": "Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji.",
+      "tekstOd": 86.65,
+      "tekstDo": 94.09
+    },
+    {
+      "od": 94.24,
+      "do": 109.73,
+      "plansza": "t13.png",
+      "tekst": "Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór kurierem i wycena przed naprawą. Link masz w opisie.",
+      "tekstOd": 94.59,
+      "tekstDo": 104.73
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "baner": {
+    "plansza": "t02.png",
+    "start": 1.0,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}
