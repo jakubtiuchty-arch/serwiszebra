@@ -1,5 +1,5 @@
 import React from 'react'
-import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
 
 // Banerek „Subskrybuj + dzwonek” w lewym dolnym rogu, bez lektora:
 // wjeżdża od dołu, kursor klika „Subskrybuj” (→ „Subskrybujesz”), potem dzwonek (→ pełny, kołysze się), znika.
@@ -26,7 +26,11 @@ const Kursor: React.FC = () => (
   </svg>
 )
 
-export const BanerSubskrypcji: React.FC<{ logo: string }> = ({ logo }) => {
+// Głośność efektów pod lektorem (−14 LUFS): kliknięcie słychać, dzwonek nie zagłusza mowy
+const GLOSNOSC_KLIKU = 0.6
+const GLOSNOSC_DZWONKA = 0.35
+
+export const BanerSubskrypcji: React.FC<{ logo: string; dzwieki?: { klik: string; dzwonek: string } }> = ({ logo, dzwieki }) => {
   const f = useCurrentFrame()
   const { fps, durationInFrames: d } = useVideoConfig() as { fps: number; durationInFrames: number }
   const wjazd = spring({ frame: f, fps, config: { damping: 16 } })
@@ -50,6 +54,20 @@ export const BanerSubskrypcji: React.FC<{ logo: string }> = ({ logo }) => {
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {dzwieki && (
+        <>
+          {/* wciśnięcie myszy w nagraniu zaczyna się od razu — 2 klatki przed najniższym „wciskiem” przycisku */}
+          <Sequence from={k1 - 2} durationInFrames={Math.round(fps * 0.4)} name="klik: Subskrybuj">
+            <Audio src={dzwieki.klik} volume={GLOSNOSC_KLIKU} />
+          </Sequence>
+          <Sequence from={k2 - 2} durationInFrames={Math.round(fps * 0.4)} name="klik: dzwonek">
+            <Audio src={dzwieki.klik} volume={GLOSNOSC_KLIKU} />
+          </Sequence>
+          <Sequence from={k2} durationInFrames={Math.round(fps * 1.5)} name="dzwonek">
+            <Audio src={dzwieki.dzwonek} volume={GLOSNOSC_DZWONKA} />
+          </Sequence>
+        </>
+      )}
       <div
         style={{
           position: 'absolute', left: 96, top: 850, width: 820, height: 124, transform: `translateY(${y}px)`,

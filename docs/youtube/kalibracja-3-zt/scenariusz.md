@@ -14,6 +14,15 @@
 4. **Grafika czujnika (z06)** przerobiona: dwa obrazki „✗ Czujnik na środku — znaczniki przechodzą obok” / „✓ Czujnik pod znacznikiem”, z podpisami (czujnik, czarny znacznik, szyna czujnika, kierunek etykiet).
 5. **„Odbiór kurierem”** bez „bezpłatny” (lektor, plansza z12, opis) — tylko od tego filmu, poprzednich nie przerabiamy.
 
+## Poprawki Jakuba (29.11, rano)
+
+1. Filmy w `~/Desktop/filmy-youtube` (folder wyłączony z iCloud: xattr `com.apple.fileprovider.ignore#P`).
+2. Pierwsze zdanie jako pytanie: „Czy twoja drukarka Zebra ZT wysuwa…?” — samo „Drukarka … ?” lektor czytał jak twierdzenie.
+3. „w pięciu **krokach**”, nie „dotknięciach” (lektor, plansze z02/z03, miniatura, tytuł).
+4. Grafika panelu ZT411 do poprawy jakości u Jakuba: `~/Desktop/filmy-youtube/grafika-do-poprawy/` — po jej powrocie podmienić `plansze/panel-zt411.png` i wyrenderować.
+5. Banerek z dźwiękiem kliknięcia (Subskrybuj) i dzwonka.
+6. „Wycena przed naprawą” bez „darmowa” — lektor z12 i opis.
+
 ## Sprawdzone z treścią strony
 
 - Ścieżka Menu → Print → Sensors → Manual Calibration → Start Calibration, kroki zatwierdzane przyciskiem Next, na koniec PAUSE — wpis o kalibracji i instrukcje ZT411/ZT421.
@@ -23,7 +32,7 @@
 - Power Up Action / Head Close Action → CALIBRATE, w ZT411 i ZT421 w Menu → System → Settings — wpis o kalibracji.
 - ZT610/ZT620 bez ekranu dotykowego: TOOLS → MEDIA/RIBBON CAL albo PAUSE + CANCEL 2 s — wpis i instrukcje ZT610/ZT620.
 - **Pominięte:** „PAUSE + FEED + CANCEL” dla ZT411/ZT421 — jest tylko we wpisie, instrukcje tego nie mają (KONTEKST.md, otwarte sprawy).
-- Jak w filmach 1/5 i 2/5: „kliknij film na ekranie” (film 5/5), „darmowa wycena” (na planszy „wycena przed naprawą”), „Link masz w opisie”.
+- Jak w filmach 1/5 i 2/5: „kliknij film na ekranie” (film 5/5), „wycena przed naprawą” — bez „darmowa” (29.11: „NIC NIE MA ZA DARMO”), „Link masz w opisie”.
 
 `wymowa.json`: Start Calibration, Next, Settings, Power Up Action, Head Close Action, CALIBRATE, TOOLS, MEDIA/RIBBON CAL.
 
@@ -31,7 +40,7 @@
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:08 | **z01** | Drukarka Zebra ZT wysuwa puste etykiety lub przesuwa wydruk? W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu dotknięciach. |
+| 0:00–0:08 | **z01** | Czy twoja drukarka Zebra ZT wysuwa puste etykiety albo przesuwa wydruk? W modelach z ekranem dotykowym kalibrację ręczną uruchomisz w pięciu krokach. |
 | 0:08–0:12 | **z02** | Najpierw załóż etykiety, a przy druku termotransferowym także taśmę barwiącą. |
 | 0:12–0:20 | **z03** | Na ekranie dotykowym wybierz Menu, potem Print, Sensors i Manual Calibration, a następnie dotknij Start Calibration. |
 | 0:20–0:28 | **z04** | Dalej drukarka prowadzi cię krok po kroku: otwórz głowicę, ustaw etykietę nad czujnikiem i zamknij głowicę. Każdy krok zatwierdzasz przyciskiem Next. |
@@ -42,12 +51,12 @@
 | 1:10–1:20 | **z09** | Starsze ZT610 i ZT620 bez ekranu dotykowego kalibrujesz z menu TOOLS, MEDIA/RIBBON CAL albo przytrzymując PAUSE i CANCEL przez dwie sekundy. |
 | 1:20–1:29 | **z10** | Ta sama procedura działa w modelach ZT411, ZT421 oraz ZT610 i ZT620 z ekranem dotykowym. |
 | 1:29–1:37 | **z11** | Drukarka dalej wysuwa puste etykiety albo zgłasza brak nośnika? Kliknij film na ekranie — pokazujemy w nim cztery przyczyny nieudanej kalibracji. |
-| 1:37–1:53 | **z12** | Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór kurierem i darmowa wycena przed naprawą. Link masz w opisie. |
+| 1:37–1:53 | **z12** | Przy uszkodzonym czujniku lub zużytym wałku dociskowym zgłoś drukarkę do autoryzowanego serwisu na serwis-zebry.pl: odbiór kurierem i wycena przed naprawą. Link masz w opisie. |
 
 ## YouTube
 
 **Tytuł (propozycja, w stylu Twojego tytułu do GK420):**
-Zebra ZT411 / ZT421 / ZT610 wysuwa puste etykiety? Kalibracja w 5 dotknięciach
+Zebra ZT411 / ZT421 / ZT610 wysuwa puste etykiety? Kalibracja w 5 krokach
 
 **Opis:** `opis-youtube.txt` (rozdziały z czasów plansz, każdy ≥ 10 s).
 

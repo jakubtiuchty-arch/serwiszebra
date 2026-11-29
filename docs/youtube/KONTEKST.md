@@ -1,4 +1,4 @@
-# Kontekst pracy — kanał YouTube serwis-zebry.pl (stan na 28.11.2026, wieczór: Short)
+# Kontekst pracy — kanał YouTube serwis-zebry.pl (stan na 29.11.2026, rano: poprawki 3/5)
 
 Przekazanie z sesji w chmurze do pracy lokalnej. Wszystko poniżej jest na branchu
 **`claude/fervent-curie-0rsro8`** (GitHub: jakubtiuchty-arch/serwiszebra), jeszcze **nie na `main`**.
@@ -30,7 +30,7 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/kalibracja-1-zd400-zd600/` | **Kalibracja 1/5 — ZD411, ZD421, ZD611, ZD621, ZD420, ZD620** | **gotowy, wersja 2**: 1:39, −14 LUFS, końcówka na 3 planszach (r07–r09), „Link masz w opisie”; rozdziały: SmartCal od 0:15 (rozdział < 10 s wyłącza wszystkie). Wersję 1 (36 s jednej planszy, −24,7 LUFS) trzeba podmienić na YouTube |
 | `docs/youtube/short-kalibracja-nie-pomaga/` | **Short 9:16** do kalibracji 1/5: „kalibracja nie pomaga? 3 rzeczy” | **gotowy**: lektor, 0:35, −14 LUFS, do wgrania z powiązanym filmem |
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
-| `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | gotowy: 2:00, −14 LUFS, tekst lektora napisany przez Claude ze strony i instrukcji PL, miniatura w stylu GK420 (`miniatura/plansze.html`); czeka na akceptację i wgranie |
+| `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | wersja 29.11: 1:53, −14 LUFS, wstęp jako pytanie („Czy twoja drukarka…?”), „5 kroków”, banerek z dźwiękami; **czeka na poprawioną przez Jakuba grafikę panelu** (`~/Desktop/filmy-youtube/grafika-do-poprawy/` → `plansze/panel-zt411.png`), potem render i wgranie |
 | — | Kalibracja 4/5 … 5/5 | 4/5 — do ustalenia (np. ZT230/ZT410/ZT420/ZT510, ZD220/ZD230); 5/5 = „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities |
 
 Każdy katalog filmu:
@@ -85,8 +85,12 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Wymowa** — `docs/youtube/wymowa.json`: wszystkie angielskie słowa po polsku (PAUSE → pauzę, CANCEL → kancel, FEED → fid, Sensors → sensor, STATUS → status, SmartCal → smartkal, Manual Calibration → menual kalibrejszyn, Black Mark → blek mark, Zebra Setup Utilities → Zebra setap jutilitis, serwis-zebry.pl → serwis zebry kropka pe el). **Numery modeli słownie:** ZD411 → „ZD czterysta jedenaście” (automatycznie). Plansze, SRT i opisy zostają w zapisie „jak na drukarce”. Nowe angielskie słowo w scenariuszu = dopisać do `wymowa.json`.
 - **Słownictwo:** nie „wypluwa” — „wysuwa puste etykiety”.
 - **„Odbiór kurierem”, nie „bezpłatny odbiór kurierem”** (28.11) — odbiór nie jest bezpłatny; od filmu 3/5 w lektorze, na planszach i w opisach. Starszych filmów nie przerabiamy. Strona poprawiona 29.11 (3c466e5, ed2c039): nigdzie już „bezpłatny”, regulamin §6 = przy akceptacji transport w cenie naprawy, przy rezygnacji 2 × 21 zł netto.
-- **Wstęp bez wyliczania modeli** (28.11) — „Drukarka Zebra ZT wysuwa…”; modele na planszy i pod koniec filmu.
-- **Banerek „Subskrybuj + dzwonek”** w środku filmu, w najważniejszym momencie, bez lektora: `"baner": {"plansza": "z03.png", "start": 1.0, "dlugosc": 4.5}` w `sceny.json` (komponent `wideo/src/BanerSubskrypcji.tsx`, lewy dolny róg — tam plansza musi mieć wolne miejsce).
+- **NIC NIE MA ZA DARMO** (29.11) — w lektorze, na planszach, w opisach i miniaturach żadnego „darmowy / bezpłatny / gratis / za darmo”: nie „darmowa wycena”, tylko „wycena przed naprawą”; nie „bezpłatny odbiór”, tylko „odbiór kurierem”. Starszych filmów nie przerabiamy.
+- **Wstęp bez wyliczania modeli** (28.11) — modele na planszy i pod koniec filmu.
+- **Pierwsze zdanie to pytanie z „Czy”** (29.11): „Czy twoja drukarka Zebra ZT wysuwa puste etykiety…?” — samo „Drukarka … wysuwa…?” lektor czyta jak twierdzenie, mimo znaku zapytania. Intonację sprawdzić: na końcu pytania głos ma wyraźnie iść w górę (w 3/5 ok. 96 → 204 Hz).
+- **„Kroki”, nie „dotknięcia”** (29.11): „kalibrację uruchomisz w pięciu krokach”.
+- **Gotowe filmy** do `~/Desktop/filmy-youtube/` — folder wyłączony z iCloud (`xattr -w 'com.apple.fileprovider.ignore#P' 1`, sprawdzenie: `fileproviderctl evaluate <folder>` → `isExcludedFromSync = 1`). Nie na sam Pulpit: Pulpit jest w iCloud i filmy znikają z dysku („dataless”).
+- **Banerek „Subskrybuj + dzwonek”** w środku filmu, w najważniejszym momencie, bez lektora: `"baner": {"plansza": "z03.png", "start": 1.0, "dlugosc": 4.5}` w `sceny.json` (komponent `wideo/src/BanerSubskrypcji.tsx`, lewy dolny róg — tam plansza musi mieć wolne miejsce). **Z dźwiękiem** (29.11): kliknięcie przy „Subskrybuj” i przy dzwonku + dzwonek — `"dzwieki": {"klik": "dzwieki/klik.mp3", "dzwonek": "dzwieki/dzwonek.mp3"}` w `baner`. Pliki z Epidemic Sound przez Higgsfield (`search_sound_effects` → `download_sound_effect`, kliknięcie: „Apple, Mighty Mouse, Click”, dzwonek: „Alert Chime, Bell, Bright, Positive”) — licencja na jeden film, więc **każdy film pobiera je od nowa** do własnego `dzwieki/`. **Nie do gita** (repo jest publiczne): `docs/youtube/*/dzwieki/` jest w `.gitignore`, pliki są tylko lokalnie.
 - **Przyciski i ekran zawsze w zbliżeniu**, gdy lektor o nich mówi (duży wycinek zdjęcia, w razie potrzeby powiększony w AI i sprawdzony — AI potrafi przekręcić napisy).
 - **Grafiki mają być zrozumiałe dla klienta** — schemat „źle / dobrze” z podpisami zamiast samych kształtów.
 - **„Link masz w opisie”:** gdy lektor mówi „serwis-zebry.pl”, dodaje „Link masz w opisie” (28.11), a plansza ma dopisek „Link masz w opisie ↓”. W Shortach nie — tam linki w opisie nie są klikalne (klikalny jest tylko „Powiązany film”).

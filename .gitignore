@@ -41,3 +41,6 @@ google-cloud-key.json
 
 # Python: pliki tymczasowe skryptów
 __pycache__/
+
+# Efekty dźwiękowe Epidemic Sound (licencja na film) — repo jest publiczne, pliki tylko lokalnie
+docs/youtube/*/dzwieki/

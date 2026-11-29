@@ -16,6 +16,7 @@ export interface DaneFilmu {
   sceny: Scena[]
   // nagranie lektora w katalogu filmu (np. lektor.mp3)
   lektor?: string
-  // banerek „Subskrybuj + dzwonek” (bez lektora): na której planszy, ile sekund od jej początku, jak długo
-  baner?: { plansza: string; start: number; dlugosc: number }
+  // banerek „Subskrybuj + dzwonek” (bez lektora): na której planszy, ile sekund od jej początku, jak długo;
+  // dzwieki: pliki w katalogu filmu (Epidemic Sound — licencja na jeden film, każdy film pobiera własne)
+  baner?: { plansza: string; start: number; dlugosc: number; dzwieki?: { klik: string; dzwonek: string } }
 }

@@ -83,7 +83,13 @@ export const Film: React.FC<FilmProps> = ({ katalog, dane, napisy, lektor }) => 
         if (!s) return null
         return (
           <Sequence from={Math.round((s.od + dane.baner.start) * fps)} durationInFrames={Math.round(dane.baner.dlugosc * fps)} name="baner subskrypcji">
-            <BanerSubskrypcji logo={banerLogo(katalog)} />
+            <BanerSubskrypcji
+              logo={banerLogo(katalog)}
+              dzwieki={dane.baner.dzwieki && {
+                klik: staticFile(`${katalog}/${dane.baner.dzwieki.klik}`),
+                dzwonek: staticFile(`${katalog}/${dane.baner.dzwieki.dzwonek}`),
+              }}
+            />
           </Sequence>
         )
       })()}
