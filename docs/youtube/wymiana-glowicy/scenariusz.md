@@ -48,3 +48,12 @@ Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje? [Cenn
 Opis z rozdziałami: `opis-youtube.txt`. Karty do ustawienia przy wgrywaniu: film o Zebra Setup Utilities (przy g06, 0:50, komenda odometer), „Drukarka Zebra nie drukuje — 7 przyczyn” (przy g03, 0:19). Ekran końcowy: lewa połowa g15 (2:18–2:39). Miniaturę robi Jakub (prompt w jego scenariuszu).
 
 **Tagi:** wymiana głowicy zebra, ile kosztuje wymiana głowicy zebra, białe pasy na wydruku zebra, pionowe białe linie zebra, głowica drukująca zebra cena, zużyta głowica zebra objawy, zebra printhead replacement, zebra głowica oryginał czy zamiennik, czyszczenie głowicy zebra, zebra odometer, wymiana głowicy zebra zd421, wymiana głowicy zebra zt411, wymiana głowicy zebra gk420, sklep głowice zebra, serwis drukarek zebra
+
+## Publikacja
+
+**Wgrany 29.11.2026, zaplanowany na czwartek 3.12.2026, 9:00 (GMT+1, publiczny):** https://youtu.be/mKDNDY1r8OA — kanał TAKMA (@serwis-zebry).
+**Miniatura Jakuba** (`miniatura.jpg`: „ZEBRA / WYMIANA GŁOWICY / CENNIK 2026” + ZD421, ZT411 i głowica; 1672×941 → 1280×720).
+Tytuł (propozycja 1 Jakuba), opis z `opis-youtube.txt`, napisy PL, 15 tagów (429/500), polski, nie dla dzieci, bez płatnej promocji, AI: nie.
+**Karty:** 0:20 → „Drukarka Zebra nie drukuje etykiet? 7 przyczyn” („Nie drukuje? 7 przyczyn”), 0:51 → „Zebra Setup Utilities – instrukcja krok po kroku” („Poradnik ZSU krok po kroku”; film ZSU publikuje się 1.12, więc karta działa przed premierą tego filmu).
+**Ekran końcowy:** import z filmu o ZSU, 2:22–2:39 (lewa połowa g15).
+Plik HEVC 9,3 MB (400 kb/s, audio mono 64 kb/s). Przed wgraniem w Chrome był aktywny kanał „Jakub T.” — przełączony na TAKMA.
