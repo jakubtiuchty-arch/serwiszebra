@@ -58,4 +58,11 @@ Opis z rozdziałami: `opis-youtube.txt`. Karty: film o sieci LAN i stałym IP (p
 
 ## Publikacja
 
-Nie wgrany — czeka na decyzję i miniaturę Jakuba.
+**Wgrany 29.11.2026, zaplanowany na wtorek 1.12.2026, 9:00 (GMT+1, publiczny):** https://youtu.be/ORTmC4ThMvk — kanał TAKMA (@serwis-zebry).
+**Miniatura Jakuba** (`miniatura.jpg` = `~/Downloads/zsu.png` → 1280×720: „ZEBRA SETUP UTILITIES / KONFIGURACJA DRUKARKI / USB • SIEĆ • ZPL”).
+Tytuł (propozycja 1 Jakuba), opis z `opis-youtube.txt`, napisy PL, 10 tagów, polski, Nauka i technika, nie dla dzieci, bez płatnej promocji, AI: nie.
+**Karty:** 0:59 → „Jak podłączyć drukarkę Zebra do sieci LAN i ustawić stałe IP (ZD411, ZD421, ZD611, ZD621)” („Stałe IP krok po kroku”), 1:23 → „Jak skalibrować drukarkę Zebra ZD421 / ZD621 / ZD620?” („Kalibracja krok po kroku”).
+**Ekran końcowy:** import z „7 przyczyn”, przesunięty na 3:03–3:20 (lewa połowa u22; od 3:00 widać jeszcze planszę z modelami).
+Plik HEVC 9,3 MB (305 kb/s, audio mono 64 kb/s).
+
+**Tagi:** zebra setup utilities, zsu zebra, zebra setup utilities instrukcja, zebra setup utilities pobierz, drukarka zebra stałe ip, kalibracja drukarki zebra, komendy zpl zebra, open communication with printer, aktualizacja firmware zebra, zebra nie widzi drukarki usb
