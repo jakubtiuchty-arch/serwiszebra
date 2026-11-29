@@ -53,6 +53,10 @@ Opis z rozdziałami: `opis-youtube.txt`. Karty: film o Zebra Setup Utilities (pr
 ## Publikacja
 
 **Wgrany 29.11.2026, zaplanowany na środę 2.12.2026, 9:00 (GMT+1, publiczny):** https://youtu.be/-usafOVB8-E — kanał TAKMA (@serwis-zebry).
+**29.11.2026, wieczorem:** opis na YouTube podmieniony na wersję z `opis-youtube.txt`: link do własnego podglądu
+https://www.serwis-zebry.pl/podglad-zpl zamiast labelary.com, rozdział 02:08 „Testowanie kodu bez drukarki…”
+(polecenie Jakuba: „podlinkuj to w filmie o ZPL zamiast Labelary”). Lektor (2:08–2:15), napisy i plansza p16
+nadal mówią o Labelary.com — zmiana wymagałaby nowego zdania lektora, przerenderowania i ponownego wgrania filmu.
 **Miniatura Jakuba** (`miniatura.jpg` = `~/Downloads/zpl.png` → 1280×720: „ZEBRA / PROGRAMOWANIE ETYKIET / ZPL” + kod i etykieta).
 Tytuł (propozycja 1 Jakuba), opis z `opis-youtube.txt`, napisy PL, 10 tagów, polski, Nauka i technika, nie dla dzieci, bez płatnej promocji, AI: nie.
 **Karty:** 2:16 → „Zebra Setup Utilities – instrukcja krok po kroku” („Poradnik ZSU krok po kroku”; do 1.12 film ZSU jest prywatny, więc karta pokaże się po jego publikacji), 2:22 → „Drukarka Zebra nie drukuje etykiet? 7 przyczyn” („Nie drukuje? 7 przyczyn”).
