@@ -1,7 +1,7 @@
 {
   "tytul": "Zebra GK420d / GK420t czerwona dioda – co oznacza mruganie i jak naprawić?",
   "uwagi": "Film o diodzie GK420 (scenariusz Jakuba 29.11, d01–d07). Znaczenia diody i tryby FEED sprawdzone z instrukcją Zebra GK420d/GK420t (tabela Status Light Descriptions and Error Resolutions, Feed Button Modes) — dekoder z wpisu i scenariusza poprawiony: nie ma ciągłej czerwonej, otwarta pokrywa = migająca czerwona, przegrzanie = migająca pomarańczowa. Części ze sklepu serwis-zebry.pl (29.11.2026). Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
-  "koniec": 186,
+  "koniec": 184.82,
   "baner": {
     "plansza": "d09.png",
     "start": 1,
@@ -13,155 +13,155 @@
   },
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14,
+  "glosnoscLektora": -14.0,
   "sceny": [
     {
-      "od": 0,
-      "do": 9.92,
+      "od": 0.0,
+      "do": 9.91,
       "plansza": "d01.png",
       "tekst": "Czy w twojej drukarce Zebra GK420 mruga czerwona dioda? Ta drukarka ma tylko jedną lampkę, więc zobacz, co znaczą jej kolory i mignięcia i jak naprawić każdy błąd.",
-      "tekstOd": 0,
-      "tekstDo": 9.77
+      "tekstOd": 0.0,
+      "tekstDo": 9.76
     },
     {
-      "od": 9.92,
-      "do": 16.27,
+      "od": 9.91,
+      "do": 16.24,
       "plansza": "d02.png",
       "tekst": "Na ekranie masz ściągawkę wszystkich sygnałów z instrukcji Zebry. Omówimy je po kolei, zaczynając od najczęstszego.",
-      "tekstOd": 10.27,
-      "tekstDo": 16.12
+      "tekstOd": 10.26,
+      "tekstDo": 16.09
     },
     {
-      "od": 16.27,
-      "do": 26.1,
+      "od": 16.24,
+      "do": 25.72,
       "plansza": "d03.png",
       "tekst": "Migająca czerwona dioda oznacza, że drukarka się zatrzymała. Skończyły się etykiety, w GK420t skończyła się taśma barwiąca, albo pokrywa nie jest domknięta.",
-      "tekstOd": 16.62,
-      "tekstDo": 25.95
+      "tekstOd": 16.59,
+      "tekstDo": 25.57
     },
     {
-      "od": 26.1,
-      "do": 34.2,
+      "od": 25.72,
+      "do": 33.36,
       "plansza": "d04.png",
       "tekst": "Załóż nową rolkę, a w GK420t także taśmę. Zatrzaśnij pokrywę, aż kliknie, i naciśnij FEED, żeby wznowić druk.",
-      "tekstOd": 26.45,
-      "tekstDo": 34.05
+      "tekstOd": 26.07,
+      "tekstDo": 33.21
     },
     {
-      "od": 34.2,
-      "do": 43.72,
+      "od": 33.36,
+      "do": 42.79,
       "plansza": "d05.png",
-      "tekst": "Etykiety są, a dioda dalej mruga? Czujnik etykiet mógł się rozkalibrować. Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch mignięciach.",
-      "tekstOd": 34.55,
-      "tekstDo": 43.57
+      "tekst": "Etykiety założone, a dioda dalej mruga? Czujnik etykiet mógł się rozkalibrować. Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch mignięciach.",
+      "tekstOd": 33.71,
+      "tekstDo": 42.64
     },
     {
-      "od": 43.72,
-      "do": 48.55,
+      "od": 42.79,
+      "do": 47.61,
       "plansza": "d06.png",
       "tekst": "Kalibrację krok po kroku pokazujemy w osobnym filmie, znajdziesz go w karcie w rogu ekranu.",
-      "tekstOd": 44.07,
-      "tekstDo": 48.4
+      "tekstOd": 43.14,
+      "tekstDo": 47.46
     },
     {
-      "od": 48.55,
-      "do": 54.03,
+      "od": 47.61,
+      "do": 53.08,
       "plansza": "d06.png",
       "tekst": "Masz etykiety z czarnym znacznikiem zamiast przerw? W sterowniku ustaw czujnik na Mark Sensing.",
-      "tekstOd": 48.9,
-      "tekstDo": 53.88
+      "tekstOd": 47.96,
+      "tekstDo": 52.93
     },
     {
-      "od": 54.03,
-      "do": 62.82,
+      "od": 53.08,
+      "do": 61.86,
       "plansza": "d07.png",
       "tekst": "A jeśli pokrywa jest domknięta, etykiety leżą dobrze, a dioda dalej mruga na czerwono, może być uszkodzony czujnik otwarcia głowicy. To już naprawa w serwisie.",
-      "tekstOd": 54.38,
-      "tekstDo": 62.67
+      "tekstOd": 53.43,
+      "tekstDo": 61.71
     },
     {
-      "od": 62.82,
-      "do": 70.82,
+      "od": 61.86,
+      "do": 69.85,
       "plansza": "d08.png",
       "tekst": "Migająca pomarańczowa dioda to przegrzana głowica. Drukarka sama wstrzyma druk i wznowi go, gdy głowica ostygnie, więc po prostu poczekaj.",
-      "tekstOd": 63.17,
-      "tekstDo": 70.67
+      "tekstOd": 62.21,
+      "tekstDo": 69.7
     },
     {
-      "od": 70.82,
-      "do": 79.1,
+      "od": 69.85,
+      "do": 78.12,
       "plansza": "d09.png",
       "tekst": "Jeśli to się powtarza, obniż w sterowniku zaczernienie, czyli Darkness, i prędkość druku. Nie stawiaj też drukarki przy grzejniku ani w pełnym słońcu.",
-      "tekstOd": 71.17,
-      "tekstDo": 78.95
+      "tekstOd": 70.2,
+      "tekstDo": 77.97
     },
     {
-      "od": 79.1,
-      "do": 88.78,
+      "od": 78.12,
+      "do": 87.77,
       "plansza": "d10.png",
       "tekst": "Ciągła pomarańczowa dioda przez około dziesięć sekund po włączeniu to normalny start. Jeśli nie gaśnie zaraz po włączeniu, drukarka nie przeszła testu startowego i potrzebuje serwisu.",
-      "tekstOd": 79.45,
-      "tekstDo": 88.63
+      "tekstOd": 78.47,
+      "tekstDo": 87.62
     },
     {
-      "od": 88.78,
-      "do": 98.8,
+      "od": 87.77,
+      "do": 97.76,
       "plansza": "d11.png",
       "tekst": "Zaświeciła się po drukowaniu? To błąd pamięci albo za gorąca głowica. Wyłącz drukarkę na co najmniej pięć minut i włącz ponownie. Jeśli światło zostaje, potrzebny jest serwis.",
-      "tekstOd": 89.13,
-      "tekstDo": 98.65
+      "tekstOd": 88.12,
+      "tekstDo": 97.61
     },
     {
-      "od": 98.8,
-      "do": 109.4,
+      "od": 97.76,
+      "do": 108.36,
       "plansza": "d12.png",
       "tekst": "Dwie sekwencje oznaczają naprawę w serwisie. Zielona i czerwona na przemian: pamięć flash nie jest zaprogramowana. Czerwona, czerwona, zielona: krytyczna awaria głowicy albo silnika.",
-      "tekstOd": 99.15,
-      "tekstDo": 109.25
+      "tekstOd": 98.11,
+      "tekstDo": 108.21
     },
     {
-      "od": 109.4,
-      "do": 118.91,
+      "od": 108.36,
+      "do": 117.85,
       "plansza": "d13.png",
       "tekst": "Zanim wyślesz drukarkę, sprawdź jedno. Jeśli ktoś włączył ją z wciśniętym FEED, dioda najpierw szybko miga na czerwono, a potem powoli, na przemian na czerwono i zielono.",
-      "tekstOd": 109.75,
-      "tekstDo": 118.76
+      "tekstOd": 108.71,
+      "tekstDo": 117.7
     },
     {
-      "od": 118.91,
-      "do": 125.7,
+      "od": 117.85,
+      "do": 124.65,
       "plansza": "d14.png",
       "tekst": "To nie awaria, tylko tryb wgrywania firmware. Wyłącz drukarkę i włącz ją ponownie, tym razem bez trzymania przycisku.",
-      "tekstOd": 119.26,
-      "tekstDo": 125.55
+      "tekstOd": 118.2,
+      "tekstDo": 124.5
     },
     {
-      "od": 125.7,
-      "do": 137.65,
+      "od": 124.65,
+      "do": 136.59,
       "plansza": "d15.png",
       "tekst": "Czerwona, pomarańczowa i zielona po kolei to też nie awaria. Drukarka porządkuje pamięć, na przykład po resecie do ustawień fabrycznych. Nie wyłączaj jej wtedy, bo możesz ją uszkodzić. Poczekaj, nawet kilka minut.",
-      "tekstOd": 126.05,
-      "tekstDo": 137.5
+      "tekstOd": 125.0,
+      "tekstDo": 136.44
     },
     {
-      "od": 137.65,
-      "do": 147.69,
+      "od": 136.59,
+      "do": 146.61,
       "plansza": "d16.png",
       "tekst": "Dioda w ogóle nie świeci? Drukarka nie dostaje prądu. Sprawdź włącznik z tyłu, kabel w gniazdku i wtyk zasilacza w drukarce. Odłącz kabel na trzydzieści sekund i spróbuj ponownie.",
-      "tekstOd": 138,
-      "tekstDo": 147.54
+      "tekstOd": 136.94,
+      "tekstDo": 146.46
     },
     {
-      "od": 147.69,
-      "do": 154.51,
+      "od": 146.61,
+      "do": 153.4,
       "plansza": "d17.png",
       "tekst": "Nadal nic? Wtedy często winny jest zasilacz. To zewnętrzna kostka, więc wymienisz ją sam, bez otwierania drukarki.",
-      "tekstOd": 148.04,
-      "tekstDo": 154.36
+      "tekstOd": 146.96,
+      "tekstDo": 153.25
     },
     {
-      "od": 154.51,
-      "do": 160.73,
+      "od": 153.4,
+      "do": 159.6,
       "plansza": "d18.png",
       "tekst": "Te same sygnały diody mają wszystkie drukarki z tej serii, także GX420. Modele widzisz na ekranie.",
       "elementy": [
@@ -194,24 +194,24 @@
           "h": 168
         }
       ],
-      "tekstOd": 154.86,
-      "tekstDo": 160.58
+      "tekstOd": 153.75,
+      "tekstDo": 159.45
     },
     {
-      "od": 160.73,
-      "do": 170.05,
+      "od": 159.6,
+      "do": 168.89,
       "plansza": "d19.png",
       "tekst": "Zebra zakończyła już produkcję serii GK420, ale nadal ją naprawiamy, a oryginalną głowicę albo zasilacz zamówisz w naszym sklepie. Link masz w opisie.",
-      "tekstOd": 161.08,
-      "tekstDo": 169.9
+      "tekstOd": 159.95,
+      "tekstDo": 168.74
     },
     {
-      "od": 170.05,
-      "do": 186,
+      "od": 168.89,
+      "do": 184.82,
       "plansza": "d20.png",
       "tekst": "A gdy dioda nie gaśnie, zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie.",
-      "tekstOd": 170.4,
-      "tekstDo": 181
+      "tekstOd": 169.24,
+      "tekstDo": 179.82
     }
   ]
 }

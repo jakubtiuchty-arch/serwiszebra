@@ -18,12 +18,12 @@ https://www.serwis-zebry.pl/blog/zebra-gk420-czerwona-dioda-diagnostyka
 ⏱️ Rozdziały:
 00:00 Dioda w Zebra GK420 – ściągawka wszystkich sygnałów
 00:17 Migająca czerwona – brak etykiet, taśmy (Ribbon Out) lub otwarta pokrywa (Head Open)
-00:35 Dalej mruga? Kalibracja (FEED, 2 mignięcia), czarny znacznik, czujnik pokrywy
-01:03 Migająca pomarańczowa – przegrzana głowica
-01:20 Ciągła pomarańczowa – start, test startowy, błąd pamięci
-01:39 Sekwencje kolorów – serwis, tryb wgrywania firmware, porządkowanie pamięci
-02:18 Dioda nie świeci – zasilanie i zasilacz
-02:35 Seria GK420 / GX420, części w sklepie i serwis Zebra
+00:34 Dalej mruga? Kalibracja (FEED, 2 mignięcia), czarny znacznik, czujnik pokrywy
+01:02 Migająca pomarańczowa – przegrzana głowica
+01:19 Ciągła pomarańczowa – start, test startowy, błąd pamięci
+01:38 Sekwencje kolorów – serwis, tryb wgrywania firmware, porządkowanie pamięci
+02:17 Dioda nie świeci – zasilanie i zasilacz
+02:34 Seria GK420 / GX420, części w sklepie i serwis Zebra
 
 🖨️ Modele: Zebra GK420d, GK420t, GX420d, GX420t.
 

@@ -9819,7 +9819,7 @@ To **najczęstszy sygnał** w serii GK420.
 
 **Krok 2: Wykonaj kalibrację (Smart Calibration)**
 
-Etykiety są, a dioda dalej miga? Czujnik mógł się rozkalibrować - kalibracja to najważniejsza procedura dla serii GK420.
+Etykiety założone, a dioda dalej miga? Czujnik mógł się rozkalibrować - kalibracja to najważniejsza procedura dla serii GK420.
 
 1. Upewnij się, że etykiety są załadowane, a pokrywa zamknięta
 2. **Włącz** drukarkę i poczekaj, aż dioda zaświeci na zielono
