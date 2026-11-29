@@ -1,0 +1,231 @@
+{
+  "tytul": "Drukarka Zebra nie drukuje — 7 najczęstszych przyczyn",
+  "uwagi": "Film-hub diagnostyczny. Scenariusz Jakuba (strategia: od najczęstszych przyczyn 35% → 2%), sprawdzony z wpisem drukarka-zebra-nie-drukuje-przyczyny-rozwiazania; poprawki: pytanie z „Czy”, kalibracja wg modeli, bez „IPA”, bez „bezpłatnej diagnostyki”. Czasy z lektora (ElevenLabs Piotr, eleven_v4, wersja 1 z 2), lektor-tempo.py.",
+  "koniec": 189.98,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 9.54,
+      "plansza": "n01.png",
+      "tekst": "Czy twoja drukarka Zebra przestała drukować albo drukuje puste etykiety? Oto siedem najczęstszych przyczyn — od najprostszych, które rozwiążesz w dwie minuty, po usterki do serwisu.",
+      "tekstOd": 0.0,
+      "tekstDo": 9.39
+    },
+    {
+      "od": 9.54,
+      "do": 19.31,
+      "plansza": "n02.png",
+      "tekst": "Numer jeden, aż trzydzieści pięć procent przypadków: odwrotnie założona taśma barwiąca, czyli ribbon. Etykiety wychodzą puste albo drukarka zgłasza błąd Ribbon Out.",
+      "tekstOd": 9.89,
+      "tekstDo": 19.16
+    },
+    {
+      "od": 19.31,
+      "do": 26.89,
+      "plansza": "n03.png",
+      "tekst": "Otwórz pokrywę i sprawdź, czy taśma nie jest zerwana, czy przechodzi pod głowicą i czy strona barwiąca jest skierowana w dół, do etykiety.",
+      "tekstOd": 19.66,
+      "tekstDo": 26.74
+    },
+    {
+      "od": 26.89,
+      "do": 33.27,
+      "plansza": "n04.png",
+      "tekst": "Szybki test: przyłóż białą kartkę do taśmy i przetrzyj palcem. Strona, która brudzi, musi dotykać etykiety.",
+      "tekstOd": 27.24,
+      "tekstDo": 33.12
+    },
+    {
+      "od": 33.27,
+      "do": 42.56,
+      "plansza": "n05.png",
+      "tekst": "Numer dwa, dwadzieścia pięć procent zgłoszeń: rozkalibrowany czujnik etykiet. Drukarka szuka początku etykiety, przesuwa wydruk albo wysuwa puste etykiety.",
+      "tekstOd": 33.62,
+      "tekstDo": 42.41
+    },
+    {
+      "od": 42.56,
+      "do": 55.75,
+      "plansza": "n06.png",
+      "tekst": "Zrób kalibrację: w ZD421 i ZD621 przytrzymaj PAUSE i CANCEL przez dwie sekundy, a w GK420 i ZD220 przytrzymaj FEED i puść po dwóch mignięciach.",
+      "tekstOd": 42.91,
+      "tekstDo": 55.6
+    },
+    {
+      "od": 55.75,
+      "do": 62.26,
+      "plansza": "n07.png",
+      "tekst": "Jeśli to nie pomaga, przedmuchaj czujnik sprężonym powietrzem albo uruchom Calibrate Media w Zebra Setup Utilities.",
+      "tekstOd": 56.1,
+      "tekstDo": 62.11
+    },
+    {
+      "od": 62.26,
+      "do": 70.97,
+      "plansza": "n08.png",
+      "tekst": "Numer trzy, piętnaście procent: zabrudzona lub zużyta głowica. Rozpoznasz to po pionowych białych liniach albo bladym wydruku mimo nowej taśmy.",
+      "tekstOd": 62.61,
+      "tekstDo": 70.82
+    },
+    {
+      "od": 70.97,
+      "do": 77.0,
+      "plansza": "n09.png",
+      "tekst": "Wyłącz drukarkę i przetrzyj głowicę 99-procentowym alkoholem albo kartą czyszczącą Zebra.",
+      "tekstOd": 71.32,
+      "tekstDo": 76.85
+    },
+    {
+      "od": 77.0,
+      "do": 84.89,
+      "plansza": "n10.png",
+      "tekst": "Głowica to część eksploatacyjna o żywotności od miliona do trzech milionów centymetrów wydruku. Jeśli czyszczenie nie pomaga, trzeba ją wymienić.",
+      "tekstOd": 77.35,
+      "tekstDo": 84.74
+    },
+    {
+      "od": 84.89,
+      "do": 92.35,
+      "plansza": "n11.png",
+      "tekst": "Numer cztery, dziesięć procent: sterowniki. Drukarka jest widoczna w systemie, ale dokumenty wiszą w kolejce i nic się nie dzieje.",
+      "tekstOd": 85.24,
+      "tekstDo": 92.2
+    },
+    {
+      "od": 92.35,
+      "do": 99.24,
+      "plansza": "n12.png",
+      "tekst": "Odinstaluj stare sterowniki, zainstaluj najnowsze ZDesigner, zrestartuj komputer i ustaw drukarkę jako domyślną.",
+      "tekstOd": 92.7,
+      "tekstDo": 99.09
+    },
+    {
+      "od": 99.24,
+      "do": 106.46,
+      "plansza": "n13.png",
+      "tekst": "Numer pięć, kolejne dziesięć procent: zły format etykiety. Wydruk jest ucięty albo między etykietami wychodzą puste.",
+      "tekstOd": 99.59,
+      "tekstDo": 106.31
+    },
+    {
+      "od": 106.46,
+      "do": 113.71,
+      "plansza": "n14.png",
+      "tekst": "Zmierz etykietę linijką, wpisz dokładne wymiary w sterowniku i sprawdź typ czujnika: Gap, Black Mark albo Continuous.",
+      "tekstOd": 106.81,
+      "tekstDo": 113.56
+    },
+    {
+      "od": 113.71,
+      "do": 120.85,
+      "plansza": "n15.png",
+      "tekst": "Numer sześć, trzy procent: błąd aplikacji albo języka drukarki. Drukarka reaguje, ale etykieta wychodzi czysta.",
+      "tekstOd": 114.06,
+      "tekstDo": 120.7
+    },
+    {
+      "od": 120.85,
+      "do": 130.24,
+      "plansza": "n16.png",
+      "tekst": "Sprawdź, czy drukarka pracuje w języku ZPL, a nie EPL, i wyślij krótki kod testowy, na przykład z Zebra Setup Utilities. Gotowy kod masz w opisie.",
+      "tekstOd": 121.2,
+      "tekstDo": 130.09
+    },
+    {
+      "od": 130.24,
+      "do": 142.15,
+      "plansza": "n17.png",
+      "tekst": "Numer siedem, dwa procent: zasilanie i kable. Jeśli drukarka nie reaguje albo diody nie świecą, sprawdź gniazdko, wymień kabel USB lub sieciowy i odłącz drukarkę od prądu na trzydzieści sekund.",
+      "tekstOd": 130.59,
+      "tekstDo": 142.0
+    },
+    {
+      "od": 142.15,
+      "do": 148.09,
+      "plansza": "n18.png",
+      "tekst": "W serii ZD używaj oryginalnego zasilacza — zamiennik o za małej mocy może powodować problemy.",
+      "tekstOd": 142.5,
+      "tekstDo": 147.94
+    },
+    {
+      "od": 148.09,
+      "do": 160.95,
+      "plansza": "n19.png",
+      "tekst": "Ta lista działa we wszystkich modelach: od biurkowych ZD421, ZD220 i GK420, przez przemysłowe ZT411 i ZT230, po mobilne ZQ.",
+      "elementy": [
+        {
+          "src": "plansze/anim/n19-1.png",
+          "x": 80,
+          "y": 334.03,
+          "w": 258.13,
+          "h": 154
+        },
+        {
+          "src": "plansze/anim/n19-2.png",
+          "x": 274.13,
+          "y": 334.03,
+          "w": 265.7,
+          "h": 154
+        },
+        {
+          "src": "plansze/anim/n19-3.png",
+          "x": 475.83,
+          "y": 334.03,
+          "w": 271.05,
+          "h": 154
+        },
+        {
+          "src": "plansze/anim/n19-4.png",
+          "x": 682.88,
+          "y": 334.03,
+          "w": 244.61,
+          "h": 154
+        },
+        {
+          "src": "plansze/anim/n19-5.png",
+          "x": 863.48,
+          "y": 334.03,
+          "w": 264.69,
+          "h": 154
+        },
+        {
+          "src": "plansze/anim/n19-6.png",
+          "x": 1064.17,
+          "y": 334.03,
+          "w": 188.5,
+          "h": 154
+        }
+      ],
+      "tekstOd": 148.44,
+      "tekstDo": 160.8
+    },
+    {
+      "od": 160.95,
+      "do": 169.4,
+      "plansza": "n20.png",
+      "tekst": "Kiedy oddać drukarkę do serwisu? Gdy głowica jest fizycznie uszkodzona, mechanizm nie podaje etykiet, płyta główna zgłasza błędy albo usterka wraca.",
+      "tekstOd": 161.3,
+      "tekstDo": 169.25
+    },
+    {
+      "od": 169.4,
+      "do": 189.98,
+      "plansza": "n21.png",
+      "tekst": "Naprawy zaczynają się od stu pięćdziesięciu złotych, a wymiana głowicy kosztuje od czterystu pięćdziesięciu do dwóch tysięcy czterystu złotych, zależnie od modelu. Zgłoś drukarkę na serwis-zebry.pl: odbiór kurierem, wycena przed naprawą i dwanaście miesięcy gwarancji. Link masz w opisie.",
+      "tekstOd": 169.75,
+      "tekstDo": 184.98
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "baner": {
+    "plansza": "n05.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

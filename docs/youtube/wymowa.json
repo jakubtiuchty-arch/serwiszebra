@@ -25,6 +25,15 @@
     "Head Close Action": "hed kloz ekszyn",
     "CALIBRATE": "kalibrejt",
     "TOOLS": "tuls",
-    "MEDIA/RIBBON CAL": "media ribon kal"
+    "MEDIA/RIBBON CAL": "media ribon kal",
+    "Ribbon Out": "ribon aut",
+    "ribbon": "ribon",
+    "Calibrate Media": "kalibrejt media",
+    "ZDesigner": "zet dizajner",
+    "ZPL": "zet pe el",
+    "EPL": "e pe el",
+    "Continuous": "kontinjuus",
+    "ZQ": "zet ku",
+    "USB": "u es be"
   }
 }

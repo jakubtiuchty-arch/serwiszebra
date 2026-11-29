@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:03,727
+Czy twoja drukarka Zebra przestała drukować albo drukuje puste etykiety?
+
+2
+00:00:03,777 --> 00:00:08,186
+Oto siedem najczęstszych przyczyn — od najprostszych, które rozwiążesz w dwie minuty,
+
+3
+00:00:08,236 --> 00:00:09,340
+po usterki do serwisu.
+
+4
+00:00:09,890 --> 00:00:14,246
+Numer jeden, aż trzydzieści pięć procent przypadków: odwrotnie założona taśma
+
+5
+00:00:14,296 --> 00:00:15,562
+barwiąca, czyli ribbon.
+
+6
+00:00:15,612 --> 00:00:19,110
+Etykiety wychodzą puste albo drukarka zgłasza błąd Ribbon Out.
+
+7
+00:00:19,660 --> 00:00:22,349
+Otwórz pokrywę i sprawdź, czy taśma nie jest zerwana,
+
+8
+00:00:22,399 --> 00:00:26,690
+czy przechodzi pod głowicą i czy strona barwiąca jest skierowana w dół, do etykiety.
+
+9
+00:00:27,240 --> 00:00:30,629
+Szybki test: przyłóż białą kartkę do taśmy i przetrzyj palcem.
+
+10
+00:00:30,679 --> 00:00:33,070
+Strona, która brudzi, musi dotykać etykiety.
+
+11
+00:00:33,620 --> 00:00:37,965
+Numer dwa, dwadzieścia pięć procent zgłoszeń: rozkalibrowany czujnik etykiet.
+
+12
+00:00:38,015 --> 00:00:42,360
+Drukarka szuka początku etykiety, przesuwa wydruk albo wysuwa puste etykiety.
+
+13
+00:00:42,910 --> 00:00:49,920
+Zrób kalibrację: w ZD421 i ZD621 przytrzymaj PAUSE i CANCEL przez dwie sekundy,
+
+14
+00:00:49,970 --> 00:00:55,550
+a w GK420 i ZD220 przytrzymaj FEED i puść po dwóch mignięciach.
+
+15
+00:00:56,100 --> 00:01:00,478
+Jeśli to nie pomaga, przedmuchaj czujnik sprężonym powietrzem albo uruchom Calibrate
+
+16
+00:01:00,528 --> 00:01:02,060
+Media w Zebra Setup Utilities.
+
+17
+00:01:02,610 --> 00:01:06,145
+Numer trzy, piętnaście procent: zabrudzona lub zużyta głowica.
+
+18
+00:01:06,195 --> 00:01:10,770
+Rozpoznasz to po pionowych białych liniach albo bladym wydruku mimo nowej taśmy.
+
+19
+00:01:11,320 --> 00:01:16,423
+Wyłącz drukarkę i przetrzyj głowicę 99-procentowym alkoholem albo kartą czyszczącą
+
+20
+00:01:16,473 --> 00:01:16,800
+Zebra.
+
+21
+00:01:17,350 --> 00:01:21,124
+Głowica to część eksploatacyjna o żywotności od miliona do trzech milionów
+
+22
+00:01:21,174 --> 00:01:22,158
+centymetrów wydruku.
+
+23
+00:01:22,208 --> 00:01:24,690
+Jeśli czyszczenie nie pomaga, trzeba ją wymienić.
+
+24
+00:01:25,240 --> 00:01:27,528
+Numer cztery, dziesięć procent: sterowniki.
+
+25
+00:01:27,578 --> 00:01:29,377
+Drukarka jest widoczna w systemie,
+
+26
+00:01:29,427 --> 00:01:32,150
+ale dokumenty wiszą w kolejce i nic się nie dzieje.
+
+27
+00:01:32,700 --> 00:01:36,104
+Odinstaluj stare sterowniki, zainstaluj najnowsze ZDesigner,
+
+28
+00:01:36,154 --> 00:01:39,040
+zrestartuj komputer i ustaw drukarkę jako domyślną.
+
+29
+00:01:39,590 --> 00:01:42,929
+Numer pięć, kolejne dziesięć procent: zły format etykiety.
+
+30
+00:01:42,979 --> 00:01:46,260
+Wydruk jest ucięty albo między etykietami wychodzą puste.
+
+31
+00:01:46,810 --> 00:01:48,169
+Zmierz etykietę linijką,
+
+32
+00:01:48,219 --> 00:01:51,925
+wpisz dokładne wymiary w sterowniku i sprawdź typ czujnika: Gap,
+
+33
+00:01:51,975 --> 00:01:53,510
+Black Mark albo Continuous.
+
+34
+00:01:54,060 --> 00:01:57,813
+Numer sześć, trzy procent: błąd aplikacji albo języka drukarki.
+
+35
+00:01:57,863 --> 00:02:00,650
+Drukarka reaguje, ale etykieta wychodzi czysta.
+
+36
+00:02:01,200 --> 00:02:06,274
+Sprawdź, czy drukarka pracuje w języku ZPL, a nie EPL, i wyślij krótki kod testowy,
+
+37
+00:02:06,324 --> 00:02:08,497
+na przykład z Zebra Setup Utilities.
+
+38
+00:02:08,547 --> 00:02:10,040
+Gotowy kod masz w opisie.
+
+39
+00:02:10,590 --> 00:02:13,228
+Numer siedem, dwa procent: zasilanie i kable.
+
+40
+00:02:13,278 --> 00:02:17,231
+Jeśli drukarka nie reaguje albo diody nie świecą, sprawdź gniazdko,
+
+41
+00:02:17,281 --> 00:02:21,950
+wymień kabel USB lub sieciowy i odłącz drukarkę od prądu na trzydzieści sekund.
+
+42
+00:02:22,500 --> 00:02:27,358
+W serii ZD używaj oryginalnego zasilacza — zamiennik o za małej mocy może powodować
+
+43
+00:02:27,408 --> 00:02:27,890
+problemy.
+
+44
+00:02:28,440 --> 00:02:35,988
+Ta lista działa we wszystkich modelach: od biurkowych ZD421, ZD220 i GK420,
+
+45
+00:02:36,038 --> 00:02:40,750
+przez przemysłowe ZT411 i ZT230, po mobilne ZQ.
+
+46
+00:02:41,300 --> 00:02:42,992
+Kiedy oddać drukarkę do serwisu?
+
+47
+00:02:43,042 --> 00:02:46,695
+Gdy głowica jest fizycznie uszkodzona, mechanizm nie podaje etykiet,
+
+48
+00:02:46,745 --> 00:02:49,200
+płyta główna zgłasza błędy albo usterka wraca.
+
+49
+00:02:49,750 --> 00:02:52,498
+Naprawy zaczynają się od stu pięćdziesięciu złotych,
+
+50
+00:02:52,548 --> 00:02:56,858
+a wymiana głowicy kosztuje od czterystu pięćdziesięciu do dwóch tysięcy czterystu
+
+51
+00:02:56,908 --> 00:02:58,364
+złotych, zależnie od modelu.
+
+52
+00:02:58,414 --> 00:03:01,109
+Zgłoś drukarkę na serwis-zebry.pl: odbiór kurierem,
+
+53
+00:03:01,159 --> 00:03:03,907
+wycena przed naprawą i dwanaście miesięcy gwarancji.
+
+54
+00:03:03,957 --> 00:03:04,930
+Link masz w opisie.

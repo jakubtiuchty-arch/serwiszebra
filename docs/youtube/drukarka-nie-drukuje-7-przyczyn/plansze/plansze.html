@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — drukarka Zebra nie drukuje, 7 przyczyn</title>
+<style>
+  :root {
+    --navy: #0a1228;
+    --navy2: #121f45;
+    --cyan: #22d3ee;
+    --green: #a3e635;
+    --yellow: #facc15;
+    --text: #ffffff;
+    --muted: #b8c4dc;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide {
+    width: 1920px; height: 1080px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(900px 600px at 78% 30%, rgba(34, 211, 238, 0.16), transparent 70%),
+      radial-gradient(700px 500px at 12% 92%, rgba(163, 230, 53, 0.10), transparent 70%),
+      linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color: var(--text);
+    padding: 96px 120px;
+    display: flex; flex-direction: column;
+    margin-bottom: 40px;
+  }
+  /* cienkie „wyładowania" jak w miniaturach v4 — tylko akcent na krawędzi */
+  .slide::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(115deg, transparent 0 86%, rgba(34, 211, 238, 0.55) 86.2%, transparent 86.6%),
+      linear-gradient(100deg, transparent 0 91%, rgba(163, 230, 53, 0.45) 91.15%, transparent 91.5%),
+      linear-gradient(125deg, transparent 0 95%, rgba(250, 204, 21, 0.4) 95.1%, transparent 95.4%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+  .kicker { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
+  .brand { display: flex; align-items: center; gap: 16px; background: #fff; color: #111; border-radius: 999px; padding: 10px 26px 10px 22px; font-size: 22px; font-weight: 600; }
+  .brand img { height: 34px; }
+  .brand img.takma { height: 40px; }
+  .brand img.zebra { height: 36px; padding-left: 18px; border-left: 2px solid #e5e7eb; }
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+  .badge { align-self: flex-start; width: fit-content; font-size: 30px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); background: var(--cyan); border-radius: 14px; padding: 10px 24px; margin-bottom: 34px; }
+  .badge.green { background: var(--green); }
+  .badge.yellow { background: var(--yellow); }
+  h1 { font-size: 96px; font-weight: 800; line-height: 1.04; letter-spacing: -0.02em; }
+  h2 { font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -0.015em; }
+  .sub { font-size: 40px; line-height: 1.4; color: var(--muted); margin-top: 30px; max-width: 1500px; }
+  .hl { color: var(--cyan); }
+  .hl-g { color: var(--green); }
+  .hl-y { color: var(--yellow); }
+  .row { display: flex; gap: 80px; align-items: center; }
+  .codecard {
+    background: var(--card); border-radius: 28px; padding: 40px 56px;
+    box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.85), 0 0 80px rgba(34, 211, 238, 0.35);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .codecard img { image-rendering: pixelated; display: block; }
+  .pause { position: relative; z-index: 1; display: flex; align-items: center; gap: 20px; font-size: 32px; font-weight: 600; color: #fff; }
+  .pause .ico { width: 56px; height: 56px; border-radius: 50%; background: var(--yellow); display: flex; align-items: center; justify-content: center; gap: 7px; }
+  .pause .ico i { width: 8px; height: 22px; background: var(--navy); border-radius: 2px; }
+  ul.list { list-style: none; margin-top: 44px; display: flex; flex-direction: column; gap: 26px; }
+  ul.list li { font-size: 44px; line-height: 1.3; display: flex; gap: 26px; align-items: baseline; }
+  ul.list li b { color: var(--cyan); font-weight: 800; min-width: 60px; }
+  .notepad { background: #fff; color: #111; border-radius: 18px; width: 760px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); overflow: hidden; }
+  .notepad .bar { background: #e5e7eb; padding: 14px 22px; font-size: 22px; color: #374151; }
+  .notepad pre { font-family: 'JetBrains Mono', monospace; font-size: 34px; line-height: 1.6; padding: 26px 30px; }
+  .notepad pre span { background: rgba(163, 230, 53, 0.35); }
+  .cell { display: inline-block; border: 3px solid #9ca3af; padding: 16px 26px; font-family: 'JetBrains Mono', monospace; font-size: 30px; background: #fff; color: #111; min-width: 230px; }
+  .cell.on { border-color: var(--green); box-shadow: 0 0 0 4px rgba(163,230,53,0.5); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 50px; }
+  .box { border-radius: 26px; padding: 40px 44px; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size: 44px; font-weight: 800; margin-bottom: 16px; }
+  .box p { font-size: 34px; line-height: 1.4; color: var(--muted); }
+  .grid-codes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 40px; margin-top: 36px; }
+  .mini { background: #fff; border-radius: 20px; padding: 22px; display: flex; align-items: center; justify-content: center; height: 250px; }
+  .mini img { max-width: 100%; max-height: 210px; }
+  .url { font-family: 'JetBrains Mono', monospace; font-size: 34px; color: var(--cyan); background: rgba(34,211,238,0.10); border: 2px solid rgba(34,211,238,0.5); border-radius: 16px; padding: 18px 28px; display: inline-block; margin-top: 34px; }
+
+
+  kbd { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.8em; background: #fff; color: var(--navy); border-radius: 10px; padding: 4px 14px; box-shadow: 0 4px 0 #94a3b8; }
+  code { font-family: 'JetBrains Mono', monospace; color: var(--cyan); background: rgba(34,211,238,0.12); padding: 2px 10px; border-radius: 8px; }
+  .dim { color: var(--muted); font-size: 0.8em; }
+  .photo { background: #fff; border-radius: 26px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(0,0,0,0.45); flex-shrink: 0; }
+  .photo img { width: 100%; height: 100%; object-fit: contain; }
+  .shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 34px; margin-top: 46px; }
+  .sc { display: flex; gap: 26px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 18px 26px 18px 18px; }
+  .sc .ph { width: 170px; height: 150px; border-radius: 16px; background: #fff; overflow: hidden; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .sc .ph img { width: 100%; height: 100%; object-fit: contain; }
+  .sc .ph-txt { background: rgba(255,255,255,0.08); color: var(--muted); font-size: 52px; font-weight: 800; }
+  .sc .m { font-size: 25px; font-weight: 700; color: var(--cyan); letter-spacing: 0.02em; margin-bottom: 12px; }
+  .sc .k { font-size: 33px; font-weight: 600; line-height: 1.35; }
+  ol.steps { list-style: none; counter-reset: s; margin-top: 36px; display: flex; flex-direction: column; gap: 26px; }
+  ol.steps li { counter-increment: s; font-size: 42px; line-height: 1.35; display: flex; gap: 24px; align-items: baseline; }
+  ol.steps li::before { content: counter(s); font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 50%; width: 54px; height: 54px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 30px; transform: translateY(-4px); }
+  .panel { position: relative; background: #2b2f36; border-radius: 22px; padding: 22px 30px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.08), 0 20px 50px rgba(0,0,0,0.4); }
+  .panel .leds { display: flex; gap: 16px; margin-bottom: 18px; }
+  .panel .led { font-size: 15px; font-weight: 700; color: #9ca3af; display: flex; align-items: center; gap: 7px; letter-spacing: 0.04em; }
+  .panel .led::before { content: ''; width: 14px; height: 14px; border-radius: 50%; background: #4b5563; }
+  .panel .led.on { color: #bef264; } .panel .led.on::before { background: #84cc16; box-shadow: 0 0 14px #84cc16; }
+  .panel .btns { display: flex; gap: 16px; }
+  .panel .btn { font-size: 24px; font-weight: 800; color: #d1d5db; background: #3f444d; border-radius: 999px; padding: 12px 26px; }
+  .panel .btn.hot { background: var(--cyan); color: var(--navy); box-shadow: 0 0 24px rgba(34,211,238,0.7); }
+  .panel .sec { position: absolute; right: -26px; top: -26px; background: var(--yellow); color: var(--navy); font-weight: 800; font-size: 28px; border-radius: 999px; padding: 8px 18px; }
+  .blinks { margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }
+  .bk { display: flex; gap: 28px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 22px 30px; }
+  .bk.go { border-color: var(--green); background: rgba(163,230,53,0.12); }
+  .bk .dots { display: flex; gap: 12px; width: 120px; }
+  .bk .dots i { width: 40px; height: 40px; border-radius: 50%; background: #84cc16; box-shadow: 0 0 22px #84cc16; }
+  .bk b { display: block; font-size: 40px; } .bk.go b { color: var(--green); }
+  .bk span { font-size: 30px; color: var(--muted); }
+  .warn { border: 6px solid #ef4444; border-radius: 34px; padding: 50px 56px; background: rgba(239,68,68,0.08); box-shadow: 0 0 80px rgba(239,68,68,0.25); }
+  .warn .split { grid-template-columns: 1fr 1fr; }
+  .box.red { border-color: rgba(248,113,113,0.6); }
+  .box.red h3 { color: #fca5a5; }
+  .path { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px; }
+  .path span { font-size: 34px; font-weight: 700; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 12px 22px; }
+  .path span.go { background: var(--cyan); color: var(--navy); border-color: var(--cyan); }
+  .path kbd { font-size: 30px; }
+  .path em { font-style: normal; font-size: 40px; color: var(--cyan); }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 50px; }
+  .grid4 > div { background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 24px; padding: 34px; font-size: 36px; font-weight: 600; line-height: 1.3; }
+  .grid4 b { display: block; font-size: 60px; color: var(--cyan); margin-bottom: 12px; }
+
+
+  .models { font-size: 36px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 16px 30px; margin-top: 40px; letter-spacing: 0.03em; width: fit-content; box-shadow: 0 0 40px rgba(34,211,238,0.35); }
+  .chips { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 36px; }
+  .chips span { font-size: 30px; font-weight: 600; border: 2px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.06); border-radius: 999px; padding: 10px 26px; }
+  .chips span.red { border-color: rgba(248,113,113,0.7); color: #fca5a5; }
+  .realpanel { position: relative; width: 1080px; height: 420px; flex-shrink: 0; }
+  .realpanel img { width: 1080px; height: 420px; border-radius: 26px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); display: block; }
+  .realpanel .ring { position: absolute; border-radius: 999px; border: 7px solid; }
+  .realpanel .ring.c { border-color: var(--cyan); box-shadow: 0 0 30px rgba(34,211,238,0.8); }
+  .realpanel .ring.g { border-color: var(--green); box-shadow: 0 0 30px rgba(163,230,53,0.8); border-radius: 18px; }
+  .realpanel .tag { position: absolute; font-size: 34px; font-weight: 800; padding: 6px 20px; border-radius: 12px; color: var(--navy); }
+  .realpanel .tag.c { background: var(--cyan); } .realpanel .tag.g { background: var(--green); }
+  .realpanel .clock { position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 52px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .grid-models { display: grid; grid-template-columns: repeat(3, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .txt-red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
+</style>
+<style>
+  .zt { position: relative; flex-shrink: 0; }
+  .zt .photo { width: 100%; height: 100%; }
+  .zt .ring { position: absolute; border: 6px solid var(--cyan); border-radius: 14px; box-shadow: 0 0 26px rgba(34,211,238,0.8); }
+  .zt .ring.g { border-color: var(--green); box-shadow: 0 0 26px rgba(163,230,53,0.8); }
+  .zt .tag { position: absolute; font-size: 28px; font-weight: 800; padding: 6px 16px; border-radius: 12px; color: var(--navy); background: var(--cyan); white-space: nowrap; }
+  .zt .tag.g { background: var(--green); }
+  .path.num span { position: relative; }
+  .path.num span b { position: absolute; top: -22px; left: -14px; width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 24px; display: flex; align-items: center; justify-content: center; }
+  .grid-models { display: grid; grid-template-columns: repeat(2, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 44px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 30px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .txt-red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
+</style>
+<style>
+  .przyczyna { display: flex; gap: 34px; align-items: center; }
+  .przyczyna .nr { width: 150px; height: 150px; border-radius: 34px; background: var(--yellow); color: var(--navy); font-size: 110px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 50px rgba(250,204,21,0.45); }
+  .przyczyna h2 { font-size: 82px; }
+  .przyczyna .proc { display: inline-block; margin-top: 14px; font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 14px; padding: 6px 22px; }
+  .obj { list-style: none; margin-top: 46px; display: flex; flex-direction: column; gap: 22px; }
+  .obj li { font-size: 44px; font-weight: 600; display: flex; gap: 20px; align-items: center; }
+  .obj li::before { content: '!'; width: 50px; height: 50px; border-radius: 50%; background: #ef4444; color: #fff; font-weight: 800; font-size: 32px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .chk { list-style: none; margin-top: 30px; display: flex; flex-direction: column; gap: 24px; }
+  .chk li { font-size: 44px; font-weight: 600; display: flex; gap: 20px; align-items: baseline; }
+  .chk li::before { content: '✓'; color: var(--green); font-weight: 800; font-size: 46px; }
+  .uwaga { font-size: 30px; color: var(--muted); margin-top: 30px; }
+  .ikony { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 50px; }
+  .ikony > div { background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 26px; padding: 40px 30px; text-align: center; }
+  .ikony svg { width: 150px; height: 150px; }
+  .ikony b { display: block; font-size: 40px; margin-top: 18px; }
+  .ikony span { display: block; font-size: 30px; color: var(--muted); margin-top: 8px; }
+  .okno { background: #f3f4f6; color: #111; border-radius: 16px; overflow: hidden; width: 1100px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); font-family: 'Segoe UI', Inter, sans-serif; }
+  .okno .pasek { background: #fff; padding: 16px 24px; font-size: 26px; display: flex; justify-content: space-between; border-bottom: 1px solid #e5e7eb; }
+  .okno table { width: 100%; border-collapse: collapse; font-size: 28px; }
+  .okno th { text-align: left; font-weight: 600; color: #4b5563; padding: 14px 24px; background: #f9fafb; border-bottom: 1px solid #e5e7eb; }
+  .okno td { padding: 16px 24px; border-bottom: 1px solid #e5e7eb; }
+  .okno td.blad { color: #dc2626; font-weight: 700; }
+  .duza { font-size: 200px; font-weight: 800; line-height: 1; color: var(--yellow); letter-spacing: -0.03em; }
+  .cennik { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-end; margin-bottom: 36px; }
+  .cennik span { font-size: 34px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 14px; padding: 12px 22px; }
+  .cennik span.y { background: var(--yellow); }
+  .zplcard { background: #fff; color: #111; border-radius: 20px; padding: 34px 44px; font-family: 'JetBrains Mono', monospace; font-size: 40px; line-height: 1.6; box-shadow: 0 30px 80px rgba(0,0,0,0.45); width: fit-content; }
+  .zplcard .k { color: #0e7490; font-weight: 700; }
+  .przel { display: flex; gap: 26px; margin-top: 50px; }
+  .przel div { font-size: 64px; font-weight: 800; border-radius: 22px; padding: 18px 44px; }
+  .przel .ok { background: rgba(163,230,53,0.15); border: 4px solid var(--green); color: var(--green); }
+  .przel .no { background: rgba(248,113,113,0.12); border: 4px solid #f87171; color: #fca5a5; text-decoration: line-through; }
+  .karty2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; margin-top: 40px; }
+  .karty2 .box h3 { font-size: 46px; }
+  .mboxes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+  .mbox { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 28px; letter-spacing: 0.03em; box-shadow: 0 0 30px rgba(34,211,238,0.35); }
+</style>
+</head>
+<style>
+  .svgcard { background: rgba(255,255,255,0.05); border: 2px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 26px 30px; }
+  .svgcard svg text { font-family: Inter, sans-serif; }
+  .ok { color: var(--green); } .no { color: #f87171; }
+  .clock2 { position: absolute; width: 150px; height: 150px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 56px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .ledrow { display: flex; gap: 26px; margin-top: 26px; }
+  .ledrow span { display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 700; color: var(--muted); }
+  .ledrow span::before { content: ''; width: 44px; height: 44px; border-radius: 50%; background: #4b5563; }
+  .ledrow span.y { color: #fde68a; } .ledrow span.y::before { background: #f59e0b; box-shadow: 0 0 18px #f59e0b; }
+  .ledrow span.r { color: #fca5a5; } .ledrow span.r::before { background: #ef4444; box-shadow: 0 0 18px #ef4444; }
+  .mboxes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+  .mbox { font-size: 38px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; letter-spacing: 0.03em; box-shadow: 0 0 30px rgba(34,211,238,0.35); }
+  .lcd { font-family: 'JetBrains Mono', monospace; font-size: 34px; background: #cfd5cf; color: #2b2f2b; border: 10px solid #2b2f36; border-radius: 14px; padding: 22px 30px; display: inline-block; margin-top: 26px; letter-spacing: 0.06em; }
+</style>
+<body>
+
+<!-- n01 START -->
+<section class="slide" id="n01">
+  <div class="top"><div class="kicker">Diagnostyka · drukarki Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h1 style="font-size:96px">Drukarka Zebra<br><span class="hl-y">nie drukuje?</span></h1>
+      <div class="chips" style="margin-top:40px"><span class="red">Nie drukuje</span><span class="red">Puste etykiety</span><span class="red">Stoi kolejka</span></div>
+      <div class="models" style="background:var(--yellow);margin-top:44px;font-size:38px">60% usterek = taśma lub kalibracja</div>
+    </div>
+    <div class="zt" style="width:600px;height:600px"><div class="photo"><img src="zd421t_1.webp" alt="Zebra ZD421t"></div></div>
+  </div></div>
+</section>
+
+<!-- n02 TAŚMA 35% -->
+<section class="slide" id="n02">
+  <div class="top"><div class="kicker">Przyczyna 1 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <div class="przyczyna"><b class="nr">1</b><div><h2>Taśma barwiąca</h2><span class="proc">35%</span></div></div>
+      <ul class="obj"><li>Puste etykiety</li><li>Błąd RIBBON OUT</li></ul>
+      <p class="uwaga">Dotyczy druku termotransferowego (z taśmą).</p>
+    </div>
+    <div class="zt" style="width:580px;height:580px"><div class="photo"><img src="zd421t_3.webp" alt="Otwarta Zebra ZD421t z kasetą taśmy"></div></div>
+  </div></div>
+</section>
+
+<!-- n03 TAŚMA: jak sprawdzić (schemat z boku) -->
+<section class="slide" id="n03">
+  <div class="top"><div class="kicker">Przyczyna 1 · sprawdź taśmę</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:50px;align-items:center">
+    <div class="svgcard" style="width:960px;flex-shrink:0"><svg viewBox="0 0 960 560" width="100%" height="560">
+      <defs><marker id="s1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#f87171"/></marker></defs>
+      <text x="150" y="34" font-size="32" fill="#b8c4dc" text-anchor="middle">rolka taśmy</text>
+      <text x="810" y="34" font-size="32" fill="#b8c4dc" text-anchor="middle">nawijak</text>
+      <circle cx="150" cy="120" r="70" fill="#334155"/><circle cx="150" cy="120" r="24" fill="#64748b"/>
+      <circle cx="810" cy="115" r="55" fill="#334155"/><circle cx="810" cy="115" r="20" fill="#64748b"/>
+      <path d="M150 190 L370 292 L590 292 L810 170" stroke="#1f2937" stroke-width="16" fill="none" stroke-linejoin="round"/>
+      <path d="M370 302 L590 302" stroke="#ef4444" stroke-width="7"/>
+      <rect x="400" y="176" width="160" height="104" rx="14" fill="#94a3b8"/><text x="480" y="240" font-size="34" font-weight="800" fill="#0a1228" text-anchor="middle">głowica</text>
+      <rect x="20" y="314" width="920" height="12" fill="#e9dfc7"/>
+      <rect x="40" y="306" width="150" height="8" fill="#fff"/><rect x="210" y="306" width="150" height="8" fill="#fff"/><rect x="600" y="306" width="150" height="8" fill="#fff"/><rect x="770" y="306" width="150" height="8" fill="#fff"/>
+      <circle cx="480" cy="374" r="44" fill="#475569"/><text x="480" y="452" font-size="30" fill="#b8c4dc" text-anchor="middle">wałek</text>
+      <text x="40" y="364" font-size="30" fill="#b8c4dc">etykiety</text>
+      <text x="215" y="262" font-size="30" fill="#e2e8f0" text-anchor="end">taśma</text>
+      <path d="M650 410 L560 312" stroke="#f87171" stroke-width="5" marker-end="url(#s1)"/>
+      <text x="640" y="450" font-size="34" font-weight="800" fill="#f87171">strona barwiąca</text>
+      <text x="640" y="492" font-size="34" font-weight="800" fill="#f87171">w dół, do etykiety</text>
+    </svg></div>
+    <div style="flex:1">
+      <h2 style="font-size:60px">Otwórz pokrywę</h2>
+      <ul class="chk"><li><span>Taśma nie jest zerwana</span></li><li><span>Przechodzi pod głowicą</span></li><li><span>Strona barwiąca <b class="hl-y">w dół</b>, do etykiety</span></li></ul>
+    </div>
+  </div></div>
+</section>
+
+<!-- n04 TEST KARTKI -->
+<section class="slide" id="n04">
+  <div class="top"><div class="kicker">Przyczyna 1 · szybki test</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="svgcard" style="width:860px;flex-shrink:0"><svg viewBox="0 0 860 520" width="100%" height="520">
+      <defs><marker id="s2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#facc15"/></marker></defs>
+      <rect x="120" y="60" width="620" height="400" rx="10" fill="#fff"/>
+      <text x="430" y="110" font-size="30" fill="#64748b" text-anchor="middle">biała kartka</text>
+      <rect x="160" y="200" width="540" height="70" fill="#1f2937"/>
+      <text x="430" y="246" font-size="28" fill="#cbd5e1" text-anchor="middle">kawałek taśmy</text>
+      <path d="M180 330 C 300 300, 450 360, 660 320" stroke="#111827" stroke-width="34" fill="none" stroke-linecap="round" opacity="0.85"/>
+      <path d="M200 420 L640 420" stroke="#facc15" stroke-width="8" marker-end="url(#s2)"/>
+      <text x="430" y="402" font-size="30" font-weight="800" fill="#b45309" text-anchor="middle">przetrzyj palcem</text>
+    </svg></div>
+    <div style="flex:1">
+      <h2 style="font-size:64px">Strona, która <span class="hl-y">brudzi</span>,</h2>
+      <h2 style="font-size:64px;margin-top:10px">musi dotykać <span class="hl-g">etykiety</span>.</h2>
+    </div>
+  </div></div>
+</section>
+
+<!-- n05 KALIBRACJA 25% (lewy dół wolny na banerek) -->
+<section class="slide" id="n05">
+  <div class="top"><div class="kicker">Przyczyna 2 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="justify-content:flex-start;padding-top:50px"><div class="row" style="gap:70px;align-items:flex-start">
+    <div style="flex:1">
+      <div class="przyczyna"><b class="nr">2</b><div><h2>Kalibracja czujnika</h2><span class="proc">25%</span></div></div>
+      <ul class="obj"><li>Szuka początku etykiety</li><li>Przesunięty wydruk</li><li>Puste etykiety</li></ul>
+    </div>
+    <div class="zt" style="width:540px;height:540px;margin-top:20px"><div class="photo"><img src="zd220t_2.webp" alt="Zebra ZD220t"></div></div>
+  </div></div>
+</section>
+
+<!-- n06 JAK SKALIBROWAĆ -->
+<section class="slide" id="n06">
+  <div class="top"><div class="kicker">Przyczyna 2 · kalibracja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="karty2" style="margin-top:0">
+      <div class="box" style="padding:34px 36px"><h3 class="hl">ZD421 · ZD621</h3><p style="font-size:40px;color:#fff;font-weight:800;margin-top:6px"><kbd>PAUSE</kbd> + <kbd>CANCEL</kbd> · <span class="hl-y">2 s</span></p>
+        <div class="realpanel" style="zoom:0.74;margin-top:40px"><img src="panel-zd621.png" alt="Panel Zebra ZD621">
+          <i class="ring c" style="left:80px;top:243px;width:252px;height:140px;border-radius:999px 22px 22px 999px"></i>
+          <i class="ring c" style="left:724px;top:243px;width:252px;height:140px;border-radius:22px 999px 999px 22px"></i></div></div>
+      <div class="box" style="padding:34px 36px"><h3 class="hl">GK420 · ZD220</h3><p style="font-size:40px;color:#fff;font-weight:800;margin-top:6px">Przytrzymaj <kbd>FEED</kbd></p><p style="font-size:34px;margin-top:8px">puść po <b class="hl-y">2 mignięciach</b></p>
+        <div class="gkp" style="position:relative;width:380px;height:380px;margin-top:22px"><div class="photo" style="width:100%;height:100%"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="ring" style="position:absolute;left:63.4%;top:51.0%;width:12%;height:9.8%;border:6px solid var(--cyan);border-radius:14px;box-shadow:0 0 26px rgba(34,211,238,0.8)"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- n07 NIE POMAGA: SPRĘŻONE POWIETRZE / ZSU -->
+<section class="slide" id="n07">
+  <div class="top"><div class="kicker">Przyczyna 2 · kalibracja nie pomaga</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="split" style="margin-top:0">
+      <div class="box" style="padding:70px 56px"><h3 style="font-size:64px">Sprężone powietrze</h3><p style="font-size:50px;margin-top:20px">przedmuchaj <b style="color:#fff">czujnik etykiet</b></p></div>
+      <div class="box" style="padding:70px 56px"><h3 style="font-size:64px">Zebra Setup Utilities</h3><div class="path" style="margin-top:30px;zoom:1.25"><span>Open Printer Tools</span><em>›</em><span>Action</span><em>›</em><span class="go">Calibrate Media</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- n08 GŁOWICA 15% -->
+<section class="slide" id="n08">
+  <div class="top"><div class="kicker">Przyczyna 3 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <div class="przyczyna"><b class="nr">3</b><div><h2>Głowica</h2><span class="proc">15%</span></div></div>
+      <ul class="obj"><li>Pionowe białe linie</li><li>Blady wydruk mimo nowej taśmy</li></ul>
+    </div>
+    <div class="svgcard" style="width:700px;flex-shrink:0;background:rgba(255,255,255,0.08)"><svg viewBox="0 -60 700 580" width="100%" height="580">
+      <text x="350" y="-24" font-size="34" font-weight="800" fill="#f87171" text-anchor="middle" font-family="Inter">białe linie = zabrudzona głowica</text>
+      <rect x="40" y="30" width="620" height="460" rx="16" fill="#fff"/>
+      <g fill="#111"><rect x="80" y="70" width="8" height="170"/><rect x="93" y="70" width="4" height="170"/><rect x="106" y="70" width="4" height="170"/><rect x="119" y="70" width="8" height="170"/><rect x="132" y="70" width="4" height="170"/><rect x="145" y="70" width="4" height="170"/><rect x="158" y="70" width="8" height="170"/><rect x="171" y="70" width="4" height="170"/><rect x="184" y="70" width="4" height="170"/><rect x="197" y="70" width="8" height="170"/><rect x="210" y="70" width="4" height="170"/><rect x="223" y="70" width="4" height="170"/><rect x="236" y="70" width="8" height="170"/><rect x="249" y="70" width="4" height="170"/><rect x="262" y="70" width="4" height="170"/><rect x="275" y="70" width="8" height="170"/><rect x="288" y="70" width="4" height="170"/><rect x="301" y="70" width="4" height="170"/><rect x="314" y="70" width="8" height="170"/><rect x="327" y="70" width="4" height="170"/><rect x="340" y="70" width="4" height="170"/><rect x="353" y="70" width="8" height="170"/><rect x="366" y="70" width="4" height="170"/><rect x="379" y="70" width="4" height="170"/><rect x="392" y="70" width="8" height="170"/><rect x="405" y="70" width="4" height="170"/><rect x="418" y="70" width="4" height="170"/><rect x="431" y="70" width="8" height="170"/><rect x="444" y="70" width="4" height="170"/><rect x="457" y="70" width="4" height="170"/><rect x="470" y="70" width="8" height="170"/><rect x="483" y="70" width="4" height="170"/><rect x="496" y="70" width="4" height="170"/><rect x="509" y="70" width="8" height="170"/><rect x="522" y="70" width="4" height="170"/><rect x="535" y="70" width="4" height="170"/><rect x="548" y="70" width="8" height="170"/><rect x="561" y="70" width="4" height="170"/><rect x="574" y="70" width="4" height="170"/><rect x="587" y="70" width="8" height="170"/><rect x="600" y="70" width="4" height="170"/><rect x="613" y="70" width="4" height="170"/></g>
+      <text x="350" y="300" font-size="44" font-weight="800" fill="#111" text-anchor="middle" font-family="Inter">PAKA 004512</text>
+      <text x="350" y="360" font-size="34" fill="#6b7280" text-anchor="middle" font-family="Inter" opacity="0.55">Odbiorca: Magazyn 3</text>
+      <text x="350" y="410" font-size="34" fill="#6b7280" text-anchor="middle" font-family="Inter" opacity="0.4">Waga: 12,4 kg</text>
+      <rect x="184" y="30" width="16" height="460" fill="#fff"/><rect x="326" y="30" width="12" height="460" fill="#fff"/><rect x="466" y="30" width="18" height="460" fill="#fff"/>
+      <path d="M192 30 L192 4 M332 30 L332 4 M475 30 L475 4" stroke="#f87171" stroke-width="6"/>
+    </svg></div>
+  </div></div>
+</section>
+
+<!-- n09 CZYSZCZENIE GŁOWICY -->
+<section class="slide" id="n09">
+  <div class="top"><div class="kicker">Przyczyna 3 · czyszczenie głowicy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <ol class="steps" style="margin-top:0;gap:40px">
+      <li><span style="font-size:56px">Wyłącz drukarkę</span></li>
+      <li><span style="font-size:56px">Przetrzyj głowicę <b class="hl">alkoholem 99%</b></span></li>
+      <li><span style="font-size:56px">albo <b class="hl">kartą czyszczącą Zebra</b></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- n10 ŻYWOTNOŚĆ GŁOWICY -->
+<section class="slide" id="n10">
+  <div class="top"><div class="kicker">Przyczyna 3 · kiedy wymiana</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="duza">1–3 mln cm</div>
+    <p class="sub" style="font-size:48px;margin-top:24px;color:#fff;font-weight:700">żywotność głowicy — to część eksploatacyjna</p>
+    <p class="sub" style="font-size:44px;margin-top:40px">Czyszczenie nie pomaga → <b class="hl-y">wymiana głowicy</b></p>
+  </div>
+</section>
+
+<!-- n11 STEROWNIKI 10% -->
+<section class="slide" id="n11">
+  <div class="top"><div class="kicker">Przyczyna 4 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="przyczyna"><b class="nr">4</b><div><h2>Sterowniki</h2><span class="proc">10%</span></div></div>
+    <div class="okno" style="margin-top:46px">
+      <div class="pasek"><b>ZDesigner ZD421-203dpi ZPL</b><span>Kolejka wydruku</span></div>
+      <table><tr><th>Dokument</th><th>Stan</th><th>Strony</th></tr>
+      <tr><td>Etykieta_0451.pdf</td><td class="blad">Błąd — drukowanie</td><td>1</td></tr>
+      <tr><td>Etykieta_0452.pdf</td><td>W kolejce</td><td>1</td></tr>
+      <tr><td>Etykieta_0453.pdf</td><td>W kolejce</td><td>1</td></tr></table>
+    </div>
+  </div>
+</section>
+
+<!-- n12 STEROWNIKI: KROKI -->
+<section class="slide" id="n12">
+  <div class="top"><div class="kicker">Przyczyna 4 · sterowniki</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <ol class="steps" style="margin-top:0;gap:34px">
+      <li><span style="font-size:52px">Odinstaluj stare sterowniki</span></li>
+      <li><span style="font-size:52px">Zainstaluj najnowsze <b class="hl">ZDesigner</b></span></li>
+      <li><span style="font-size:52px">Zrestartuj komputer</span></li>
+      <li><span style="font-size:52px">Ustaw drukarkę jako <b class="hl-g">domyślną</b></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- n13 FORMAT ETYKIETY 10% -->
+<section class="slide" id="n13">
+  <div class="top"><div class="kicker">Przyczyna 5 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <div class="przyczyna"><b class="nr">5</b><div><h2>Format etykiety</h2><span class="proc">10%</span></div></div>
+      <ul class="obj"><li>Ucięty wydruk</li><li>Puste etykiety pomiędzy</li></ul>
+    </div>
+    <div class="svgcard" style="width:760px;flex-shrink:0"><svg viewBox="0 0 760 560" width="100%" height="560">
+      <rect x="80" y="10" width="600" height="540" fill="#e9dfc7"/>
+      <rect x="100" y="30" width="560" height="150" rx="10" fill="#fff"/>
+      <text x="120" y="120" font-size="72" font-weight="800" fill="#111" font-family="Inter">PACZKA 0045</text>
+      <rect x="100" y="200" width="560" height="150" rx="10" fill="#fff"/>
+      <text x="380" y="285" font-size="34" font-weight="800" fill="#f87171" text-anchor="middle" font-family="Inter">pusta etykieta</text>
+      <rect x="100" y="370" width="560" height="150" rx="10" fill="#fff"/>
+      <text x="120" y="460" font-size="72" font-weight="800" fill="#111" font-family="Inter">PACZKA 0046</text>
+      <path d="M660 30 L660 180" stroke="#f87171" stroke-width="6" stroke-dasharray="10 8"/>
+      <text x="690" y="115" font-size="30" font-weight="800" fill="#f87171">ucięte</text>
+    </svg></div>
+  </div></div>
+</section>
+
+<!-- n14 FORMAT: WYMIARY + TYP CZUJNIKA -->
+<section class="slide" id="n14">
+  <div class="top"><div class="kicker">Przyczyna 5 · ustaw format</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="svgcard" style="width:640px;flex-shrink:0"><svg viewBox="0 0 640 600" width="100%" height="600">
+      <defs><marker id="w1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8z" fill="#facc15"/></marker></defs>
+      <rect x="150" y="80" width="330" height="440" rx="14" fill="#fff"/>
+      <path d="M150 50 L480 50" stroke="#facc15" stroke-width="6" marker-start="url(#w1)" marker-end="url(#w1)"/>
+      <text x="315" y="36" font-size="38" font-weight="800" fill="#facc15" text-anchor="middle">100 mm</text>
+      <path d="M520 80 L520 520" stroke="#facc15" stroke-width="6" marker-start="url(#w1)" marker-end="url(#w1)"/>
+      <text x="560" y="310" font-size="38" font-weight="800" fill="#facc15" transform="rotate(90 560 310)" text-anchor="middle">150 mm</text>
+      <rect x="40" y="560" width="560" height="30" rx="6" fill="#fde68a"/>
+      <g stroke="#92400e" stroke-width="3"><path d="M40 560 L40 588"/><path d="M60 560 L60 575"/><path d="M80 560 L80 575"/><path d="M100 560 L100 575"/><path d="M120 560 L120 575"/><path d="M140 560 L140 588"/><path d="M160 560 L160 575"/><path d="M180 560 L180 575"/><path d="M200 560 L200 575"/><path d="M220 560 L220 575"/><path d="M240 560 L240 588"/><path d="M260 560 L260 575"/><path d="M280 560 L280 575"/><path d="M300 560 L300 575"/><path d="M320 560 L320 575"/><path d="M340 560 L340 588"/><path d="M360 560 L360 575"/><path d="M380 560 L380 575"/><path d="M400 560 L400 575"/><path d="M420 560 L420 575"/><path d="M440 560 L440 588"/><path d="M460 560 L460 575"/><path d="M480 560 L480 575"/><path d="M500 560 L500 575"/><path d="M520 560 L520 575"/><path d="M540 560 L540 588"/><path d="M560 560 L560 575"/><path d="M580 560 L580 575"/><path d="M600 560 L600 575"/></g>
+    </svg></div>
+    <div style="flex:1">
+      <ol class="steps" style="margin-top:0">
+        <li><span>Zmierz etykietę linijką</span></li>
+        <li><span>Wpisz <b class="hl">dokładne wymiary</b> w sterowniku</span></li>
+        <li><span>Sprawdź typ czujnika</span></li>
+      </ol>
+      <div class="chips" style="margin-top:30px"><span>Gap</span><span>Black Mark</span><span>Continuous</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- n15 ZPL / APLIKACJA 3% -->
+<section class="slide" id="n15">
+  <div class="top"><div class="kicker">Przyczyna 6 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="przyczyna"><b class="nr">6</b><div><h2>Kod ZPL / aplikacja</h2><span class="proc">3%</span></div></div>
+    <ul class="obj"><li>Drukarka reaguje, ale etykieta jest czysta</li></ul>
+    <div class="przel"><div class="ok">ZPL ✓</div><div class="no">EPL</div></div>
+  </div>
+</section>
+
+<!-- n16 TESTOWY KOD ZPL -->
+<section class="slide" id="n16">
+  <div class="top"><div class="kicker">Przyczyna 6 · kod testowy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="zplcard"><span class="k">^XA</span><br><span class="k">^FO</span>50,50<span class="k">^ADN</span>,36,20<span class="k">^FD</span>Test wydruku<span class="k">^FS</span><br><span class="k">^FO</span>50,100<span class="k">^BY</span>3<span class="k">^BCN</span>,100,Y,N,N<span class="k">^FD</span>123456789<span class="k">^FS</span><br><span class="k">^XZ</span></div>
+    <div style="flex:1">
+      <p class="sub" style="margin-top:0;font-size:42px">Wyślij np. z <b style="color:#fff">Zebra Setup Utilities</b></p>
+      <div class="linkopis" style="margin-top:30px;width:fit-content;font-size:38px">Kod masz w opisie ↓</div>
+    </div>
+  </div></div>
+</section>
+
+<!-- n17 ZASILANIE 2% -->
+<section class="slide" id="n17">
+  <div class="top"><div class="kicker">Przyczyna 7 z 7</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="przyczyna"><b class="nr">7</b><div><h2>Zasilanie i kable</h2><span class="proc">2%</span></div></div>
+    <div class="ikony">
+      <div><svg viewBox="0 0 100 100"><g fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="20" width="60" height="60" rx="14"/><circle cx="38" cy="48" r="5"/><circle cx="62" cy="48" r="5"/></g></svg><b>Gniazdko</b><span>czy działa</span></div>
+      <div><svg viewBox="0 0 100 100"><g fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90 L50 40"/><rect x="34" y="14" width="32" height="26" rx="4"/><path d="M42 22 h4 M54 22 h4"/></g></svg><b>Kabel USB / LAN</b><span>wymień na inny</span></div>
+      <div><svg viewBox="0 0 100 100"><g fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 14 L50 50"/><path d="M30 26 A32 32 0 1 0 70 26"/></g></svg><b>Odłącz na 30 s</b><span>twardy restart</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- n18 ZASILACZ ZD -->
+<section class="slide" id="n18">
+  <div class="top"><div class="kicker">Przyczyna 7 · seria ZD</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Seria ZD: <span class="hl-g">oryginalny zasilacz</span></h2>
+    <div class="warn" style="margin-top:50px;padding:40px 50px"><p style="font-size:46px;font-weight:700">Zamiennik o za małej mocy może powodować problemy.</p></div>
+  </div>
+</section>
+
+<!-- n19 WSZYSTKIE MODELE (pola animowane w rytm lektora) -->
+<section class="slide" id="n19">
+  <div class="top"><div class="kicker">Ta lista działa wszędzie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Wszystkie modele Zebra</h2>
+    <div class="mboxes"><span class="mbox" data-anim>ZD421</span><span class="mbox" data-anim>ZD220</span><span class="mbox" data-anim>GK420</span><span class="mbox" data-anim>ZT411</span><span class="mbox" data-anim>ZT230</span><span class="mbox" data-anim>ZQ</span></div>
+    <div style="display:flex;gap:40px;margin-top:50px">
+      <div class="zt" style="width:340px;height:340px"><div class="photo"><img src="zd421t_1.webp" alt="Zebra ZD421"></div></div>
+      <div class="zt" style="width:340px;height:340px"><div class="photo"><img src="zt411_1.webp" alt="Zebra ZT411"></div></div>
+      <div class="zt" style="width:340px;height:340px"><div class="photo"><img src="zq620plus_1.webp" alt="Zebra ZQ620"></div></div>
+    </div>
+    <div style="display:flex;gap:40px;margin-top:14px;font-size:30px;color:var(--muted)"><span style="width:340px;text-align:center">biurkowe</span><span style="width:340px;text-align:center">przemysłowe</span><span style="width:340px;text-align:center">mobilne</span></div>
+  </div>
+</section>
+
+<!-- n20 KIEDY DO SERWISU (lewa połowa wolna na ekran końcowy) -->
+<section class="slide" id="n20">
+  <div class="top"><div class="kicker">Kiedy do serwisu?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <h2>Kiedy do serwisu?</h2>
+    <ul class="obj" style="align-items:flex-end"><li>Głowica fizycznie uszkodzona</li><li>Mechanizm nie podaje etykiet</li><li>Płyta główna zgłasza błędy</li><li>Usterka wraca</li></ul>
+  </div>
+</section>
+
+<!-- n21 SERWIS (lewa połowa wolna na ekran końcowy) -->
+<section class="slide" id="n21">
+  <div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="cennik"><span>Naprawy od 150 zł</span><span>Głowica 450–2400 zł</span><span class="y">5–7 dni</span><span class="y">12 mies. gwarancji</span></div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url" style="margin-top:0">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Odbiór kurierem · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p>
+  </div>
+</section>
+
+</body>
+</html>
