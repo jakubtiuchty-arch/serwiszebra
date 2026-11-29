@@ -1,0 +1,66 @@
+{
+  "tytul": "Short: dioda GK420 — co oznacza mruganie",
+  "uwagi": "Short 9:16 do filmu o diodzie GK420 (https://youtu.be/XGLT4jIpT60). Pomysł Jakuba poprawiony według instrukcji Zebra GK420d/GK420t (nie ma ciągłej czerwonej; pomarańczowa = przegrzanie; szybkie czerwone po włączeniu = tryb firmware). Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
+  "koniec": 45.98,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 6.35,
+      "plansza": "s01.png",
+      "tekst": "Czy w twojej drukarce Zebra GK420 mruga czerwona dioda? Zobacz, co oznacza i jak to naprawić.",
+      "tekstOd": 0.0,
+      "tekstDo": 6.2
+    },
+    {
+      "od": 6.35,
+      "do": 13.23,
+      "plansza": "s02.png",
+      "tekst": "Migająca czerwona: skończyły się etykiety, w GK420t taśma barwiąca, albo pokrywa nie jest domknięta.",
+      "tekstOd": 6.7,
+      "tekstDo": 13.08
+    },
+    {
+      "od": 13.23,
+      "do": 17.41,
+      "plansza": "s03.png",
+      "tekst": "Załóż nową rolkę, zatrzaśnij pokrywę, aż kliknie, i naciśnij FEED.",
+      "tekstOd": 13.58,
+      "tekstDo": 17.26
+    },
+    {
+      "od": 17.41,
+      "do": 24.79,
+      "plansza": "s04.png",
+      "tekst": "Etykiety założone, a dioda dalej mruga? Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch mignięciach.",
+      "tekstOd": 17.76,
+      "tekstDo": 24.64
+    },
+    {
+      "od": 24.79,
+      "do": 29.84,
+      "plansza": "s05.png",
+      "tekst": "Mruga na pomarańczowo? To przegrzana głowica. Poczekaj, drukarka sama wznowi druk.",
+      "tekstOd": 25.14,
+      "tekstDo": 29.69
+    },
+    {
+      "od": 29.84,
+      "do": 37.42,
+      "plansza": "s06.png",
+      "tekst": "Szybko miga na czerwono zaraz po włączeniu? To nie awaria, tylko tryb wgrywania firmware. Wyłącz drukarkę i włącz ją bez trzymania FEED.",
+      "tekstOd": 30.19,
+      "tekstDo": 37.27
+    },
+    {
+      "od": 37.42,
+      "do": 45.98,
+      "plansza": "s07.png",
+      "tekst": "Wszystkie sygnały diody znajdziesz w powiązanym filmie, a oryginalne części i serwis GK420 na serwis-zebry.pl.",
+      "tekstOd": 37.77,
+      "tekstDo": 44.98
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

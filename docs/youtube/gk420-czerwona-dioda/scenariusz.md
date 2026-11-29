@@ -72,6 +72,6 @@ Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 1
 
 **Tagi:** zebra gk420 czerwona dioda, gk420d czerwona lampka, gk420t miga na czerwono, zebra gk420 mruga, zebra gk420 pomarańczowa dioda, gk420 przegrzanie głowicy, zebra gk420 head open, gk420 media out, gk420t ribbon out, zebra gk420 kody błędów, zebra gx420 dioda, serwis zebra gk420, drukarka zebra miga na czerwono
 
-## Short (pomysł Jakuba, 35 s) — do poprawienia przed produkcją
+## Short
 
-W wersji Jakuba: „Ciągła czerwona: otwarta pokrywa” i „Czerwona z żółtą to przegrzanie”, „szybkie miganie to błąd firmware” — według Zebry: migająca czerwona = etykiety / taśma / pokrywa, migająca pomarańczowa = przegrzanie, szybkie czerwone = włączenie z FEED (tryb firmware). Nie zrobiony.
+Zrobiony 29.11.2026 w `docs/youtube/short-gk420-dioda/` (pomysł Jakuba poprawiony według instrukcji Zebry; szczegóły w tamtym `scenariusz.md`).
