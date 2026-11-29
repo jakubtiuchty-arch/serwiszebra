@@ -11,7 +11,7 @@
 ## Poprawki Jakuba (29.11)
 
 1. „W modelach z przyciskami” → **„W modelach ZT”** (scena 1 nagrana ponownie, `lektor-podmien.py`).
-2. **Modele w osobnych polach, po kolei lekko się powiększają** (t01, t08, t11, t13): pola mają `data-anim` w `plansze.html`, `wideo/scripts/elementy-png.mjs` zapisuje je jako przezroczyste PNG w `plansze/anim/` i dopisuje `elementy` do sceny, `Film.tsx` powiększa je kolejno (1,10×, co 0,22 s, od 0,6 s planszy).
+2. **Modele w osobnych polach, po kolei lekko się powiększają** (t01, t08, t11, t13): pola mają `data-anim` w `plansze.html`, `wideo/scripts/elementy-png.mjs` zapisuje je jako przezroczyste PNG w `plansze/anim/` i dopisuje `elementy` do sceny, `Film.tsx` powiększa je kolejno do 1,25× (ok. 1,3 s każde), rozłożone na czas mowy w scenie: pierwsze ~1 s po początku, ostatnie dokładnie gdy lektor kończy (druga poprawka 29.11: „za mało się powiększa i za szybko”).
 
 ## Sprawdzone z treścią strony
 

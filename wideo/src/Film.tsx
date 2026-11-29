@@ -24,28 +24,38 @@ export type FilmProps = {
 
 const PRZENIKANIE = 12 // klatek
 
-// Elementy z data-anim (np. pola modeli): po kolei lekko się powiększają i wracają
-const ELEM_START = 0.6 // s od początku planszy (po przenikaniu)
-const ELEM_ODSTEP = 0.22 // s między kolejnymi elementami
-const ELEM_CZAS = 0.5 // s jednego „powiększenia”
-const ELEM_SKALA = 0.1 // o ile się powiększa (1,10×)
+// Elementy z data-anim (np. pola modeli) powiększają się po kolei, zsynchronizowane z lektorem:
+// pierwszy ~1 s po początku mowy w scenie, ostatni osiąga pełne powiększenie dokładnie, gdy lektor kończy.
+const ELEM_PO_STARCIE = 1.0 // s od początku mowy do szczytu pierwszego elementu
+const ELEM_SKALA = 0.25 // pełne powiększenie: 1,25×
+const ELEM_CZAS_MAX = 1.3 // s jednego powiększenia (narastanie + powrót), najwyżej
+const ELEM_CZAS_MIN = 0.8
 
-const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['elementy']> }> = ({ katalog, elementy }) => {
+const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['elementy']>; mowaOd: number; mowaDo: number }> = ({
+  katalog, elementy, mowaOd, mowaDo,
+}) => {
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
+  const n = elementy.length
+  const pierwszy = Math.min(mowaOd + ELEM_PO_STARCIE, mowaDo)
+  const odstep = n > 1 ? (mowaDo - pierwszy) / (n - 1) : 0
+  const czas = Math.max(ELEM_CZAS_MIN, Math.min(ELEM_CZAS_MAX, odstep * 1.1 || ELEM_CZAS_MAX))
   return (
     <>
       {elementy.map((e, i) => {
-        const t0 = (ELEM_START + i * ELEM_ODSTEP) * fps
-        const t1 = t0 + ELEM_CZAS * fps
-        const skala = 1 + ELEM_SKALA * interpolate(f, [t0, (t0 + t1) / 2, t1], [0, 1, 0], {
-          extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad),
+        const szczyt = (pierwszy + i * odstep) * fps
+        const pol = (czas / 2) * fps
+        const k = interpolate(f, [szczyt - pol, szczyt, szczyt + pol], [0, 1, 0], {
+          extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic),
         })
         return (
           <Img
             key={i}
             src={staticFile(`${katalog}/${e.src}`)}
-            style={{ position: 'absolute', left: e.x, top: e.y, width: e.w, height: e.h, transform: `scale(${skala})` }}
+            style={{
+              position: 'absolute', left: e.x, top: e.y, width: e.w, height: e.h,
+              transform: `scale(${1 + ELEM_SKALA * k})`, zIndex: k > 0.001 ? 2 : 1,
+            }}
           />
         )
       })}
@@ -108,7 +118,14 @@ export const Film: React.FC<FilmProps> = ({ katalog, dane, napisy, lektor }) => 
         return (
           <Sequence key={i} from={od} durationInFrames={klatek} name={`${s.plansza} ${s.ujecie ?? ''}`}>
             <Plansza src={staticFile(`${katalog}/plansze/${s.plansza}`)} kod={!!s.kod} klatek={klatek}>
-              {s.elementy && <Elementy katalog={katalog} elementy={s.elementy} />}
+              {s.elementy && (
+                <Elementy
+                  katalog={katalog}
+                  elementy={s.elementy}
+                  mowaOd={(s.tekstOd ?? s.od + 0.35) - s.od}
+                  mowaDo={(s.tekstDo ?? s.do - 0.5) - s.od}
+                />
+              )}
             </Plansza>
           </Sequence>
         )
