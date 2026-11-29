@@ -52,4 +52,11 @@ Opis z rozdziałami: `opis-youtube.txt`. Karty: film o Zebra Setup Utilities (pr
 
 ## Publikacja
 
-Nie wgrany — czeka na decyzję i miniaturę Jakuba.
+**Wgrany 29.11.2026, zaplanowany na środę 2.12.2026, 9:00 (GMT+1, publiczny):** https://youtu.be/-usafOVB8-E — kanał TAKMA (@serwis-zebry).
+**Miniatura Jakuba** (`miniatura.jpg` = `~/Downloads/zpl.png` → 1280×720: „ZEBRA / PROGRAMOWANIE ETYKIET / ZPL” + kod i etykieta).
+Tytuł (propozycja 1 Jakuba), opis z `opis-youtube.txt`, napisy PL, 10 tagów, polski, Nauka i technika, nie dla dzieci, bez płatnej promocji, AI: nie.
+**Karty:** 2:16 → „Zebra Setup Utilities – instrukcja krok po kroku” („Poradnik ZSU krok po kroku”; do 1.12 film ZSU jest prywatny, więc karta pokaże się po jego publikacji), 2:22 → „Drukarka Zebra nie drukuje etykiet? 7 przyczyn” („Nie drukuje? 7 przyczyn”).
+**Ekran końcowy:** import z filmu o ZSU, 2:56–3:13 (lewa połowa p21).
+Plik HEVC 9,3 MB (315 kb/s, audio mono 64 kb/s).
+
+**Tagi:** język zpl, zpl zebra, komendy zpl, zpl poradnik, programowanie etykiet zebra, zpl kod kreskowy, zpl kod qr, zpl przykłady, zebra programming language, labelary zpl
