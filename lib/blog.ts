@@ -25983,7 +25983,7 @@ Każda etykieta w ZPL ma prostą strukturę:
     ^FO50,100^BQN,2,5^FDQA,https://serwis-zebry.pl^FS
     ^XZ
 
-> **💡 Wskazówka:** Prefix "QA," przed danymi w ^BQ oznacza tryb alfanumeryczny.
+> **💡 Wskazówka:** Prefix "QA," przed danymi w ^BQ to dwa ustawienia: **Q** – poziom korekcji błędów (wysoki), **A** – automatyczny tryb wprowadzania danych.
 
 ### Przykład 4: Ramka wokół tekstu
 
@@ -26067,12 +26067,14 @@ Drukuje 3 kopie etykiety
 
 | Rozdzielczość | Punktów/mm | Punktów/cal |
 |---------------|------------|-------------|
-| **200 dpi** | 8 | 200 |
+| **203 dpi** | 8 | 203 |
 | **300 dpi** | 12 | 300 |
 | **600 dpi** | 24 | 600 |
 
-**Przelicznik dla 200 dpi:**
-- 1 cal = 200 punktów
+> Standardowa rozdzielczość drukarek Zebra to **203 dpi** (często w skrócie „200 dpi”) – 8 punktów na milimetr.
+
+**Przelicznik dla 203 dpi:**
+- 1 cal = 203 punkty
 - 1 mm ≈ 8 punktów
 - 1 cm ≈ 80 punktów
 
