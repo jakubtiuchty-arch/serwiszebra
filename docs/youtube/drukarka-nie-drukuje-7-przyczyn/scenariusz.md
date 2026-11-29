@@ -56,6 +56,8 @@
 
 ## YouTube
 
+**Opublikowane 29.11.2026 (publicznie):** https://youtu.be/yXSTCuuhC3Q — kanał TAKMA (@serwis-zebry). **Miniatura Jakuba** (`miniatura.jpg` = `~/Downloads/nie_drukuje.png` → 1280×720; moja wersja w `miniatura/miniatura-claude.jpg`). Opis z `opis-youtube.txt`, napisy PL, 10 tagów, polski, Nauka i technika, nie dla dzieci, bez płatnej promocji, AI: nie. **Karty:** 0:20 → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t” („Jak założyć taśmę?”), 0:45 → „Jak skalibrować drukarkę Zebra ZD421 / ZD621 / ZD620?” („Kalibracja krok po kroku”). Ekran końcowy 2:49–3:09 z 4/5. Plik HEVC 9,3 MB (320 kb/s, audio 64 kb/s), SSIM 0,994.
+
 **Tytuł (propozycja 1 Jakuba):**
 Drukarka Zebra nie drukuje etykiet? 7 najczęstszych przyczyn i szybka diagnoza
 

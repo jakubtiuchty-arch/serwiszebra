@@ -32,7 +32,7 @@ albo PR. `wideo/` nie wpływa na build Vercela (wykluczone z `tsconfig.json`, Ne
 | `docs/youtube/kalibracja-2-gk-gx-gc/` | **Kalibracja 2/5 — GK420d/t, GX420d/t, GC420d/t** | lektor, napisy, plansze, opis; zdjęcie GK420d od Jakuba (`plansze/gk420d.jpg`), −14 LUFS |
 | `docs/youtube/kalibracja-3-zt/` | **Kalibracja 3/5 — ZT411, ZT421, ZT610, ZT620 (ekran dotykowy)** | wersja 29.11: 1:53, −14 LUFS, wstęp jako pytanie („Czy twoja drukarka…?”), „5 kroków”, banerek z dźwiękami; grafika panelu poprawiona (Idle, gładki ekran, górny pasek); **wgrany 29.11: https://youtu.be/-2zZ8mEn7Ro, publikacja 30.11.2026 17:00** |
 | `docs/youtube/kalibracja-4-zt-przyciski/` | **Kalibracja 4/5 — ZT220, ZT230, ZT410, ZT420, ZT510 (PAUSE + CANCEL)** | gotowy 29.11: 1:50, −14 LUFS, tekst lektora przez Claude ze wpisu i instrukcji na stronie, zbliżenie panelu ZT510 (AI + poprawione napisy), banerek z dźwiękami, modele w polach powiększanych w rytm lektora; **opublikowany 29.11: https://youtu.be/n4E6Zw6AymI** |
-| `docs/youtube/drukarka-nie-drukuje-7-przyczyn/` | **Drukarka Zebra nie drukuje — 7 przyczyn (film-hub)** | gotowy 29.11: 3:10, −14 LUFS, scenariusz Jakuba sprawdzony ze wpisem i dopasowany do zasad kanału, 21 plansz, banerek z dźwiękami, modele w polach; czeka na akceptację i wgranie |
+| `docs/youtube/drukarka-nie-drukuje-7-przyczyn/` | **Drukarka Zebra nie drukuje — 7 przyczyn (film-hub)** | gotowy 29.11: 3:10, −14 LUFS, scenariusz Jakuba sprawdzony ze wpisem i dopasowany do zasad kanału, 21 plansz, banerek z dźwiękami, modele w polach, karty do ZD421t (taśma) i 1/5 (kalibracja), miniatura Jakuba; **opublikowany 29.11: https://youtu.be/yXSTCuuhC3Q** |
 | — | Kalibracja 5/5 | „Kalibracja nie działa?” — czyszczenie czujnika, Zebra Setup Utilities; po publikacji podmienić film w ekranach końcowych 2/5, 3/5, 4/5 |
 
 Każdy katalog filmu:
@@ -99,6 +99,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Przyciski i ekran zawsze w zbliżeniu**, gdy lektor o nich mówi (duży wycinek zdjęcia, w razie potrzeby powiększony w AI i sprawdzony — AI potrafi przekręcić napisy).
 - **Grafiki mają być zrozumiałe dla klienta** — schemat „źle / dobrze” z podpisami zamiast samych kształtów.
 - **„Link masz w opisie”:** gdy lektor mówi „serwis-zebry.pl”, dodaje „Link masz w opisie” (28.11), a plansza ma dopisek „Link masz w opisie ↓”. W Shortach nie — tam linki w opisie nie są klikalne (klikalny jest tylko „Powiązany film”).
+- **Miniatury robi teraz Jakub** (29.11: „miniaturę ja wygeneruję”) — moją tylko jako zapas; jego plik z `~/Downloads` → JPG 1280×720 (limit YouTube 2 MB) do `miniatura.jpg`.
 - **Rozdziały YouTube:** pierwszy od 0:00, co najmniej 3, każdy ≥ 10 s — inaczej YouTube nie pokaże żadnego.
 - **Belka marki** na każdej planszy (prawy górny róg): znak TAKMA (kula, `logo-takma.png`) + „TAKMA Autoryzowany Serwis” (bez przecinka) + logo Zebra.
 - **Plansze:** granat + cyjan/zieleń/żółć jak miniatury v4, font Inter, **prawdziwe zdjęcia urządzeń** z `public/sklep_photo/urzadzenia/` (brak GK420). Zbliżenie panelu ZD621 poprawione przez Jakuba w AI: `plansze/panel-zd621.png` (2000×778, kadr 18:7 — obwódki przycisków zależą od kadru).
@@ -110,7 +111,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 2. **„Kliknij film na ekranie”** w r07 — działa dopiero po publikacji filmu 5/5 i podpięciu go w ekranie końcowym.
 3. **Wgrywanie na YouTube** — Claude robi to przez Claude in Chrome w YouTube Studio Jakuba (28.11: film 2/5):
    - **kanał:** przełącz na „TAKMA - Autoryzowany Serwis Zebra” (@serwis-zebry) — Studio otwiera się na prywatnym „Jakub T.”,
-   - **plik:** narzędzie przyjmuje do 10 MB → `ffmpeg -i film.mp4 -c:v libx265 -preset slow -b:v 680k` (2 przebiegi) `-tag:v hvc1 -c:a aac -b:a 96k -ac 1` daje ~9 MB przy SSIM ~0,996 (film 1:30); **dłuższy film → niższy bitrate**: 1:53 → `-b:v 570k`, 1:50 → `-b:v 590k`, audio `80k` = 9,3 MB (cel ≈ 9,3 MB · 8 / długość w s = łączny kb/s),
+   - **plik:** narzędzie przyjmuje do 10 MB → `ffmpeg -i film.mp4 -c:v libx265 -preset slow -b:v 680k` (2 przebiegi) `-tag:v hvc1 -c:a aac -b:a 96k -ac 1` daje ~9 MB przy SSIM ~0,996 (film 1:30); **dłuższy film → niższy bitrate**: 1:53 → `-b:v 570k`, 1:50 → `-b:v 590k`, audio `80k`; 3:10 → `-b:v 320k`, audio `64k` = 9,3 MB (SSIM 0,994) (cel ≈ 9,3 MB · 8 / długość w s = łączny kb/s),
    - miniatura JPG 1280×720, napisy przez ukryte pole pliku (nie klikać „Dalej” w oknie napisów — otwiera systemowy wybór pliku),
    - rozdziały w opisie zawsze z czasów plansz w `sceny.json` (każdy ≥ 10 s), ekran końcowy na lewej połowie ostatnich plansz, publikacja „Zaplanuj”, strefa GMT+1.
 4. **Sprzeczności na stronie** wykryte przy sprawdzaniu (do ujednolicenia osobno):
