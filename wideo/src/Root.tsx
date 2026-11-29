@@ -12,6 +12,7 @@ import zsu from '../../docs/youtube/zebra-setup-utilities/sceny.json'
 import jezykZpl from '../../docs/youtube/jezyk-zpl/sceny.json'
 import wymianaGlowicy from '../../docs/youtube/wymiana-glowicy/sceny.json'
 import gk420Dioda from '../../docs/youtube/gk420-czerwona-dioda/sceny.json'
+import bladyWydruk from '../../docs/youtube/blady-wydruk/sceny.json'
 import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
 import shortGk420Dioda from '../../docs/youtube/short-gk420-dioda/sceny.json'
 
@@ -30,6 +31,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'JezykZPL', katalog: 'jezyk-zpl', dane: jezykZpl },
   { id: 'WymianaGlowicy', katalog: 'wymiana-glowicy', dane: wymianaGlowicy },
   { id: 'GK420-CzerwonaDioda', katalog: 'gk420-czerwona-dioda', dane: gk420Dioda },
+  { id: 'BladyWydruk', katalog: 'blady-wydruk', dane: bladyWydruk },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
 ]
