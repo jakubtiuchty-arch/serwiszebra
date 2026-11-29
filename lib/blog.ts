@@ -8935,7 +8935,7 @@ Powyższe rozwiązania dotyczą **wszystkich modeli** drukarek Zebra. Oto najcz�
 |-------|----------------|---------------------|
 | **Zebra GK420d** | Czerwona dioda, nie reaguje | Reset (wyłącz 30 sek.) |
 | **Zebra GK420t** | RIBBON OUT mimo ribbonu | Sprawdź czujnik ribbonu |
-| **Zebra GC420d** | Puste etykiety | Sprawdź orientację ribbonu |
+| **Zebra GC420d** | Puste etykiety | Użyj etykiet termicznych (GC420d drukuje bez taśmy), stroną do druku do góry |
 | **Zebra GC420t** | Blady wydruk | Zwiększ Darkness lub wymień ribbon |
 | **Zebra GX420d** | Nie kalibruje | FEED przy włączonej drukarce, puść po 2 mignięciach |
 | **Zebra GX420t** | Przeskakuje etykiety | Ustaw gap/black mark sensor |
