@@ -117,6 +117,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **Wariant d/t czytany razem z numerem (Jakub 29.11):** GK420t → „GK czterysta dwadzieściate”, GK420d → „…dwadzieściade” (`wymowa.json`); osobne „…dwadzieścia te” brzmi jak dwa słowa.
 - **Grafiki urządzeń bez wariantu i z prawdziwym logo (Jakub 29.11):** na grafice panelu nazwa serii („GK420”), nie „GK420d” — właściciele GK420t uznają, że film nie jest dla nich; logo Zebry z `logo-zebra.png` (głowa zebry), nie atrapa z kresek.
 - **„Etykiety założone”**, nie „Etykiety są” (Jakub 29.11).
+- **Angielskie słowa z polskim akcentem** (Jakub 29.11: „firmłer”, nie „fymłe”). ElevenLabs potrafi połknąć litery mimo zapisu w `wymowa.json` — scenę z angielskim słowem sprawdzić transkrypcją ElevenLabs Scribe (`creative_transcribe_audio` z węzłem nagrania, 0 kredytów; słyszy np. „firmłer.”) i wziąć wersję, w której słowo jest całe.
 - **„Dioda”, nie „lampka”** (Jakub 29.11) — w lektorze i na planszach; „lampka” najwyżej w tagach i frazach SEO.
 - **Znaczenia diod i przycisków sprawdzać z instrukcją Zebry** (docs.zebra.com, tabela „Status Light Descriptions”, „Feed Button Modes”), nie tylko z wpisem (29.11, film o diodzie GK420: wpis i scenariusz miały zły dekoder).
 - **Każdy scenariusz sprawdzać z treścią strony** (wpis `kalibracja-drukarki-zebra-poradnik-krok-po-kroku` w `lib/blog.ts`, instrukcje w `lib/polish-manuals.ts`) — lektor AI powtórzy każdy błąd.

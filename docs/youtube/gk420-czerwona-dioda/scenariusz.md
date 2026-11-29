@@ -42,12 +42,12 @@ Dekoder ze scenariusza (i z wpisu na blogu) **nie zgadzał się z instrukcją Ze
 | 0:10–0:16 | **d02** | Na ekranie masz ściągawkę wszystkich sygnałów z instrukcji Zebry. Omówimy je po kolei, zaczynając od najczęstszego. |
 | 0:16–0:25 | **d03** | Migająca czerwona dioda oznacza, że drukarka się zatrzymała. Skończyły się etykiety, w GK420t skończyła się taśma barwiąca, albo pokrywa nie jest domknięta. |
 | 0:25–0:33 | **d04** | Załóż nową rolkę, a w GK420t także taśmę. Zatrzaśnij pokrywę, aż kliknie, i naciśnij FEED, żeby wznowić druk. |
-| 0:33–0:43 | **d05** | Etykiety założone, a dioda dalej mruga? Czujnik etykiet mógł się rozkalibrować. Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch mignięciach. |
-| 0:43–0:47 | **d06** | Kalibrację krok po kroku pokazujemy w osobnym filmie, znajdziesz go w karcie w rogu ekranu. |
+| 0:33–0:42 | **d05** | Etykiety założone, a dioda dalej mruga? Czujnik etykiet mógł się rozkalibrować. Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch mignięciach. |
+| 0:42–0:47 | **d06** | Kalibrację krok po kroku pokazujemy w osobnym filmie, znajdziesz go w karcie w rogu ekranu. |
 | 0:47–0:53 | **d06** | Masz etykiety z czarnym znacznikiem zamiast przerw? W sterowniku ustaw czujnik na Mark Sensing. |
-| 0:53–1:02 | **d07** | A jeśli pokrywa jest domknięta, etykiety leżą dobrze, a dioda dalej mruga na czerwono, może być uszkodzony czujnik otwarcia głowicy. To już naprawa w serwisie. |
-| 1:02–1:10 | **d08** | Migająca pomarańczowa dioda to przegrzana głowica. Drukarka sama wstrzyma druk i wznowi go, gdy głowica ostygnie, więc po prostu poczekaj. |
-| 1:10–1:18 | **d09** | Jeśli to się powtarza, obniż w sterowniku zaczernienie, czyli Darkness, i prędkość druku. Nie stawiaj też drukarki przy grzejniku ani w pełnym słońcu. |
+| 0:53–1:01 | **d07** | A jeśli pokrywa jest domknięta, etykiety leżą dobrze, a dioda dalej mruga na czerwono, może być uszkodzony czujnik otwarcia głowicy. To już naprawa w serwisie. |
+| 1:01–1:09 | **d08** | Migająca pomarańczowa dioda to przegrzana głowica. Drukarka sama wstrzyma druk i wznowi go, gdy głowica ostygnie, więc po prostu poczekaj. |
+| 1:09–1:18 | **d09** | Jeśli to się powtarza, obniż w sterowniku zaczernienie, czyli Darkness, i prędkość druku. Nie stawiaj też drukarki przy grzejniku ani w pełnym słońcu. |
 | 1:18–1:27 | **d10** | Ciągła pomarańczowa dioda przez około dziesięć sekund po włączeniu to normalny start. Jeśli nie gaśnie zaraz po włączeniu, drukarka nie przeszła testu startowego i potrzebuje serwisu. |
 | 1:27–1:37 | **d11** | Zaświeciła się po drukowaniu? To błąd pamięci albo za gorąca głowica. Wyłącz drukarkę na co najmniej pięć minut i włącz ponownie. Jeśli światło zostaje, potrzebny jest serwis. |
 | 1:37–1:48 | **d12** | Dwie sekwencje oznaczają naprawę w serwisie. Zielona i czerwona na przemian: pamięć flash nie jest zaprogramowana. Czerwona, czerwona, zielona: krytyczna awaria głowicy albo silnika. |
