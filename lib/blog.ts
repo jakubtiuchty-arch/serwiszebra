@@ -9734,7 +9734,7 @@ Oryginalne głowice do drukarek Zebra ZD i ZT kupisz w kategorii [głowice do dr
   {
     slug: 'zebra-gk420-czerwona-dioda-diagnostyka',
     title: 'Czerwona dioda w Zebra GK420d/GK420t - co oznacza i jak naprawić?',
-    excerpt: 'Czerwona lampka w drukarce Zebra serii GK420 może oznaczać różne problemy. Poznaj wszystkie sekwencje mrugania i dowiedz się, jak je naprawić samodzielnie.',
+    excerpt: 'Czerwona dioda w drukarce Zebra serii GK420 może oznaczać różne problemy. Poznaj wszystkie sekwencje mrugania i dowiedz się, jak je naprawić samodzielnie.',
     coverImage: '/blog/czerwona-dioda-zebra-gk420-blad.jpeg',
     author: {
       name: 'Zespół TAKMA',
