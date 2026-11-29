@@ -1,0 +1,38 @@
+Pionowe białe pasy na całej długości etykiety Zebra, które nie znikają po 2–3 dokładnych czyszczeniach alkoholem izopropylowym (IPA 99%), w 9 przypadkach na 10 oznaczają wypalone punkty grzejne i konieczność wymiany głowicy. Oryginalna głowica 203 dpi do drukarek biurkowych Zebra (ZD220, ZD230, GK420d, ZD421, ZD621) kosztuje ok. 500–520 zł netto, a do przemysłowych (ZT411, ZT421, ZT610) ok. 1930–2290 zł netto.
+
+🛒 Kup oryginalną głowicę Zebra w naszym sklepie:
+• Głowice do drukarek biurkowych (ZD220, ZD230, ZD421, ZD621, GK420): https://www.serwis-zebry.pl/sklep/glowice/drukarki-biurkowe
+• Głowice do drukarek przemysłowych (ZT230, ZT411, ZT421, ZT510, ZT610, ZT620): https://www.serwis-zebry.pl/sklep/glowice/drukarki-przemyslowe
+• Wszystkie oryginalne głowice Zebra: https://www.serwis-zebry.pl/sklep/glowice
+
+🔧 Zleć wymianę w autoryzowanym serwisie Zebra:
+Montaż oryginalnej głowicy + kalibracja + 12 miesięcy gwarancji, odbiór kurierem z całej Polski, wycena przed naprawą (tryb ekspresowy 24–48 h po wcześniejszym ustaleniu):
+https://www.serwis-zebry.pl
+
+📖 Pełny poradnik z cennikiem i tabelą żywotności głowic:
+https://www.serwis-zebry.pl/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje
+
+⬇️ Zebra Setup Utilities (przebieg głowicy od wymiany: ! U1 getvar "odometer.headnew"):
+https://www.serwis-zebry.pl/sterowniki
+
+💰 Ceny oryginalnych głowic 203 dpi (netto, sklep serwis-zebry.pl, 29.11.2026; aktualna cena i dostępność przy produkcie):
+Biurkowe: ZD220 / ZD230 ok. 500 zł · GK420d ok. 500 zł · ZD421 ok. 520 zł · ZD621 ok. 520 zł (300 dpi do ZD421: ok. 1060 zł)
+Przemysłowe: ZT210 / ZT220 / ZT230 ok. 1530 zł · ZT411 ok. 1930 zł · ZT510 ok. 2030 zł · ZT421 ok. 2120 zł · ZT610 ok. 2290 zł · ZT620 ok. 2840 zł
+
+⏱️ Rozdziały:
+00:00 Białe pasy na etykiecie Zebra – najpierw czyszczenie (IPA 99%)
+00:19 Objawy zużytej głowicy i wypalone punkty grzejne
+00:39 Żywotność głowicy (1–4 mln cm) i licznik Odometer
+01:02 Ile kosztuje głowica Zebra? Ceny ZD220–ZT620
+01:33 Oryginał czy zamiennik? Samodzielna wymiana a płyta główna
+02:06 4 zasady, jak przedłużyć żywotność nowej głowicy
+02:27 Gdzie kupić oryginalną głowicę Zebra lub zlecić wymianę
+
+🖨️ Serwisujemy m.in.:
+Biurkowe: Zebra ZD220, ZD230, ZD420, ZD421, ZD620, ZD621, GK420d/t, GX420.
+Przemysłowe: Zebra ZT230, ZT410, ZT411, ZT421, ZT510, ZT610, ZT620.
+Mobilne: seria ZQ (m.in. ZQ520, ZQ630).
+
+Etykiety w filmie: Labelary (wady wydruku nałożone graficznie). Zrzut ekranu: sklep serwis-zebry.pl.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

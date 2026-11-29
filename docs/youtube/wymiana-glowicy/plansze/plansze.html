@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — wymiana głowicy</title>
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --muted:#b8c4dc; --red:#f87171; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1920px; height:1080px; position:relative; overflow:hidden; color:#fff; padding:96px 120px; display:flex; flex-direction:column; margin-bottom:40px;
+    background: radial-gradient(900px 600px at 78% 30%, rgba(34,211,238,0.16), transparent 70%), radial-gradient(700px 500px at 12% 92%, rgba(163,230,53,0.10), transparent 70%), linear-gradient(160deg, var(--navy2), var(--navy) 60%); }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(115deg, transparent 0 86%, rgba(34,211,238,0.55) 86.2%, transparent 86.6%), linear-gradient(100deg, transparent 0 91%, rgba(163,230,53,0.45) 91.15%, transparent 91.5%), linear-gradient(125deg, transparent 0 95%, rgba(250,204,21,0.4) 95.1%, transparent 95.4%); }
+  .top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+  .kicker { font-size:26px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  .brand { display:flex; align-items:center; gap:16px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 22px; font-size:22px; font-weight:600; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:36px; padding-left:18px; border-left:2px solid #e5e7eb; }
+  .body { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:1; }
+  h1 { font-size:100px; font-weight:800; line-height:1.02; letter-spacing:-0.02em; }
+  h2 { font-size:64px; font-weight:800; line-height:1.1; letter-spacing:-0.015em; }
+  .sub { font-size:36px; line-height:1.4; color:var(--muted); margin-top:20px; }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); }
+  .row { display:flex; gap:56px; align-items:center; }
+  /* edytor kodu */
+  .ed { background:#0d1117; border-radius:18px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.55), 0 0 0 2px rgba(255,255,255,0.08); flex-shrink:0; }
+  .ed .bar { display:flex; align-items:center; gap:10px; padding:14px 20px; background:#161b22; border-bottom:1px solid #30363d; }
+  .ed .bar i { width:14px; height:14px; border-radius:50%; } .ed .bar i.r{background:#ff5f56} .ed .bar i.y{background:#ffbd2e} .ed .bar i.g{background:#27c93f}
+  .ed .bar span { margin-left:14px; font-size:20px; color:#8b949e; font-family:'JetBrains Mono', monospace; }
+  .ed .kod { padding:22px 0; }
+  .ed .l { display:flex; align-items:center; font-family:'JetBrains Mono', monospace; font-size:34px; line-height:1.75; padding:0 28px 0 0; border-left:6px solid transparent; white-space:pre; }
+  .ed .l b { width:70px; text-align:right; padding-right:22px; color:#484f58; font-weight:400; flex-shrink:0; }
+  .ed .l .k { color:#22d3ee; font-weight:700; } .ed .l .p { color:#fdba74; } .ed .l .d { color:#a3e635; } .ed .l .c { color:#8b949e; }
+  .ed.focus .l { opacity:0.38; }
+  .ed.focus .l.on { opacity:1; background:rgba(250,204,21,0.14); border-left-color:var(--yellow); }
+  .ed .l .mark { background:rgba(250,204,21,0.35); border-radius:6px; padding:0 4px; color:#fff; }
+  /* etykieta */
+  .ety { position:relative; background:#fff; border-radius:10px; box-shadow:0 30px 80px rgba(0,0,0,0.5); padding:0; flex-shrink:0; }
+  .ety img { display:block; width:100%; height:auto; image-rendering:pixelated; border-radius:10px; }
+  .ety .cap { position:absolute; left:0; right:0; bottom:-46px; text-align:center; font-size:22px; color:var(--muted); }
+  .ety svg { position:absolute; inset:0; width:100%; height:100%; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; margin-top:30px; }
+  .legend span { font-size:28px; font-weight:600; background:rgba(255,255,255,0.07); border:2px solid rgba(255,255,255,0.18); border-radius:12px; padding:8px 18px; }
+  .legend span code { font-family:'JetBrains Mono', monospace; color:var(--cyan); font-weight:700; margin-right:8px; }
+  .chip { display:inline-block; font-size:30px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:10px 22px; }
+  .chip.c { background:var(--cyan); } .chip.g { background:var(--green); }
+  .dpi { display:grid; grid-template-columns:auto auto; gap:22px 34px; align-items:center; }
+  .dpi .a { font-size:60px; font-weight:800; color:#fff; text-align:right; }
+  .dpi .b { font-size:60px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:18px; padding:8px 28px; }
+  .box { border-radius:24px; padding:30px 34px; background:rgba(255,255,255,0.06); border:3px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size:38px; font-weight:800; margin-bottom:14px; }
+  .box p { font-size:30px; line-height:1.4; color:var(--muted); }
+  .box code, .kc { font-family:'JetBrains Mono', monospace; color:var(--cyan); font-weight:700; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:44px; }
+  .ok { color:var(--green); } .no { color:var(--red); }
+  .znak { position:absolute; top:-30px; right:-30px; width:84px; height:84px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:54px; font-weight:800; color:var(--navy); }
+  .znak.ok { background:var(--green); } .znak.no { background:var(--red); color:#fff; }
+  .shot { position:relative; flex-shrink:0; border-radius:12px; box-shadow:0 30px 80px rgba(0,0,0,0.5); background:#fff; }
+  .shot img { display:block; width:100%; height:auto; border-radius:12px; }
+  .shot .r { position:absolute; border:7px solid var(--cyan); border-radius:16px; box-shadow:0 0 28px rgba(34,211,238,0.85);
+    left:calc(var(--x)/var(--W)*100% - 12px); top:calc(var(--y)/var(--H)*100% - 12px); width:calc(var(--w)/var(--W)*100% + 24px); height:calc(var(--h)/var(--H)*100% + 24px); }
+  .shot .r.y { border-color:var(--yellow); box-shadow:0 0 28px rgba(250,204,21,0.85); }
+  .zrodlo { position:absolute; right:120px; bottom:30px; font-size:19px; color:rgba(184,196,220,0.75); z-index:1; }
+  .mboxes { display:flex; gap:16px; margin-top:40px; flex-wrap:wrap; }
+  .mbox { font-size:42px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 28px; letter-spacing:0.03em; box-shadow:0 0 30px rgba(34,211,238,0.35); }
+  .photo { background:#fff; border-radius:26px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .photo img { width:100%; height:100%; object-fit:contain; }
+  .url { font-family:'JetBrains Mono', monospace; font-size:36px; color:var(--cyan); background:rgba(34,211,238,0.10); border:2px solid rgba(34,211,238,0.5); border-radius:16px; padding:14px 26px; display:inline-block; }
+  .linkopis { font-size:32px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:14px 24px; width:fit-content; }
+  .obj { list-style:none; display:flex; flex-direction:column; gap:20px; margin-top:34px; }
+  .obj li { font-size:38px; font-weight:600; display:flex; gap:18px; align-items:center; }
+  .obj li::before { content:'✓'; color:var(--green); font-weight:800; font-size:40px; }
+  .stos { position:relative; width:640px; height:520px; }
+  .stos .ety { position:absolute; width:520px; }
+
+  .red { color:var(--red); }
+  .duza .lista { gap:34px; } .duza .lista li { font-size:52px; } .duza .lista li i { width:70px; height:70px; font-size:40px; }
+  .lista { list-style:none; display:flex; flex-direction:column; gap:22px; }
+  .lista li { font-size:40px; font-weight:700; line-height:1.25; display:flex; gap:22px; align-items:flex-start; }
+  .lista li i { flex-shrink:0; width:58px; height:58px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:34px; font-weight:800; margin-top:-4px; }
+  .lista li i.x { background:var(--red); color:#fff; } .lista li i.v { background:var(--green); color:var(--navy); } .lista li i.n { background:var(--cyan); color:var(--navy); }
+  .lista li small { display:block; font-size:28px; font-weight:500; color:var(--muted); margin-top:6px; }
+  .wielka { font-size:230px; font-weight:800; line-height:0.9; color:var(--cyan); letter-spacing:-0.04em; }
+  .tab { display:grid; grid-template-columns:auto auto; gap:18px 40px; align-items:center; }
+  .tab .m { font-size:50px; font-weight:800; }
+  .tab .m small { font-size:30px; font-weight:600; color:var(--muted); margin-left:10px; }
+  .tab .c { font-size:50px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:6px 26px; text-align:right; justify-self:end; white-space:nowrap; }
+  .tab .c.y { background:var(--yellow); }
+  .tab .c.g { background:var(--green); }
+  .stopka { font-size:24px; color:var(--muted); margin-top:34px; }
+  .zyw { display:grid; grid-template-columns:150px auto auto; gap:26px 34px; align-items:center; }
+  .zyw .ph { width:150px; height:150px; background:#fff; border-radius:20px; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+  .zyw .ph img { width:100%; height:100%; object-fit:contain; }
+  .zyw .t { font-size:46px; font-weight:800; } .zyw .t small { display:block; font-size:28px; color:var(--muted); font-weight:600; }
+  .zyw .b { font-size:54px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:18px; padding:8px 28px; white-space:nowrap; }
+  .term { background:#0d1117; border-radius:18px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.55), 0 0 0 2px rgba(255,255,255,0.08); }
+  .term .bar { display:flex; align-items:center; gap:10px; padding:14px 20px; background:#161b22; border-bottom:1px solid #30363d; }
+  .term .bar i { width:14px; height:14px; border-radius:50%; } .term .bar i.r{background:#ff5f56} .term .bar i.y{background:#ffbd2e} .term .bar i.g{background:#27c93f}
+  .term .bar span { margin-left:14px; font-size:22px; color:#8b949e; }
+  .term .in { padding:34px 36px; font-family:'JetBrains Mono', monospace; font-size:40px; line-height:1.6; }
+  .term .in .k { color:var(--cyan); font-weight:700; } .term .in .d { color:var(--green); } .term .in .c { color:#8b949e; font-size:28px; font-family:'Inter', sans-serif; }
+  .kol { flex:1; border-radius:26px; padding:38px 40px; background:rgba(255,255,255,0.06); border:4px solid rgba(255,255,255,0.14); }
+  .kol.dobry { border-color:var(--green); } .kol.zly { border-color:var(--red); }
+  .kol.dobry h3 { color:var(--green); } .kol.zly h3 { color:var(--red); }
+  .kol h3 { font-size:48px; font-weight:800; margin-bottom:28px; }
+  .alert { border-radius:26px; padding:40px 44px; background:rgba(248,113,113,0.12); border:5px solid var(--red); }
+  .alert h3 { font-size:50px; font-weight:800; line-height:1.15; }
+  .alert p { font-size:40px; font-weight:700; margin-top:22px; }
+  .zas { display:grid; grid-template-columns:repeat(2,1fr); gap:30px; margin-top:44px; }
+  .zas .box { display:flex; gap:26px; align-items:flex-start; transition:none; }
+  .zas .box .nr { flex-shrink:0; width:80px; height:80px; border-radius:20px; background:var(--cyan); color:var(--navy); font-size:48px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+  .zas .box h3 { font-size:42px; } .zas .box p { font-size:30px; }
+  .zas.focus .box { opacity:0.32; } .zas.focus .box.on { opacity:1; border-color:var(--yellow); background:rgba(250,204,21,0.10); }
+</style>
+</head>
+<body>
+<!-- g01 -->
+<section class="slide" id="g01"><div class="top"><div class="kicker">Głowica drukująca Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:70px"><div style="flex:1"><h1 style="font-size:96px">Białe pasy<br>na <span class="hl">etykiecie</span>?</h1><p class="sub" style="font-size:40px">Czyszczenie czy wymiana głowicy</p><div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:44px"><span class="chip">Objawy</span><span class="chip c">Ceny</span><span class="chip g">Oryginał vs zamiennik</span></div></div><div class="ety" style="width:860px;"><img src="etykiety/pasy-zblizenie.png" alt="" style="image-rendering:auto"><svg viewBox="0 0 1140 584"><path d="M204 2 L240 2 L222 36 Z" fill="#e11d48"/><path d="M377 2 L413 2 L395 36 Z" fill="#e11d48"/><path d="M619 2 L655 2 L637 36 Z" fill="#e11d48"/><path d="M874 2 L910 2 L892 36 Z" fill="#e11d48"/></svg></div></div></div><div class="zrodlo">Etykieta: Labelary (203 dpi), wady wydruku nałożone graficznie</div></section>
+
+<!-- g02 -->
+<section class="slide" id="g02"><div class="top"><div class="kicker">Krok 1 · szybki test</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:80px"><div class="ety" style="width:760px;"><img src="etykiety/blada.png" alt="" style="image-rendering:auto"><div class="cap">lekko blady, nierówny wydruk</div></div><div style="flex:1"><h2>Najpierw<br><span class="hl-g">wyczyść</span> głowicę</h2><div class="chip c" style="margin-top:40px;font-size:40px">Alkohol izopropylowy 99%</div><p class="sub" style="font-size:34px;margin-top:26px">(IPA) · przy bladym albo nierównym wydruku<br>czyszczenie często wystarcza</p></div></div></div><div class="zrodlo">Etykieta: Labelary (203 dpi), wady wydruku nałożone graficznie</div></section>
+
+<!-- g03 -->
+<section class="slide" id="g03"><div class="top"><div class="kicker">Kiedy wymiana jest nieunikniona</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:80px"><div class="ety" style="width:700px;"><img src="etykiety/pasy.png" alt="" style="image-rendering:auto"><div class="cap">pionowe białe linie na całej długości</div></div><div style="flex:1"><ul class="lista"><li><i class="x">✕</i><span>Pionowe białe linie na całej długości</span></li><li><i class="x">✕</i><span>Przerwy zawsze w tym samym miejscu</span></li><li><i class="x">✕</i><span>Rysy na listwie grzejnej</span></li><li><i class="x">✕</i><span>2–3 dokładne czyszczenia<small>nic nie zmieniają</small></span></li></ul></div></div></div><div class="zrodlo">Etykieta: Labelary (203 dpi), wady wydruku nałożone graficznie</div></section>
+
+<!-- g04 -->
+<section class="slide" id="g04"><div class="top"><div class="kicker">Wypalone punkty grzejne</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:90px"><div style="flex:1"><div class="wielka">9 z 10</div><p class="sub" style="font-size:42px;color:#fff;font-weight:700;margin-top:30px">pionowych białych pasów<br>to <span class="hl-y">wypalone punkty grzejne</span></p><div class="chip" style="margin-top:40px;background:var(--red);color:#fff;font-size:36px">Nie do naprawy → nowa głowica</div></div><div><div class="photo" style="width:640px;height:380px"><img src="glowica-zd421t.png" alt="Głowica Zebra ZD421" style="transform:scale(1.25)"></div><svg viewBox="0 0 640 60" style="width:640px;height:60px;display:block;margin-top:26px"><rect x="4" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="24" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="44" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="64" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="84" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="104" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="124" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="144" y="14" width="14" height="32" rx="3" fill="#334155"/><rect x="164" y="14" width="14" height="32" rx="3" fill="#334155"/><rect x="184" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="204" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="224" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="244" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="264" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="284" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="304" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="324" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="344" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="364" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="384" y="14" width="14" height="32" rx="3" fill="#334155"/><rect x="404" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="424" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="444" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="464" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="484" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="504" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="524" y="14" width="14" height="32" rx="3" fill="#334155"/><rect x="544" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="564" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="584" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="604" y="14" width="14" height="32" rx="3" fill="#fb923c"/><rect x="624" y="14" width="14" height="32" rx="3" fill="#fb923c"/></svg><p class="sub" style="font-size:26px;margin-top:10px;text-align:center">ZD421, 203 dpi: 832 punkty grzejne na 104 mm</p></div></div></div></section>
+
+<!-- g05 -->
+<section class="slide" id="g05"><div class="top"><div class="kicker">Żywotność głowicy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style="justify-content:flex-start;padding-top:50px"><div class="row" style="align-items:flex-start;gap:60px"><div style="flex:1"><h2>Głowica to część<br><span class="hl-y">eksploatacyjna</span></h2></div><div><div class="zyw"><div class="ph"><img src="zd421t_1.webp" alt=""></div><div class="t">Biurkowe<small>ZD, GK</small></div><div class="b">1–2 mln cm</div><div class="ph"><img src="zt411_1.webp" alt=""></div><div class="t">Przemysłowe<small>ZT</small></div><div class="b">2–4 mln cm</div><div class="ph"><img src="zq630plus_1.webp" alt=""></div><div class="t">Mobilne<small>ZQ</small></div><div class="b">0,5–1 mln cm</div></div><p class="stopka" style="text-align:right">1 mln cm = 10 km wydruku</p></div></div></div></section>
+
+<!-- g06 -->
+<section class="slide" id="g06"><div class="top"><div class="kicker">Przebieg głowicy · Odometer</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div style="display:flex;gap:18px;align-items:center"><span class="chip c" style="font-size:40px">Licznik: Odometer</span><span class="sub" style="margin:0;font-size:34px">→ Zebra Setup Utilities · Open Communication With Printer</span></div><div class="term" style="margin-top:46px;width:1500px"><div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>Direct Communication</span></div><div class="in"><span class="k">! U1 getvar</span> <span class="d">"odometer.headnew"</span><br><span style="color:#e6edf3">"1489 INCHES, 3784 CENTIMETERS"</span> <span class="c">← przykładowa odpowiedź</span></div></div><p class="sub" style="font-size:36px;margin-top:34px">Ile drukarka wydrukowała <b style="color:#fff">od wymiany głowicy</b></p></div><div class="zrodlo">Komenda i przykład odpowiedzi: dokumentacja Zebra (SGD odometer.headnew)</div></section>
+
+<!-- g07a -->
+<section class="slide" id="g07a"><div class="top"><div class="kicker">Ceny głowic</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:90px"><div style="flex:1"><h1>Ile to<br><span class="hl">kosztuje</span>?</h1><div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:44px"><span class="chip">ceny netto</span><span class="chip c">oryginalne głowice Zebra</span><span class="chip g">203 dpi</span></div><p class="sub" style="font-size:36px;margin-top:30px">ze sklepu serwis-zebry.pl</p></div><div class="photo" style="width:600px;height:600px"><img src="glowica-zd421t.png" alt="Głowica Zebra"></div></div></div></section>
+
+<!-- g07 -->
+<section class="slide" id="g07"><div class="top"><div class="kicker">Ceny głowic · drukarki biurkowe</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:90px"><div style="flex:1"><h2 style="margin-bottom:40px">Oryginalne głowice <span class="hl">203 dpi</span></h2><div class="tab"><span class="m">ZD220 / ZD230</span><span class="c">ok. 500 zł</span><span class="m">GK420d</span><span class="c">ok. 500 zł</span><span class="m">ZD421</span><span class="c">ok. 520 zł</span><span class="m">ZD621</span><span class="c">ok. 520 zł</span><span class="m">ZD421 <small>300 dpi</small></span><span class="c y">ok. 1 060 zł</span></div></div><div class="photo" style="width:520px;height:520px"><img src="glowica-zd421t.png" alt="Głowica Zebra"></div></div><p class="stopka">Ceny netto oryginalnych głowic ze sklepu serwis-zebry.pl, stan 29.11.2026 · aktualne ceny w sklepie</p></div></section>
+
+<!-- g08 -->
+<section class="slide" id="g08"><div class="top"><div class="kicker">Ceny głowic · drukarki przemysłowe</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><h2 style="margin-bottom:40px">Oryginalne głowice <span class="hl">203 dpi</span></h2><div class="row" style="gap:110px;align-items:flex-start"><div class="tab"><span class="m">ZT210 / ZT220 / ZT230</span><span class="c">ok. 1 530 zł</span><span class="m">ZT411</span><span class="c">ok. 1 930 zł</span><span class="m">ZT510</span><span class="c">ok. 2 030 zł</span></div><div class="tab"><span class="m">ZT421</span><span class="c">ok. 2 120 zł</span><span class="m">ZT610</span><span class="c">ok. 2 290 zł</span><span class="m">ZT620</span><span class="c">ok. 2 840 zł</span></div></div><div style="display:flex;gap:18px;margin-top:44px"><span class="chip">300 dpi: ZT411 ok. 2 250 zł</span><span class="chip">600 dpi: ZT411 ok. 5 930 zł</span></div><p class="stopka">Ceny netto oryginalnych głowic ze sklepu serwis-zebry.pl, stan 29.11.2026 · aktualne ceny w sklepie</p></div></section>
+
+<!-- g09 -->
+<section class="slide" id="g09"><div class="top"><div class="kicker">Oryginał czy zamiennik?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:50px;align-items:stretch"><div class="kol dobry"><h3>Oryginał Zebra</h3><ul class="lista"><li><i class="v">✓</i><span>Gwarancja producenta</span></li><li><i class="v">✓</i><span>Pełna zgodność z drukarką</span></li><li><i class="v">✓</i><span>Dłuższa żywotność</span></li></ul></div><div class="kol zly"><h3>Zamiennik <span class="hl-y">−30–50%</span></h3><ul class="lista"><li><i class="x">✕</i><span>Brak gwarancji Zebra</span></li><li><i class="x">✕</i><span>Krócej wytrzymuje</span></li><li><i class="x">✕</i><span>Ryzyko uszkodzenia drukarki</span></li></ul></div></div><p class="sub" style="text-align:center;font-size:42px;color:#fff;font-weight:800;margin-top:44px">W firmie to <span class="hl-y">pozorna oszczędność</span></p></div></section>
+
+<!-- g10 -->
+<section class="slide" id="g10"><div class="top"><div class="kicker">Wymiana we własnym zakresie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:34px"><h2 style="font-size:54px">Oryginalne głowice Zebra <span class="hl">w naszym sklepie</span></h2><div class="linkopis">Link masz w opisie ↓</div></div><div class="shot" style="width:1500px;align-self:center;--W:2280;--H:920"><img src="sklep-zd421t.png" alt="Sklep serwis-zebry.pl: głowica ZD421t"><i class="r y" style="--x:1000;--y:356;--w:1094;--h:402"></i></div></div><div class="zrodlo">Zrzut ekranu: serwis-zebry.pl/sklep/glowice, 29.11.2026</div></section>
+
+<!-- g11 -->
+<section class="slide" id="g11"><div class="top"><div class="kicker">Samodzielna wymiana · uwaga</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:80px"><div style="flex:1" class="duza"><ul class="lista"><li><i class="n">1</i><span>Wyłącz drukarkę z prądu</span></li><li><i class="n">2</i><span>Ostrożnie podłącz przewody głowicy</span></li><li><i class="n">3</i><span>Po wymianie: kalibracja</span></li></ul></div><div class="alert" style="width:700px"><h3>Błąd montażu =<br>uszkodzona płyta główna</h3><p>Naprawa płyty: <span class="red">500–1500 zł</span></p></div></div></div></section>
+
+<!-- g12 -->
+<section class="slide" id="g12"><div class="top"><div class="kicker">Jak przedłużyć życie głowicy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><h2>4 zasady, żeby nowa głowica wytrzymała dłużej</h2><div class="zas focus"><div class="box on"><div class="nr">1</div><div><h3>Czyszczenie IPA 99%</h3><p>biurkowe co 1–2 tygodnie · przemysłowe codziennie przy intensywnym druku</p></div></div><div class="box"><div class="nr">2</div><div><h3>Dobre etykiety i ribbon</h3><p>bez najtańszych, szorstkich etykiet · taśma dobrana do materiału</p></div></div><div class="box"><div class="nr">3</div><div><h3>Nie przegrzewaj</h3><p>zaczernienie (Darkness) tylko tyle, ile trzeba</p></div></div><div class="box"><div class="nr">4</div><div><h3>Mniej kurzu</h3><p>czyste stanowisko · temperatura 15–30°C</p></div></div></div></div></section>
+
+<!-- g13 -->
+<section class="slide" id="g13"><div class="top"><div class="kicker">Jak przedłużyć życie głowicy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><h2>4 zasady, żeby nowa głowica wytrzymała dłużej</h2><div class="zas focus"><div class="box"><div class="nr">1</div><div><h3>Czyszczenie IPA 99%</h3><p>biurkowe co 1–2 tygodnie · przemysłowe codziennie przy intensywnym druku</p></div></div><div class="box on"><div class="nr">2</div><div><h3>Dobre etykiety i ribbon</h3><p>bez najtańszych, szorstkich etykiet · taśma dobrana do materiału</p></div></div><div class="box on"><div class="nr">3</div><div><h3>Nie przegrzewaj</h3><p>zaczernienie (Darkness) tylko tyle, ile trzeba</p></div></div><div class="box on"><div class="nr">4</div><div><h3>Mniej kurzu</h3><p>czyste stanowisko · temperatura 15–30°C</p></div></div></div></div></section>
+
+<!-- g14a -->
+<section class="slide" id="g14a"><div class="top"><div class="kicker">Dwie opcje na serwis-zebry.pl</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><div class="row" style="gap:50px;align-items:stretch"><div class="kol" style="border-color:var(--yellow);background:rgba(250,204,21,0.10)"><div class="chip" style="font-size:34px">1</div><h3 style="margin-top:24px;font-size:56px">Kup oryginalną głowicę</h3><p class="sub" style="font-size:36px">Sklep online: biurkowe ZD i GK,<br>przemysłowe ZT</p></div><div class="kol" style="opacity:0.45"><div class="chip c" style="font-size:34px">2</div><h3 style="margin-top:24px;font-size:56px">Zleć wymianę w serwisie</h3><p class="sub" style="font-size:36px">Kurier, montaż, kalibracja,<br>12 miesięcy gwarancji</p></div></div></div></section>
+
+<!-- g14 -->
+<section class="slide" id="g14"><div class="top"><div class="kicker">Oryginalne głowice w sklepie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style=""><h2>Głowice Zebra w sklepie <span class="hl">serwis-zebry.pl</span></h2><div class="mboxes"><span class="mbox" data-anim>ZD220</span><span class="mbox" data-anim>ZD421</span><span class="mbox" data-anim>ZD621</span><span class="mbox" data-anim>ZT411</span><span class="mbox" data-anim>ZT421</span><span class="mbox" data-anim>ZT610</span></div><div style="display:flex;gap:40px;margin-top:50px"><div class="photo" style="width:340px;height:340px"><img src="glowica-zd421t.png" alt="Głowica Zebra"></div><div class="photo" style="width:340px;height:340px"><img src="zd421t_1.webp" alt="Zebra ZD421"></div><div class="photo" style="width:340px;height:340px"><img src="zt411_1.webp" alt="Zebra ZT411"></div></div><div style="display:flex;gap:40px;margin-top:14px;font-size:30px;color:var(--muted)"><span style="width:340px;text-align:center">203 i 300 dpi</span><span style="width:340px;text-align:center">biurkowe</span><span style="width:340px;text-align:center">przemysłowe</span></div></div></section>
+
+<!-- g15 -->
+<section class="slide" id="g15"><div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div><div class="body" style="align-items:flex-end;text-align:right"><h2>Wymiana w serwisie</h2><ul class="obj" style="align-items:flex-end"><li>Montaż oryginalnej głowicy + kalibracja</li><li>12 miesięcy gwarancji</li><li>Odbiór kurierem z całej Polski</li><li>Wycena przed naprawą</li><li>Ekspres 24–48 h po ustaleniu</li></ul><div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:40px"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div><p class="sub" style="text-align:right;font-size:32px"><b style="color:#fff">+48 601 619 898</b></p></div></section>
+</body>
+</html>
