@@ -1,14 +1,14 @@
 # Zebra Setup Utilities — instrukcja krok po kroku (film-hub)
 
 **Źródło:** strategia, scenariusz (z01–z09), tytuły i opis Jakuba (29.11), sprawdzone z dokumentacją Zebra i poprawione pod prawdziwy interfejs ZSU. Wpis na blogu [Zebra Setup Utilities — poradnik](https://www.serwis-zebry.pl/blog/zebra-setup-utilities-poradnik-konfiguracja) poprawiony tego samego dnia (commit 75d26b6).
-**Format:** 16:9, 3:21 (461 słów lektora + 5 s ekranu końcowego), 22 plansze `plansze/u01.png` … `u22.png` (każda ≤ ~15 s).
-**Lektor:** `lektor.mp3` (ElevenLabs Piotr, eleven_v4, wersja 1 z 2; pytanie na początku idzie w górę: ≈79 → 174 Hz; tempo 1,25×, −14 LUFS) · **Napisy:** `napisy-pl.srt`
+**Format:** 16:9, 3:18 (461 słów lektora + 5 s ekranu końcowego), 22 plansze `plansze/u01.png` … `u22.png` (każda ≤ ~15 s).
+**Lektor:** `lektor.mp3` (ElevenLabs Piotr, eleven_v4; poprawki Jakuba 29.11: „instal” zamiast „instol”, IP → „aj pi”, SGD → „es gie de” — sceny 1, 5, 6, 7, 10, 11, 14, 16, 20 nagrane ponownie, scena 1 osobno, wersja z najmocniejszym wzniesieniem pytania ≈90 → 250 Hz; tempo 1,25×, −14 LUFS) · **Napisy:** `napisy-pl.srt`
 **Banerek:** u07 (sieć i kalibracja) z dźwiękami (`dzwieki/`, tylko lokalnie) · **Modele:** u21 — 6 pól powiększanych w rytm lektora (ostatnie ZQ630 na końcu zdania).
 **Zrzuty ekranu (Jakub 29.11: „musisz znaleźć filmy/ekrany w sieci” — nie ma tu Windowsa do nagrania):** `plansze/zrzuty/`
 - okno główne ZSU, okno Tools (Action), ekran ZQ630 Plus — artykuł SOTI o aktualizacji firmware przez ZSU (Windows 11, wysoka rozdzielczość),
 - kreator Connectivity Setup Wizard (Wired, Internal Print Server, Static, Final stream) i okno Direct Communication — artykuł Zebra 000015720 (support.zebra.com),
 - kreator sterownika (Install Printer, wybór modelu, Add Port, TCP/IP 9100) — przewodnik ZT200 na docs.zebra.com.
-Czerwone ramki z artykułów usunięte (zastąpione obwódkami kanału), ścieżka pliku z nazwą użytkownika zamazana, w wersji do kalibracji podświetlenie przeniesione z „Send file” na „Calibrate media” (jak po kliknięciu). Na planszach dopisek o źródle zrzutu.
+Wszystkie zrzuty powiększone w AI (Higgsfield, ByteDance upscale 4K → 2–5× źródła; napisy sprawdzone, bez przekręceń — 29.11 Jakub: „wszystkie screeny trzeba poprawić jakość”). Czerwone ramki z artykułów usunięte (zastąpione obwódkami kanału), ścieżka pliku z nazwą użytkownika zamazana, w wersji do kalibracji podświetlenie przeniesione z „Send file” na „Calibrate media” (jak po kliknięciu). Na planszach dopisek o źródle zrzutu.
 
 ## Zmiany względem scenariusza Jakuba
 
@@ -27,28 +27,28 @@ Czerwone ramki z artykułów usunięte (zastąpione obwódkami kanału), ścież
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:10 | **u01** | Czy chcesz ustawić stałe IP, skalibrować drukarkę Zebra, wysłać komendę ZPL albo wgrać firmware? Zrobisz to wszystko jednym darmowym programem: Zebra Setup Utilities. |
-| 0:10–0:20 | **u02** | Zacznij od instalacji na Windowsie 10 lub 11. Pobierz instalator ze strony Zebry albo z linku w opisie i uruchom go jako administrator. W pakiecie są też sterowniki ZDesigner. |
+| 0:00–0:09 | **u01** | Czy chcesz ustawić stałe IP, skalibrować drukarkę Zebra, wysłać komendę ZPL albo wgrać firmware? Zrobisz to wszystko jednym darmowym programem: Zebra Setup Utilities. |
+| 0:09–0:20 | **u02** | Zacznij od instalacji na Windowsie 10 lub 11. Pobierz instalator ze strony Zebry albo z linku w opisie i uruchom go jako administrator. W pakiecie są też sterowniki ZDesigner. |
 | 0:20–0:29 | **u03** | Po uruchomieniu zobaczysz listę drukarek, a pod nią sześć przycisków konfiguracji. Najpierw zaznacz drukarkę na liście: przyciski działają zawsze dla zaznaczonej drukarki. |
-| 0:29–0:37 | **u04** | Jak dodać drukarkę? Przez USB wystarczy ją podłączyć, włączyć i kliknąć Refresh Printer List. Pojawi się na liście sama. |
-| 0:37–0:43 | **u05** | Drukarkę sieciową dodasz przyciskiem Install New Printer. Wybierz Install Printer, a potem model drukarki z listy. |
-| 0:43–0:50 | **u06** | W kolejnym oknie kliknij Add Port, wpisz adres IP drukarki, zostaw port 9100 i zakończ kreator. |
-| 0:50–0:57 | **u07** | Dwie najczęściej używane funkcje to sieć i kalibracja. Stałe IP sprawia, że drukarka nie zmieni adresu po restarcie routera. |
-| 0:57–1:01 | **u08** | Zaznacz drukarkę i kliknij Configure Printer Connectivity. |
-| 1:01–1:06 | **u09** | W kreatorze wybierz Wired, czyli kabel sieciowy, a potem Internal Print Server. |
-| 1:06–1:12 | **u10** | Zaznacz Static zamiast DHCP i wpisz adres IP, maskę podsieci oraz bramę domyślną. |
-| 1:12–1:21 | **u11** | Na końcu kreator pokaże gotowe komendy. Wyślij je do drukarki, a potem wyłącz ją i włącz ponownie. Po zmianie adresu dodaj drukarkę w systemie jeszcze raz, pod nowym IP. |
-| 1:21–1:30 | **u12** | Druga rzecz to kalibracja czujnika z poziomu komputera, bez szukania kombinacji przycisków na drukarce. Kliknij Open Printer Tools i przejdź do zakładki Action. |
-| 1:30–1:39 | **u13** | Wybierz Calibrate Media i kliknij Send. Drukarka wysunie kilka etykiet i zapamięta ich długość. Etykietę konfiguracyjną wydrukujesz w sąsiedniej zakładce Print. |
-| 1:39–1:50 | **u14** | Do szybkiej diagnostyki służy przycisk Open Communication With Printer. W górnym polu wpisujesz komendę ZPL lub SGD, klikasz Send To Printer, a w dolnym widzisz odpowiedź drukarki. |
-| 1:50–2:02 | **u15** | Najważniejsze komendy: ~WC drukuje etykietę konfiguracyjną, ^XA^JUS^XZ zapisuje ustawienia w pamięci, ^XA^JUF^XZ przywraca ustawienia fabryczne, a ^XA^JUN^XZ tylko ustawienia sieci. |
-| 2:02–2:08 | **u16** | Adres IP i wersję firmware odczytasz komendą getvar. Gotowe komendy do skopiowania masz w opisie. |
-| 2:08–2:19 | **u17** | W tej samej zakładce Action wgrasz firmware. Najpierw wydrukuj etykietę konfiguracyjną, żeby mieć zapis obecnych ustawień. Załaduj etykiety, wybierz Send file, wskaż plik firmware i kliknij Send. |
-| 2:19–2:27 | **u18** | Podczas wgrywania i restartu nie wyłączaj drukarki z prądu. Na koniec drukarka sama się zrestartuje i wydrukuje raport konfiguracji. |
-| 2:27–2:37 | **u19** | Co zrobić, gdy Zebra Setup Utilities nie widzi drukarki? Przy USB zainstaluj aktualny sterownik ZDesigner, zmień kabel i podłącz go bezpośrednio do komputera, a nie do huba. |
-| 2:37–2:47 | **u20** | Przy połączeniu sieciowym sprawdź adres IP na etykiecie konfiguracyjnej. Komputer i drukarka muszą być w tej samej podsieci, a zapora nie może blokować portu 9100. |
-| 2:47–3:03 | **u21** | Zebra Setup Utilities obsługuje drukarki biurkowe, przemysłowe i mobilne: między innymi ZD421, ZD220 i GK420, ZT411 i ZT610 oraz ZQ630. |
-| 3:03–3:21 | **u22** | Jeśli drukarka mimo poprawnej konfiguracji nie łączy się z komputerem albo aktualizacja firmware została przerwana, zgłoś ją na serwis-zebry.pl. Link masz w opisie. Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski. |
+| 0:29–0:36 | **u04** | Jak dodać drukarkę? Przez USB wystarczy ją podłączyć, włączyć i kliknąć Refresh Printer List. Pojawi się na liście sama. |
+| 0:36–0:42 | **u05** | Drukarkę sieciową dodasz przyciskiem Install New Printer. Wybierz Install Printer, a potem model drukarki z listy. |
+| 0:42–0:49 | **u06** | W kolejnym oknie kliknij Add Port, wpisz adres IP drukarki, zostaw port 9100 i zakończ kreator. |
+| 0:49–0:56 | **u07** | Dwie najczęściej używane funkcje to sieć i kalibracja. Stałe IP sprawia, że drukarka nie zmieni adresu po restarcie routera. |
+| 0:56–1:00 | **u08** | Zaznacz drukarkę i kliknij Configure Printer Connectivity. |
+| 1:00–1:04 | **u09** | W kreatorze wybierz Wired, czyli kabel sieciowy, a potem Internal Print Server. |
+| 1:04–1:10 | **u10** | Zaznacz Static zamiast DHCP i wpisz adres IP, maskę podsieci oraz bramę domyślną. |
+| 1:10–1:19 | **u11** | Na końcu kreator pokaże gotowe komendy. Wyślij je do drukarki, a potem wyłącz ją i włącz ponownie. Po zmianie adresu dodaj drukarkę w systemie jeszcze raz, pod nowym IP. |
+| 1:19–1:28 | **u12** | Druga rzecz to kalibracja czujnika z poziomu komputera, bez szukania kombinacji przycisków na drukarce. Kliknij Open Printer Tools i przejdź do zakładki Action. |
+| 1:28–1:37 | **u13** | Wybierz Calibrate Media i kliknij Send. Drukarka wysunie kilka etykiet i zapamięta ich długość. Etykietę konfiguracyjną wydrukujesz w sąsiedniej zakładce Print. |
+| 1:37–1:48 | **u14** | Do szybkiej diagnostyki służy przycisk Open Communication With Printer. W górnym polu wpisujesz komendę ZPL lub SGD, klikasz Send To Printer, a w dolnym widzisz odpowiedź drukarki. |
+| 1:48–2:00 | **u15** | Najważniejsze komendy: ~WC drukuje etykietę konfiguracyjną, ^XA^JUS^XZ zapisuje ustawienia w pamięci, ^XA^JUF^XZ przywraca ustawienia fabryczne, a ^XA^JUN^XZ tylko ustawienia sieci. |
+| 2:00–2:06 | **u16** | Adres IP i wersję firmware odczytasz komendą getvar. Gotowe komendy do skopiowania masz w opisie. |
+| 2:06–2:17 | **u17** | W tej samej zakładce Action wgrasz firmware. Najpierw wydrukuj etykietę konfiguracyjną, żeby mieć zapis obecnych ustawień. Załaduj etykiety, wybierz Send file, wskaż plik firmware i kliknij Send. |
+| 2:17–2:25 | **u18** | Podczas wgrywania i restartu nie wyłączaj drukarki z prądu. Na koniec drukarka sama się zrestartuje i wydrukuje raport konfiguracji. |
+| 2:25–2:35 | **u19** | Co zrobić, gdy Zebra Setup Utilities nie widzi drukarki? Przy USB zainstaluj aktualny sterownik ZDesigner, zmień kabel i podłącz go bezpośrednio do komputera, a nie do huba. |
+| 2:35–2:45 | **u20** | Przy połączeniu sieciowym sprawdź adres IP na etykiecie konfiguracyjnej. Komputer i drukarka muszą być w tej samej podsieci, a zapora nie może blokować portu 9100. |
+| 2:45–3:00 | **u21** | Zebra Setup Utilities obsługuje drukarki biurkowe, przemysłowe i mobilne: między innymi ZD421, ZD220 i GK420, ZT411 i ZT610 oraz ZQ630. |
+| 3:00–3:18 | **u22** | Jeśli drukarka mimo poprawnej konfiguracji nie łączy się z komputerem albo aktualizacja firmware została przerwana, zgłoś ją na serwis-zebry.pl. Link masz w opisie. Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski. |
 
 ## Tytuł (propozycja 1 Jakuba)
 

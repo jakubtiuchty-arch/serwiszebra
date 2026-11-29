@@ -24,11 +24,11 @@ https://www.serwis-zebry.pl
 00:00 Co zrobisz w Zebra Setup Utilities i instalacja na Windows 10/11
 00:20 Okno programu i dodawanie drukarki (USB i TCP/IP, port 9100)
 00:50 Ustawienie stałego IP (Configure Printer Connectivity)
-01:21 Kalibracja z komputera (Calibrate media)
-01:39 Komendy ZPL i SGD w Open Communication With Printer
-02:08 Aktualizacja firmware (Send file)
-02:27 ZSU nie widzi drukarki USB lub sieciowej (kabel, podsieć, port 9100)
-02:47 Obsługiwane modele i autoryzowany serwis Zebra
+01:20 Kalibracja z komputera (Calibrate media)
+01:38 Komendy ZPL i SGD w Open Communication With Printer
+02:06 Aktualizacja firmware (Send file)
+02:25 ZSU nie widzi drukarki USB lub sieciowej (kabel, podsieć, port 9100)
+02:45 Obsługiwane modele i autoryzowany serwis Zebra
 
 🖨️ Obsługiwane modele (m.in.):
 Biurkowe: ZD421, ZD411, ZD621, ZD420, ZD620, ZD220, ZD230, GK420d/t, GX420, GC420.

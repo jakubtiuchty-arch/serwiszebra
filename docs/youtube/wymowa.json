@@ -37,8 +37,8 @@
     "USB": "u es be",
     "Windowsie 10 lub 11": "Windowsie dziesięć lub jedenaście",
     "Refresh Printer List": "rifresz printer list",
-    "Install New Printer": "instol niu printer",
-    "Install Printer": "instol printer",
+    "Install New Printer": "instal niu printer",
+    "Install Printer": "instal printer",
     "Add Port": "ed port",
     "9100": "dziewięć tysięcy sto",
     "Configure Printer Connectivity": "konfigur printer konektiwiti",
@@ -51,12 +51,13 @@
     "Send file": "send fajl",
     "Open Communication With Printer": "ołpen komjunikejszyn łif printer",
     "Send To Printer": "send tu printer",
-    "SGD": "es dżi di",
+    "SGD": "es gie de",
     "~WC": "tylda wu ce",
     "^XA^JUS^XZ": "jot u es",
     "^XA^JUF^XZ": "jot u ef",
     "^XA^JUN^XZ": "jot u en",
     "getvar": "get war",
-    "ZQ630": "zet ku sześćset trzydzieści"
+    "ZQ630": "zet ku sześćset trzydzieści",
+    "IP": "aj pi"
   }
 }
