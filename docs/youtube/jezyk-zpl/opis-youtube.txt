@@ -1,0 +1,41 @@
+Język ZPL (Zebra Programming Language) pozwala generować etykiety z tekstem, ramkami, kodami kreskowymi (Code 128, Code 39, EAN-13) i QR bezpośrednio z kodu w systemach ERP/WMS. Każda etykieta ZPL zaczyna się od ^XA, kończy ^XZ, a poszczególne pola definiuje się przez ^FO (pozycja w punktach: 203 dpi = 8 pkt/mm), ^A0 (czcionka), ^FD (dane) oraz ^FS (koniec pola).
+
+📖 Pełny poradnik ZPL z gotowymi przykładami do skopiowania (etykieta adresowa, magazynowa, QR, szablony):
+https://www.serwis-zebry.pl/blog/jezyk-zpl-poradnik-komendy-przyklady
+
+🔧 Potrzebujesz pomocy z szablonem ZPL, integracją ERP/WMS lub serwisem drukarek Zebra?
+Autoryzowany serwis Zebra (odbiór kurierem z całej Polski + wsparcie techniczne):
+https://www.serwis-zebry.pl
+
+📋 Ściągawka ZPL z filmu (do przetestowania na labelary.com lub w Zebra Setup Utilities):
+^XA
+^FO30,30^GB400,200,2^FS
+^FO60,45^A0N,30,30^FDLOKALIZACJA: A-15-3^FS
+^FO60,100^BCN,80,Y,N,N^FD123456789012^FS
+^XZ
+
+Najważniejsze komendy:
+• Struktura: ^XA (start), ^XZ (koniec), ^FO (pozycja x,y), ^FD (dane), ^FS (koniec pola)
+• Czcionki: ^A0 (skalowalna), ^AD (bitmapowa), ^CF (domyślna)
+• Kody kreskowe: ^BC (Code 128), ^B3 (Code 39), ^BQ (QR Code + prefiks QA,), ^BX (DataMatrix), ^BE (EAN-13)
+• Grafika i kontrola: ^GB (ramka/linia), ^PR (prędkość), ^PQ (liczba kopii), ^SN (numeracja seryjna)
+• Szablony: ^DF (zapis), ^XF (wywołanie), ^FN (pola zmienne); pamięć E: (trwała) lub R: (robocza)
+
+⏱️ Rozdziały:
+00:00 Czym jest język ZPL i do czego służy (ERP, WMS)
+00:12 Podstawowa struktura etykiety (^XA, ^FO, ^A0, ^FD, ^FS, ^XZ)
+00:43 Rozdzielczość DPI i przelicznik na milimetry (203 / 300 / 600 dpi)
+01:00 Ramki (^GB), kody kreskowe Code 128, Code 39, EAN-13 i QR (^BQ)
+01:30 Prędkość (^PR), liczba kopii (^PQ) i numeracja seryjna (^SN)
+01:51 Szablony w pamięci drukarki (^DF, ^XF, ^FN)
+02:09 Testowanie w Labelary.com, wysyłka przez ZSU i najczęstsze błędy ZPL
+02:39 Obsługiwane drukarki Zebra i wsparcie techniczne serwis-zebry.pl
+
+🖨️ Kompatybilne drukarki Zebra (ZPL II):
+Biurkowe: ZD421, ZD411, ZD621, ZD420, ZD620, ZD220, ZD230, GK420d/t, GX420, GC420.
+Przemysłowe: ZT411, ZT421, ZT410, ZT230, ZT231, ZT510, ZT610, ZT620.
+Mobilne: seria ZQ (ZQ630, ZQ521, ZQ320).
+
+Podglądy etykiet w filmie: Labelary (renderowane z kodu widocznego na ekranie). Zrzut okna Zebra Setup Utilities: Zebra Technologies.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.
