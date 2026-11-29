@@ -66,7 +66,9 @@ Zebra GK420d / GK420t czerwona dioda – co oznacza mruganie i jak naprawić?
 
 Propozycja 2 Jakuba wymieniała „Head Open, Media Out, przegrzanie, reset” — po poprawkach pasowałoby: „Czerwona dioda w Zebra GK420 – dekoder sygnałów (Media Out, Head Open, przegrzanie, sekwencje)”.
 
-Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s). **Karta:** przy d06 (0:43) → „Zebra GK420 wysuwa puste etykiety… Kalibracja w 10 sekund” (https://youtu.be/JSZGhg0Z3Fw), teaser „Kalibracja GK420 krok po kroku”. **Ekran końcowy:** 2:50–3:05, lewa połowa d20. Miniaturę robi Jakub.
+Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s). **Karta:** przy d06 (0:43) → „Zebra GK420 wysuwa puste etykiety… Kalibracja w 10 sekund” (https://youtu.be/JSZGhg0Z3Fw), teaser „Kalibracja GK420 krok po kroku”. **Ekran końcowy:** 2:50–3:05, lewa połowa d20. Ekran końcowy zaimportowany z filmu o głowicy (subskrypcja + film dopasowany do widza), oba elementy od 2:50. Miniatura Jakuba: `miniatura.jpg`.
+
+**Wgrany 29.11.2026:** https://youtu.be/XGLT4jIpT60 — publikacja piątek 4.12.2026 9:00 (GMT+1), napisy PL, karta przy 0:43, kategoria Nauka i technika.
 
 **Tagi:** zebra gk420 czerwona dioda, gk420d czerwona lampka, gk420t miga na czerwono, zebra gk420 mruga, zebra gk420 pomarańczowa dioda, gk420 przegrzanie głowicy, zebra gk420 head open, gk420 media out, gk420t ribbon out, zebra gk420 kody błędów, zebra gx420 dioda, serwis zebra gk420, drukarka zebra miga na czerwono
 
