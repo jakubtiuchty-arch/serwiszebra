@@ -26,9 +26,9 @@ Najważniejsze komendy:
 00:12 Podstawowa struktura etykiety (^XA, ^FO, ^A0, ^FD, ^FS, ^XZ)
 00:43 Rozdzielczość DPI i przelicznik na milimetry (203 / 300 / 600 dpi)
 01:00 Ramki (^GB), kody kreskowe Code 128, Code 39, EAN-13 i QR (^BQ)
-01:30 Prędkość (^PR), liczba kopii (^PQ) i numeracja seryjna (^SN)
-01:51 Szablony w pamięci drukarki (^DF, ^XF, ^FN)
-02:09 Testowanie w Labelary.com, wysyłka przez ZSU i najczęstsze błędy ZPL
+01:29 Prędkość (^PR), liczba kopii (^PQ) i numeracja seryjna (^SN)
+01:50 Szablony w pamięci drukarki (^DF, ^XF, ^FN)
+02:08 Testowanie w Labelary.com, wysyłka przez ZSU i najczęstsze błędy ZPL
 02:39 Obsługiwane drukarki Zebra i wsparcie techniczne serwis-zebry.pl
 
 🖨️ Kompatybilne drukarki Zebra (ZPL II):

@@ -11,205 +11,205 @@ W niecałe cztery minuty poznasz podstawy języka ZPL: od pierwszej etykiety,
 przez kody kreskowe i szablony, po najczęstsze błędy.
 
 4
-00:00:12,560 --> 00:00:15,514
+00:00:12,560 --> 00:00:15,511
 Każda komenda w ZPL zaczyna się od znaku daszek.
 
 5
-00:00:15,564 --> 00:00:19,957
+00:00:15,561 --> 00:00:19,949
 Cała etykieta mieści się między komendą startu ^XA a komendą końca ^XZ.
 
 6
-00:00:20,007 --> 00:00:22,210
+00:00:19,999 --> 00:00:22,200
 Bez nich drukarka nic nie wydrukuje.
 
 7
-00:00:22,760 --> 00:00:24,068
+00:00:22,750 --> 00:00:24,056
 W środku budujesz pola.
 
 8
-00:00:24,118 --> 00:00:28,377
+00:00:24,106 --> 00:00:28,359
 ^FO ustawia pozycję pola: pierwsza liczba to odległość od lewej krawędzi,
 
 9
-00:00:28,427 --> 00:00:29,440
+00:00:28,409 --> 00:00:29,420
 a druga od górnej.
 
 10
-00:00:29,990 --> 00:00:31,893
+00:00:29,970 --> 00:00:31,870
 ^A0 wybiera skalowalną czcionkę.
 
 11
-00:00:31,943 --> 00:00:33,846
+00:00:31,920 --> 00:00:33,820
 Litera N to normalna orientacja,
 
 12
-00:00:33,896 --> 00:00:37,080
+00:00:33,870 --> 00:00:37,050
 a dwie kolejne liczby to wysokość i szerokość znaków.
 
 13
-00:00:37,630 --> 00:00:40,545
+00:00:37,600 --> 00:00:40,509
 ^FD otwiera treść do wydruku, a ^FS zamyka pole.
 
 14
-00:00:40,595 --> 00:00:42,830
+00:00:40,559 --> 00:00:42,790
 Tyle wystarczy do pierwszej etykiety.
 
 15
-00:00:43,380 --> 00:00:47,400
+00:00:43,340 --> 00:00:47,356
 Najważniejsza pułapka: współrzędne podajesz w punktach drukarki,
 
 16
-00:00:47,450 --> 00:00:48,672
+00:00:47,406 --> 00:00:48,627
 a nie w milimetrach.
 
 17
-00:00:48,722 --> 00:00:52,678
+00:00:48,677 --> 00:00:52,630
 Przy 203 dpi milimetr to osiem punktów, przy 300 dpi dwanaście,
 
 18
-00:00:52,728 --> 00:00:54,840
+00:00:52,680 --> 00:00:54,790
 a przy 600 dpi dwadzieścia cztery.
 
 19
-00:00:55,390 --> 00:01:00,020
+00:00:55,340 --> 00:00:59,700
 Dlatego ten sam kod na drukarce 300 dpi da etykietę o jedną trzecią mniejszą.
 
 20
-00:01:00,570 --> 00:01:05,570
+00:01:00,250 --> 00:01:05,240
 Ramki i linie rysujesz komendą ^GB: podajesz szerokość, wysokość i grubość krawędzi.
 
 21
-00:01:06,120 --> 00:01:09,183
+00:01:05,790 --> 00:01:08,856
 Kody kreskowe to komendy zaczynające się od litery B.
 
 22
-00:01:09,233 --> 00:01:13,118
+00:01:08,906 --> 00:01:12,795
 Najpopularniejszy w logistyce Code 128 to ^BC: podajesz orientację,
 
 23
-00:01:13,168 --> 00:01:15,820
+00:01:12,845 --> 00:01:15,500
 wysokość kodu i czy drukować cyfry pod spodem.
 
 24
-00:01:16,370 --> 00:01:20,090
+00:01:16,050 --> 00:01:19,760
 Code 39 to ^B3, a EAN-13 to ^BE.
 
 25
-00:01:20,640 --> 00:01:22,572
+00:01:20,310 --> 00:01:22,238
 Kod QR wstawisz komendą ^BQ.
 
 26
-00:01:22,622 --> 00:01:27,882
+00:01:22,288 --> 00:01:27,535
 W polu ^FD przed danymi dopisz QA i przecinek: Q to poziom korekcji błędów,
 
 27
-00:01:27,932 --> 00:01:29,510
+00:01:27,585 --> 00:01:29,160
 A to tryb automatyczny.
 
 28
-00:01:30,060 --> 00:01:33,319
+00:01:29,710 --> 00:01:32,962
 Trzy komendy kontrolne przyspieszą pracę na magazynie.
 
 29
-00:01:33,369 --> 00:01:36,199
+00:01:33,012 --> 00:01:35,835
 ^PR ustawia prędkość druku w calach na sekundę,
 
 30
-00:01:36,249 --> 00:01:39,140
+00:01:35,885 --> 00:01:38,770
 a ^PQ liczbę kopii: ^PQ5 wydrukuje pięć etykiet.
 
 31
-00:01:39,690 --> 00:01:44,783
+00:01:39,320 --> 00:01:44,404
 Trzecia to ^SN, czyli numeracja seryjna zamiast ^FD.
 
 32
-00:01:44,833 --> 00:01:50,520
+00:01:44,454 --> 00:01:50,130
 ^SN001,1,Y razem z ^PQ5 ponumeruje etykiety od 001 do 005.
 
 33
-00:01:51,070 --> 00:01:55,072
+00:01:50,680 --> 00:01:54,675
 Przy dużych ilościach nie wysyłaj za każdym razem całego projektu.
 
 34
-00:01:55,122 --> 00:02:00,168
+00:01:54,725 --> 00:01:59,763
 Zapisz układ w pamięci drukarki komendą ^DF: w pamięci trwałej E albo w roboczej R,
 
 35
-00:02:00,218 --> 00:02:02,870
+00:01:59,813 --> 00:02:02,460
 a zmienne miejsca oznacz polami ^FN1 i ^FN2.
 
 36
-00:02:03,420 --> 00:02:07,108
+00:02:03,010 --> 00:02:06,683
 Potem system wysyła tylko krótkie wywołanie ^XF z danymi do tych pól,
 
 37
-00:02:07,158 --> 00:02:08,570
+00:02:06,733 --> 00:02:08,140
 a drukarka drukuje od razu.
 
 38
-00:02:09,120 --> 00:02:11,299
+00:02:08,690 --> 00:02:10,863
 Jak testować kod bez marnowania etykiet?
 
 39
-00:02:11,349 --> 00:02:15,980
+00:02:10,913 --> 00:02:15,530
 Wklej go na darmową stronę Labelary.com, a od razu zobaczysz podgląd w przeglądarce.
 
 40
-00:02:16,530 --> 00:02:19,473
+00:02:16,080 --> 00:02:19,029
 Gotowy kod wyślesz na drukarkę z Zebra Setup Utilities,
 
 41
-00:02:19,523 --> 00:02:21,650
+00:02:19,079 --> 00:02:21,210
 w oknie Open Communication With Printer.
 
 42
-00:02:22,200 --> 00:02:23,666
+00:02:21,760 --> 00:02:23,224
 Etykieta się nie drukuje?
 
 43
-00:02:23,716 --> 00:02:26,881
+00:02:23,274 --> 00:02:26,433
 Sprawdź, czy na końcu jest ^XZ, a po każdym polu ^FS,
 
 44
-00:02:26,931 --> 00:02:31,916
+00:02:26,483 --> 00:02:31,458
 czy współrzędne ^FO nie wychodzą poza etykietę i czy drukarka pracuje w trybie ZPL,
 
 45
-00:02:31,966 --> 00:02:33,190
+00:02:31,508 --> 00:02:32,730
 a nie w starszym EPL.
 
 46
-00:02:33,740 --> 00:02:35,122
+00:02:33,280 --> 00:02:34,659
 Kod kreskowy się nie skanuje?
 
 47
-00:02:35,172 --> 00:02:39,270
+00:02:34,709 --> 00:02:38,800
 Zwiększ jego wysokość do co najmniej stu punktów i zostaw czysty margines po bokach.
 
 48
-00:02:39,820 --> 00:02:48,572
+00:02:39,350 --> 00:02:48,102
 ZPL działa na drukarkach etykiet Zebra: od biurkowych ZD421, ZD621 i GK420,
 
 49
-00:02:48,622 --> 00:02:54,440
+00:02:48,152 --> 00:02:53,970
 przez przemysłowe ZT411 i ZT610, po mobilne ZQ630.
 
 50
-00:02:54,990 --> 00:02:59,345
+00:02:54,520 --> 00:02:58,872
 Gotowe przykłady etykiet magazynowych i kodów QR znajdziesz w poradniku na
 
 51
-00:02:59,395 --> 00:03:00,297
+00:02:58,922 --> 00:02:59,823
 serwis-zebry.pl.
 
 52
-00:03:00,347 --> 00:03:05,298
+00:02:59,873 --> 00:03:04,820
 Potrzebujesz pomocy z integracją drukarek z ERP lub WMS, szablonem albo diagnostyką?
 
 53
-00:03:05,348 --> 00:03:07,619
+00:03:04,870 --> 00:03:07,140
 Napisz do autoryzowanego serwisu Zebra.
 
 54
-00:03:07,669 --> 00:03:08,750
+00:03:07,190 --> 00:03:08,270
 Link masz w opisie.

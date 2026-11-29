@@ -1,7 +1,7 @@
 {
   "tytul": "Język ZPL od podstaw – najważniejsze komendy, kody kreskowe, QR i szablony (Zebra)",
   "uwagi": "Film-przewodnik o ZPL. Scenariusz i strategia Jakuba (29.11), sprawdzone z wpisem jezyk-zpl-poradnik-komendy-przyklady i specyfikacją ZPL; format „kod po lewej → etykieta po prawej”, podglądy etykiet renderowane przez Labelary z kodu widocznego na planszy. Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
-  "koniec": 193.8,
+  "koniec": 193.32,
   "sceny": [
     {
       "od": 0,
@@ -13,155 +13,155 @@
     },
     {
       "od": 12.21,
-      "do": 22.41,
+      "do": 22.4,
       "plansza": "p02.png",
       "tekst": "Każda komenda w ZPL zaczyna się od znaku daszek. Cała etykieta mieści się między komendą startu ^XA a komendą końca ^XZ. Bez nich drukarka nic nie wydrukuje.",
       "tekstOd": 12.56,
-      "tekstDo": 22.26
+      "tekstDo": 22.25
     },
     {
-      "od": 22.41,
-      "do": 29.64,
+      "od": 22.4,
+      "do": 29.62,
       "plansza": "p03.png",
       "tekst": "W środku budujesz pola. ^FO ustawia pozycję pola: pierwsza liczba to odległość od lewej krawędzi, a druga od górnej.",
-      "tekstOd": 22.76,
-      "tekstDo": 29.49
+      "tekstOd": 22.75,
+      "tekstDo": 29.47
     },
     {
-      "od": 29.64,
-      "do": 37.28,
+      "od": 29.62,
+      "do": 37.25,
       "plansza": "p04.png",
       "tekst": "^A0 wybiera skalowalną czcionkę. Litera N to normalna orientacja, a dwie kolejne liczby to wysokość i szerokość znaków.",
-      "tekstOd": 29.99,
-      "tekstDo": 37.13
+      "tekstOd": 29.97,
+      "tekstDo": 37.1
     },
     {
-      "od": 37.28,
-      "do": 43.03,
+      "od": 37.25,
+      "do": 42.99,
       "plansza": "p05.png",
       "tekst": "^FD otwiera treść do wydruku, a ^FS zamyka pole. Tyle wystarczy do pierwszej etykiety.",
-      "tekstOd": 37.63,
-      "tekstDo": 42.88
+      "tekstOd": 37.6,
+      "tekstDo": 42.84
     },
     {
-      "od": 43.03,
-      "do": 55.04,
+      "od": 42.99,
+      "do": 54.99,
       "plansza": "p06.png",
       "tekst": "Najważniejsza pułapka: współrzędne podajesz w punktach drukarki, a nie w milimetrach. Przy 203 dpi milimetr to osiem punktów, przy 300 dpi dwanaście, a przy 600 dpi dwadzieścia cztery.",
-      "tekstOd": 43.38,
-      "tekstDo": 54.89
+      "tekstOd": 43.34,
+      "tekstDo": 54.84
     },
     {
-      "od": 55.04,
-      "do": 60.22,
+      "od": 54.99,
+      "do": 59.9,
       "plansza": "p07.png",
       "tekst": "Dlatego ten sam kod na drukarce 300 dpi da etykietę o jedną trzecią mniejszą.",
-      "tekstOd": 55.39,
-      "tekstDo": 60.07
+      "tekstOd": 55.34,
+      "tekstDo": 59.75
     },
     {
-      "od": 60.22,
-      "do": 65.77,
+      "od": 59.9,
+      "do": 65.44,
       "plansza": "p08.png",
       "tekst": "Ramki i linie rysujesz komendą ^GB: podajesz szerokość, wysokość i grubość krawędzi.",
-      "tekstOd": 60.57,
-      "tekstDo": 65.62
+      "tekstOd": 60.25,
+      "tekstDo": 65.29
     },
     {
-      "od": 65.77,
-      "do": 76.02,
+      "od": 65.44,
+      "do": 75.7,
       "plansza": "p09.png",
       "tekst": "Kody kreskowe to komendy zaczynające się od litery B. Najpopularniejszy w logistyce Code 128 to ^BC: podajesz orientację, wysokość kodu i czy drukować cyfry pod spodem.",
-      "tekstOd": 66.12,
-      "tekstDo": 75.87
+      "tekstOd": 65.79,
+      "tekstDo": 75.55
     },
     {
-      "od": 76.02,
-      "do": 80.29,
+      "od": 75.7,
+      "do": 79.96,
       "plansza": "p10.png",
       "tekst": "Code 39 to ^B3, a EAN-13 to ^BE.",
-      "tekstOd": 76.37,
-      "tekstDo": 80.14
+      "tekstOd": 76.05,
+      "tekstDo": 79.81
     },
     {
-      "od": 80.29,
-      "do": 89.71,
+      "od": 79.96,
+      "do": 89.36,
       "plansza": "p11.png",
       "tekst": "Kod QR wstawisz komendą ^BQ. W polu ^FD przed danymi dopisz QA i przecinek: Q to poziom korekcji błędów, A to tryb automatyczny.",
-      "tekstOd": 80.64,
-      "tekstDo": 89.56
+      "tekstOd": 80.31,
+      "tekstDo": 89.21
     },
     {
-      "od": 89.71,
-      "do": 99.34,
+      "od": 89.36,
+      "do": 98.97,
       "plansza": "p12.png",
       "tekst": "Trzy komendy kontrolne przyspieszą pracę na magazynie. ^PR ustawia prędkość druku w calach na sekundę, a ^PQ liczbę kopii: ^PQ5 wydrukuje pięć etykiet.",
-      "tekstOd": 90.06,
-      "tekstDo": 99.19
+      "tekstOd": 89.71,
+      "tekstDo": 98.82
     },
     {
-      "od": 99.34,
-      "do": 110.72,
+      "od": 98.97,
+      "do": 110.33,
       "plansza": "p13.png",
       "tekst": "Trzecia to ^SN, czyli numeracja seryjna zamiast ^FD. ^SN001,1,Y razem z ^PQ5 ponumeruje etykiety od 001 do 005.",
-      "tekstOd": 99.69,
-      "tekstDo": 110.57
+      "tekstOd": 99.32,
+      "tekstDo": 110.18
     },
     {
-      "od": 110.72,
-      "do": 123.07,
+      "od": 110.33,
+      "do": 122.66,
       "plansza": "p14.png",
       "tekst": "Przy dużych ilościach nie wysyłaj za każdym razem całego projektu. Zapisz układ w pamięci drukarki komendą ^DF: w pamięci trwałej E albo w roboczej R, a zmienne miejsca oznacz polami ^FN1 i ^FN2.",
-      "tekstOd": 111.07,
-      "tekstDo": 122.92
+      "tekstOd": 110.68,
+      "tekstDo": 122.51
     },
     {
-      "od": 123.07,
-      "do": 128.77,
+      "od": 122.66,
+      "do": 128.34,
       "plansza": "p15.png",
       "tekst": "Potem system wysyła tylko krótkie wywołanie ^XF z danymi do tych pól, a drukarka drukuje od razu.",
-      "tekstOd": 123.42,
-      "tekstDo": 128.62
+      "tekstOd": 123.01,
+      "tekstDo": 128.19
     },
     {
-      "od": 128.77,
-      "do": 136.18,
+      "od": 128.34,
+      "do": 135.73,
       "plansza": "p16.png",
       "tekst": "Jak testować kod bez marnowania etykiet? Wklej go na darmową stronę Labelary.com, a od razu zobaczysz podgląd w przeglądarce.",
-      "tekstOd": 129.12,
-      "tekstDo": 136.03
+      "tekstOd": 128.69,
+      "tekstDo": 135.58
     },
     {
-      "od": 136.18,
-      "do": 141.85,
+      "od": 135.73,
+      "do": 141.41,
       "plansza": "p17.png",
       "tekst": "Gotowy kod wyślesz na drukarkę z Zebra Setup Utilities, w oknie Open Communication With Printer.",
-      "tekstOd": 136.53,
-      "tekstDo": 141.7
+      "tekstOd": 136.08,
+      "tekstDo": 141.26
     },
     {
-      "od": 141.85,
-      "do": 153.39,
+      "od": 141.41,
+      "do": 152.93,
       "plansza": "p18.png",
       "tekst": "Etykieta się nie drukuje? Sprawdź, czy na końcu jest ^XZ, a po każdym polu ^FS, czy współrzędne ^FO nie wychodzą poza etykietę i czy drukarka pracuje w trybie ZPL, a nie w starszym EPL.",
-      "tekstOd": 142.2,
-      "tekstDo": 153.24
+      "tekstOd": 141.76,
+      "tekstDo": 152.78
     },
     {
-      "od": 153.39,
-      "do": 159.47,
+      "od": 152.93,
+      "do": 159,
       "plansza": "p19.png",
       "tekst": "Kod kreskowy się nie skanuje? Zwiększ jego wysokość do co najmniej stu punktów i zostaw czysty margines po bokach.",
-      "tekstOd": 153.74,
-      "tekstDo": 159.32
+      "tekstOd": 153.28,
+      "tekstDo": 158.85
     },
     {
-      "od": 159.47,
-      "do": 174.64,
+      "od": 159,
+      "do": 174.17,
       "plansza": "p20.png",
       "tekst": "ZPL działa na drukarkach etykiet Zebra: od biurkowych ZD421, ZD621 i GK420, przez przemysłowe ZT411 i ZT610, po mobilne ZQ630.",
-      "tekstOd": 159.82,
-      "tekstDo": 174.49,
+      "tekstOd": 159.35,
+      "tekstDo": 174.02,
       "elementy": [
         {
           "src": "plansze/anim/p20-1.png",
@@ -208,12 +208,12 @@
       ]
     },
     {
-      "od": 174.64,
-      "do": 193.8,
+      "od": 174.17,
+      "do": 193.32,
       "plansza": "p21.png",
       "tekst": "Gotowe przykłady etykiet magazynowych i kodów QR znajdziesz w poradniku na serwis-zebry.pl. Potrzebujesz pomocy z integracją drukarek z ERP lub WMS, szablonem albo diagnostyką? Napisz do autoryzowanego serwisu Zebra. Link masz w opisie.",
-      "tekstOd": 174.99,
-      "tekstDo": 188.8
+      "tekstOd": 174.52,
+      "tekstDo": 188.32
     }
   ],
   "baner": {
