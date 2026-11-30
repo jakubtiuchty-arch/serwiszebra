@@ -5,11 +5,6 @@
 - sceny rozdzielone [long pause] (lektor-tempo.py tnie po tych pauzach).
 
 Użycie: python3 scripts/tekst-lektora.py kalibracja-1-zd400-zd600 [numery scen od 1, domyślnie wszystkie]
-
---v2: tekst dla eleven_multilingual_v2 (od 30.11.2026 domyślny model serii — eleven_v4 czytał angielskie
-słowa po angielsku mimo polskiej pisowni). v2 czyta tagi w nawiasach na głos, więc sceny rozdziela
-<break time="1.8s" />, a tekst dzieli na nagrania po 5 scen (wiele przerw w jednym nagraniu rozstraja v2).
-Nagrania skleja lektor-sklej.py.
 """
 import json
 import re
@@ -54,20 +49,12 @@ def wymowa(tekst: str, slowa: dict[str, str]) -> str:
 
 
 def main() -> None:
-    argi = sys.argv[1:]
-    v2 = '--v2' in argi
-    film, *numery = [a for a in argi if a != '--v2']
-    numery = [int(x) for x in numery]
+    film = sys.argv[1]
+    numery = [int(x) for x in sys.argv[2:]]
     sceny = json.loads((YT / film / 'sceny.json').read_text())['sceny']
     slowa = json.loads((YT / 'wymowa.json').read_text())['slowa']
-    nr = numery or list(range(1, len(sceny) + 1))
-    teksty = [wymowa(sceny[i - 1]['tekst'], slowa) for i in nr]
-    if not v2:
-        print(' [long pause] '.join(teksty))
-        return
-    for k in range(0, len(teksty), 5):
-        print(f'=== nagranie {k // 5 + 1}: sceny {nr[k]}–{nr[min(k + 5, len(nr)) - 1]} ===')
-        print(' <break time="1.8s" /> '.join(teksty[k:k + 5]))
+    wybrane = [sceny[i - 1] for i in numery] if numery else sceny
+    print(' [long pause] '.join(wymowa(s['tekst'], slowa) for s in wybrane))
 
 
 if __name__ == '__main__':

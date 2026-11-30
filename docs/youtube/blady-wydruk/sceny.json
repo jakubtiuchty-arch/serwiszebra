@@ -1,7 +1,7 @@
 {
   "tytul": "Blady wydruk w drukarce Zebra – 5 przyczyn i jak to naprawić",
-  "uwagi": "Film o bladym wydruku (scenariusz Jakuba 29.11, b01–b07) sprawdzony ze wpisem, sklepem i Zebrą: zasilacz GK420 = 24 V / 60 W (P1025950-042), ZT mają zasilacz wewnętrzny, Darkness 0–30 i Speed w ZDesigner → Print Options (Zebra 000021588). Ceny ze sklepu 29.11.2026. Czasy z lektora (ElevenLabs Piotr, eleven_multilingual_v2 od 30.11 — polski akcent w angielskich słowach), lektor-tempo.py.",
-  "koniec": 172.55,
+  "uwagi": "Film o bladym wydruku (scenariusz Jakuba 29.11, b01–b07) sprawdzony ze wpisem, sklepem i Zebrą: zasilacz GK420 = 24 V / 60 W (P1025950-042), ZT mają zasilacz wewnętrzny, Darkness 0–30 i Speed w ZDesigner → Print Options (Zebra 000021588). Ceny ze sklepu 29.11.2026. Czasy z lektora (ElevenLabs Piotr, eleven_v4; b02, b04, b05 nagrane ponownie 30.11 z polskimi nazwami), lektor-tempo.py.",
+  "koniec": 157.07,
   "baner": {
     "plansza": "b10.png",
     "start": 1,
@@ -14,107 +14,107 @@
   "sceny": [
     {
       "od": 0.0,
-      "do": 10.58,
+      "do": 8.93,
       "plansza": "b01.png",
       "tekst": "Czy twoja drukarka Zebra drukuje blado, a skaner nie czyta kodów kreskowych? Zobacz pięć najczęstszych przyczyn: od ustawień, które zmienisz w pół minuty, po zużyte części.",
       "tekstOd": 0.0,
-      "tekstDo": 10.43
+      "tekstDo": 8.78
     },
     {
-      "od": 10.58,
-      "do": 24.25,
+      "od": 8.93,
+      "do": 20.85,
       "plansza": "b02.png",
-      "tekst": "Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku. Jeśli cała etykieta jest równomiernie blada, otwórz preferencje drukowania sterownika ZDesigner, wejdź w Print Options i podnieś Darkness.",
-      "tekstOd": 10.93,
-      "tekstDo": 24.1
+      "tekst": "Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku. Jeśli cała etykieta jest równomiernie blada, otwórz preferencje drukowania sterownika Zebry, wejdź w opcje wydruku i podnieś zaczernienie.",
+      "tekstOd": 9.28,
+      "tekstDo": 20.7
     },
     {
-      "od": 24.25,
-      "do": 33.97,
+      "od": 20.85,
+      "do": 30.06,
       "plansza": "b03.png",
       "tekst": "Skala ma od zera do trzydziestu. Orientacyjne wartości dla papieru termicznego, termotransferu i folii masz na ekranie. Podnoś po dwa, trzy stopnie i drukuj test.",
-      "tekstOd": 24.6,
-      "tekstDo": 33.82
+      "tekstOd": 21.2,
+      "tekstDo": 29.91
     },
     {
-      "od": 33.97,
-      "do": 42.01,
+      "od": 30.06,
+      "do": 37.01,
       "plansza": "b04.png",
-      "tekst": "Zanim podkręcisz Darkness na maksimum, obniż prędkość druku, czyli Speed. Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej.",
-      "tekstOd": 34.32,
-      "tekstDo": 41.86
+      "tekst": "Zanim podkręcisz zaczernienie na maksimum, obniż prędkość druku. Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej.",
+      "tekstOd": 30.41,
+      "tekstDo": 36.86
     },
     {
-      "od": 42.01,
-      "do": 54.05,
+      "od": 37.01,
+      "do": 49.54,
       "plansza": "b05.png",
       "tekst": "Przyczyna druga, w drukarkach termotransferowych: źle dobrana albo odwrotnie założona taśma barwiąca. Papier matowy wymaga taśmy woskowej, papier powlekany woskowo-żywicznej, a folie i syntetyki żywicznej.",
-      "tekstOd": 42.36,
-      "tekstDo": 53.9
+      "tekstOd": 37.36,
+      "tekstDo": 49.39
     },
     {
-      "od": 54.05,
-      "do": 65.92,
+      "od": 49.54,
+      "do": 60.45,
       "plansza": "b06.png",
       "tekst": "Zła para daje blady albo ścierający się nadruk. Sprawdź też stronę barwiącą: przyklej do taśmy kawałek zwykłej taśmy klejącej i oderwij. Strona, która zostawi czarny ślad, musi dotykać etykiety.",
-      "tekstOd": 54.4,
-      "tekstDo": 65.77
+      "tekstOd": 49.89,
+      "tekstDo": 60.3
     },
     {
-      "od": 65.92,
-      "do": 82.82,
+      "od": 60.45,
+      "do": 75.13,
       "plansza": "b07.png",
       "tekst": "Przyczyna trzecia: brudna głowica. Jeśli wydruk jest blady tylko miejscami, wyłącz drukarkę, poczekaj, aż głowica ostygnie, i przetrzyj ciemną listwę grzejną patyczkiem z alkoholem izopropylowym 99%, w jednym kierunku. Bez wody i ostrych narzędzi.",
-      "tekstOd": 66.27,
-      "tekstDo": 82.67
+      "tekstOd": 60.8,
+      "tekstDo": 74.98
     },
     {
-      "od": 82.82,
-      "do": 92.3,
+      "od": 75.13,
+      "do": 84.98,
       "plansza": "b08.png",
       "tekst": "Poczekaj, aż alkohol wyschnie, i zrób test. Jeśli zostają wyraźne pionowe białe pasy, głowica jest uszkodzona i trzeba ją wymienić. Jak to rozpoznać, pokazujemy w osobnym filmie.",
-      "tekstOd": 83.17,
-      "tekstDo": 92.15
+      "tekstOd": 75.48,
+      "tekstDo": 84.83
     },
     {
-      "od": 92.3,
-      "do": 105.41,
+      "od": 84.98,
+      "do": 96.81,
       "plansza": "b09.png",
       "tekst": "Przyczyna czwarta: zużyty wałek dociskowy. To gumowy walec pod głowicą, który dociska etykietę. Gdy wydruk jest jednocześnie blady i rozmazany, szczególnie na wąskich etykietach, otwórz pokrywę i sprawdź gumę.",
-      "tekstOd": 92.65,
-      "tekstDo": 105.26
+      "tekstOd": 85.33,
+      "tekstDo": 96.66
     },
     {
-      "od": 105.41,
-      "do": 115.8,
+      "od": 96.81,
+      "do": 106.13,
       "plansza": "b10.png",
       "tekst": "Jeśli wałek jest twardy, wyślizgany albo ma rowki, wymień go, bo nierówny docisk szybko niszczy głowicę. Ceny poglądowe oryginalnych wałków ze sklepu masz na ekranie.",
-      "tekstOd": 105.76,
-      "tekstDo": 115.65
+      "tekstOd": 97.16,
+      "tekstDo": 105.98
     },
     {
-      "od": 115.8,
-      "do": 127.13,
+      "od": 106.13,
+      "do": 115.87,
       "plansza": "b11.png",
       "tekst": "Przyczyna piąta, w biurkowych drukarkach Zebra: nieoryginalny zasilacz. Tani zamiennik nie trzyma mocy, więc głowica nie dogrzewa się przy szybszym druku i długich seriach etykiet.",
-      "tekstOd": 116.15,
-      "tekstDo": 126.98
+      "tekstOd": 106.48,
+      "tekstDo": 115.72
     },
     {
-      "od": 127.13,
-      "do": 139.09,
+      "od": 115.87,
+      "do": 127.2,
       "plansza": "b12.png",
       "tekst": "Porównaj tabliczkę zasilacza z oryginałem Zebry: napięcie i moc muszą się zgadzać. Parametry oryginalnych zasilaczy masz na ekranie. Drukarki przemysłowe mają zasilacz w środku, więc ten punkt ich nie dotyczy.",
-      "tekstOd": 127.48,
-      "tekstDo": 138.94
+      "tekstOd": 116.22,
+      "tekstDo": 127.05
     },
     {
-      "od": 139.09,
-      "do": 145.31,
+      "od": 127.2,
+      "do": 132.87,
       "plansza": "b13.png",
       "tekst": "Te pięć punktów sprawdzisz w każdej drukarce Zebra, biurkowej i przemysłowej. Modele widzisz na ekranie.",
-      "tekstOd": 139.44,
-      "tekstDo": 145.16,
+      "tekstOd": 127.55,
+      "tekstDo": 132.72,
       "elementy": [
         {
           "src": "plansze/anim/b13-1.png",
@@ -182,23 +182,23 @@
       ]
     },
     {
-      "od": 145.31,
-      "do": 154.62,
+      "od": 132.87,
+      "do": 140.86,
       "plansza": "b14.png",
       "tekst": "Jeśli winny jest wałek, głowica albo zasilacz, oryginalną część Zebra zamówisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 145.66,
-      "tekstDo": 154.47
+      "tekstOd": 133.22,
+      "tekstDo": 140.71
     },
     {
-      "od": 154.62,
-      "do": 172.55,
+      "od": 140.86,
+      "do": 157.07,
       "plansza": "b15.png",
       "tekst": "A jeśli wolisz diagnozę, wymianę i kalibrację w autoryzowanym serwisie Zebra, zgłoś drukarkę na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie.",
-      "tekstOd": 154.97,
-      "tekstDo": 167.55
+      "tekstOd": 141.21,
+      "tekstDo": 152.07
     }
   ],
   "lektor": "lektor.mp3",
-  "tempoLektora": 1.2,
+  "tempoLektora": 1.25,
   "glosnoscLektora": -14.0
 }

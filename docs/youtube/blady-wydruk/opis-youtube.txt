@@ -19,12 +19,12 @@ https://www.serwis-zebry.pl/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazan
 
 ⏱️ Rozdziały:
 00:00 Blady wydruk w drukarce Zebra – 5 najczęstszych przyczyn
-00:11 1. Darkness i Speed w sterowniku ZDesigner (Print Options)
-00:43 2. Taśma barwiąca: Wax, Wax-Resin, Resin i strona barwiąca
-01:06 3. Brudna głowica – czyszczenie IPA 99% i białe pasy
-01:33 4. Zużyty wałek dociskowy – blady i rozmazany wydruk
-01:56 5. Nieoryginalny zasilacz w drukarkach biurkowych
-02:20 Wszystkie drukarki Zebra – oryginalne części i serwis
+00:10 1. Darkness i Speed w sterowniku ZDesigner (Print Options)
+00:38 2. Taśma barwiąca: Wax, Wax-Resin, Resin i strona barwiąca
+01:01 3. Brudna głowica – czyszczenie IPA 99% i białe pasy
+01:25 4. Zużyty wałek dociskowy – blady i rozmazany wydruk
+01:47 5. Nieoryginalny zasilacz w drukarkach biurkowych
+02:08 Wszystkie drukarki Zebra – oryginalne części i serwis
 
 🖨️ Dotyczy drukarek etykiet Zebra:
 Biurkowe: ZD220, ZD230, ZD411, ZD421, ZD621, GK420d/t, GX420.
