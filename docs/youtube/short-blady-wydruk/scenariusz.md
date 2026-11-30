@@ -31,7 +31,7 @@ Drukarka Zebra drukuje blado? Sprawdź 2 rzeczy, zanim kupisz głowicę #Shorts
 
 **Wgrany 30.11.2026, publikacja wtorek 1.12.2026 8:00: https://youtube.com/shorts/rYJpCrktMjM** — tytuł, opis, 8 tagów, język polski, napisy PL. Lektor s01 poprawiony 30.11 (Jakub: „coraz bladziej” → „coraz bardziej blado”, także podpis na planszy).
 
-**Powiązany film:** https://youtu.be/yZccBbO3CcE — w Studio: Elementy filmu → „Podobny film”. Wybór pokazuje tylko filmy już publiczne, więc podpina go zadanie zaplanowane na 30.11.2026 18:20 (`short-blady-wydruk-podobny-film`), przed publikacją Shorta. Strzałka na planszy s04 wskazuje ten link pod Shortem.
+**Powiązany film:** https://youtu.be/yZccBbO3CcE — **podpięty 30.11.2026 ok. 18:25** jako „Podobny film” (zadanie `short-blady-wydruk-podobny-film`, po publikacji filmu o 18:00; wybór w Studio pokazuje tylko filmy już publiczne). Short po zapisie nadal „Zaplanowany”: publiczny 1.12.2026 08:00. Strzałka na planszy s04 wskazuje ten link pod Shortem.
 
 **Opis:**
 
