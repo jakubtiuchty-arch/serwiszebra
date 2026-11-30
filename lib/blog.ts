@@ -26638,6 +26638,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-11-30',
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26686,7 +26687,9 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 | **Kompatybilność** | Lepsza współpraca z Windows 11, nowymi aplikacjami |
 | **Wydajność** | Szybszy druk, lepsza obsługa dużych zadań |
 
-> **⚠️ UWAGA:** Aktualizacja firmware **kasuje ustawienia drukarki**! Zapisz konfigurację przed aktualizacją.
+> **⚠️ UWAGA:** Aktualizacja firmware może **przywrócić ustawienia fabryczne** drukarki. Zapisz konfigurację przed aktualizacją (punkt 4).
+
+> **🔒 Drukarki kupione w UE od sierpnia 2025:** od Link-OS 7.4.2 nowe drukarki Zebra sprzedawane w Unii Europejskiej działają w trybie chronionym (Advanced Security Mode). Aktualizacja firmware, FTP, strony www drukarki i aktualizacja z pendrive'a (USB Mirror) są w nich **domyślnie wyłączone**. Najpierw zezwól na aktualizację (np. w Zebra Nucleus Connector → kreator zabezpieczeń → Allow Firmware Updates). Więcej: [tryb chroniony i dyrektywa RED](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja).
 
 ---
 
@@ -26749,45 +26752,43 @@ Jako **autoryzowany serwis Zebra** udostępniamy sprawdzone wersje firmware i na
 
 | Rozszerzenie | Typ | Użycie |
 |--------------|-----|--------|
-| **.zpl** | Plik firmware ZPL | Można wysłać bezpośrednio na drukarkę |
-| **.nrd** | Plik binarny | Dla ZDownloader |
-| **.zip** | Archiwum | Rozpakuj przed użyciem |
+| **.zip** | Archiwum pobrane ze strony Zebry | Rozpakuj przed użyciem |
+| **.zpl** | Plik firmware (np. V93.21.39Z.zpl) | Ten plik wysyłasz na drukarkę — także w GK420/GC420 |
+
+> **⚠️ Każda seria ma własną gałąź firmware** (np. ZD421/ZD621 — V93, ZT411/ZT421 — V92, ZD220/ZD230 — V89, ZD420/ZD620 — V84). Pobieraj plik zawsze pod dokładny model — tabela na końcu wpisu.
 
 ---
 
 ## 3. Metoda 1: Aktualizacja przez USB (najprostsza)
 
+Metoda dla drukarek z portem **USB Host** (np. ZD421, ZD621, ZD420, ZD620, ZT411, ZT610). **ZD220/ZD230 nie mają portu USB Host** — w nich użyj Zebra Setup Utilities albo ZDownloadera. Zebra nazywa tę funkcję **USB Mirror**.
+
 ### Co potrzebujesz:
-- Pendrive USB (FAT32, max 32GB)
-- Plik firmware (.zpl)
+- Pendrive sformatowany w systemie **FAT** (Zebra obsługuje pamięci do 1 TB)
+- Plik firmware (.zpl) pod dokładny model drukarki
 
 ### Krok po kroku:
 
 **1. Przygotuj pendrive:**
-- Sformatuj jako **FAT32**
-- Skopiuj plik firmware do **głównego katalogu** (nie w folderze!)
+- Sformatuj w systemie **FAT**
+- Utwórz folder **Zebra**, a w nim podfolder **appl**
+- Skopiuj plik firmware do **Zebra/appl** (nie do głównego katalogu!)
+- Nazwa pliku: 1–16 znaków, bez podkreśleń (zamiast _ użyj kropki)
 
 **2. Włóż pendrive do drukarki:**
-- Wyłącz drukarkę
-- Włóż pendrive do portu USB Host (nie USB do komputera!)
-- Włącz drukarkę
+- Włóż pendrive do portu USB Host włączonej drukarki (nie do portu USB do komputera!)
 
-**3. Aktualizacja automatyczna:**
-
-Dla **ZD420/ZD620** z wyświetlaczem:
-- Menu pojawi się automatycznie
-- Wybierz plik firmware → **Aktualizuj**
-
-Dla **ZD220/ZD230** (bez wyświetlacza):
-- Przytrzymaj FEED + CANCEL podczas włączania
-- Drukarka automatycznie wykryje i zainstaluje firmware
+**3. Aktualizacja automatyczna (USB Mirror):**
+- Jeśli wersja na pendrivie różni się od zainstalowanej, drukarka sama pobierze firmware, zrestartuje się i wydrukuje etykietę konfiguracyjną
+- Na drukarkach z wyświetlaczem na koniec zobaczysz komunikat **MIRROR PROCESSING FINISHED**
+- W drukarkach kupionych w UE od sierpnia 2025 funkcja jest domyślnie wyłączona (ustawienie usb.mirror.enable)
 
 **4. Poczekaj na restart:**
 - Diody będą migać podczas aktualizacji
 - **NIE WYŁĄCZAJ DRUKARKI!**
 - Po zakończeniu drukarka zrestartuje się automatycznie
 
-> **💡 Wskazówka:** Jeśli drukarka nie wykrywa pendrive – spróbuj innego (niektóre USB 3.0 nie działają).
+> **💡 Wskazówka:** Jeśli drukarka nie wykrywa pendrive'a — sprawdź format (FAT), folder Zebra/appl i nazwę pliku, albo spróbuj innej pamięci.
 
 ---
 
@@ -26809,13 +26810,22 @@ Dla **ZD220/ZD230** (bez wyświetlacza):
 
 **Krok 4:** Przejdź do zakładki **Action**
 
-**Krok 5:** Kliknij **Send File to Printer**
+**Krok 5:** Załaduj etykiety i kliknij **Send file**
 
-**Krok 6:** Wybierz plik firmware (.zpl)
+**Krok 6:** Przyciskiem **...** wskaż rozpakowany plik firmware (.zpl)
 
-**Krok 7:** Kliknij **Send** i poczekaj
+**Krok 7:** Kliknij **Send** i poczekaj — dioda STATUS miga na zielono
 
-**Krok 8:** Drukarka zrestartuje się automatycznie
+**Krok 8:** Drukarka zrestartuje się i wydrukuje etykietę konfiguracyjną (aktualizacja następuje tylko, gdy wersja różni się od zainstalowanej)
+
+### Kopia ustawień przed aktualizacją (ZSU)
+
+W ZSU nie ma funkcji „Store/Restore”. Ustawienia zapiszesz tak (Zebra, artykuł 000014988):
+1. Wybierz drukarkę → **Configure Printer Settings**
+2. Na ostatnim oknie kreatora wybierz **Save Settings To File** → **Finish**
+3. Powstanie plik z komendami ustawień (np. config.zpl)
+
+Po aktualizacji przywrócisz ustawienia, wysyłając ten plik na drukarkę przez **Send file**.
 
 > **⚠️ WAŻNE:** Nie zamykaj ZSU i nie odłączaj drukarki podczas aktualizacji!
 
@@ -26834,28 +26844,26 @@ ZDownloader to oficjalne narzędzie Zebra do aktualizacji firmware.
 
 **Krok 1:** Uruchom ZDownloader
 
-**Krok 2:** Kliknij **Auto-Detect** lub wybierz port ręcznie
+**Krok 2:** **Printer → Auto-Detect** (drukarki USB i Ethernet; drukarkę USB dodasz tylko tak) albo **Printer → Add** (port szeregowy, równoległy, sieć)
 
-**Krok 3:** Po wykryciu drukarki kliknij **Configure**
+**Krok 3:** **File → Select File** — wskaż rozpakowany plik firmware (.zpl); pojawi się w kolumnie **Download File**
 
-**Krok 4:** Przejdź do **Firmware** → **Download Firmware**
+**Krok 4:** **Printer → Download to Selected** (albo przycisk na pasku narzędzi — do wszystkich drukarek z listy)
 
-**Krok 5:** Wybierz plik firmware (.nrd lub .zpl)
-
-**Krok 6:** Kliknij **Download** i poczekaj
+**Krok 5:** Postęp każdej drukarki widzisz w kolumnie **Download Status**
 
 ### Zalety ZDownloader:
-- Pokazuje postęp aktualizacji
-- Obsługuje wiele drukarek jednocześnie
-- Może pobrać firmware bezpośrednio z Zebra
+- Wiele drukarek naraz (Tools → Options → Maximum Simultaneous Downloads)
+- Działa też ze starszymi drukarkami (np. GK420)
+- Zebra zaleca go do drukarek w trybie wymuszonego pobierania firmware (Forced Download)
 
 ---
 
 ## 6. Metoda 4: Przez sieć (Ethernet/WiFi)
 
-### Metoda 4a: FTP
+### FTP
 
-Drukarki Zebra mają wbudowany serwer FTP.
+Drukarki Zebra mają wbudowany serwer FTP (port 21). W drukarkach z UE od sierpnia 2025 (tryb chroniony) FTP jest domyślnie wyłączone.
 
 **Krok 1:** Sprawdź IP drukarki
 
@@ -26867,21 +26875,15 @@ Drukarki Zebra mają wbudowany serwer FTP.
 - Hasło: (puste)
 - Port: 21
 
-**Krok 4:** Skopiuj plik firmware do drukarki
+**Krok 4:** Skopiuj plik firmware do drukarki — w wierszu poleceń:
+
+    ftp 192.168.1.100
+    put V93.21.39Z.zpl
+    bye
 
 **Krok 5:** Drukarka automatycznie zainstaluje firmware i zrestartuje się
 
-### Metoda 4b: Strona www drukarki
-
-Nowsze drukarki (ZD420, ZD620, ZT410, ZT610) mają interfejs www:
-
-**Krok 1:** Wpisz IP drukarki w przeglądarce
-
-**Krok 2:** Przejdź do **Printer Settings** → **Firmware**
-
-**Krok 3:** Kliknij **Choose File** → wybierz firmware
-
-**Krok 4:** Kliknij **Upload** → poczekaj na instalację
+> Zebra nie podaje wgrywania firmware przez stronę www drukarki — strona www służy do podglądu i ustawień.
 
 ---
 
@@ -26897,7 +26899,7 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 ### Przez sieć (raw TCP):
 
-    echo -e "$(cat firmware.zpl)" | nc 192.168.1.100 9100
+    nc 192.168.1.100 9100 < firmware.zpl
 
 ---
 
@@ -26935,11 +26937,11 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 | Przyczyna | Rozwiązanie |
 |-----------|-------------|
-| Zły format | Sformatuj jako FAT32 |
-| Za duży pendrive | Użyj max 32GB |
-| USB 3.0 | Spróbuj USB 2.0 |
-| Plik w folderze | Skopiuj do głównego katalogu |
-| Zły port USB | Użyj portu USB Host (nie Device) |
+| Zły format | Sformatuj w systemie FAT |
+| Plik w złym miejscu | Skopiuj do folderu Zebra/appl |
+| Za długa nazwa pliku | 1–16 znaków, bez podkreśleń |
+| Funkcja wyłączona | Drukarki z UE od 08.2025: włącz USB Mirror w ustawieniach zabezpieczeń |
+| Zły port USB | Użyj portu USB Host (nie Device); ZD220/ZD230 go nie mają |
 
 ### Problem: Aktualizacja się zawiesza
 
@@ -26947,7 +26949,7 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 |-----------|-------------|
 | Uszkodzony plik | Pobierz firmware ponownie |
 | Za mało pamięci | Usuń czcionki/grafiki z drukarki |
-| Zły typ pliku | Użyj .zpl dla ZPL, .nrd dla ZDownloader |
+| Zły plik | Rozpakowany .zpl pod dokładny model (sprawdź gałąź Vxx) |
 
 ### Problem: Drukarka nie włącza się po aktualizacji
 
@@ -26955,8 +26957,18 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 Jeśli nadal nie działa:
 1. Odłącz zasilanie na 30 sekund
-2. Przytrzymaj FEED + CANCEL podczas włączania
-3. Drukarka wejdzie w tryb recovery
+2. Uruchom tryb wymuszonego pobierania firmware (Forced Download) — kombinacja zależy od modelu:
+
+| Model | Jak wejść w tryb wymuszonego pobierania? |
+|-------|------------------------------------------|
+| **GK420d/GK420t** | Przy wyłączonej drukarce przytrzymaj FEED i włącz zasilanie; puść FEED, gdy dioda miga na bursztynowo-czerwono |
+| **ZD220/ZD230** | Przytrzymaj FEED przy włączaniu, aż dioda STATUS zacznie migać na przemian bursztynowo i czerwono |
+| **ZD410/ZD420/ZD620** | Przy wyłączonej drukarce przytrzymaj PAUSE + FEED + CANCEL i włącz zasilanie, aż diody STATUS i PAUSE zamigają na pomarańczowo |
+| **ZT411/ZT421** | Przy wyłączonej drukarce przytrzymaj wszystkie trzy przyciski i włącz zasilanie, aż na ekranie pojawi się Forced Download |
+
+3. Wyślij plik firmware programem **ZDownloader**
+
+> W drukarkach w trybie chronionym (UE od 08.2025) tryb wymuszonego pobierania kasuje wszystkie dane i ustawienia użytkownika.
 
 > **🔧 Jeśli recovery nie pomoże:** [Zgłoś do serwisu →](/#formularz)
 
@@ -27015,13 +27027,16 @@ Tak, ale jest to wolne i niezalecane. Lepiej użyj USB lub sieci.
 
 | Model | Aktualna seria firmware | Metody aktualizacji |
 |-------|------------------------|---------------------|
-| **ZD420/ZD421** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZD620/ZD621** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZD220/ZD230** | V84.xx.xxZ | USB, ZSU |
-| **ZT410/ZT420** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZT610/ZT620** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **GK420d/GK420t** | V68.xx.xxZ | ZSU, COPY |
-| **GC420d/GC420t** | V68.xx.xxZ | ZSU, COPY |
+| **ZD420/ZD620** | V84.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZD421/ZD621** | V93.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZD220/ZD230** | V89.xx.xxZ | ZSU, ZDownloader (brak USB Host) |
+| **ZT410/ZT420** | V75.xx.xxZ | ZSU, ZDownloader, FTP |
+| **ZT411/ZT421** | V92.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZT610/ZT620** | V80 (do Link-OS 6.8 r1) / V96 (od 6.8 r2) | USB Host, ZSU, ZDownloader, FTP |
+| **GK420d/GK420t** | V61.xx.xxZ | ZSU, ZDownloader, COPY |
+| **GC420d/GC420t** | V71.xx.xxZ | ZSU, ZDownloader, COPY |
+
+Źródło: Zebra, Link-OS 7.4 Release Notes (tabela „Printer Firmware Versions”) i noty wydań G-Series.
 
 ---
 

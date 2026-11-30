@@ -83,12 +83,12 @@ const printerDrivers = [
 const firmware = [
   {
     id: 'linkos-74',
-    name: 'Link-OS 7.4 (V93.21.39Z)',
+    name: 'Link-OS 7.4 (V93.21.39Z) — ZD421 / ZD621',
     version: '93.21.39Z',
-    description: 'Najnowszy firmware dla drukarek Zebra z Link-OS. Zawiera poprawki błędów i ulepszenia wydajności.',
+    description: 'Firmware Link-OS 7.4 tylko dla ZD421 i ZD621 (gałąź V93). Inne serie mają własne gałęzie (np. ZT411 — V92, ZD220/ZD230 — V89, ZD420/ZD620 — V84) — pobierz plik pod dokładny model.',
     downloadUrl: '/api/downloads/linkos-74',
     fileSize: '~40 MB',
-    compatiblePrinters: ['ZD420', 'ZD421', 'ZD620', 'ZD621', 'ZT410', 'ZT411', 'ZT610', 'ZT620', 'ZQ520', 'ZQ630'],
+    compatiblePrinters: ['ZD421', 'ZD621'],
   },
 ]
 
