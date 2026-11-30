@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — Short: aktualizacja firmware Zebra, 3 błędy</title>
+<!-- Short 9:16, 1080×1920 (PNG 2160×3840). Treść w .zone (x 70–970, y 280–1520). Generator: scratchpad firmware/short-gen.py. -->
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1080px; height:1920px; position:relative; overflow:hidden; color:var(--text); margin-bottom:40px;
+    background: radial-gradient(700px 700px at 75% 26%, rgba(34,211,238,0.17), transparent 70%),
+                radial-gradient(600px 600px at 10% 80%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(165deg, var(--navy2), var(--navy) 62%); }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(112deg, transparent 0 80%, rgba(34,211,238,0.5) 80.2%, transparent 80.6%),
+                linear-gradient(104deg, transparent 0 88%, rgba(163,230,53,0.42) 88.15%, transparent 88.5%),
+                linear-gradient(118deg, transparent 0 94%, rgba(250,204,21,0.38) 94.1%, transparent 94.4%); }
+  .brand { position:absolute; top:158px; left:50%; transform:translateX(-50%); z-index:1; display:flex; align-items:center; gap:14px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 20px; font-size:24px; font-weight:600; white-space:nowrap; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:34px; padding-left:16px; border-left:2px solid #e5e7eb; }
+  .zone { position:absolute; left:70px; right:110px; top:280px; height:1240px; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .zone > * { flex-shrink:0; }
+  .kicker { font-size:34px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  h1 { font-size:96px; font-weight:800; line-height:1.07; letter-spacing:-0.02em; }
+  h2 { font-size:80px; font-weight:800; line-height:1.1; letter-spacing:-0.015em; }
+  .sub { font-size:46px; line-height:1.35; color:var(--muted); }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.82em; background:#fff; color:var(--navy); border-radius:12px; padding:2px 16px; box-shadow:0 5px 0 #94a3b8; }
+  .badge { font-size:40px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:16px; padding:12px 30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); }
+  .photo { background:#fff; border-radius:30px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .photo img { width:100%; height:100%; object-fit:contain; display:block; }
+  .gkphoto { position:relative; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:32px; font-weight:800; padding:6px 20px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .rytm { display:flex; gap:20px; align-items:center; padding:22px 30px; border-radius:24px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,64px); height:var(--d,64px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,64px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:30px; color:var(--muted); font-weight:600; margin-left:8px; white-space:nowrap; }
+  ul.list { list-style:none; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ul.list li { font-size:48px; font-weight:700; line-height:1.2; display:flex; gap:24px; align-items:baseline; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ul.list li::before { content:''; width:22px; height:22px; border-radius:50%; background:#ef4444; flex-shrink:0; transform:translateY(-8px); box-shadow:0 0 18px #ef4444; }
+  ul.list li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  ol.steps { list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ol.steps li { counter-increment:s; font-size:50px; font-weight:700; line-height:1.2; display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:76px; height:76px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:44px; }
+  ol.steps li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  .bk { display:flex; gap:30px; align-items:center; text-align:left; width:100%; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:24px 32px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:14px; width:150px; } .bk .dots i { width:54px; height:54px; border-radius:50%; background:#84cc16; box-shadow:0 0 24px #84cc16; }
+  .bk b { display:block; font-size:50px; } .bk.go b { color:var(--green); } .bk span { font-size:36px; color:var(--muted); }
+  .warn { border:6px solid var(--green); border-radius:30px; padding:30px 40px; background:rgba(163,230,53,0.08); box-shadow:0 0 70px rgba(163,230,53,0.2); width:100%; }
+  .warn b { display:block; font-size:54px; font-weight:800; color:var(--green); } .warn span { font-size:40px; color:var(--muted); }
+  .url { font-family:'JetBrains Mono',monospace; font-size:66px; font-weight:700; color:var(--cyan); background:rgba(34,211,238,0.10); border:3px solid rgba(34,211,238,0.55); border-radius:22px; padding:20px 40px; }
+  .chips { display:flex; flex-wrap:wrap; gap:18px; justify-content:center; }
+  .chips span { font-size:36px; font-weight:700; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:12px 28px; display:flex; align-items:center; gap:14px; }
+  .chips span i { width:28px; height:28px; border-radius:50%; display:inline-block; }
+  .down { width:150px; height:150px; border-radius:50%; background:var(--cyan); display:flex; align-items:center; justify-content:center; box-shadow:0 0 60px rgba(34,211,238,0.5); }
+
+  .win { background:#f9f9f9; color:#1b1b1b; border-radius:14px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; font-family:'Inter',sans-serif; position:relative; }
+  .win .tb { height:54px; display:flex; align-items:center; gap:14px; padding:0 0 0 20px; background:#eef1f5; font-size:21px; color:#222; border-bottom:1px solid #dfe3e8; }
+  .win .tb .ic { width:24px; height:24px; border-radius:6px; background:#0067c0; flex-shrink:0; }
+  .win .tb .ctl { margin-left:auto; display:flex; height:100%; } .win .tb .ctl i { width:58px; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:20px; color:#444; }
+  .win .bd { padding:26px 30px; font-size:25px; line-height:1.45; }
+  .win .menu { display:flex; gap:26px; padding:10px 24px; font-size:22px; background:#f9f9f9; border-bottom:1px solid #e5e7eb; }
+  .win .menu .on { background:#dbeafe; border-radius:6px; padding:0 10px; outline:4px solid #22d3ee; }
+  .drop { position:absolute; background:#fff; border:1px solid #d1d5db; border-radius:10px; box-shadow:0 16px 40px rgba(0,0,0,0.25); padding:8px 0; font-size:22px; color:#1b1b1b; z-index:3; }
+  .drop div { padding:8px 26px 8px 46px; position:relative; white-space:nowrap; } .drop div.ck::before { content:'✓'; position:absolute; left:16px; font-weight:800; color:#0067c0; }
+  .drop div.on { background:#e0efff; outline:4px solid #22d3ee; outline-offset:-4px; border-radius:6px; }
+  .tree div { display:flex; align-items:center; gap:12px; padding:3px 8px; white-space:nowrap; } .tree .l1 { padding-left:40px; } .tree .gh { color:#8b8f96; }
+  .tree .ex::before { content:'⌄'; color:#555; width:18px; } .tree .cl::before { content:'›'; color:#555; width:18px; }
+  .tree .sel { background:#cce4f7; border-radius:6px; outline:4px solid #22d3ee; }
+  .tree i.d { width:22px; height:22px; border-radius:5px; display:inline-block; background:#94a3b8; flex-shrink:0; }
+  .tree i.d.p { background:#64748b; } .tree i.d.u { background:#0ea5e9; }
+  .wbtn { display:inline-block; font-size:22px; padding:8px 26px; border-radius:6px; border:1px solid #c7cbd1; background:#fff; color:#1b1b1b; }
+  .wbtn.pri { background:#0067c0; border-color:#0067c0; color:#fff; }
+  .wbtn.on { outline:5px solid #22d3ee; outline-offset:3px; }
+  .rad { display:flex; align-items:center; gap:16px; padding:10px 14px; border-radius:8px; font-size:26px; }
+  .rad i { width:24px; height:24px; border-radius:50%; border:2px solid #6b7280; flex-shrink:0; }
+  .rad.on { background:#e0efff; outline:4px solid #22d3ee; } .rad.on i { border:7px solid #0067c0; }
+  .rad small { display:block; font-size:19px; color:#6b7280; }
+  .chk { display:flex; align-items:center; gap:14px; font-size:25px; } .chk i { width:26px; height:26px; border-radius:5px; background:#0067c0; color:#fff; font-style:normal; font-size:20px; display:flex; align-items:center; justify-content:center; }
+  .chk.on { outline:4px solid #22d3ee; outline-offset:6px; border-radius:6px; }
+  .term { background:#0c0c0c; color:#cccccc; border-radius:14px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.55); flex-shrink:0; }
+  .term .tb { height:52px; display:flex; align-items:center; gap:12px; padding:0 20px; background:#1f1f1f; font-size:20px; color:#e5e5e5; font-family:'Inter',sans-serif; }
+  .term .tb b { background:#2d2d2d; border-radius:8px 8px 0 0; padding:12px 18px; font-weight:500; }
+  .term pre { margin:0; padding:24px 28px; font-family:'JetBrains Mono',monospace; font-size:23px; line-height:1.6; white-space:pre-wrap; word-break:break-all; }
+  .term .ps { color:#e5e5e5; } .term .cm { color:#facc15; } .term .ok { color:#86efac; } .term .mu { color:#8b8f96; }
+  .term .hlc { outline:4px solid #22d3ee; border-radius:6px; }
+  .tabs { display:flex; gap:4px; padding:0 20px; border-bottom:1px solid #d1d5db; font-size:21px; background:#f9f9f9; }
+  .tabs span { padding:10px 14px; color:#444; } .tabs span.on { border:1px solid #d1d5db; border-bottom:2px solid #f9f9f9; border-radius:6px 6px 0 0; margin-bottom:-1px; color:#111; font-weight:600; outline:4px solid #22d3ee; outline-offset:-4px; }
+  table.pt { width:100%; border-collapse:collapse; font-size:22px; } table.pt td { padding:9px 12px; border-bottom:1px solid #e5e7eb; } table.pt tr.on td { background:#e0efff; }
+  table.pt tr.on { outline:4px solid #22d3ee; } table.pt td .cb { display:inline-block; width:22px; height:22px; border:2px solid #6b7280; border-radius:4px; vertical-align:middle; margin-right:10px; }
+  table.pt tr.on td .cb { background:#0067c0; border-color:#0067c0; }
+  .sel2 { display:flex; align-items:center; justify-content:space-between; border:1px solid #c7cbd1; border-radius:6px; padding:8px 16px; background:#fff; font-size:24px; min-width:560px; }
+  .colv { border-radius:28px; padding:36px 40px; background:rgba(255,255,255,0.05); border:3px solid rgba(255,255,255,0.14); display:flex; flex-direction:column; gap:20px; }
+  .colv.on { border-color:var(--cyan); background:rgba(34,211,238,0.10); box-shadow:0 0 60px rgba(34,211,238,0.28); }
+  .colv.on5 { border-color:var(--yellow); background:rgba(250,204,21,0.10); box-shadow:0 0 60px rgba(250,204,21,0.25); }
+  .colv.dim { opacity:0.45; }
+  .colv .v { font-size:58px; font-weight:800; } .colv .v small { font-size:30px; font-weight:600; color:var(--muted); display:block; margin-top:4px; }
+  .colv .ms { display:flex; flex-wrap:wrap; gap:12px; } .colv .ms span { font-size:30px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:12px; padding:8px 18px; }
+  .colv.on5 .ms span, .colv.y .ms span { background:var(--yellow); }
+  .colv .nt { font-size:28px; color:var(--muted); }
+  .stx { display:inline-flex; align-items:center; gap:10px; font-size:24px; font-weight:700; padding:6px 16px; border-radius:999px; }
+  .stx.r { background:#fee2e2; color:#b91c1c; } .stx.g { background:#dcfce7; color:#166534; } .stx.s { background:#e5e7eb; color:#374151; }
+  .arrow { font-size:70px; color:var(--cyan); font-weight:800; flex-shrink:0; }
+  .anat { display:flex; gap:0; font-family:'JetBrains Mono',monospace; font-size:62px; font-weight:700; margin-top:40px; }
+  .anat span { padding:16px 10px; position:relative; } .anat span b { position:absolute; left:50%; transform:translateX(-50%); top:118px; font-family:'Inter',sans-serif; font-size:28px; font-weight:800; white-space:nowrap; padding:6px 16px; border-radius:10px; color:var(--navy); }
+  .anat .m { border-bottom:8px solid var(--cyan); } .anat .m b { background:var(--cyan); }
+  .anat .r { border-bottom:8px solid var(--green); } .anat .r b { background:var(--green); }
+  .anat .j { border-bottom:8px solid var(--yellow); } .anat .j b { background:var(--yellow); }
+  .anat .g { color:var(--muted); }
+  .hw { display:flex; gap:40px; margin-top:50px; } .hw .c { width:330px; border-radius:26px; padding:34px 26px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); text-align:center; }
+  .hw .c b { display:block; font-size:36px; margin-top:20px; } .hw .c span { font-size:26px; color:var(--muted); }
+  .poglad { position:absolute; right:120px; bottom:40px; font-size:20px; color:var(--muted); z-index:2; }
+
+  .box { border-radius:26px; padding:30px 36px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); width:100%; text-align:left; }
+  .box h3 { font-size:44px; font-weight:800; margin-bottom:10px; } .box p { font-size:34px; line-height:1.4; color:var(--muted); }
+  .box.r { border-color:rgba(248,113,113,0.7); background:rgba(239,68,68,0.10); } .box.r h3 { color:#fca5a5; }
+  .box.g { border-color:rgba(163,230,53,0.65); background:rgba(163,230,53,0.10); } .box.g h3 { color:var(--green); }
+  .fw { display:grid; grid-template-columns:1fr 1fr; gap:20px; width:100%; }
+  .fw div { background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:20px 26px; text-align:left; }
+  .fw b { display:block; font-size:34px; white-space:nowrap; } .fw span { font-family:'JetBrains Mono',monospace; font-size:52px; color:var(--cyan); font-weight:700; }
+  .nope { display:flex; flex-direction:column; gap:22px; width:100%; }
+  .nope div { display:flex; gap:26px; align-items:center; text-align:left; background:rgba(239,68,68,0.10); border:2px solid rgba(248,113,113,0.6); border-radius:24px; padding:22px 30px; }
+  .nope div::before { content:'✕'; width:76px; height:76px; border-radius:50%; background:#ef4444; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-size:44px; font-weight:800; flex-shrink:0; }
+  .nope b { display:block; font-size:50px; font-weight:800; } .nope small { font-size:32px; color:var(--muted); }
+  .src { font-size:24px; color:var(--muted); }
+  .poglad { position:absolute; left:84px; top:1490px; font-size:22px; color:var(--muted); z-index:2; }
+</style>
+</head>
+<body>
+
+<!-- s01 -->
+<section class="slide" id="s01">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:38px">
+    <div class="kicker">Firmware · Zebra</div>
+    <div class="photo" style="width:560px;height:560px"><img src="zt411_1.webp" alt="Zebra ZT411"></div>
+    <h1 style="font-size:92px"><span class="hl-r">3 błędy</span><br>przy aktualizacji</h1>
+    <p class="sub" style="color:#fff;font-weight:800">które potrafią zablokować drukarkę</p></div>
+</section>
+
+<!-- s02 -->
+<section class="slide" id="s02">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:38px">
+    <div class="badge r">Błąd 1</div>
+    <h2 style="font-size:80px">Brak kopii<br><span class="hl">ustawień</span></h2>
+    <p class="sub">Aktualizacja może przywrócić ustawienia fabryczne — także sieć</p>
+    <div class="win" style="width:900px;text-align:left"><div class="tb"><span class="ic"></span>Zebra Setup Utilities<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px">
+    <span class="wbtn on" style="font-size:26px">Configure Printer Settings</span></div>
+  <div style="font-size:24px;color:#6b7280;margin-bottom:8px">ostatnie okno kreatora:</div>
+  <div class="rad on" style="font-size:30px"><i></i><span>Save Settings To File</span></div>
+  <div style="text-align:right;margin-top:16px"><span class="wbtn pri" style="font-size:26px">Finish</span></div></div></div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+
+<!-- s03 -->
+<section class="slide" id="s03">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:40px">
+    <div class="badge r">Błąd 2</div>
+    <h2 style="font-size:80px">Przerwane<br><span class="hl-y">wgrywanie</span></h2>
+    <div class="nope">
+      <div><span><b>Bluetooth</b><small>połączenie łatwo się zrywa</small></span></div>
+      <div><span><b>Wyłączenie zasilania</b><small>gdy dioda jeszcze miga</small></span></div>
+    </div>
+    <div class="box g" style="text-align:center"><h3 style="font-size:54px;margin:0">Daj drukarce 5–10 minut</h3></div></div>
+</section>
+
+<!-- s04 -->
+<section class="slide" id="s04">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:36px">
+    <div class="badge r">Błąd 3</div>
+    <h2 style="font-size:80px">Plik z innego<br><span class="hl-y">modelu</span></h2>
+    <p class="sub">Każda seria ma własny firmware</p>
+    <div class="fw">
+      <div><b>ZD420 · ZD620</b><span>V84</span></div><div><b>ZD421 · ZD621</b><span>V93</span></div>
+      <div><b>ZT411 · ZT421</b><span>V92</span></div><div><b>GK420</b><span>V61</span></div>
+    </div>
+    <p class="src">Źródło: Zebra, Link-OS 7.4 Release Notes, noty G-Series</p></div>
+</section>
+
+<!-- s05 -->
+<section class="slide" id="s05">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:40px">
+    <div class="box r" style="text-align:center"><h3 style="font-size:46px">🔒 Kupiona w UE od 08.2025?</h3>
+      <p style="font-size:36px">Aktualizacja domyślnie zablokowana<br>(tryb chroniony)</p></div>
+    <h2 style="font-size:74px">Odblokowanie<br>i 4 metody wgrania<br>w <span class="hl-y">powiązanym filmie</span></h2>
+    <div class="chips"><span>Zebra Setup Utilities</span><span>ZDownloader</span><span>Pendrive</span><span>FTP</span></div>
+    <div class="down"><svg viewBox="0 0 60 60" width="84" height="84"><path d="M30 8 V46 M12 30 L30 48 L48 30" stroke="#0a1228" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+
+</body>
+</html>

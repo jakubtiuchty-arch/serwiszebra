@@ -1,0 +1,11 @@
+Aktualizujesz firmware w drukarce Zebra? Uważaj na 3 błędy:
+• Brak kopii ustawień — aktualizacja może przywrócić ustawienia fabryczne, także sieć. Najpierw zapisz ustawienia do pliku w Zebra Setup Utilities (Configure Printer Settings → Save Settings To File).
+• Przerwane wgrywanie — nie aktualizuj przez Bluetooth i nie wyłączaj drukarki, dopóki miga dioda. Po wysłaniu pliku odczekaj nawet 5–10 minut.
+• Plik z innego modelu — każda seria ma własny firmware (np. ZD420/ZD620 – V84, ZD421/ZD621 – V93, ZT411/ZT421 – V92, GK420 – V61).
+🔒 Drukarki kupione w UE od sierpnia 2025 (Link-OS 7.4.2, tryb chroniony) mają aktualizację domyślnie zablokowaną — najpierw zezwól na nią w Zebra Nucleus Connector.
+
+🎬 Pełna instrukcja: 4 metody wgrania i ratunek, gdy drukarka nie wstaje: https://youtu.be/CS773yN9fdU
+📥 Zebra Setup Utilities i ZDownloader: https://www.serwis-zebry.pl/sterowniki
+🔧 Autoryzowany serwis Zebra — odbiór kurierem, wycena przed naprawą: https://www.serwis-zebry.pl
+
+#Zebra #Firmware #DrukarkaEtykiet #Shorts

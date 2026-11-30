@@ -19,6 +19,7 @@ import shortBladyWydruk from '../../docs/youtube/short-blady-wydruk/sceny.json'
 import sterownikiWindows11 from '../../docs/youtube/sterowniki-windows-11/sceny.json'
 import shortSterowniki from '../../docs/youtube/short-sterowniki-windows-11/sceny.json'
 import firmwareZebra from '../../docs/youtube/firmware-zebra/sceny.json'
+import shortFirmware from '../../docs/youtube/short-firmware-zebra/sceny.json'
 
 const FPS = 30
 
@@ -42,6 +43,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
   { id: 'Short-Sterowniki-Windows11', katalog: 'short-sterowniki-windows-11', dane: shortSterowniki, pionowy: true },
+  { id: 'Short-FirmwareZebra', katalog: 'short-firmware-zebra', dane: shortFirmware, pionowy: true },
 ]
 
 export const Root: React.FC = () => (

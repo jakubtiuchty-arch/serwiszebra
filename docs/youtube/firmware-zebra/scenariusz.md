@@ -52,4 +52,10 @@ Jak zaktualizować firmware drukarki Zebra? ZSU, ZDownloader, USB Host i sieć [
 
 **Karty:** f03 (0:19) → film o trybie chronionym https://youtu.be/j23hH5QW_c8; f07 (1:11) → film o Zebra Setup Utilities https://youtu.be/ORTmC4ThMvk (publiczny od 1.12.2026 9:00).
 **Ekran końcowy:** lewa połowa f17 (2:56–3:10) wolna — import z filmu „Wymiana głowicy”.
-**Miniatura:** od Jakuba. Wgranie i harmonogram po jej otrzymaniu.
+**Miniatura:** od Jakuba (30.11, „FIRMWARE 4 METODY · BACKUP + RATUNEK”), `miniatura.jpg` 1280×720.
+
+**Wgrany 30.11.2026 na kanał TAKMA, publikacja czwartek 3.12.2026 16:00 (GMT+1): https://youtu.be/CS773yN9fdU** — tytuł, opis, 18 tagów (495/500 znaków), język polski, napisy PL, karty: 0:19 → tryb chroniony (j23hH5QW_c8), 1:11 → Zebra Setup Utilities (ORTmC4ThMvk; do 1.12 9:00 prywatny, Studio ostrzega), ekran końcowy z „Wymiany głowicy” (subskrypcja + film dopasowany do widza) przesunięty na 2:56:10–3:09:27 (sama plansza f17). Plik do wgrania: x265 320 kb/s + AAC 64 kb/s = 9,3 MB.
+
+**Na blogu po publikacji:** osadzić film we wpisie /blog/jak-zaktualizowac-firmware-drukarki-zebra pod pierwszą ramką (pole `filmy`, `{{film:CS773yN9fdU}}`, kadr public/wideo/firmware-zebra.jpg) — zadanie zaplanowane nie powstało (blokada uprawnień 30.11), do zrobienia po 3.12 16:00.
+
+**Short:** `docs/youtube/short-firmware-zebra/` — https://youtube.com/shorts/05v1jbI7OEk, publikacja 4.12.2026 8:00.

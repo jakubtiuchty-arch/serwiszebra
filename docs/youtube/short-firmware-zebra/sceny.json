@@ -1,0 +1,50 @@
+{
+  "tytul": "Short: aktualizacja firmware Zebra — 3 błędy",
+  "uwagi": "Short 9:16 do filmu o aktualizacji firmware Zebra (firmware-zebra, publikacja 3.12.2026 16:00). Pomysł Jakuba (30.11) poprawiony według dokumentacji Zebry i filmu: pierwsze zdanie z „Czy”, kopia = zapis ustawień do pliku w ZSU (bez „backup”, bez kasowania szablonów), bez „pendrive powyżej 32 GB” (Zebra: FAT, do 1 TB), dodany tryb chroniony UE (od 08.2025). Lektor ElevenLabs Piotr, eleven_v4, lektor-tempo.py.",
+  "sceny": [
+    {
+      "plansza": "s01.png",
+      "tekst": "Czy planujesz aktualizację firmware w drukarce Zebra? Zobacz trzy błędy, przez które drukarki najczęściej trafiają do naszego serwisu.",
+      "tekstOd": 0.0,
+      "tekstDo": 6.53,
+      "od": 0.0,
+      "do": 6.68
+    },
+    {
+      "plansza": "s02.png",
+      "tekst": "Błąd pierwszy: brak kopii ustawień. Aktualizacja może przywrócić ustawienia fabryczne, także ustawienia sieci. Dlatego najpierw zapisz je do pliku w Zebra Setup Utilities.",
+      "tekstOd": 7.03,
+      "tekstDo": 16.61,
+      "od": 6.68,
+      "do": 16.76
+    },
+    {
+      "plansza": "s03.png",
+      "tekst": "Błąd drugi: aktualizacja przez Bluetooth albo wyłączenie drukarki, gdy dioda jeszcze miga. Po wysłaniu pliku daj jej nawet pięć do dziesięciu minut.",
+      "tekstOd": 17.11,
+      "tekstDo": 24.9,
+      "od": 16.76,
+      "do": 25.05
+    },
+    {
+      "plansza": "s04.png",
+      "tekst": "Błąd trzeci: plik z innego modelu. Każda seria ma własną wersję firmware, więc pobierz plik dokładnie pod swoją drukarkę.",
+      "tekstOd": 25.4,
+      "tekstDo": 32.42,
+      "od": 25.05,
+      "do": 32.57
+    },
+    {
+      "plansza": "s05.png",
+      "tekst": "A drukarki kupione w Unii od sierpnia 2025 mają aktualizację domyślnie zablokowaną. Jak ją odblokować i bezpiecznie wgrać firmware, zobaczysz w powiązanym filmie.",
+      "tekstOd": 32.92,
+      "tekstDo": 42.5,
+      "od": 32.57,
+      "do": 43.5
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "koniec": 43.5
+}
