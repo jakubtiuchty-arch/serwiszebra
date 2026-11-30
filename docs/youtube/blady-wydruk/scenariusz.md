@@ -52,6 +52,6 @@ Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 1
 
 **Na blogu po wgraniu:** osadzić film pod „Tabela szybkiej diagnostyki” (przed punktem 1) z tekstem Jakuba („Wolisz szybką diagnozę na wideo…”, czas poprawić na 2:37).
 
-## Short (pomysł Jakuba, 35 s) — niezrobiony
+## Short
 
-Do poprawienia przed produkcją: pierwsze zdanie z „Czy”; zasilacz „w biurkowych GK420 i ZD421” zgodnie z filmem (oryginał 24 V); „linki do części masz w powiązanym filmie” zostaje (w Shortach linki w opisie nie są klikalne).
+Zrobiony 30.11.2026: `docs/youtube/short-blady-wydruk/` (0:37, zasilacz i wałek — „2 rzeczy, zanim kupisz głowicę”).

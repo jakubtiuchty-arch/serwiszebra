@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,366
+Czy twoja drukarka Zebra drukuje coraz bladziej,
+
+2
+00:00:02,416 --> 00:00:05,084
+a podniesienie zaczernienia w sterowniku nic nie daje?
+
+3
+00:00:05,134 --> 00:00:07,450
+Sprawdź dwie rzeczy, zanim kupisz nową głowicę.
+
+4
+00:00:08,000 --> 00:00:13,474
+Pierwsza, zaskakująco częsta w biurkowych GK420 i ZD421: nieoryginalny zasilacz.
+
+5
+00:00:13,524 --> 00:00:18,860
+Tani zamiennik nie trzyma mocy przy szybszym druku i głowica się nie dogrzewa.
+
+6
+00:00:19,410 --> 00:00:21,806
+Druga: gumowy wałek dociskowy pod głowicą.
+
+7
+00:00:21,856 --> 00:00:26,406
+Jeśli jest twardy, wyślizgany albo ma rowki, wydruk robi się blady i rozmazany,
+
+8
+00:00:26,456 --> 00:00:28,270
+a przy okazji niszczysz głowicę.
+
+9
+00:00:28,820 --> 00:00:32,448
+Wszystkie pięć przyczyn bladego wydruku oraz linki do oryginalnych wałków,
+
+10
+00:00:32,498 --> 00:00:35,480
+zasilaczy i głowic w naszym sklepie masz w powiązanym filmie.

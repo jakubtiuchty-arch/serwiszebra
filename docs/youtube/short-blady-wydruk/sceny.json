@@ -1,0 +1,42 @@
+{
+  "tytul": "Short: blady wydruk — 2 rzeczy, zanim kupisz głowicę",
+  "uwagi": "Short 9:16 do filmu o bladym wydruku (https://youtu.be/yZccBbO3CcE). Pomysł Jakuba (29.11) poprawiony: pierwsze zdanie z „Czy”, lektor mówi „zaczernienie” zamiast Darkness, „wyślizgany” jak w filmie. Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
+  "sceny": [
+    {
+      "plansza": "s01.png",
+      "tekst": "Czy twoja drukarka Zebra drukuje coraz bladziej, a podniesienie zaczernienia w sterowniku nic nie daje? Sprawdź dwie rzeczy, zanim kupisz nową głowicę.",
+      "tekstOd": 0.0,
+      "tekstDo": 7.5,
+      "od": 0.0,
+      "do": 7.65
+    },
+    {
+      "plansza": "s02.png",
+      "tekst": "Pierwsza, zaskakująco częsta w biurkowych GK420 i ZD421: nieoryginalny zasilacz. Tani zamiennik nie trzyma mocy przy szybszym druku i głowica się nie dogrzewa.",
+      "tekstOd": 8.0,
+      "tekstDo": 18.91,
+      "od": 7.65,
+      "do": 19.06
+    },
+    {
+      "plansza": "s03.png",
+      "tekst": "Druga: gumowy wałek dociskowy pod głowicą. Jeśli jest twardy, wyślizgany albo ma rowki, wydruk robi się blady i rozmazany, a przy okazji niszczysz głowicę.",
+      "tekstOd": 19.41,
+      "tekstDo": 28.32,
+      "od": 19.06,
+      "do": 28.47
+    },
+    {
+      "plansza": "s04.png",
+      "tekst": "Wszystkie pięć przyczyn bladego wydruku oraz linki do oryginalnych wałków, zasilaczy i głowic w naszym sklepie masz w powiązanym filmie.",
+      "tekstOd": 28.82,
+      "tekstDo": 35.53,
+      "od": 28.47,
+      "do": 36.53
+    }
+  ],
+  "koniec": 36.53,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}
