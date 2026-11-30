@@ -14,7 +14,7 @@
 4. **GK420/GC420:** „v10 ich nie obsługuje, Zebra udostępnia v5” — bez „drukarka przestaje odpowiadać” (to tylko ze strony trzeciej).
 5. **`pnputil /enum-drivers | findstr "Zebra"` nie pokaże nazwy oemXX.inf** (jest w innej linii niż producent). W filmie i opisie: `Get-WindowsDriver -Online | Where-Object ProviderName -like "*Zebra*" …`, potem `pnputil /delete-driver oemXX.inf /uninstall /force`.
 6. Lektor bez angielskich nazw, które mają polski odpowiednik (zasada z 30.11).
-7. **Poprawki Jakuba po odsłuchu (30.11):** „tutaj dochodzi do najczęstszych pomyłek” zamiast „na tym myli się najwięcej osób”; lektor czytał „203 dp…i” i „u es be” z pauzami — „dpi” jako jedno słowo „depei” (Jakub: „Ma mówić 203 depei”; „punkty na cal” odrzucone, w07 i w14 nagrane jeszcze raz), a USB omijane („odłącz drukarkę od komputera”, „pierwszą opcję”, „aktualny port drukarki”, „gniazdo kabla”, „obsługę drukowania zaznaczoną na ekranie”). Sceny w02, w04, w06, w07, w09, w12, w14, w16 nagrane ponownie (eleven_v4, wersja 1 z 2).
+7. **Poprawki Jakuba po odsłuchu (30.11):** „tutaj dochodzi do najczęstszych pomyłek” zamiast „na tym myli się najwięcej osób”; lektor czytał „203 dp…i” i „u es be” z pauzami — „dpi” jako „de-pe-i” (Jakub: „Ma mówić 203 depei”, potem „de pe i”; „punkty na cal” i zlane „depei” odrzucone; zapis z łącznikami daje trzy sylaby z krótkimi przerwami ok. 0,07 s zamiast 0,1 s; w07 i w14 nagrane jeszcze raz), a USB omijane („odłącz drukarkę od komputera”, „pierwszą opcję”, „aktualny port drukarki”, „gniazdo kabla”, „obsługę drukowania zaznaczoną na ekranie”). Sceny w02, w04, w06, w07, w09, w12, w14, w16 nagrane ponownie (eleven_v4, wersja 1 z 2).
 7. Pierwsze zdanie to pytanie z „Czy”; zakończenie: serwis-zebry.pl + „Link masz w opisie”, odbiór kurierem, wycena przed naprawą.
 8. Blog poprawiony osobno (commit 3685b8d): FEED + CANCEL 2 s zamiast CANCEL 3 s (Twoja uwaga), instalator i kreator jak wyżej, KB5055528 i „95%” bez niepotwierdzonych twierdzeń, polecenie pnputil, FAQ v5/ARM.
 
@@ -35,10 +35,10 @@
 | 1:48–1:57 | **w11** | A jeśli drukarka ma status offline, sprawdź dwie rzeczy. Najpierw uruchom ponownie usługę Bufor wydruku: w oknie Usługi albo jednym poleceniem w Terminalu. |
 | 1:57–2:06 | **w12** | Potem wejdź we właściwości drukarki, w zakładkę Porty, i zaznacz aktualny port drukarki. Po przełożeniu kabla do innego gniazda Windows potrafi utworzyć nowy port. |
 | 2:06–2:18 | **w13** | Drukarka drukuje krzaki albo puste etykiety? We właściwościach drukarki, w zakładce Zaawansowane, sprawdź sterownik. Jeśli widzisz ogólny sterownik tekstowy, usuń drukarkę i zainstaluj sterownik Zebry. |
-| 2:18–2:29 | **w14** | Sprawdź też, czy nazwa sterownika ma właściwą rozdzielczość i język, na przykład ZD421, 203 dpi, język ZPL. Oba parametry znajdziesz na etykiecie konfiguracyjnej drukarki. |
-| 2:29–2:38 | **w15** | Sterowniki Zebry w wersji dziesiątej i piątej pobierzesz z naszej strony serwis-zebry.pl. Link masz w opisie, razem z poleceniami z filmu. |
-| 2:38–2:45 | **w16** | A jeśli po czystej instalacji komputer dalej nie widzi drukarki, przyczyną może być uszkodzone gniazdo kabla, karta sieciowa albo płyta główna drukarki. |
-| 2:45–3:00 | **w17** | Wtedy zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie. |
+| 2:18–2:30 | **w14** | Sprawdź też, czy nazwa sterownika ma właściwą rozdzielczość i język, na przykład ZD421, 203 dpi, język ZPL. Oba parametry znajdziesz na etykiecie konfiguracyjnej drukarki. |
+| 2:30–2:38 | **w15** | Sterowniki Zebry w wersji dziesiątej i piątej pobierzesz z naszej strony serwis-zebry.pl. Link masz w opisie, razem z poleceniami z filmu. |
+| 2:38–2:46 | **w16** | A jeśli po czystej instalacji komputer dalej nie widzi drukarki, przyczyną może być uszkodzone gniazdo kabla, karta sieciowa albo płyta główna drukarki. |
+| 2:46–3:00 | **w17** | Wtedy zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie. |
 
 ## YouTube
 
