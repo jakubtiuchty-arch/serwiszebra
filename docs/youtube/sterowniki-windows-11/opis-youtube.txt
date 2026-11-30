@@ -28,7 +28,7 @@ pnputil /delete-driver oemXX.inf /uninstall /force
 00:37 Instalacja sterownika krok po kroku (USB i sieć, model i rozdzielczość)
 01:18 Po aktualizacji Windows 11: „Sterownik jest niedostępny” – czyszczenie i reinstalacja
 01:49 Drukarka offline – Bufor wydruku (Print Spooler) i port USB
-02:07 Krzaki lub puste etykiety – Generic / Text Only, rozdzielczość i język ZPL
+02:06 Krzaki lub puste etykiety – Generic / Text Only, rozdzielczość i język ZPL
 02:30 Sterowniki do pobrania i autoryzowany serwis Zebra
 
 🖨️ Modele:
