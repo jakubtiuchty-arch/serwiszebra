@@ -1,207 +1,207 @@
 1
-00:00:00,000 --> 00:00:03,871
+00:00:00,000 --> 00:00:04,161
 Czy twoja drukarka Zebra drukuje blado, a skaner nie czyta kodów kreskowych?
 
 2
-00:00:03,921 --> 00:00:07,843
+00:00:04,211 --> 00:00:08,428
 Zobacz pięć najczęstszych przyczyn: od ustawień, które zmienisz w pół minuty,
 
 3
-00:00:07,893 --> 00:00:08,720
+00:00:08,478 --> 00:00:09,370
 po zużyte części.
 
 4
-00:00:09,270 --> 00:00:13,317
+00:00:09,920 --> 00:00:14,019
 Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku.
 
 5
-00:00:13,367 --> 00:00:15,787
+00:00:14,069 --> 00:00:16,521
 Jeśli cała etykieta jest równomiernie blada,
 
 6
-00:00:15,837 --> 00:00:18,649
+00:00:16,571 --> 00:00:19,419
 otwórz preferencje drukowania sterownika ZDesigner,
 
 7
-00:00:18,699 --> 00:00:20,950
+00:00:19,469 --> 00:00:21,750
 wejdź w Print Options i podnieś Darkness.
 
 8
-00:00:21,500 --> 00:00:23,205
+00:00:22,300 --> 00:00:23,928
 Skala ma od zera do trzydziestu.
 
 9
-00:00:23,255 --> 00:00:25,728
+00:00:23,978 --> 00:00:26,341
 Orientacyjne wartości dla papieru termicznego,
 
 10
-00:00:25,778 --> 00:00:27,867
+00:00:26,391 --> 00:00:28,387
 termotransferu i folii masz na ekranie.
 
 11
-00:00:27,917 --> 00:00:30,170
+00:00:28,437 --> 00:00:30,590
 Podnoś po dwa, trzy stopnie i drukuj test.
 
 12
-00:00:30,720 --> 00:00:34,646
+00:00:31,140 --> 00:00:34,845
 Zanim podkręcisz Darkness na maksimum, obniż prędkość druku, czyli Speed.
 
 13
-00:00:34,696 --> 00:00:37,860
+00:00:34,895 --> 00:00:37,880
 Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej.
 
 14
-00:00:38,410 --> 00:00:42,882
+00:00:38,430 --> 00:00:42,536
 Przyczyna druga, w drukarkach termotransferowych: źle dobrana albo odwrotnie
 
 15
-00:00:42,932 --> 00:00:44,310
+00:00:42,586 --> 00:00:43,848
 założona taśma barwiąca.
 
 16
-00:00:44,360 --> 00:00:46,691
+00:00:43,898 --> 00:00:46,036
 Papier matowy wymaga taśmy woskowej Wax,
 
 17
-00:00:46,741 --> 00:00:51,570
+00:00:46,086 --> 00:00:50,520
 papier powlekany woskowo-żywicznej Wax-Resin, a folie i syntetyki żywicznej Resin.
 
 18
-00:00:52,120 --> 00:00:54,634
+00:00:51,070 --> 00:00:53,547
 Zła para daje blady albo ścierający się nadruk.
 
 19
-00:00:54,684 --> 00:00:58,944
+00:00:53,597 --> 00:00:57,795
 Sprawdź też stronę barwiącą: przyklej do taśmy kawałek zwykłej taśmy klejącej i
 
 20
-00:00:58,994 --> 00:00:59,380
+00:00:57,845 --> 00:00:58,225
 oderwij.
 
 21
-00:00:59,430 --> 00:01:02,490
+00:00:58,275 --> 00:01:01,290
 Strona, która zostawi czarny ślad, musi dotykać etykiety.
 
 22
-00:01:03,040 --> 00:01:04,974
+00:01:01,840 --> 00:01:03,864
 Przyczyna trzecia: brudna głowica.
 
 23
-00:01:05,024 --> 00:01:08,884
+00:01:03,914 --> 00:01:07,950
 Jeśli wydruk jest blady tylko miejscami, wyłącz drukarkę, poczekaj,
 
 24
-00:01:08,934 --> 00:01:13,377
+00:01:08,000 --> 00:01:12,646
 aż głowica ostygnie, i przetrzyj ciemną listwę grzejną patyczkiem z alkoholem
 
 25
-00:01:13,427 --> 00:01:15,536
+00:01:12,696 --> 00:01:14,902
 izopropylowym 99%, w jednym kierunku.
 
 26
-00:01:15,586 --> 00:01:17,170
+00:01:14,952 --> 00:01:16,610
 Bez wody i ostrych narzędzi.
 
 27
-00:01:17,720 --> 00:01:19,967
+00:01:17,160 --> 00:01:19,103
 Poczekaj, aż alkohol wyschnie, i zrób test.
 
 28
-00:01:20,017 --> 00:01:22,158
+00:01:19,153 --> 00:01:21,003
 Jeśli zostają wyraźne pionowe białe pasy,
 
 29
-00:01:22,208 --> 00:01:24,562
+00:01:21,053 --> 00:01:23,088
 głowica jest uszkodzona i trzeba ją wymienić.
 
 30
-00:01:24,612 --> 00:01:27,020
+00:01:23,138 --> 00:01:25,220
 Jak to rozpoznać, pokazujemy w osobnym filmie.
 
 31
-00:01:27,570 --> 00:01:29,830
+00:01:25,770 --> 00:01:28,044
 Przyczyna czwarta: zużyty wałek dociskowy.
 
 32
-00:01:29,880 --> 00:01:32,690
+00:01:28,094 --> 00:01:30,922
 To gumowy walec pod głowicą, który dociska etykietę.
 
 33
-00:01:32,740 --> 00:01:37,200
+00:01:30,972 --> 00:01:35,460
 Gdy wydruk jest jednocześnie blady i rozmazany, szczególnie na wąskich etykietach,
 
 34
-00:01:37,250 --> 00:01:38,850
+00:01:35,510 --> 00:01:37,120
 otwórz pokrywę i sprawdź gumę.
 
 35
-00:01:39,400 --> 00:01:42,631
+00:01:37,670 --> 00:01:40,945
 Jeśli wałek jest twardy, wyślizgany albo ma rowki, wymień go,
 
 36
-00:01:42,681 --> 00:01:44,889
+00:01:40,995 --> 00:01:43,235
 bo nierówny docisk szybko niszczy głowicę.
 
 37
-00:01:44,939 --> 00:01:48,170
+00:01:43,285 --> 00:01:46,560
 Ceny poglądowe oryginalnych wałków ze sklepu masz na ekranie.
 
 38
-00:01:48,720 --> 00:01:52,360
+00:01:47,110 --> 00:01:50,961
 Przyczyna piąta, w biurkowych drukarkach Zebra: nieoryginalny zasilacz.
 
 39
-00:01:52,410 --> 00:01:53,971
+00:01:51,011 --> 00:01:52,664
 Tani zamiennik nie trzyma mocy,
 
 40
-00:01:54,021 --> 00:01:57,920
+00:01:52,714 --> 00:01:56,840
 więc głowica nie dogrzewa się przy szybszym druku i długich seriach etykiet.
 
 41
-00:01:58,470 --> 00:02:02,722
+00:01:57,390 --> 00:02:01,440
 Porównaj tabliczkę zasilacza z oryginałem Zebry: napięcie i moc muszą się zgadzać.
 
 42
-00:02:02,772 --> 00:02:05,293
+00:02:01,490 --> 00:02:03,890
 Parametry oryginalnych zasilaczy masz na ekranie.
 
 43
-00:02:05,343 --> 00:02:09,280
+00:02:03,940 --> 00:02:07,690
 Drukarki przemysłowe mają zasilacz w środku, więc ten punkt ich nie dotyczy.
 
 44
-00:02:09,830 --> 00:02:13,652
+00:02:08,240 --> 00:02:12,055
 Te pięć punktów sprawdzisz w każdej drukarce Zebra, biurkowej i przemysłowej.
 
 45
-00:02:13,702 --> 00:02:14,960
+00:02:12,105 --> 00:02:13,360
 Modele widzisz na ekranie.
 
 46
-00:02:15,510 --> 00:02:18,057
+00:02:13,910 --> 00:02:16,610
 Jeśli winny jest wałek, głowica albo zasilacz,
 
 47
-00:02:18,107 --> 00:02:21,897
+00:02:16,660 --> 00:02:20,674
 oryginalną część Zebra zamówisz w naszym sklepie na serwis-zebry.pl.
 
 48
-00:02:21,947 --> 00:02:22,970
+00:02:20,724 --> 00:02:21,810
 Link masz w opisie.
 
 49
-00:02:23,520 --> 00:02:27,589
+00:02:22,360 --> 00:02:26,615
 A jeśli wolisz diagnozę, wymianę i kalibrację w autoryzowanym serwisie Zebra,
 
 50
-00:02:27,639 --> 00:02:29,408
+00:02:26,665 --> 00:02:28,516
 zgłoś drukarkę na serwis-zebry.pl.
 
 51
-00:02:29,458 --> 00:02:33,314
+00:02:28,566 --> 00:02:32,598
 Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.
 
 52
-00:02:33,364 --> 00:02:34,330
+00:02:32,648 --> 00:02:33,660
 Link masz w opisie.

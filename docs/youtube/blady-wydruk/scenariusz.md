@@ -1,9 +1,9 @@
 # Film: Blady wydruk w drukarce Zebra — 5 przyczyn i jak to naprawić
 
 **Źródło:** scenariusz Jakuba (29.11.2026, b01–b07), metadane i pomysł na Shorta. Sprawdzone z wpisem `blady-wydruk-drukarka-zebra-przyczyny-rozwiazania`, ze sklepem serwis-zebry.pl (29.11.2026, wyrenderowana strona) i z Zebrą (artykuł 000021588 o Darkness i Speed w ZDesigner V8/V10; ZT411/ZT421 — zasilacz wewnętrzny, wejście 100–240 V AC).
-**Format:** 16:9, 1920×1080, **2:39**, 15 plansz, −14 LUFS, banerek subskrypcji z dźwiękami na b10.
+**Format:** 16:9, 1920×1080, **2:38**, 15 plansz, −14 LUFS, banerek subskrypcji z dźwiękami na b10.
 **Plansze:** `plansze/b01.png` … `b15.png` (źródło `plansze/plansze.html`, generator w scratchpadzie sesji `blady/plansze-gen.py`, styl jak film o diodzie GK420). Zrzut sterownika: Zebra 000021588, przycięty i powiększony w AI (ByteDance przez Higgsfield, napisy sprawdzone). Etykiety z Labelary, wady wydruku nałożone w PIL. Zdjęcia części ze sklepu (wałki P1112640-216, P1058930-080, zasilacz P1079903-026, głowica P1112640-218).
-**Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, eleven_v4, wersja 2 z 2, tempo 1,25×). Transkrypcja Scribe: „zet dizajner”, „print opszyns”, „darknes”, „spid”, „łaks rezin” całe; pierwsze pytanie kończy się wzniesieniem głosu (~85 → 200 Hz). ElevenLabs pominął pauzę między b12 a b13 — wstawiona ręcznie 1,2 s (168,48 s nagrania).
+**Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, **eleven_multilingual_v2** — nagrany ponownie 30.11, bo eleven_v4 czytał Darkness, Speed, Print Options, Wax/Resin i ZDesigner po angielsku; Jakub wybrał v2 z próbki A/B/C. Trzy nagrania po 5 scen, sceny rozdzielone `<break time="1.8s" />`, z każdego wersja 1 z 2; tempo 1,33× — v2 mówi wolniej, ok. 2,0 słowa/s, po przyspieszeniu 2,65 słowa/s jak wcześniej). Prawdziwa transkrypcja Scribe: cały tekst przeczytany, bez pominięć i powtórzeń (akcentu transkrypcja nie ocenia). Pierwsze pytanie kończy się wzniesieniem głosu (~73 → 150 Hz).
 **Napisy:** `napisy-pl.srt` (w obrazie napisów nie ma).
 
 ## Zmienione względem Twojego scenariusza
@@ -22,21 +22,21 @@
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:09 | **b01** | Czy twoja drukarka Zebra drukuje blado, a skaner nie czyta kodów kreskowych? Zobacz pięć najczęstszych przyczyn: od ustawień, które zmienisz w pół minuty, po zużyte części. |
-| 0:09–0:21 | **b02** | Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku. Jeśli cała etykieta jest równomiernie blada, otwórz preferencje drukowania sterownika ZDesigner, wejdź w Print Options i podnieś Darkness. |
-| 0:21–0:30 | **b03** | Skala ma od zera do trzydziestu. Orientacyjne wartości dla papieru termicznego, termotransferu i folii masz na ekranie. Podnoś po dwa, trzy stopnie i drukuj test. |
-| 0:30–0:38 | **b04** | Zanim podkręcisz Darkness na maksimum, obniż prędkość druku, czyli Speed. Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej. |
-| 0:38–0:52 | **b05** | Przyczyna druga, w drukarkach termotransferowych: źle dobrana albo odwrotnie założona taśma barwiąca. Papier matowy wymaga taśmy woskowej Wax, papier powlekany woskowo-żywicznej Wax-Resin, a folie i syntetyki żywicznej Resin. |
-| 0:52–1:03 | **b06** | Zła para daje blady albo ścierający się nadruk. Sprawdź też stronę barwiącą: przyklej do taśmy kawałek zwykłej taśmy klejącej i oderwij. Strona, która zostawi czarny ślad, musi dotykać etykiety. |
-| 1:03–1:17 | **b07** | Przyczyna trzecia: brudna głowica. Jeśli wydruk jest blady tylko miejscami, wyłącz drukarkę, poczekaj, aż głowica ostygnie, i przetrzyj ciemną listwę grzejną patyczkiem z alkoholem izopropylowym 99%, w jednym kierunku. Bez wody i ostrych narzędzi. |
-| 1:17–1:27 | **b08** | Poczekaj, aż alkohol wyschnie, i zrób test. Jeśli zostają wyraźne pionowe białe pasy, głowica jest uszkodzona i trzeba ją wymienić. Jak to rozpoznać, pokazujemy w osobnym filmie. |
-| 1:27–1:39 | **b09** | Przyczyna czwarta: zużyty wałek dociskowy. To gumowy walec pod głowicą, który dociska etykietę. Gdy wydruk jest jednocześnie blady i rozmazany, szczególnie na wąskich etykietach, otwórz pokrywę i sprawdź gumę. |
-| 1:39–1:48 | **b10** | Jeśli wałek jest twardy, wyślizgany albo ma rowki, wymień go, bo nierówny docisk szybko niszczy głowicę. Ceny poglądowe oryginalnych wałków ze sklepu masz na ekranie. |
-| 1:48–1:58 | **b11** | Przyczyna piąta, w biurkowych drukarkach Zebra: nieoryginalny zasilacz. Tani zamiennik nie trzyma mocy, więc głowica nie dogrzewa się przy szybszym druku i długich seriach etykiet. |
-| 1:58–2:09 | **b12** | Porównaj tabliczkę zasilacza z oryginałem Zebry: napięcie i moc muszą się zgadzać. Parametry oryginalnych zasilaczy masz na ekranie. Drukarki przemysłowe mają zasilacz w środku, więc ten punkt ich nie dotyczy. |
-| 2:09–2:15 | **b13** | Te pięć punktów sprawdzisz w każdej drukarce Zebra, biurkowej i przemysłowej. Modele widzisz na ekranie. |
-| 2:15–2:23 | **b14** | Jeśli winny jest wałek, głowica albo zasilacz, oryginalną część Zebra zamówisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie. |
-| 2:23–2:39 | **b15** | A jeśli wolisz diagnozę, wymianę i kalibrację w autoryzowanym serwisie Zebra, zgłoś drukarkę na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie. |
+| 0:00–0:10 | **b01** | Czy twoja drukarka Zebra drukuje blado, a skaner nie czyta kodów kreskowych? Zobacz pięć najczęstszych przyczyn: od ustawień, które zmienisz w pół minuty, po zużyte części. |
+| 0:10–0:22 | **b02** | Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku. Jeśli cała etykieta jest równomiernie blada, otwórz preferencje drukowania sterownika ZDesigner, wejdź w Print Options i podnieś Darkness. |
+| 0:22–0:31 | **b03** | Skala ma od zera do trzydziestu. Orientacyjne wartości dla papieru termicznego, termotransferu i folii masz na ekranie. Podnoś po dwa, trzy stopnie i drukuj test. |
+| 0:31–0:38 | **b04** | Zanim podkręcisz Darkness na maksimum, obniż prędkość druku, czyli Speed. Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej. |
+| 0:38–0:51 | **b05** | Przyczyna druga, w drukarkach termotransferowych: źle dobrana albo odwrotnie założona taśma barwiąca. Papier matowy wymaga taśmy woskowej Wax, papier powlekany woskowo-żywicznej Wax-Resin, a folie i syntetyki żywicznej Resin. |
+| 0:51–1:01 | **b06** | Zła para daje blady albo ścierający się nadruk. Sprawdź też stronę barwiącą: przyklej do taśmy kawałek zwykłej taśmy klejącej i oderwij. Strona, która zostawi czarny ślad, musi dotykać etykiety. |
+| 1:01–1:17 | **b07** | Przyczyna trzecia: brudna głowica. Jeśli wydruk jest blady tylko miejscami, wyłącz drukarkę, poczekaj, aż głowica ostygnie, i przetrzyj ciemną listwę grzejną patyczkiem z alkoholem izopropylowym 99%, w jednym kierunku. Bez wody i ostrych narzędzi. |
+| 1:17–1:25 | **b08** | Poczekaj, aż alkohol wyschnie, i zrób test. Jeśli zostają wyraźne pionowe białe pasy, głowica jest uszkodzona i trzeba ją wymienić. Jak to rozpoznać, pokazujemy w osobnym filmie. |
+| 1:25–1:37 | **b09** | Przyczyna czwarta: zużyty wałek dociskowy. To gumowy walec pod głowicą, który dociska etykietę. Gdy wydruk jest jednocześnie blady i rozmazany, szczególnie na wąskich etykietach, otwórz pokrywę i sprawdź gumę. |
+| 1:37–1:47 | **b10** | Jeśli wałek jest twardy, wyślizgany albo ma rowki, wymień go, bo nierówny docisk szybko niszczy głowicę. Ceny poglądowe oryginalnych wałków ze sklepu masz na ekranie. |
+| 1:47–1:57 | **b11** | Przyczyna piąta, w biurkowych drukarkach Zebra: nieoryginalny zasilacz. Tani zamiennik nie trzyma mocy, więc głowica nie dogrzewa się przy szybszym druku i długich seriach etykiet. |
+| 1:57–2:08 | **b12** | Porównaj tabliczkę zasilacza z oryginałem Zebry: napięcie i moc muszą się zgadzać. Parametry oryginalnych zasilaczy masz na ekranie. Drukarki przemysłowe mają zasilacz w środku, więc ten punkt ich nie dotyczy. |
+| 2:08–2:14 | **b13** | Te pięć punktów sprawdzisz w każdej drukarce Zebra, biurkowej i przemysłowej. Modele widzisz na ekranie. |
+| 2:14–2:22 | **b14** | Jeśli winny jest wałek, głowica albo zasilacz, oryginalną część Zebra zamówisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie. |
+| 2:22–2:38 | **b15** | A jeśli wolisz diagnozę, wymianę i kalibrację w autoryzowanym serwisie Zebra, zgłoś drukarkę na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie. |
 
 ## YouTube
 
@@ -44,11 +44,11 @@
 Blady wydruk w drukarce Zebra? 5 najczęstszych przyczyn i jak to naprawić (ZD421, GK420, ZT411)
 
 Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s; pierwszy rozdział do 0:10, bo b01 trwa 9 s).
-**Karty:** przy b06 (0:52) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t”, przy b08 (1:18) → „Wymiana głowicy w drukarce Zebra…” (https://youtu.be/mKDNDY1r8OA, publikacja 3.12). **Ekran końcowy:** 2:24–2:39, lewa połowa b15. Miniaturę robi Jakub.
+**Karty:** przy b06 (0:51) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t”, przy b08 (1:17) → „Wymiana głowicy w drukarce Zebra…” (https://youtu.be/mKDNDY1r8OA, publikacja 3.12). **Ekran końcowy:** 2:23–2:38, lewa połowa b15. Miniaturę robi Jakub.
 
 **Tagi:** blady wydruk zebra, drukarka zebra drukuje za jasno, słaby wydruk zebra, zebra kody kreskowe się nie skanują, zebra darkness ustawienia, zebra print speed, zebra taśma barwiąca wax resin, czyszczenie głowicy zebra ipa 99, zużyty wałek dociskowy zebra, zebra platen roller, zasilacz zebra zamiennik, zebra zd421 blady wydruk, zebra gk420 blady wydruk, zebra zt411 blady wydruk, części zamienne zebra sklep, serwis drukarek zebra
 
-**Na blogu po wgraniu:** osadzić film pod „Tabela szybkiej diagnostyki” (przed punktem 1) z tekstem Jakuba („Wolisz szybką diagnozę na wideo…”, czas poprawić na 2:39).
+**Na blogu po wgraniu:** osadzić film pod „Tabela szybkiej diagnostyki” (przed punktem 1) z tekstem Jakuba („Wolisz szybką diagnozę na wideo…”, czas poprawić na 2:38).
 
 ## Short (pomysł Jakuba, 35 s) — niezrobiony
 
