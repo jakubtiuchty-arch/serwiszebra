@@ -11,241 +11,249 @@ chociaż taśma barwiąca jest założona albo drukujesz zupełnie bez niej?
 Zobacz sześć najczęstszych przyczyn i jak je usunąć.
 
 4
-00:00:09,700 --> 00:00:12,255
+00:00:09,700 --> 00:00:12,324
 Drukarki z ekranem wyświetlają napis Ribbon Out.
 
 5
-00:00:12,305 --> 00:00:15,619
-W modelach bez ekranu ten sam błąd sygnalizuje czerwona dioda,
+00:00:12,374 --> 00:00:16,670
+W modelach bez ekranu ten sam błąd sygnalizuje świecąca albo migająca czerwona
 
 6
-00:00:15,669 --> 00:00:16,867
-która świeci albo miga.
+00:00:16,720 --> 00:00:17,004
+dioda.
 
 7
-00:00:16,917 --> 00:00:19,580
+00:00:17,054 --> 00:00:19,790
 Sygnały dla poszczególnych modeli masz na planszy.
 
 8
-00:00:20,130 --> 00:00:21,826
+00:00:20,340 --> 00:00:22,035
 Przyczyna pierwsza: tryb druku.
 
 9
-00:00:21,876 --> 00:00:26,502
+00:00:22,085 --> 00:00:26,706
 Jeśli drukujesz bez taśmy na etykietach termicznych, a drukarka zgłasza Ribbon Out,
 
 10
-00:00:26,552 --> 00:00:29,600
+00:00:26,756 --> 00:00:29,802
 to pracuje w trybie termotransferowym i czeka na taśmę.
 
 11
-00:00:29,650 --> 00:00:31,290
+00:00:29,852 --> 00:00:31,490
 Przełącz ją na druk termiczny.
 
 12
-00:00:31,840 --> 00:00:35,846
+00:00:32,040 --> 00:00:36,019
 I odwrotnie: gdy drukujesz z taśmą barwiącą, tryb musi być termotransferowy.
 
 13
-00:00:35,896 --> 00:00:39,368
+00:00:36,069 --> 00:00:39,517
 Jeśli taśma jest założona, a drukarka pracuje w trybie termicznym,
 
 14
-00:00:39,418 --> 00:00:42,410
-modele przemysłowe pokażą ostrzeżenie o założonej taśmie.
+00:00:39,567 --> 00:00:43,440
+modele przemysłowe pokażą ostrzeżenie o założonej taśmie, czyli Ribbon In.
 
 15
-00:00:42,960 --> 00:00:47,387
+00:00:43,990 --> 00:00:48,413
 W drukarkach z ekranem tryb zmienisz w menu wydruku, w ustawieniach jakości druku.
 
 16
-00:00:47,437 --> 00:00:51,919
+00:00:48,463 --> 00:00:52,940
 W modelach bez ekranu użyj Zebra Setup Utilities albo wyślij krótką komendę z opisu
 
 17
-00:00:51,969 --> 00:00:52,520
+00:00:52,990 --> 00:00:53,540
 pod filmem.
 
 18
-00:00:53,070 --> 00:00:55,410
-Ważne: jeśli drukujesz przez sterownik Zebry,
+00:00:54,090 --> 00:00:56,727
+Ważne: jeśli drukujesz przez sterownik ZDesigner,
 
 19
-00:00:55,460 --> 00:00:58,862
+00:00:56,777 --> 00:01:00,292
 ustaw ten sam tryb w preferencjach drukowania, w opcjach wydruku.
 
 20
-00:00:58,912 --> 00:01:03,110
+00:01:00,342 --> 00:01:04,680
 Ustawienie sterownika nadpisuje drukarkę, więc sama zmiana w menu nie wystarczy.
 
 21
-00:01:03,660 --> 00:01:05,243
+00:01:05,230 --> 00:01:06,817
 Nie wiesz, jakie masz etykiety?
 
 22
-00:01:05,293 --> 00:01:07,454
+00:01:06,867 --> 00:01:09,036
 Przeciągnij mocno paznokciem po etykiecie.
 
 23
-00:01:07,504 --> 00:01:09,508
-Czarny ślad oznacza etykietę termiczną.
+00:01:09,086 --> 00:01:10,832
+Czarny ślad to etykieta termiczna.
 
 24
-00:01:09,558 --> 00:01:11,720
+00:01:10,882 --> 00:01:13,050
 Brak śladu oznacza, że potrzebujesz taśmy.
 
 25
-00:01:12,270 --> 00:01:15,125
+00:01:13,600 --> 00:01:16,452
 Przyczyna druga: taśma ślizga się na rolce odbiorczej.
 
 26
-00:01:15,175 --> 00:01:17,868
+00:01:16,502 --> 00:01:19,193
 Jeśli błąd pojawia się dopiero po kilku etykietach,
 
 27
-00:01:17,918 --> 00:01:21,473
+00:01:19,243 --> 00:01:22,794
 przymocuj taśmę do rolki odbiorczej, nawiń kilka obrotów i sprawdź,
 
 28
-00:01:21,523 --> 00:01:22,710
+00:01:22,844 --> 00:01:24,030
 czy jest równo napięta.
 
 29
-00:01:23,260 --> 00:01:25,828
+00:01:24,580 --> 00:01:27,169
 Przyczyna trzecia: taśma nie dochodzi do czujnika.
 
 30
-00:01:25,878 --> 00:01:30,017
+00:01:27,219 --> 00:01:31,390
 W drukarkach przemysłowych musi przechodzić pod głowicą aż do wewnętrznej ściany
 
 31
-00:01:30,067 --> 00:01:30,489
+00:01:31,440 --> 00:01:31,865
 drukarki.
 
 32
-00:01:30,539 --> 00:01:34,730
-A w biurkowych odblaskowy odcinek na końcu taśmy oznacza, że rolka się skończyła.
+00:01:31,915 --> 00:01:34,979
+Przy nowej rolce nawiń odcinek startowy na rolkę odbiorczą,
 
 33
-00:01:35,280 --> 00:01:37,169
-Przyczyna czwarta: odwrotny nawój.
+00:01:35,029 --> 00:01:36,562
+aż całkiem przykryje go taśma.
 
 34
-00:01:37,219 --> 00:01:40,592
-Drukarki Zebra używają taśmy z barwnikiem na zewnątrz rolki.
+00:01:36,612 --> 00:01:40,150
+A odblaskowy odcinek na końcu taśmy oznacza, że rolka się skończyła.
 
 35
-00:01:40,642 --> 00:01:44,014
-Przyklej róg etykiety do zewnętrznej strony taśmy i oderwij.
+00:01:40,700 --> 00:01:42,512
+Przyczyna czwarta: odwrotny nawój.
 
 36
-00:01:44,064 --> 00:01:46,410
-Jeśli został na nim barwnik, taśma pasuje.
+00:01:42,562 --> 00:01:46,235
+Większość drukarek Zebra używa taśmy z barwnikiem na zewnątrz rolki.
 
 37
-00:01:46,960 --> 00:01:48,517
-Przy okazji sprawdź szerokość.
+00:01:46,285 --> 00:01:49,520
+Przyklej róg etykiety do zewnętrznej strony taśmy i oderwij.
 
 38
-00:01:48,567 --> 00:01:51,301
-Taśma musi być co najmniej tak szeroka jak etykieta,
+00:01:49,570 --> 00:01:51,820
+Jeśli został na nim barwnik, taśma pasuje.
 
 39
-00:01:51,351 --> 00:01:53,337
-bo węższa przyspiesza zużycie głowicy.
+00:01:52,370 --> 00:01:53,925
+Przy okazji sprawdź szerokość.
 
 40
-00:01:53,387 --> 00:01:55,800
-Zakresy szerokości dla modeli masz na ekranie.
+00:01:53,975 --> 00:01:56,707
+Taśma musi być co najmniej tak szeroka jak etykieta,
 
 41
-00:01:56,350 --> 00:01:58,404
-Przyczyna piąta: brudny czujnik taśmy.
+00:01:56,757 --> 00:01:58,739
+bo węższa przyspiesza zużycie głowicy.
 
 42
-00:01:58,454 --> 00:02:02,944
-Wyłącz drukarkę, wyjmij taśmę i przedmuchaj okolice głowicy sprężonym powietrzem z
+00:01:58,789 --> 00:02:01,200
+Zakresy szerokości dla modeli masz na ekranie.
 
 43
-00:02:02,994 --> 00:02:03,331
-puszki.
+00:02:01,750 --> 00:02:03,806
+Przyczyna piąta: brudny czujnik taśmy.
 
 44
-00:02:03,381 --> 00:02:07,373
-Widoczny czujnik przetrzyj wacikiem z alkoholem izopropylowym i poczekaj,
+00:02:03,856 --> 00:02:08,349
+Wyłącz drukarkę, wyjmij taśmę i przedmuchaj okolice głowicy sprężonym powietrzem z
 
 45
-00:02:07,423 --> 00:02:08,480
-aż całkiem wyschnie.
+00:02:08,399 --> 00:02:08,737
+puszki.
 
 46
-00:02:09,030 --> 00:02:13,101
-Przyczyna szósta: drukarka skalibrowana bez taśmy albo pod inne etykiety.
+00:02:08,787 --> 00:02:12,782
+Widoczny czujnik przetrzyj wacikiem z alkoholem izopropylowym i poczekaj,
 
 47
-00:02:13,151 --> 00:02:15,811
-Załóż taśmę i etykiety i zrób kalibrację ręczną,
+00:02:12,832 --> 00:02:13,890
+aż całkiem wyschnie.
 
 48
-00:02:15,861 --> 00:02:18,465
-bo ustawia ona czujnik etykiet i czujnik taśmy.
+00:02:14,440 --> 00:02:18,482
+Przyczyna szósta: drukarka skalibrowana bez taśmy albo pod inne etykiety.
 
 49
-00:02:18,515 --> 00:02:21,570
-Szybka kalibracja dwoma przyciskami taśmy nie obejmuje.
+00:02:18,532 --> 00:02:21,173
+Załóż taśmę i etykiety i zrób kalibrację ręczną,
 
 50
-00:02:22,120 --> 00:02:27,677
-W ZD421 i ZD621 przytrzymaj przez dwie sekundy trzy przyciski: pauzę, fid i kancel.
+00:02:21,223 --> 00:02:23,807
+bo ustawia ona czujnik etykiet i czujnik taśmy.
 
 51
-00:02:27,727 --> 00:02:32,000
-W modelach z ekranem wybierz w menu ręczną kalibrację czujników.
+00:02:23,857 --> 00:02:26,890
+Szybka kalibracja dwoma przyciskami taśmy nie obejmuje.
 
 52
-00:02:32,050 --> 00:02:35,850
-Możesz też wysłać z komputera komendę kalibracji z opisu.
+00:02:27,440 --> 00:02:32,819
+W ZD421 i ZD621 przytrzymaj przez dwie sekundy jednocześnie przyciski pauzy,
 
 53
-00:02:36,400 --> 00:02:40,624
-Jeśli to nie pomaga, przywróć ustawienia fabryczne drukarki i powtórz kalibrację z
+00:02:32,869 --> 00:02:34,248
+wysuwu i anulowania.
 
 54
-00:02:40,674 --> 00:02:41,406
-założoną taśmą.
+00:02:34,298 --> 00:02:38,820
+W modelach z ekranem wybierz w menu ręczną kalibrację czujników.
 
 55
-00:02:41,456 --> 00:02:43,230
-Ustawienia sieci zostaną bez zmian.
+00:02:38,870 --> 00:02:42,821
+W drukarkach z jednym przyciskiem, jak ZD220 czy GK420t,
 
 56
-00:02:43,780 --> 00:02:46,719
-Te same kroki działają w drukarkach termotransferowych Zebra,
+00:02:42,871 --> 00:02:47,250
+wyślij przez Zebra Setup Utilities komendę kalibracji z opisu.
 
 57
-00:02:46,769 --> 00:02:48,141
-od biurkowych po przemysłowe.
+00:02:47,800 --> 00:02:51,109
+Jeśli to nie pomaga, przywróć ustawienia fabryczne samej drukarki,
 
 58
-00:02:48,191 --> 00:02:50,640
-Lista modeli jest na ekranie i w opisie pod filmem.
+00:02:51,159 --> 00:02:54,060
+bez ustawień sieci, i powtórz kalibrację z założoną taśmą.
 
 59
-00:02:51,190 --> 00:02:55,253
-Jeśli Ribbon Out zostaje przy każdej taśmie, mimo czyszczenia, kalibracji i resetu,
+00:02:54,610 --> 00:03:03,835
+Te same kroki działają w termotransferowych drukarkach Zebra: od biurkowych ZD220t,
 
 60
-00:02:55,303 --> 00:02:57,780
-uszkodzony jest czujnik taśmy i trzeba go wymienić.
+00:03:03,885 --> 00:03:10,540
+ZD421t, ZD621t i GK420t po przemysłowe ZT230, ZT411 i ZT610.
 
 61
-00:02:58,330 --> 00:03:02,193
-Zgłoś drukarkę do naszego autoryzowanego serwisu na serwis-zebry.pl.
+00:03:11,090 --> 00:03:15,153
+Jeśli Ribbon Out zostaje przy każdej taśmie, mimo czyszczenia, kalibracji i resetu,
 
 62
-00:03:02,243 --> 00:03:03,287
-Link masz w opisie.
+00:03:15,203 --> 00:03:17,680
+uszkodzony jest czujnik taśmy i trzeba go wymienić.
 
 63
-00:03:03,337 --> 00:03:07,430
+00:03:18,230 --> 00:03:22,089
+Zgłoś drukarkę do naszego autoryzowanego serwisu na serwis-zebry.pl.
+
+64
+00:03:22,139 --> 00:03:23,181
+Link masz w opisie.
+
+65
+00:03:23,231 --> 00:03:27,320
 Odbieramy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.

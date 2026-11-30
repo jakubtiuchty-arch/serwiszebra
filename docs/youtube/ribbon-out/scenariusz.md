@@ -1,9 +1,9 @@
 # Błąd Ribbon Out w drukarce Zebra — 6 przyczyn i naprawa
 
 **Źródło:** materiał Jakuba (30.11.2026: analiza z 3 poprawkami, scenariusz rb01–rb07 ~3:25, metadane, tagi, pomysł na Shorta), sprawdzony z wpisem [Błąd Ribbon Out – rozwiązanie](https://www.serwis-zebry.pl/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie) i dokumentacją Zebry (docs.zebra.com: instrukcje ZD421/ZD621, ZD200, GK420t, ZT200, ZT411/ZT421, ZT610/ZT620; ZPL/SGD Programming Guide; artykuły 000014951, 000011386, 000016693).
-**Format:** 16:9, 1920×1080 (PNG 3840×2160), **3:12** (tempo 1,25×, −14 LUFS w renderze, ostatnia plansza 5 s po lektorze, lewa połowa r18 wolna na ekran końcowy).
+**Format:** 16:9, 1920×1080 (PNG 3840×2160), **3:32** (tempo 1,25×, −14 LUFS w renderze, ostatnia plansza 5 s po lektorze, lewa połowa r18 wolna na ekran końcowy; do poprawek 30.11 wieczorem 3:12).
 **Plansze:** `plansze/r01.png` … `r18.png`, źródło `plansze/plansze.html` (generator w scratchpadzie sesji: `ribbon/plansze-gen.py`). Zdjęcia ZT411, ZT610, ZD421t (otwarta) ze sklepu; panel ZD621 z filmu 1/5 (PAUSE + FEED + CANCEL); zrzut sterownika ZDesigner z artykułu Zebry 000021588 (Printing mode). Pola modeli na r16 powiększane w rytm lektora (`elementy-png.mjs`). Banerek „Subskrybuj + dzwonek” z dźwiękami na r07.
-**Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, **eleven_v4**, tempo 1,25×), wersja 1 z 2. W obu wersjach brak pauzy między sceną 12 (czujnik) a 13 (kalibracja) — w `lektor-surowy.mp3` wstawione 1,3 s ciszy w 171,78 s (między „wyschnie” 171,64 a „Przyczyna szósta” 172,04, sprawdzone słowo po słowie transkrypcją Scribe); pauza 0,82 s po „Przyczyna pierwsza: tryb druku.” zostaje w scenie. Tekst zgodny ze scenariuszem (Scribe).
+**Lektor:** `lektor.mp3` (ElevenLabs, głos Piotr, **eleven_v4**, tempo 1,25×), wersja 1 z 2. W obu wersjach brak pauzy między sceną 12 (czujnik) a 13 (kalibracja) — w `lektor-surowy.mp3` wstawione 1,3 s ciszy w 171,78 s (między „wyschnie” 171,64 a „Przyczyna szósta” 172,04, sprawdzone słowo po słowie transkrypcją Scribe); pauza 0,82 s po „Przyczyna pierwsza: tryb druku.” zostaje w scenie. Tekst zgodny ze scenariuszem (Scribe). Sceny r02, r04, r06, r07, r09, r10, r14, r15, r16 nagrane drugi raz po poprawkach (wersja 2 z 2, 8 pauz 1,4–1,6 s między scenami, tekst zgodny ze Scribe słowo w słowo) i wklejone `lektor-podmien.py` — zob. „Poprawki lektora”.
 **Napisy:** `napisy-pl.srt` (w obrazie napisów nie ma)
 
 ## Zmienione względem materiału Jakuba (zgodnie z dokumentacją Zebry)
@@ -19,28 +19,46 @@
 9. **Cena i czas wymiany czujnika** (200–400 zł, 5–7 dni, 12 mies.) — nie w filmie: ceny czujników różnią się między wpisami na stronie (100–200 / 150–350 / 300 zł), a lektor i tak nie czyta cen. Plansza: „wycena przed naprawą”.
 10. Lektor bez angielskich nazw, które mają polski odpowiednik (druk termiczny / termotransfer, menu wydruku, preferencje drukowania, opcje wydruku, ręczna kalibracja czujników); angielskie zostają na planszach. Pierwsze zdanie z „Czy”.
 
+## Poprawki lektora 30.11 wieczorem (druga analiza od Jakuba)
+
+Nagrane od nowa sceny r02, r04, r06, r07, r09, r10, r14, r15, r16 (eleven_v4, ten sam głos) i wklejone w `lektor-surowy.mp3` skryptem `lektor-podmien.py`; reszta scen bez zmian.
+
+Przyjęte:
+- r02, r07 — prostsze zdania („świecąca albo migająca czerwona dioda”, „Czarny ślad to etykieta termiczna”).
+- r04 — „…ostrzeżenie o założonej taśmie, czyli Ribbon In” (w `wymowa.json`: Ribbon In → ribon in).
+- r06 — „sterownik ZDesigner” zamiast „sterownik Zebry”.
+- r09 — zamiast „w biurkowych odblaskowy odcinek…”: odcinek startowy nowej rolki nawinąć na rolkę odbiorczą, aż przykryje go taśma (instrukcja ZD421/ZD621: „The ribbon leader should be completely covered by the ribbon”), odblaskowy odcinek na końcu taśmy = koniec rolki (Zebra: „The ends of Genuine Zebra Transfer Ribbons have reflective trailers”). Plansza r09: karta „Nowa i kończąca się rolka”.
+- r10 — „Większość drukarek Zebra” (CSI w części ZT z opcjonalnym trzpieniem).
+- r15 — „ustawienia fabryczne samej drukarki, bez ustawień sieci” (instrukcja ZD421/ZD621: Restore Defaults → PRINTER = wszystko oprócz sieci, `^JUF`; FEED + PAUSE przy włączaniu = to samo).
+- r16 — lektor czyta 7 modeli (ZD220t, ZD421t, ZD621t, GK420t, ZT230, ZT411, ZT610) na prośbę Jakuba (cytowania w AI), choć zasada z 29.11 mówi, że lektor nie czyta list modeli.
+
+Nie przyjęte (niezgodne z dokumentacją albo z zasadami kanału):
+- r14 „PAUSE + FEED + CANCEL to skrót ZT411/ZT421, a ZD421 kalibruje się tylko z ZSU/~JC” — odwrotnie: instrukcja ZD421/ZD621 (P1123730, Print → Sensors → Manual Calibration) podaje „press and hold PAUSE + FEED + CANCEL simultaneously for two seconds”, a dla ZT411/ZT421 instrukcje tego skrótu nie mają. Zostaje ZD421/ZD621. Zmienione tylko nazwy przycisków: lektor mówi po polsku „przyciski pauzy, wysuwu i anulowania” (bez „fid”, „kancel”), na planszy zostaje PAUSE + FEED + CANCEL; dopisane „W drukarkach z jednym przyciskiem, jak ZD220 czy GK420t, wyślij przez Zebra Setup Utilities komendę kalibracji z opisu” (plansza r14: „komenda ZPL przez Zebra Setup Utilities”).
+- r01 bez „Czy” — zasada kanału: pierwsze zdanie to pytanie z „Czy” (bez niego lektor czyta je jak twierdzenie). r01 bez zmian.
+- r18 ze sklepem z taśmami — serwis-zebry.pl nie sprzedaje taśm barwiących (punkt 8 wyżej); „Link masz w opisie” zostaje zaraz po serwis-zebry.pl. r18 bez zmian.
+
 ## Scenariusz
 
 | Czas | Plansza | Lektor |
 |---|---|---|
 | 0:00–0:09 | **r01** | Czy twoja drukarka Zebra pokazuje błąd Ribbon Out, chociaż taśma barwiąca jest założona albo drukujesz zupełnie bez niej? Zobacz sześć najczęstszych przyczyn i jak je usunąć. |
-| 0:09–0:19 | **r02** | Drukarki z ekranem wyświetlają napis Ribbon Out. W modelach bez ekranu ten sam błąd sygnalizuje czerwona dioda, która świeci albo miga. Sygnały dla poszczególnych modeli masz na planszy. |
+| 0:09–0:19 | **r02** | Drukarki z ekranem wyświetlają napis Ribbon Out. W modelach bez ekranu ten sam błąd sygnalizuje świecąca albo migająca czerwona dioda. Sygnały dla poszczególnych modeli masz na planszy. |
 | 0:19–0:31 | **r03** | Przyczyna pierwsza: tryb druku. Jeśli drukujesz bez taśmy na etykietach termicznych, a drukarka zgłasza Ribbon Out, to pracuje w trybie termotransferowym i czeka na taśmę. Przełącz ją na druk termiczny. |
-| 0:31–0:42 | **r04** | I odwrotnie: gdy drukujesz z taśmą barwiącą, tryb musi być termotransferowy. Jeśli taśma jest założona, a drukarka pracuje w trybie termicznym, modele przemysłowe pokażą ostrzeżenie o założonej taśmie. |
-| 0:42–0:52 | **r05** | W drukarkach z ekranem tryb zmienisz w menu wydruku, w ustawieniach jakości druku. W modelach bez ekranu użyj Zebra Setup Utilities albo wyślij krótką komendę z opisu pod filmem. |
-| 0:52–1:03 | **r06** | Ważne: jeśli drukujesz przez sterownik Zebry, ustaw ten sam tryb w preferencjach drukowania, w opcjach wydruku. Ustawienie sterownika nadpisuje drukarkę, więc sama zmiana w menu nie wystarczy. |
-| 1:03–1:11 | **r07** | Nie wiesz, jakie masz etykiety? Przeciągnij mocno paznokciem po etykiecie. Czarny ślad oznacza etykietę termiczną. Brak śladu oznacza, że potrzebujesz taśmy. |
-| 1:11–1:22 | **r08** | Przyczyna druga: taśma ślizga się na rolce odbiorczej. Jeśli błąd pojawia się dopiero po kilku etykietach, przymocuj taśmę do rolki odbiorczej, nawiń kilka obrotów i sprawdź, czy jest równo napięta. |
-| 1:22–1:34 | **r09** | Przyczyna trzecia: taśma nie dochodzi do czujnika. W drukarkach przemysłowych musi przechodzić pod głowicą aż do wewnętrznej ściany drukarki. A w biurkowych odblaskowy odcinek na końcu taśmy oznacza, że rolka się skończyła. |
-| 1:34–1:46 | **r10** | Przyczyna czwarta: odwrotny nawój. Drukarki Zebra używają taśmy z barwnikiem na zewnątrz rolki. Przyklej róg etykiety do zewnętrznej strony taśmy i oderwij. Jeśli został na nim barwnik, taśma pasuje. |
-| 1:46–1:56 | **r11** | Przy okazji sprawdź szerokość. Taśma musi być co najmniej tak szeroka jak etykieta, bo węższa przyspiesza zużycie głowicy. Zakresy szerokości dla modeli masz na ekranie. |
-| 1:56–2:08 | **r12** | Przyczyna piąta: brudny czujnik taśmy. Wyłącz drukarkę, wyjmij taśmę i przedmuchaj okolice głowicy sprężonym powietrzem z puszki. Widoczny czujnik przetrzyj wacikiem z alkoholem izopropylowym i poczekaj, aż całkiem wyschnie. |
-| 2:08–2:21 | **r13** | Przyczyna szósta: drukarka skalibrowana bez taśmy albo pod inne etykiety. Załóż taśmę i etykiety i zrób kalibrację ręczną, bo ustawia ona czujnik etykiet i czujnik taśmy. Szybka kalibracja dwoma przyciskami taśmy nie obejmuje. |
-| 2:21–2:36 | **r14** | W ZD421 i ZD621 przytrzymaj przez dwie sekundy trzy przyciski: pauzę, fid i kancel. W modelach z ekranem wybierz w menu ręczną kalibrację czujników. Możesz też wysłać z komputera komendę kalibracji z opisu. |
-| 2:36–2:43 | **r15** | Jeśli to nie pomaga, przywróć ustawienia fabryczne drukarki i powtórz kalibrację z założoną taśmą. Ustawienia sieci zostaną bez zmian. |
-| 2:43–2:50 | **r16** | Te same kroki działają w drukarkach termotransferowych Zebra, od biurkowych po przemysłowe. Lista modeli jest na ekranie i w opisie pod filmem. |
-| 2:50–2:57 | **r17** | Jeśli Ribbon Out zostaje przy każdej taśmie, mimo czyszczenia, kalibracji i resetu, uszkodzony jest czujnik taśmy i trzeba go wymienić. |
-| 2:57–3:12 | **r18** | Zgłoś drukarkę do naszego autoryzowanego serwisu na serwis-zebry.pl. Link masz w opisie. Odbieramy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. |
+| 0:31–0:43 | **r04** | I odwrotnie: gdy drukujesz z taśmą barwiącą, tryb musi być termotransferowy. Jeśli taśma jest założona, a drukarka pracuje w trybie termicznym, modele przemysłowe pokażą ostrzeżenie o założonej taśmie, czyli Ribbon In. |
+| 0:43–0:53 | **r05** | W drukarkach z ekranem tryb zmienisz w menu wydruku, w ustawieniach jakości druku. W modelach bez ekranu użyj Zebra Setup Utilities albo wyślij krótką komendę z opisu pod filmem. |
+| 0:53–1:04 | **r06** | Ważne: jeśli drukujesz przez sterownik ZDesigner, ustaw ten sam tryb w preferencjach drukowania, w opcjach wydruku. Ustawienie sterownika nadpisuje drukarkę, więc sama zmiana w menu nie wystarczy. |
+| 1:04–1:13 | **r07** | Nie wiesz, jakie masz etykiety? Przeciągnij mocno paznokciem po etykiecie. Czarny ślad to etykieta termiczna. Brak śladu oznacza, że potrzebujesz taśmy. |
+| 1:13–1:24 | **r08** | Przyczyna druga: taśma ślizga się na rolce odbiorczej. Jeśli błąd pojawia się dopiero po kilku etykietach, przymocuj taśmę do rolki odbiorczej, nawiń kilka obrotów i sprawdź, czy jest równo napięta. |
+| 1:24–1:40 | **r09** | Przyczyna trzecia: taśma nie dochodzi do czujnika. W drukarkach przemysłowych musi przechodzić pod głowicą aż do wewnętrznej ściany drukarki. Przy nowej rolce nawiń odcinek startowy na rolkę odbiorczą, aż całkiem przykryje go taśma. A odblaskowy odcinek na końcu taśmy oznacza, że rolka się skończyła. |
+| 1:40–1:52 | **r10** | Przyczyna czwarta: odwrotny nawój. Większość drukarek Zebra używa taśmy z barwnikiem na zewnątrz rolki. Przyklej róg etykiety do zewnętrznej strony taśmy i oderwij. Jeśli został na nim barwnik, taśma pasuje. |
+| 1:52–2:01 | **r11** | Przy okazji sprawdź szerokość. Taśma musi być co najmniej tak szeroka jak etykieta, bo węższa przyspiesza zużycie głowicy. Zakresy szerokości dla modeli masz na ekranie. |
+| 2:01–2:14 | **r12** | Przyczyna piąta: brudny czujnik taśmy. Wyłącz drukarkę, wyjmij taśmę i przedmuchaj okolice głowicy sprężonym powietrzem z puszki. Widoczny czujnik przetrzyj wacikiem z alkoholem izopropylowym i poczekaj, aż całkiem wyschnie. |
+| 2:14–2:27 | **r13** | Przyczyna szósta: drukarka skalibrowana bez taśmy albo pod inne etykiety. Załóż taśmę i etykiety i zrób kalibrację ręczną, bo ustawia ona czujnik etykiet i czujnik taśmy. Szybka kalibracja dwoma przyciskami taśmy nie obejmuje. |
+| 2:27–2:47 | **r14** | W ZD421 i ZD621 przytrzymaj przez dwie sekundy jednocześnie przyciski pauzy, wysuwu i anulowania. W modelach z ekranem wybierz w menu ręczną kalibrację czujników. W drukarkach z jednym przyciskiem, jak ZD220 czy GK420t, wyślij przez Zebra Setup Utilities komendę kalibracji z opisu. |
+| 2:47–2:54 | **r15** | Jeśli to nie pomaga, przywróć ustawienia fabryczne samej drukarki, bez ustawień sieci, i powtórz kalibrację z założoną taśmą. |
+| 2:54–3:10 | **r16** | Te same kroki działają w termotransferowych drukarkach Zebra: od biurkowych ZD220t, ZD421t, ZD621t i GK420t po przemysłowe ZT230, ZT411 i ZT610. |
+| 3:10–3:17 | **r17** | Jeśli Ribbon Out zostaje przy każdej taśmie, mimo czyszczenia, kalibracji i resetu, uszkodzony jest czujnik taśmy i trzeba go wymienić. |
+| 3:17–3:32 | **r18** | Zgłoś drukarkę do naszego autoryzowanego serwisu na serwis-zebry.pl. Link masz w opisie. Odbieramy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. |
 
 ## YouTube
 
@@ -51,8 +69,8 @@ Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa (
 
 **Tagi:** zebra ribbon out, błąd ribbon out zebra, zebra ribbon out mimo taśmy, zebra nie widzi taśmy barwiącej, zebra ribbon in, zebra direct thermal vs thermal transfer, czujnik ribbona zebra czyszczenie, wymiana czujnika ribbona zebra cena, zebra zd421t ribbon out, zebra zd220t ribbon out, zebra zt411 ribbon out, zebra gk420t ribbon out, zebra zd621t ribbon out, taśma barwiąca zebra cso, kalibracja czujnika taśmy zebra, serwis drukarek zebra, serwis-zebry.pl
 
-**Karty:** r08 (1:12) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t” (https://youtu.be/NK0PaDKg4lg); r14 (2:22) → kalibracja 1/5 ZD400/ZD600.
-**Ekran końcowy:** lewa połowa r18, od 2:57 do końca.
+**Karty:** r08 (1:14) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t” (https://youtu.be/NK0PaDKg4lg); r14 (2:28) → kalibracja 1/5 ZD400/ZD600.
+**Ekran końcowy:** lewa połowa r18, od 3:18 do końca (3:32).
 
 **Na blogu po publikacji:** osadzić film we wpisie nad punktem „1. Sprawdź tryb druku” (podpowiedź Jakuba), z akapitem: „Wolisz szybką diagnozę na wideo? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.”
 
