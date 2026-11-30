@@ -69,8 +69,10 @@ Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa (
 
 **Tagi:** zebra ribbon out, błąd ribbon out zebra, zebra ribbon out mimo taśmy, zebra nie widzi taśmy barwiącej, zebra ribbon in, zebra direct thermal vs thermal transfer, czujnik ribbona zebra czyszczenie, wymiana czujnika ribbona zebra cena, zebra zd421t ribbon out, zebra zd220t ribbon out, zebra zt411 ribbon out, zebra gk420t ribbon out, zebra zd621t ribbon out, taśma barwiąca zebra cso, kalibracja czujnika taśmy zebra, serwis drukarek zebra, serwis-zebry.pl
 
-**Karty:** r08 (1:14) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t” (https://youtu.be/NK0PaDKg4lg); r14 (2:28) → kalibracja 1/5 ZD400/ZD600.
-**Ekran końcowy:** lewa połowa r18, od 3:18 do końca (3:32).
+**Karty:** r08 (1:14) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t” (https://youtu.be/NK0PaDKg4lg), zwiastun „Zakładanie taśmy w ZD421t”; r14 (2:28) → kalibracja 1/5 „Jak skalibrować drukarkę Zebra ZD421 / ZD621 / ZD620? (PAUSE + CANCEL)”, zwiastun „Kalibracja ZD421 i ZD621”.
+**Ekran końcowy:** lewa połowa r18, od 3:18 do końca (3:32) — import z filmu o firmware (subskrypcja + film „dopasowany do widza”).
+
+**Wgrany 30.11.2026 na kanał TAKMA jako prywatny: https://youtu.be/uZ9yX-PrPu0** — tytuł, opis z rozdziałami, 17 tagów (471/500), miniatura Jakuba (`miniatura.jpg`, 1280×720), język polski, kategoria Nauka i technika, nieprzeznaczony dla dzieci, napisy PL, karty i ekran końcowy. Plik do wgrania: x265 290 kb/s + AAC 64 kb/s = 9,5 MB. **Publikacja: czeka na datę od Jakuba** (potem osadzić film we wpisie, akapit niżej).
 
 **Na blogu po publikacji:** osadzić film we wpisie nad punktem „1. Sprawdź tryb druku” (podpowiedź Jakuba), z akapitem: „Wolisz szybką diagnozę na wideo? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.”
 
