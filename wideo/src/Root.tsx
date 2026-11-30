@@ -19,6 +19,7 @@ import shortBladyWydruk from '../../docs/youtube/short-blady-wydruk/sceny.json'
 import sterownikiWindows11 from '../../docs/youtube/sterowniki-windows-11/sceny.json'
 import shortSterowniki from '../../docs/youtube/short-sterowniki-windows-11/sceny.json'
 import firmwareZebra from '../../docs/youtube/firmware-zebra/sceny.json'
+import ribbonOut from '../../docs/youtube/ribbon-out/sceny.json'
 import shortFirmware from '../../docs/youtube/short-firmware-zebra/sceny.json'
 
 const FPS = 30
@@ -39,6 +40,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'BladyWydruk', katalog: 'blady-wydruk', dane: bladyWydruk },
   { id: 'SterownikiWindows11', katalog: 'sterowniki-windows-11', dane: sterownikiWindows11 },
   { id: 'FirmwareZebra', katalog: 'firmware-zebra', dane: firmwareZebra },
+  { id: 'RibbonOut', katalog: 'ribbon-out', dane: ribbonOut },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },

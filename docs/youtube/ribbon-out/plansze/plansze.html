@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — błąd Ribbon Out Zebra</title>
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1920px; height:1080px; position:relative; overflow:hidden;
+    background: radial-gradient(900px 600px at 78% 30%, rgba(34,211,238,0.16), transparent 70%),
+                radial-gradient(700px 500px at 12% 92%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color:var(--text); padding:96px 120px; display:flex; flex-direction:column; margin-bottom:40px; }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(115deg, transparent 0 86%, rgba(34,211,238,0.55) 86.2%, transparent 86.6%),
+                linear-gradient(100deg, transparent 0 91%, rgba(163,230,53,0.45) 91.15%, transparent 91.5%),
+                linear-gradient(125deg, transparent 0 95%, rgba(250,204,21,0.4) 95.1%, transparent 95.4%); }
+  .top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+  .kicker { font-size:26px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  .brand { display:flex; align-items:center; gap:16px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 22px; font-size:22px; font-weight:600; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:36px; padding-left:18px; border-left:2px solid #e5e7eb; }
+  .body { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:1; }
+  .row { display:flex; gap:70px; align-items:center; }
+  .badge { align-self:flex-start; width:fit-content; font-size:30px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:14px; padding:10px 24px; margin-bottom:30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); } .badge.y { background:var(--yellow); } .badge.s { background:#e5e7eb; }
+  h1 { font-size:92px; font-weight:800; line-height:1.04; letter-spacing:-0.02em; }
+  h2 { font-size:72px; font-weight:800; line-height:1.08; letter-spacing:-0.015em; }
+  .sub { font-size:38px; line-height:1.4; color:var(--muted); margin-top:26px; max-width:1500px; }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.8em; background:#fff; color:var(--navy); border-radius:10px; padding:4px 14px; box-shadow:0 4px 0 #94a3b8; }
+  ul.list { list-style:none; margin-top:36px; display:flex; flex-direction:column; gap:22px; }
+  ul.list li { font-size:42px; line-height:1.3; display:flex; gap:22px; align-items:baseline; }
+  ul.list li::before { content:''; width:18px; height:18px; border-radius:50%; background:var(--cyan); flex-shrink:0; transform:translateY(-6px); }
+  ul.list.r li::before { background:#ef4444; } ul.list.a li::before { background:var(--amber); }
+  ol.steps { list-style:none; counter-reset:s; margin-top:34px; display:flex; flex-direction:column; gap:24px; }
+  ol.steps li { counter-increment:s; font-size:42px; line-height:1.32; display:flex; gap:24px; align-items:baseline; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:54px; height:54px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:30px; transform:translateY(-4px); }
+  .box { border-radius:26px; padding:34px 40px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size:42px; font-weight:800; margin-bottom:12px; } .box p { font-size:32px; line-height:1.4; color:var(--muted); }
+  .box.r { border-color:rgba(248,113,113,0.65); background:rgba(239,68,68,0.08); } .box.r h3 { color:#fca5a5; }
+  .box.g { border-color:rgba(163,230,53,0.6); background:rgba(163,230,53,0.08); } .box.g h3 { color:var(--green); }
+  .box.a { border-color:rgba(245,158,11,0.65); background:rgba(245,158,11,0.08); } .box.a h3 { color:#fcd34d; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:40px; }
+  .photo { background:#fff; border-radius:26px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); flex-shrink:0; }
+  .photo img { width:100%; height:100%; object-fit:contain; }
+  .gkphoto { position:relative; flex-shrink:0; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .gfx { display:flex; flex-direction:column; align-items:center; gap:34px; flex-shrink:0; }
+  .rytm { display:flex; gap:16px; align-items:center; padding:20px 28px; border-radius:22px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,52px); height:var(--d,52px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,52px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:24px; color:var(--muted); font-weight:600; margin-left:10px; white-space:nowrap; }
+  .cheat { display:grid; grid-template-columns:1fr 1fr; gap:16px 30px; margin-top:6px; }
+  .ch { display:flex; align-items:center; gap:20px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.12); border-radius:18px; padding:12px 20px; }
+  .ch .rytm { padding:8px 12px; gap:8px; border-radius:14px; width:240px; justify-content:flex-start; --d:28px; }
+  .ch .rytm i { border-width:2px; }
+  .ch .t { flex:1; } .ch .t b { display:block; font-size:27px; font-weight:800; } .ch .t span { font-size:23px; color:var(--muted); }
+  .ch .k { font-size:20px; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; padding:6px 14px; border-radius:10px; white-space:nowrap; }
+  .k.ok { background:rgba(163,230,53,0.2); color:var(--green); } .k.sam { background:rgba(34,211,238,0.18); color:var(--cyan); }
+  .k.czek { background:rgba(245,158,11,0.2); color:#fcd34d; } .k.serw { background:rgba(239,68,68,0.22); color:#fca5a5; }
+  .src { font-size:22px; color:var(--muted); margin-top:18px; }
+  .seq { display:flex; flex-direction:column; gap:26px; margin-top:34px; }
+  .seqrow { display:flex; align-items:center; gap:34px; }
+  .seqrow .txt { font-size:40px; font-weight:700; line-height:1.25; } .seqrow .txt span { display:block; font-size:30px; font-weight:500; color:var(--muted); }
+  .warn { border:6px solid #ef4444; border-radius:30px; padding:34px 44px; background:rgba(239,68,68,0.08); box-shadow:0 0 70px rgba(239,68,68,0.22); }
+  .warn.a { border-color:var(--amber); background:rgba(245,158,11,0.08); box-shadow:0 0 70px rgba(245,158,11,0.22); }
+  .bk { display:flex; gap:28px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:20px 28px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:12px; width:120px; } .bk .dots i { width:40px; height:40px; border-radius:50%; background:#84cc16; box-shadow:0 0 22px #84cc16; }
+  .bk b { display:block; font-size:40px; } .bk.go b { color:var(--green); } .bk span { font-size:30px; color:var(--muted); }
+  .blinks { margin-top:34px; display:flex; flex-direction:column; gap:20px; }
+  .chips { display:flex; gap:16px; flex-wrap:wrap; margin-top:34px; max-width:1000px; }
+  .chips span { font-size:30px; font-weight:600; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:10px 24px; display:flex; align-items:center; gap:12px; }
+  .chips span i { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .models { font-size:34px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 28px; margin-top:36px; letter-spacing:0.03em; width:fit-content; box-shadow:0 0 40px rgba(34,211,238,0.35); }
+  .grid-models { display:grid; grid-template-columns:repeat(2, auto); gap:22px; margin-top:44px; width:fit-content; }
+  .grid-models span { font-size:46px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:16px 34px; text-align:center; }
+  .url { font-family:'JetBrains Mono',monospace; font-size:34px; color:var(--cyan); background:rgba(34,211,238,0.10); border:2px solid rgba(34,211,238,0.5); border-radius:16px; padding:18px 28px; display:inline-block; }
+  .linkopis { font-size:32px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:14px 24px; white-space:nowrap; }
+  .prod { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 30px 20px 20px; }
+  .prod .ph { width:230px; height:190px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .prod .ph img { width:100%; height:100%; object-fit:contain; }
+  .prod b { display:block; font-size:38px; } .prod span { font-size:28px; color:var(--muted); }
+  .cardhint { position:absolute; right:120px; top:190px; display:flex; align-items:center; gap:16px; font-size:30px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:16px; padding:14px 24px; box-shadow:0 0 40px rgba(250,204,21,0.4); z-index:2; }
+  .ok { color:var(--green); }
+
+  .lbl { background:#fff; border-radius:18px; padding:14px; box-shadow:0 24px 60px rgba(0,0,0,0.45); position:relative; }
+  .lbl img { display:block; width:100%; }
+  .lbl .st { position:absolute; top:-22px; left:22px; font-size:28px; font-weight:800; padding:6px 18px; border-radius:12px; }
+  .st.bad { background:#ef4444; color:#fff; } .st.ok { background:var(--green); color:var(--navy); }
+  .shot { position:relative; background:#fff; border-radius:18px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; }
+  .shot img { display:block; width:100%; }
+  .shot .ring { position:absolute; border:6px solid var(--cyan); border-radius:12px; box-shadow:0 0 26px rgba(34,211,238,0.9); }
+  .src2 { font-size:22px; color:var(--muted); margin-top:14px; }
+  table.t { border-collapse:separate; border-spacing:0 14px; margin-top:26px; }
+  table.t td { font-size:40px; padding:18px 30px; background:rgba(255,255,255,0.06); border-top:2px solid rgba(255,255,255,0.14); border-bottom:2px solid rgba(255,255,255,0.14); }
+  table.t td:first-child { border-left:2px solid rgba(255,255,255,0.14); border-radius:20px 0 0 20px; }
+  table.t td:last-child { border-right:2px solid rgba(255,255,255,0.14); border-radius:0 20px 20px 0; font-weight:800; color:var(--cyan); text-align:right; white-space:nowrap; }
+  .rib { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:40px; }
+  .rib .c { border-radius:26px; padding:30px 30px 34px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.16); display:flex; flex-direction:column; gap:16px; align-items:flex-start; }
+  .rib .c b.m { font-size:40px; line-height:1.15; } .rib .c span.ar { font-size:36px; color:var(--muted); }
+  .rib .c .tp { font-size:46px; font-weight:800; color:var(--navy); border-radius:14px; padding:10px 22px; letter-spacing:0.02em; }
+  .no { display:flex; gap:20px; margin-top:30px; flex-wrap:wrap; }
+  .no span { font-size:32px; font-weight:700; border:3px solid #ef4444; color:#fca5a5; border-radius:999px; padding:10px 26px; }
+  .no span::before { content:'✕ '; }
+  .price { display:flex; flex-direction:column; gap:20px; }
+  .price .p { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:18px 30px 18px 18px; }
+  .price .p .ph { width:200px; height:150px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .price .p .ph img { width:100%; height:100%; object-fit:contain; }
+  .price .p b { display:block; font-size:36px; } .price .p span { font-size:28px; color:var(--muted); }
+  .price .p em { font-style:normal; font-size:46px; font-weight:800; color:var(--green); margin-left:auto; white-space:nowrap; padding-left:20px; }
+  .grp { margin-top:34px; } .grp h4 { font-size:30px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  .grp .gm { display:flex; gap:18px; flex-wrap:wrap; }
+  .grp .gm span { font-size:44px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 30px; }
+  .grp .gm.zt span { background:var(--yellow); }
+
+  .mode { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:44px; }
+  .mode .c { border-radius:28px; padding:34px 38px; background:rgba(255,255,255,0.05); border:3px solid rgba(255,255,255,0.14); display:flex; flex-direction:column; gap:18px; }
+  .mode .c.on { border-color:var(--cyan); background:rgba(34,211,238,0.10); box-shadow:0 0 40px rgba(34,211,238,0.25); }
+  .mode .c.dim { opacity:0.45; }
+  .mode .c .w { font-size:34px; color:var(--muted); } .mode .c .w b { color:#fff; }
+  .mode .c .m { font-size:50px; font-weight:800; } .mode .c .pl { font-size:32px; color:var(--muted); margin-top:-10px; }
+  .mode .c code, code.z { font-family:'JetBrains Mono',monospace; font-size:40px; font-weight:700; color:var(--navy); background:var(--yellow); border-radius:12px; padding:8px 20px; width:fit-content; }
+  .alert { display:inline-flex; align-items:center; gap:18px; background:#111827; border:4px solid #ef4444; border-radius:18px; padding:18px 30px; font-family:'JetBrains Mono',monospace; font-size:52px; font-weight:800; color:#fca5a5; letter-spacing:0.04em; box-shadow:0 0 40px rgba(239,68,68,0.45); }
+  .alert i { width:26px; height:26px; border-radius:50%; background:#ef4444; box-shadow:0 0 18px #ef4444; }
+  .alert.a { border-color:var(--amber); color:#fcd34d; box-shadow:0 0 40px rgba(245,158,11,0.4); } .alert.a i { background:var(--amber); box-shadow:0 0 18px var(--amber); }
+  .path { font-size:38px; font-weight:700; display:flex; gap:14px; flex-wrap:wrap; align-items:center; margin-top:18px; }
+  .path span { background:#fff; color:var(--navy); border-radius:12px; padding:8px 20px; } .path em { font-style:normal; color:var(--cyan); }
+  .wtab { border-collapse:separate; border-spacing:0 12px; margin-top:26px; }
+  .wtab td { font-size:38px; padding:16px 28px; background:rgba(255,255,255,0.06); border-top:2px solid rgba(255,255,255,0.14); border-bottom:2px solid rgba(255,255,255,0.14); }
+  .wtab td:first-child { border-left:2px solid rgba(255,255,255,0.14); border-radius:20px 0 0 20px; font-weight:700; }
+  .wtab td:last-child { border-right:2px solid rgba(255,255,255,0.14); border-radius:0 20px 20px 0; font-weight:800; color:var(--cyan); text-align:right; white-space:nowrap; }
+  .cmd { background:#0b1020; border:2px solid rgba(255,255,255,0.16); border-radius:20px; padding:24px 30px; font-family:'JetBrains Mono',monospace; font-size:36px; color:#e5e7eb; line-height:1.5; }
+  .cmd .k { color:var(--yellow); font-weight:700; } .cmd .c2 { color:var(--muted); font-size:28px; font-family:'Inter',sans-serif; }
+
+  .sig { display:flex; flex-direction:column; gap:18px; margin-top:34px; }
+  .sig .r { display:flex; align-items:center; gap:30px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:22px; padding:18px 30px; }
+  .sig .r b.m { width:520px; font-size:38px; flex-shrink:0; }
+  .sig .r .v { display:flex; align-items:center; gap:26px; font-size:34px; }
+  .led { display:inline-flex; align-items:center; gap:12px; font-weight:700; }
+  .led i { width:30px; height:30px; border-radius:50%; background:#ef4444; box-shadow:0 0 18px #ef4444; display:inline-block; }
+  .led i.bl { background:repeating-linear-gradient(90deg,#ef4444 0 50%,#4b1113 50% 100%); box-shadow:0 0 18px rgba(239,68,68,0.6); }
+  .led small { color:var(--muted); font-weight:500; font-size:28px; }
+  .alert.sm { font-size:34px; padding:10px 22px; border-width:3px; } .alert.sm i { width:18px; height:18px; }
+  .pnl { position:relative; flex-shrink:0; border-radius:22px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); }
+  .pnl img { display:block; width:100%; }
+  .pnl .ring { position:absolute; border:7px solid var(--cyan); border-radius:22px; box-shadow:0 0 30px rgba(34,211,238,0.9); }
+  .vs { display:grid; grid-template-columns:1fr 1fr; gap:36px; margin-top:40px; }
+</style>
+</head>
+<body>
+
+<!-- r01 -->
+<section class="slide" id="r01">
+  <div class="top"><div class="kicker">Zebra · błąd Ribbon Out</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h1>Drukarka Zebra<br>pokazuje <span class="hl-r">Ribbon Out?</span></h1>
+      <p class="sub" style="margin-top:22px">Taśma jest założona — albo drukujesz bez taśmy.<br>Sprawdź 6 najczęstszych przyczyn.</p>
+      <div class="chips"><span>1 · Tryb druku</span><span>2 · Rolka odbiorcza</span><span>3 · Prowadzenie taśmy</span><span>4 · Nawój</span><span>5 · Czujnik</span><span>6 · Kalibracja</span></div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:640px"><div class="photo" style="background:#fff"><img src="zt411_1.webp" alt="Zebra ZT411" style="object-fit:contain"></div><div style="position:absolute;left:-60px;top:40px"><div class="alert"><i></i>RIBBON OUT</div></div></div>
+  </div></div>
+</section>
+<!-- r02 -->
+<section class="slide" id="r02">
+  <div class="top"><div class="kicker">Jak rozpoznać błąd</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Ekran albo <span class="hl-r">czerwona dioda</span></h2>
+    <div class="sig">
+      <div class="r"><b class="m">ZD621 · ZT411 · ZT421 · ZT610</b><div class="v"><div class="alert sm"><i></i>RIBBON OUT</div><span style="color:var(--muted)">na ekranie</span></div></div>
+      <div class="r"><b class="m">ZD421t</b><div class="v"><span class="led"><i></i>STATUS <small>świeci</small></span><span class="led"><i class="bl"></i>SUPPLIES <small>miga</small></span></div></div>
+      <div class="r"><b class="m">ZD220t · ZD230t</b><div class="v"><span class="led"><i class="bl"></i>STATUS <small>miga na czerwono</small></span></div></div>
+      <div class="r"><b class="m">GK420t</b><div class="v"><span class="led"><i class="bl"></i>dioda <small>miga na czerwono</small></span></div></div>
+    </div>
+    <p class="src" style="font-size:24px;margin-top:22px">Źródło: instrukcje Zebra ZD421/ZD621, ZT411, ZD200, GK420t</p></div>
+</section>
+<!-- r03 -->
+<section class="slide" id="r03">
+  <div class="top"><div class="kicker">1 · Tryb druku</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge">Przyczyna 1 · drukujesz bez taśmy</div>
+    <h2 style="font-size:64px">Drukarka w trybie <span class="hl-y">Thermal Transfer</span><br>czeka na taśmę → <div class="alert"><i></i>RIBBON OUT</div></h2>
+    <div class="mode"><div class="c on"><div class="w">Etykiety <b>termiczne</b>, bez taśmy</div><div class="m">Direct Thermal</div><div class="pl">druk termiczny</div><code>^XA^MTD^JUS^XZ</code></div><div class="c dim"><div class="w">Etykiety <b>+ taśma barwiąca</b></div><div class="m">Thermal Transfer</div><div class="pl">termotransfer</div><code>^XA^MTT^JUS^XZ</code></div></div></div>
+</section>
+<!-- r04 -->
+<section class="slide" id="r04">
+  <div class="top"><div class="kicker">1 · Tryb druku</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge">Przyczyna 1 · drukujesz z taśmą</div>
+    <h2 style="font-size:64px">Z taśmą barwiącą — zawsze <span class="hl">Thermal Transfer</span></h2>
+    <div class="mode"><div class="c dim"><div class="w">Etykiety <b>termiczne</b>, bez taśmy</div><div class="m">Direct Thermal</div><div class="pl">druk termiczny</div><code>^XA^MTD^JUS^XZ</code></div><div class="c on"><div class="w">Etykiety <b>+ taśma barwiąca</b></div><div class="m">Thermal Transfer</div><div class="pl">termotransfer</div><code>^XA^MTT^JUS^XZ</code></div></div>
+    <div style="display:flex;gap:26px;align-items:center;margin-top:34px"><div class="alert a sm"><i></i>RIBBON IN</div><span style="font-size:32px;color:var(--muted)">drukarki ZT: taśma założona, a tryb ustawiony na Direct Thermal</span></div></div>
+</section>
+<!-- r05 -->
+<section class="slide" id="r05">
+  <div class="top"><div class="kicker">1 · Jak zmienić tryb druku</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="align-items:flex-start;gap:60px">
+    <div style="flex:1">
+      <div class="box"><h3>Z ekranem <span style="color:var(--muted);font-weight:600;font-size:32px">ZD621 · ZT411 · ZT421 · ZT610</span></h3>
+        <div class="path"><span>Menu</span><em>→</em><span>Print</span><em>→</em><span>Print Quality</span><em>→</em><span>Print Type</span></div></div>
+      <div class="box" style="margin-top:30px"><h3>Bez ekranu <span style="color:var(--muted);font-weight:600;font-size:32px">ZD421 · ZD220 · ZD230 · GK420</span></h3>
+        <p>Zebra Setup Utilities → Configure Printer Settings → okno nośnika → <b style="color:#fff">Print Mode</b><br>albo komenda ZPL (<b style="color:#fff">^JUS</b> zapisuje na stałe):</p>
+        <div style="display:flex;gap:20px;margin-top:18px;flex-wrap:wrap"><code class="z">^XA^MTT^JUS^XZ</code><code class="z" style="background:#e5e7eb">^XA^MTD^JUS^XZ</code></div>
+        <p style="font-size:28px;margin-top:12px">^MTT = Thermal Transfer · ^MTD = Direct Thermal</p></div>
+    </div>
+    <div class="gkphoto" style="width:480px;height:600px"><div class="photo" style="background:#fff"><img src="zt411_2.webp" alt="Zebra ZT411" style="object-fit:contain"></div></div>
+  </div></div>
+</section>
+<!-- r06 -->
+<section class="slide" id="r06">
+  <div class="top"><div class="kicker">1 · Sterownik nadpisuje drukarkę</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:56px">
+    <div style="flex:1">
+      <h2 style="font-size:64px">Ustaw tryb też<br>w <span class="hl">sterowniku</span></h2>
+      <ol class="steps">
+        <li><span>Prawy klik na drukarce →<br><b>Preferencje drukowania</b></span></li>
+        <li><span>Zakładka <b class="hl">Print Options</b></span></li>
+        <li><span><b class="hl">Printing mode</b> —<br>ten sam tryb co w drukarce</span></li>
+      </ol>
+    </div>
+    <div style="width:820px;flex-shrink:0"><div class="shot" style="width:820px"><img src="zdesigner-zoom.png" alt="ZDesigner — Printing Preferences"><i class="ring" style="left:37%;top:59%;width:61%;height:13.5%"></i></div>
+    <p class="src2">Sterownik ZDesigner · zrzut: Zebra, artykuł 000021588 · ustawienie sterownika ma pierwszeństwo (Zebra 000014951)</p></div>
+  </div></div>
+</section>
+<!-- r07 -->
+<section class="slide" id="r07">
+  <div class="top"><div class="kicker">1 · Jakie masz etykiety?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Test <span class="hl">paznokciem</span></h2>
+    <p class="sub">Przeciągnij mocno paznokciem po etykiecie</p>
+    <div class="split" style="margin-top:50px;gap:60px;margin-bottom:160px">
+      <div class="box" style="display:flex;gap:36px;align-items:center"><svg viewBox="0 0 420 260" width="330" height="204"><rect x="10" y="10" width="400" height="240" rx="18" fill="#f8fafc"/>
+  <rect x="40" y="40" width="200" height="16" rx="6" fill="#cbd5e1"/><rect x="40" y="70" width="140" height="16" rx="6" fill="#cbd5e1"/><path d="M60 150 C 150 110, 250 190, 360 120" stroke="#111" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.92"/></svg><div><h3>Czarny ślad</h3><p>etykieta termiczna →<br><b style="color:#fff">Direct Thermal</b>, bez taśmy</p></div></div>
+      <div class="box" style="display:flex;gap:36px;align-items:center"><svg viewBox="0 0 420 260" width="330" height="204"><rect x="10" y="10" width="400" height="240" rx="18" fill="#f8fafc"/>
+  <rect x="40" y="40" width="200" height="16" rx="6" fill="#cbd5e1"/><rect x="40" y="70" width="140" height="16" rx="6" fill="#cbd5e1"/><path d="M60 150 C 150 110, 250 190, 360 120" stroke="#d1d5db" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="2 18"/></svg><div><h3>Brak śladu</h3><p>potrzebna taśma →<br><b style="color:#fff">Thermal Transfer</b></p></div></div>
+    </div></div>
+</section>
+<!-- r08 -->
+<section class="slide" id="r08">
+  <div class="top"><div class="kicker">2 · Taśma na rolce odbiorczej</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="cardhint" style="position:static;align-self:flex-end;margin-bottom:10px">Film: zakładanie taśmy ZD421t ↗</div>
+    <div class="row" style="gap:50px">
+      <div style="flex:1">
+        <div class="badge" style="white-space:nowrap">Przyczyna 2 · błąd po kilku etykietach</div>
+        <h2 style="font-size:62px">Taśma się <span class="hl-y">ślizga</span></h2>
+        <ol class="steps">
+          <li><span>Przymocuj taśmę do <b>rolki odbiorczej</b></span></li>
+          <li><span>Nawiń <b class="hl">kilka obrotów</b></span></li>
+          <li><span>Taśma <b class="hl">równo napięta</b>, bez fałd</span></li>
+        </ol>
+      </div>
+      <div class="gfx"><svg viewBox="0 0 860 600" width="860" height="600">
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#22d3ee"/></marker></defs>
+  <text x="170" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="800" fill="#fff">rolka z taśmą</text>
+  <text x="690" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="800" fill="#22d3ee">rolka odbiorcza</text>
+  <!-- taśma -->
+  <path d="M170 300 L340 452 L580 452 L690 272" stroke="#0b0f1a" stroke-width="16" fill="none" stroke-linejoin="round"/>
+  <path d="M170 300 L340 452 L580 452 L690 272" stroke="#64748b" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <!-- rolka podająca -->
+  <circle cx="170" cy="190" r="110" fill="#111827" stroke="#374151" stroke-width="6"/><circle cx="170" cy="190" r="34" fill="#e5e7eb"/>
+  <!-- rolka odbiorcza -->
+  <circle cx="690" cy="190" r="82" fill="#111827" stroke="#22d3ee" stroke-width="6"/><circle cx="690" cy="190" r="34" fill="#e5e7eb"/>
+  <path d="M760 150 A80 80 0 0 1 740 254" stroke="#22d3ee" stroke-width="7" fill="none" marker-end="url(#ar)"/>
+  <!-- głowica -->
+  <rect x="330" y="380" width="260" height="62" rx="14" fill="#9ca3af"/><rect x="350" y="430" width="220" height="12" rx="6" fill="#1f2937"/>
+  <text x="460" y="368" text-anchor="middle" font-family="Inter,sans-serif" font-size="28" font-weight="800" fill="#e5e7eb">głowica</text>
+  <!-- etykiety i wałek -->
+  <rect x="150" y="468" width="620" height="18" rx="4" fill="#f8fafc"/>
+  <circle cx="460" cy="522" r="34" fill="#374151" stroke="#6b7280" stroke-width="4"/>
+  <text x="150" y="560" font-family="Inter,sans-serif" font-size="26" fill="#b8c4dc">etykiety</text>
+</svg></div>
+    </div></div>
+</section>
+<!-- r09 -->
+<section class="slide" id="r09">
+  <div class="top"><div class="kicker">3 · Prowadzenie taśmy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge">Przyczyna 3 · taśma nie dochodzi do czujnika</div>
+    <div class="vs">
+      <div class="box" style="display:flex;gap:30px;align-items:center"><div class="gkphoto" style="width:300px;height:300px"><div class="photo" style="background:#fff"><img src="zt610_2.webp" alt="Zebra ZT610" style="object-fit:contain"></div></div><div><h3>Przemysłowe ZT</h3><p>Taśma pod głowicą <b style="color:#fff">aż do wewnętrznej ściany</b> drukarki — tam jest czujnik</p></div></div>
+      <div class="box"><h3>Biurkowe ZD · GK</h3><p>Odblaskowy odcinek na końcu taśmy Zebra = <b style="color:#fff">rolka się skończyła</b></p><div style="margin-top:22px"><svg viewBox="0 0 520 150" width="520" height="150">
+  <defs><linearGradient id="sv" x1="0" x2="1"><stop offset="0" stop-color="#94a3b8"/><stop offset="0.35" stop-color="#f8fafc"/><stop offset="0.6" stop-color="#cbd5e1"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient></defs>
+  <rect x="10" y="40" width="250" height="70" fill="#0b0f1a" stroke="#374151" stroke-width="3"/>
+  <rect x="260" y="40" width="250" height="70" fill="url(#sv)" stroke="#e5e7eb" stroke-width="3"/>
+  <text x="135" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="26" fill="#b8c4dc">taśma</text>
+  <text x="385" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="26" font-weight="800" fill="#fff">odblaskowy koniec</text>
+</svg></div></div>
+    </div>
+    <p class="src" style="font-size:24px;margin-top:24px">Źródło: instrukcje Zebra ZT610/ZT620 i ZD421/ZD621</p></div>
+</section>
+<!-- r10 -->
+<section class="slide" id="r10">
+  <div class="top"><div class="kicker">4 · Nawój taśmy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:50px">
+    <div style="flex:1">
+      <div class="badge">Przyczyna 4</div>
+      <h2 style="font-size:62px">Barwnik <span class="hl">na zewnątrz</span> rolki<br><span style="font-size:44px;color:var(--muted)">CSO — Coated Side Out</span></h2>
+      <ol class="steps">
+        <li><span>Przyklej <b>róg etykiety</b> do zewnętrznej strony taśmy</span></li>
+        <li><span>Oderwij — barwnik na etykiecie = <b class="hl">pasuje</b></span></li>
+      </ol>
+      <p class="src" style="font-size:26px;margin-top:26px">Barwnik do środka (CSI): tylko ZT411 · ZT421 · ZT510 · ZT610 z opcjonalnym trzpieniem</p>
+    </div>
+    <div class="gfx"><svg viewBox="0 0 700 360" width="640" height="330">
+  <circle cx="200" cy="190" r="150" fill="#111827" stroke="#374151" stroke-width="6"/><circle cx="200" cy="190" r="44" fill="#e5e7eb"/><circle cx="200" cy="190" r="20" fill="#0a1228"/>
+  <path d="M200 40 L560 40 L560 110 L200 110" fill="#111827"/>
+  <g transform="rotate(-6 470 70)"><rect x="390" y="10" width="180" height="120" rx="8" fill="#f8fafc" stroke="#facc15" stroke-width="5"/>
+  <rect x="404" y="24" width="152" height="92" rx="5" fill="#1f2937" opacity="0.88"/></g>
+  <path d="M470 160 v80 M446 216 l24 24 l24 -24" stroke="#22d3ee" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="470" y="300" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="800" fill="#22d3ee">barwnik na etykiecie</text>
+  <text x="470" y="340" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="800" fill="#22d3ee">= taśma pasuje</text>
+</svg></div>
+  </div></div>
+</section>
+<!-- r11 -->
+<section class="slide" id="r11">
+  <div class="top"><div class="kicker">4 · Szerokość taśmy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="align-items:flex-start;gap:60px">
+    <div style="flex:1">
+      <h2 style="font-size:62px">Taśma <span class="hl">≥ szerokość</span><br>etykiety</h2>
+      <p class="sub">Węższa taśma odsłania głowicę i przyspiesza jej zużycie.</p>
+    </div>
+    <div>
+      <table class="wtab">
+        <tr><td>ZD421t · ZD621t</td><td>33–110 mm</td></tr>
+        <tr><td>ZD220t · ZD230t</td><td>33–110 mm</td></tr>
+        <tr><td>GK420t</td><td>33,8–109 mm</td></tr>
+        <tr><td>ZT230 · ZT411</td><td>51–110 mm</td></tr>
+        <tr><td>ZT421</td><td>51–174 mm</td></tr>
+        <tr><td>ZT510 · ZT610</td><td>20–110 mm</td></tr>
+      </table>
+      <p class="src" style="font-size:24px">Szerokość taśmy wg specyfikacji Zebra</p>
+    </div>
+  </div></div>
+</section>
+<!-- r12 -->
+<section class="slide" id="r12">
+  <div class="top"><div class="kicker">5 · Brudny czujnik taśmy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:56px">
+    <div style="flex:1">
+      <div class="badge">Przyczyna 5</div>
+      <ol class="steps" style="margin-top:6px">
+        <li><span>Wyłącz drukarkę, wyjmij taśmę</span></li>
+        <li><span>Przedmuchaj okolice głowicy <b class="hl">sprężonym powietrzem z puszki</b></span></li>
+        <li><span>Czujnik: wacik + <b class="hl">alkohol izopropylowy</b> (IPA min. 99,7%)</span></li>
+        <li><span>Poczekaj, aż <b>całkiem wyschnie</b></span></li>
+      </ol>
+      <div class="no"><span>kompresor</span><span>mokry wacik</span><span>ostre narzędzia</span></div>
+    </div>
+    <div class="gkphoto" style="width:520px;height:600px"><div class="photo" style="background:#fff"><img src="zd421t-otwarta.webp" alt="Zebra ZD421t otwarta" style="object-fit:contain"></div></div>
+  </div></div>
+</section>
+<!-- r13 -->
+<section class="slide" id="r13">
+  <div class="top"><div class="kicker">6 · Kalibracja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="badge">Przyczyna 6</div>
+    <h2 style="font-size:64px">Drukarka skalibrowana <span class="hl-r">bez taśmy</span><br>albo pod inne etykiety</h2>
+    <div class="vs">
+      <div class="box r"><h3>Szybka kalibracja (SmartCal)</h3><p>PAUSE + CANCEL — tylko czujnik etykiet</p></div>
+      <div class="box g"><h3>Kalibracja ręczna</h3><p>Czujnik etykiet <b style="color:#fff">i czujnik taśmy</b> — z założoną taśmą i etykietami</p></div>
+    </div></div>
+</section>
+<!-- r14 -->
+<section class="slide" id="r14">
+  <div class="top"><div class="kicker">6 · Kalibracja ręczna</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="align-items:flex-start;gap:50px">
+    <div style="flex:1">
+      <h3 style="font-size:44px;font-weight:800">ZD421 · ZD621 — przytrzymaj <span class="hl">2 s</span></h3>
+      <div class="pnl" style="width:820px;margin-top:20px"><img src="panel-zd621.png" alt="Panel ZD621 — PAUSE, FEED, CANCEL">
+        <i class="ring" style="left:6.5%;top:56%;width:25%;height:36%"></i><i class="ring" style="left:35%;top:56%;width:27.5%;height:36%"></i><i class="ring" style="left:66.5%;top:56%;width:25.5%;height:36%"></i></div>
+      <p class="sub" style="font-size:34px;margin-top:16px"><b style="color:#fff">PAUSE + FEED + CANCEL</b></p>
+    </div>
+    <div style="width:760px;display:flex;flex-direction:column;gap:26px">
+      <div class="box"><h3>Z ekranem <span style="color:var(--muted);font-weight:600;font-size:28px">ZD621 · ZT411 · ZT421 · ZT610</span></h3>
+        <div class="path" style="font-size:32px"><span>Menu</span><em>→</em><span>Print</span><em>→</em><span>Sensors</span><em>→</em><span>Manual Calibration</span></div></div>
+      <div class="box"><h3>ZD220 · ZD230 · GK420t</h3><p>komenda ZPL z komputera:</p><code class="z" style="display:inline-block;margin-top:12px">~JC</code></div>
+    </div>
+  </div></div>
+</section>
+<!-- r15 -->
+<section class="slide" id="r15">
+  <div class="top"><div class="kicker">6 · Nadal błąd? Reset</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Ustawienia fabryczne <span class="hl">+ kalibracja</span></h2>
+    <p class="sub" style="margin-top:12px">Ustawienia sieci zostają</p>
+    <table class="wtab" style="margin-top:30px">
+      <tr><td>ZD621 · ZT411 · ZT610</td><td style="color:#fff;font-weight:600">Menu → System → Settings → Restore Defaults → Printer</td></tr>
+      <tr><td>ZD421</td><td style="color:#fff;font-weight:600">PAUSE + FEED przy włączaniu</td></tr>
+      <tr><td>ZD220 · ZD230</td><td style="color:#fff;font-weight:600">FEED → puść po 3 mignięciach</td></tr>
+      <tr><td>Komenda ZPL</td><td><code class="z">^XA^JUF^XZ</code> + <code class="z">^XA^JUS^XZ</code></td></tr>
+    </table></div>
+</section>
+<!-- r16 -->
+<section class="slide" id="r16">
+  <div class="top"><div class="kicker">Dotyczy drukarek termotransferowych Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Ta sama procedura:<br><span class="hl">biurkowe i przemysłowe</span></h2>
+    <div class="grp"><h4>Biurkowe (wersje t)</h4><div class="gm"><span data-anim>ZD220t</span><span data-anim>ZD230t</span><span data-anim>ZD421t</span><span data-anim>ZD621t</span><span data-anim>GK420t</span></div></div>
+    <div class="grp"><h4>Przemysłowe</h4><div class="gm zt"><span data-anim>ZT230</span><span data-anim>ZT411</span><span data-anim>ZT421</span><span data-anim>ZT610</span></div></div></div>
+</section>
+<!-- r17 -->
+<section class="slide" id="r17">
+  <div class="top"><div class="kicker">Błąd przy każdej taśmie?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row">
+    <div style="flex:1">
+      <h2>Uszkodzony<br><span class="hl-r">czujnik taśmy</span></h2>
+      <ul class="list r">
+        <li>Ribbon Out przy każdej taśmie</li>
+        <li>Czyszczenie nie pomaga</li>
+        <li>Kalibracja i reset nie pomagają</li>
+      </ul>
+    </div>
+    <div class="box" style="width:640px;border-color:rgba(34,211,238,0.6)"><h3 class="hl" style="font-size:46px">Wymiana czujnika</h3><p style="font-size:36px">w autoryzowanym serwisie Zebra</p></div>
+  </div></div>
+</section>
+<!-- r18 -->
+<section class="slide" id="r18">
+  <div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <h2>Zgłoś drukarkę<br><span class="hl">do serwisu</span></h2>
+    <p class="sub" style="text-align:right">Diagnoza i wymiana czujnika taśmy</p>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Odbiór kurierem z całej Polski · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p></div>
+</section>
+
+</body>
+</html>
