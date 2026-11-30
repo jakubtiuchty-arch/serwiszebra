@@ -26174,6 +26174,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-11-30',
     readingTime: 12,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26206,16 +26207,16 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
       ]
     },
     content: `
-**Krótka odpowiedź:** Aby zainstalować sterowniki Zebra w Windows 11, pobierz **ZDesigner v10** z [naszej strony](/sterowniki) i uruchom instalator jako administrator. Wyjątek: drukarki sprzed Link-OS (GK420d, GK420t, GC420d, GC420t, GT800, LP2844) wymagają **ZDesigner v5** — v10 ich nie obsługuje. Jeśli drukarka przestała działać po aktualizacji Windows – reinstalacja sterownika rozwiązuje problem w **95% przypadków**.
+**Krótka odpowiedź:** Aby zainstalować sterowniki Zebra w Windows 11, pobierz **ZDesigner v10** z [naszej strony](/sterowniki) i uruchom instalator jako administrator. Wyjątek: drukarki sprzed Link-OS (GK420d, GK420t, GC420d, GC420t, GT800, LP2844) wymagają **ZDesigner v5** — v10 ich nie obsługuje. Jeśli drukarka przestała działać po aktualizacji Windows, zacznij od czystej reinstalacji sterownika (punkt 6).
 
-> **⚠️ Drukarka Zebra nie działa po aktualizacji Windows 11?** To częsty problem! Aktualizacje systemu (szczególnie KB5055528) usuwają lub uszkadzają sterowniki drukarek. Ten poradnik pokaże Ci jak zainstalować sterowniki ZDesigner krok po kroku i rozwiązać najczęstsze błędy.
+> **⚠️ Drukarka Zebra nie działa po aktualizacji Windows 11?** Po aktualizacji systemu (np. KB5055528 albo przejściu na wersję 24H2) drukarka potrafi zniknąć z listy albo pokazać status „Sterownik jest niedostępny” (Driver unavailable). Ten poradnik pokaże Ci jak zainstalować sterowniki ZDesigner krok po kroku i rozwiązać najczęstsze błędy.
 
 ---
 
 ## Najważniejsze fakty (statystyki)
 
-- **95%** problemów ze sterownikami Zebra rozwiązuje reinstalacja ZDesigner v10
-- Aktualizacja **KB5055528** usunęła sterowniki u tysięcy użytkowników Windows 11
+- Najczęstszy błąd to zły sterownik: drukarki sprzed Link-OS (GK420, GC420, GT800, LP/TLP 2844) potrzebują **ZDesigner v5**, a nie v10
+- Microsoft w opisie aktualizacji **KB5055528** nie podaje problemów z drukarkami — jeśli drukarka przestała działać po aktualizacji, zrób czystą reinstalację sterownika (punkt 6)
 - **ZDesigner v10** to zalecany sterownik dla Windows 11 (w tym 24H2) dla drukarek Link-OS; modele sprzed Link-OS obsługuje **ZDesigner v5**
 - Instalacja trwa **2-5 minut** przy połączeniu USB
 
@@ -26228,8 +26229,8 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 | Drukarka widoczna jako "Offline" | Uszkodzony/niekompatybilny sterownik |
 | Drukarka w ogóle niewidoczna | Brak sterownika USB |
 | Drukuje puste etykiety | Zły typ sterownika (Generic zamiast ZDesigner) |
-| Błąd "Driver unavailable" | Sterownik usunięty przez aktualizację Windows |
-| Drukarka znika po restarcie | Konflikt z aktualizacją KB5055528 |
+| Błąd "Driver unavailable" (Sterownik jest niedostępny) | Sterownik uszkodzony albo usunięty, np. po aktualizacji Windows |
+| Drukarka znika po restarcie lub aktualizacji | Sterownik podmieniony albo usunięty — czysta reinstalacja (punkt 6) |
 
 ---
 
@@ -26255,7 +26256,7 @@ Zebra oferuje **dwa główne typy sterowników**:
 - Potrzebny też dla starszych aplikacji i niektórych programów ERP wymagających v5
 - Mniej funkcji konfiguracyjnych niż v10
 
-> **⚠️ Uwaga:** Nie instaluj ZDesigner v10 na drukarkach serii GK i GC. Zebra na stronach wsparcia tych modeli udostępnia wyłącznie sterownik v5, a instalacja v10 potrafi sprawić, że drukarka przestanie odpowiadać. Jeśli zdążyłeś zainstalować v10 — odinstaluj go, uruchom komputer ponownie i zainstaluj v5.
+> **⚠️ Uwaga:** Nie instaluj ZDesigner v10 na drukarkach serii GK i GC. Zebra na stronach wsparcia tych modeli udostępnia sterownik v5 — v10 jest dla drukarek Link-OS i tych modeli nie obsługuje. Jeśli zdążyłeś zainstalować v10 — odinstaluj go, uruchom komputer ponownie i zainstaluj v5.
 
 > **💡 Wskazówka:** Masz drukarkę z serii ZD, ZT, ZQ lub ZC? Zacznij od ZDesigner v10. Masz GK, GC, GT800 albo LP/TLP 28xx? Od razu bierz v5.
 
@@ -26304,27 +26305,24 @@ Zebra oferuje **dwa główne typy sterowników**:
 ### Krok 1: Uruchom instalator
 
 1. Pobierz plik **zddriver-v10xxxxx-certified.zip**
-2. Wypakuj archiwum
-3. Kliknij prawym na **Setup.exe** → **Uruchom jako administrator**
+2. Wypakuj archiwum — w środku jest jeden instalator **zddriver-v10xxxxx-certified.exe**
+3. Kliknij go prawym przyciskiem → **Uruchom jako administrator**
+4. Na ostatnim ekranie instalatora zostaw zaznaczone **Run the Printer Installation Wizard** i kliknij **Finish**
 
-### Krok 2: Wybierz typ instalacji
+(Sterownik v5 dla GK420/GC420 to jeden plik **.exe** — uruchamiasz go tak samo, jako administrator.)
 
-| Opcja | Kiedy wybrać? |
-|-------|---------------|
-| **Install Printer** | Masz drukarkę podłączoną USB/siecią |
-| **Install Driver Only** | Chcesz tylko zainstalować sterownik |
-| **Repair** | Naprawiasz istniejącą instalację |
+### Krok 2: Kreator instalacji drukarki
 
-Wybierz **"Install Printer"** dla standardowej instalacji.
+W kreatorze (Printer Installation Wizard) kliknij **Next**, potem **Install Printer Driver** i zaakceptuj licencję.
 
 ### Krok 3: Wybierz port
 
 | Typ połączenia | Port do wyboru |
 |----------------|----------------|
-| **USB** | USBxxx (pojawi się po podłączeniu drukarki) |
-| **Ethernet** | Standard TCP/IP Port → Podaj IP drukarki |
-| **Bluetooth** | COMx (port Bluetooth) |
-| **WiFi** | Standard TCP/IP Port → Podaj IP drukarki |
+| **USB** | **USB Port** — podłącz drukarkę dopiero teraz (jeśli była podłączona, odłącz i podłącz kabel ponownie) |
+| **Ethernet / Wi-Fi** | **Network Port** — kreator przeszuka sieć; postępuj według poleceń |
+| **Bluetooth** | **Bluetooth Port** |
+| **Inne (np. COM)** | **Other** |
 
 ### Krok 4: Wybierz model drukarki
 
@@ -26337,10 +26335,9 @@ Znajdź **dokładny model** drukarki na liście. Np.:
 
 ### Krok 5: Zakończ instalację
 
-1. Kliknij **Next** → **Finish**
-2. Podłącz drukarkę (jeśli USB)
-3. Poczekaj na rozpoznanie przez Windows
-4. **Wydrukuj stronę testową** (prawy klik na drukarkę → Właściwości drukarki → Wydrukuj stronę testową)
+1. Jeśli kreator zapyta, wskaż model i rozdzielczość (obie są na etykiecie konfiguracyjnej drukarki)
+2. Poczekaj na rozpoznanie przez Windows
+3. **Wydrukuj stronę testową** (prawy klik na drukarkę → Właściwości drukarki → Wydrukuj stronę testową)
 
 ---
 
@@ -26349,7 +26346,7 @@ Znajdź **dokładny model** drukarki na liście. Np.:
 ### Krok 1: Sprawdź IP drukarki
 
 Na drukarce wydrukuj **etykietę konfiguracyjną**:
-- ZD420/ZD620: Przytrzymaj przycisk CANCEL przez 3 sekundy
+- ZD420/ZD620/ZD421/ZD621: przy włączonej drukarce przytrzymaj **FEED + CANCEL** przez 2 sekundy (drukuje raport konfiguracji drukarki i sieci)
 - ZT410/ZT610: Menu → Sieć → Info
 
 ### Krok 2: Pinguj drukarkę
@@ -26360,10 +26357,7 @@ Jeśli odpowiada – możesz kontynuować.
 
 ### Krok 3: Dodaj port TCP/IP
 
-W instalatorze wybierz:
-1. **Standard TCP/IP Port**
-2. Wpisz adres IP drukarki
-3. Odznacz **"Query the printer..."** (szybsza instalacja)
+W kreatorze instalacji ZDesigner wybierz **Network Port** — kreator przeszuka sieć i pokaże drukarkę. Adres IP z etykiety konfiguracyjnej pozwala sprawdzić, czy to właściwe urządzenie.
 
 ### Krok 4: Ustaw stały IP (zalecane)
 
@@ -26389,7 +26383,7 @@ W Zebra Setup Utilities:
 | Sterownik niekompatybilny | Przeinstaluj ZDesigner v10 |
 | Port USB zmieniony | Usuń i dodaj drukarkę ponownie |
 | Spooler uszkodzony | Restart usługi Print Spooler |
-| Aktualizacja KB5055528 | Zobacz sekcja poniżej |
+| Sterownik podmieniony po aktualizacji Windows | Punkt 6 |
 
 ### Rozwiązanie 1: Restart Print Spooler
 
@@ -26417,7 +26411,9 @@ Lub w PowerShell (jako administrator):
 
 ---
 
-## 6. Problem: Aktualizacja KB5055528 (i podobne)
+## 6. Problem: drukarka nie działa po aktualizacji Windows 11 (np. KB5055528)
+
+Microsoft w opisie KB5055528 (kwiecień 2025) nie podaje problemów z drukarkami — poniższe objawy mogą się pojawić po dowolnej dużej aktualizacji.
 
 ### Objaw:
 
@@ -26439,21 +26435,23 @@ Microsoft czasem zastępuje sterowniki producentów "generycznymi" sterownikami 
 3. **Widok → Pokaż ukryte urządzenia**
 4. Rozwiń **Drukarki** i **Kolejki wydruku**
 5. Usuń wszystkie wpisy Zebra (prawy klik → Odinstaluj)
-6. Rozwiń **Kontrolery USB** → usuń "USB Printing Support" dla Zebra
+6. Rozwiń **Kontrolery uniwersalnej magistrali szeregowej** → usuń **Obsługa drukowania USB** (USB Printing Support) dla Zebry
 
 **Krok 2: Wyczyść folder sterowników**
 
-W PowerShell (jako administrator):
+W Terminalu (PowerShell) uruchomionym jako administrator wyświetl pakiety sterowników Zebra:
 
-    pnputil /enum-drivers | findstr "Zebra"
+    Get-WindowsDriver -Online | Where-Object ProviderName -like "*Zebra*" | Select-Object Driver, OriginalFileName, Version
 
-Zanotuj nazwy oem (np. oem45.inf), potem:
+W kolumnie **Driver** są nazwy typu oem45.inf. Usuń każdy z nich (wstaw swój numer):
 
-    pnputil /delete-driver oemXX.inf /force
+    pnputil /delete-driver oem45.inf /uninstall /force
 
-**Krok 3: Przeinstaluj ZDesigner v10**
+(Samo **pnputil /enum-drivers | findstr "Zebra"** nie pokaże nazwy oem — jest w innej linii niż nazwa producenta.)
 
-1. Pobierz najnowszą wersję ZDesigner v10
+**Krok 3: Przeinstaluj sterownik**
+
+1. Pobierz najnowszą wersję ZDesigner v10 (dla GK420, GC420, GT800, LP/TLP 2844 — v5)
 2. Zainstaluj jako administrator
 3. Podłącz drukarkę
 
@@ -26548,7 +26546,7 @@ Dla drukarek WiFi (np. ZD621 z WiFi):
 
 | Problem | Rozwiązanie |
 |---------|-------------|
-| "Driver unavailable" | Przeinstaluj ZDesigner v10 jako admin |
+| "Driver unavailable" | Przeinstaluj ZDesigner (v10, a dla GK/GC — v5) jako admin |
 | Drukarka offline | Restart Print Spooler + sprawdź port |
 | Drukuje krzaki | Sprawdź język (ZPL) i rozdzielczość |
 | Znika po restarcie | Ustaw IP statyczne / sprawdź USB |
@@ -26562,11 +26560,11 @@ Dla drukarek WiFi (np. ZD621 z WiFi):
 
 ### Dlaczego drukarka Zebra znika po aktualizacji Windows 11?
 
-Aktualizacje Windows 11 (szczególnie **KB5055528**) często usuwają lub nadpisują sterowniki drukarek. Microsoft zmienia sposób obsługi sterowników USB, co powoduje konflikty ze starszymi wersjami ZDesigner. **Rozwiązanie:** Zainstaluj ponownie ZDesigner v10 po każdej dużej aktualizacji Windows.
+Po dużej aktualizacji Windows 11 sterownik drukarki bywa podmieniony na generyczny albo usunięty, a kolejka drukarki zostaje bez sterownika. Microsoft w opisie **KB5055528** nie podaje problemów z drukarkami, więc nie musi to być wina konkretnej łatki. **Rozwiązanie:** usuń stare wpisy (Menedżer urządzeń z ukrytymi urządzeniami, pakiety oem*.inf) i zainstaluj ponownie ZDesigner — v10, a dla GK420/GC420 v5.
 
 ### Jak naprawić błąd "Driver unavailable" w drukarce Zebra?
 
-Błąd "Driver unavailable" oznacza, że Windows nie może załadować sterownika drukarki. **Rozwiązanie:** Odinstaluj drukarkę z Menedżera urządzeń, pobierz najnowszy ZDesigner v10 i zainstaluj jako administrator. W 95% przypadków to rozwiązuje problem.
+Błąd "Driver unavailable" oznacza, że Windows nie może załadować sterownika drukarki. **Rozwiązanie:** Odinstaluj drukarkę z Menedżera urządzeń, pobierz najnowszy ZDesigner v10 i zainstaluj jako administrator.
 
 ### Czy sterowniki Zebra działają na Windows 11 24H2?
 
@@ -26590,7 +26588,7 @@ Do drukarek **ZD220** i **ZD230** zalecany jest sterownik **ZDesigner v10**. W i
 
 ### Czy mogę mieć zainstalowane ZDesigner v5 i v10 jednocześnie?
 
-Tak, ale **zalecamy używanie tylko v10** dla nowych instalacji. ZDesigner v5 instaluj tylko jeśli Twoja aplikacja (np. starszy program ERP) wymaga tej konkretnej wersji. Oba sterowniki mogą współistnieć.
+Tak, oba sterowniki mogą współistnieć. Dla drukarek Link-OS (ZD, ZT, ZQ) używaj v10, a dla drukarek sprzed Link-OS (GK420, GC420, GT800, LP/TLP 2844) — v5. v5 przyda się też, gdy wymaga go starsza aplikacja (np. program ERP).
 
 ### Sterownik się instaluje, ale drukarka nie działa – co robić?
 
@@ -26601,7 +26599,7 @@ Tak, ale **zalecamy używanie tylko v10** dla nowych instalacji. ZDesigner v5 in
 
 ### Czy sterowniki Zebra działają z Windows 11 ARM (Surface)?
 
-**ZDesigner v10** obsługuje Windows 11 ARM, ale niektóre starsze modele drukarek (GK420, GT800) mogą mieć ograniczoną kompatybilność. Nowsze modele (ZD421, ZD621, ZT411) działają bez problemów.
+**ZDesigner v10** obsługuje Windows 11 ARM dla drukarek Link-OS (ZD421, ZD621, ZT411 i inne). Starsze GK420 i GT800 v10 w ogóle nie obsługuje — potrzebny jest v5.
 
 ### Gdzie znajdę numer seryjny drukarki Zebra?
 
