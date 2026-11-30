@@ -10028,11 +10028,21 @@ Zebra oficjalnie zakończyła produkcję serii GK, ale jako autoryzowany serwis 
     title: 'Blady wydruk w drukarce Zebra - 5 przyczyn i jak je naprawić',
     excerpt: 'Drukarka Zebra drukuje za jasno? Poznaj 5 najczęstszych przyczyn bladego wydruku i dowiedz się, jak je naprawić samodzielnie lub kiedy oddać do serwisu.',
     coverImage: '/blog/blady-wydruk-drukarka-zebra-rozwiazanie.jpeg',
+    filmy: [{
+      youtubeId: 'yZccBbO3CcE',
+      tytul: 'Blady wydruk w drukarce Zebra? 5 najczęstszych przyczyn i jak to naprawić (ZD421, GK420, ZT411)',
+      opis: 'Animowany poradnik serwis-zebry.pl: 5 przyczyn bladego wydruku w drukarkach Zebra — za niskie zaczernienie (Darkness) albo za wysoka prędkość druku (Speed) w sterowniku ZDesigner, źle dobrana lub odwrotnie założona taśma barwiąca (Wax, Wax-Resin, Resin), brudna głowica, zużyty wałek dociskowy i nieoryginalny zasilacz w drukarkach biurkowych.',
+      kadr: '/wideo/blady-wydruk-zebra.jpg',
+      czas: 'PT2M37S',
+      dodano: '2026-11-30T18:00:00+01:00',
+      podpis: 'Film: 5 przyczyn bladego wydruku w drukarce Zebra i jak je naprawić (2:37).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-01',
+    updatedAt: '2026-11-30',
     readingTime: 8,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -10082,6 +10092,10 @@ W tym artykule omówimy **5 najczęstszych przyczyn** tego problemu i pokażemy,
 | Blady + rozmazany | Zużyty wałek | Wymiana wałka |
 | Blady + przerywany | Brudna głowica | Wyczyść IPA 99% |
 | Blady tylko przy ribbon | Zły typ taśmy | Dopasuj ribbon do etykiet |
+
+Wolisz szybką diagnozę na wideo (2:37)? Przechodzimy po kolei przez wszystkie 5 przyczyn bladego wydruku — od ustawień Darkness i Print Speed oraz doboru taśmy Wax/Resin, po czyszczenie głowicy IPA 99%, kontrolę wałka dociskowego i dobór oryginalnego zasilacza.
+
+{{film:yZccBbO3CcE}}
 
 ---
 
