@@ -50,7 +50,7 @@ Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 1
 
 **Tagi:** blady wydruk zebra, drukarka zebra drukuje za jasno, słaby wydruk zebra, zebra kody kreskowe się nie skanują, zebra darkness ustawienia, zebra print speed, zebra taśma barwiąca wax resin, czyszczenie głowicy zebra ipa 99, zużyty wałek dociskowy zebra, zebra platen roller, zasilacz zebra zamiennik, zebra zd421 blady wydruk, zebra gk420 blady wydruk, zebra zt411 blady wydruk, części zamienne zebra sklep, serwis drukarek zebra
 
-**Na blogu po wgraniu:** osadzić film pod „Tabela szybkiej diagnostyki” (przed punktem 1) z tekstem Jakuba („Wolisz szybką diagnozę na wideo…”, czas poprawić na 2:37).
+**Na blogu po wgraniu:** osadzić film pod „Tabela szybkiej diagnostyki” (przed punktem 1) z tekstem Jakuba („Wolisz szybką diagnozę na wideo…”, czas poprawić na 2:37). **Osadzony 30.11.2026 (commit b6e3df0)** — pole `filmy` + znacznik `{{film:yZccBbO3CcE}}` w `lib/blog.ts`, kadr `public/wideo/blady-wydruk-zebra.jpg`.
 
 ## Short
 
