@@ -368,7 +368,7 @@ export default function DriversPage() {
             <p className="text-sm sm:text-base text-gray-800 leading-relaxed">
               <strong>Szukasz sterowników do drukarki Zebra?</strong> Pobierz <strong>ZDesigner v10</strong> dla nowoczesnych drukarek (ZD421, ZT410, ZQ630) 
               lub <strong>ZDesigner v5</strong> dla starszych modeli (LP2844, GK420). Sterowniki są <strong>bezpłatne</strong> i obsługują <strong>Windows 10/11</strong>. 
-              Instalacja: rozpakuj ZIP, uruchom jako Administrator, wybierz model i port. Problemy? <strong>TAKMA</strong> oferuje bezpłatną pomoc zdalną w instalacji sterowników Zebra.
+              Instalacja: rozpakuj ZIP, uruchom jako Administrator, wybierz model i port. Problemy? <strong>TAKMA</strong> pomoże zdalnie w instalacji sterowników Zebra.
             </p>
           </div>
         </div>

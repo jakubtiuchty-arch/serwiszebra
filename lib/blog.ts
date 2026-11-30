@@ -27260,7 +27260,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
         },
         {
           question: 'Czy TAKMA pomaga w konfiguracji drukarek Zebra zdalnie?',
-          answer: 'Tak, jako autoryzowany serwis Zebra oferujemy bezpłatną pomoc zdalną w konfiguracji drukarek przez Zebra Setup Utilities. Pomagamy klientom z całej Polski - zadzwoń +48 601 619 898.'
+          answer: 'Tak, jako autoryzowany serwis Zebra pomagamy zdalnie w konfiguracji drukarek przez Zebra Setup Utilities. Pomagamy klientom z całej Polski - zadzwoń +48 601 619 898.'
         }
       ]
     },
