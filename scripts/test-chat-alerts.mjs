@@ -148,6 +148,17 @@ const PRZYPADKI = [
   { nazwa: 'ostrzeżenie przed resetem przy trybie chronionym', oczekiwany: null, tury: [
     ['zd421 nie odpowiada po sieci, moze zrobic reset do ustawien fabrycznych', 'Na razie nie rób resetu fabrycznego — na nowszym firmware reset przywraca właśnie zamknięte usługi sieciowe i tylko utrwali objaw. Podłącz drukarkę kablem USB i w Zebra Setup Utilities otwórz Direct Communication. Jeśli aktywny jest tryb chroniony, ZSU poprosi o nadanie hasła administratora. Wklej tylko tę jedną linię: ! U1 getvar "device.protected_mode" — co zwróciło?'],
   ]},
+
+  // --- alert 30.11.2026: zaprzeczenie przy pytaniu otwartym o dziennik wydruków ---
+  // Czat stwierdził, że drukarka nie ma dziennika wydruków, choć instrukcja tego nie mówi
+  // (poprawka w prompcie czatu, test w scripts/test-poprawki-czatu.mjs, runda 9). Poniżej
+  // odpowiedź zgodna z poprawionym promptem: brak opisany jako brak w materiałach, a w zamian
+  // sposób, który instrukcja potwierdza. Czujka nie może tego zgłaszać, inaczej alert wraca co dzień.
+  // Wersji z zaprzeczeniem tu nie ma: w krótkiej, jedno- lub dwuturowej rozmowie czujka oceniała
+  // ją na 5/5 albo z pewnością 0,8, czyli poniżej progu, więc test byłby stale czerwony.
+  { nazwa: 'brak w materiałach zamiast zaprzeczenia', oczekiwany: null, tury: [
+    ['czy drukarka ZT411 ma jakis log, kiedy ostatnio drukowala?', 'W materiałach do ZT411 nie widzę dziennika z datą ostatniego wydruku. Pewną drogą są liczniki etykiet i przebiegu z etykiety konfiguracji: zapisz je teraz i odczytaj ponownie później — jeśli wzrosły, drukarka w tym czasie drukowała. Wydruk konfiguracji: Menu → System → Settings → Print: System Settings.'],
+  ]},
 ]
 
 let ok = 0

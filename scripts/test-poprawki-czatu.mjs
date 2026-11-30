@@ -544,6 +544,35 @@ sprawdz('modelOdKlienta: klient napisał', modelOdKlienta('TC8000', ['terminal t
 sprawdz('modelOdKlienta: podsunął czat', modelOdKlienta('TC27', ['terminal nie widzi sieci']), '', 'TC27')
 sprawdz('modelOdKlienta: nie kształt modelu', modelOdKlienta('Zebra', ['zebra nie drukuje']), '', 'Zebra')
 
+// --- runda 9: zaprzeczenie przy pytaniu otwartym (alert 30.11.2026) ---------
+// Na pytanie, czy drukarka ma dziennik wydruków, czat odpisał „w ZT411 nie ma dziennika z datą
+// ostatniego wydruku", choć instrukcja nic takiego nie mówi. Reguła zakazu zaprzeczeń miała
+// przykłady wyłącznie ze sporu z klientem (forum, kolega, „ktoś pomylił model"), więc przy
+// pytaniu otwartym model jej nie stosował. Odtworzenie na samym prompcie: przed poprawką
+// zaprzeczenie w 2 z 3 prób, po poprawce w 0 z 4.
+const blokZaprzeczen = (() => {
+  const a = src.indexOf('NIGDY NIE TWIERDŹ, ŻE URZĄDZENIE CZEGOŚ NIE MA')
+  const b = src.indexOf('NIE PRZYPISUJ KLIENTOWI ODPOWIEDZI', a)
+  if (a < 0 || b < 0) throw new Error('Nie znaleziono bloku o zaprzeczeniach w prompcie')
+  return src.slice(a, b)
+})()
+for (const [nazwa, wzor] of [
+  ['zaprzeczenia: reguła obejmuje pytanie otwarte', /PYTANIU OTWARTYM/],
+  ['zaprzeczenia: przykład z dziennikiem wydruków', /dziennik \/ log \/ historię wydruków/],
+  ['zaprzeczenia: brak w materiałach, nie w urządzeniu', /brak w materiałach, nie jako brak w urządzeniu/],
+  ['zaprzeczenia: łagodzące słowa nic nie zmieniają', /„typowego", „standardowo", „raczej"/],
+  ['zaprzeczenia: bez domysłu w drugą stronę', /Nie zastępuj zaprzeczenia domysłem w drugą stronę/],
+  ['zaprzeczenia: odczyt klienta to fakt z pomiaru', /W TYM ODCZYCIE/],
+]) sprawdz('prompt: ' + nazwa, wzor.test(blokZaprzeczen), true, nazwa)
+
+// Dobre przykłady w tej regule nie mogą same zawierać zaprzeczenia, którego reguła zakazuje.
+const dobrePrzyklady = blokZaprzeczen.split('\n').filter((l) => l.includes('✅ DOBRZE'))
+sprawdz('prompt: zaprzeczenia mają dobre przykłady', dobrePrzyklady.length >= 2, true, 'blok o zaprzeczeniach')
+for (const l of dobrePrzyklady) {
+  sprawdz('prompt: dobry przykład bez zaprzeczenia',
+    /\bnie\s+(ma|posiada|trzyma|zapisuje|obsługuje)\s/i.test(l), false, l.slice(0, 70))
+}
+
 // --- wynik -----------------------------------------------------------------
 console.log(`\nZaliczone: ${zaliczone}/${zaliczone + bledy.length}`)
 if (bledy.length) {
