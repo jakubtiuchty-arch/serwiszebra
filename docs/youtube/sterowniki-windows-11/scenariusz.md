@@ -46,12 +46,14 @@
 Sterowniki Zebra Windows 11 – instalacja ZDesigner v10 vs v5 i naprawa po aktualizacji
 
 Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s).
-**Ekran końcowy:** 2:46–3:00, lewa połowa w17. Kart brak (lektor nie odsyła do innych filmów). Miniaturę robi Jakub.
+**Ekran końcowy:** 2:46–3:00, lewa połowa w17. Kart brak (lektor nie odsyła do innych filmów). Miniatura Jakuba: `miniatura.jpg`.
+
+**Wgrany 30.11.2026, publikacja wtorek 1.12.2026 12:00: https://youtu.be/Lc2o_B-rxp4** — tytuł, opis z rozdziałami, 17 tagów (475/500), język polski, napisy PL, ekran końcowy 2:46–3:00 (import z filmu o wymianie głowicy). Wgrany plik skompresowany do 9,3 MB (HEVC 340 kb/s).
 
 **Tagi:** sterowniki zebra windows 11, jak zainstalowac drukarke zebra windows 11, zebra zdesigner v10, zebra zdesigner v5, zebra gk420 sterowniki windows 11, zebra zd421 sterowniki windows 11, zebra zt411 sterowniki, zebra offline windows 11, zebra driver unavailable, zebra nie dziala po aktualizacji windows 11, kb5055528 zebra, windows 11 24h2 zebra, zebra drukuje krzaki, generic text only zebra, restart print spooler zebra, pnputil zebra, serwis drukarek zebra, serwis-zebry.pl
 
 **Na blogu po wgraniu:** osadzić film znacznikiem `{{film:ID}}` (pole `filmy` wpisu), np. pod „Krótką odpowiedzią”.
 
-## Short (pomysł Jakuba, 35 s) — niezrobiony
+## Short
 
-Do poprawienia przed produkcją: pierwsze zdanie z „Czy”; tytuł „90% ludzi instaluje zły sterownik” — liczby nie da się potwierdzić; lektor bez „ZDesigner v10/v5” (wersja dziesiąta / piąta), lista GK420d, GK420t, GC420, LP2844 na planszy.
+Zrobiony 30.11.2026: `docs/youtube/short-sterowniki-windows-11/` (0:41).

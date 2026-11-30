@@ -17,6 +17,7 @@ import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/scen
 import shortGk420Dioda from '../../docs/youtube/short-gk420-dioda/sceny.json'
 import shortBladyWydruk from '../../docs/youtube/short-blady-wydruk/sceny.json'
 import sterownikiWindows11 from '../../docs/youtube/sterowniki-windows-11/sceny.json'
+import shortSterowniki from '../../docs/youtube/short-sterowniki-windows-11/sceny.json'
 
 const FPS = 30
 
@@ -38,6 +39,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
+  { id: 'Short-Sterowniki-Windows11', katalog: 'short-sterowniki-windows-11', dane: shortSterowniki, pionowy: true },
 ]
 
 export const Root: React.FC = () => (
