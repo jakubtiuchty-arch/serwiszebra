@@ -16,6 +16,7 @@ import bladyWydruk from '../../docs/youtube/blady-wydruk/sceny.json'
 import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
 import shortGk420Dioda from '../../docs/youtube/short-gk420-dioda/sceny.json'
 import shortBladyWydruk from '../../docs/youtube/short-blady-wydruk/sceny.json'
+import sterownikiWindows11 from '../../docs/youtube/sterowniki-windows-11/sceny.json'
 
 const FPS = 30
 
@@ -33,6 +34,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'WymianaGlowicy', katalog: 'wymiana-glowicy', dane: wymianaGlowicy },
   { id: 'GK420-CzerwonaDioda', katalog: 'gk420-czerwona-dioda', dane: gk420Dioda },
   { id: 'BladyWydruk', katalog: 'blady-wydruk', dane: bladyWydruk },
+  { id: 'SterownikiWindows11', katalog: 'sterowniki-windows-11', dane: sterownikiWindows11 },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },

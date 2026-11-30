@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — sterowniki Zebra w Windows 11</title>
+<!-- Generator: scratchpad sesji sterowniki/plansze-gen.py. Okna Windows i kreatora Zebry są poglądowe (HTML). -->
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1920px; height:1080px; position:relative; overflow:hidden;
+    background: radial-gradient(900px 600px at 78% 30%, rgba(34,211,238,0.16), transparent 70%),
+                radial-gradient(700px 500px at 12% 92%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color:var(--text); padding:96px 120px; display:flex; flex-direction:column; margin-bottom:40px; }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(115deg, transparent 0 86%, rgba(34,211,238,0.55) 86.2%, transparent 86.6%),
+                linear-gradient(100deg, transparent 0 91%, rgba(163,230,53,0.45) 91.15%, transparent 91.5%),
+                linear-gradient(125deg, transparent 0 95%, rgba(250,204,21,0.4) 95.1%, transparent 95.4%); }
+  .top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+  .kicker { font-size:26px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  .brand { display:flex; align-items:center; gap:16px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 22px; font-size:22px; font-weight:600; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:36px; padding-left:18px; border-left:2px solid #e5e7eb; }
+  .body { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:1; }
+  .row { display:flex; gap:70px; align-items:center; }
+  .badge { align-self:flex-start; width:fit-content; font-size:30px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:14px; padding:10px 24px; margin-bottom:30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); } .badge.y { background:var(--yellow); } .badge.s { background:#e5e7eb; }
+  h1 { font-size:92px; font-weight:800; line-height:1.04; letter-spacing:-0.02em; }
+  h2 { font-size:72px; font-weight:800; line-height:1.08; letter-spacing:-0.015em; }
+  .sub { font-size:38px; line-height:1.4; color:var(--muted); margin-top:26px; max-width:1500px; }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.8em; background:#fff; color:var(--navy); border-radius:10px; padding:4px 14px; box-shadow:0 4px 0 #94a3b8; }
+  ul.list { list-style:none; margin-top:36px; display:flex; flex-direction:column; gap:22px; }
+  ul.list li { font-size:42px; line-height:1.3; display:flex; gap:22px; align-items:baseline; }
+  ul.list li::before { content:''; width:18px; height:18px; border-radius:50%; background:var(--cyan); flex-shrink:0; transform:translateY(-6px); }
+  ul.list.r li::before { background:#ef4444; } ul.list.a li::before { background:var(--amber); }
+  ol.steps { list-style:none; counter-reset:s; margin-top:34px; display:flex; flex-direction:column; gap:24px; }
+  ol.steps li { counter-increment:s; font-size:42px; line-height:1.32; display:flex; gap:24px; align-items:baseline; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:54px; height:54px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:30px; transform:translateY(-4px); }
+  .box { border-radius:26px; padding:34px 40px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size:42px; font-weight:800; margin-bottom:12px; } .box p { font-size:32px; line-height:1.4; color:var(--muted); }
+  .box.r { border-color:rgba(248,113,113,0.65); background:rgba(239,68,68,0.08); } .box.r h3 { color:#fca5a5; }
+  .box.g { border-color:rgba(163,230,53,0.6); background:rgba(163,230,53,0.08); } .box.g h3 { color:var(--green); }
+  .box.a { border-color:rgba(245,158,11,0.65); background:rgba(245,158,11,0.08); } .box.a h3 { color:#fcd34d; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:40px; }
+  .photo { background:#fff; border-radius:26px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); flex-shrink:0; }
+  .photo img { width:100%; height:100%; object-fit:contain; }
+  .gkphoto { position:relative; flex-shrink:0; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .gfx { display:flex; flex-direction:column; align-items:center; gap:34px; flex-shrink:0; }
+  .rytm { display:flex; gap:16px; align-items:center; padding:20px 28px; border-radius:22px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,52px); height:var(--d,52px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,52px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:24px; color:var(--muted); font-weight:600; margin-left:10px; white-space:nowrap; }
+  .cheat { display:grid; grid-template-columns:1fr 1fr; gap:16px 30px; margin-top:6px; }
+  .ch { display:flex; align-items:center; gap:20px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.12); border-radius:18px; padding:12px 20px; }
+  .ch .rytm { padding:8px 12px; gap:8px; border-radius:14px; width:240px; justify-content:flex-start; --d:28px; }
+  .ch .rytm i { border-width:2px; }
+  .ch .t { flex:1; } .ch .t b { display:block; font-size:27px; font-weight:800; } .ch .t span { font-size:23px; color:var(--muted); }
+  .ch .k { font-size:20px; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; padding:6px 14px; border-radius:10px; white-space:nowrap; }
+  .k.ok { background:rgba(163,230,53,0.2); color:var(--green); } .k.sam { background:rgba(34,211,238,0.18); color:var(--cyan); }
+  .k.czek { background:rgba(245,158,11,0.2); color:#fcd34d; } .k.serw { background:rgba(239,68,68,0.22); color:#fca5a5; }
+  .src { font-size:22px; color:var(--muted); margin-top:18px; }
+  .seq { display:flex; flex-direction:column; gap:26px; margin-top:34px; }
+  .seqrow { display:flex; align-items:center; gap:34px; }
+  .seqrow .txt { font-size:40px; font-weight:700; line-height:1.25; } .seqrow .txt span { display:block; font-size:30px; font-weight:500; color:var(--muted); }
+  .warn { border:6px solid #ef4444; border-radius:30px; padding:34px 44px; background:rgba(239,68,68,0.08); box-shadow:0 0 70px rgba(239,68,68,0.22); }
+  .warn.a { border-color:var(--amber); background:rgba(245,158,11,0.08); box-shadow:0 0 70px rgba(245,158,11,0.22); }
+  .bk { display:flex; gap:28px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:20px 28px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:12px; width:120px; } .bk .dots i { width:40px; height:40px; border-radius:50%; background:#84cc16; box-shadow:0 0 22px #84cc16; }
+  .bk b { display:block; font-size:40px; } .bk.go b { color:var(--green); } .bk span { font-size:30px; color:var(--muted); }
+  .blinks { margin-top:34px; display:flex; flex-direction:column; gap:20px; }
+  .chips { display:flex; gap:16px; flex-wrap:wrap; margin-top:34px; max-width:1000px; }
+  .chips span { font-size:30px; font-weight:600; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:10px 24px; display:flex; align-items:center; gap:12px; }
+  .chips span i { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .models { font-size:34px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 28px; margin-top:36px; letter-spacing:0.03em; width:fit-content; box-shadow:0 0 40px rgba(34,211,238,0.35); }
+  .grid-models { display:grid; grid-template-columns:repeat(2, auto); gap:22px; margin-top:44px; width:fit-content; }
+  .grid-models span { font-size:46px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:16px 34px; text-align:center; }
+  .url { font-family:'JetBrains Mono',monospace; font-size:34px; color:var(--cyan); background:rgba(34,211,238,0.10); border:2px solid rgba(34,211,238,0.5); border-radius:16px; padding:18px 28px; display:inline-block; }
+  .linkopis { font-size:32px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:14px 24px; white-space:nowrap; }
+  .prod { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 30px 20px 20px; }
+  .prod .ph { width:230px; height:190px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .prod .ph img { width:100%; height:100%; object-fit:contain; }
+  .prod b { display:block; font-size:38px; } .prod span { font-size:28px; color:var(--muted); }
+  .cardhint { position:absolute; right:120px; top:190px; display:flex; align-items:center; gap:16px; font-size:30px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:16px; padding:14px 24px; box-shadow:0 0 40px rgba(250,204,21,0.4); z-index:2; }
+  .ok { color:var(--green); }
+
+  .win { background:#f9f9f9; color:#1b1b1b; border-radius:14px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; font-family:'Inter',sans-serif; position:relative; }
+  .win .tb { height:54px; display:flex; align-items:center; gap:14px; padding:0 0 0 20px; background:#eef1f5; font-size:21px; color:#222; border-bottom:1px solid #dfe3e8; }
+  .win .tb .ic { width:24px; height:24px; border-radius:6px; background:#0067c0; flex-shrink:0; }
+  .win .tb .ctl { margin-left:auto; display:flex; height:100%; } .win .tb .ctl i { width:58px; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:20px; color:#444; }
+  .win .bd { padding:26px 30px; font-size:25px; line-height:1.45; }
+  .win .menu { display:flex; gap:26px; padding:10px 24px; font-size:22px; background:#f9f9f9; border-bottom:1px solid #e5e7eb; }
+  .win .menu .on { background:#dbeafe; border-radius:6px; padding:0 10px; outline:4px solid #22d3ee; }
+  .drop { position:absolute; background:#fff; border:1px solid #d1d5db; border-radius:10px; box-shadow:0 16px 40px rgba(0,0,0,0.25); padding:8px 0; font-size:22px; color:#1b1b1b; z-index:3; }
+  .drop div { padding:8px 26px 8px 46px; position:relative; white-space:nowrap; } .drop div.ck::before { content:'✓'; position:absolute; left:16px; font-weight:800; color:#0067c0; }
+  .drop div.on { background:#e0efff; outline:4px solid #22d3ee; outline-offset:-4px; border-radius:6px; }
+  .tree div { display:flex; align-items:center; gap:12px; padding:3px 8px; white-space:nowrap; } .tree .l1 { padding-left:40px; } .tree .gh { color:#8b8f96; }
+  .tree .ex::before { content:'⌄'; color:#555; width:18px; } .tree .cl::before { content:'›'; color:#555; width:18px; }
+  .tree .sel { background:#cce4f7; border-radius:6px; outline:4px solid #22d3ee; }
+  .tree i.d { width:22px; height:22px; border-radius:5px; display:inline-block; background:#94a3b8; flex-shrink:0; }
+  .tree i.d.p { background:#64748b; } .tree i.d.u { background:#0ea5e9; }
+  .wbtn { display:inline-block; font-size:22px; padding:8px 26px; border-radius:6px; border:1px solid #c7cbd1; background:#fff; color:#1b1b1b; }
+  .wbtn.pri { background:#0067c0; border-color:#0067c0; color:#fff; }
+  .wbtn.on { outline:5px solid #22d3ee; outline-offset:3px; }
+  .rad { display:flex; align-items:center; gap:16px; padding:10px 14px; border-radius:8px; font-size:26px; }
+  .rad i { width:24px; height:24px; border-radius:50%; border:2px solid #6b7280; flex-shrink:0; }
+  .rad.on { background:#e0efff; outline:4px solid #22d3ee; } .rad.on i { border:7px solid #0067c0; }
+  .rad small { display:block; font-size:19px; color:#6b7280; }
+  .chk { display:flex; align-items:center; gap:14px; font-size:25px; } .chk i { width:26px; height:26px; border-radius:5px; background:#0067c0; color:#fff; font-style:normal; font-size:20px; display:flex; align-items:center; justify-content:center; }
+  .chk.on { outline:4px solid #22d3ee; outline-offset:6px; border-radius:6px; }
+  .term { background:#0c0c0c; color:#cccccc; border-radius:14px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.55); flex-shrink:0; }
+  .term .tb { height:52px; display:flex; align-items:center; gap:12px; padding:0 20px; background:#1f1f1f; font-size:20px; color:#e5e5e5; font-family:'Inter',sans-serif; }
+  .term .tb b { background:#2d2d2d; border-radius:8px 8px 0 0; padding:12px 18px; font-weight:500; }
+  .term pre { margin:0; padding:24px 28px; font-family:'JetBrains Mono',monospace; font-size:23px; line-height:1.6; white-space:pre-wrap; word-break:break-all; }
+  .term .ps { color:#e5e5e5; } .term .cm { color:#facc15; } .term .ok { color:#86efac; } .term .mu { color:#8b8f96; }
+  .term .hlc { outline:4px solid #22d3ee; border-radius:6px; }
+  .tabs { display:flex; gap:4px; padding:0 20px; border-bottom:1px solid #d1d5db; font-size:21px; background:#f9f9f9; }
+  .tabs span { padding:10px 14px; color:#444; } .tabs span.on { border:1px solid #d1d5db; border-bottom:2px solid #f9f9f9; border-radius:6px 6px 0 0; margin-bottom:-1px; color:#111; font-weight:600; outline:4px solid #22d3ee; outline-offset:-4px; }
+  table.pt { width:100%; border-collapse:collapse; font-size:22px; } table.pt td { padding:9px 12px; border-bottom:1px solid #e5e7eb; } table.pt tr.on td { background:#e0efff; }
+  table.pt tr.on { outline:4px solid #22d3ee; } table.pt td .cb { display:inline-block; width:22px; height:22px; border:2px solid #6b7280; border-radius:4px; vertical-align:middle; margin-right:10px; }
+  table.pt tr.on td .cb { background:#0067c0; border-color:#0067c0; }
+  .sel2 { display:flex; align-items:center; justify-content:space-between; border:1px solid #c7cbd1; border-radius:6px; padding:8px 16px; background:#fff; font-size:24px; min-width:560px; }
+  .colv { border-radius:28px; padding:36px 40px; background:rgba(255,255,255,0.05); border:3px solid rgba(255,255,255,0.14); display:flex; flex-direction:column; gap:20px; }
+  .colv.on { border-color:var(--cyan); background:rgba(34,211,238,0.10); box-shadow:0 0 60px rgba(34,211,238,0.28); }
+  .colv.on5 { border-color:var(--yellow); background:rgba(250,204,21,0.10); box-shadow:0 0 60px rgba(250,204,21,0.25); }
+  .colv.dim { opacity:0.45; }
+  .colv .v { font-size:58px; font-weight:800; } .colv .v small { font-size:30px; font-weight:600; color:var(--muted); display:block; margin-top:4px; }
+  .colv .ms { display:flex; flex-wrap:wrap; gap:12px; } .colv .ms span { font-size:30px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:12px; padding:8px 18px; }
+  .colv.on5 .ms span, .colv.y .ms span { background:var(--yellow); }
+  .colv .nt { font-size:28px; color:var(--muted); }
+  .stx { display:inline-flex; align-items:center; gap:10px; font-size:24px; font-weight:700; padding:6px 16px; border-radius:999px; }
+  .stx.r { background:#fee2e2; color:#b91c1c; } .stx.g { background:#dcfce7; color:#166534; } .stx.s { background:#e5e7eb; color:#374151; }
+  .arrow { font-size:70px; color:var(--cyan); font-weight:800; flex-shrink:0; }
+  .anat { display:flex; gap:0; font-family:'JetBrains Mono',monospace; font-size:62px; font-weight:700; margin-top:40px; }
+  .anat span { padding:16px 10px; position:relative; } .anat span b { position:absolute; left:50%; transform:translateX(-50%); top:118px; font-family:'Inter',sans-serif; font-size:28px; font-weight:800; white-space:nowrap; padding:6px 16px; border-radius:10px; color:var(--navy); }
+  .anat .m { border-bottom:8px solid var(--cyan); } .anat .m b { background:var(--cyan); }
+  .anat .r { border-bottom:8px solid var(--green); } .anat .r b { background:var(--green); }
+  .anat .j { border-bottom:8px solid var(--yellow); } .anat .j b { background:var(--yellow); }
+  .anat .g { color:var(--muted); }
+  .hw { display:flex; gap:40px; margin-top:50px; } .hw .c { width:330px; border-radius:26px; padding:34px 26px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); text-align:center; }
+  .hw .c b { display:block; font-size:36px; margin-top:20px; } .hw .c span { font-size:26px; color:var(--muted); }
+  .poglad { position:absolute; right:120px; bottom:40px; font-size:20px; color:var(--muted); z-index:2; }
+</style>
+</head>
+<body>
+
+<!-- w01 -->
+<section class="slide" id="w01">
+  <div class="top"><div class="kicker">Zebra · Windows 11</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div style="flex:1">
+      <h1 style="font-size:84px">Drukarka Zebra<br><span class="hl">nie działa</span><br>w Windows 11?</h1>
+      <div class="chips"><span>1 · v10 czy v5</span><span>2 · Instalacja</span><span>3 · Naprawa po aktualizacji</span><span>4 · Offline i krzaki</span></div>
+    </div>
+    <div class="win" style="width:860px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Ustawienia<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="font-size:30px;font-weight:700;margin-bottom:18px">Bluetooth i urządzenia › Drukarki i skanery</div>
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div style="display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 20px">
+      <i style="width:44px;height:44px;border-radius:8px;background:#475569;display:inline-block"></i>
+      <div style="flex:1"><b>ZDesigner ZD421-203dpi ZPL</b><br><span class="stx s">Offline</span></div></div>
+    <div style="display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 20px">
+      <i style="width:44px;height:44px;border-radius:8px;background:#475569;display:inline-block"></i>
+      <div style="flex:1"><b>Zebra GK420d</b><br><span class="stx r">Sterownik jest niedostępny</span></div></div>
+  </div></div></div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w02 -->
+<section class="slide" id="w02">
+  <div class="top"><div class="kicker">1 · Który sterownik?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:64px">Najpierw <span class="hl">właściwa wersja</span></h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:10px">
+      <div class="colv on"><div class="v">ZDesigner <span class="hl">v10</span><small>drukarki Link-OS · seria ZD, ZT, ZQ</small></div>
+        <div class="ms"><span>ZD220</span><span>ZD230</span><span>ZD421</span><span>ZD621</span><span>ZT411</span><span>ZT421</span><span>ZT610</span><span>ZQ (mobilne)</span></div><div class="nt">Windows 10 i 11 · certyfikat Microsoft (WHQL)</div></div>
+      <div class="colv dim y"><div class="v">ZDesigner <span class="hl-y">v5</span><small>drukarki sprzed Link-OS</small></div>
+        <div class="ms"><span>GK420d</span><span>GK420t</span><span>GC420d</span><span>GC420t</span><span>GX420</span><span>GT800</span><span>LP 2844</span><span>TLP 2844</span></div></div>
+    </div></div>
+</section>
+<!-- w03 -->
+<section class="slide" id="w03">
+  <div class="top"><div class="kicker">1 · Wyjątek: starsze drukarki</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:64px">GK420, GC420… → <span class="hl-y">tylko v5</span></h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:10px">
+      <div class="colv dim"><div class="v">ZDesigner <span class="hl">v10</span><small>drukarki Link-OS · seria ZD, ZT, ZQ</small></div>
+        <div class="ms"><span>ZD220</span><span>ZD230</span><span>ZD421</span><span>ZD621</span><span>ZT411</span><span>ZT421</span><span>ZT610</span><span>ZQ (mobilne)</span></div><div class="nt">Windows 10 i 11 · certyfikat Microsoft (WHQL)</div></div>
+      <div class="colv on5 y"><div class="v">ZDesigner <span class="hl-y">v5</span><small>drukarki sprzed Link-OS</small></div>
+        <div class="ms"><span>GK420d</span><span>GK420t</span><span>GC420d</span><span>GC420t</span><span>GX420</span><span>GT800</span><span>LP 2844</span><span>TLP 2844</span></div><div class="box r" style="margin-top:6px;padding:22px 28px"><h3 style="font-size:34px;margin:0">✕ Nie instaluj v10 dla GK420 i GC420</h3><p style="font-size:26px">v10 obsługuje tylko drukarki Link-OS</p></div></div>
+    </div></div>
+</section>
+<!-- w04 -->
+<section class="slide" id="w04">
+  <div class="top"><div class="kicker">2 · Instalacja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:flex-start">
+    <div style="flex:1">
+      <h2 style="font-size:62px">Uruchom instalator<br><span class="hl">jako administrator</span></h2>
+      <ol class="steps">
+        <li><span>Odłącz kabel <b>USB</b> drukarki</span></li>
+        <li><span>Odinstaluj stare sterowniki Zebry</span></li>
+        <li><span>Wypakuj archiwum <b>.zip</b> — w środku jest jeden plik <b>.exe</b></span></li>
+        <li><span>Prawy klik → <b class="hl">Uruchom jako administrator</b></span></li>
+      </ol>
+    </div>
+    <div class="win" style="width:820px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Pobrane › zddriver-v10…-certified<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="display:flex;align-items:center;gap:18px;padding:12px 16px;background:#cce4f7;border-radius:8px;outline:4px solid #22d3ee">
+    <i style="width:40px;height:40px;border-radius:8px;background:#0067c0;display:inline-block"></i><b>zddriver-v10…-certified.exe</b></div>
+  <div class="drop" style="left:250px;top:150px;width:470px">
+    <div>Otwórz</div><div class="on">🛡 Uruchom jako administrator</div><div>Rozwiąż problemy ze zgodnością</div><div>Właściwości</div></div>
+  <div style="height:230px"></div></div></div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w05 -->
+<section class="slide" id="w05">
+  <div class="top"><div class="kicker">2 · Kreator instalacji drukarki</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:60px">Zostaw <span class="hl">kreator</span> włączony</h2>
+    <div class="row" style="gap:40px;margin-top:40px"><div class="win" style="width:720px"><div class="tb"><span class="ic" style="background:#0067c0"></span>ZDesigner Windows Printer Driver<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="font-size:22px;color:#6b7280;margin-bottom:22px">ostatni ekran instalatora</div>
+  <div class="chk on"><i>✓</i>Run the Printer Installation Wizard</div>
+  <div style="text-align:right;margin-top:40px"><span class="wbtn pri">Finish</span></div></div></div><div class="arrow">→</div><div class="win" style="width:720px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Printer Installation Wizard<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="display:flex;flex-direction:column;gap:16px">
+  <span class="wbtn on" style="font-size:26px;padding:14px 26px;text-align:left">Install Printer Driver</span>
+  <div style="font-size:22px;color:#555">License Agreement: <b>I accept</b> → <b>Next</b></div></div></div></div></div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w06 -->
+<section class="slide" id="w06">
+  <div class="top"><div class="kicker">2 · Połączenie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="win" style="width:760px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Printer Installation Wizard<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div class="rad on"><i></i><span>USB Port</span></div>
+  <div class="rad"><i></i><span>Network Port<small>Ethernet (LAN) albo Wi-Fi</small></span></div>
+  <div class="rad"><i></i><span>Bluetooth Port</span></div>
+  <div class="rad"><i></i><span>Other<small>np. port szeregowy (COM)</small></span></div></div></div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:26px">
+      <div class="box" style="border-color:rgba(34,211,238,0.6)"><h3 class="hl">Kabel USB</h3><p>Wybierz <b style="color:#fff">USB Port</b> i <b style="color:#fff">dopiero teraz</b> podłącz drukarkę</p></div>
+      <div class="box"><h3>Sieć (LAN / Wi-Fi)</h3><p>Wybierz <b style="color:#fff">Network Port</b> — kreator sam przeszuka sieć</p></div>
+    </div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w07 -->
+<section class="slide" id="w07">
+  <div class="top"><div class="kicker">2 · Model i rozdzielczość</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="win" style="width:760px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Printer Installation Wizard<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="font-size:22px;color:#6b7280;margin-bottom:10px">model i rozdzielczość</div>
+  <div class="tree" style="font-size:25px">
+    <div class="gh">ZDesigner ZD421-300dpi ZPL</div>
+    <div class="sel">ZDesigner ZD421-203dpi ZPL</div>
+    <div class="gh">ZDesigner ZD621-203dpi ZPL</div>
+    <div class="gh">ZDesigner ZD621-300dpi ZPL</div></div></div></div>
+    <div style="flex:1">
+      <h2 style="font-size:60px">Dokładny model<br>i <span class="hl-g">rozdzielczość</span></h2>
+      <p class="sub">Zła rozdzielczość psuje skalę etykiet</p>
+      <div class="box" style="margin-top:30px"><h3 style="font-size:32px">Gdzie to sprawdzić?</h3><p>Etykieta konfiguracyjna drukarki — w serii ZD: <kbd>FEED</kbd> + <kbd>CANCEL</kbd> przez 2 s</p></div>
+      <p class="sub" style="font-size:32px"><b style="color:#fff">Na koniec:</b> strona testowa</p>
+    </div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w08 -->
+<section class="slide" id="w08">
+  <div class="top"><div class="kicker">3 · Po aktualizacji Windows</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="justify-content:flex-start;padding-top:60px"><div class="row" style="gap:70px;align-items:flex-start">
+    <div style="flex:1">
+      <h2 style="font-size:60px">Zniknęła albo<br><span class="hl-r">sterownik niedostępny?</span></h2>
+      <p class="sub">Windows potrafi podmienić sterownik Zebry na własny</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:30px"><div class="win" style="width:760px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Drukarki i skanery<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><div style="display:flex;align-items:center;gap:18px">
+    <i style="width:54px;height:54px;border-radius:10px;background:#475569;display:inline-block"></i>
+    <div><b style="font-size:28px">ZDesigner ZD421-203dpi ZPL</b><br><span class="stx r">Sterownik jest niedostępny</span></div></div>
+  <div style="font-size:21px;color:#6b7280;margin-top:16px">W angielskim Windows: Driver is unavailable</div></div></div>
+      <div class="box g" style="width:760px"><h3>Czysta reinstalacja</h3><p>1. Menedżer urządzeń · 2. Terminal · 3. Instalacja od nowa</p></div></div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w09 -->
+<section class="slide" id="w09">
+  <div class="top"><div class="kicker">3 · Usuń stare wpisy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="win" style="width:900px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Menedżer urządzeń<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="menu"><span>Plik</span><span>Akcja</span><span class="on">Widok</span><span>Pomoc</span></div><div class="bd"><div style="height:96px"></div><div class="tree" style="font-size:24px">
+    <div class="ex"><i class="d p"></i>Drukarki</div><div class="l1 gh"><i class="d p"></i>ZDesigner ZD421-203dpi ZPL</div>
+    <div class="ex"><i class="d p"></i>Kolejki wydruku</div><div class="l1 gh"><i class="d p"></i>ZDesigner ZD421-203dpi ZPL</div>
+    <div class="ex"><i class="d u"></i>Kontrolery uniwersalnej magistrali szeregowej</div><div class="l1 sel"><i class="d u"></i>Obsługa drukowania USB</div>
+    <div class="cl"><i class="d"></i>Klawiatury</div></div></div><div class="drop" style="left:150px;top:100px"><div>Urządzenia według typu</div><div class="ck on">Pokaż ukryte urządzenia</div></div></div>
+    <div style="flex:1">
+      <ol class="steps" style="margin-top:0">
+        <li><span>Odłącz drukarkę</span></li>
+        <li><span><b>Widok</b> → <b class="hl">Pokaż ukryte urządzenia</b></span></li>
+        <li><span>Prawy klik → <b>Odinstaluj urządzenie</b>: wpisy Zebry i <b>Obsługa drukowania USB</b></span></li>
+      </ol>
+    </div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w10 -->
+<section class="slide" id="w10">
+  <div class="top"><div class="kicker">3 · Usuń pakiety sterowników</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div style="display:flex;gap:40px;align-items:center;margin-bottom:30px">
+      <h2 style="font-size:58px">Terminal <span class="hl">jako administrator</span></h2>
+      <div class="chips" style="margin:0"><span><kbd>Win</kbd> + <kbd>X</kbd> → Terminal (administrator)</span></div></div>
+    <div class="row" style="gap:50px;align-items:flex-start"><div class="term" style="width:1180px"><div class="tb"><b>Administrator: Windows PowerShell</b></div><pre><span class="mu"># 1. Lista pakietów sterowników Zebra</span>
+<span class="ps">PS C:\Windows\system32&gt;</span> <span class="cm">Get-WindowsDriver -Online | Where-Object ProviderName -like "*Zebra*" | Select-Object Driver, OriginalFileName</span>
+
+<span class="ps">Driver      OriginalFileName</span>
+<span class="ok hlc">oem45.inf</span>   <span class="mu">C:\Windows\System32\DriverStore\…\zdesigner…inf</span>
+
+<span class="mu"># 2. Usuń każdy (wstaw swój numer oem)</span>
+<span class="ps">PS C:\Windows\system32&gt;</span> <span class="cm">pnputil /delete-driver oem45.inf /uninstall /force</span></pre></div>
+      <div class="box g" style="flex:1"><h3>Potem</h3><p>Zainstaluj właściwy sterownik od nowa (v10 albo v5)</p><p style="margin-top:14px">Polecenia masz w opisie filmu</p></div></div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w11 -->
+<section class="slide" id="w11">
+  <div class="top"><div class="kicker">4 · Drukarka offline</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:60px">Uruchom ponownie <span class="hl">Bufor wydruku</span></h2>
+    <div class="row" style="gap:50px;margin-top:34px;align-items:flex-start"><div class="win" style="width:820px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Usługi (lokalne)<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="bd"><table class="pt"><tr><td style="font-weight:700">Nazwa</td><td style="font-weight:700">Stan</td></tr>
+    <tr><td>Bluetooth Support Service</td><td>Uruchomiona</td></tr>
+    <tr class="on"><td><b>Bufor wydruku</b></td><td>Uruchomiona</td></tr>
+    <tr><td>Centrum zabezpieczeń</td><td>Uruchomiona</td></tr></table><div style="height:170px"></div></div><div class="drop" style="left:330px;top:210px"><div>Uruchom</div><div>Zatrzymaj</div><div class="on">Uruchom ponownie</div><div>Właściwości</div></div></div>
+      <div style="display:flex;flex-direction:column;gap:20px"><p class="sub" style="margin:0">albo jednym poleceniem<br>w Terminalu (administrator):</p><div class="term" style="width:820px"><div class="tb"><b>Administrator: Windows PowerShell</b></div><pre><span class="ps">PS&gt;</span> <span class="cm">Restart-Service Spooler</span></pre></div>
+        <p class="sub" style="font-size:28px;margin-top:6px">Okno Usługi: <kbd>Win</kbd> + <kbd>R</kbd> → services.msc</p></div></div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w12 -->
+<section class="slide" id="w12">
+  <div class="top"><div class="kicker">4 · Drukarka offline</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="win" style="width:900px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Właściwości: ZDesigner ZD421-203dpi ZPL<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="tabs"><span>Ogólne</span><span>Udostępnianie</span><span class="on">Porty</span><span>Zaawansowane</span><span>Zabezpieczenia</span></div><div class="bd"><table class="pt">
+    <tr><td style="font-weight:700">Port</td><td style="font-weight:700">Opis</td></tr>
+    <tr><td><span class="cb"></span>USB001</td><td>Wirtualny port drukarki dla USB</td></tr>
+    <tr class="on"><td><span class="cb"></span><b>USB002</b></td><td>Wirtualny port drukarki dla USB</td></tr>
+    <tr><td><span class="cb"></span>PORTPROMPT:</td><td>Port lokalny</td></tr></table></div></div>
+    <div style="flex:1">
+      <h2 style="font-size:58px">Zaznacz <span class="hl">aktualny</span><br>port USB</h2>
+      <p class="sub">Inne gniazdo USB w komputerze = Windows potrafi utworzyć nowy port</p>
+    </div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w13 -->
+<section class="slide" id="w13">
+  <div class="top"><div class="kicker">5 · Krzaki albo puste etykiety</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px">
+    <div style="flex:1">
+      <h2 style="font-size:60px">Sprawdź<br><span class="hl">sterownik</span></h2>
+      <p class="sub">Zakładka <b style="color:#fff">Zaawansowane</b>. Ogólny sterownik tekstowy = usuń drukarkę i zainstaluj sterownik Zebry</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:34px">
+      <div style="position:relative"><div class="win" style="width:860px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Właściwości drukarki<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="tabs"><span>Ogólne</span><span>Udostępnianie</span><span>Porty</span><span class="on">Zaawansowane</span></div><div class="bd"><div style="display:flex;align-items:center;gap:20px">Sterownik:
+    <span class="sel2" style="outline:4px solid #ef4444">Generic / Text Only <span>⌄</span></span></div></div></div><b class="stx r" style="position:absolute;right:20px;top:66px">✕ źle</b></div>
+      <div style="position:relative"><div class="win" style="width:860px"><div class="tb"><span class="ic" style="background:#0067c0"></span>Właściwości drukarki<span class="ctl"><i>—</i><i>▢</i><i>✕</i></span></div><div class="tabs"><span>Ogólne</span><span>Udostępnianie</span><span>Porty</span><span class="on">Zaawansowane</span></div><div class="bd"><div style="display:flex;align-items:center;gap:20px">Sterownik:
+    <span class="sel2" style="outline:4px solid #22c55e">ZDesigner ZD421-203dpi ZPL <span>⌄</span></span></div></div></div><b class="stx g" style="position:absolute;right:20px;top:66px">✓ dobrze</b></div></div>
+  </div></div>
+<div class="poglad">Ilustracja poglądowa ekranu</div></section>
+<!-- w14 -->
+<section class="slide" id="w14">
+  <div class="top"><div class="kicker">5 · Nazwa sterownika</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:62px">Model, rozdzielczość i język<br>są w <span class="hl">nazwie sterownika</span></h2>
+    <div class="anat"><span class="g">ZDesigner </span><span class="m">ZD421<b>model</b></span><span class="g">-</span><span class="r">203dpi<b>203 albo 300 dpi</b></span><span class="g"> </span><span class="j">ZPL<b>język</b></span></div>
+    <p class="sub" style="margin-top:130px">Porównaj z etykietą konfiguracyjną drukarki (seria ZD: <kbd>FEED</kbd> + <kbd>CANCEL</kbd> przez 2 s)</p></div>
+</section>
+<!-- w15 -->
+<section class="slide" id="w15">
+  <div class="top"><div class="kicker">Pobierz sterowniki</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px">
+    <div style="flex:1">
+      <h2 style="font-size:66px">Sterowniki Zebry<br>na <span class="hl">serwis-zebry.pl</span></h2>
+      <div class="url" style="white-space:nowrap;margin-top:36px">serwis-zebry.pl/sterowniki</div><div style="margin-top:22px"><span class="linkopis">Link masz w opisie ↓</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px;width:640px">
+      <div class="box" style="border-color:rgba(34,211,238,0.6)"><h3>ZDesigner <span class="hl">v10</span></h3><p>seria ZD, ZT, ZQ</p></div>
+      <div class="box" style="border-color:rgba(250,204,21,0.6)"><h3>ZDesigner <span class="hl-y">v5</span></h3><p>GK420, GC420, GT800, LP 2844</p></div>
+      <div class="box"><h3>Polecenia z filmu</h3><p>w opisie pod filmem</p></div>
+    </div>
+  </div></div>
+</section>
+<!-- w16 -->
+<section class="slide" id="w16">
+  <div class="top"><div class="kicker">Dalej nie widzi drukarki?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><h2 style="font-size:64px">Komputer dalej <span class="hl-r">nie widzi</span> drukarki?</h2>
+    <p class="sub">Po czystej instalacji przyczyną może być sprzęt drukarki</p>
+    <div class="hw">
+      <div class="c"><svg viewBox="0 0 120 120" width="120" height="120"><rect x="30" y="20" width="60" height="70" rx="8" fill="none" stroke="#22d3ee" stroke-width="7"/><rect x="44" y="34" width="10" height="16" fill="#22d3ee"/><rect x="66" y="34" width="10" height="16" fill="#22d3ee"/><path d="M60 90 v20" stroke="#22d3ee" stroke-width="7"/></svg><b>Port USB</b><span>w drukarce</span></div>
+      <div class="c"><svg viewBox="0 0 120 120" width="120" height="120"><rect x="20" y="40" width="80" height="50" rx="8" fill="none" stroke="#22d3ee" stroke-width="7"/><path d="M40 90 v14 M60 90 v14 M80 90 v14" stroke="#22d3ee" stroke-width="7"/><path d="M38 40 v-18 h44 v18" fill="none" stroke="#22d3ee" stroke-width="7"/></svg><b>Karta sieciowa</b><span>LAN / Wi-Fi</span></div>
+      <div class="c"><svg viewBox="0 0 120 120" width="120" height="120"><rect x="18" y="18" width="84" height="84" rx="10" fill="none" stroke="#22d3ee" stroke-width="7"/><rect x="42" y="42" width="36" height="36" fill="#22d3ee"/><path d="M8 38 h10 M8 60 h10 M8 82 h10 M102 38 h10 M102 60 h10 M102 82 h10" stroke="#22d3ee" stroke-width="6"/></svg><b>Płyta główna</b><span>elektronika drukarki</span></div>
+    </div></div>
+</section>
+<!-- w17 -->
+<section class="slide" id="w17">
+  <div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <p class="sub" style="text-align:right">Diagnoza portów USB i sieci, naprawa elektroniki</p>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Odbiór kurierem z całej Polski · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p></div>
+</section>
+
+</body>
+</html>
