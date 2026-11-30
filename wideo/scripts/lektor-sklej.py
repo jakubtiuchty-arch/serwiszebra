@@ -4,7 +4,7 @@ Między nagraniami 1,5 s ciszy, tak że lektor-tempo.py znajduje granice scen ta
 przerwy <break time="1.8s" /> w środku nagrań.
 
 Użycie: python3 scripts/lektor-sklej.py blady-wydruk n1.mp3 n2.mp3 n3.mp3
-Potem:  python3 scripts/lektor-tempo.py blady-wydruk --tempo auto --slow-na-s 2.65 --lufs -14
+Potem:  python3 scripts/lektor-tempo.py blady-wydruk --tempo 1.2 --lufs -14  (1,33× było „za szybko”)
 """
 import importlib.util
 import sys
