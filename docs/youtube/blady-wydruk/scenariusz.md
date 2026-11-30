@@ -44,7 +44,9 @@
 Blady wydruk w drukarce Zebra? 5 najczęstszych przyczyn i jak to naprawić (ZD421, GK420, ZT411)
 
 Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s; pierwszy rozdział do 0:10, bo b01 trwa 9 s).
-**Karty:** przy b06 (0:50) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t”, przy b08 (1:16) → „Wymiana głowicy w drukarce Zebra…” (https://youtu.be/mKDNDY1r8OA, publikacja 3.12). **Ekran końcowy:** 2:22–2:37, lewa połowa b15. Miniaturę robi Jakub.
+**Karty:** przy b06 (0:50) → „Zakładanie taśmy (kalki) w drukarce Zebra ZD421t”, przy b08 (1:16) → „Wymiana głowicy w drukarce Zebra…” (https://youtu.be/mKDNDY1r8OA, publikacja 3.12). **Ekran końcowy:** 2:22–2:37, lewa połowa b15. Miniatura Jakuba: `miniatura.jpg`.
+
+**Wgrany 30.11.2026, publikacja poniedziałek 30.11.2026 18:00: https://youtu.be/yZccBbO3CcE** — tytuł, opis z rozdziałami, 16 tagów, język polski, napisy PL, karty 0:50 („Zakładanie taśmy ZD421t”) i 1:16 („Kiedy wymienić głowicę” — film o głowicy prywatny do 3.12, karta pokaże się po jego publikacji), ekran końcowy 2:22–2:37 (import z filmu o wymianie głowicy: subskrypcja + film dopasowany do widza). Wgrany plik skompresowany do 9 MB (HEVC 400 kb/s, limit przesyłania 10 MB).
 
 **Tagi:** blady wydruk zebra, drukarka zebra drukuje za jasno, słaby wydruk zebra, zebra kody kreskowe się nie skanują, zebra darkness ustawienia, zebra print speed, zebra taśma barwiąca wax resin, czyszczenie głowicy zebra ipa 99, zużyty wałek dociskowy zebra, zebra platen roller, zasilacz zebra zamiennik, zebra zd421 blady wydruk, zebra gk420 blady wydruk, zebra zt411 blady wydruk, części zamienne zebra sklep, serwis drukarek zebra
 
