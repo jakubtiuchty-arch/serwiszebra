@@ -27715,6 +27715,7 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-11-30', // poprawki wg dokumentacji Zebry: nawój CSO, szerokości taśm, Print Type, kalibracja ręczna, ~HQES
     readingTime: 10,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -27722,7 +27723,7 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
     tags: ['Ribbon Out', 'taśma', 'ribbon', 'błąd', 'czujnik', 'termotransfer', 'ZD421', 'ZD621', 'ZD220', 'ZD230', 'ZT411', 'ZT421', 'troubleshooting'],
     seo: {
       metaTitle: 'Błąd "Ribbon Out" w drukarce Zebra mimo taśmy – jak naprawić? [2026]',
-      metaDescription: 'Drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy? Sprawdź czujnik ribbona, tryb druku, kierunek nawoju. Poradnik dla ZD421, ZD621, ZD220, ZD230, ZT411.',
+      metaDescription: 'Drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy? Sprawdź tryb druku w drukarce i sterowniku, nawój CSO, rolkę odbiorczą, czujnik i kalibrację. Poradnik dla ZD421, ZD621, ZD220, ZD230, ZT411.',
       keywords: [
         'ribbon out zebra',
         'drukarka zebra ribbon out',
@@ -27750,127 +27751,127 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
       ]
     },
     content: `
-**Krótka odpowiedź:** Błąd "Ribbon Out" mimo włożonej taśmy w **80% przypadków** oznacza ustawiony tryb **Direct Thermal** zamiast Thermal Transfer. **Rozwiązanie:** Menu → Print → Print Method → Thermal Transfer, lub wyślij komendę ZPL: \`^XA^MTT^JUS^XZ\`
+**Krótka odpowiedź:** Komunikat **"Ribbon Out"** oznacza, że drukarka pracuje w trybie **Thermal Transfer** i nie wykrywa taśmy barwiącej. Drukujesz **bez taśmy** na etykietach termicznych? Przełącz tryb na **Direct Thermal** — w drukarce (\`^XA^MTD^JUS^XZ\`) **i w sterowniku**. Taśma **jest założona**? Sprawdź, czy jest nawinięta i napięta na rolce odbiorczej, czy ma barwnik na zewnątrz (nawój CSO), wyczyść czujnik i zrób **kalibrację ręczną z założoną taśmą**.
 
-> **⚠️ Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy?** To jeden z najczęstszych problemów w drukarkach termotransferowych Zebra ZD421, ZD621, ZD220, ZD230, ZT411, ZT421, ZT610. Przyczyn może być kilka – od złego trybu druku, przez brudny czujnik, po uszkodzony ribbon.
+> **⚠️ Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy?** To jeden z najczęstszych problemów w drukarkach termotransferowych Zebra ZD421t, ZD621t, ZD220t, ZD230t, GK420t, ZT411, ZT421 i ZT610. Przyczyn może być kilka — od złego trybu druku w drukarce lub sterowniku, przez źle założoną taśmę i brudny czujnik, po kalibrację zrobioną bez taśmy.
 
 ---
 
-## Statystyki – przyczyny błędu Ribbon Out
+## Jak wygląda błąd Ribbon Out?
 
-- **80%** przypadków – zły tryb druku (Direct Thermal zamiast Thermal Transfer)
-- **10%** przypadków – taśma założona odwrotnie lub nie podłączona do rolki odbiorczej
-- **8%** przypadków – brudny czujnik ribbona
-- **2%** przypadków – uszkodzony czujnik (wymaga serwisu)
+| Drukarka | Sygnał błędu |
+|----------|--------------|
+| **ZD621** (ekran) | Komunikat **RIBBON OUT** na wyświetlaczu |
+| **ZT411 / ZT421 / ZT610** | Komunikat **RIBBON OUT**, dioda STATUS świeci na czerwono, SUPPLIES miga na czerwono |
+| **ZD421t** | Dioda STATUS świeci na czerwono, SUPPLIES miga na czerwono |
+| **ZD220t / ZD230t** | Dioda STATUS miga na czerwono |
+| **GK420t** | Dioda miga na czerwono |
 
 ---
 
 ## Możliwe przyczyny błędu "Ribbon Out"
 
-| Przyczyna | Prawdopodobieństwo | Łatwość naprawy |
+| Przyczyna | Kiedy podejrzewać | Łatwość naprawy |
 |-----------|-------------------|-----------------|
-| **Zły tryb druku (Direct Thermal)** | ⭐⭐⭐⭐⭐ | Łatwa |
-| **Taśma założona odwrotnie** | ⭐⭐⭐⭐ | Łatwa |
-| **Brudny czujnik ribbona** | ⭐⭐⭐⭐ | Łatwa |
-| **Taśma nie na rolce odbiorczej** | ⭐⭐⭐ | Łatwa |
-| **Zły typ taśmy** | ⭐⭐ | Średnia |
-| **Uszkodzony czujnik** | ⭐ | Wymaga serwisu |
+| **Tryb Thermal Transfer przy druku bez taśmy** (w drukarce lub w sterowniku) | Drukujesz na etykietach termicznych bez taśmy | Łatwa |
+| **Taśma ślizga się na rolce odbiorczej** | Błąd pojawia się po kilku etykietach | Łatwa |
+| **Taśma nie dochodzi do czujnika albo się skończyła** | Błąd zaraz po założeniu taśmy | Łatwa |
+| **Odwrotny nawój taśmy (CSI zamiast CSO)** | Nowa taśma, często od innego producenta | Łatwa |
+| **Brudny czujnik taśmy** | Błąd pojawia się sporadycznie | Łatwa |
+| **Kalibracja bez taśmy lub pod inne etykiety** | Błąd po zmianie materiałów | Łatwa |
+| **Uszkodzony czujnik** | Błąd przy każdej taśmie, mimo wszystkich kroków | Wymaga serwisu |
 
 ---
 
-**1. Sprawdź tryb druku (najczęstsza przyczyna!)**
+**1. Sprawdź tryb druku — w drukarce i w sterowniku**
 
-*Problem:*
+*Dwa przypadki:*
 
-Drukarka jest ustawiona na **Direct Thermal** (druk termiczny bezpośredni), a powinna być na **Thermal Transfer** (termotransfer).
-
-W trybie Direct Thermal drukarka **nie szuka taśmy** – drukuje bezpośrednio na etykietach termicznych. Jeśli włożysz taśmę do drukarki w tym trybie, może pokazać "Ribbon Out" lub po prostu ją ignorować.
+- **Drukujesz bez taśmy** na etykietach termicznych, a drukarka zgłasza Ribbon Out → pracuje w trybie **Thermal Transfer** (termotransfer) i czeka na taśmę. Przełącz ją na **Direct Thermal** (druk termiczny).
+- **Drukujesz z taśmą barwiącą** → tryb musi być ustawiony na **Thermal Transfer**. Gdy taśma jest założona, a drukarka pracuje w trybie Direct Thermal, drukarki ZT pokazują ostrzeżenie **RIBBON IN** (taśma założona w trybie druku termicznego).
 
 *Jak sprawdzić tryb druku?*
 
-**Metoda 1: Etykieta konfiguracyjna**
+**Metoda 1: Etykieta konfiguracyjna** — znajdź linię **PRINT METHOD**:
+- **THERMAL-TRANS** — termotransfer (z taśmą)
+- **DIRECT-THERMAL** — druk termiczny (bez taśmy)
 
-Wydrukuj etykietę konfiguracyjną i znajdź linię:
-- **PRINT METHOD: THERMAL-TRANS** ✅ (termotransfer)
-- **PRINT METHOD: DIRECT-THERMAL** ❌ (druk bezpośredni)
+**Metoda 2: Komenda SGD** (Zebra Setup Utilities → Open Communication With Printer):
 
-**Metoda 2: Wyświetlacz (ZD621/ZT411/ZT421/ZT610)**
+    ! U1 getvar "ezpl.print_method"
 
-Menu → Print → Print Method
+Odpowiedź: **"thermal trans"** (termotransfer) albo **"direct thermal"** (druk termiczny).
 
-*Jak zmienić na Thermal Transfer?*
+*Jak zmienić tryb druku?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **Print** → **Print Method**
-2. Wybierz **Thermal Transfer**
-3. Zapisz
+**ZD621, ZT411, ZT421, ZT610, ZT620 (ekran dotykowy):**
+Menu → **Print** → **Print Quality** → **Print Type** → Thermal Transfer albo Direct Thermal
 
-**ZT411/ZT421/ZT610/ZT620:**
-1. Menu → **Print** → **Print Method**
-2. Wybierz **Thermal Trans**
-
-**ZD220/ZD230/ZD421 (bez wyświetlacza - przez ZPL):**
-
-Wyślij komendę ZPL:
+**ZD421, ZD220, ZD230, GK420 (bez wyświetlacza) — komenda ZPL:**
 
     ^XA^MTT^JUS^XZ
 
-Gdzie:
-- **^MTT** = Media Type Thermal Transfer
-- **^JUS** = Zapisz ustawienia
+(termotransfer, druk z taśmą) albo
+
+    ^XA^MTD^JUS^XZ
+
+(druk termiczny, bez taśmy). Gdzie:
+- **^MTT** = Thermal Transfer, **^MTD** = Direct Thermal
+- **^JUS** = zapisz ustawienia na stałe
 
 **Przez Zebra Setup Utilities:**
-1. Otwórz ZSU → wybierz drukarkę
-2. **Configure Printer Settings** → **Media**
-3. **Print Method** → **Thermal Transfer**
-4. **Apply**
+1. Wybierz drukarkę → **Configure Printer Settings**
+2. Przejdź **Next** przez okno rozmiaru etykiety oraz okno prędkości i zaczernienia
+3. W oknie nośnika ustaw **Print Mode**: Thermal Transfer albo Direct Thermal
+4. Dokończ kreator (**Finish**)
 
-> **💡 Wskazówka:** Po zmianie trybu zrób **kalibrację** drukarki!
+**W sterowniku ZDesigner (ważne!):**
+Preferencje drukowania → **Print Options** → **Printing mode**. Ustawienie sterownika nadpisuje ustawienie drukarki — jeśli w sterowniku zostanie Thermal Transfer, błąd wróci przy każdym wydruku z programu, mimo zmiany w menu drukarki.
+
+*Jakie masz etykiety? Test paznokciem:*
+
+Przeciągnij mocno paznokciem po etykiecie:
+- **Czarny ślad** — etykieta termiczna → Direct Thermal, bez taśmy
+- **Brak śladu** — etykieta wymaga taśmy → Thermal Transfer
 
 ---
 
-**2. Sprawdź kierunek założenia taśmy**
+**2. Sprawdź nawój taśmy — barwnik na zewnątrz (CSO)**
 
 *Problem:*
 
-Taśma (ribbon) jest założona **odwrotnie** – stroną barwiącą do góry zamiast do dołu.
+Drukarki Zebra używają taśm z barwnikiem **na zewnątrz rolki** (**CSO – Coated Side Out**). Taśma nawinięta odwrotnie (barwnik do środka, **CSI**) nie pasuje do standardowej drukarki — nie drukuje albo powoduje błędy.
 
-*Jak sprawdzić?*
+- **GK420t, ZD220t, ZD230t, ZT230** — wyłącznie taśma z barwnikiem na zewnątrz
+- **ZD421t, ZD621t** — taśmy Zebra z barwnikiem na zewnątrz
+- **ZT411, ZT421, ZT510, ZT610, ZT620** — standardowo barwnik na zewnątrz; taśmę z barwnikiem do środka założysz tylko po zamontowaniu opcjonalnego trzpienia
 
-**Test naklejki:**
-1. Odwiń kawałek taśmy
-2. Przyklej kawałek taśmy klejącej (np. scotch) do **zewnętrznej strony**
-3. Odklej
-4. Jeśli na taśmie klejącej **jest barwnik** – ta strona powinna być **skierowana do etykiety**
+*Test przylepny (procedura Zebry):*
+1. Przyklej róg etykiety do **zewnętrznej strony** rolki taśmy
+2. Oderwij etykietę
+3. **Barwnik na etykiecie** = barwnik na zewnątrz — taśma pasuje
+4. **Brak barwnika** = barwnik jest w środku — powtórz test na drugiej stronie dla pewności
 
-*Prawidłowe założenie:*
-
-| Model | Strona barwiąca |
-|-------|-----------------|
-| **ZD421t/ZD621t** | W DÓŁ (do etykiety) |
-| **ZD220/ZD230** | W DÓŁ (do etykiety) |
-| **ZT411/ZT421/ZT610/ZT620** | W DÓŁ (do etykiety) |
-| **ZT230/ZT510** | W DÓŁ (do etykiety) |
+*Test zarysowania (gdy nie masz pod ręką etykiet):*
+Odwiń kawałek taśmy, połóż go zewnętrzną stroną na kartce papieru i zarysuj paznokciem od wewnątrz. Ślad na kartce = barwnik na zewnątrz.
 
 *Typy nawoju taśmy:*
 
-| Typ | Opis | Zastosowanie |
-|-----|------|--------------|
-| **CSI (Coated Side In)** | Barwnik wewnątrz rolki | Większość drukarek Zebra |
-| **CSO (Coated Side Out)** | Barwnik na zewnątrz | Niektóre starsze modele |
+| Typ | Opis | Drukarki Zebra |
+|-----|------|----------------|
+| **CSO (Coated Side Out)** | Barwnik na zewnątrz rolki | **Standard w drukarkach Zebra** |
+| **CSI (Coated Side In)** | Barwnik wewnątrz rolki | Tylko ZT411, ZT421, ZT510, ZT610, ZT620 z opcjonalnym trzpieniem |
 
-> **⚠️ WAŻNE:** Sprawdź specyfikację swojej drukarki – większość Zebra wymaga **CSI** (barwnik wewnątrz).
+> **💡 Zasada:** Strona z barwnikiem zawsze dotyka etykiety.
 
 ---
 
-**3. Wyczyść czujnik ribbona**
+**3. Wyczyść czujnik taśmy**
 
 *Gdzie jest czujnik?*
 
-Czujnik ribbona znajduje się zazwyczaj:
-- **ZD421t/ZD621t/ZD220/ZD230:** Pod mechanizmem głowicy, z przodu
-- **ZT411/ZT421/ZT610/ZT620:** Przy wałku napędowym taśmy
-- **ZT230/ZT510:** Pod pokrywą, obok głowicy
+- **Drukarki biurkowe (ZD421t, ZD621t, ZD220t, ZD230t, GK420t):** czujnik jest w mechanizmie głowicy (w GK420t niewidoczny bez rozkręcania). Koniec taśmy drukarka rozpoznaje po **odblaskowym odcinku** na końcu taśm Zebra.
+- **Drukarki przemysłowe ZT:** czujnik jest przy głowicy, od strony wewnętrznej ściany mechanizmu — taśma musi przechodzić pod głowicą aż do tej ściany, inaczej czujnik jej nie widzi.
 
 *Jak wyczyścić?*
 
@@ -27878,100 +27879,103 @@ Czujnik ribbona znajduje się zazwyczaj:
 
 **Krok 2:** Otwórz pokrywę i wyjmij taśmę
 
-**Krok 3:** Zlokalizuj czujnik (mały element optyczny)
+**Krok 3:** Przedmuchaj okolice głowicy i czujników **sprężonym powietrzem z puszki** (nie używaj kompresora)
 
-**Krok 4:** Przetrzyj czujnik:
-- **Suchą** ściereczką bezpyłową
-- Lub **alkoholem izopropylowym (IPA 99%)** na patyczku
+**Krok 4:** Widoczny czujnik przetrzyj wacikiem **lekko** zwilżonym **alkoholem izopropylowym** (Zebra zaleca czystość min. 99,7%)
 
-**Krok 5:** Poczekaj 2 minuty na wyschnięcie
+**Krok 5:** Poczekaj, aż alkohol **całkowicie odparuje** — zbyt mokry wacik wydłuża schnięcie
 
 **Krok 6:** Załóż taśmę i włącz drukarkę
 
-> **💡 Wskazówka:** Czyść czujnik ribbona przy każdej wymianie taśmy – kurz i resztki barwnika mogą zakłócać odczyt.
+> **💡 Wskazówka:** Przy wymianie taśmy przedmuchaj okolice głowicy — pył z etykiet i drobinki barwnika zakłócają odczyt czujnika.
 
 ---
 
-**4. Sprawdź czy taśma jest na rolce odbiorczej**
+**4. Sprawdź założenie taśmy i rolkę odbiorczą**
 
 *Problem:*
 
-Taśma jest włożona, ale **nie jest nawinięta na rolkę odbiorczą** (take-up spindle).
+Taśma jest włożona, ale **nie jest nawinięta na rolkę odbiorczą** (take-up) albo ślizga się na niej — wtedy błąd pojawia się dopiero po kilku etykietach.
 
 *Rozwiązanie:*
 
-1. Odwiń ~20 cm taśmy z rolki
-2. Przełóż przez głowicę drukującą
-3. **Nawiń na rolkę odbiorczą** (2-3 obroty)
-4. Upewnij się, że taśma jest naprężona
-5. Zamknij pokrywę
+1. Odwiń ok. 20 cm taśmy z rolki
+2. Przełóż ją pod głowicą drukującą
+3. **Przymocuj do rolki odbiorczej** i nawiń kilka obrotów
+4. Upewnij się, że taśma jest **równo naprężona**, bez fałd
+5. W drukarkach ZT dosuń rolkę taśmy do końca trzpienia — taśma musi przechodzić pod głowicą aż do wewnętrznej ściany drukarki
+6. Zamknij pokrywę
+
+> **💡 Koniec rolki:** W drukarkach biurkowych odblaskowy odcinek na końcu taśmy Zebra oznacza, że taśma się skończyła — wtedy Ribbon Out jest prawidłowym komunikatem.
 
 ### Schemat prowadzenia taśmy:
 
     Rolka z taśmą (Supply)
            ↓
-    [Przez głowicę drukującą]
+    [Pod głowicą drukującą]
            ↓
     Rolka odbiorcza (Take-up)
 
 ---
 
-**5. Sprawdź typ i szerokość taśmy**
+**5. Sprawdź szerokość i typ taśmy**
 
-*Problem:*
+Zebra zaleca, aby taśma była **co najmniej tak szeroka jak etykieta** (razem z podkładem). Węższa taśma odsłania głowicę i przyspiesza jej zużycie.
 
-Taśma jest **za wąska** lub **niekompatybilna** z drukarką.
+*Szerokość taśmy wg specyfikacji Zebra:*
 
-*Minimalna szerokość taśmy:*
-
-| Model | Min. szerokość taśmy |
-|-------|---------------------|
-| **ZD421t/ZD621t** | Min. 33 mm |
-| **ZD220/ZD230** | Min. 33 mm |
-| **ZT411/ZT421** | Min. 25 mm (zależnie od czujnika) |
-| **ZT610/ZT620** | Min. 25 mm |
-| **ZT230/ZT510** | Min. 25 mm |
+| Model | Szerokość taśmy |
+|-------|-----------------|
+| **ZD421t / ZD621t** | 33–110 mm |
+| **ZD220t / ZD230t** | 33–110 mm |
+| **GK420t** | 33,8–109 mm |
+| **ZT230** | 51–110 mm |
+| **ZT411** | 51–110 mm |
+| **ZT421** | 51–174 mm |
+| **ZT510** | 20–110 mm |
+| **ZT610** | 20–110 mm |
+| **ZT620** | 51–170 mm |
 
 *Typy taśmy:*
 
 | Typ | Zastosowanie | Trwałość |
 |-----|--------------|----------|
-| **Wax** | Papier matowy, zwykłe etykiety | Niska |
-| **Wax/Resin** | Papier powlekany, syntetyczne | Średnia |
-| **Resin** | Folia, plastik, wysoka odporność | Wysoka |
-
-> **⚠️ UWAGA:** Użycie zbyt wąskiej taśmy może powodować błąd "Ribbon Out" – czujnik nie wykrywa taśmy.
+| **Wax** (woskowa) | Papier matowy, zwykłe etykiety | Niska |
+| **Wax/Resin** (woskowo-żywiczna) | Papier powlekany, syntetyczne | Średnia |
+| **Resin** (żywiczna) | Folia, plastik, wysoka odporność | Wysoka |
 
 ---
 
-**6. Kalibracja czujnika ribbona**
+**6. Kalibracja czujników — z założoną taśmą**
 
 *Kiedy kalibrować?*
 
-- Po zmianie typu taśmy
+- Po zmianie taśmy lub etykiet
 - Po czyszczeniu czujnika
-- Gdy błąd "Ribbon Out" pojawia się sporadycznie
+- Gdy drukarkę skalibrowano **bez taśmy** albo pod inne materiały
+
+> **⚠️ WAŻNE:** Kalibruj zawsze **z założoną taśmą i etykietami**. Drukarka skalibrowana bez taśmy potrafi zgłaszać Ribbon Out mimo prawidłowo założonej taśmy.
 
 *Jak skalibrować?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **Print** → **Sensors** → **Manual Calibration**
-2. Postępuj zgodnie z poleceniami kreatora — drukarka skalibruje czujnik nośnika i taśmy
+**ZD421 / ZD621 — kalibracja ręczna (czujnik etykiet i taśmy):**
+Przytrzymaj jednocześnie **PAUSE + FEED + CANCEL** przez 2 sekundy.
+(Samo **PAUSE + CANCEL** uruchamia SmartCal, który kalibruje czujnik etykiet — nie taśmy.)
 
-**ZD421 (bez wyświetlacza):**
-Przytrzymaj **PAUSE + CANCEL** przez 2 sekundy albo wyślij komendę: ~JC
+**ZD621 (ekran dotykowy):**
+Menu → **Print** → **Sensors** → **Manual Calibration** — postępuj według poleceń na ekranie.
 
-**ZD220/ZD230:**
-Przy włączonej drukarce przytrzymaj **FEED**: po pierwszym mignięciu trzymaj dalej i puść zaraz po serii dwóch mignięć. Możesz też wysłać komendę: ~JC
+**ZT411 / ZT421 / ZT610 / ZT620 (ekran dotykowy):**
+Menu → **Print** → **Sensors** → **Manual Calibration** → **Start Calibration**. W ZT610 i ZT620 możesz też przytrzymać **PAUSE + FEED + CANCEL** przez 2 sekundy.
 
-**ZT411/ZT421/ZT610/ZT620 (ekran dotykowy):**
-1. Menu → **Print** → **Sensors** → **Manual Calibration** → **Start Calibration**
+**ZD220 / ZD230 / GK420t:**
+Wyślij komendę ZPL \`~JC\` (np. przez Zebra Setup Utilities).
 
 **Komenda ZPL (uniwersalna):**
 
     ~JC
 
-Ta komenda uruchamia pełną kalibrację czujników.
+Według dokumentacji Zebry \`~JC\` mierzy długość etykiety i ustawia czujniki **nośnika i taśmy**.
 
 ---
 
@@ -27979,49 +27983,55 @@ Ta komenda uruchamia pełną kalibrację czujników.
 
 *Kiedy resetować?*
 
-Gdy inne metody nie pomagają – reset przywraca domyślne ustawienia czujników.
+Gdy kalibracja nie pomaga — przy złej kalibracji Zebra zaleca przywrócić ustawienia domyślne i powtórzyć kalibrację ręczną.
 
 *Jak zresetować?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **System** → **Factory Defaults**
-2. Potwierdź
+**ZD621 (ekran):** Menu → **System** → **Settings** → **Restore Defaults** → **Printer**
+
+**ZT411 / ZT421 / ZT610:** Menu → **System** → **Settings** → **Restore Defaults** → **Restore Printer**
 
 **ZD421 (bez wyświetlacza):**
-Wyłącz drukarkę, przytrzymaj PAUSE + FEED i włącz zasilanie
+Wyłącz drukarkę, przytrzymaj **PAUSE + FEED** i włącz zasilanie. (PAUSE + CANCEL przy włączaniu resetuje ustawienia sieci.)
 
-**ZD220/ZD230:**
-Przy włączonej drukarce przytrzymaj FEED i puść zaraz po serii trzech mignięć
+**ZD220 / ZD230:**
+Przy włączonej drukarce przytrzymaj **FEED** i puść zaraz po serii trzech mignięć.
 
 **Komenda ZPL:**
 
     ^XA^JUF^XZ
 
-(\`^XA^JUN^XZ\` resetuje tylko ustawienia sieci.)
+a potem zapis:
 
-> **⚠️ UWAGA:** Reset kasuje WSZYSTKIE ustawienia! Po resecie musisz ponownie skonfigurować drukarkę.
+    ^XA^JUS^XZ
+
+\`^JUF\` przywraca ustawienia fabryczne drukarki bez zmiany ustawień sieci (\`^XA^JUN^XZ\` resetuje tylko sieć). Bez \`^JUS\` przywrócone ustawienia znikną po wyłączeniu drukarki.
+
+> **⚠️ UWAGA:** Reset kasuje ustawienia drukarki (oprócz sieci). Po resecie ustaw tryb druku i zrób kalibrację ręczną z założoną taśmą.
 
 ---
 
 **8. Diagnostyka zaawansowana**
 
-*Sprawdź status czujnika ribbona:*
+*Sprawdź błędy drukarki:*
 
-Wyślij komendę ZPL:
+Wyślij komendę (Zebra Setup Utilities → Open Communication With Printer):
 
-    ! U1 getvar "device.sensor.ribbon"
+    ~HQES
 
-Odpowiedź:
-- **"ok"** – czujnik widzi taśmę
-- **"out"** – czujnik nie widzi taśmy
+W odpowiedzi linia **ERRORS** z wartością **00000002** oznacza Ribbon Out (brak taśmy).
 
 *Sprawdź tryb druku:*
 
-    ! U1 getvar "media.type"
+    ! U1 getvar "ezpl.print_method"
 
 Odpowiedź:
-- **"thermal-transfer"** – tryb termotransferowy ✅
-- **"direct-thermal"** – tryb bezpośredni (zmień!)
+- **"thermal trans"** — termotransfer ✅ (druk z taśmą)
+- **"direct thermal"** — druk termiczny (bez taśmy)
+
+*Profil czujników:*
+
+Komenda \`~JG\` drukuje profil czujników. W ZT610 i ZT620 wykres pokazuje linię **RIBBON** i próg **OUT** — przydaje się przy diagnozie w serwisie.
 
 ---
 
@@ -28034,11 +28044,11 @@ Odpowiedź:
 | **Błąd przy każdej taśmie** | Niezależnie od typu i producenta |
 | **Błąd po czyszczeniu** | Czujnik wyczyszczony, ale błąd pozostaje |
 | **Sporadyczne błędy** | Czasem działa, czasem nie (luźne połączenie) |
-| **Brak reakcji na kalibrację** | Kalibracja nie pomaga |
+| **Brak reakcji na kalibrację** | Kalibracja ręczna i reset nie pomagają |
 
 *Rozwiązanie:*
 
-Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
+Czujnik taśmy można wymienić – to stosunkowo tania naprawa.
 
 > **🔧 Zgłoś do serwisu:** [Formularz naprawy →](/#formularz)
 
@@ -28048,11 +28058,12 @@ Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
 
 | Problem | Sprawdź | Rozwiązanie |
 |---------|---------|-------------|
-| Ribbon Out zaraz po włożeniu taśmy | Tryb druku | Zmień na Thermal Transfer |
-| Ribbon Out po kilku etykietach | Naprężenie taśmy | Sprawdź rolkę odbiorczą |
+| Ribbon Out przy druku bez taśmy | Tryb druku w drukarce i sterowniku | Direct Thermal (\`^XA^MTD^JUS^XZ\`) |
+| Ribbon Out zaraz po włożeniu taśmy | Nawój, prowadzenie taśmy, kalibracja | Barwnik na zewnątrz, taśma pod głowicą do końca, kalibracja ręczna |
+| Ribbon Out po kilku etykietach | Naprężenie taśmy | Nawiń taśmę na rolkę odbiorczą |
 | Ribbon Out sporadycznie | Czujnik | Wyczyść czujnik |
-| Ribbon Out z każdą taśmą | Czujnik/tryb | Reset + kalibracja |
-| Ribbon Out tylko z wąską taśmą | Szerokość | Użyj szerszej taśmy |
+| Ribbon Out z każdą taśmą | Kalibracja, czujnik | Reset + kalibracja ręczna z taśmą, potem serwis |
+| RIBBON IN (ZT) | Tryb druku | Thermal Transfer przy druku z taśmą |
 
 ---
 
@@ -28060,30 +28071,36 @@ Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
 
 ### Dlaczego drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy?
 
-W **80% przypadków** przyczyną jest ustawiony tryb **Direct Thermal** zamiast Thermal Transfer. W tym trybie drukarka ignoruje taśmę i zgłasza błąd. Zmień tryb: Menu → Print → Print Method → Thermal Transfer lub wyślij komendę ZPL: \`^XA^MTT^JUS^XZ\`
+Najczęściej taśma nie jest nawinięta i napięta na rolce odbiorczej, ma barwnik po złej stronie (drukarki Zebra wymagają nawoju CSO — barwnik na zewnątrz), nie dochodzi pod głowicą do czujnika albo drukarkę skalibrowano bez taśmy. Sprawdź założenie taśmy, wyczyść czujnik i zrób kalibrację ręczną z założoną taśmą (\`~JC\`).
+
+### Drukuję bez taśmy, a drukarka pokazuje Ribbon Out — co zrobić?
+
+Drukarka pracuje w trybie Thermal Transfer i czeka na taśmę. Przełącz tryb na Direct Thermal: Menu → Print → Print Quality → Print Type (ZD621, ZT411) albo komendą ZPL \`^XA^MTD^JUS^XZ\`. Zmień tryb również w sterowniku (Preferencje drukowania → Print Options → Printing mode) — ustawienie sterownika nadpisuje drukarkę.
 
 ### Jak zmienić tryb druku z Direct Thermal na Thermal Transfer?
 
-**Z wyświetlaczem (ZD621, ZT411):** Menu → Print → Print Method → Thermal Transfer
+**Z wyświetlaczem (ZD621, ZT411, ZT421, ZT610):** Menu → Print → Print Quality → Print Type → Thermal Transfer
 
-**Bez wyświetlacza (ZD220, ZD230, ZD421):** Wyślij komendę ZPL przez Zebra Setup Utilities: \`^XA^MTT^JUS^XZ\`
+**Bez wyświetlacza (ZD220, ZD230, ZD421, GK420):** Wyślij komendę ZPL przez Zebra Setup Utilities: \`^XA^MTT^JUS^XZ\`
 
-### Jak sprawdzić czy taśma jest założona prawidłowo?
+Pamiętaj o tym samym ustawieniu w sterowniku ZDesigner.
 
-**Test naklejki:** Przyklej taśmę klejącą do zewnętrznej strony ribbona i odklej. Jeśli na taśmie klejącej jest barwnik – ta strona powinna być skierowana **w dół do etykiety**. Większość drukarek Zebra wymaga taśmy CSI (Coated Side In).
+### Jak sprawdzić, czy taśma jest założona prawidłowo?
 
-### Jak wyczyścić czujnik ribbona w drukarce Zebra?
+**Test przylepny:** Przyklej róg etykiety do zewnętrznej strony rolki taśmy i oderwij. Jeśli na etykiecie jest barwnik — taśma ma barwnik na zewnątrz (CSO), czyli taki, jakiego wymagają drukarki Zebra. Strona z barwnikiem musi dotykać etykiety.
+
+### Jak wyczyścić czujnik taśmy w drukarce Zebra?
 
 1. Wyłącz drukarkę i odłącz zasilanie
 2. Otwórz pokrywę i wyjmij taśmę
-3. Zlokalizuj czujnik (mały element optyczny pod głowicą)
-4. Przetrzyj alkoholem izopropylowym (IPA 99%) na patyczku
-5. Poczekaj 2 minuty na wyschnięcie
+3. Przedmuchaj okolice głowicy sprężonym powietrzem z puszki
+4. Widoczny czujnik przetrzyj wacikiem lekko zwilżonym alkoholem izopropylowym (min. 99,7%)
+5. Poczekaj, aż alkohol całkowicie odparuje
 6. Załóż taśmę i włącz drukarkę
 
 ### Jaka szerokość taśmy do drukarki Zebra ZD421 / ZD621?
 
-Drukarki ZD421 i ZD621 obsługują taśmy o szerokości **33-110 mm**. Taśma powinna być **szersza niż etykieta** o minimum 5 mm, aby zapewnić pełne pokrycie wydruku.
+Drukarki ZD421t i ZD621t obsługują taśmy o szerokości **33–110 mm**. Taśma powinna być **co najmniej tak szeroka jak etykieta** (z podkładem) — węższa przyspiesza zużycie głowicy.
 
 ### Czy mogę drukować bez taśmy w drukarce Zebra?
 
@@ -28095,15 +28112,20 @@ Tak, ale tylko na **etykietach termicznych** (z powłoką termoczułą) w trybie
 
 ### Czy mogę użyć taśmy innego producenta niż Zebra?
 
-Tak, ale upewnij się że:
-- Szerokość jest odpowiednia dla drukarki
-- Typ nawoju (CSI/CSO) pasuje do modelu
+Tak, ale upewnij się, że:
+- Szerokość jest odpowiednia dla drukarki i etykiety
+- Taśma ma barwnik na zewnątrz (CSO)
+- W drukarkach biurkowych ma odblaskowy odcinek na końcu — po nim drukarka rozpoznaje koniec taśmy
 - Jakość jest wystarczająca (tanie taśmy = słaba jakość druku)
 
 ### Co oznacza CSI i CSO w taśmach termotransferowych?
 
-- **CSI (Coated Side In)** – barwnik wewnątrz rolki, **wymagany przez większość drukarek Zebra**
-- **CSO (Coated Side Out)** – barwnik na zewnątrz rolki, dla niektórych starszych modeli
+- **CSO (Coated Side Out)** – barwnik na zewnątrz rolki, **standard w drukarkach Zebra**
+- **CSI (Coated Side In)** – barwnik wewnątrz rolki; w drukarkach Zebra tylko w ZT411, ZT421, ZT510, ZT610 i ZT620 z opcjonalnym trzpieniem
+
+### Co oznacza komunikat RIBBON IN?
+
+Taśma jest założona, ale drukarka pracuje w trybie druku termicznego (Direct Thermal). Jeśli drukujesz z taśmą, przełącz tryb na Thermal Transfer.
 
 ### Ile kosztuje wymiana czujnika ribbona w drukarce Zebra?
 
@@ -28111,7 +28133,7 @@ Orientacyjnie **200-400 zł** za część + robociznę. W autoryzowanym serwisie
 
 ### Błąd Ribbon Out pojawia się po kilku etykietach – co robić?
 
-Sprawdź czy taśma jest prawidłowo podłączona do **rolki odbiorczej** (take-up spindle). Jeśli taśma nie nawija się, czujnik po chwili zgłosi błąd. Upewnij się też, że naprężenie taśmy jest prawidłowe.
+Sprawdź, czy taśma jest prawidłowo przymocowana do **rolki odbiorczej** (take-up) i równo naprężona. Jeśli taśma się ślizga, czujnik po chwili zgłosi błąd.
 
 ---
 
@@ -28119,13 +28141,13 @@ Sprawdź czy taśma jest prawidłowo podłączona do **rolki odbiorczej** (take-
 
 | # | Krok | Sprawdzone? |
 |---|------|-------------|
-| 1 | Sprawdź tryb druku (Thermal Transfer) | ⬜ |
-| 2 | Sprawdź kierunek taśmy (barwnik w dół) | ⬜ |
-| 3 | Sprawdź czy taśma jest na rolce odbiorczej | ⬜ |
-| 4 | Wyczyść czujnik ribbona | ⬜ |
+| 1 | Sprawdź tryb druku w drukarce i w sterowniku | ⬜ |
+| 2 | Sprawdź nawój taśmy (barwnik na zewnątrz, do etykiety) | ⬜ |
+| 3 | Sprawdź, czy taśma jest na rolce odbiorczej i napięta | ⬜ |
+| 4 | Wyczyść czujnik taśmy | ⬜ |
 | 5 | Sprawdź szerokość taśmy | ⬜ |
-| 6 | Skalibruj drukarkę (~JC) | ⬜ |
-| 7 | Reset do fabrycznych (^JUF) | ⬜ |
+| 6 | Zrób kalibrację ręczną z założoną taśmą (~JC) | ⬜ |
+| 7 | Reset do fabrycznych (^JUF + ^JUS) i ponowna kalibracja | ⬜ |
 | 8 | **Jeśli błąd pozostaje → SERWIS** | ⬜ |
 
 ---
@@ -28140,7 +28162,7 @@ Błąd "Ribbon Out" nie ustępuje mimo wszystkich prób w Twojej drukarce Zebra 
 
 Jako **autoryzowany serwis Zebra** pomożemy Ci:
 - Zdiagnozować problem zdalnie
-- Wymienić czujnik ribbona
+- Wymienić czujnik taśmy
 - Skonfigurować drukarkę
 - Dobrać odpowiednią taśmę
 `
