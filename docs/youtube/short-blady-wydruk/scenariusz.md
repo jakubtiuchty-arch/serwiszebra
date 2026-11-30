@@ -9,7 +9,7 @@
 
 ## Zmienione względem pomysłu Jakuba
 
-1. Pierwsze zdanie to pytanie z „Czy”: „Czy twoja drukarka Zebra drukuje coraz bladziej…”.
+1. Pierwsze zdanie to pytanie z „Czy”: „Czy twoja drukarka Zebra drukuje coraz bardziej blado…”.
 2. „Podkręcanie Darkness” → „podniesienie zaczernienia” (lektor nie czyta angielskiej nazwy, która ma polski odpowiednik; Darkness zostaje na planszy).
 3. „Śliski” → „wyślizgany”, jak na planszy w filmie.
 4. Tytuł „Sprawdź 1 rzecz” → „Sprawdź 2 rzeczy”, bo Short pokazuje dwie (zasilacz i wałek).
@@ -19,7 +19,7 @@
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:08 | **s01** | Czy twoja drukarka Zebra drukuje coraz bladziej, a podniesienie zaczernienia w sterowniku nic nie daje? Sprawdź dwie rzeczy, zanim kupisz nową głowicę. |
+| 0:00–0:08 | **s01** | Czy twoja drukarka Zebra drukuje coraz bardziej blado, a podniesienie zaczernienia w sterowniku nic nie daje? Sprawdź dwie rzeczy, zanim kupisz nową głowicę. |
 | 0:08–0:19 | **s02** | Pierwsza, zaskakująco częsta w biurkowych GK420 i ZD421: nieoryginalny zasilacz. Tani zamiennik nie trzyma mocy przy szybszym druku i głowica się nie dogrzewa. |
 | 0:19–0:28 | **s03** | Druga: gumowy wałek dociskowy pod głowicą. Jeśli jest twardy, wyślizgany albo ma rowki, wydruk robi się blady i rozmazany, a przy okazji niszczysz głowicę. |
 | 0:28–0:37 | **s04** | Wszystkie pięć przyczyn bladego wydruku oraz linki do oryginalnych wałków, zasilaczy i głowic w naszym sklepie masz w powiązanym filmie. |
@@ -29,7 +29,9 @@
 **Tytuł:**
 Drukarka Zebra drukuje blado? Sprawdź 2 rzeczy, zanim kupisz głowicę #Shorts
 
-**Powiązany film:** https://youtu.be/yZccBbO3CcE — w Studio: Elementy filmu → „Podobny film”. Wybór pokazuje tylko filmy już publiczne, więc do podpięcia po publikacji filmu (30.11.2026 18:00). Strzałka na planszy s04 wskazuje ten link pod Shortem.
+**Wgrany 30.11.2026, publikacja wtorek 1.12.2026 8:00: https://youtube.com/shorts/rYJpCrktMjM** — tytuł, opis, 8 tagów, język polski, napisy PL. Lektor s01 poprawiony 30.11 (Jakub: „coraz bladziej” → „coraz bardziej blado”, także podpis na planszy).
+
+**Powiązany film:** https://youtu.be/yZccBbO3CcE — w Studio: Elementy filmu → „Podobny film”. Wybór pokazuje tylko filmy już publiczne, więc podpina go zadanie zaplanowane na 30.11.2026 18:20 (`short-blady-wydruk-podobny-film`), przed publikacją Shorta. Strzałka na planszy s04 wskazuje ten link pod Shortem.
 
 **Opis:**
 
