@@ -26183,12 +26183,21 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
     title: 'Jak zainstalować sterowniki Zebra w Windows 11? Rozwiązywanie problemów [2026]',
     excerpt: 'Drukarka Zebra nie działa w Windows 11? Instrukcja instalacji sterowników ZDesigner krok po kroku. Rozwiązania dla problemów z aktualizacją KB5055528, offline, brak sterownika.',
     coverImage: '/blog/sterowniki-zebra-windows-11-zdesigner.jpeg',
+    filmy: [{
+      youtubeId: 'Lc2o_B-rxp4',
+      tytul: 'Sterowniki Zebra Windows 11 – instalacja ZDesigner v10 vs v5 i naprawa po aktualizacji',
+      opis: 'Animowany poradnik serwis-zebry.pl: który sterownik wybrać (ZDesigner v10 dla drukarek Link-OS z serii ZD, ZT, ZQ albo v5 dla GK420, GC420, GT800, LP 2844), instalacja krok po kroku, naprawa po aktualizacji Windows 11 („Sterownik jest niedostępny”), drukarka offline (Bufor wydruku, port) oraz krzaki i puste etykiety (Generic / Text Only, rozdzielczość, język ZPL).',
+      kadr: '/wideo/sterowniki-zebra-windows-11.jpg',
+      czas: 'PT3M1S',
+      dodano: '2026-12-01T12:00:00+01:00',
+      podpis: 'Film: sterowniki Zebra w Windows 11 — v10 czy v5, instalacja i naprawa (3:01).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-01',
     readingTime: 12,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26224,6 +26233,10 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 **Krótka odpowiedź:** Aby zainstalować sterowniki Zebra w Windows 11, pobierz **ZDesigner v10** z [naszej strony](/sterowniki) i uruchom instalator jako administrator. Wyjątek: drukarki sprzed Link-OS (GK420d, GK420t, GC420d, GC420t, GT800, LP2844) wymagają **ZDesigner v5** — v10 ich nie obsługuje. Jeśli drukarka przestała działać po aktualizacji Windows, zacznij od czystej reinstalacji sterownika (punkt 6).
 
 > **⚠️ Drukarka Zebra nie działa po aktualizacji Windows 11?** Po aktualizacji systemu (np. KB5055528 albo przejściu na wersję 24H2) drukarka potrafi zniknąć z listy albo pokazać status „Sterownik jest niedostępny” (Driver unavailable). Ten poradnik pokaże Ci jak zainstalować sterowniki ZDesigner krok po kroku i rozwiązać najczęstsze błędy.
+
+Wolisz instrukcję na wideo (3:01)? Pokazujemy po kolei: który sterownik wybrać (ZDesigner v10 czy v5), instalację krok po kroku, naprawę po aktualizacji Windows 11, drukarkę offline oraz krzaki i puste etykiety.
+
+{{film:Lc2o_B-rxp4}}
 
 ---
 
