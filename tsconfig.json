@@ -23,5 +23,5 @@
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", "wideo"]
+  "exclude": ["node_modules", "wideo", "apps/diagnostics-mcp"]
 }

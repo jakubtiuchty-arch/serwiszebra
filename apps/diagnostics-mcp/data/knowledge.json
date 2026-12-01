@@ -1,0 +1,886 @@
+{
+  "version": 1,
+  "provenance": {
+    "repository": "jakubtiuchty-arch/serwiszebra",
+    "manualPath": "lib/polish-manuals.ts",
+    "videoPath": "app/poradniki-wideo/page.tsx",
+    "sourceSha256": "2a657497e7bd7010f58ceb64aae99e1c7d0f61fb87b3bcc444bfc1d1f3449d69",
+    "reviewStatus": "pilot_technician_review_required"
+  },
+  "models": [
+    {
+      "model": "ZD421D",
+      "family": "ZD421",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421d",
+      "sourceDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)",
+      "sections": [
+        {
+          "id": "guide:zd421d:5dbe06ecd551",
+          "title": "ZD421d — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n\n> **WAŻNE:** Drukarka ZD421d wymaga materiałów **termoczułych** (direct thermal). Sprawdź czy materiał reaguje na ciepło – przesuń paznokciem po powierzchni. Jeśli pojawi się ciemny ślad, materiał jest odpowiedni."
+        },
+        {
+          "id": "guide:zd421d:0c69ec12a779",
+          "title": "ZD421d — Procedura ładowania",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd421d:11feda169eee",
+          "title": "ZD421d — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i w stanie gotowości (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj jednocześnie **PAUSE + CANCEL** przez **2 sekundy**\n3. Zwolnij przyciski\n4. Drukarka automatycznie wysunie kilka etykiet i wykona kalibrację\n5. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd421d:f20874c6d742",
+          "title": "ZD421d — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa\n2. Naciśnij i przytrzymaj **FEED + CANCEL** przez **2 sekundy**\n3. Drukarka wydrukuje raport konfiguracji"
+        },
+        {
+          "id": "guide:zd421d:d6f84771bf4d",
+          "title": "ZD421d — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd421d:d56fcd3a097a",
+          "title": "ZD421d — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd421d:c5a4dd85c4b1",
+          "title": "ZD421d — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (99,7%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)"
+        },
+        {
+          "id": "guide:zd421d:3fd0efcf7080",
+          "title": "ZD421d — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        },
+        {
+          "id": "guide:zd421d:0de5b81bc33e",
+          "title": "ZD421d — Czyszczenie czujników",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj czujniki (ruchomy czujnik pod materiałem i górny czujnik)\n3. Delikatnie przedmuchaj sprężonym powietrzem\n4. Przetrzyj patyczkiem nasączonym alkoholem\n5. Poczekaj aż wyschnie"
+        }
+      ]
+    },
+    {
+      "model": "ZD421T",
+      "family": "ZD421",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421t",
+      "sourceDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)",
+      "sections": [
+        {
+          "id": "guide:zd421t:5dbe06ecd551",
+          "title": "ZD421t — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n- **Etykiety papierowe, foliowe i syntetyczne**"
+        },
+        {
+          "id": "guide:zd421t:0c69ec12a779",
+          "title": "ZD421t — Procedura ładowania etykiet",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania etykiet\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd421t:1042db327cfe",
+          "title": "ZD421t — Typy ribbonów Zebra",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Typy ribbonów Zebra\n\n| Typ ribbonu | Zastosowanie |\n|-------------|--------------|\n| **Performance Wax** | Etykiety papierowe |\n| **Premium Wax/Resin** | Etykiety papierowe powlekane |\n| **Performance Resin** | Etykiety syntetyczne |\n| **Premium Resin** | Etykiety foliowe i syntetyczne |"
+        },
+        {
+          "id": "guide:zd421t:3a9e9d2cc193",
+          "title": "ZD421t — Procedura ładowania ribbonu",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Procedura ładowania ribbonu\n\n1. **Przygotuj ribbon** – usuń opakowanie i taśmę zabezpieczającą\n\n2. **Załóż pustą gilzę na górny trzpień (odbiorczy)**\n   - Umieść gilzę na prawym trzpieniu sprężynowym\n   - Wyrównaj nacięcia gilzy z wypustkami trzpienia\n   - Obróć gilzę aż zatrzaśnie się na miejscu\n\n3. **Załóż rolkę ribbonu na dolny trzpień (podający)**\n   - Ribbon powinien odwijać się od spodu rolki\n   - Wyrównaj nacięcia i obróć aż zatrzaśnie\n\n4. **Przewlecz ribbon pod głowicą**\n   - Przeprowadź ribbon pod głowicą drukującą\n   - Przymocuj początek ribbonu do gilzy odbiorczej (użyj taśmy klejącej lub samoprzylepnego paska na ribbonie)\n\n5. **Usuń luz**\n   - Obróć górną gilzę zgodnie z kierunkiem nawijania aż ribbon będzie napięty\n\n6. **Zamknij pokrywę** – dociśnij aż zatrzaśnie\n\n7. **Naciśnij FEED** – drukarka wysunie ok. 20 cm materiału, wyrównując ribbon"
+        },
+        {
+          "id": "guide:zd421t:519f647557a9",
+          "title": "ZD421t — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i w stanie gotowości (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj jednocześnie **PAUSE + CANCEL** przez **2 sekundy**\n3. Zwolnij przyciski\n4. Drukarka automatycznie wysunie kilka etykiet i wykona kalibrację\n5. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd421t:ac75d00d9277",
+          "title": "ZD421t — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa\n2. Naciśnij i przytrzymaj **FEED + CANCEL** przez **2 sekundy**\n3. Drukarka wydrukuje raport konfiguracji\n4. Sprawdź czy **PRINT METHOD = THERMAL-TRANS**"
+        },
+        {
+          "id": "guide:zd421t:5a3ee62601a9",
+          "title": "ZD421t — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd421t:a73a63aee31b",
+          "title": "ZD421t — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** lub przy wymianie ribbonu |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd421t:136beda0e0d2",
+          "title": "ZD421t — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (99,7%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)"
+        },
+        {
+          "id": "guide:zd421t:61721e756df9",
+          "title": "ZD421t — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        },
+        {
+          "id": "guide:zd421t:8c17edbba66b",
+          "title": "ZD421t — Czyszczenie czujników",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj czujniki (ruchomy czujnik pod materiałem i górny czujnik)\n3. Delikatnie przedmuchaj sprężonym powietrzem\n4. Przetrzyj patyczkiem nasączonym alkoholem\n5. Poczekaj aż wyschnie"
+        }
+      ]
+    },
+    {
+      "model": "ZD220D",
+      "family": "ZD220",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd220d",
+      "sourceDocument": "Zebra ZD200 Series User Guide",
+      "sections": [
+        {
+          "id": "guide:zd220d:5dbe06ecd551",
+          "title": "ZD220d — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n\n> **WAŻNE:** Drukarka ZD220d wymaga materiałów **termoczułych** (direct thermal). Sprawdź czy materiał reaguje na ciepło – przesuń paznokciem po powierzchni. Jeśli pojawi się ciemny ślad, materiał jest odpowiedni."
+        },
+        {
+          "id": "guide:zd220d:0c69ec12a779",
+          "title": "ZD220d — Procedura ładowania",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik na spodzie materiału\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd220d:11feda169eee",
+          "title": "ZD220d — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i gotowa (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj przycisk **FEED**\n3. Po około 2 sekundach wskaźnik STATUS mignie raz – trzymaj dalej\n4. Gdy STATUS mignie **dwa razy**, od razu puść przycisk. Nie czekaj na trzecie mignięcie – trzy mignięcia przywracają **ustawienia fabryczne**\n5. Drukarka wysunie kilka etykiet i wykona kalibrację\n6. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd220d:f20874c6d742",
+          "title": "ZD220d — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa (STATUS = zielony)\n2. Naciśnij i przytrzymaj **FEED** przez około 2 sekundy\n3. Gdy wskaźnik STATUS mignie raz, od razu puść przycisk\n4. Drukarka wydrukuje raport konfiguracji"
+        },
+        {
+          "id": "guide:zd220d:d6f84771bf4d",
+          "title": "ZD220d — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd220d:d56fcd3a097a",
+          "title": "ZD220d — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd220d:c5a4dd85c4b1",
+          "title": "ZD220d — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (90%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)\n\n> **Uwaga:** Nie używaj sprężarki powietrza – może wprowadzić zanieczyszczenia do drukarki."
+        },
+        {
+          "id": "guide:zd220d:3fd0efcf7080",
+          "title": "ZD220d — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        },
+        {
+          "id": "guide:zd220d:0de5b81bc33e",
+          "title": "ZD220d — Czyszczenie czujników",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj ruchomy czujnik (pod ścieżką materiału)\n3. **Nie czyść okienka czujnika** – czyść tylko kanał, w którym się przesuwa\n4. Delikatnie przedmuchaj sprężonym powietrzem\n5. Poczekaj aż wyschnie"
+        }
+      ]
+    },
+    {
+      "model": "ZD220T",
+      "family": "ZD220",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd220t",
+      "sourceDocument": "Zebra ZD200 Series User Guide",
+      "sections": [
+        {
+          "id": "guide:zd220t:5dbe06ecd551",
+          "title": "ZD220t — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n- **Etykiety papierowe, foliowe i syntetyczne**"
+        },
+        {
+          "id": "guide:zd220t:0c69ec12a779",
+          "title": "ZD220t — Procedura ładowania",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd220t:1042db327cfe",
+          "title": "ZD220t — Typy ribbonów Zebra",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Typy ribbonów Zebra\n\n| Typ ribbonu | Zastosowanie |\n|-------------|--------------|\n| **Performance Wax** | Etykiety papierowe |\n| **Premium Wax/Resin** | Etykiety papierowe powlekane |\n| **Performance Resin** | Etykiety syntetyczne (maks. 6 ips) |\n| **Premium Resin** | Etykiety foliowe i syntetyczne (maks. 4 ips) |"
+        },
+        {
+          "id": "guide:zd220t:3a9e9d2cc193",
+          "title": "ZD220t — Procedura ładowania ribbonu",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Procedura ładowania ribbonu\n\n1. **Przygotuj ribbon** – usuń opakowanie i taśmę zabezpieczającą\n\n2. **Sprawdź nacięcia na gilzach** – ribbony Zebra mają nacięcia po obu stronach gilzy\n\n3. **Załóż pustą gilzę na górny trzpień (odbiorczy)**\n   - Umieść gilzę na prawym trzpieniu sprężynowym\n   - Wyrównaj nacięcia gilzy z wypustkami trzpienia\n   - Obróć gilzę aż zatrzaśnie się na miejscu\n\n4. **Załóż rolkę ribbonu na dolny trzpień (podający)**\n   - Ribbon powinien odwijać się od spodu rolki\n   - Wyrównaj nacięcia i obróć aż zatrzaśnie\n\n5. **Przewlecz ribbon pod głowicą**\n   - Przeprowadź ribbon pod głowicą drukującą\n   - Przymocuj początek ribbonu do gilzy odbiorczej (użyj taśmy klejącej lub samoprzylepnego paska na ribbonie)\n\n6. **Usuń luz** – obróć górną gilzę (kierunek: góra do tyłu) aż ribbon będzie napięty\n\n7. **Zamknij pokrywę** – dociśnij aż zatrzaśnie\n\n8. **Naciśnij FEED** – drukarka wysunie ok. 20 cm materiału, wyrównując ribbon"
+        },
+        {
+          "id": "guide:zd220t:519f647557a9",
+          "title": "ZD220t — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i gotowa (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj przycisk **FEED**\n3. Po około 2 sekundach wskaźnik STATUS mignie raz – trzymaj dalej\n4. Gdy STATUS mignie **dwa razy**, od razu puść przycisk. Nie czekaj na trzecie mignięcie – trzy mignięcia przywracają **ustawienia fabryczne**\n5. Drukarka wysunie kilka etykiet i wykona kalibrację\n6. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd220t:ac75d00d9277",
+          "title": "ZD220t — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa (STATUS = zielony)\n2. Naciśnij i przytrzymaj **FEED** przez około 2 sekundy\n3. Gdy wskaźnik STATUS mignie raz, od razu puść przycisk\n4. Drukarka wydrukuje raport konfiguracji\n5. Sprawdź, czy **PRINT METHOD = THERMAL-TRANS**"
+        },
+        {
+          "id": "guide:zd220t:5a3ee62601a9",
+          "title": "ZD220t — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd220t:a73a63aee31b",
+          "title": "ZD220t — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** lub przy wymianie ribbonu |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd220t:136beda0e0d2",
+          "title": "ZD220t — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (90%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)"
+        },
+        {
+          "id": "guide:zd220t:61721e756df9",
+          "title": "ZD220t — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        }
+      ]
+    },
+    {
+      "model": "ZD230D",
+      "family": "ZD230",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd230d",
+      "sourceDocument": "Zebra ZD200 Series User Guide",
+      "sections": [
+        {
+          "id": "guide:zd230d:5dbe06ecd551",
+          "title": "ZD230d — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n\n> **WAŻNE:** Drukarka ZD230d wymaga materiałów **termoczułych** (direct thermal). Sprawdź czy materiał reaguje na ciepło – przesuń paznokciem po powierzchni. Jeśli pojawi się ciemny ślad, materiał jest odpowiedni."
+        },
+        {
+          "id": "guide:zd230d:0c69ec12a779",
+          "title": "ZD230d — Procedura ładowania",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd230d:11feda169eee",
+          "title": "ZD230d — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i gotowa (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj przycisk **FEED**\n3. Po około 2 sekundach wskaźnik STATUS mignie raz – trzymaj dalej\n4. Gdy STATUS mignie **dwa razy**, od razu puść przycisk. Nie czekaj na trzecie mignięcie – trzy mignięcia przywracają **ustawienia fabryczne**\n5. Drukarka wysunie kilka etykiet i wykona kalibrację\n6. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd230d:f20874c6d742",
+          "title": "ZD230d — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa (STATUS = zielony)\n2. Naciśnij i przytrzymaj **FEED** przez około 2 sekundy\n3. Gdy wskaźnik STATUS mignie raz, od razu puść przycisk\n4. Drukarka wydrukuje raport konfiguracji i raport sieciowy"
+        },
+        {
+          "id": "guide:zd230d:d6f84771bf4d",
+          "title": "ZD230d — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd230d:d56fcd3a097a",
+          "title": "ZD230d — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd230d:c5a4dd85c4b1",
+          "title": "ZD230d — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (90%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)"
+        },
+        {
+          "id": "guide:zd230d:3fd0efcf7080",
+          "title": "ZD230d — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        }
+      ]
+    },
+    {
+      "model": "ZD230T",
+      "family": "ZD230",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zd230t",
+      "sourceDocument": "Zebra ZD200 Series User Guide",
+      "sections": [
+        {
+          "id": "guide:zd230t:5dbe06ecd551",
+          "title": "ZD230t — Obsługiwane typy materiałów",
+          "topics": [
+            "media"
+          ],
+          "content": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n- **Etykiety papierowe, foliowe i syntetyczne**"
+        },
+        {
+          "id": "guide:zd230t:0c69ec12a779",
+          "title": "ZD230t — Procedura ładowania",
+          "topics": [
+            "media"
+          ],
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+        },
+        {
+          "id": "guide:zd230t:1042db327cfe",
+          "title": "ZD230t — Typy ribbonów Zebra",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Typy ribbonów Zebra\n\n| Typ ribbonu | Zastosowanie |\n|-------------|--------------|\n| **Performance Wax** | Etykiety papierowe |\n| **Premium Wax/Resin** | Etykiety papierowe powlekane |\n| **Performance Resin** | Etykiety syntetyczne (maks. 6 ips) |\n| **Premium Resin** | Etykiety foliowe i syntetyczne (maks. 4 ips) |"
+        },
+        {
+          "id": "guide:zd230t:3a9e9d2cc193",
+          "title": "ZD230t — Procedura ładowania ribbonu",
+          "topics": [
+            "ribbon"
+          ],
+          "content": "### Procedura ładowania ribbonu\n\n1. **Przygotuj ribbon** – usuń opakowanie i taśmę zabezpieczającą\n\n2. **Sprawdź nacięcia na gilzach** – ribbony Zebra mają nacięcia po obu stronach gilzy\n\n3. **Załóż pustą gilzę na górny trzpień (odbiorczy)**\n   - Umieść gilzę na prawym trzpieniu sprężynowym\n   - Wyrównaj nacięcia gilzy z wypustkami trzpienia\n   - Obróć gilzę aż zatrzaśnie się na miejscu\n\n4. **Załóż rolkę ribbonu na dolny trzpień (podający)**\n   - Ribbon powinien odwijać się od spodu rolki\n   - Wyrównaj nacięcia i obróć aż zatrzaśnie\n\n5. **Przewlecz ribbon pod głowicą**\n   - Przeprowadź ribbon pod głowicą drukującą\n   - Przymocuj początek ribbonu do gilzy odbiorczej\n\n6. **Usuń luz** – obróć górną gilzę (kierunek: góra do tyłu) aż ribbon będzie napięty\n\n7. **Zamknij pokrywę** – dociśnij aż zatrzaśnie\n\n8. **Naciśnij FEED** – drukarka wysunie ok. 20 cm materiału, wyrównując ribbon"
+        },
+        {
+          "id": "guide:zd230t:519f647557a9",
+          "title": "ZD230t — Procedura",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Procedura\n\n1. Upewnij się, że drukarka jest włączona i gotowa (**STATUS = zielony**)\n2. Naciśnij i przytrzymaj przycisk **FEED**\n3. Po około 2 sekundach wskaźnik STATUS mignie raz – trzymaj dalej\n4. Gdy STATUS mignie **dwa razy**, od razu puść przycisk. Nie czekaj na trzecie mignięcie – trzy mignięcia przywracają **ustawienia fabryczne**\n5. Drukarka wysunie kilka etykiet i wykona kalibrację\n6. Po zakończeniu wskaźnik STATUS zaświeci na zielono"
+        },
+        {
+          "id": "guide:zd230t:ac75d00d9277",
+          "title": "ZD230t — Druk testowy (raport konfiguracji)",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Druk testowy (raport konfiguracji)\n\n1. Drukarka musi być włączona i gotowa (STATUS = zielony)\n2. Naciśnij i przytrzymaj **FEED** przez około 2 sekundy\n3. Gdy wskaźnik STATUS mignie raz, od razu puść przycisk\n4. Drukarka wydrukuje raport konfiguracji i raport sieciowy\n5. Sprawdź, czy **PRINT METHOD = THERMAL-TRANS**"
+        },
+        {
+          "id": "guide:zd230t:5a3ee62601a9",
+          "title": "ZD230t — Weryfikacja",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Weryfikacja\n\nNaciśnij **FEED** - powinna wysunąć się **dokładnie jedna etykieta**. Jeśli drukarka przewija więcej etykiet - powtórz kalibrację."
+        },
+        {
+          "id": "guide:zd230t:a73a63aee31b",
+          "title": "ZD230t — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n| Element | Częstotliwość |\n|---------|---------------|\n| Głowica drukująca | **Co 5 rolek materiału** lub przy wymianie ribbonu |\n| Ścieżka materiału | W razie potrzeby |\n| Czujniki | W razie problemów z detekcją |\n| Wałek napędowy | W razie potrzeby |"
+        },
+        {
+          "id": "guide:zd230t:136beda0e0d2",
+          "title": "ZD230t — Potrzebne materiały",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (90%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)"
+        },
+        {
+          "id": "guide:zd230t:61721e756df9",
+          "title": "ZD230t — Czyszczenie głowicy drukującej",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+        }
+      ]
+    },
+    {
+      "model": "ZT411",
+      "family": "ZT411",
+      "url": "https://www.serwis-zebry.pl/instrukcje/zebra-zt411",
+      "sourceDocument": "Zebra ZT411 User Guide",
+      "sections": [
+        {
+          "id": "guide:zt411:27088f759bc1",
+          "title": "ZT411 — Kalibracja automatyczna",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Kalibracja automatyczna\n\nDrukarka może automatycznie kalibrować czujniki przy:\n- **Włączeniu** (Power Up Action = CALIBRATE)\n- **Zamknięciu głowicy** (Head Close Action = CALIBRATE)\n\nUstaw w: **Menu > System > Settings > Power Up Action / Head Close Action**\n\nOpcje:\n- **CALIBRATE** – pełna kalibracja\n- **SHORT CAL** – szybka kalibracja (tylko progi)\n- **FEED** – tylko wysuw do pierwszego punktu rejestracji\n- **NO MOTION** – brak ruchu"
+        },
+        {
+          "id": "guide:zt411:0c866e41a678",
+          "title": "ZT411 — Kalibracja ręczna",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Kalibracja ręczna\n\n1. Dotknij **Menu > Print > Sensors > Manual Calibration**\n2. Dotknij **Start Calibration**\n3. Postępuj zgodnie z instrukcjami na ekranie:\n   - Załaduj ribbon (jeśli używany)\n   - Załaduj materiał\n   - Otwórz głowicę\n   - Ustaw etykietę nad czujnikiem\n   - Zamknij głowicę\n4. Drukarka przeprowadzi kalibrację\n5. Naciśnij **PAUSE** aby wyjść z trybu pauzy"
+        },
+        {
+          "id": "guide:zt411:332f8ca43ee7",
+          "title": "ZT411 — Ruchomy czujnik mediów",
+          "topics": [
+            "calibration"
+          ],
+          "content": "### Ruchomy czujnik mediów\n\nZT411 posiada **ruchomy czujnik mediów**. Przesuń czujnik w poziomie aby dopasować do pozycji przerw/nacięć na materiale."
+        },
+        {
+          "id": "guide:zt411:71fe5d911c29",
+          "title": "ZT411 — Harmonogram czyszczenia",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Harmonogram czyszczenia\n\n- **Głowica drukująca** – co 1 rolkę ribbonu / materiału DT\n- **Wałek dociskowy (platen)** – co 1 rolkę ribbonu / materiału DT\n- **Czujniki** – co 1 rolkę\n- **Obcinacz standardowy** – co 1-3 rolki\n- **Obcinacz linerless** – co 1-3 rolki\n- **Dispenser** – w razie problemów z odklejaniem"
+        },
+        {
+          "id": "guide:zt411:3d38cd6496f1",
+          "title": "ZT411 — Czyszczenie głowicy i wałka",
+          "topics": [
+            "cleaning"
+          ],
+          "content": "### Czyszczenie głowicy i wałka\n\n> **Ostrzeżenie:** Głowica może być gorąca! Uwaga na ESD.\n\n1. Otwórz drzwi i wyjmij ribbon oraz materiał\n2. **Głowica:** Przetrzyj brązowy pasek wacikiem z alkoholem (99,7%)\n3. **Wałek:** Przetrzyj wacikiem obracając go ręcznie\n4. Poczekaj aż wyschnie\n5. Załaduj materiał i ribbon"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "videoId": "Yrt2vvnlT7w",
+      "title": "Zebra ZD421 miga na czerwono? Co oznaczają diody: 27 układów świateł",
+      "models": [
+        "ZD421",
+        "ZD421T",
+        "ZD421D"
+      ],
+      "topics": [
+        "calibration",
+        "lights"
+      ],
+      "primaryTopics": [
+        "lights"
+      ]
+    },
+    {
+      "videoId": "NK0PaDKg4lg",
+      "title": "Zakładanie taśmy (kalki) w drukarce Zebra ZD421t",
+      "models": [
+        "ZD421T",
+        "ZD621T"
+      ],
+      "topics": [
+        "ribbon"
+      ],
+      "primaryTopics": [
+        "ribbon"
+      ]
+    },
+    {
+      "videoId": "Sm-XEp75oIw",
+      "title": "Wymiana taśmy (kalki) w Zebra ZD220t i ZD230t krok po kroku",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "ribbon"
+      ],
+      "primaryTopics": [
+        "ribbon"
+      ]
+    },
+    {
+      "videoId": "xdlRa8iAnfQ",
+      "title": "Pierwsze uruchomienie drukarki Zebra ZD220d i ZD230d krok po kroku",
+      "models": [
+        "ZD220D",
+        "ZD230D"
+      ],
+      "topics": [
+        "calibration",
+        "media"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "dtO2m7LP11Y",
+      "title": "Jak skalibrować drukarkę Zebra ZD220d i ZD230d pod swoje etykiety",
+      "models": [
+        "ZD220D",
+        "ZD230D"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "primaryTopics": [
+        "calibration"
+      ]
+    },
+    {
+      "videoId": "tdRmdYcLuJ4",
+      "title": "Jak korzystać z obcinaka w drukarce Zebra ZD230d",
+      "models": [
+        "ZD230D"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "XLqfM-dAP4o",
+      "title": "Czyszczenie drukarki Zebra ZD220d i ZD230d: głowica, wałek i czujniki",
+      "models": [
+        "ZD220D",
+        "ZD230D"
+      ],
+      "topics": [
+        "cleaning"
+      ],
+      "primaryTopics": [
+        "cleaning"
+      ]
+    },
+    {
+      "videoId": "ELjvw30iWeM",
+      "title": "Pierwsze uruchomienie drukarki Zebra ZD220t i ZD230t krok po kroku",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "calibration",
+        "ribbon",
+        "media"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "L1ACoQzrGcM",
+      "title": "Jak skalibrować drukarkę Zebra ZD220t i ZD230t pod swoje etykiety",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "calibration",
+        "ribbon"
+      ],
+      "primaryTopics": [
+        "calibration"
+      ]
+    },
+    {
+      "videoId": "oU0h6IgePYE",
+      "title": "Jak zmienić tryb druku w drukarce Zebra ZD220t i ZD230t: sterownik i Zebra Setup Utilities",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "gcjmI65mknk",
+      "title": "Jak korzystać z obcinaka w drukarce Zebra ZD230t",
+      "models": [
+        "ZD230T"
+      ],
+      "topics": [
+        "ribbon"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "2VfncppErL8",
+      "title": "Czyszczenie drukarki Zebra ZD220t i ZD230t: głowica, wałek i czujniki",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "cleaning"
+      ],
+      "primaryTopics": [
+        "cleaning"
+      ]
+    },
+    {
+      "videoId": "jgjQNMyaZXc",
+      "title": "Jak korzystać z odklejaka w drukarce Zebra ZD220t i ZD230t",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "calibration",
+        "ribbon"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "zGZbkyPhuhQ",
+      "title": "Budowa drukarki Zebra ZD220t i ZD230t: przyciski, złącza i wnętrze",
+      "models": [
+        "ZD220T",
+        "ZD230T"
+      ],
+      "topics": [
+        "lights"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "DN8bXpS9x-g",
+      "title": "Jak korzystać z odklejaka w drukarce Zebra ZD220d i ZD230d",
+      "models": [
+        "ZD220D",
+        "ZD230D"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "0eWE-MpNMCY",
+      "title": "Jak wymienić etykiety w drukarce Zebra ZD220d i ZD230d",
+      "models": [
+        "ZD220D",
+        "ZD230D"
+      ],
+      "topics": [
+        "calibration",
+        "media"
+      ],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "RHGKzlEjXbU",
+      "title": "Jak zamontować adaptery do rolek w drukarce Zebra ZD421 i ZD621 (Media Roll Adapter)",
+      "models": [
+        "ZD421",
+        "ZD621"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "D3ReRThe_Uk",
+      "title": "Jak zamontować i ładować akumulator w drukarce Zebra ZD421 i ZD621 (Battery Option)",
+      "models": [
+        "ZD421",
+        "ZD621"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "j23hH5QW_c8",
+      "title": "Tryb chroniony (Protected Mode) i EU RED w drukarkach Zebra: hasło i konfiguracja",
+      "models": [
+        "ZD421",
+        "ZD621",
+        "ZT411",
+        "ZQ521"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "LCzG5DxX9Nk",
+      "title": "Porty i złącza w Zebra ZD421t",
+      "models": [
+        "ZD421T"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "5NEmpFMtZx8",
+      "title": "Self-test w Zebra ZD421d / ZD421t - wydruk konfiguracji",
+      "models": [
+        "ZD421D",
+        "ZD421T"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "toQDjn2_W5U",
+      "title": "Konfiguracja sieci LAN (Ethernet) w drukarkach Zebra ZD411, ZD421, ZD611 i ZD621",
+      "models": [
+        "ZD411",
+        "ZD421",
+        "ZD611",
+        "ZD621"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "mtawoQxhYmU",
+      "title": "Blady wydruk w Zebra ZD421t - jak rozwiązać problem",
+      "models": [
+        "ZD421T"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "lF-pJbhYeVM",
+      "title": "Konfiguracja WiFi w Zebra ZD421",
+      "models": [
+        "ZD421"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "hzBiOxz-QbI",
+      "title": "Montaż odklejaka etykiet w Zebra ZD421",
+      "models": [
+        "ZD421"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "Q3Mt2LUwm6g",
+      "title": "Wymiana głowicy drukującej w Zebra ZD421",
+      "models": [
+        "ZD421"
+      ],
+      "topics": [],
+      "primaryTopics": []
+    },
+    {
+      "videoId": "-VtXee8Cn3k",
+      "title": "Zakładanie etykiet w Zebra ZD421t",
+      "models": [
+        "ZD421T"
+      ],
+      "topics": [
+        "media"
+      ],
+      "primaryTopics": [
+        "media"
+      ]
+    }
+  ]
+}
