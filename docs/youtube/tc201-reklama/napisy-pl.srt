@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:04,520
+Czy Twoje terminale TC21 i TC22 nie nadążają już za aplikacjami?
+
+2
+00:00:04,570 --> 00:00:09,090
+Poznaj Zebrę TC201, nową generację kompaktowych terminali Zebra.
+
+3
+00:00:09,640 --> 00:00:13,970
+Procesor Qualcomm Dragonwing daje nawet o 150 procent więcej wydajności niż starsze
+
+4
+00:00:14,020 --> 00:00:17,980
+terminale TC2, więc pracownik uruchamia wszystkie potrzebne aplikacje naraz.
+
+5
+00:00:18,530 --> 00:00:21,771
+Sześciocalowy ekran Full HD+ chroni szkło Corning Gorilla Glass,
+
+6
+00:00:21,821 --> 00:00:23,108
+tak samo jak okno skanera.
+
+7
+00:00:23,158 --> 00:00:27,170
+Ekran reaguje na dotyk w cienkich rękawiczkach i nie myli kropli wody z palcem.
+
+8
+00:00:27,720 --> 00:00:31,624
+To najbardziej wytrzymały terminal w serii TC2: szczelny w klasie IP68,
+
+9
+00:00:31,674 --> 00:00:36,135
+znosi upadki na beton z ponad półtora metra i pracuje od minus dwudziestu do plus
+
+10
+00:00:36,185 --> 00:00:37,360
+pięćdziesięciu stopni.
+
+11
+00:00:37,910 --> 00:00:42,160
+Do wyboru są dwa skanery: standardowy SR500 z żółtym celownikiem i AC670,
+
+12
+00:00:42,210 --> 00:00:46,696
+który czyta kody kreskowe nawet z trzydziestu metrów i robi kolorowe zdjęcia.
+
+13
+00:00:46,746 --> 00:00:49,170
+Bez schylania się i wchodzenia na drabinę.
+
+14
+00:00:49,720 --> 00:00:53,960
+TC201 pracuje w Wi-Fi 7, a wersja z modemem także w sieci 5G,
+
+15
+00:00:54,010 --> 00:00:56,421
+z fizyczną kartą SIM i dwiema eSIM.
+
+16
+00:00:56,471 --> 00:00:58,250
+Do tego Bluetooth 6 i NFC.
+
+17
+00:00:58,800 --> 00:01:02,290
+Baterię wymienia sam użytkownik: standardowa ma 3800,
+
+18
+00:01:02,340 --> 00:01:04,694
+a rozszerzona 5200 miliamperogodzin.
+
+19
+00:01:04,744 --> 00:01:08,834
+Wybrane wersje pozwalają wymienić ją bez wyłączania terminala,
+
+20
+00:01:08,884 --> 00:01:12,040
+a baterie z TC22 i TC27 pasują do nowego modelu.
+
+21
+00:01:12,590 --> 00:01:16,220
+Dane chronią certyfikaty bezpieczeństwa FIPS i Common Criteria,
+
+22
+00:01:16,270 --> 00:01:18,790
+a w wybranych wersjach układ Secure Element.
+
+23
+00:01:18,840 --> 00:01:21,710
+Sztuczna inteligencja usuwa echo i hałas z rozmów.
+
+24
+00:01:22,260 --> 00:01:26,413
+Wybierz wersję dla siebie: tylko Wi-Fi albo z 5G, ze skanerem standardowym,
+
+25
+00:01:26,463 --> 00:01:28,374
+dalekiego zasięgu albo bez skanera,
+
+26
+00:01:28,424 --> 00:01:31,120
+z sześcioma albo ośmioma gigabajtami pamięci RAM.
+
+27
+00:01:31,670 --> 00:01:37,243
+Zebrę TC201 zamówisz w TAKMA, autoryzowanym partnerze Zebra, na takma.com.pl.
+
+28
+00:01:37,293 --> 00:01:38,630
+Link masz w opisie.

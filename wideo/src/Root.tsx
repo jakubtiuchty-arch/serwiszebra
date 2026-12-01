@@ -2,6 +2,8 @@ import React from 'react'
 import { Composition } from 'remotion'
 import { Film, type FilmProps } from './Film'
 import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
+import { Tc201Reklama } from './tc201/Tc201Reklama'
+import tc201Reklama from '../../docs/youtube/tc201-reklama/sceny.json'
 import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
 import film02 from '../../docs/youtube/02-kalibracja-drukarki/sceny.json'
 import kalibracja1 from '../../docs/youtube/kalibracja-1-zd400-zd600/sceny.json'
@@ -71,6 +73,16 @@ export const Root: React.FC = () => (
       fps={TC201_FPS}
       width={1920}
       height={1080}
+    />
+    {/* Reklama TC201 z lektorem: ta sama scena 3D, ujęcia zsynchronizowane ze scenami sceny.json */}
+    <Composition
+      id="TC201-Reklama"
+      component={Tc201Reklama}
+      durationInFrames={Math.max(1, Math.round(tc201Reklama.koniec * TC201_FPS))}
+      fps={TC201_FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{ dane: tc201Reklama, lektor: 'tc201-reklama/lektor.mp3', muzyka: 'tc201-reklama/muzyka.mp3' }}
     />
   </>
 )

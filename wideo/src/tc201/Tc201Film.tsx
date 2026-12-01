@@ -10,28 +10,28 @@ import * as THREE from 'three'
 export const TC201_FPS = 60
 export const TC201_CZAS = 20
 
-const ZDJECIA = {
+export const ZDJECIA = {
   przodA: 'tc201-3d/zdjecia/przod-a.webp', // przód, widoczny lewy bok
   tylA: 'tc201-3d/zdjecia/tyl-a.webp', // tył, bok po lewej stronie kadru
   tylB: 'tc201-3d/zdjecia/tyl-b.webp', // tył, bok po prawej stronie kadru
   tylProsto: 'tc201-3d/zdjecia/tyl-prosto.webp',
   przodB: 'tc201-3d/zdjecia/przod-b.webp', // przód, widoczny prawy bok
 } as const
-type Zdjecie = keyof typeof ZDJECIA
+export type Zdjecie = keyof typeof ZDJECIA
 
-const PLANSZA_W = 3 // 1500 px
-const PLANSZA_H = 4 // 2000 px
-const PODLOGA_Y = -1.58 // dół urządzenia na zdjęciach (v ≈ 0,105)
-const LIMONKA = new THREE.Color('#b8dc2a')
+export const PLANSZA_W = 3 // 1500 px
+export const PLANSZA_H = 4 // 2000 px
+export const PODLOGA_Y = -1.58 // dół urządzenia na zdjęciach (v ≈ 0,105)
+export const LIMONKA = new THREE.Color('#b8dc2a')
 
 // ───────────────────────── czas ─────────────────────────
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x))
-const odcinek = (t: number, a: number, b: number, e: (x: number) => number = Easing.inOut(Easing.cubic)) =>
+export const odcinek = (t: number, a: number, b: number, e: (x: number) => number = Easing.inOut(Easing.cubic)) =>
   e(clamp01((t - a) / (b - a)))
-const lerp = (a: number, b: number, k: number) => a + (b - a) * k
+export const lerp = (a: number, b: number, k: number) => a + (b - a) * k
 
-type Wektor = [number, number, number]
+export type Wektor = [number, number, number]
 type Klucz = { t: number; poz: Wektor; cel: Wektor; e?: (x: number) => number }
 
 // Kamera: klucze (pozycja i punkt, na który patrzy); między kluczami wygładzone przejście.
@@ -60,7 +60,7 @@ const kamera = (t: number) => {
 
 // ───────────────────────── shadery ─────────────────────────
 
-const VERT = /* glsl */ `
+export const VERT = /* glsl */ `
 varying vec2 vUv;
 void main() {
   vUv = uv;
@@ -176,7 +176,7 @@ void main() {
 
 // ───────────────────────── tekstury ─────────────────────────
 
-const useZdjecia = () => {
+export const useZdjecia = () => {
   const klucze = Object.keys(ZDJECIA) as Zdjecie[]
   const tekstury = useLoader(THREE.TextureLoader, klucze.map((k) => staticFile(ZDJECIA[k])))
   const gl = useThree((s) => s.gl)
@@ -208,7 +208,7 @@ const Kamera: React.FC<{ t: number }> = ({ t }) => {
   return null
 }
 
-const Tlo: React.FC<{ jasnosc: number }> = ({ jasnosc }) => {
+export const Tlo: React.FC<{ jasnosc: number }> = ({ jasnosc }) => {
   const mat = useMemo(
     () =>
       new THREE.ShaderMaterial({
@@ -229,7 +229,7 @@ const Tlo: React.FC<{ jasnosc: number }> = ({ jasnosc }) => {
   )
 }
 
-const Pyl: React.FC<{ t: number; sila: number }> = ({ t, sila }) => {
+export const Pyl: React.FC<{ t: number; sila: number }> = ({ t, sila }) => {
   const { geometria, mat } = useMemo(() => {
     const N = 150
     const poz = new Float32Array(N * 3)
@@ -285,7 +285,7 @@ const nowyMatZdjecia = (odbicie: boolean) =>
     depthWrite: false,
   })
 
-type StanKarty = {
+export type StanKarty = {
   przod: THREE.Texture
   tyl?: THREE.Texture // jeśli jest — urządzenie ma bryłę i można je obrócić
   x: number
@@ -344,7 +344,7 @@ const Bryla: React.FC = () => {
 
 const GLEBOKOSC = 0.12 // połowa grubości bryły — tu leżą zdjęcia przodu i tyłu
 
-const Karta: React.FC<StanKarty> = (s) => {
+export const Karta: React.FC<StanKarty> = (s) => {
   const matPrzod = useMemo(() => nowyMatZdjecia(false), [])
   const matTyl = useMemo(() => nowyMatZdjecia(false), [])
   const matOdbPrzod = useMemo(() => nowyMatZdjecia(true), [])
@@ -446,7 +446,7 @@ const Karta: React.FC<StanKarty> = (s) => {
 // ───────────────────────── scena ─────────────────────────
 
 // Szereg pięciu ujęć (od lewej): przód z prawym bokiem, tył, [główne urządzenie], tył, przód z lewym bokiem.
-const SZEREG: { zdj: Zdjecie; x: number; z: number }[] = [
+export const SZEREG: { zdj: Zdjecie; x: number; z: number }[] = [
   { zdj: 'przodB', x: -5.8, z: -1.5 },
   { zdj: 'tylB', x: -2.9, z: -0.4 },
   { zdj: 'tylA', x: 2.9, z: -0.4 },
