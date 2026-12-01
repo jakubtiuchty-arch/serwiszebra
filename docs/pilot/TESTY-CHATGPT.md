@@ -10,11 +10,17 @@ https://takma-zebra-diagnostics-pilot.vercel.app/mcp
 
 ## Jak podłączyć
 
-1. Otwórz https://chatgpt.com/plugins i wybierz dodanie własnego serwera MCP
-   (`Add custom MCP server`). Nazwy i dostępność mogą zależeć od konta/workspace.
-2. Wpisz nazwę `Zebra Diagnostics by TAKMA — pilotaż`, wklej adres połączenia
-   powyżej i wybierz brak uwierzytelnienia (`None`).
-3. Po dodaniu rozpocznij nową rozmowę, wybierz tę integrację przez `@` i zadaj pytanie.
+1. Otwórz https://chatgpt.com/plugins, kliknij plus i wybierz dodanie własnego
+   serwera MCP (`Add custom MCP server`). Dostępność zależy od konta i uprawnień workspace.
+2. Wpisz nazwę `Zebra Diagnostics by TAKMA — pilotaż` i opis
+   `Pomoc w kalibracji, czyszczeniu i obsłudze drukarek Zebra z publicznych poradników TAKMA`.
+   W sekcji Connection wklej adres połączenia powyżej i wybierz brak
+   uwierzytelnienia (`None`).
+3. Przeczytaj komunikat ChatGPT, wybierz `Create as a plugin`, sprawdź dwa
+   wykryte narzędzia i zainstaluj integrację. Następnie rozpocznij nową rozmowę,
+   wybierz ją przez `@` i zadaj pytanie.
+
+Ścieżka sprawdzona 1 grudnia 2026 w [aktualnej instrukcji OpenAI](https://developers.openai.com/plugins/deploy/connect-chatgpt).
 
 Nie trzeba udostępniać hasła do serwisu, klucza API ani danych klientów.
 Nie wpisuj prawdziwych danych ze zgłoszeń. Używaj opisów technicznych.
