@@ -52,7 +52,7 @@ Opis z rozdziałami: `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 1
 
 **Tagi:** sterowniki zebra windows 11, jak zainstalowac drukarke zebra windows 11, zebra zdesigner v10, zebra zdesigner v5, zebra gk420 sterowniki windows 11, zebra zd421 sterowniki windows 11, zebra zt411 sterowniki, zebra offline windows 11, zebra driver unavailable, zebra nie dziala po aktualizacji windows 11, kb5055528 zebra, windows 11 24h2 zebra, zebra drukuje krzaki, generic text only zebra, restart print spooler zebra, pnputil zebra, serwis drukarek zebra, serwis-zebry.pl
 
-**Na blogu po wgraniu:** osadzić film znacznikiem `{{film:ID}}` (pole `filmy` wpisu), np. pod „Krótką odpowiedzią”.
+**Na blogu po wgraniu:** osadzić film znacznikiem `{{film:ID}}` (pole `filmy` wpisu), np. pod „Krótką odpowiedzią”. **Osadzony 1.12.2026** we wpisie /blog/sterowniki-zebra-windows-11-instalacja-problemy pod „Krótką odpowiedzią” i ramką ostrzeżenia (commit 2996108).
 
 ## Short
 
