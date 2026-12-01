@@ -1,21 +1,26 @@
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!,
-  {
-    db: {
-      schema: 'public',
-    },
-    global: {
-      headers: { 'x-my-custom-header': 'no-cache' },
-    },
-  }
-)
+
 
 export async function GET(req: NextRequest) {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!,
+      {
+        db: {
+          schema: 'public',
+        },
+        global: {
+          headers: { 'x-my-custom-header': 'no-cache' },
+        },
+      }
+    )
+
     // DEBUG: Pokaż jaki URL Supabase jest używany
     console.log('🔍 Supabase URL:', process.env.NEXT_PUBLIC_SUPABASE_URL)
 

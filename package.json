@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:security": "node --test tests/security/*.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
@@ -44,7 +45,7 @@
     "jszip": "^3.10.1",
     "lucide-react": "^0.312.0",
     "mailparser": "^3.9.14",
-    "next": "14.2.5",
+    "next": "14.2.35",
     "nodemailer": "^9.0.3",
     "openai": "^6.15.0",
     "pdf-parse": "^2.4.5",
@@ -62,7 +63,7 @@
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "xlsx": "^0.18.5",
-    "zod": "^4.1.12",
+    "zod": "4.6.7",
     "zustand": "^5.0.8"
   },
   "devDependencies": {

@@ -1,3 +1,4 @@
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextRequest, NextResponse } from 'next/server'
 import OpenAI from 'openai'
 
@@ -10,6 +11,9 @@ function getOpenAI(): OpenAI {
 
 export async function GET(req: NextRequest) {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+
     console.log('🧪 Test embeddings...')
 
     const response = await getOpenAI().embeddings.create({

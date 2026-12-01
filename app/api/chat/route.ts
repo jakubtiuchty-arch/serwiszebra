@@ -1,3 +1,4 @@
+import { readChatInput, ChatInputError, allowChatRequest } from '@/lib/chat-input'
 import OpenAI from 'openai'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
@@ -1837,7 +1838,11 @@ export async function POST(req: NextRequest) {
   let lastUserMessage = ''
 
   try {
-    const body = await req.json()
+    const ipForLimit = req.ip || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
+    if (!allowChatRequest(ipForLimit)) {
+      return NextResponse.json({ error: 'Zbyt wiele pytań. Spróbuj za minutę.' }, { status: 429, headers: { 'Retry-After': '60' } })
+    }
+    const body = await readChatInput(req)
     const { messages, attachments } = body
     sessionId = body.sessionId
 
@@ -2373,6 +2378,9 @@ ZRÓB DOKŁADNIE TAK - WKLEJ [BARCODE:...] W ODPOWIEDŹ!`
       },
     })
   } catch (error) {
+    if (error instanceof ChatInputError) {
+      return NextResponse.json({ error: error.message }, { status: error.status })
+    }
     console.error('Chat API error:', error)
     // Alarm od razu przy braku środków / odrzuconym kluczu; każde nieudane pytanie trafia do raportu
     await Promise.race([zglosAwarieCzatu({ err: error, sessionId, userMessage: lastUserMessage }), new Promise((r) => setTimeout(r, 5000))])

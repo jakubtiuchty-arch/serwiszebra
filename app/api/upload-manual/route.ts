@@ -1,32 +1,14 @@
+import { splitIntoChunks, MAX_MANUAL_BYTES, MAX_MANUAL_CHARS, isValidManualName } from '@/lib/manual-ingestion/chunks'
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import OpenAI from 'openai'
-
-// Inicjalizacja klientów
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-)
 
 // Lazy init — żeby `next build` nie crashował gdy OPENAI_API_KEY brak w build env
 let _openai: OpenAI | null = null
 function getOpenAI(): OpenAI {
   if (!_openai) _openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY })
   return _openai
-}
-
-// Funkcja do dzielenia tekstu na chunki
-function splitIntoChunks(text: string, chunkSize: number = 1000, overlap: number = 200): string[] {
-  const chunks: string[] = []
-  let start = 0
-
-  while (start < text.length) {
-    const end = Math.min(start + chunkSize, text.length)
-    chunks.push(text.slice(start, end))
-    start = end - overlap // overlap aby zachować kontekst
-  }
-
-  return chunks
 }
 
 // Funkcja do tworzenia embeddings z OpenAI
@@ -40,15 +22,26 @@ async function createEmbedding(text: string): Promise<number[]> {
 
 export async function POST(req: NextRequest) {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!
+    )
+
     const formData = await req.formData()
     const file = formData.get('file') as File
     const manualName = formData.get('manualName') as string
 
-    if (!file || !manualName) {
+    if (!(file instanceof File) || !isValidManualName(manualName)) {
       return NextResponse.json(
         { error: 'Brak pliku lub nazwy manuala' },
         { status: 400 }
       )
+    }
+
+    if (file.size > MAX_MANUAL_BYTES) {
+      return NextResponse.json({ error: 'Plik jest za duży (maks. 2 MB)' }, { status: 413 })
     }
 
     // Sprawdź czy to PDF
@@ -65,17 +58,20 @@ export async function POST(req: NextRequest) {
     const arrayBuffer = await file.arrayBuffer()
     const buffer = Buffer.from(arrayBuffer)
 
-    // Dynamiczny import pdf-parse
-    const pdfParse = await import('pdf-parse') as any
-    const pdf = pdfParse.default || pdfParse
-
-    // Parsuj PDF
-    const pdfData = await pdf(buffer)
-    const fullText = pdfData.text
-    const totalPages = pdfData.numpages
-
-    console.log(`📖 Liczba stron: ${totalPages}`)
-    console.log(`📝 Długość tekstu: ${fullText.length} znaków`)
+    const { PDFParse } = await import('pdf-parse')
+    const parser = new PDFParse({ data: new Uint8Array(buffer) })
+    let fullText: string
+    let totalPages: number
+    try {
+      const pdf = await parser.getText()
+      fullText = pdf.text
+      totalPages = pdf.total
+    } finally {
+      await parser.destroy()
+    }
+    if (!fullText.trim() || fullText.length > MAX_MANUAL_CHARS) {
+      return NextResponse.json({ error: 'Pusty dokument lub zbyt dużo tekstu' }, { status: 400 })
+    }
 
     // Podziel na chunki
     const chunks = splitIntoChunks(fullText, 1000, 200)
@@ -114,11 +110,12 @@ export async function POST(req: NextRequest) {
         .map(({ chunk, idx }) => ({
           manual_name: manualName,
           content: chunk,
-          page_number: Math.floor((i + idx) / (chunks.length / totalPages)),
+          page_number: null, // Never invent a PDF page from a chunk position.
           embedding: embeddings[idx],
           metadata: {
             chunk_index: i + idx,
             total_chunks: chunks.length,
+            source_file: file.name,
           },
         }))
 

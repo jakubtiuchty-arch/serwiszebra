@@ -1,15 +1,9 @@
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import OpenAI from 'openai'
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!,
-  {
-    db: { schema: 'public' },
-    global: { headers: { 'x-my-custom-header': 'no-cache' } },
-  }
-)
+
 
 // Lazy init — żeby `next build` nie crashował gdy OPENAI_API_KEY brak w build env
 let _openai: OpenAI | null = null
@@ -54,6 +48,17 @@ async function translateToEnglish(text: string): Promise<string> {
 
 export async function POST(req: NextRequest) {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!,
+      {
+        db: { schema: 'public' },
+        global: { headers: { 'x-my-custom-header': 'no-cache' } },
+      }
+    )
+
     const { query } = await req.json()
 
     if (!query) {

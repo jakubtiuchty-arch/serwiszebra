@@ -1,6 +1,7 @@
+import { fileURLToPath } from 'node:url'
 // TESTY JEDNOSTKOWE — funkcje wyciągnięte ŻYWCEM ze źródeł (bez kopiowania list)
 import fs from 'fs'
-const REPO = '/Users/jakubtiuchty/projects/serwiszebra'
+const REPO = fileURLToPath(new URL('..', import.meta.url))
 
 let pass = 0, fail = 0
 const check = (ok, name, detail = '') => {

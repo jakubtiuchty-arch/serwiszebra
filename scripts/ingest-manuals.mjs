@@ -148,7 +148,15 @@ async function main() {
     if (r.metadata?.chunk_index === r.metadata?.total_chunks - 1) doneFiles.add(sf)
   }
   for (const sf of doneFiles) partialFiles.delete(sf)
+  const selectedFiles = new Set(files
+    .filter(f => !ONLY_PREFIX || f.name.toUpperCase().startsWith(ONLY_PREFIX))
+    .map(f => f.name))
   for (const sf of partialFiles) {
+    if (!selectedFiles.has(sf)) continue
+    if (DRY_RUN) {
+      console.log(`🔎 DRY RUN: częściowy plik wymaga ponownego importu: ${sf}`)
+      continue
+    }
     console.log(`🧹 kasuję częściowe wpisy: ${sf}`)
     await supabase.from('manuals_documents').delete().eq('metadata->>source_file', sf)
   }

@@ -1,8 +1,12 @@
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 
 export async function GET() {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+
     const supabase = await createClient()
     // Test 1: Sprawdź połączenie z tabelą repair_requests
     const { data: requestsData, error: requestsError } = await supabase

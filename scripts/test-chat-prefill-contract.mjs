@@ -1,7 +1,8 @@
+import { fileURLToPath } from 'node:url'
 // TEST KONTRAKTU — literały tekstowe spinające czat, bibliotekę i formularz.
 // tsc tego nie złapie: nazwa zdarzenia, nazwy pól i wartości enumów to zwykłe stringi.
 import fs from 'fs'
-const REPO = '/Users/jakubtiuchty/projects/serwiszebra'
+const REPO = fileURLToPath(new URL('..', import.meta.url))
 const read = (p) => fs.readFileSync(`${REPO}/${p}`, 'utf8')
 
 let pass = 0, fail = 0

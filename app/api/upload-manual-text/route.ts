@@ -1,47 +1,14 @@
+import { splitIntoChunks, MAX_MANUAL_CHARS, isValidManualName } from '@/lib/manual-ingestion/chunks'
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import OpenAI from 'openai'
-
-// Inicjalizacja klientów
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!,
-  {
-    db: { schema: 'public' },
-    global: { headers: { 'x-my-custom-header': 'no-cache' } },
-  }
-)
 
 // Lazy init — żeby `next build` nie crashował gdy OPENAI_API_KEY brak w build env
 let _openai: OpenAI | null = null
 function getOpenAI(): OpenAI {
   if (!_openai) _openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY })
   return _openai
-}
-
-// Funkcja do dzielenia tekstu na chunki
-function splitIntoChunks(text: string, chunkSize: number = 1000, overlap: number = 200): string[] {
-  const chunks: string[] = []
-  let start = 0
-
-  // Walidacja: overlap musi być mniejszy niż chunkSize
-  const safeOverlap = Math.min(overlap, chunkSize - 1)
-
-  while (start < text.length) {
-    const end = Math.min(start + chunkSize, text.length)
-    chunks.push(text.slice(start, end))
-
-    // Przesuń start o (chunkSize - overlap)
-    start += chunkSize - safeOverlap
-
-    // Bezpieczeństwo: jeśli start się nie zmienia, przerwij
-    if (start <= end - chunkSize + safeOverlap && chunks.length > 1000) {
-      console.error('⚠️ Nieskończona pętla w splitIntoChunks!')
-      break
-    }
-  }
-
-  return chunks
 }
 
 // Funkcja do tworzenia embeddings z OpenAI
@@ -66,13 +33,24 @@ async function createEmbedding(text: string): Promise<number[]> {
 
 export async function POST(req: NextRequest) {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabase = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!,
+      {
+        db: { schema: 'public' },
+        global: { headers: { 'x-my-custom-header': 'no-cache' } },
+      }
+    )
+
     console.log('📥 Otrzymano request...')
     const body = await req.json()
     console.log('📦 Body keys:', Object.keys(body))
 
     const { manualText, manualName } = body
 
-    if (!manualText || !manualName) {
+    if (typeof manualText !== 'string' || !manualText.trim() || !isValidManualName(manualName)) {
       console.log('❌ Brak wymaganych pól')
       return NextResponse.json(
         { error: 'Brak tekstu lub nazwy manuala' },
@@ -83,6 +61,10 @@ export async function POST(req: NextRequest) {
     console.log(`📄 Przetwarzanie manuala: ${manualName}`)
     console.log(`📝 Długość tekstu: ${manualText.length} znaków`)
     console.log(`📝 Typ manualText: ${typeof manualText}`)
+
+    if (manualText.length > MAX_MANUAL_CHARS) {
+      return NextResponse.json({ error: 'Tekst jest za długi' }, { status: 413 })
+    }
 
     // Podziel na chunki
     const chunks = splitIntoChunks(manualText, 1000, 200)
@@ -137,7 +119,7 @@ export async function POST(req: NextRequest) {
             return {
               manual_name: manualName,
               content: chunk,
-              page_number: Math.floor((i + idx) / (chunks.length / 100)),
+              page_number: null, // Plain text has no verified PDF page numbers.
               embedding: embeddingArray, // ✅ Tablica liczb - Supabase automatycznie konwertuje na vector
               metadata: {
                 chunk_index: i + idx,

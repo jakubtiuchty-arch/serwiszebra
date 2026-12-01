@@ -1,11 +1,9 @@
+import { requireAdmin } from '@/lib/admin-auth'
 import { NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 
 // Service role client do operacji adminowych
-const supabaseAdmin = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-)
+
 
 // Parsowanie nazwy pliku: MODEL_TYP_JEZYK.pdf lub MODEL1+MODEL2_TYP_JEZYK.pdf
 function parseFileName(fileName: string): { models: string[]; type: string; lang: string } | null {
@@ -60,13 +58,13 @@ function getDocumentTitle(type: string, lang: string): string {
 
 export async function POST(request: Request) {
   try {
-    // Opcjonalnie: sprawdź autoryzację
-    const authHeader = request.headers.get('Authorization')
-    const adminKey = process.env.ADMIN_API_KEY
-    
-    if (adminKey && authHeader !== `Bearer ${adminKey}`) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-    }
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabaseAdmin = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!
+    )
+
 
     // 1. Pobierz listę plików z bucketa 'manuals'
     const { data: files, error: listError } = await supabaseAdmin.storage
@@ -203,6 +201,13 @@ export async function POST(request: Request) {
 // GET - informacje o statusie
 export async function GET() {
   try {
+    const denied = await requireAdmin()
+    if (denied) return denied
+    const supabaseAdmin = createClient(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!
+    )
+
     // Pobierz statystyki
     const { data: files } = await supabaseAdmin.storage
       .from('manuals')
