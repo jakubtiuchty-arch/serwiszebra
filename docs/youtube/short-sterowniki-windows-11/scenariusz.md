@@ -32,7 +32,7 @@ Zebra GK420 nie działa w Windows 11? Sprawdź wersję sterownika #Shorts
 
 **Wgrany 30.11.2026, publikacja środa 2.12.2026 8:00: https://youtube.com/shorts/nkLnzy4Vsew** — tytuł, opis, 8 tagów, język polski, napisy PL.
 
-**Powiązany film:** https://youtu.be/Lc2o_B-rxp4 — „Podobny film” da się wybrać dopiero po publikacji filmu (1.12.2026 12:00); podpina go zadanie `short-sterowniki-podobny-film` 1.12.2026 12:20, przed publikacją Shorta.
+**Powiązany film:** https://youtu.be/Lc2o_B-rxp4 — **podpięty jako „Podobny film” 1.12.2026** (zadanie `short-sterowniki-podobny-film`, po publikacji filmu 1.12.2026 12:00). Short dalej zaplanowany: publiczny w środę 2.12.2026 8:00.
 
 **Opis:**
 
