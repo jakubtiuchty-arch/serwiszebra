@@ -1,6 +1,7 @@
 import React from 'react'
 import { Composition } from 'remotion'
 import { Film, type FilmProps } from './Film'
+import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
 import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
 import film02 from '../../docs/youtube/02-kalibracja-drukarki/sceny.json'
 import kalibracja1 from '../../docs/youtube/kalibracja-1-zd400-zd600/sceny.json'
@@ -62,5 +63,14 @@ export const Root: React.FC = () => (
         defaultProps={{ katalog: f.katalog, dane: f.dane, napisy: false, lektor: f.dane.lektor ?? null } satisfies FilmProps}
       />
     ))}
+    {/* Film produktowy z zdjęć producenta w scenie three.js (bez lektora) */}
+    <Composition
+      id="TC201-3D"
+      component={Tc201Film}
+      durationInFrames={TC201_CZAS * TC201_FPS}
+      fps={TC201_FPS}
+      width={1920}
+      height={1080}
+    />
   </>
 )
