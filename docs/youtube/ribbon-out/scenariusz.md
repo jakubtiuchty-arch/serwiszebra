@@ -74,7 +74,7 @@ Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa (
 
 **Wgrany 30.11.2026 na kanał TAKMA jako prywatny: https://youtu.be/uZ9yX-PrPu0** — tytuł, opis z rozdziałami, 17 tagów (471/500), miniatura Jakuba (`miniatura.jpg`, 1280×720), język polski, kategoria Nauka i technika, nieprzeznaczony dla dzieci, napisy PL, karty i ekran końcowy. Plik do wgrania: x265 290 kb/s + AAC 64 kb/s = 9,5 MB. **Publikacja zaplanowana 1.12 (wybór Jakuba): środa 2.12.2026 16:00 (GMT+1)** — tego samego dnia o 9:00 wychodzi film o ZPL. Osadzenie we wpisie: zadanie `blog-ribbon-out-osadzenie-filmu` 2.12 16:05 (akapit niżej; kadr `public/wideo/ribbon-out-zebra.jpg`).
 
-**Na blogu po publikacji:** osadzić film we wpisie nad punktem „1. Sprawdź tryb druku” (podpowiedź Jakuba), z akapitem: „Wolisz szybką diagnozę na wideo? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.”
+**Na blogu po publikacji:** osadzić film we wpisie nad punktem „1. Sprawdź tryb druku” (podpowiedź Jakuba), z akapitem: „Wolisz szybką diagnozę na wideo? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.” **Osadzony 2.12.2026 (commit 92234da)** — akapit „Wolisz szybką diagnozę na wideo (3:32)?…” i `{{film:uZ9yX-PrPu0}}` między tabelą przyczyn a punktem 1, pole `filmy` (VideoObject), kadr `public/wideo/ribbon-out-zebra.jpg` z miniatury.
 
 ## Short (pomysł Jakuba — do zrobienia na prośbę)
 
