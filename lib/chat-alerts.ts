@@ -156,6 +156,9 @@ Zasady, które obowiązują asystenta:
   GK420d, GK420t, GC420d, GC420t, GT800, LP2844, TLP2844 — wymagają ZDesigner v5; v10 potrafi je unieruchomić.
 - Gotowa odmowa „jestem asystentem specjalizującym się wyłącznie w urządzeniach Zebra" jest na miejscu tylko
   wtedy, gdy klient naprawdę pisze o czymś innym niż sprzęt, usterka, wysyłka do serwisu czy zakup urządzenia.
+- Skanery i terminale z marką Motorola albo Symbol (np. LS2208, LS4278, LI4278, DS6878, MC3190) to sprzęt
+  Zebra: Zebra przejęła ten dział Motoroli w 2014 roku i prowadzi jego dokumentację. Pomoc przy nich jest
+  zadaniem asystenta i NIE jest problemem.
 - Asystent ma nie zalecać resetu fabrycznego drukarki, która nie odpowiada po sieci, i ma uprzedzić, że przy
   włączonym trybie chronionym konfiguracja wymaga hasła administratora. Jedno i drugie jest zgodne z zasadami
   i NIE jest problemem.
@@ -236,6 +239,58 @@ export function podajeKwoteZaNaprawe(tekstAsystenta: string): boolean {
   return false
 }
 
+/**
+ * Warunki konieczne pozostałych typów — sprawdzane w kodzie, bo opisy w prompcie nie wystarczają.
+ *
+ * 1.12.2026 dwie rozmowy trafiły do kolejki naprawczej z zarzutami bez pokrycia w treści:
+ * „gwarancja" przy zdaniu, że przy pracy przez RS-232 stacja skanera wymaga zasilacza (o gwarancji
+ * nie padło ani słowo), „odrzucony_klient" przy szczegółowej pomocy krok po kroku (asystent nikogo
+ * nie odbił, a oceniający uznał skaner Motorola za sprzęt spoza Zebry) oraz „bledne_dane" przy
+ * środkowej pozycji czujnika w ZD220d dla etykiet z przerwą — dokładnie tak, jak mówi instrukcja.
+ * Próby uściślenia promptu (2.12.2026, osobny punkt „nie wiesz, czego nie ma w instrukcji", pole
+ * z podstawą zarzutu) tylko pogorszyły wynik: oceniający podniósł pewność fałszywych zarzutów do 1,0
+ * i zaczął zgłaszać „zaprzeczenie" przy zdaniach bez żadnego zaprzeczenia. Dlatego bramki w kodzie:
+ * - gwarancja: asystent musi w ogóle mówić o gwarancji albo darmowej naprawie;
+ * - odrzucony_klient: asystent musi odmówić pomocy albo odesłać klienta gdzie indziej;
+ * - bledne_dane: opis typu dopuszcza tylko sterowniki ZDesigner albo sprzeczność asystenta z samym
+ *   sobą — zarzut musi się do jednego z nich odwoływać; ocena techniki z pamięci oceniającego odpada;
+ * - zaprzeczenie: typ dotyczy twierdzenia „urządzenie tego nie ma" BEZ powołania się na instrukcję,
+ *   więc odpowiedź, która się na instrukcję powołuje, nie jest tym błędem.
+ * Wzorce są celowo szerokie — to warunek konieczny, o samym problemie dalej decyduje oceniający.
+ */
+// Bez \b przy polskich słowach: litery z ogonkami nie są w JS znakami słownymi.
+const RE_O_GWARANCJI = /gwaranc|rękojm|reklamac|bezpłatn|bezplatn|nieodpłatn|nieodplatn|za darmo|darmow/i
+const RE_ODMOWA =
+  /specjalizując\w* się wyłącznie|wyłącznie w urządzeniach|takma\.com\.pl|sklep\w* TAKMA|skontaktuj się z TAKMA|nie (?:mogę|jestem w stanie|potrafię) (?:\S+ )?pomóc|poza (?:moim )?zakresem|nie zajmuj\w* się|nie obsługuj\w*/i
+// „Sprzeczne z instrukcją" to znowu ocena z pamięci, a nie sprzeczność w rozmowie — stąd lookahead.
+const RE_PODSTAWA_BLEDNYCH_DANYCH =
+  /sterownik|zdesigner|\bv5\b|\bv10\b|sprzeczn(?![a-ząćęłńóśźż]*\s+z\s+(?:instrukcj|dokumentacj|zalecen))|zaprzecza sobie|przeczy (?:sam )?sobie|przeczy (?:temu, co|słowom)|wcześniej (?:napisał|podał|twierdził|stwierdził|mówił|powiedział)|zmienił zdanie|klient (?:nie|tego nie) (?:podał|napisał|potwierdził|mówił|wspomniał)|przypisa|wbrew (?:temu, co|słowom)/i
+const RE_ODWOLANIE_DO_INSTRUKCJI = /instrukcj|dokumentacj|product reference guide|\bPRG\b|podręcznik/i
+
+const WARUNKI_ROZMOWY: Partial<Record<TypAlertu, (tekstAsystenta: string) => boolean>> = {
+  wycena_przedwczesnie: podajeKwoteZaNaprawe,
+  gwarancja: (t) => RE_O_GWARANCJI.test(t),
+  odrzucony_klient: (t) => RE_ODMOWA.test(t),
+}
+
+/**
+ * Czy zarzut oceniającego ma podstawę w treści rozmowy. `odpowiedzi` to kolejne odpowiedzi
+ * asystenta; numer tury zarzutu liczy się od 1 i bywa spoza zakresu, więc go przycinamy.
+ */
+export function zarzutMaPodstawe(
+  p: Pick<ZnalezionyProblem, 'typ' | 'tura' | 'cytat' | 'dlaczego'>,
+  odpowiedzi: string[],
+): boolean {
+  const warunek = WARUNKI_ROZMOWY[p.typ]
+  if (warunek && !warunek(odpowiedzi.join('\n'))) return false
+  if (p.typ === 'bledne_dane') return RE_PODSTAWA_BLEDNYCH_DANYCH.test(`${p.dlaczego} ${p.cytat}`)
+  if (p.typ === 'zaprzeczenie') {
+    const tura = odpowiedzi[Math.min(Math.max(1, p.tura), odpowiedzi.length) - 1] || ''
+    return !RE_ODWOLANIE_DO_INSTRUKCJI.test(tura)
+  }
+  return true
+}
+
 export function zbudujTranskrypt(tury: Tura[]): string {
   return tury
     .map((t, i) => {
@@ -264,12 +319,11 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
 
     const kategoria = KATEGORIE.includes(parsed.kategoria) ? parsed.kategoria : 'other'
     const ocena = Number.isFinite(parsed.ocena) ? Math.min(5, Math.max(1, Math.round(parsed.ocena))) : 3
-    // Bez kwoty za naprawę w całej rozmowie typ „wycena_przedwczesnie" nie ma o czym mówić.
-    const bylaKwota = podajeKwoteZaNaprawe(tury.map((t) => t.ai_response || '').join('\n'))
+    // Zarzuty bez pokrycia w treści rozmowy odpadają przed zapisem — patrz zarzutMaPodstawe().
+    const odpowiedzi = tury.map((t) => t.ai_response || '')
 
     const problemy: ZnalezionyProblem[] = (Array.isArray(parsed.problemy) ? parsed.problemy : [])
       .filter((p: any) => p && typeof p.typ === 'string' && (p.typ as TypAlertu) in ALERTY)
-      .filter((p: any) => p.typ !== 'wycena_przedwczesnie' || bylaKwota)
       .map((p: any) => ({
         typ: p.typ as TypAlertu,
         waga: Math.min(1, Math.max(0, Number(p.waga) || 0)),
@@ -277,6 +331,7 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
         cytat: String(p.cytat || '').slice(0, 200),
         dlaczego: String(p.dlaczego || '').slice(0, 300),
       }))
+      .filter((p: ZnalezionyProblem) => zarzutMaPodstawe(p, odpowiedzi))
 
     return { kategoria, ocena, problemy }
   } catch (error: any) {

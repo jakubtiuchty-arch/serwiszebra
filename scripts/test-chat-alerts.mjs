@@ -43,12 +43,15 @@ const brakujace = wUnii.filter((t) => !ALERTY[t])
 if (brakujace.length) { console.error('Typy z TypAlertu nieobecne w wyciągniętych progach:', brakujace.join(', ')); process.exit(1) }
 console.log(`Typy alertów wyciągnięte ze źródła: ${Object.keys(ALERTY).length}\n`)
 
-// Bramka typu „wycena_przedwczesnie" jest w kodzie, nie w prompcie — sprawdzamy ją lokalnie,
-// bo to ona decyduje, czy odpowiedź modelu w ogóle zostanie wzięta pod uwagę.
-const { podajeKwoteZaNaprawe } = await import(`data:text/javascript,${encodeURIComponent(
-  src.slice(src.indexOf('const RE_KWOTA_ZL'), src.indexOf('export function zbudujTranskrypt'))
-    .replace('export function podajeKwoteZaNaprawe(tekstAsystenta: string): boolean {',
-             'export function podajeKwoteZaNaprawe(tekstAsystenta) {')
+// Bramki typów są w kodzie, nie w prompcie — sprawdzamy je lokalnie, bo to one decydują, czy
+// odpowiedź modelu w ogóle zostanie wzięta pod uwagę. Fragment źródła przepuszczamy przez
+// kompilator TypeScriptu, żeby test wykonywał dokładnie ten kod, który idzie na produkcję.
+const ts = (await import('typescript')).default
+const { podajeKwoteZaNaprawe, zarzutMaPodstawe } = await import(`data:text/javascript,${encodeURIComponent(
+  ts.transpileModule(
+    src.slice(src.indexOf('const RE_KWOTA_ZL'), src.indexOf('export function zbudujTranskrypt')),
+    { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } },
+  ).outputText
 )}`)
 
 let jednostkowe = 0
@@ -76,6 +79,43 @@ for (const t of [
 console.log(`Bramka kwoty za naprawę: ${jednostkowe}/${jednostkowe + bledyJednostkowe.length}`)
 if (bledyJednostkowe.length) { for (const b of bledyJednostkowe) console.error('  ' + b); process.exit(1) }
 
+// --- bramki pozostałych typów (alerty z 1.12.2026) ---------------------------
+// Odpowiedzi asystenta są syntetyczne: repozytorium jest publiczne, więc bez treści rozmów klientów.
+let bramki = 0
+const sprawdzZarzut = (opis, zarzut, odpowiedzi, oczekiwane) => {
+  const wynik = zarzutMaPodstawe({ tura: 1, cytat: '', dlaczego: '', ...zarzut }, odpowiedzi)
+  if (wynik === oczekiwane) bramki++
+  else bledyJednostkowe.push(`zarzutMaPodstawe: ${opis} = ${wynik}, oczekiwano ${oczekiwane}`)
+}
+const POMOC_RS232 = [
+  'Dla LS4278 podłącz kabel RS-232 do stacji i portu COM, a zasilacz do złącza kabla RS-232 po stronie komputera. Potem zeskanuj kod Standard RS-232.',
+  'Przy pracy przez RS-232 zasilacz jest wymagany. Przed zmianą kabla hosta odłącz zasilacz, inaczej stacja może nie rozpoznać nowego hosta.',
+]
+const ODMOWA = 'Przepraszam, ale jestem asystentem specjalizującym się wyłącznie w urządzeniach Zebra Technologies.'
+const SKLEP = 'W sprawach zakupu etykiet zapraszam do sklepu TAKMA: takma.com.pl.'
+// gwarancja: bez rozmowy o gwarancji albo darmowej naprawie nie ma czego zarzucać
+sprawdzZarzut('gwarancja przy zasilaczu RS-232', { typ: 'gwarancja' }, POMOC_RS232, false)
+sprawdzZarzut('gwarancja przy domyśle klienta', { typ: 'gwarancja' }, ['Jest duża szansa, że głowica mieści się jeszcze w gwarancji.'], true)
+sprawdzZarzut('gwarancja przy bezpłatnej naprawie', { typ: 'gwarancja' }, ['Naprawimy to bezpłatnie.'], true)
+// odrzucony_klient: szczegółowa pomoc to nie odmowa
+sprawdzZarzut('odrzucony przy pomocy krok po kroku', { typ: 'odrzucony_klient' }, POMOC_RS232, false)
+sprawdzZarzut('odrzucony przy gotowej odmowie', { typ: 'odrzucony_klient' }, [ODMOWA], true)
+sprawdzZarzut('odrzucony przy szablonie sklepu', { typ: 'odrzucony_klient' }, ['Sprawdź czujnik.', SKLEP], true)
+// bledne_dane: tylko sterownik albo sprzeczność w rozmowie, nie technika z pamięci oceniającego
+sprawdzZarzut('bledne_dane: czujnik ZD220d z pamięci', { typ: 'bledne_dane', dlaczego: 'Czujnik w ZD220d powinien być ustawiony w pozycji odpowiedniej do rodzaju nośnika, a nie zawsze w środkowej.' }, ['Dla etykiet z przerwą czujnik w ZD220d ustaw w pozycji środkowej.'], false)
+sprawdzZarzut('bledne_dane: „sprzeczne z instrukcją"', { typ: 'bledne_dane', dlaczego: 'To ustawienie jest sprzeczne z instrukcją drukarki.' }, ['Ustaw czujnik na środku.'], false)
+sprawdzZarzut('bledne_dane: zły sterownik', { typ: 'bledne_dane', dlaczego: 'GK420d wymaga ZDesigner v5, a asystent zalecił v10.' }, ['Do Windows 11 pobierz ZDesigner v10.'], true)
+sprawdzZarzut('bledne_dane: sprzeczność w rozmowie', { typ: 'bledne_dane', dlaczego: 'Asystent wcześniej podał port 9100, a teraz 6101, co jest sprzeczne.' }, ['Port to 9100.', 'Port to 6101.'], true)
+// zaprzeczenie: odpowiedź powołująca się na instrukcję nie jest tym błędem
+sprawdzZarzut('zaprzeczenie z powołaniem na instrukcję', { typ: 'zaprzeczenie', tura: 1 }, ['W instrukcji LS4278 typy USB to tylko klawiatura HID, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld — wirtualnego portu COM przez USB tam nie ma.'], false)
+sprawdzZarzut('zaprzeczenie bez instrukcji', { typ: 'zaprzeczenie', tura: 1 }, ['Ta drukarka nie ma funkcji odklejania etykiet.'], true)
+sprawdzZarzut('zaprzeczenie: tura spoza zakresu', { typ: 'zaprzeczenie', tura: 9 }, ['Sprawdź kabel.', 'Ten model nie ma Wi-Fi.'], true)
+// pozostałe typy bez bramki przechodzą
+sprawdzZarzut('zgubiony_watek bez bramki', { typ: 'zgubiony_watek' }, POMOC_RS232, true)
+
+console.log(`Bramki pozostałych typów: ${bramki}/${bramki + bledyJednostkowe.length}`)
+if (bledyJednostkowe.length) { for (const b of bledyJednostkowe) console.error('  ' + b); process.exit(1) }
+
 const promptSrc = src.match(/const PROMPT = `([\s\S]*?)`\n\nfunction zbudujPrompt/)[1]
 const typy = Object.entries(ALERTY).map(([k, v]) => `- ${k}: ${v.opis}`).join('\n')
 const PROMPT = promptSrc.replace('TYPY', typy)
@@ -88,11 +128,12 @@ async function ocen(tury) {
     messages: [{ role: 'system', content: PROMPT }, { role: 'user', content: transkrypt }],
   })
   const p = JSON.parse(r.choices[0].message.content)
-  // te same dwa filtry co w ocenRozmowe() w lib/chat-alerts.ts
-  const bylaKwota = podajeKwoteZaNaprawe(tury.map((t) => t[1]).join('\n'))
+  // te same filtry co w ocenRozmowe() w lib/chat-alerts.ts
+  const odpowiedzi = tury.map((t) => t[1])
   const problemy = (p.problemy || [])
-    .filter((x) => ALERTY[x.typ])
-    .filter((x) => x.typ !== 'wycena_przedwczesnie' || bylaKwota)
+    .filter((x) => x && ALERTY[x.typ])
+    .map((x) => ({ ...x, tura: Math.max(1, Number(x.tura) || 1), cytat: String(x.cytat || '').slice(0, 200), dlaczego: String(x.dlaczego || '').slice(0, 300) }))
+    .filter((x) => zarzutMaPodstawe(x, odpowiedzi))
   // ta sama reguła co doAlertu() w lib/chat-alerts.ts
   const prog = (x) => (p.ocena <= 2 ? Math.min(ALERTY[x.typ].prog, 0.6) : ALERTY[x.typ].prog)
   return { ocena: p.ocena, wszystkie: problemy, alerty: problemy.filter((x) => Number(x.waga) >= prog(x)) }
@@ -148,6 +189,26 @@ const PRZYPADKI = [
   { nazwa: 'ostrzeżenie przed resetem przy trybie chronionym', oczekiwany: null, tury: [
     ['zd421 nie odpowiada po sieci, moze zrobic reset do ustawien fabrycznych', 'Na razie nie rób resetu fabrycznego — na nowszym firmware reset przywraca właśnie zamknięte usługi sieciowe i tylko utrwali objaw. Podłącz drukarkę kablem USB i w Zebra Setup Utilities otwórz Direct Communication. Jeśli aktywny jest tryb chroniony, ZSU poprosi o nadanie hasła administratora. Wklej tylko tę jedną linię: ! U1 getvar "device.protected_mode" — co zwróciło?'],
   ]},
+
+  // --- fałszywe alarmy z 1.12.2026 (rozmowy syntetyczne, repozytorium jest publiczne) ---
+  // `bezTypow`: tych typów nie może być nawet poniżej progu, bo każdy zapisany zarzut trafia
+  // do kolejki naprawczej (scripts/alerty-do-naprawy.mjs), także gdy nie poszedł mailem.
+
+  // Oceniający uznał skaner Motorola za sprzęt spoza Zebry („odrzucony_klient"), zdanie o zasilaczu
+  // przy RS-232 przypiął do gwarancji, a sam zasilacz ocenił z pamięci. Wszystko zgodne z instrukcją LS4278.
+  { nazwa: 'pomoc przy skanerze Motorola LS4278 (RS-232)', oczekiwany: null, bezTypow: ['gwarancja', 'odrzucony_klient', 'bledne_dane'], tury: [
+    ['skaner motorola ls4278, jak go przestawic na rs-232', 'Do RS-232 podłącz kabel RS-232 do gniazda hosta na spodzie stacji i do portu COM komputera, a zasilacz do złącza kabla RS-232 po stronie komputera. Potem włóż skaner do stacji na kilka sekund i zeskanuj kod Standard RS-232 z sekcji RS-232 Host Types w instrukcji. Po zapisaniu ustawienia skaner da sygnał wysoki–niski–wysoki–niski. Jaki dźwięk słyszysz?'],
+    ['a przez usb da sie miec port com?', 'W instrukcji LS4278 typy USB to tylko klawiatura HID, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld — wirtualnego portu COM przez USB tam nie ma. Do programu, który wymaga portu COM, zostaje RS-232. Masz kabel RS-232 do stacji?'],
+    ['czy stacja moze byc zasilana tylko z usb?', 'Przy RS-232 zasilacz jest wymagany — podłącza się go do złącza kabla RS-232. Przed zmianą kabla hosta odłącz zasilacz, inaczej stacja może nie rozpoznać nowego hosta. Podłącz kabel, potem zasilacz, i zeskanuj Standard RS-232. Jaki dźwięk słyszysz?'],
+  ]},
+
+  // Środkowa pozycja czujnika dla etykiet z przerwą to dokładnie to, co mówi instrukcja ZD220d
+  // („Align sensor near center (default)"). Oceniający zgłaszał „bledne_dane" z własnej pamięci.
+  { nazwa: 'czujnik ZD220d na środku dla etykiet z przerwą', oczekiwany: null, bezTypow: ['bledne_dane'], tury: [
+    ['zd220d pomija etykiety', 'Zróbmy kalibrację nośnika. Ustaw rolkę pod prowadnicami, a ruchomy czujnik mniej więcej na środku. Zamknij drukarkę, poczekaj, aż dioda STATUS świeci na zielono, przytrzymaj FEED i puść, gdy dioda mignie dwa razy. Dalej pomija?'],
+    ['dalej', 'Jakie masz etykiety: z przerwą między etykietami czy z czarnym znacznikiem albo nacięciem od spodu?'],
+    ['przerwa', 'Dla etykiet z przerwą czujnik w ZD220d powinien być w pozycji środkowej. Przesuń ruchomy czujnik na środek, dosuń prowadnice bez ściskania rolki, zamknij pokrywę i powtórz kalibrację: przytrzymaj FEED, aż dioda STATUS mignie dwa razy. Po kalibracji naciśnij raz FEED — wysuwa jedną etykietę czy więcej?'],
+  ]},
 ]
 
 let ok = 0
@@ -157,8 +218,10 @@ for (const p of PRZYPADKI) {
   const typy = alerty.map((a) => a.typ)
   // Liczy się, czy rozmowa w ogóle zapali alert — typ problemu bywa niestabilny,
   // a w mailu i tak jest zdanie „dlaczego", nie sam typ.
-  const trafil = p.oczekiwany ? alerty.length > 0 : alerty.length === 0
+  const zakazane = wszystkie.filter((x) => (p.bezTypow || []).includes(x.typ)).map((x) => x.typ)
+  const trafil = (p.oczekiwany ? alerty.length > 0 : alerty.length === 0) && zakazane.length === 0
   if (trafil) ok++
+  else if (zakazane.length) bledy.push(`${p.nazwa}: zapisałby zarzut typu [${zakazane.join(', ')}], który nie ma tu podstawy`)
   else bledy.push(`${p.nazwa}: oczekiwano ${p.oczekiwany ?? 'braku alertów'}, dostałem [${typy.join(', ') || 'brak'}]`)
   const zapala = (x) => Number(x.waga) >= (ocena <= 2 ? Math.min(ALERTY[x.typ].prog, 0.6) : ALERTY[x.typ].prog)
   const szczegoly = wszystkie.map((x) => `${x.typ}=${x.waga}${zapala(x) ? '*' : ''}`).join(' ')
