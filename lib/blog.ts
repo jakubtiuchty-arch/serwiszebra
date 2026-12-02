@@ -27723,12 +27723,21 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
     title: 'Błąd "Ribbon Out" w drukarce Zebra mimo załadowanej taśmy – jak naprawić? [2026]',
     excerpt: 'Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy? Poradnik: czujnik ribbona, ustawienia trybu druku, czyszczenie, kalibracja. Rozwiązania dla ZD421, ZD621, ZD220, ZD230, ZT411, ZT421.',
     coverImage: '/blog/blad-ribbon-out-drukarka-zebra.jpeg',
+    filmy: [{
+      youtubeId: 'uZ9yX-PrPu0',
+      tytul: 'Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa (ZD421t, ZT411, ZD220)',
+      opis: 'Animowany poradnik serwis-zebry.pl: 6 przyczyn błędu Ribbon Out w drukarkach termotransferowych Zebra — tryb Direct Thermal / Thermal Transfer w drukarce i w sterowniku ZDesigner (i alert Ribbon In), taśma ślizgająca się na rolce odbiorczej, taśma niedochodząca do czujnika, odwrotny nawój taśmy (barwnik musi być na zewnątrz rolki, CSO) i jej szerokość, brudny czujnik, kalibracja ręczna z założoną taśmą i reset bez utraty ustawień sieci.',
+      kadr: '/wideo/ribbon-out-zebra.jpg',
+      czas: 'PT3M32S',
+      dodano: '2026-12-02T16:00:00+01:00',
+      podpis: 'Film: błąd Ribbon Out w drukarce Zebra — 6 przyczyn i naprawa (3:32).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
-    updatedAt: '2026-11-30', // poprawki wg dokumentacji Zebry: nawój CSO, szerokości taśm, Print Type, kalibracja ręczna, ~HQES
+    updatedAt: '2026-12-02', // film Ribbon Out (uZ9yX-PrPu0) nad punktem 1; 30.11: poprawki wg dokumentacji Zebry
     readingTime: 10,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -27795,6 +27804,10 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
 | **Uszkodzony czujnik** | Błąd przy każdej taśmie, mimo wszystkich kroków | Wymaga serwisu |
 
 ---
+
+Wolisz szybką diagnozę na wideo (3:32)? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.
+
+{{film:uZ9yX-PrPu0}}
 
 **1. Sprawdź tryb druku — w drukarce i w sterowniku**
 
