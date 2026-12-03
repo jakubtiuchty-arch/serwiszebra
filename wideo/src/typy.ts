@@ -18,6 +18,9 @@ export interface DaneFilmu {
   sceny: Scena[]
   // nagranie lektora w katalogu filmu (np. lektor.mp3)
   lektor?: string
+  // podkład muzyczny w katalogu filmu (np. muzyka.mp3, znormalizowany do −14 LUFS); ściszany pod lektorem:
+  // podGlosem = głośność w czasie mowy, przerwa = między scenami (domyślnie 0,1 i 0,18)
+  muzyka?: { plik: string; podGlosem?: number; przerwa?: number }
   // banerek „Subskrybuj + dzwonek” (bez lektora): na której planszy, ile sekund od jej początku, jak długo;
   // dzwieki: pliki w katalogu filmu (Epidemic Sound — licencja na jeden film, każdy film pobiera własne)
   baner?: { plansza: string; start: number; dlugosc: number; dzwieki?: { klik: string; dzwonek: string } }

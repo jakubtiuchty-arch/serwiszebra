@@ -1,0 +1,266 @@
+{
+  "tytul": "Jak wyczyścić głowicę drukarki Zebra krok po kroku",
+  "uwagi": "Materiał Jakuba (3.12.2026, c01–c07) sprawdzony z wpisem jak-wyczyscic-glowice-drukarki-zebra, cennikiem napraw i instrukcjami Zebry (GK420d, ZD200/ZD230, ZD421/ZD621, ZT411/ZT421): głowica od środka do brzegów w biurkowych, od końca do końca w ZT; wałek w biurkowych wyjmowany, w ZT obracany; czujnik sprężonym powietrzem z puszki; zamiast kart czyszczących (Zebra ich nie opisuje dla drukarek etykiet) pisak czyszczący Zebra; gwarancja na wymianę głowicy 6 mies.; bez ceny od 250 zł. Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×. Kadry: Zebra Technologies, film „Maintaining Your Printer” (ZD411).",
+  "koniec": 193.27,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "baner": {
+    "plansza": "c08.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "sceny": [
+    {
+      "od": 0,
+      "do": 10.12,
+      "plansza": "c01.png",
+      "tekst": "Czy wydruk z drukarki Zebra zrobił się blady, przerywany albo pojawiły się na nim białe linie? Zobacz, jak w kilka minut prawidłowo wyczyścić głowicę i czego nie robić, żeby jej nie zniszczyć.",
+      "tekstOd": 0,
+      "tekstDo": 9.97
+    },
+    {
+      "od": 10.12,
+      "do": 22,
+      "plansza": "c02.png",
+      "tekst": "Zanim otworzysz drukarkę, przygotuj właściwe środki. Potrzebujesz alkoholu izopropylowego 99%, patyczków, które nie zostawiają włókien, albo pisaka czyszczącego Zebra i sprężonego powietrza w puszce.",
+      "tekstOd": 10.47,
+      "tekstDo": 21.85
+    },
+    {
+      "od": 22,
+      "do": 33.47,
+      "plansza": "c03.png",
+      "tekst": "Czego nie używać? Alkoholu 70% z apteki, bo zawiera dużo wody. Do tego wody, detergentów, acetonu i ostrych narzędzi do zdrapywania kleju, bo niszczą powłokę ochronną głowicy.",
+      "tekstOd": 22.35,
+      "tekstDo": 33.32
+    },
+    {
+      "od": 33.47,
+      "do": 40.39,
+      "plansza": "c04.png",
+      "tekst": "Nie dotykaj też listwy grzejnej palcami. Tłuszcz ze skóry zostaje na głowicy, a wyładowanie elektrostatyczne może ją uszkodzić.",
+      "tekstOd": 33.82,
+      "tekstDo": 40.24
+    },
+    {
+      "od": 40.39,
+      "do": 51.88,
+      "plansza": "c05.png",
+      "tekst": "Krok pierwszy: bezpieczeństwo. Wyłącz drukarkę, odłącz zasilacz i odczekaj dwie, trzy minuty, aż głowica ostygnie. Gorąca głowica może poparzyć, a nagłe schłodzenie alkoholem może ją uszkodzić.",
+      "tekstOd": 40.74,
+      "tekstDo": 51.73
+    },
+    {
+      "od": 51.88,
+      "do": 55.78,
+      "plansza": "c06.png",
+      "tekst": "Potem otwórz pokrywę i wyjmij etykiety oraz taśmę barwiącą.",
+      "tekstOd": 52.23,
+      "tekstDo": 55.63
+    },
+    {
+      "od": 55.78,
+      "do": 63.61,
+      "plansza": "c07.png",
+      "tekst": "Krok drugi: głowica. Przetrzyj ciemny pasek, czyli listwę grzejną, nowym pisakiem czyszczącym albo patyczkiem zwilżonym alkoholem.",
+      "tekstOd": 56.13,
+      "tekstDo": 63.46
+    },
+    {
+      "od": 63.61,
+      "do": 73.46,
+      "plansza": "c08.png",
+      "tekst": "W drukarkach biurkowych prowadź go od środka do brzegów, a w przemysłowych od jednego końca do drugiego. Zawsze w jedną stronę, nie tam i z powrotem, żeby nie rozmazywać kleju.",
+      "tekstOd": 63.96,
+      "tekstDo": 73.31
+    },
+    {
+      "od": 73.46,
+      "do": 78.7,
+      "plansza": "c09.png",
+      "tekst": "Powtarzaj świeżym patyczkiem, aż zostanie na nim czysto. Zużytego patyczka nie zwilżaj ponownie.",
+      "tekstOd": 73.81,
+      "tekstDo": 78.55
+    },
+    {
+      "od": 78.7,
+      "do": 87.82,
+      "plansza": "c10.png",
+      "tekst": "Krok trzeci: wałek dociskowy, czyli czarny gumowy wałek pod głowicą. Przetrzyj go na całym obwodzie ściereczką albo patyczkiem bardzo lekko zwilżonym alkoholem.",
+      "tekstOd": 79.05,
+      "tekstDo": 87.67
+    },
+    {
+      "od": 87.82,
+      "do": 97.34,
+      "plansza": "c11.png",
+      "tekst": "W drukarkach biurkowych wałek wyjmiesz bez narzędzi, a w przemysłowych obracasz go ręką. Klej na wałku powoduje smugi i ślizganie się etykiet, a może też uszkodzić głowicę.",
+      "tekstOd": 88.17,
+      "tekstDo": 97.19
+    },
+    {
+      "od": 97.34,
+      "do": 106.91,
+      "plansza": "c12.png",
+      "tekst": "Krok czwarty: czujnik etykiet. Przedmuchaj go sprężonym powietrzem z puszki, nie ze sprężarki. Resztki kleju zbierz patyczkiem z odrobiną alkoholu, a potem suchym.",
+      "tekstOd": 97.69,
+      "tekstDo": 106.76
+    },
+    {
+      "od": 106.91,
+      "do": 115.01,
+      "plansza": "c13.png",
+      "tekst": "Na koniec odczekaj dwie, trzy minuty, aż alkohol całkiem odparuje. Załóż etykiety i taśmę, zamknij pokrywę i wydrukuj etykietę testową.",
+      "tekstOd": 107.26,
+      "tekstDo": 114.86
+    },
+    {
+      "od": 115.01,
+      "do": 123.3,
+      "plansza": "c14.png",
+      "tekst": "Najwygodniejsze są pisaki czyszczące Zebra, nasączone alkoholem izopropylowym. Do każdego czyszczenia bierz nowy pisak, bo używany przenosi brud.",
+      "tekstOd": 115.36,
+      "tekstDo": 123.15
+    },
+    {
+      "od": 123.3,
+      "do": 131.52,
+      "plansza": "c15.png",
+      "tekst": "Jak często czyścić głowicę? Zebra zaleca czyszczenie przy każdej nowej rolce taśmy barwiącej, a w drukarkach bez taśmy przy każdej nowej rolce etykiet.",
+      "tekstOd": 123.65,
+      "tekstDo": 131.37
+    },
+    {
+      "od": 131.52,
+      "do": 141.8,
+      "plansza": "c16.png",
+      "tekst": "Orientacyjnie: przy lekkiej pracy, do stu etykiet dziennie, raz na dwa do czterech tygodni. Przy średniej raz w tygodniu, a powyżej pięciuset etykiet dziennie nawet codziennie.",
+      "tekstOd": 131.87,
+      "tekstDo": 141.65,
+      "elementy": [
+        {
+          "src": "plansze/anim/c16-1.png",
+          "x": 80,
+          "y": 377.55,
+          "w": 1760,
+          "h": 202
+        },
+        {
+          "src": "plansze/anim/c16-2.png",
+          "x": 80,
+          "y": 525.55,
+          "w": 1760,
+          "h": 202
+        },
+        {
+          "src": "plansze/anim/c16-3.png",
+          "x": 80,
+          "y": 673.55,
+          "w": 1760,
+          "h": 202
+        }
+      ]
+    },
+    {
+      "od": 141.8,
+      "do": 145.61,
+      "plansza": "c17.png",
+      "tekst": "Taka rutyna potrafi nawet dwu-, trzykrotnie wydłużyć życie głowicy.",
+      "tekstOd": 142.15,
+      "tekstDo": 145.46
+    },
+    {
+      "od": 145.61,
+      "do": 162.03,
+      "plansza": "c18.png",
+      "tekst": "Te kroki działają w drukarkach etykiet Zebra: od biurkowych ZD220, ZD421, ZD621 i GK420 po przemysłowe ZT230, ZT411 i ZT610.",
+      "tekstOd": 145.96,
+      "tekstDo": 161.88,
+      "elementy": [
+        {
+          "src": "plansze/anim/c18-1.png",
+          "x": 80,
+          "y": 573.63,
+          "w": 262.73,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-2.png",
+          "x": 276.73,
+          "y": 573.63,
+          "w": 254.75,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-3.png",
+          "x": 465.48,
+          "y": 573.63,
+          "w": 253.67,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-4.png",
+          "x": 653.16,
+          "y": 573.63,
+          "w": 268.36,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-5.png",
+          "x": 80,
+          "y": 732.63,
+          "w": 261.66,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-6.png",
+          "x": 275.66,
+          "y": 732.63,
+          "w": 240.53,
+          "h": 153
+        },
+        {
+          "src": "plansze/anim/c18-7.png",
+          "x": 450.19,
+          "y": 732.63,
+          "w": 252.66,
+          "h": 153
+        }
+      ]
+    },
+    {
+      "od": 162.03,
+      "do": 169.25,
+      "plansza": "c19.png",
+      "tekst": "Jeśli po dwóch, trzech czyszczeniach pionowe białe linie zostają w tym samym miejscu, punkty grzejne są wypalone i głowicę trzeba wymienić.",
+      "tekstOd": 162.38,
+      "tekstDo": 169.1
+    },
+    {
+      "od": 169.25,
+      "do": 177.45,
+      "plansza": "c20.png",
+      "tekst": "Oryginalne głowice Zebra i wałki dociskowe do drukarek biurkowych i przemysłowych kupisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 169.6,
+      "tekstDo": 177.3
+    },
+    {
+      "od": 177.45,
+      "do": 193.27,
+      "plansza": "c21.png",
+      "tekst": "A jeśli wolisz wymianę w serwisie, zgłoś drukarkę do naszego autoryzowanego serwisu Zebra. Odbierzemy ją kurierem z całej Polski, wycenę dostaniesz przed naprawą, a na wymianę głowicy sześć miesięcy gwarancji.",
+      "tekstOd": 177.8,
+      "tekstDo": 188.27
+    }
+  ]
+}

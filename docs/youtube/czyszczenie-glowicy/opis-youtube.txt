@@ -1,0 +1,40 @@
+Aby wyczyścić głowicę drukarki Zebra, wyłącz drukarkę, odłącz zasilacz i odczekaj 2–3 minuty, aż głowica ostygnie. Otwórz pokrywę, wyjmij etykiety i taśmę barwiącą, a potem przetrzyj ciemny pasek głowicy (listwę grzejną) nowym pisakiem czyszczącym Zebra albo patyczkiem zwilżonym alkoholem izopropylowym IPA 99%: w drukarkach biurkowych od środka do brzegów, w przemysłowych ZT od jednego końca do drugiego, zawsze w jedną stronę. Nie używaj alkoholu 70%, wody, acetonu ani ostrych narzędzi. Zebra zaleca czyszczenie głowicy przy każdej nowej rolce taśmy barwiącej (w drukarkach bez taśmy – przy każdej nowej rolce etykiet). Regularne czyszczenie może wydłużyć żywotność głowicy nawet 2–3 razy.
+
+🛒 CZYSZCZENIE NIE POMOGŁO? ORYGINALNE CZĘŚCI ZEBRA W NASZYM SKLEPIE:
+• Głowice do drukarek biurkowych (ZD220, ZD230, ZD421, ZD620, ZD621, GK420): https://www.serwis-zebry.pl/sklep/glowice/drukarki-biurkowe
+• Głowice do drukarek przemysłowych (ZT410, ZT411, ZT421, ZT510, ZT610, ZT620): https://www.serwis-zebry.pl/sklep/glowice/drukarki-przemyslowe
+• Wałki dociskowe (ZD220, ZD230, ZD421, ZD621, ZT230, ZT411, ZT421, ZT610): https://www.serwis-zebry.pl/sklep/walki-dociskowe
+
+🔧 WYMIANA GŁOWICY I KONSERWACJA W AUTORYZOWANYM SERWISIE ZEBRA:
+Odbiór kurierem z całej Polski, oryginalne części Zebra, kalibracja po wymianie, wycena przed naprawą, 6 miesięcy gwarancji na wymianę głowicy:
+https://www.serwis-zebry.pl
+
+📖 Pełny poradnik czyszczenia głowicy Zebra z tabelą częstotliwości:
+https://www.serwis-zebry.pl/blog/jak-wyczyscic-glowice-drukarki-zebra
+
+🎬 Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje: https://youtu.be/mKDNDY1r8OA
+🎬 Blady wydruk w drukarce Zebra – 5 przyczyn: https://youtu.be/yZccBbO3CcE
+🎬 Czyszczenie krok po kroku w konkretnym modelu:
+• ZD220d i ZD230d: https://youtu.be/XLqfM-dAP4o
+• ZD220t i ZD230t: https://youtu.be/2VfncppErL8
+• ZD411d i ZD611d: https://youtu.be/RJi0zyewBGw
+
+⏱️ Rozdziały:
+00:00 Czyszczenie głowicy Zebra – blady wydruk i białe linie
+00:10 Czym czyścić (IPA 99%) i czego nie używać (alkohol 70%, aceton, nożyki, palce)
+00:40 Krok 1: wyłączenie zasilania i ostygnięcie głowicy (2–3 min)
+00:56 Krok 2: listwa grzejna – od środka do brzegów, w jedną stronę
+01:19 Krok 3: wałek dociskowy (wyjmowany albo obracany)
+01:37 Krok 4 i 5: czujnik etykiet i wydruk testowy
+01:55 Pisak czyszczący Zebra i jak często czyścić głowicę (tabela)
+02:26 Modele: ZD220, ZD421, ZD621, GK420, ZT230, ZT411, ZT610
+02:42 Białe linie nie znikają? Wymiana głowicy – sklep i autoryzowany serwis Zebra
+
+🖨️ Dotyczy drukarek etykiet Zebra:
+Biurkowe: ZD220, ZD230, ZD420, ZD421, ZD620, ZD621, GK420d/t, GX420, GC420.
+Przemysłowe: ZT220, ZT230, ZT410, ZT411, ZT420, ZT421, ZT510, ZT610, ZT620.
+Mobilne: seria ZQ.
+
+Źródła: instrukcje Zebra GK420d, ZD421/ZD621, ZD230 i ZT411/ZT421 (rozdziały o czyszczeniu), Zebra Printhead Maintenance Guide. Kadry: Zebra Technologies, film „Maintaining Your Printer” (ZD411).
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

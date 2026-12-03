@@ -147,6 +147,24 @@ export const Film: React.FC<FilmProps> = ({ katalog, dane, napisy, lektor }) => 
         )
       })()}
       {lektor && <Audio src={staticFile(`${katalog}/${lektor}`)} />}
+      {dane.muzyka && (
+        <Audio src={staticFile(`${katalog}/${dane.muzyka.plik}`)} volume={(f) => glosnoscMuzyki(f / fps, dane)} />
+      )}
     </AbsoluteFill>
   )
+}
+
+// Podkład cichszy, gdy lektor mówi (z łagodnym przejściem ok. 0,35 s przed mową i 0,45 s po niej)
+const odcinek = (t: number, a: number, b: number) => Math.min(1, Math.max(0, (t - a) / (b - a)))
+const glosnoscMuzyki = (t: number, dane: DaneFilmu) => {
+  const pod = dane.muzyka?.podGlosem ?? 0.1
+  const przerwa = dane.muzyka?.przerwa ?? 0.18
+  let g = przerwa
+  for (const s of dane.sceny) {
+    const od = s.tekstOd ?? s.od
+    const doo = s.tekstDo ?? s.do
+    const k = Math.min(odcinek(t, od - 0.35, od), 1 - odcinek(t, doo, doo + 0.45))
+    g = Math.min(g, przerwa + (pod - przerwa) * k)
+  }
+  return g
 }
