@@ -26660,12 +26660,21 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
     title: 'Jak zaktualizować firmware drukarki Zebra? Instrukcja krok po kroku [2026]',
     excerpt: 'Aktualizacja firmware drukarki Zebra: przez USB, sieć, Zebra Setup Utilities i ZDownloader. Poradnik dla ZD420, ZD620, ZT410, GK420 i innych modeli.',
     coverImage: '/blog/jak-zaktualizowac-firmware-drukarki-zebra.jpeg',
+    filmy: [{
+      youtubeId: 'CS773yN9fdU',
+      tytul: 'Jak zaktualizować firmware drukarki Zebra? ZSU, ZDownloader, USB Host i sieć [Krok po kroku]',
+      opis: 'Animowany poradnik serwis-zebry.pl: kiedy aktualizować firmware, tryb chroniony w drukarkach kupionych w UE od sierpnia 2025, sprawdzenie wersji i wybór pliku pod model (V84, V93, V92…), kopia ustawień w Zebra Setup Utilities, cztery metody wgrania (Zebra Setup Utilities, ZDownloader, pendrive w porcie USB Host, FTP) i tryb wymuszonego wgrywania, gdy drukarka nie wstaje.',
+      kadr: '/wideo/firmware-zebra.jpg',
+      czas: 'PT3M10S',
+      dodano: '2026-12-03T16:00:00+01:00',
+      podpis: 'Film: aktualizacja firmware drukarki Zebra — 4 metody, kopia ustawień i ratunek (3:10).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-03',
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26701,6 +26710,10 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 # Jak zaktualizować firmware drukarki Zebra? Kompletna instrukcja
 
 > **📥 Chcesz zaktualizować firmware drukarki Zebra?** Aktualizacja firmware może naprawić błędy, dodać nowe funkcje i poprawić kompatybilność. Ten poradnik pokaże Ci wszystkie metody aktualizacji – od najprostszej (USB) po zaawansowane (sieć, FTP).
+
+Wolisz instrukcję na wideo (3:10)? Pokazujemy po kolei: tryb chroniony w drukarkach z UE, sprawdzenie wersji i wybór pliku pod model, kopię ustawień, cztery metody wgrania (Zebra Setup Utilities, ZDownloader, pendrive, FTP) i co zrobić, gdy drukarka po aktualizacji nie wstaje.
+
+{{film:CS773yN9fdU}}
 
 ---
 
