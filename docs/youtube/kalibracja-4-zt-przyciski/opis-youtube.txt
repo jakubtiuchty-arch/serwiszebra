@@ -1,0 +1,21 @@
+Aby skalibrować drukarkę Zebra ZT220, ZT230, ZT410, ZT420 lub ZT510, przy gotowej drukarce przytrzymaj PAUSE + CANCEL przez 2 sekundy. Wysuń około 20 cm nośnika i zdejmij z tego odcinka etykiety, ustaw między czujnikami sam podkład, wyjmij taśmę barwiącą, zamknij głowicę i naciśnij PAUSE. Potem przesuń nośnik tak, żeby pod czujnikiem była etykieta, załóż taśmę i zamknij głowicę. Na koniec naciśnij PAUSE, a potem raz FEED — powinna wysunąć się dokładnie jedna etykieta.
+
+📖 Pełny poradnik kalibracji Zebra z tabelą modeli i komendami ZPL:
+https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku
+
+🔧 Kalibracja ZT nie pomaga albo drukarka zgłasza brak nośnika?
+Zgłoś naprawę w autoryzowanym serwisie Zebra (odbiór kurierem + wycena przed naprawą):
+https://www.serwis-zebry.pl
+
+⏱️ Rozdziały:
+00:00 Kalibracja Zebra ZT220, ZT230, ZT410, ZT420, ZT510 – przytrzymaj PAUSE + CANCEL
+00:15 Pomiar samego podkładu, potem etykieta pod czujnikiem
+00:37 Test PAUSE i FEED, wyświetlacz i diody ZT220
+00:51 Czujnik: stały w ZT220, ZT230, ZT410, ZT420, ruchomy w ZT510
+01:10 Kalibracja automatyczna (Power Up / Head Close Action) i starsze ZT610, ZT620
+01:26 Kalibracja nie pomaga – serwis Zebra
+
+🖨️ Obsługiwane modele:
+Zebra ZT220, ZT230, ZT410, ZT420, ZT510 oraz starsze ZT610 i ZT620 bez ekranu dotykowego.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

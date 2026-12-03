@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { ArrowLeft, FileText, Shield, Truck, CreditCard, AlertTriangle, Scale, ChevronRight } from 'lucide-react'
+import { KURIER_JEDNA_STRONA_NETTO, KURIER_DWIE_STRONY_NETTO } from '@/lib/oplaty-serwis'
 
 export default function RegulaminPage() {
   return (
@@ -33,7 +34,7 @@ export default function RegulaminPage() {
             </div>
             <div>
               <h1 className="text-2xl sm:text-3xl font-bold">Regulamin serwisu</h1>
-              <p className="text-gray-400 mt-1">Ostatnia aktualizacja: 5 grudnia 2025</p>
+              <p className="text-gray-400 mt-1">Ostatnia aktualizacja: 29 listopada 2026</p>
             </div>
           </div>
         </div>
@@ -135,7 +136,7 @@ export default function RegulaminPage() {
                 <li>Telefon: +48 601 619 898</li>
               </ul>
               <p>4.2. Po złożeniu zlecenia Klient otrzymuje potwierdzenie wraz z numerem zgłoszenia.</p>
-              <p>4.3. Kurier odbiera urządzenie z adresu Klienta w terminie 1-2 dni roboczych. Koszt transportu do serwisu pokrywa Serwis.</p>
+              <p>4.3. Kurier odbiera urządzenie z adresu Klienta w terminie 1-2 dni roboczych. Zasady rozliczania kosztów transportu określa §6.</p>
               <p>4.4. Po otrzymaniu urządzenia Serwis przeprowadza diagnostykę w ciągu 24-48 godzin roboczych.</p>
               <p>4.5. Po diagnostyce Klient otrzymuje szczegółową wycenę naprawy do akceptacji.</p>
               <p>4.6. Klient ma 7 dni na akceptację lub odrzucenie wyceny. Brak odpowiedzi w tym terminie traktowany jest jako rezygnacja z naprawy.</p>
@@ -169,9 +170,9 @@ export default function RegulaminPage() {
           <section id="transport" className="mb-10">
             <h2 className="text-xl font-bold text-gray-900 mb-4">§6. Transport i dostawa</h2>
             <div className="space-y-3 text-gray-600 text-sm leading-relaxed">
-              <p>6.1. Transport urządzenia do serwisu jest <strong>bezpłatny</strong> - kurier odbiera sprzęt z adresu Klienta.</p>
-              <p>6.2. Transport urządzenia z powrotem do Klienta jest wliczony w cenę naprawy.</p>
-              <p>6.3. W przypadku rezygnacji z naprawy, Klient ponosi koszt transportu zwrotnego w wysokości 25 zł netto.</p>
+              <p>6.1. Transport urządzenia do serwisu i z powrotem do Klienta realizuje firma kurierska — kurier odbiera sprzęt z adresu Klienta.</p>
+              <p>6.2. W przypadku akceptacji wyceny koszt transportu w obie strony (odbiór i odesłanie) jest wliczony w cenę naprawy.</p>
+              <p>6.3. W przypadku rezygnacji z naprawy, w tym braku akceptacji wyceny w terminie określonym w pkt 4.6, Klient ponosi koszt transportu w obie strony: {KURIER_JEDNA_STRONA_NETTO} zł netto za odbiór i {KURIER_JEDNA_STRONA_NETTO} zł netto za odesłanie, łącznie {KURIER_DWIE_STRONY_NETTO} zł netto. Opłata ta jest niezależna od kosztu diagnostyki, o którym mowa w pkt 5.3.</p>
               <p>6.4. Urządzenie powinno być odpowiednio zabezpieczone na czas transportu. Serwis nie ponosi odpowiedzialności za uszkodzenia powstałe w wyniku niewłaściwego opakowania przez Klienta.</p>
               <p>6.5. Standardowy czas dostawy wynosi 1-2 dni robocze na terenie Polski.</p>
             </div>
@@ -442,7 +443,7 @@ export default function RegulaminPage() {
               <p>19.1. W sprawach nieuregulowanych niniejszym Regulaminem stosuje się powszechnie obowiązujące przepisy prawa polskiego, w szczególności Kodeksu cywilnego oraz ustawy o prawach konsumenta.</p>
               <p>19.2. Serwis zastrzega sobie prawo do zmiany Regulaminu. O zmianach Klienci zostaną poinformowani poprzez publikację nowej wersji na stronie oraz email do zarejestrowanych użytkowników. Do Zamówień złożonych przed wejściem w życie zmian stosuje się Regulamin w brzmieniu dotychczasowym.</p>
               <p>19.3. Wszelkie spory wynikające z realizacji usług lub umów sprzedaży rozstrzygane będą przez sąd właściwy dla siedziby Serwisu. Postanowienie to nie dotyczy Konsumentów — właściwość sądu w sporach z udziałem Konsumenta ustalana jest na zasadach ogólnych wynikających z przepisów prawa.</p>
-              <p>19.4. Regulamin wchodzi w życie z dniem 5 grudnia 2025 roku.</p>
+              <p>19.4. Regulamin wchodzi w życie z dniem 5 grudnia 2025 roku. Zmienione brzmienie pkt 4.3 oraz §6 obowiązuje od 29 listopada 2026 roku.</p>
             </div>
           </section>
         </div>

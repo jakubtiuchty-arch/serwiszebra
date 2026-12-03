@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:02,552
+Czy planujesz aktualizację firmware w drukarce Zebra?
+
+2
+00:00:02,602 --> 00:00:06,480
+Zobacz trzy błędy, przez które drukarki najczęściej trafiają do naszego serwisu.
+
+3
+00:00:07,030 --> 00:00:08,964
+Błąd pierwszy: brak kopii ustawień.
+
+4
+00:00:09,014 --> 00:00:13,159
+Aktualizacja może przywrócić ustawienia fabryczne, także ustawienia sieci.
+
+5
+00:00:13,209 --> 00:00:16,560
+Dlatego najpierw zapisz je do pliku w Zebra Setup Utilities.
+
+6
+00:00:17,110 --> 00:00:20,582
+Błąd drugi: aktualizacja przez Bluetooth albo wyłączenie drukarki,
+
+7
+00:00:20,632 --> 00:00:21,809
+gdy dioda jeszcze miga.
+
+8
+00:00:21,859 --> 00:00:24,850
+Po wysłaniu pliku daj jej nawet pięć do dziesięciu minut.
+
+9
+00:00:25,400 --> 00:00:27,356
+Błąd trzeci: plik z innego modelu.
+
+10
+00:00:27,406 --> 00:00:29,597
+Każda seria ma własną wersję firmware,
+
+11
+00:00:29,647 --> 00:00:32,370
+więc pobierz plik dokładnie pod swoją drukarkę.
+
+12
+00:00:32,920 --> 00:00:37,809
+A drukarki kupione w Unii od sierpnia 2025 mają aktualizację domyślnie zablokowaną.
+
+13
+00:00:37,859 --> 00:00:42,450
+Jak ją odblokować i bezpiecznie wgrać firmware, zobaczysz w powiązanym filmie.

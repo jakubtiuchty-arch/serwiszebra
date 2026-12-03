@@ -1,0 +1,31 @@
+Drukarka Zebra nie drukuje albo drukuje puste etykiety? Oto 7 najczęstszych przyczyn, od najczęstszej: taśma barwiąca (35% przypadków), kalibracja czujnika (25%), głowica (15%), sterowniki (10%), format etykiety (10%), kod ZPL lub aplikacja (3%) oraz zasilanie i kable (2%). Taśma i kalibracja to 60% usterek — sprawdź je najpierw.
+
+🧪 Testowy kod ZPL (wyślij np. z Zebra Setup Utilities):
+^XA
+^FO50,50^ADN,36,20^FDTest wydruku^FS
+^FO50,100^BY3^BCN,100,Y,N,N^FD123456789^FS
+^XZ
+
+📖 Pełny poradnik z tabelą modeli:
+https://www.serwis-zebry.pl/blog/drukarka-zebra-nie-drukuje-przyczyny-rozwiazania
+
+🎯 Kalibracja krok po kroku (ZD, GK, ZT):
+https://www.serwis-zebry.pl/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku
+
+🔧 Nie pomogło? Zgłoś naprawę w autoryzowanym serwisie Zebra (odbiór kurierem + wycena przed naprawą, 12 miesięcy gwarancji):
+https://www.serwis-zebry.pl
+
+⏱️ Rozdziały:
+00:00 Drukarka Zebra nie drukuje – 7 przyczyn
+00:10 1. Taśma barwiąca (ribbon) – 35%
+00:33 2. Kalibracja czujnika – 25%
+01:02 3. Głowica drukująca – 15%
+01:25 4. Sterowniki ZDesigner – 10%
+01:39 5. Format etykiety – 10%
+01:54 6. Kod ZPL / aplikacja – 3%
+02:10 7. Zasilanie i kable – 2%
+02:28 Kiedy do serwisu – ceny i gwarancja
+
+🖨️ Dotyczy wszystkich drukarek Zebra: biurkowych (ZD421, ZD621, ZD220, ZD230, GK420, GX420), przemysłowych (ZT411, ZT421, ZT230, ZT410, ZT510) i mobilnych (ZQ).
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

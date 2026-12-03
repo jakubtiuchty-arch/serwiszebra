@@ -1,0 +1,42 @@
+{
+  "tytul": "Short: sterowniki Zebra w Windows 11 — v10 czy v5",
+  "uwagi": "Short 9:16 do filmu o sterownikach Zebra w Windows 11 (https://youtu.be/Lc2o_B-rxp4, publikacja 1.12.2026 12:00). Pomysł Jakuba (30.11) poprawiony: pierwsze zdanie z „Czy”, lektor bez ZDesigner/v10/v5/PowerShell (wersja dziesiąta/piąta, Terminal), tytuł bez „90%”. Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
+  "sceny": [
+    {
+      "plansza": "s01.png",
+      "tekst": "Czy twoja drukarka Zebra przestała działać w Windows 11 albo nie reaguje po instalacji sterownika? Sprawdź, czy nie wgrałeś złej wersji.",
+      "tekstOd": 0.0,
+      "tekstDo": 7.03,
+      "od": 0.0,
+      "do": 7.18
+    },
+    {
+      "plansza": "s02.png",
+      "tekst": "Do nowszych drukarek z serii ZD, ZT i ZQ instalujesz sterownik Zebry w wersji dziesiątej. Ale uwaga: starszych GK420, GC420 i LP2844 wersja dziesiąta nie obsługuje. Dla nich wgraj wersję piątą.",
+      "tekstOd": 7.53,
+      "tekstDo": 23.4,
+      "od": 7.18,
+      "do": 23.55
+    },
+    {
+      "plansza": "s03.png",
+      "tekst": "A jeśli drukarka zniknęła po aktualizacji Windows 11, najpierw odinstaluj stare wpisy w Menedżerze urządzeń z włączonym pokazywaniem ukrytych urządzeń i dopiero wtedy zainstaluj sterownik na czysto.",
+      "tekstOd": 23.9,
+      "tekstDo": 33.93,
+      "od": 23.55,
+      "do": 34.08
+    },
+    {
+      "plansza": "s04.png",
+      "tekst": "Pełną instrukcję, polecenia do Terminala i linki do obu wersji sterownika masz w powiązanym filmie.",
+      "tekstOd": 34.43,
+      "tekstDo": 39.51,
+      "od": 34.08,
+      "do": 40.51
+    }
+  ],
+  "koniec": 40.51,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

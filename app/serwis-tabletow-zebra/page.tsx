@@ -62,7 +62,7 @@ const faq = [
   },
   {
     question: 'Jak długo trwa naprawa tabletu Zebra?',
-    answer: 'Standardowy czas naprawy to 2-5 dni roboczych. Oferujemy też naprawy ekspresowe w 24-48h. Kurier DPD odbierze tablet bezpłatnie z Twojej firmy w ciągu 24h.'
+    answer: 'Standardowy czas naprawy to 2-5 dni roboczych. Oferujemy też naprawy ekspresowe w 24-48h. Kurier DPD odbierze tablet z Twojej firmy w ciągu 24h.'
   },
   {
     question: 'Jakie tablety Zebra serwisujecie?',
@@ -90,7 +90,7 @@ const faq = [
   },
   {
     question: 'Czy mogę zamówić odbiór tabletu kurierem?',
-    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze tablet bezpłatnie z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy tablet kurierem na nasz koszt.'
+    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze tablet z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy tablet kurierem.'
   }
 ]
 

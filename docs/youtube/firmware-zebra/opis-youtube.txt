@@ -1,0 +1,47 @@
+Aby zaktualizować firmware drukarki Zebra, sprawdź obecną wersję (etykieta konfiguracyjna albo polecenie ! U1 getvar "appl.name"), pobierz plik firmware dokładnie pod swój model — każda seria ma własną gałąź, np. ZD421/ZD621 – V93, ZD420/ZD620 – V84, ZT411 – V92 — i zapisz ustawienia do pliku w Zebra Setup Utilities. Potem wyślij rozpakowany plik .zpl przez Zebra Setup Utilities (Open Printer Tools → Action → Send file), program ZDownloader, pendrive w porcie USB Host (folder Zebra/appl, system plików FAT) albo przez FTP. W drukarkach kupionych w UE od sierpnia 2025 (Link-OS 7.4.2, tryb chroniony) najpierw zezwól na aktualizację w Zebra Nucleus Connector. Podczas wgrywania nie wyłączaj drukarki, a po restarcie skalibruj czujnik.
+
+📥 Narzędzia i firmware:
+• ZDownloader: https://www.serwis-zebry.pl/api/downloads/zdownloader
+• Zebra Setup Utilities (ZSU): https://www.serwis-zebry.pl/api/downloads/zebra-setup-utilities
+• Firmware Link-OS 7.4 dla ZD421 / ZD621 (gałąź V93): https://www.serwis-zebry.pl/api/downloads/linkos-74
+• Firmware do innych modeli: strona wsparcia Zebry dla Twojego modelu – https://support.zebra.com
+• Wszystkie sterowniki i programy Zebra: https://www.serwis-zebry.pl/sterowniki
+
+🔒 Drukarka kupiona w UE od sierpnia 2025? Tryb chroniony i konfiguracja w Zebra Nucleus Connector: https://youtu.be/j23hH5QW_c8
+🎬 Zebra Setup Utilities krok po kroku: https://youtu.be/ORTmC4ThMvk
+
+🔧 Aktualizacja się nie udała albo drukarka nie wstaje? Pomożemy dobrać właściwy plik, zaktualizujemy drukarkę zdalnie albo przywrócimy ją po przerwanej aktualizacji w autoryzowanym serwisie Zebra — odbiór kurierem z całej Polski, wycena przed naprawą:
+https://www.serwis-zebry.pl
+
+📖 Pełny poradnik z tabelą gałęzi firmware, skrótami etykiety konfiguracyjnej i trybem wymuszonego wgrywania:
+https://www.serwis-zebry.pl/blog/jak-zaktualizowac-firmware-drukarki-zebra
+
+💻 Polecenia z filmu:
+• Odczyt wersji firmware (Zebra Setup Utilities → Open Communication With Printer):
+! U1 getvar "appl.name"
+
+• Wgranie przez FTP (Wiersz polecenia, przy nazwie użytkownika naciśnij Enter):
+ftp 192.168.1.50
+put V93.21.39Z.zpl
+bye
+
+⏱️ Rozdziały:
+00:00 Aktualizacja firmware drukarki Zebra – kiedy warto ją robić?
+00:18 Drukarki z UE od sierpnia 2025 – tryb chroniony blokuje aktualizację
+00:32 Jak sprawdzić wersję firmware i wybrać plik pod model (V84, V93, V92…)
+00:59 Kopia ustawień przed aktualizacją (Save Settings To File)
+01:10 Metoda 1: Zebra Setup Utilities (Send file)
+01:22 Metoda 2: ZDownloader – kilka drukarek naraz
+01:34 Metoda 3: pendrive w porcie USB Host (folder Zebra/appl, FAT)
+02:00 Metoda 4: sieć (FTP) i dlaczego nie przez Bluetooth
+02:12 Czego nie robić podczas wgrywania + 4 kroki po aktualizacji
+02:27 Drukarka nie wstaje po aktualizacji – tryb wymuszonego wgrywania
+02:48 Autoryzowany serwis Zebra – pomoc zdalna i naprawa
+
+🖨️ Gałęzie firmware (pobierz plik dokładnie pod model):
+ZD420 / ZD620 – V84 · ZD421 / ZD621 – V93 · ZD220 / ZD230 – V89 · ZT410 – V75 · ZT411 / ZT421 – V92 · ZT610 – V80 / V96 · GK420 – V61 · GC420 – V71
+Port USB Host (aktualizacja z pendrive'a) mają m.in. ZD421, ZD621, ZD420, ZD620, ZT411 i ZT610. ZD220 i ZD230 go nie mają — aktualizujesz je przez Zebra Setup Utilities albo ZDownloader.
+
+Źródła: Zebra — Link-OS 7.4 Release Notes, PrintSecure i tryb chroniony (Advanced Security Mode), instrukcje ZD421/ZD621, ZT411, ZD230 i GK420d, ZDownloader User Guide, artykuły wsparcia 000014988, 000018650 i 000021847. Okna kreatora ZSU i ZDownloadera w filmie są ilustracjami poglądowymi; zrzut okna Send file: SOTI.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

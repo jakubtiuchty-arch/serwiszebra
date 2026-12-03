@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:03,885
+Czy twoja drukarka Zebra przestała działać w Windows 11 albo nie reaguje po
+
+2
+00:00:03,935 --> 00:00:05,039
+instalacji sterownika?
+
+3
+00:00:05,089 --> 00:00:06,980
+Sprawdź, czy nie wgrałeś złej wersji.
+
+4
+00:00:07,530 --> 00:00:10,153
+Do nowszych drukarek z serii ZD,
+
+5
+00:00:10,203 --> 00:00:14,830
+ZT i ZQ instalujesz sterownik Zebry w wersji dziesiątej.
+
+6
+00:00:14,880 --> 00:00:21,011
+Ale uwaga: starszych GK420, GC420 i LP2844 wersja dziesiąta nie obsługuje.
+
+7
+00:00:21,061 --> 00:00:23,350
+Dla nich wgraj wersję piątą.
+
+8
+00:00:23,900 --> 00:00:26,562
+A jeśli drukarka zniknęła po aktualizacji Windows 11,
+
+9
+00:00:26,612 --> 00:00:30,554
+najpierw odinstaluj stare wpisy w Menedżerze urządzeń z włączonym pokazywaniem
+
+10
+00:00:30,604 --> 00:00:33,880
+ukrytych urządzeń i dopiero wtedy zainstaluj sterownik na czysto.
+
+11
+00:00:34,430 --> 00:00:38,527
+Pełną instrukcję, polecenia do Terminala i linki do obu wersji sterownika masz w
+
+12
+00:00:38,577 --> 00:00:39,460
+powiązanym filmie.

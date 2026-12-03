@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — Short: blady wydruk</title>
+<!-- Short 9:16, 1080×1920 (PNG 2160×3840). Treść w .zone (x 70–970, y 280–1520): góra — pasek Shorts, dół ~400 px — tytuł,
+     kanał i link do powiązanego filmu, prawa krawędź — przyciski. Generator: scratchpad blady/short-gen.py (opis w scenariusz.md). -->
+<style>
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1080px; height:1920px; position:relative; overflow:hidden; color:var(--text); margin-bottom:40px;
+    background: radial-gradient(700px 700px at 75% 26%, rgba(34,211,238,0.17), transparent 70%),
+                radial-gradient(600px 600px at 10% 80%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(165deg, var(--navy2), var(--navy) 62%); }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(112deg, transparent 0 80%, rgba(34,211,238,0.5) 80.2%, transparent 80.6%),
+                linear-gradient(104deg, transparent 0 88%, rgba(163,230,53,0.42) 88.15%, transparent 88.5%),
+                linear-gradient(118deg, transparent 0 94%, rgba(250,204,21,0.38) 94.1%, transparent 94.4%); }
+  .brand { position:absolute; top:158px; left:50%; transform:translateX(-50%); z-index:1; display:flex; align-items:center; gap:14px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 20px; font-size:24px; font-weight:600; white-space:nowrap; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:34px; padding-left:16px; border-left:2px solid #e5e7eb; }
+  .zone { position:absolute; left:70px; right:110px; top:280px; height:1240px; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .zone > * { flex-shrink:0; }
+  .kicker { font-size:34px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  h1 { font-size:96px; font-weight:800; line-height:1.07; letter-spacing:-0.02em; }
+  h2 { font-size:80px; font-weight:800; line-height:1.1; letter-spacing:-0.015em; }
+  .sub { font-size:46px; line-height:1.35; color:var(--muted); }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.82em; background:#fff; color:var(--navy); border-radius:12px; padding:2px 16px; box-shadow:0 5px 0 #94a3b8; }
+  .badge { font-size:40px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:16px; padding:12px 30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); }
+  .photo { background:#fff; border-radius:30px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .photo img { width:100%; height:100%; object-fit:contain; display:block; }
+  .gkphoto { position:relative; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:32px; font-weight:800; padding:6px 20px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .rytm { display:flex; gap:20px; align-items:center; padding:22px 30px; border-radius:24px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,64px); height:var(--d,64px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,64px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:30px; color:var(--muted); font-weight:600; margin-left:8px; white-space:nowrap; }
+  ul.list { list-style:none; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ul.list li { font-size:48px; font-weight:700; line-height:1.2; display:flex; gap:24px; align-items:baseline; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ul.list li::before { content:''; width:22px; height:22px; border-radius:50%; background:#ef4444; flex-shrink:0; transform:translateY(-8px); box-shadow:0 0 18px #ef4444; }
+  ul.list li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  ol.steps { list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ol.steps li { counter-increment:s; font-size:50px; font-weight:700; line-height:1.2; display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:76px; height:76px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:44px; }
+  ol.steps li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  .bk { display:flex; gap:30px; align-items:center; text-align:left; width:100%; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:24px 32px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:14px; width:150px; } .bk .dots i { width:54px; height:54px; border-radius:50%; background:#84cc16; box-shadow:0 0 24px #84cc16; }
+  .bk b { display:block; font-size:50px; } .bk.go b { color:var(--green); } .bk span { font-size:36px; color:var(--muted); }
+  .warn { border:6px solid var(--green); border-radius:30px; padding:30px 40px; background:rgba(163,230,53,0.08); box-shadow:0 0 70px rgba(163,230,53,0.2); width:100%; }
+  .warn b { display:block; font-size:54px; font-weight:800; color:var(--green); } .warn span { font-size:40px; color:var(--muted); }
+  .url { font-family:'JetBrains Mono',monospace; font-size:66px; font-weight:700; color:var(--cyan); background:rgba(34,211,238,0.10); border:3px solid rgba(34,211,238,0.55); border-radius:22px; padding:20px 40px; }
+  .chips { display:flex; flex-wrap:wrap; gap:18px; justify-content:center; }
+  .chips span { font-size:36px; font-weight:700; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:12px 28px; display:flex; align-items:center; gap:14px; }
+  .chips span i { width:28px; height:28px; border-radius:50%; display:inline-block; }
+  .down { width:150px; height:150px; border-radius:50%; background:var(--cyan); display:flex; align-items:center; justify-content:center; box-shadow:0 0 60px rgba(34,211,238,0.5); }
+
+  .labels { display:flex; flex-direction:column; gap:22px; width:640px; }
+  .lab { position:relative; background:#fff; border-radius:22px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
+  .lab img { width:100%; display:block; }
+  .lab .tag { position:absolute; right:16px; top:14px; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--green); }
+  .lab .tag.r { background:#ef4444; color:#fff; }
+  .lab.blada img { filter:contrast(0.92); }
+  .knob { display:flex; align-items:center; gap:26px; font-size:46px; font-weight:700; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 34px; }
+  .knob .arrow { font-size:60px; color:var(--cyan); }
+  .knob .no { color:var(--red); font-weight:800; }
+  .ph { width:380px; height:380px; }
+  .row { display:flex; gap:34px; align-items:center; width:100%; }
+  .spec { width:100%; display:flex; flex-direction:column; gap:16px; }
+  .spec div { display:flex; justify-content:space-between; align-items:center; gap:20px; font-size:34px; font-weight:700; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:18px 28px; text-align:left; }
+  .spec b { color:var(--cyan); white-space:nowrap; }
+  .spec small { display:block; font-size:26px; color:var(--muted); font-weight:500; }
+  .x { font-size:40px; font-weight:800; color:#fff; background:#ef4444; border-radius:16px; padding:10px 26px; }
+  .checks { display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
+  .checks span { font-size:44px; font-weight:800; background:rgba(248,113,113,0.14); border:3px solid var(--red); color:#fff; border-radius:999px; padding:12px 30px; }
+  ol.five { list-style:none; counter-reset:f; display:flex; flex-direction:column; gap:16px; width:100%; text-align:left; }
+  ol.five li { counter-increment:f; font-size:42px; font-weight:700; display:flex; gap:22px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:16px 26px; }
+  ol.five li::before { content:counter(f); width:62px; height:62px; border-radius:50%; background:var(--cyan); color:var(--navy); font-weight:800; display:inline-flex; align-items:center; justify-content:center; font-size:36px; flex-shrink:0; }
+  ol.five li.on { border-color:var(--green); background:rgba(163,230,53,0.12); }
+  ol.five li.on::before { background:var(--green); }
+</style>
+</head>
+<body>
+
+<!-- s01 -->
+<section class="slide" id="s01">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:30px">
+    <div class="kicker">Drukarka Zebra drukuje blado?</div>
+    <div class="labels">
+      <div class="lab"><img src="etykieta-ostra.png" alt=""><b class="tag">Tak powinno być</b></div>
+      <div class="lab blada"><img src="etykieta-blada.png" alt=""><b class="tag r">Coraz bardziej blado</b></div>
+    </div>
+    <div class="knob"><span>Darkness</span><span class="arrow">↑</span><span class="no">nic nie daje?</span></div>
+    <h2 style="font-size:70px">Sprawdź <span class="hl-g">2 rzeczy</span><br>zanim kupisz głowicę</h2></div>
+</section>
+
+<!-- s02 -->
+<section class="slide" id="s02">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:28px">
+    <div class="badge">1 · Zasilacz</div>
+    <div class="photo ph"><img src="zasilacz-zd.png" alt="Oryginalny zasilacz Zebra"></div>
+    <h2 style="font-size:72px">Nieoryginalny <span class="hl">zasilacz</span></h2>
+    <p class="sub">Tani zamiennik nie trzyma mocy —<br>głowica się nie dogrzewa</p>
+    <div class="spec">
+      <div><span>GK420d / GK420t<small>oryginał P1025950-042</small></span><b>24 V · 60 W</b></div>
+      <div><span>ZD411 / ZD421 / ZD621<small>oryginał P1079903-026</small></span><b>24 V</b></div>
+    </div></div>
+</section>
+
+<!-- s03 -->
+<section class="slide" id="s03">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:34px">
+    <div class="badge">2 · Wałek dociskowy</div>
+    <div class="photo" style="width:820px;height:300px;background:#000"><img src="walek-zd421t.png" alt="Wałek dociskowy Zebra" style="object-fit:cover"></div>
+    <div class="checks"><span>Twardy</span><span>Wyślizgany</span><span>Ma rowki</span></div>
+    <div class="lab" style="width:760px"><img src="etykieta-rozmazana.png" alt=""><b class="tag r">Blado i rozmazane</b></div>
+    <div class="warn" style="border-color:var(--red);background:rgba(248,113,113,0.08);box-shadow:0 0 70px rgba(248,113,113,0.2)"><b style="color:var(--red)">Niszczy głowicę</b><span>Nierówny docisk — wymień wałek</span></div></div>
+</section>
+
+<!-- s04 -->
+<section class="slide" id="s04">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:36px">
+    <div class="kicker">5 przyczyn bladego wydruku</div>
+    <ol class="five">
+      <li>Zaczernienie i prędkość druku</li>
+      <li>Taśma barwiąca</li>
+      <li>Brudna głowica</li>
+      <li class="on">Wałek dociskowy</li>
+      <li class="on">Zasilacz</li>
+    </ol>
+    <h2 style="font-size:72px">i linki do części<br>w <span class="hl-y">powiązanym filmie</span></h2>
+    <p class="sub">Oryginalne wałki, zasilacze i głowice<br><b style="color:#fff">serwis-zebry.pl</b></p>
+    <div class="down"><svg viewBox="0 0 60 60" width="84" height="84"><path d="M30 8 V46 M12 30 L30 48 L48 30" stroke="#0a1228" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+
+</body>
+</html>

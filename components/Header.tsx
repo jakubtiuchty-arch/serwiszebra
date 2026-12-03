@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Menu, X, User, LogIn, BookOpen, Download, HelpCircle, Info, Phone, Home, Video, ShoppingBag } from 'lucide-react'
+import { Menu, X, User, LogIn, BookOpen, Download, HelpCircle, Info, Phone, Home, Video, ShoppingBag, Barcode } from 'lucide-react'
 import { trackCTAClick, trackInternalLink } from '@/lib/analytics'
 
 interface HeaderProps {
@@ -234,6 +234,15 @@ export default function Header({ currentPage = 'other', hidePartnerLogos = false
               >
                 <Download className="w-4 h-4" />
                 <span>Sterowniki</span>
+              </Link>
+
+              <Link
+                href="/podglad-zpl"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-gray-700 hover:bg-gray-100 transition-colors"
+              >
+                <Barcode className="w-4 h-4" />
+                <span>Podgląd ZPL</span>
               </Link>
               
               <Link

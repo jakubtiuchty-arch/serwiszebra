@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:03,875
+Czy twoja drukarka Zebra drukuje blado, a skaner nie czyta kodów kreskowych?
+
+2
+00:00:03,925 --> 00:00:07,852
+Zobacz pięć najczęstszych przyczyn: od ustawień, które zmienisz w pół minuty,
+
+3
+00:00:07,902 --> 00:00:08,730
+po zużyte części.
+
+4
+00:00:09,280 --> 00:00:13,219
+Przyczyna pierwsza: za niskie zaczernienie albo za wysoka prędkość druku.
+
+5
+00:00:13,269 --> 00:00:15,623
+Jeśli cała etykieta jest równomiernie blada,
+
+6
+00:00:15,673 --> 00:00:18,191
+otwórz preferencje drukowania sterownika Zebry,
+
+7
+00:00:18,241 --> 00:00:20,650
+wejdź w opcje wydruku i podnieś zaczernienie.
+
+8
+00:00:21,200 --> 00:00:22,903
+Skala ma od zera do trzydziestu.
+
+9
+00:00:22,953 --> 00:00:25,423
+Orientacyjne wartości dla papieru termicznego,
+
+10
+00:00:25,473 --> 00:00:27,559
+termotransferu i folii masz na ekranie.
+
+11
+00:00:27,609 --> 00:00:29,860
+Podnoś po dwa, trzy stopnie i drukuj test.
+
+12
+00:00:30,410 --> 00:00:33,716
+Zanim podkręcisz zaczernienie na maksimum, obniż prędkość druku.
+
+13
+00:00:33,766 --> 00:00:36,810
+Wydruk od razu będzie ciemniejszy, a głowica pożyje dłużej.
+
+14
+00:00:37,360 --> 00:00:41,836
+Przyczyna druga, w drukarkach termotransferowych: źle dobrana albo odwrotnie
+
+15
+00:00:41,886 --> 00:00:43,265
+założona taśma barwiąca.
+
+16
+00:00:43,315 --> 00:00:47,553
+Papier matowy wymaga taśmy woskowej, papier powlekany woskowo-żywicznej,
+
+17
+00:00:47,603 --> 00:00:49,340
+a folie i syntetyki żywicznej.
+
+18
+00:00:49,890 --> 00:00:52,402
+Zła para daje blady albo ścierający się nadruk.
+
+19
+00:00:52,452 --> 00:00:56,707
+Sprawdź też stronę barwiącą: przyklej do taśmy kawałek zwykłej taśmy klejącej i
+
+20
+00:00:56,757 --> 00:00:57,143
+oderwij.
+
+21
+00:00:57,193 --> 00:01:00,250
+Strona, która zostawi czarny ślad, musi dotykać etykiety.
+
+22
+00:01:00,800 --> 00:01:02,734
+Przyczyna trzecia: brudna głowica.
+
+23
+00:01:02,784 --> 00:01:06,644
+Jeśli wydruk jest blady tylko miejscami, wyłącz drukarkę, poczekaj,
+
+24
+00:01:06,694 --> 00:01:11,137
+aż głowica ostygnie, i przetrzyj ciemną listwę grzejną patyczkiem z alkoholem
+
+25
+00:01:11,187 --> 00:01:13,296
+izopropylowym 99%, w jednym kierunku.
+
+26
+00:01:13,346 --> 00:01:14,930
+Bez wody i ostrych narzędzi.
+
+27
+00:01:15,480 --> 00:01:17,727
+Poczekaj, aż alkohol wyschnie, i zrób test.
+
+28
+00:01:17,777 --> 00:01:19,918
+Jeśli zostają wyraźne pionowe białe pasy,
+
+29
+00:01:19,968 --> 00:01:22,322
+głowica jest uszkodzona i trzeba ją wymienić.
+
+30
+00:01:22,372 --> 00:01:24,780
+Jak to rozpoznać, pokazujemy w osobnym filmie.
+
+31
+00:01:25,330 --> 00:01:27,590
+Przyczyna czwarta: zużyty wałek dociskowy.
+
+32
+00:01:27,640 --> 00:01:30,450
+To gumowy walec pod głowicą, który dociska etykietę.
+
+33
+00:01:30,500 --> 00:01:34,960
+Gdy wydruk jest jednocześnie blady i rozmazany, szczególnie na wąskich etykietach,
+
+34
+00:01:35,010 --> 00:01:36,610
+otwórz pokrywę i sprawdź gumę.
+
+35
+00:01:37,160 --> 00:01:40,391
+Jeśli wałek jest twardy, wyślizgany albo ma rowki, wymień go,
+
+36
+00:01:40,441 --> 00:01:42,649
+bo nierówny docisk szybko niszczy głowicę.
+
+37
+00:01:42,699 --> 00:01:45,930
+Ceny poglądowe oryginalnych wałków ze sklepu masz na ekranie.
+
+38
+00:01:46,480 --> 00:01:50,116
+Przyczyna piąta, w biurkowych drukarkach Zebra: nieoryginalny zasilacz.
+
+39
+00:01:50,166 --> 00:01:51,725
+Tani zamiennik nie trzyma mocy,
+
+40
+00:01:51,775 --> 00:01:55,670
+więc głowica nie dogrzewa się przy szybszym druku i długich seriach etykiet.
+
+41
+00:01:56,220 --> 00:02:00,460
+Porównaj tabliczkę zasilacza z oryginałem Zebry: napięcie i moc muszą się zgadzać.
+
+42
+00:02:00,510 --> 00:02:03,024
+Parametry oryginalnych zasilaczy masz na ekranie.
+
+43
+00:02:03,074 --> 00:02:07,000
+Drukarki przemysłowe mają zasilacz w środku, więc ten punkt ich nie dotyczy.
+
+44
+00:02:07,550 --> 00:02:11,365
+Te pięć punktów sprawdzisz w każdej drukarce Zebra, biurkowej i przemysłowej.
+
+45
+00:02:11,415 --> 00:02:12,670
+Modele widzisz na ekranie.
+
+46
+00:02:13,220 --> 00:02:15,761
+Jeśli winny jest wałek, głowica albo zasilacz,
+
+47
+00:02:15,811 --> 00:02:19,590
+oryginalną część Zebra zamówisz w naszym sklepie na serwis-zebry.pl.
+
+48
+00:02:19,640 --> 00:02:20,660
+Link masz w opisie.
+
+49
+00:02:21,210 --> 00:02:25,279
+A jeśli wolisz diagnozę, wymianę i kalibrację w autoryzowanym serwisie Zebra,
+
+50
+00:02:25,329 --> 00:02:27,098
+zgłoś drukarkę na serwis-zebry.pl.
+
+51
+00:02:27,148 --> 00:02:31,004
+Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.
+
+52
+00:02:31,054 --> 00:02:32,020
+Link masz w opisie.

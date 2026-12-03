@@ -1,0 +1,139 @@
+{
+  "tytul": "Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje? [Cennik 2026]",
+  "uwagi": "Film o wymianie głowicy. Scenariusz Jakuba (29.11, gl01–gl07), sprawdzony z wpisem wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje; ceny głowic ze sklepu serwis-zebry.pl (29.11.2026, netto, decyzja Jakuba: „Ceny ze sklepu”). Etykiety z Labelary, wady wydruku nałożone w PIL. Czasy z lektora (ElevenLabs Piotr, eleven_v4), lektor-tempo.py.",
+  "koniec": 159.54,
+  "baner": {
+    "plansza": "g05.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 9.67,
+      "plansza": "g01.png",
+      "tekst": "Czy na etykietach z drukarki Zebra pojawiły się pionowe białe pasy albo przerywany kod kreskowy? Zobacz, kiedy wystarczy czyszczenie, kiedy głowica jest do wymiany i ile to realnie kosztuje.",
+      "tekstOd": 0.0,
+      "tekstDo": 9.52
+    },
+    {
+      "od": 9.67,
+      "do": 19.59,
+      "plansza": "g02.png",
+      "tekst": "Najpierw szybki test, żeby nie wydawać pieniędzy niepotrzebnie. Jeśli wydruk jest tylko lekko blady albo nierówny, dokładnie wyczyść głowicę alkoholem izopropylowym 99%.",
+      "tekstOd": 10.02,
+      "tekstDo": 19.44
+    },
+    {
+      "od": 19.59,
+      "do": 31.58,
+      "plansza": "g03.png",
+      "tekst": "Kiedy wymiana jest już nieunikniona? Gdy na całej długości etykiety idą pionowe białe linie, wydruk przerywa zawsze w tym samym miejscu, widzisz rysy na listwie grzejnej albo dwa, trzy dokładne czyszczenia nic nie zmieniają.",
+      "tekstOd": 19.94,
+      "tekstDo": 31.43
+    },
+    {
+      "od": 31.58,
+      "do": 39.43,
+      "plansza": "g04.png",
+      "tekst": "W dziewięciu przypadkach na dziesięć pionowe białe pasy oznaczają wypalone punkty grzejne. Tego nie da się naprawić: pomoże tylko nowa głowica.",
+      "tekstOd": 31.93,
+      "tekstDo": 39.28
+    },
+    {
+      "od": 39.43,
+      "do": 50.78,
+      "plansza": "g05.png",
+      "tekst": "Głowica to część eksploatacyjna. W drukarkach biurkowych wytrzymuje zwykle od jednego do dwóch milionów centymetrów wydruku, w przemysłowych od dwóch do czterech milionów, a w mobilnych od pół do jednego miliona.",
+      "tekstOd": 39.78,
+      "tekstDo": 50.63
+    },
+    {
+      "od": 50.78,
+      "do": 62.19,
+      "plansza": "g06.png",
+      "tekst": "Przebieg swojej głowicy sprawdzisz w liczniku drukarki, czyli Odometer. Najszybciej w Zebra Setup Utilities: komenda getvar odometer.headnew pokaże, ile drukarka wydrukowała od wymiany głowicy.",
+      "tekstOd": 51.13,
+      "tekstDo": 62.04
+    },
+    {
+      "od": 62.19,
+      "do": 70.26,
+      "plansza": "g07.png",
+      "tekst": "Ile to kosztuje? Na ekranie widzisz poglądowe ceny netto oryginalnych głowic z naszego sklepu, według stanu na listopad 2026 roku.",
+      "tekstOd": 62.54,
+      "tekstDo": 70.11
+    },
+    {
+      "od": 70.26,
+      "do": 76.57,
+      "plansza": "g08.png",
+      "tekst": "Głowice do drukarek przemysłowych są droższe. Ceny się zmieniają, więc aktualną sprawdzisz w sklepie. Link masz w opisie.",
+      "tekstOd": 70.61,
+      "tekstDo": 76.42
+    },
+    {
+      "od": 76.57,
+      "do": 87.56,
+      "plansza": "g09.png",
+      "tekst": "Czy warto oszczędzać na zamienniku? Zamienniki są tańsze o trzydzieści do pięćdziesięciu procent, ale nie mają gwarancji Zebra, krócej wytrzymują i mogą uszkodzić drukarkę. W firmie to pozorna oszczędność.",
+      "tekstOd": 76.92,
+      "tekstDo": 87.41
+    },
+    {
+      "od": 87.56,
+      "do": 98.06,
+      "plansza": "g10.png",
+      "tekst": "Jeśli wymieniasz głowicę we własnym dziale IT lub utrzymania ruchu, oryginalne głowice Zebra do drukarek biurkowych i przemysłowych kupisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 87.91,
+      "tekstDo": 97.91
+    },
+    {
+      "od": 98.06,
+      "do": 109.58,
+      "plansza": "g11.png",
+      "tekst": "Przed montażem wyłącz drukarkę z prądu, ostrożnie podłącz przewody głowicy, a po wymianie zrób kalibrację. Błąd montażu potrafi uszkodzić płytę główną, a jej naprawa to pięćset do tysiąca pięciuset złotych.",
+      "tekstOd": 98.41,
+      "tekstDo": 109.43
+    },
+    {
+      "od": 109.58,
+      "do": 120.38,
+      "plansza": "g12.png",
+      "tekst": "Jak sprawić, żeby nowa głowica wytrzymała jak najdłużej? Cztery zasady. Czyść ją alkoholem izopropylowym: w biurkowych co tydzień lub dwa, w przemysłowych codziennie przy intensywnym druku.",
+      "tekstOd": 109.93,
+      "tekstDo": 120.23
+    },
+    {
+      "od": 120.38,
+      "do": 130.53,
+      "plansza": "g13.png",
+      "tekst": "Unikaj najtańszych, szorstkich etykiet i zawsze dobieraj taśmę barwiącą do materiału. Nie podkręcaj bez potrzeby zaczernienia, czyli parametru Darkness, i ogranicz kurz wokół stanowiska.",
+      "tekstOd": 120.73,
+      "tekstDo": 130.38
+    },
+    {
+      "od": 130.53,
+      "do": 138.81,
+      "plansza": "g14a.png",
+      "tekst": "Na serwis-zebry.pl masz dwie proste opcje. Pierwsza: oryginalną głowicę Zebra zamówisz w naszym sklepie, do drukarek biurkowych i przemysłowych.",
+      "tekstOd": 130.88,
+      "tekstDo": 138.66
+    },
+    {
+      "od": 138.81,
+      "do": 159.54,
+      "plansza": "g15.png",
+      "tekst": "A jeśli wolisz pewny montaż, kalibrację i sześć miesięcy gwarancji, zgłoś drukarkę do autoryzowanego serwisu Zebra. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Po wcześniejszym ustaleniu możliwy jest też tryb ekspresowy: dwadzieścia cztery do czterdziestu ośmiu godzin. Link masz w opisie.",
+      "tekstOd": 139.16,
+      "tekstDo": 154.54
+    }
+  ]
+}

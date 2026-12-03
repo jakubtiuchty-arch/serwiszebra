@@ -1,0 +1,40 @@
+Zebra Setup Utilities (ZSU) to oficjalny, bezpłatny program Zebra Technologies na Windows 10 i 11 do konfiguracji drukarek etykiet przez USB i sieć. Pozwala dodać drukarkę (Refresh Printer List, Install New Printer), ustawić stałe IP (Configure Printer Connectivity), wykonać kalibrację (Open Printer Tools → Action → Calibrate media), wysyłać komendy ZPL/SGD (Open Communication With Printer) oraz zaktualizować firmware (Action → Send file).
+
+📖 Pełny poradnik Zebra Setup Utilities + link do pobrania i tabela narzędzi:
+https://www.serwis-zebry.pl/blog/zebra-setup-utilities-poradnik-konfiguracja
+
+⬇️ Pobierz Zebra Setup Utilities i sterowniki ZDesigner:
+https://www.serwis-zebry.pl/sterowniki
+
+🔧 ZSU nie widzi drukarki, nie możesz ustawić sieci albo przerwana aktualizacja zablokowała urządzenie?
+Zgłoś zdalną pomoc lub naprawę w autoryzowanym serwisie Zebra (odbiór kurierem z całej Polski):
+https://www.serwis-zebry.pl
+
+📋 Przydatne komendy ZPL i SGD (do wklejenia w Open Communication With Printer):
+~WC — wydruk etykiety konfiguracyjnej
+^XA^JUS^XZ — zapis bieżących ustawień w pamięci
+^XA^JUF^XZ — przywrócenie ustawień fabrycznych drukarki
+^XA^JUN^XZ — przywrócenie fabrycznych ustawień sieci
+! U1 getvar "ip.addr" — odczyt aktualnego adresu IP
+! U1 getvar "appl.name" — sprawdzenie wersji firmware
+
+🌐 Stałe IP w ZSU: Configure Printer Connectivity → Wired → Internal Print Server → Static → IP Address, Subnet mask, Default gateway → wyślij do drukarki → wyłącz i włącz drukarkę → dodaj ją w systemie pod nowym IP.
+
+⏱️ Rozdziały:
+00:00 Co zrobisz w Zebra Setup Utilities i instalacja na Windows 10/11
+00:22 Okno programu i dodawanie drukarki (USB i TCP/IP, port 9100)
+00:52 Ustawienie stałego IP (Configure Printer Connectivity)
+01:22 Kalibracja z komputera (Calibrate media)
+01:40 Komendy ZPL i SGD w Open Communication With Printer
+02:08 Aktualizacja firmware (Send file)
+02:27 ZSU nie widzi drukarki USB lub sieciowej (kabel, podsieć, port 9100)
+02:47 Obsługiwane modele i autoryzowany serwis Zebra
+
+🖨️ Obsługiwane modele (m.in.):
+Biurkowe: ZD421, ZD411, ZD621, ZD420, ZD620, ZD220, ZD230, GK420d/t, GX420, GC420.
+Przemysłowe: ZT411, ZT421, ZT410, ZT230, ZT510, ZT610, ZT620.
+Mobilne: seria ZQ (m.in. ZQ630, ZQ521, ZQ320).
+
+Zrzuty ekranu w filmie: dokumentacja Zebra Technologies i SOTI.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID

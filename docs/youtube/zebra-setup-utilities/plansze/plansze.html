@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — Zebra Setup Utilities (ZSU), poradnik</title>
+<style>
+  :root {
+    --navy: #0a1228;
+    --navy2: #121f45;
+    --cyan: #22d3ee;
+    --green: #a3e635;
+    --yellow: #facc15;
+    --text: #ffffff;
+    --muted: #b8c4dc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide {
+    width: 1920px; height: 1080px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(900px 600px at 78% 30%, rgba(34, 211, 238, 0.16), transparent 70%),
+      radial-gradient(700px 500px at 12% 92%, rgba(163, 230, 53, 0.10), transparent 70%),
+      linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color: var(--text);
+    padding: 96px 120px;
+    display: flex; flex-direction: column;
+    margin-bottom: 40px;
+  }
+  .slide::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(115deg, transparent 0 86%, rgba(34, 211, 238, 0.55) 86.2%, transparent 86.6%),
+      linear-gradient(100deg, transparent 0 91%, rgba(163, 230, 53, 0.45) 91.15%, transparent 91.5%),
+      linear-gradient(125deg, transparent 0 95%, rgba(250, 204, 21, 0.4) 95.1%, transparent 95.4%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+  .kicker { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
+  .brand { display: flex; align-items: center; gap: 16px; background: #fff; color: #111; border-radius: 999px; padding: 10px 26px 10px 22px; font-size: 22px; font-weight: 600; }
+  .brand img.takma { height: 40px; }
+  .brand img.zebra { height: 36px; padding-left: 18px; border-left: 2px solid #e5e7eb; }
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+  h1 { font-size: 104px; font-weight: 800; line-height: 1.02; letter-spacing: -0.02em; }
+  h2 { font-size: 72px; font-weight: 800; line-height: 1.08; letter-spacing: -0.015em; }
+  .sub { font-size: 38px; line-height: 1.4; color: var(--muted); margin-top: 26px; }
+  .hl { color: var(--cyan); } .hl-g { color: var(--green); } .hl-y { color: var(--yellow); }
+  .row { display: flex; gap: 60px; align-items: center; }
+  .chips { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 40px; }
+  .chips span { font-size: 34px; font-weight: 700; border: 2px solid rgba(34,211,238,0.6); background: rgba(34,211,238,0.10); border-radius: 999px; padding: 10px 28px; }
+  .url { font-family: 'JetBrains Mono', monospace; font-size: 36px; color: var(--cyan); background: rgba(34,211,238,0.10); border: 2px solid rgba(34,211,238,0.5); border-radius: 16px; padding: 14px 26px; display: inline-block; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; width: fit-content; }
+  ol.steps { list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 30px; }
+  ol.steps li { counter-increment: s; font-size: 44px; font-weight: 600; line-height: 1.3; display: flex; gap: 24px; align-items: baseline; }
+  ol.steps li::before { content: counter(s); font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 50%; width: 56px; height: 56px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 32px; transform: translateY(-4px); }
+  ol.steps li small { display: block; font-size: 32px; font-weight: 500; color: var(--muted); margin-top: 6px; }
+  .path { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .path span { font-size: 34px; font-weight: 700; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 10px 22px; }
+  .path span.go { background: var(--cyan); color: var(--navy); border-color: var(--cyan); }
+  .path em { font-style: normal; font-size: 42px; color: var(--cyan); }
+  .zrodlo { position: absolute; right: 120px; bottom: 30px; font-size: 19px; color: rgba(184,196,220,0.75); z-index: 1; }
+
+  /* Zrzut ekranu z obwódkami: --W/--H = wymiary pliku w px; obwódka: --x --y --w --h w px pliku */
+  .shot { position: relative; flex-shrink: 0; background: #fff; border-radius: 12px; box-shadow: 0 30px 80px rgba(0,0,0,0.5), 0 0 0 4px rgba(255,255,255,0.10); }
+  .shot img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .shot .r {
+    position: absolute;
+    left: calc(var(--x) / var(--W) * 100% - 12px); top: calc(var(--y) / var(--H) * 100% - 12px);
+    width: calc(var(--w) / var(--W) * 100% + 24px); height: calc(var(--h) / var(--H) * 100% + 24px);
+    border: 7px solid var(--cyan); border-radius: 16px;
+    box-shadow: 0 0 28px rgba(34,211,238,0.85);
+  }
+  .shot .r.t { left: calc(var(--x) / var(--W) * 100% - 4px); top: calc(var(--y) / var(--H) * 100% - 4px); width: calc(var(--w) / var(--W) * 100% + 8px); height: calc(var(--h) / var(--H) * 100% + 8px); border-width: 4px; border-radius: 8px; box-shadow: 0 0 12px rgba(34,211,238,0.9); }
+  .shot .r.g { border-color: var(--green); box-shadow: 0 0 28px rgba(163,230,53,0.85); }
+  .shot .r.y { border-color: var(--yellow); box-shadow: 0 0 28px rgba(250,204,21,0.85); }
+  .shot .n {
+    position: absolute; left: calc(var(--x) / var(--W) * 100% - 40px); top: calc(var(--y) / var(--H) * 100% - 40px);
+    width: 56px; height: 56px; border-radius: 50%; background: var(--cyan); color: var(--navy);
+    font-size: 32px; font-weight: 800; font-style: normal; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+  }
+  .shot .n.g { background: var(--green); } .shot .n.y { background: var(--yellow); }
+  .arrow { font-size: 90px; color: var(--cyan); font-weight: 800; flex-shrink: 0; }
+  .lbl { display: flex; gap: 22px; align-items: center; font-size: 40px; font-weight: 700; line-height: 1.25; }
+  .lbl b { width: 56px; height: 56px; border-radius: 50%; background: var(--cyan); color: var(--navy); font-size: 32px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .lbl b.g { background: var(--green); } .lbl b.y { background: var(--yellow); }
+  .lbl small { display: block; font-size: 30px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+  .lbls { display: flex; flex-direction: column; gap: 40px; }
+  .btnname { font-size: 46px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 16px 28px; line-height: 1.2; width: fit-content; box-shadow: 0 0 40px rgba(34,211,238,0.35); }
+  .map { display: grid; grid-template-columns: auto auto; gap: 22px 26px; align-items: center; font-size: 36px; }
+  .map .en { font-weight: 700; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2); border-radius: 12px; padding: 8px 18px; white-space: nowrap; }
+  .map .en.g { border-color: var(--green); color: var(--green); }
+  .map .pl { color: #fff; font-weight: 600; }
+  .zplcard { background: #fff; color: #111; border-radius: 22px; padding: 36px 48px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); display: grid; grid-template-columns: auto auto; gap: 26px 44px; align-items: center; }
+  .zplcard code { font-family: 'JetBrains Mono', monospace; font-size: 54px; font-weight: 700; color: #0e7490; white-space: nowrap; }
+  .zplcard span { font-size: 44px; font-weight: 600; color: #1f2937; }
+  .warn { border: 6px solid #ef4444; border-radius: 30px; padding: 44px 52px; background: rgba(239,68,68,0.10); box-shadow: 0 0 80px rgba(239,68,68,0.28); }
+  .warn h2 { color: #fca5a5; font-size: 80px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-top: 46px; }
+  .box { border-radius: 26px; padding: 40px 44px; background: rgba(255,255,255,0.06); border: 3px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size: 50px; font-weight: 800; margin-bottom: 26px; }
+  .box.on { border-color: var(--cyan); background: rgba(34,211,238,0.10); box-shadow: 0 0 60px rgba(34,211,238,0.25); }
+  .box.off { opacity: 0.38; }
+  .chk { list-style: none; display: flex; flex-direction: column; gap: 22px; }
+  .chk li { font-size: 40px; font-weight: 600; line-height: 1.3; display: flex; gap: 18px; align-items: baseline; }
+  .chk li::before { content: '✓'; color: var(--green); font-weight: 800; font-size: 42px; }
+  .mboxes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+  .mbox { font-size: 42px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 28px; letter-spacing: 0.03em; box-shadow: 0 0 30px rgba(34,211,238,0.35); }
+  .photo { background: #fff; border-radius: 26px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+  .photo img { width: 100%; height: 100%; object-fit: contain; }
+  .obj { list-style: none; display: flex; flex-direction: column; gap: 22px; margin-top: 40px; }
+  .obj li { font-size: 42px; font-weight: 600; display: flex; gap: 20px; align-items: center; }
+  .obj li::before { content: '!'; width: 50px; height: 50px; border-radius: 50%; background: #ef4444; color: #fff; font-weight: 800; font-size: 32px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<!-- u01 START: pytanie + okno programu -->
+<section class="slide" id="u01">
+  <div class="top"><div class="kicker">Poradnik · konfiguracja drukarek Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div style="flex:1">
+      <h1>Zebra Setup<br><span class="hl">Utilities</span></h1>
+      <div class="chips" style="margin-top:50px"><span>Stałe IP</span><span>Kalibracja</span><span>Komendy ZPL</span><span>Firmware</span></div>
+    </div>
+    <div class="shot" style="width:780px;--W:1448;--H:1273"><img src="zrzuty/zsu-okno.png" alt="Okno główne Zebra Setup Utilities"></div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: SOTI</div>
+</section>
+
+<!-- u02 INSTALACJA -->
+<section class="slide" id="u02">
+  <div class="top"><div class="kicker">Krok 1 · instalacja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Instalacja na <span class="hl">Windows 10 i 11</span></h2>
+    <ol class="steps" style="margin-top:56px">
+      <li><span>Pobierz instalator ze strony<small><span class="url" style="font-size:32px;padding:8px 20px;margin-top:12px">serwis-zebry.pl/sterowniki</span>&nbsp;&nbsp;<span class="linkopis" style="display:inline-block;font-size:28px;padding:8px 18px">Link masz w opisie ↓</span></small></span></li>
+      <li><span>Uruchom go <b class="hl">jako administrator</b></span></li>
+      <li><span>W pakiecie są sterowniki <b class="hl">ZDesigner</b></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- u03 OKNO GŁÓWNE -->
+<section class="slide" id="u03">
+  <div class="top"><div class="kicker">Okno programu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="shot" style="width:880px;--W:1448;--H:1273"><img src="zrzuty/zsu-okno.png" alt="Okno główne ZSU">
+      <i class="r" style="--x:146;--y:189;--w:916;--h:368"></i><i class="n" style="--x:146;--y:189">1</i>
+      <i class="r g" style="--x:140;--y:744;--w:1198;--h:222"></i><i class="n g" style="--x:140;--y:744">2</i>
+    </div>
+    <div class="lbls" style="flex:1">
+      <div class="lbl"><b>1</b><span>Zaznacz drukarkę<small>lista drukarek</small></span></div>
+      <div class="lbl"><b class="g">2</b><span>Wybierz funkcję<small>6 przycisków konfiguracji</small></span></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: SOTI</div>
+</section>
+
+<!-- u04 USB: Refresh Printer List -->
+<section class="slide" id="u04">
+  <div class="top"><div class="kicker">Krok 2 · dodaj drukarkę przez USB</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px">
+    <div style="flex:1">
+      <h2 style="font-size:96px">USB</h2>
+      <ol class="steps" style="margin-top:40px">
+        <li><span>Podłącz kabel</span></li>
+        <li><span>Włącz drukarkę</span></li>
+        <li><span>Kliknij <b class="hl">Refresh Printer List</b></span></li>
+      </ol>
+    </div>
+    <div class="shot" style="width:900px;--W:880;--H:410"><img src="zrzuty/zsu-okno-gora.png" alt="Przyciski Install New Printer, Uninstall Printer, Refresh Printer List">
+      <i class="r" style="--x:532;--y:145;--w:328;--h:45"></i>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: SOTI</div>
+</section>
+
+<!-- u05 SIEĆ 1: Install New Printer → Install Printer → model -->
+<section class="slide" id="u05">
+  <div class="top"><div class="kicker">Krok 2 · drukarka sieciowa</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="path"><span>Install New Printer</span><em>›</em><span class="go">Install Printer</span><em>›</em><span class="go">model drukarki</span></div>
+    <div class="row" style="gap:60px;margin-top:44px;align-items:flex-start">
+      <div class="shot" style="width:810px;--W:503;--H:386"><img src="zrzuty/sterownik-opcje.png" alt="Kreator sterownika: Install Printer">
+        <i class="r" style="--x:40;--y:104;--w:420;--h:66"></i><i class="n" style="--x:40;--y:104">1</i></div>
+      <div class="shot" style="width:810px;--W:502;--H:386"><img src="zrzuty/sterownik-model.png" alt="Kreator sterownika: wybór modelu">
+        <i class="r" style="--x:251;--y:173;--w:228;--h:121"></i><i class="n" style="--x:251;--y:173">2</i></div>
+    </div>
+  </div>
+  <div class="zrodlo">Zrzuty ekranu: dokumentacja Zebra Technologies</div>
+</section>
+
+<!-- u06 SIEĆ 2: Add Port → IP, port 9100 -->
+<section class="slide" id="u06">
+  <div class="top"><div class="kicker">Krok 2 · drukarka sieciowa</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="path"><span class="go">Add Port</span><em>›</em><span class="go">adres IP drukarki</span><em>›</em><span>port 9100 bez zmian</span></div>
+    <div class="row" style="gap:60px;margin-top:44px">
+      <div class="shot" style="width:810px;--W:503;--H:386"><img src="zrzuty/sterownik-port.png" alt="Printer Options: Add Port">
+        <i class="r" style="--x:348;--y:192;--w:110;--h:22"></i><i class="n" style="--x:348;--y:192">1</i></div>
+      <div class="shot" style="width:810px;--W:429;--H:217"><img src="zrzuty/sterownik-tcpip.png" alt="Advanced TCP/IP Port Configuration">
+        <i class="r" style="--x:167;--y:112;--w:224;--h:21"></i><i class="n" style="--x:395;--y:100">2</i>
+        <i class="r g" style="--x:167;--y:141;--w:224;--h:20"></i></div>
+    </div>
+  </div>
+  <div class="zrodlo">Zrzuty ekranu: dokumentacja Zebra Technologies</div>
+</section>
+
+<!-- u07 SIEĆ I KALIBRACJA (lewy dół wolny na banerek) -->
+<section class="slide" id="u07">
+  <div class="top"><div class="kicker">Najczęściej używane</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="justify-content:flex-start;padding-top:40px"><div class="row" style="gap:60px;align-items:flex-start">
+    <div style="flex:1">
+      <h2 style="font-size:84px"><span class="hl">Sieć</span><br>i <span class="hl-g">kalibracja</span></h2>
+      <p class="sub" style="font-size:40px;margin-top:34px">Stałe IP: drukarka <b style="color:#fff">nie zmieni adresu</b><br>po restarcie routera</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:46px;margin-top:10px">
+      <div class="shot" style="width:700px;--W:560;--H:240"><img src="zrzuty/zsu-okno-polaczenie.png" alt="Configure Printer Connectivity">
+        <i class="r" style="--x:18;--y:177;--w:516;--h:46"></i></div>
+      <div class="shot" style="width:700px;--W:545;--H:240"><img src="zrzuty/zsu-okno-narzedzia.png" alt="Open Printer Tools">
+        <i class="r g" style="--x:14;--y:97;--w:516;--h:46"></i></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzuty ekranu: SOTI</div>
+</section>
+
+<!-- u08 SIEĆ: Configure Printer Connectivity -->
+<section class="slide" id="u08">
+  <div class="top"><div class="kicker">Stałe IP · krok 1</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div class="shot" style="width:880px;--W:1448;--H:1273"><img src="zrzuty/zsu-okno.png" alt="Okno główne ZSU">
+      <i class="r" style="--x:165;--y:205;--w:398;--h:84"></i><i class="n" style="--x:165;--y:205">1</i>
+      <i class="r y" style="--x:148;--y:912;--w:516;--h:46"></i><i class="n y" style="--x:148;--y:912">2</i>
+    </div>
+    <div class="lbls" style="flex:1">
+      <div class="lbl"><b>1</b><span>Zaznacz drukarkę</span></div>
+      <div class="lbl"><b class="y">2</b><span>Kliknij</span></div>
+      <div class="btnname" style="background:var(--yellow);box-shadow:0 0 40px rgba(250,204,21,0.35)">Configure Printer<br>Connectivity</div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: SOTI</div>
+</section>
+
+<!-- u09 KREATOR: Wired → Internal Print Server -->
+<section class="slide" id="u09">
+  <div class="top"><div class="kicker">Stałe IP · kreator</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="path"><span class="go">Wired</span><span style="background:none;border:none;color:var(--muted)">(kabel sieciowy)</span><em>›</em><span class="go">Internal Print Server</span></div>
+    <div class="row" style="gap:80px;margin-top:44px">
+      <div class="shot" style="width:800px;--W:500;--H:402"><img src="zrzuty/kreator-wired.png" alt="Connectivity type: Wired">
+        <i class="r" style="--x:118;--y:134;--w:64;--h:21"></i><i class="n" style="--x:118;--y:134">1</i></div>
+      <div class="shot" style="width:800px;--W:500;--H:404"><img src="zrzuty/kreator-internal.png" alt="Print server type: Internal Print Server">
+        <i class="r" style="--x:114;--y:140;--w:276;--h:23"></i><i class="n" style="--x:114;--y:140">2</i></div>
+    </div>
+  </div>
+  <div class="zrodlo">Zrzuty ekranu: Zebra Technologies</div>
+</section>
+
+<!-- u10 KREATOR: Static + IP, maska, brama -->
+<section class="slide" id="u10">
+  <div class="top"><div class="kicker">Stałe IP · adres</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:64px">
+    <div class="shot" style="width:900px;--W:500;--H:403"><img src="zrzuty/kreator-ip.png" alt="IP address: Static, IP Address, Subnet mask, Default gateway">
+      <i class="r g" style="--x:114;--y:119;--w:50;--h:19"></i>
+      <i class="r" style="--x:160;--y:198;--w:270;--h:68"></i>
+    </div>
+    <div class="map">
+      <span class="en g">Static</span><span class="pl">zamiast DHCP</span>
+      <span class="en">IP Address</span><span class="pl">adres IP</span>
+      <span class="en">Subnet mask</span><span class="pl">maska podsieci</span>
+      <span class="en">Default gateway</span><span class="pl">brama domyślna</span>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: Zebra Technologies</div>
+</section>
+
+<!-- u11 KREATOR: Final stream + restart -->
+<section class="slide" id="u11">
+  <div class="top"><div class="kicker">Stałe IP · wysyłka</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:64px">
+    <div class="shot" style="width:820px;--W:500;--H:402"><img src="zrzuty/kreator-final.png" alt="Final stream: komendy dla drukarki">
+      <i class="r" style="--x:40;--y:104;--w:434;--h:218"></i></div>
+    <ol class="steps" style="flex:1">
+      <li><span>Wyślij ustawienia do drukarki</span></li>
+      <li><span>Wyłącz i włącz drukarkę</span></li>
+      <li><span>Dodaj ją <b class="hl-y">pod nowym IP</b></span></li>
+    </ol>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: Zebra Technologies</div>
+</section>
+
+<!-- u12 KALIBRACJA: Open Printer Tools → Action -->
+<section class="slide" id="u12">
+  <div class="top"><div class="kicker">Kalibracja z komputera</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="path"><span class="go">Open Printer Tools</span><em>›</em><span class="go">Action</span></div>
+    <div class="row" style="gap:40px;margin-top:44px">
+      <div class="shot" style="width:640px;--W:545;--H:240"><img src="zrzuty/zsu-okno-narzedzia.png" alt="Open Printer Tools">
+        <i class="r" style="--x:14;--y:97;--w:516;--h:46"></i><i class="n" style="--x:14;--y:97">1</i></div>
+      <div class="arrow">›</div>
+      <div class="shot" style="width:920px;--W:396;--H:235"><img src="zrzuty/zsu-narzedzia-kalibracja.png" alt="Okno Tools, zakładka Action">
+        <i class="r" style="--x:51;--y:67;--w:43;--h:20"></i><i class="n" style="--x:116;--y:82">2</i></div>
+    </div>
+  </div>
+  <div class="zrodlo">Zrzuty ekranu: SOTI</div>
+</section>
+
+<!-- u13 KALIBRACJA: Calibrate media → Send -->
+<section class="slide" id="u13">
+  <div class="top"><div class="kicker">Kalibracja z komputera</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px">
+    <div style="display:flex;flex-direction:column;gap:34px;align-items:flex-end">
+      <div class="shot" style="width:1000px;--W:396;--H:235"><img src="zrzuty/zsu-narzedzia-kalibracja.png" alt="Calibrate media zaznaczone">
+        <i class="r t" style="--x:13;--y:91;--w:371;--h:11"></i><i class="n" style="--x:0;--y:101">1</i></div>
+      <div class="shot" style="width:560px;--W:221;--H:34"><img src="zrzuty/zsu-narzedzia-przyciski.png" alt="Przycisk Send">
+        <i class="r y" style="--x:10;--y:6;--w:63;--h:22"></i><i class="n y" style="--x:10;--y:6">2</i></div>
+    </div>
+    <div class="lbls" style="flex:1;gap:34px">
+      <div class="lbl"><b>1</b><span>Calibrate media</span></div>
+      <div class="lbl"><b class="y">2</b><span>Send</span></div>
+      <p class="sub" style="font-size:32px;margin-top:6px">Etykieta konfiguracyjna:<br><b style="color:#fff">zakładka Print</b></p>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzuty ekranu: SOTI</div>
+</section>
+
+<!-- u14 OPEN COMMUNICATION WITH PRINTER -->
+<section class="slide" id="u14">
+  <div class="top"><div class="kicker">Open Communication With Printer</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:64px">
+    <div class="shot" style="width:860px;--W:748;--H:685"><img src="zrzuty/direct-communication.png" alt="Okno Direct Communication">
+      <i class="r" style="--x:10;--y:104;--w:731;--h:272"></i><i class="n" style="--x:10;--y:104">1</i>
+      <i class="r y" style="--x:486;--y:50;--w:118;--h:26"></i><i class="n y" style="--x:486;--y:50">2</i>
+      <i class="r g" style="--x:10;--y:422;--w:731;--h:228"></i><i class="n g" style="--x:10;--y:422">3</i>
+    </div>
+    <div class="lbls" style="flex:1">
+      <div class="lbl"><b>1</b><span>Wpisz komendę<small>ZPL lub SGD</small></span></div>
+      <div class="lbl"><b class="y">2</b><span>Send To Printer</span></div>
+      <div class="lbl"><b class="g">3</b><span>Odpowiedź drukarki</span></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: Zebra Technologies</div>
+</section>
+
+<!-- u15 NAJWAŻNIEJSZE KOMENDY -->
+<section class="slide" id="u15">
+  <div class="top"><div class="kicker">Najważniejsze komendy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="zplcard" style="width:fit-content">
+      <code>~WC</code><span>etykieta konfiguracyjna</span>
+      <code>^XA^JUS^XZ</code><span>zapis ustawień w pamięci</span>
+      <code>^XA^JUF^XZ</code><span>ustawienia fabryczne</span>
+      <code>^XA^JUN^XZ</code><span>fabryczne ustawienia sieci</span>
+    </div>
+  </div>
+</section>
+
+<!-- u16 GETVAR -->
+<section class="slide" id="u16">
+  <div class="top"><div class="kicker">Odczyt ustawień · SGD</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="zplcard" style="width:fit-content">
+      <code>! U1 getvar "ip.addr"</code><span>adres IP</span>
+      <code>! U1 getvar "appl.name"</code><span>wersja firmware</span>
+    </div>
+    <div class="linkopis" style="margin-top:50px;font-size:38px">Gotowe komendy masz w opisie ↓</div>
+  </div>
+</section>
+
+<!-- u17 FIRMWARE: Send file -->
+<section class="slide" id="u17">
+  <div class="top"><div class="kicker">Aktualizacja firmware</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:64px">
+    <div class="shot" style="width:790px;--W:396;--H:387"><img src="zrzuty/zsu-narzedzia-sendfile.png" alt="Okno Tools: Send file">
+      <i class="r t" style="--x:13;--y:158;--w:371;--h:11"></i><i class="n" style="--x:0;--y:170">3</i>
+      <i class="r g" style="--x:366;--y:319;--w:19;--h:19"></i>
+      <i class="r y" style="--x:186;--y:360;--w:62;--h:21"></i><i class="n y" style="--x:186;--y:360">4</i>
+    </div>
+    <ol class="steps" style="flex:1;gap:26px">
+      <li><span>Wydrukuj etykietę konfiguracyjną<small>zapis obecnych ustawień</small></span></li>
+      <li><span>Załaduj etykiety</span></li>
+      <li><span><b class="hl">Send file</b> → plik firmware</span></li>
+      <li><span><b class="hl-y">Send</b></span></li>
+    </ol>
+  </div></div>
+  <div class="zrodlo">Zrzut ekranu: SOTI (ścieżka pliku zamazana)</div>
+</section>
+
+<!-- u18 FIRMWARE: nie wyłączaj zasilania -->
+<section class="slide" id="u18">
+  <div class="top"><div class="kicker">Aktualizacja firmware</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px">
+    <div style="flex:1">
+      <div class="warn"><h2>Nie wyłączaj<br>zasilania!</h2><p class="sub" style="color:#fff;font-size:40px;margin-top:20px">podczas wgrywania i restartu</p></div>
+      <p class="sub" style="font-size:38px;margin-top:40px">Na koniec: restart i <b style="color:#fff">raport konfiguracji</b></p>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+      <div class="photo" style="width:620px;height:490px;background:#0b1a4a"><img src="zrzuty/lcd-zq630.png" alt="Ekran ZQ630 Plus z wersją firmware"></div>
+      <span style="font-size:28px;color:var(--muted)">ZQ630 Plus: wersja firmware po restarcie</span>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zdjęcie: SOTI</div>
+</section>
+
+<!-- u19 ZSU NIE WIDZI DRUKARKI: USB -->
+<section class="slide" id="u19">
+  <div class="top"><div class="kicker">ZSU nie widzi drukarki?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>ZSU nie widzi drukarki?</h2>
+    <div class="split">
+      <div class="box on"><h3 class="hl">USB</h3><ul class="chk"><li><span>Aktualny sterownik ZDesigner</span></li><li><span>Inny kabel</span></li><li><span>Port w komputerze, nie hub</span></li></ul></div>
+      <div class="box off"><h3>Sieć</h3><ul class="chk"><li><span>IP z etykiety konfiguracyjnej</span></li><li><span>Ta sama podsieć</span></li><li><span>Zapora: port 9100</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- u20 ZSU NIE WIDZI DRUKARKI: SIEĆ -->
+<section class="slide" id="u20">
+  <div class="top"><div class="kicker">ZSU nie widzi drukarki?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>ZSU nie widzi drukarki?</h2>
+    <div class="split">
+      <div class="box off"><h3>USB</h3><ul class="chk"><li><span>Aktualny sterownik ZDesigner</span></li><li><span>Inny kabel</span></li><li><span>Port w komputerze, nie hub</span></li></ul></div>
+      <div class="box on"><h3 class="hl">Sieć</h3><ul class="chk"><li><span>IP z etykiety konfiguracyjnej</span></li><li><span>Ta sama podsieć</span></li><li><span>Zapora: port 9100</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- u21 MODELE (pola animowane w rytm lektora) -->
+<section class="slide" id="u21">
+  <div class="top"><div class="kicker">Jeden program dla wielu modeli</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Drukarki Zebra w ZSU</h2>
+    <div class="mboxes"><span class="mbox" data-anim>ZD421</span><span class="mbox" data-anim>ZD220</span><span class="mbox" data-anim>GK420</span><span class="mbox" data-anim>ZT411</span><span class="mbox" data-anim>ZT610</span><span class="mbox" data-anim>ZQ630</span></div>
+    <div style="display:flex;gap:40px;margin-top:50px">
+      <div class="photo" style="width:340px;height:340px"><img src="zd421t_1.webp" alt="Zebra ZD421"></div>
+      <div class="photo" style="width:340px;height:340px"><img src="zt411_1.webp" alt="Zebra ZT411"></div>
+      <div class="photo" style="width:340px;height:340px"><img src="zq620plus_1.webp" alt="Zebra ZQ620"></div>
+    </div>
+    <div style="display:flex;gap:40px;margin-top:14px;font-size:30px;color:var(--muted)"><span style="width:340px;text-align:center">biurkowe</span><span style="width:340px;text-align:center">przemysłowe</span><span style="width:340px;text-align:center">mobilne</span></div>
+  </div>
+</section>
+
+<!-- u22 SERWIS (lewa połowa wolna na ekran końcowy) -->
+<section class="slide" id="u22">
+  <div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <h2>Drukarka dalej<br>nie działa?</h2>
+    <ul class="obj" style="align-items:flex-end"><li>Brak komunikacji z komputerem</li><li>Przerwana aktualizacja firmware</li></ul>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:40px"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:34px">Pomoc zdalna · odbiór kurierem z całej Polski<br><b style="color:#fff">+48 601 619 898</b></p>
+  </div>
+</section>
+
+</body>
+</html>

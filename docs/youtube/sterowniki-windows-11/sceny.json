@@ -1,0 +1,155 @@
+{
+  "tytul": "Sterowniki Zebra w Windows 11 — v10 czy v5, instalacja i naprawa",
+  "uwagi": "Film do wpisu sterowniki-zebra-windows-11-instalacja-problemy (scenariusz Jakuba 30.11, w01–w07) sprawdzony z Zebrą i Microsoftem: v10 dla Link-OS, v5 dla GK/GC/GT800/LP2844; instalator v10 to jeden plik .exe (nie Setup.exe), kreator: Install Printer Driver → USB Port / Network Port; KB5055528 bez problemów z drukarkami w opisie Microsoftu; pnputil | findstr nie pokazuje oem*.inf → Get-WindowsDriver. Lektor ElevenLabs Piotr, eleven_v4, tylko polskie nazwy.",
+  "sceny": [
+    {
+      "plansza": "w01.png",
+      "tekst": "Czy twoja drukarka Zebra nie działa w Windows 11, jest w trybie offline albo zniknęła po aktualizacji systemu? Zobacz, który sterownik wybrać, jak go zainstalować i jak naprawić najczęstsze błędy.",
+      "tekstOd": 0.0,
+      "tekstDo": 10.6,
+      "od": 0.0,
+      "do": 10.75
+    },
+    {
+      "plansza": "w02.png",
+      "tekst": "Zacznij od wyboru sterownika, bo tutaj dochodzi do najczęstszych pomyłek. Do drukarek z serii ZD, ZT i mobilnych ZQ pobierz sterownik Zebry w wersji dziesiątej. Ma certyfikat Microsoftu i działa w Windows 10 i 11.",
+      "tekstOd": 11.1,
+      "tekstDo": 24.12,
+      "od": 10.75,
+      "do": 24.27
+    },
+    {
+      "plansza": "w03.png",
+      "tekst": "Wyjątek to starsze drukarki, na przykład GK420 i GC420. Pełną listę masz na ekranie. Dla nich Zebra udostępnia sterownik w wersji piątej, bo wersja dziesiąta ich nie obsługuje.",
+      "tekstOd": 24.62,
+      "tekstDo": 36.21,
+      "od": 24.27,
+      "do": 36.36
+    },
+    {
+      "plansza": "w04.png",
+      "tekst": "Przed instalacją odłącz drukarkę od komputera i odinstaluj stare sterowniki Zebry. Wypakuj pobrane archiwum, kliknij instalator prawym przyciskiem myszy i uruchom go jako administrator.",
+      "tekstOd": 36.71,
+      "tekstDo": 46.08,
+      "od": 36.36,
+      "do": 46.23
+    },
+    {
+      "plansza": "w05.png",
+      "tekst": "Na ostatnim ekranie instalatora zostaw zaznaczone uruchomienie kreatora instalacji drukarki. W kreatorze wybierz instalację sterownika drukarki i zaakceptuj licencję.",
+      "tekstOd": 46.58,
+      "tekstDo": 55.12,
+      "od": 46.23,
+      "do": 55.27
+    },
+    {
+      "plansza": "w06.png",
+      "tekst": "Teraz wybierz połączenie. Przy połączeniu kablem wybierz pierwszą opcję i dopiero wtedy podłącz drukarkę. Jeśli drukarka działa w sieci, wybierz port sieciowy, a kreator sam jej poszuka.",
+      "tekstOd": 55.62,
+      "tekstDo": 64.93,
+      "od": 55.27,
+      "do": 65.08
+    },
+    {
+      "plansza": "w07.png",
+      "tekst": "Jeśli kreator zapyta o model, wskaż dokładny model i rozdzielczość głowicy, na przykład ZD421, 203 dpi. Zła rozdzielczość psuje skalę etykiet. Na koniec wydrukuj stronę testową.",
+      "tekstOd": 65.43,
+      "tekstDo": 77.68,
+      "od": 65.08,
+      "do": 77.83
+    },
+    {
+      "plansza": "w08.png",
+      "tekst": "Drukarka zniknęła po aktualizacji Windows albo ma status: Sterownik jest niedostępny? Windows potrafi podmienić sterownik Zebry na własny. Pomaga czysta reinstalacja, ale najpierw usuń stare wpisy.",
+      "tekstOd": 78.18,
+      "tekstDo": 88.74,
+      "od": 77.83,
+      "do": 88.89
+    },
+    {
+      "plansza": "w09.png",
+      "tekst": "Odłącz drukarkę i otwórz Menedżer urządzeń. W menu Widok włącz pokazywanie ukrytych urządzeń, a potem odinstaluj wszystkie wpisy Zebry, także obsługę drukowania zaznaczoną na ekranie.",
+      "tekstOd": 89.24,
+      "tekstDo": 98.78,
+      "od": 88.89,
+      "do": 98.93
+    },
+    {
+      "plansza": "w10.png",
+      "tekst": "Potem otwórz Terminal jako administrator i usuń pakiety sterowników Zebry. Oba polecenia masz na ekranie i w opisie. Dopiero wtedy zainstaluj właściwy sterownik od nowa.",
+      "tekstOd": 99.28,
+      "tekstDo": 108.12,
+      "od": 98.93,
+      "do": 108.27
+    },
+    {
+      "plansza": "w11.png",
+      "tekst": "A jeśli drukarka ma status offline, sprawdź dwie rzeczy. Najpierw uruchom ponownie usługę Bufor wydruku: w oknie Usługi albo jednym poleceniem w Terminalu.",
+      "tekstOd": 108.62,
+      "tekstDo": 116.93,
+      "od": 108.27,
+      "do": 117.08
+    },
+    {
+      "plansza": "w12.png",
+      "tekst": "Potem wejdź we właściwości drukarki, w zakładkę Porty, i zaznacz aktualny port drukarki. Po przełożeniu kabla do innego gniazda Windows potrafi utworzyć nowy port.",
+      "tekstOd": 117.43,
+      "tekstDo": 125.92,
+      "od": 117.08,
+      "do": 126.07
+    },
+    {
+      "plansza": "w13.png",
+      "tekst": "Drukarka drukuje krzaki albo puste etykiety? We właściwościach drukarki, w zakładce Zaawansowane, sprawdź sterownik. Jeśli widzisz ogólny sterownik tekstowy, usuń drukarkę i zainstaluj sterownik Zebry.",
+      "tekstOd": 126.42,
+      "tekstDo": 137.58,
+      "od": 126.07,
+      "do": 137.73
+    },
+    {
+      "plansza": "w14.png",
+      "tekst": "Sprawdź też, czy nazwa sterownika ma właściwą rozdzielczość i język, na przykład ZD421, 203 dpi, język ZPL. Oba parametry znajdziesz na etykiecie konfiguracyjnej drukarki.",
+      "tekstOd": 138.08,
+      "tekstDo": 149.9,
+      "od": 137.73,
+      "do": 150.05
+    },
+    {
+      "plansza": "w15.png",
+      "tekst": "Sterowniki Zebry w wersji dziesiątej i piątej pobierzesz z naszej strony serwis-zebry.pl. Link masz w opisie, razem z poleceniami z filmu.",
+      "tekstOd": 150.4,
+      "tekstDo": 157.96,
+      "od": 150.05,
+      "do": 158.11
+    },
+    {
+      "plansza": "w16.png",
+      "tekst": "A jeśli po czystej instalacji komputer dalej nie widzi drukarki, przyczyną może być uszkodzone gniazdo kabla, karta sieciowa albo płyta główna drukarki.",
+      "tekstOd": 158.46,
+      "tekstDo": 165.61,
+      "od": 158.11,
+      "do": 165.76
+    },
+    {
+      "plansza": "w17.png",
+      "tekst": "Wtedy zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie.",
+      "tekstOd": 166.11,
+      "tekstDo": 175.95,
+      "od": 165.76,
+      "do": 180.95
+    }
+  ],
+  "baner": {
+    "plansza": "w08.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "koniec": 180.95,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

@@ -67,7 +67,7 @@ const faqItems: FAQItem[] = [
   // DRUKARKI
   {
     question: 'Ile kosztuje wymiana głowicy w drukarce Zebra?',
-    answer: 'Koszt wymiany głowicy drukującej zależy od modelu drukarki. Dla drukarek desktop (ZD420, GK420) to 250-530 zł, dla przemysłowych (ZT410, ZT610) 580-2499 zł. Cena obejmuje oryginalną głowicę, montaż, czyszczenie i kalibrację. Dokładną wycenę otrzymasz po diagnozie.',
+    answer: 'Koszt wymiany głowicy drukującej zależy od modelu drukarki. Dla drukarek desktop (ZD420, GK420) to 510-600 zł, dla przemysłowych (ZT410, ZT610) 2010-2450 zł netto (głowice 203 dpi; 300 i 600 dpi są droższe). Cena obejmuje oryginalną głowicę, montaż, czyszczenie i kalibrację. Dokładną wycenę otrzymasz po diagnozie.',
     category: 'drukarki'
   },
   {
@@ -133,12 +133,12 @@ const faqItems: FAQItem[] = [
   // WYSYŁKA
   {
     question: 'Jak wysłać urządzenie do serwisu?',
-    answer: 'Wypełnij formularz zgłoszenia na stronie głównej. Możesz zamówić bezpłatny odbiór kurierem (DPD, InPost) lub wysłać samodzielnie na nasz adres. Po wypełnieniu formularza otrzymasz etykietę wysyłkową i instrukcje pakowania. Kurier odbierze paczkę w ciągu 24h.',
+    answer: 'Wypełnij formularz zgłoszenia na stronie głównej. Możesz zamówić odbiór kurierem (DPD, InPost) lub wysłać samodzielnie na nasz adres. Po wypełnieniu formularza otrzymasz etykietę wysyłkową i instrukcje pakowania. Kurier odbierze paczkę w ciągu 24h.',
     category: 'wysylka'
   },
   {
-    question: 'Czy odbiór kurierem jest bezpłatny?',
-    answer: 'Tak! Odbiór kurierem jest bezpłatny przy zgłoszeniu przez formularz online. Kurier (DPD lub InPost) odbierze urządzenie z podanego adresu w ciągu 24h w dni robocze. Zwrot naprawionego urządzenia również jest bezpłatny.',
+    question: 'Jak działa odbiór kurierem?',
+    answer: 'Kurier (DPD lub InPost) odbierze urządzenie z podanego adresu w ciągu 24h w dni robocze. Szczegóły wysyłki ustalamy po przyjęciu zgłoszenia, a naprawione urządzenie odsyłamy kurierem na wskazany adres.',
     category: 'wysylka'
   },
   {

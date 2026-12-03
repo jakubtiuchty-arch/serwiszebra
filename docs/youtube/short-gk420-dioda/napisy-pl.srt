@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,657
+Czy w twojej drukarce Zebra GK420 mruga czerwona dioda?
+
+2
+00:00:03,707 --> 00:00:06,150
+Zobacz, co oznacza i jak to naprawić.
+
+3
+00:00:06,700 --> 00:00:10,968
+Migająca czerwona: skończyły się etykiety, w GK420t taśma barwiąca,
+
+4
+00:00:11,018 --> 00:00:13,030
+albo pokrywa nie jest domknięta.
+
+5
+00:00:13,580 --> 00:00:17,210
+Załóż nową rolkę, zatrzaśnij pokrywę, aż kliknie, i naciśnij FEED.
+
+6
+00:00:17,760 --> 00:00:19,874
+Etykiety założone, a dioda dalej mruga?
+
+7
+00:00:19,924 --> 00:00:23,924
+Zrób kalibrację: przy włączonej drukarce przytrzymaj FEED i puść po dwóch
+
+8
+00:00:23,974 --> 00:00:24,590
+mignięciach.
+
+9
+00:00:25,140 --> 00:00:26,341
+Mruga na pomarańczowo?
+
+10
+00:00:26,391 --> 00:00:27,592
+To przegrzana głowica.
+
+11
+00:00:27,643 --> 00:00:29,640
+Poczekaj, drukarka sama wznowi druk.
+
+12
+00:00:30,190 --> 00:00:32,412
+Szybko miga na czerwono zaraz po włączeniu?
+
+13
+00:00:32,462 --> 00:00:34,790
+To nie awaria, tylko tryb wgrywania firmware.
+
+14
+00:00:34,840 --> 00:00:37,220
+Wyłącz drukarkę i włącz ją bez trzymania FEED.
+
+15
+00:00:37,770 --> 00:00:41,358
+Wszystkie sygnały diody znajdziesz w powiązanym filmie,
+
+16
+00:00:41,408 --> 00:00:44,930
+a oryginalne części i serwis GK420 na serwis-zebry.pl.

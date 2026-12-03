@@ -1,0 +1,228 @@
+{
+  "tytul": "Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa",
+  "uwagi": "Film o błędzie Ribbon Out (materiał Jakuba 30.11, rb01–rb07) sprawdzony z dokumentacją Zebry: nawój CSO, Print > Print Quality > Print Type, sterownik nadpisuje drukarkę, RIBBON IN w ZT, szerokości taśm ze specyfikacji, kalibracja ręczna (PAUSE + FEED + CANCEL) obejmuje czujnik taśmy, SmartCal nie; bez nieistniejącego device.sensor.ribbon; sklep nie sprzedaje taśm. Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×.",
+  "koniec": 212.37,
+  "baner": {
+    "plansza": "r07.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "sceny": [
+    {
+      "od": 0,
+      "do": 9.35,
+      "plansza": "r01.png",
+      "tekst": "Czy twoja drukarka Zebra pokazuje błąd Ribbon Out, chociaż taśma barwiąca jest założona albo drukujesz zupełnie bez niej? Zobacz sześć najczęstszych przyczyn i jak je usunąć.",
+      "tekstOd": 0,
+      "tekstDo": 9.2
+    },
+    {
+      "od": 9.35,
+      "do": 19.99,
+      "plansza": "r02.png",
+      "tekst": "Drukarki z ekranem wyświetlają napis Ribbon Out. W modelach bez ekranu ten sam błąd sygnalizuje świecąca albo migająca czerwona dioda. Sygnały dla poszczególnych modeli masz na planszy.",
+      "tekstOd": 9.7,
+      "tekstDo": 19.84
+    },
+    {
+      "od": 19.99,
+      "do": 31.69,
+      "plansza": "r03.png",
+      "tekst": "Przyczyna pierwsza: tryb druku. Jeśli drukujesz bez taśmy na etykietach termicznych, a drukarka zgłasza Ribbon Out, to pracuje w trybie termotransferowym i czeka na taśmę. Przełącz ją na druk termiczny.",
+      "tekstOd": 20.34,
+      "tekstDo": 31.54
+    },
+    {
+      "od": 31.69,
+      "do": 43.64,
+      "plansza": "r04.png",
+      "tekst": "I odwrotnie: gdy drukujesz z taśmą barwiącą, tryb musi być termotransferowy. Jeśli taśma jest założona, a drukarka pracuje w trybie termicznym, modele przemysłowe pokażą ostrzeżenie o założonej taśmie, czyli Ribbon In.",
+      "tekstOd": 32.04,
+      "tekstDo": 43.49
+    },
+    {
+      "od": 43.64,
+      "do": 53.74,
+      "plansza": "r05.png",
+      "tekst": "W drukarkach z ekranem tryb zmienisz w menu wydruku, w ustawieniach jakości druku. W modelach bez ekranu użyj Zebra Setup Utilities albo wyślij krótką komendę z opisu pod filmem.",
+      "tekstOd": 43.99,
+      "tekstDo": 53.59
+    },
+    {
+      "od": 53.74,
+      "do": 64.88,
+      "plansza": "r06.png",
+      "tekst": "Ważne: jeśli drukujesz przez sterownik ZDesigner, ustaw ten sam tryb w preferencjach drukowania, w opcjach wydruku. Ustawienie sterownika nadpisuje drukarkę, więc sama zmiana w menu nie wystarczy.",
+      "tekstOd": 54.09,
+      "tekstDo": 64.73
+    },
+    {
+      "od": 64.88,
+      "do": 73.25,
+      "plansza": "r07.png",
+      "tekst": "Nie wiesz, jakie masz etykiety? Przeciągnij mocno paznokciem po etykiecie. Czarny ślad to etykieta termiczna. Brak śladu oznacza, że potrzebujesz taśmy.",
+      "tekstOd": 65.23,
+      "tekstDo": 73.1
+    },
+    {
+      "od": 73.25,
+      "do": 84.23,
+      "plansza": "r08.png",
+      "tekst": "Przyczyna druga: taśma ślizga się na rolce odbiorczej. Jeśli błąd pojawia się dopiero po kilku etykietach, przymocuj taśmę do rolki odbiorczej, nawiń kilka obrotów i sprawdź, czy jest równo napięta.",
+      "tekstOd": 73.6,
+      "tekstDo": 84.08
+    },
+    {
+      "od": 84.23,
+      "do": 100.35,
+      "plansza": "r09.png",
+      "tekst": "Przyczyna trzecia: taśma nie dochodzi do czujnika. W drukarkach przemysłowych musi przechodzić pod głowicą aż do wewnętrznej ściany drukarki. Przy nowej rolce nawiń odcinek startowy na rolkę odbiorczą, aż całkiem przykryje go taśma. A odblaskowy odcinek na końcu taśmy oznacza, że rolka się skończyła.",
+      "tekstOd": 84.58,
+      "tekstDo": 100.2
+    },
+    {
+      "od": 100.35,
+      "do": 112.02,
+      "plansza": "r10.png",
+      "tekst": "Przyczyna czwarta: odwrotny nawój. Większość drukarek Zebra używa taśmy z barwnikiem na zewnątrz rolki. Przyklej róg etykiety do zewnętrznej strony taśmy i oderwij. Jeśli został na nim barwnik, taśma pasuje.",
+      "tekstOd": 100.7,
+      "tekstDo": 111.87
+    },
+    {
+      "od": 112.02,
+      "do": 121.4,
+      "plansza": "r11.png",
+      "tekst": "Przy okazji sprawdź szerokość. Taśma musi być co najmniej tak szeroka jak etykieta, bo węższa przyspiesza zużycie głowicy. Zakresy szerokości dla modeli masz na ekranie.",
+      "tekstOd": 112.37,
+      "tekstDo": 121.25
+    },
+    {
+      "od": 121.4,
+      "do": 134.09,
+      "plansza": "r12.png",
+      "tekst": "Przyczyna piąta: brudny czujnik taśmy. Wyłącz drukarkę, wyjmij taśmę i przedmuchaj okolice głowicy sprężonym powietrzem z puszki. Widoczny czujnik przetrzyj wacikiem z alkoholem izopropylowym i poczekaj, aż całkiem wyschnie.",
+      "tekstOd": 121.75,
+      "tekstDo": 133.94
+    },
+    {
+      "od": 134.09,
+      "do": 147.09,
+      "plansza": "r13.png",
+      "tekst": "Przyczyna szósta: drukarka skalibrowana bez taśmy albo pod inne etykiety. Załóż taśmę i etykiety i zrób kalibrację ręczną, bo ustawia ona czujnik etykiet i czujnik taśmy. Szybka kalibracja dwoma przyciskami taśmy nie obejmuje.",
+      "tekstOd": 134.44,
+      "tekstDo": 146.94
+    },
+    {
+      "od": 147.09,
+      "do": 167.45,
+      "plansza": "r14.png",
+      "tekst": "W ZD421 i ZD621 przytrzymaj przez dwie sekundy jednocześnie przyciski pauzy, wysuwu i anulowania. W modelach z ekranem wybierz w menu ręczną kalibrację czujników. W drukarkach z jednym przyciskiem, jak ZD220 czy GK420t, wyślij przez Zebra Setup Utilities komendę kalibracji z opisu.",
+      "tekstOd": 147.44,
+      "tekstDo": 167.3
+    },
+    {
+      "od": 167.45,
+      "do": 174.26,
+      "plansza": "r15.png",
+      "tekst": "Jeśli to nie pomaga, przywróć ustawienia fabryczne samej drukarki, bez ustawień sieci, i powtórz kalibrację z założoną taśmą.",
+      "tekstOd": 167.8,
+      "tekstDo": 174.11
+    },
+    {
+      "od": 174.26,
+      "do": 190.74,
+      "plansza": "r16.png",
+      "tekst": "Te same kroki działają w termotransferowych drukarkach Zebra: od biurkowych ZD220t, ZD421t, ZD621t i GK420t po przemysłowe ZT230, ZT411 i ZT610.",
+      "tekstOd": 174.61,
+      "tekstDo": 190.59,
+      "elementy": [
+        {
+          "src": "plansze/anim/r16-1.png",
+          "x": 80,
+          "y": 525.75,
+          "w": 305.83,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-2.png",
+          "x": 323.83,
+          "y": 525.75,
+          "w": 306.66,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-3.png",
+          "x": 568.48,
+          "y": 525.75,
+          "w": 296.89,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-4.png",
+          "x": 803.38,
+          "y": 525.75,
+          "w": 295.7,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-5.png",
+          "x": 1037.08,
+          "y": 525.75,
+          "w": 312.02,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-6.png",
+          "x": 80,
+          "y": 693.75,
+          "w": 287.03,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-7.png",
+          "x": 305.03,
+          "y": 693.75,
+          "w": 263.78,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-8.png",
+          "x": 506.81,
+          "y": 693.75,
+          "w": 274.44,
+          "h": 162
+        },
+        {
+          "src": "plansze/anim/r16-9.png",
+          "x": 719.25,
+          "y": 693.75,
+          "w": 277.13,
+          "h": 162
+        }
+      ]
+    },
+    {
+      "od": 190.74,
+      "do": 197.88,
+      "plansza": "r17.png",
+      "tekst": "Jeśli Ribbon Out zostaje przy każdej taśmie, mimo czyszczenia, kalibracji i resetu, uszkodzony jest czujnik taśmy i trzeba go wymienić.",
+      "tekstOd": 191.09,
+      "tekstDo": 197.73
+    },
+    {
+      "od": 197.88,
+      "do": 212.37,
+      "plansza": "r18.png",
+      "tekst": "Zgłoś drukarkę do naszego autoryzowanego serwisu na serwis-zebry.pl. Link masz w opisie. Odbieramy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.",
+      "tekstOd": 198.23,
+      "tekstDo": 207.37
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

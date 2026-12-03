@@ -503,6 +503,15 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
               </a>
 
               <a
+                href="/podglad-zpl"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-gray-700 hover:bg-gray-100 transition-colors"
+              >
+                <ScanBarcode className="w-4 h-4" />
+                <span>Podgląd ZPL</span>
+              </a>
+
+              <a
                 href="/sklep"
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors"
@@ -1700,6 +1709,7 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                   {[
                     { href: '/blog', label: 'Blog' },
                     { href: '/sterowniki', label: 'Sterowniki' },
+                    { href: '/podglad-zpl', label: 'Podgląd ZPL' },
                     { href: '/faq', label: 'FAQ' },
                     { href: '/o-nas', label: 'O nas' },
                     { href: '/kontakt', label: 'Kontakt' },

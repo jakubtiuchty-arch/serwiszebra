@@ -173,7 +173,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Sterowniki Zebra - Pobierz driver do drukarki [2026]',
-    description: 'Oficjalne sterowniki Zebra: ZD420, ZD421, ZD620, ZT410, GK420, ZD220. ZDesigner v10/v5 dla Windows 10/11. Bezpłatna pomoc zdalna w instalacji.',
+    description: 'Oficjalne sterowniki Zebra: ZD420, ZD421, ZD620, ZT410, GK420, ZD220. ZDesigner v10/v5 dla Windows 10/11. Pomoc zdalna w instalacji.',
     url: 'https://www.serwis-zebry.pl/sterowniki',
     siteName: 'TAKMA - Autoryzowany Serwis Zebra',
     locale: 'pl_PL',
@@ -182,7 +182,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Sterowniki Zebra - Pobierz driver do drukarki [2026]',
-    description: 'Oficjalne sterowniki Zebra: ZDesigner v10/v5 dla Windows 10/11. Bezpłatna pomoc zdalna w instalacji.',
+    description: 'Oficjalne sterowniki Zebra: ZDesigner v10/v5 dla Windows 10/11. Pomoc zdalna w instalacji.',
   },
 }
 

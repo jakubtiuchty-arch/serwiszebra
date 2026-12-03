@@ -189,13 +189,13 @@ const faq = [
   },
   {
     question: 'Ile kosztuje wymiana głowicy w drukarce Zebra?',
-    answer: 'Koszt wymiany głowicy zależy od modelu drukarki. Dla drukarek desktop (ZD421, ZD420, GK420) to 250-530 zł, dla przemysłowych (ZT410, ZT610, 105SL) 580-2499 zł. Cena obejmuje robociznę i kalibrację po wymianie.',
+    answer: 'Koszt wymiany głowicy zależy od modelu drukarki. Dla drukarek desktop (ZD421, ZD420, GK420) to 510-600 zł, dla przemysłowych (ZT410, ZT610, 105SL) 1980-2450 zł netto (głowice 203 dpi; 300 i 600 dpi są droższe). Cena obejmuje robociznę i kalibrację po wymianie.',
     link: '/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje',
     linkText: 'Szczegóły wymiany głowicy →'
   },
   {
     question: 'Jak długo trwa naprawa drukarki Zebra?',
-    answer: 'Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. Kurier odbiera drukarkę bezpłatnie z dowolnego adresu w Polsce.',
+    answer: 'Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. Kurier odbiera drukarkę z dowolnego adresu w Polsce.',
     link: '/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu',
     linkText: 'Zobacz pełny cennik →'
   },
@@ -225,7 +225,7 @@ const faq = [
   },
   {
     question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
-    answer: 'Naprawa drukarki Zebra GK420 kosztuje od 150 zł (czyszczenie) do 400 zł (wymiana głowicy). Najczęstsze problemy to: czerwona dioda (uszkodzony czujnik 100-200 zł), zużyta głowica (250-400 zł), uszkodzony mechanizm (150-300 zł). Dokładną cenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.',
+    answer: 'Naprawa drukarki Zebra GK420 kosztuje od 150 zł (czyszczenie) do 590 zł (wymiana głowicy). Najczęstsze problemy to: czerwona dioda (uszkodzony czujnik 100-200 zł), zużyta głowica (510-590 zł), uszkodzony mechanizm (150-300 zł). Dokładną cenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.',
     link: '/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu',
     linkText: 'Cennik napraw wszystkich modeli →'
   },
@@ -243,7 +243,7 @@ const faq = [
   },
   {
     question: 'Czy mogę zamówić odbiór drukarki kurierem?',
-    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze drukarkę bezpłatnie z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy drukarkę kurierem na nasz koszt. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
+    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze drukarkę z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy drukarkę kurierem. Wystarczy wypełnić formularz zgłoszeniowy na stronie.',
     link: '/#formularz',
     linkText: 'Zgłoś naprawę online →'
   },
@@ -675,11 +675,11 @@ export default function DrukarkiPage() {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-100">
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop ZD421/ZD420/ZD220</td><td className="text-center p-3 sm:p-4 text-gray-700">250-380 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-280 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop GK420/GC420/GX420</td><td className="text-center p-3 sm:p-4 text-gray-700">250-400 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-300 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT411/ZT421</td><td className="text-center p-3 sm:p-4 text-gray-700">580-980 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT610/ZT620</td><td className="text-center p-3 sm:p-4 text-gray-700">1200-2499 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1200 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe 105SL / S4M / Xi4</td><td className="text-center p-3 sm:p-4 text-gray-700">850-1800 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">450-900 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop ZD421/ZD420/ZD220</td><td className="text-center p-3 sm:p-4 text-gray-700">520-600 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-280 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop GK420/GC420/GX420</td><td className="text-center p-3 sm:p-4 text-gray-700">510-590 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-300 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT411/ZT421</td><td className="text-center p-3 sm:p-4 text-gray-700">2010-2230 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT610/ZT620</td><td className="text-center p-3 sm:p-4 text-gray-700">2390-3000 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1200 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe 105SL / S4M / Xi4</td><td className="text-center p-3 sm:p-4 text-gray-700">1980-3670 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">450-900 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
                     <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Mobilne ZQ520/ZQ630/ZQ521</td><td className="text-center p-3 sm:p-4 text-gray-700">380-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250-450 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
                     <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Kart plastikowych ZC300/ZXP7</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1500 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-850 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
                   </tbody>
@@ -754,7 +754,7 @@ export default function DrukarkiPage() {
               </div>
               <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-lg">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Cała Polska — kurier 24h</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">Kurier DPD odbierze drukarkę z dowolnego miejsca w Polsce w ciągu 24h. Po naprawie odsyłamy na nasz koszt.</p>
+                <p className="text-sm text-gray-600 leading-relaxed">Kurier DPD odbierze drukarkę z dowolnego miejsca w Polsce w ciągu 24h. Po naprawie odsyłamy ją kurierem.</p>
               </div>
               <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-lg">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Polskojęzyczna obsługa</h3>

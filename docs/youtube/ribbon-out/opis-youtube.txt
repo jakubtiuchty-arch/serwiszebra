@@ -1,0 +1,40 @@
+Błąd Ribbon Out w drukarce Zebra oznacza, że drukarka pracuje w trybie Thermal Transfer i nie wykrywa taśmy barwiącej. Jeśli drukujesz na etykietach termicznych bez taśmy, przełącz tryb na Direct Thermal (komenda ^XA^MTD^JUS^XZ) — także w sterowniku ZDesigner (Print Options → Printing mode), bo ustawienie sterownika nadpisuje drukarkę. Gdy taśma jest założona, a drukarka pracuje w trybie Direct Thermal, modele przemysłowe pokazują odwrotny alert: Ribbon In. Jeśli taśma jest założona, sprawdź, czy jest napięta na rolce odbiorczej i dochodzi pod głowicą do czujnika, czy ma barwnik na zewnątrz rolki (nawój CSO), wyczyść czujnik i zrób kalibrację ręczną z założoną taśmą (~JC).
+
+🔧 Ribbon Out nie znika przy żadnej taśmie? Wymienimy czujnik taśmy w autoryzowanym serwisie Zebra — odbiór kurierem z całej Polski, wycena przed naprawą:
+https://www.serwis-zebry.pl
+
+📖 Pełny poradnik z tabelą usterek, szerokościami taśm i checklistą:
+https://www.serwis-zebry.pl/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie
+
+🎬 Zakładanie taśmy (kalki) w Zebra ZD421t: https://youtu.be/NK0PaDKg4lg
+🎬 Wymiana taśmy w Zebra ZD220t i ZD230t: https://youtu.be/Sm-XEp75oIw
+🎬 Zebra Setup Utilities krok po kroku: https://youtu.be/ORTmC4ThMvk
+📥 Zebra Setup Utilities i sterowniki ZDesigner: https://www.serwis-zebry.pl/sterowniki
+
+💻 Komendy ZPL i SGD z filmu (Zebra Setup Utilities → Open Communication With Printer):
+• Termotransfer (druk z taśmą) + zapis: ^XA^MTT^JUS^XZ
+• Druk termiczny (bez taśmy) + zapis: ^XA^MTD^JUS^XZ
+• Kalibracja czujników etykiet i taśmy: ~JC
+• Odczyt trybu druku: ! U1 getvar "ezpl.print_method" (odpowiedź "thermal trans" albo "direct thermal")
+• Błędy drukarki: ~HQES (w linii ERRORS wartość 00000002 = Ribbon Out)
+• Ustawienia fabryczne bez zmiany sieci: ^XA^JUF^XZ, potem zapis ^XA^JUS^XZ
+
+⏱️ Rozdziały:
+00:00 Błąd Ribbon Out w drukarce Zebra – jak go rozpoznać
+00:20 1. Tryb druku: Direct Thermal czy Thermal Transfer (i alert Ribbon In)
+00:44 Zmiana trybu w drukarce, Zebra Setup Utilities i sterowniku ZDesigner + test paznokciem
+01:13 2. Taśma ślizga się na rolce odbiorczej
+01:24 3. Taśma nie dochodzi do czujnika, nowa i kończąca się rolka
+01:40 4. Nawój CSO (barwnik na zewnątrz) i szerokość taśmy
+02:01 5. Czyszczenie czujnika taśmy
+02:14 6. Kalibracja ręczna z założoną taśmą i reset bez utraty sieci
+02:54 Modele: ZD220t, ZD421t, ZD621t, GK420t, ZT230, ZT411, ZT610
+03:11 Uszkodzony czujnik – autoryzowany serwis Zebra
+
+🖨️ Dotyczy drukarek termotransferowych Zebra:
+Biurkowe: ZD220t, ZD230t, ZD420t, ZD421t, ZD620t, ZD621t, GK420t, GX420t, GC420t.
+Przemysłowe: ZT220, ZT230, ZT231, ZT410, ZT411, ZT420, ZT421, ZT510, ZT610, ZT620.
+
+Źródła: Zebra — instrukcje ZD421/ZD621, ZD200, GK420t, ZT200, ZT411/ZT421 i ZT610/ZT620, ZPL II / SGD Programming Guide (^MT, ^JU, ~JC, ~HQES, ezpl.print_method), artykuły wsparcia 000014951, 000011386 i 000016693. Zrzut okna sterownika: artykuł Zebry 000021588.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

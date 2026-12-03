@@ -479,7 +479,7 @@ export default function RepairForm() {
             Formularz zgłoszenia
           </h2>
           <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-            Wypełnij formularz, a kurier odbierze urządzenie z Twojego adresu - za darmo!
+            Wypełnij formularz, a kurier odbierze urządzenie z Twojego adresu.
           </p>
         </div>
 

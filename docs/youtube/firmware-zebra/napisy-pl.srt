@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:02,715
+Czy chcesz zaktualizować firmware w drukarce Zebra,
+
+2
+00:00:02,765 --> 00:00:05,047
+żeby naprawić błąd albo dodać nową funkcję?
+
+3
+00:00:05,097 --> 00:00:08,138
+Zobacz bezpieczne metody krok po kroku i czego nie robić,
+
+4
+00:00:08,188 --> 00:00:09,710
+żeby nie zablokować drukarki.
+
+5
+00:00:10,260 --> 00:00:14,507
+Najpierw złota zasada serwisu: jeśli drukarka działa stabilnie i nie potrzebujesz
+
+6
+00:00:14,557 --> 00:00:18,220
+nowej funkcji ani poprawki bezpieczeństwa, nie aktualizuj jej na siłę.
+
+7
+00:00:18,770 --> 00:00:22,925
+Uwaga na nowe drukarki Zebra kupione w Unii Europejskiej od sierpnia 2025.
+
+8
+00:00:22,975 --> 00:00:27,300
+Aktualizacja firmware jest w nich domyślnie zablokowana przez tryb chroniony.
+
+9
+00:00:27,350 --> 00:00:30,369
+Najpierw zezwól na nią w kreatorze zabezpieczeń Zebry.
+
+10
+00:00:30,419 --> 00:00:32,130
+Pokazujemy to w osobnym filmie.
+
+11
+00:00:32,680 --> 00:00:36,584
+Jeśli aktualizacja jest potrzebna, sprawdź obecną wersję.
+
+12
+00:00:36,634 --> 00:00:42,132
+Wydrukuj etykietę konfiguracyjną: w drukarkach ZD i ZT przytrzymaj FEED i CANCEL
+
+13
+00:00:42,182 --> 00:00:47,820
+przez dwie sekundy, a w GK420 i ZD220 przytrzymaj FEED i puść po jednym mignięciu.
+
+14
+00:00:48,370 --> 00:00:51,927
+Wersję odczytasz też w Zebra Setup Utilities poleceniem getvar.
+
+15
+00:00:51,977 --> 00:00:53,701
+Gotowe polecenie masz w opisie.
+
+16
+00:00:53,751 --> 00:00:57,995
+Pobierz firmware dokładnie pod swój model, bo każda seria ma własną wersję,
+
+17
+00:00:58,045 --> 00:00:59,140
+i rozpakuj archiwum.
+
+18
+00:00:59,690 --> 00:01:01,612
+Zanim wgrasz plik, zapisz ustawienia,
+
+19
+00:01:01,662 --> 00:01:04,437
+bo aktualizacja może przywrócić ustawienia fabryczne.
+
+20
+00:01:04,487 --> 00:01:08,861
+W Zebra Setup Utilities uruchom kreator konfiguracji drukarki i na ostatnim ekranie
+
+21
+00:01:08,911 --> 00:01:10,300
+zapisz ustawienia do pliku.
+
+22
+00:01:10,850 --> 00:01:13,290
+Pierwsza metoda to Zebra Setup Utilities.
+
+23
+00:01:13,340 --> 00:01:18,451
+Wybierz drukarkę, otwórz narzędzia drukarki, w zakładce akcji wybierz wysłanie pliku,
+
+24
+00:01:18,501 --> 00:01:20,698
+wskaż plik firmware i kliknij wyślij.
+
+25
+00:01:20,748 --> 00:01:22,520
+Drukarka sama się zrestartuje.
+
+26
+00:01:23,070 --> 00:01:27,122
+Druga metoda, wygodna przy kilku drukarkach naraz, to program ZDownloader.
+
+27
+00:01:27,172 --> 00:01:28,785
+Wykryj drukarki automatycznie,
+
+28
+00:01:28,835 --> 00:01:32,055
+wybierz plik firmware i wyślij go do zaznaczonych drukarek.
+
+29
+00:01:32,105 --> 00:01:33,940
+Postęp widzisz w kolumnie statusu.
+
+30
+00:01:34,490 --> 00:01:38,501
+Drukarki z gniazdem na pendrive, na przykład ZD421 i ZT411,
+
+31
+00:01:38,551 --> 00:01:40,703
+zaktualizujesz też z pendrive'a.
+
+32
+00:01:40,753 --> 00:01:45,452
+Sformatuj go w systemie FAT i skopiuj plik firmware do folderu Zebra,
+
+33
+00:01:45,502 --> 00:01:49,100
+a w nim do podfolderu appl, nie do głównego katalogu.
+
+34
+00:01:49,650 --> 00:01:52,062
+Włóż pendrive do włączonej drukarki.
+
+35
+00:01:52,112 --> 00:01:57,603
+Drukarka sama wgra firmware, zrestartuje się i wydrukuje etykietę konfiguracyjną.
+
+36
+00:01:57,653 --> 00:02:00,270
+ZD220 i ZD230 nie mają takiego gniazda.
+
+37
+00:02:00,820 --> 00:02:05,032
+Drukarkę sieciową zaktualizujesz też przez FTP, wysyłając plik na jej adres.
+
+38
+00:02:05,082 --> 00:02:09,013
+W drukarkach w trybie chronionym FTP i pendrive są domyślnie wyłączone.
+
+39
+00:02:09,063 --> 00:02:12,490
+Przez Bluetooth nie aktualizuj, bo połączenie łatwo się zrywa.
+
+40
+00:02:13,040 --> 00:02:17,325
+Przy każdej metodzie, dopóki trwa wgrywanie i miga dioda, nie wyłączaj zasilania,
+
+41
+00:02:17,375 --> 00:02:19,520
+nie odpinaj kabla i nie zamykaj programu.
+
+42
+00:02:20,070 --> 00:02:23,214
+Po restarcie sprawdź nową wersję na etykiecie konfiguracyjnej,
+
+43
+00:02:23,264 --> 00:02:27,180
+wyślij zapisany plik ustawień, skalibruj czujnik i wydrukuj etykietę testową.
+
+44
+00:02:27,730 --> 00:02:29,915
+A jeśli drukarka po aktualizacji nie wstaje?
+
+45
+00:02:29,965 --> 00:02:31,641
+Odczekaj pięć do dziesięciu minut.
+
+46
+00:02:31,691 --> 00:02:35,857
+Potem odłącz ją od prądu na trzydzieści sekund i uruchom tryb wymuszonego wgrywania
+
+47
+00:02:35,907 --> 00:02:36,314
+firmware.
+
+48
+00:02:36,364 --> 00:02:38,650
+Kombinację dla swojego modelu masz na ekranie.
+
+49
+00:02:39,200 --> 00:02:42,421
+W tym trybie wyślij plik jeszcze raz programem ZDownloader.
+
+50
+00:02:42,471 --> 00:02:44,582
+Narzędzia pobierzesz z serwis-zebry.pl,
+
+51
+00:02:44,632 --> 00:02:47,631
+a firmware ze strony wsparcia Zebry dla swojego modelu.
+
+52
+00:02:47,681 --> 00:02:48,740
+Linki masz w opisie.
+
+53
+00:02:49,290 --> 00:02:51,173
+A jeśli nie wiesz, którą wersję wybrać,
+
+54
+00:02:51,223 --> 00:02:54,048
+albo aktualizacja została przerwana i drukarka nie wstaje,
+
+55
+00:02:54,098 --> 00:02:56,080
+zgłoś ją do autoryzowanego serwisu Zebra.
+
+56
+00:02:56,630 --> 00:03:00,293
+Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski,
+
+57
+00:03:00,343 --> 00:03:02,206
+a wycenę dostaniesz przed naprawą.
+
+58
+00:03:02,256 --> 00:03:03,781
+Wszystko na serwis-zebry.pl.
+
+59
+00:03:03,831 --> 00:03:04,850
+Link masz w opisie.

@@ -91,7 +91,7 @@ const faq = [
   },
   {
     question: 'Czy mogę zamówić odbiór skanera kurierem?',
-    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze skaner bezpłatnie z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy skaner kurierem na nasz koszt.'
+    answer: 'Tak! Zamawiamy kuriera DPD, który odbierze skaner z Twojej firmy w ciągu 24h. Obsługujemy całą Polskę. Po naprawie odsyłamy skaner kurierem.'
   }
 ]
 

@@ -641,7 +641,7 @@ Każda seria ma dziesiątki kombinacji, których nie sposób wyczerpać w jednym
         },
         {
           question: 'Czy serwisujecie Zebra TC201 i TC22?',
-          answer: 'Tak. Jako autoryzowany serwis Zebra naprawiamy zarówno bestsellerowe TC22/TC27, jak i nową generację TC201 — wymiana ekranów, okna skanera, baterii, złączy ładowania, diagnostyka. Kurier odbiera sprzęt bezpłatnie.'
+          answer: 'Tak. Jako autoryzowany serwis Zebra naprawiamy zarówno bestsellerowe TC22/TC27, jak i nową generację TC201 — wymiana ekranów, okna skanera, baterii, złączy ładowania, diagnostyka. Kurier odbiera sprzęt z podanego adresu.'
         }
       ]
     },
@@ -703,7 +703,7 @@ Niezawodność to jedno, ale dla floty równie ważne jest, **ile kosztuje jej u
 
 Praktyczne wnioski z perspektywy serwisu:
 
-- **Masz flotę TC22?** Pracuj na niej dalej — to sprawdzony, bezawaryjny model. Naprawy (bateria, ekran, okno skanera) wykonujemy na bieżąco, a kurier odbiera sprzęt bezpłatnie.
+- **Masz flotę TC22?** Pracuj na niej dalej — to sprawdzony, bezawaryjny model. Naprawy (bateria, ekran, okno skanera) wykonujemy na bieżąco, a kurier odbiera sprzęt z podanego adresu.
 - **Planujesz nowe wdrożenie albo rozbudowę?** TC201 to naturalny kierunek — trwalszy, szybszy, z Wi-Fi 7 i 5G, a dzięki zgodności akcesoriów tańszy na starcie, niż się wydaje.
 - **Migrujesz stopniowo?** Możesz mieszać TC22 i TC201 na tych samych ładowarkach i bateriach, wymieniając urządzenia partiami.
 
@@ -1492,7 +1492,7 @@ Naprawa nieopłacalna lub potrzebujesz dodatkowe urządzenie? W sklepie **TAKMA*
 Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ naprawionych urządzeń.
 
 - **Bezpłatna diagnostyka** — wycenimy naprawę przed rozpoczęciem
-- **Odbiór kurierem 24h** z całej Polski (bezpłatnie)
+- **Odbiór kurierem 24h** z całej Polski
 - **Naprawa 2-5 dni** roboczych (ekspres 24-48h za dopłatą)
 - **6 miesięcy gwarancji** na każdą naprawę
 
@@ -1984,7 +1984,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 | Enterprise/Factory Reset | 80-120 zł | 80-120 zł | — |
 | **Naprawa płyty głównej** | 500-900 zł | 600-1100 zł | 6 mies. |
 
-> Ceny netto. Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. Odbiór kurierem w całej Polsce.
 
 ---
 
@@ -2012,7 +2012,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist) oferujemy:
 
 - **Bezpłatna diagnostyka** — wycenimy zanim naprawimy
-- **Bezpłatny odbiór kurierem** z całej Polski (UPS/DPD)
+- **Odbiór kurierem** z całej Polski (UPS/DPD)
 - **Naprawa 3-5 dni** roboczych (tryb express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Oryginalne części Zebra** — certyfikowane podzespoły
@@ -2338,7 +2338,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 | **MC3300x** | 400-650 zł | 300-450 zł | 6 mies. |
 | **MC3400 / MC3450** | 400-700 zł | 300-500 zł | 6 mies. |
 
-> Ceny netto. **Diagnostyka bezpłatna.** Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. **Diagnostyka bezpłatna.** Odbiór kurierem w całej Polsce.
 
 ### Samodzielna wymiana vs serwis
 
@@ -2387,7 +2387,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist):
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana ekranu jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę ekranu
 - **Oryginalne części Zebra** — certyfikowane moduły ekranowe
@@ -3028,7 +3028,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 | Wymiana triggera (Gun) | 200-300 zł | 200-350 zł | 6 mies. |
 | Naprawa podświetlenia | 150-250 zł | 150-250 zł | 6 mies. |
 
-> Ceny netto. Bezpłatny odbiór kurierem w całej Polsce.
+> Ceny netto. Odbiór kurierem w całej Polsce.
 
 > **Wymiana nieopłacalna?** Nowy [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) ma klawisze 12% większe i IP65/IP67. Sprawdź [MC3300x](https://www.takma.com.pl/produkt/zebra-mc3300x) w promocji.
 
@@ -3051,7 +3051,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę klawiatury
 - **Oryginalne klawiatury Zebra** — wszystkie 3 typy w magazynie
@@ -4062,7 +4062,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
 **TAKMA — Autoryzowany Serwis Zebra**
 
 - **Bezpłatna diagnostyka** — sprawdzimy i wycenimy przed naprawą
-- **Bezpłatny kurier** — odbieramy z całej Polski
+- **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny dla pilnych zgłoszeń
 - **Oryginalne części** Zebra na stanie
@@ -4590,7 +4590,7 @@ Dla administratorów IT: Settings → RxLogger → Start. Logi zapisywane w /sdc
 **TAKMA — Autoryzowany Serwis Zebra**
 
 - **Bezpłatna diagnostyka** — sprawdzimy i wycenimy
-- **Bezpłatny kurier** — odbieramy z całej Polski
+- **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny
 - **Oryginalne części** Zebra na stanie
@@ -6899,7 +6899,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
   {
     slug: 'cennik-naprawy-drukarki-zebra-koszty-serwisu',
     title: 'Ile kosztuje naprawa drukarki Zebra? Cennik serwisu 2026',
-    excerpt: 'Sprawdź aktualne ceny napraw drukarek Zebra: wymiana głowicy od 250 zł, naprawa mechanizmu od 150 zł, diagnostyka bezpłatna przy zleceniu naprawy. Cennik serwisu dla ZD420, ZD621, ZT411, GK420.',
+    excerpt: 'Sprawdź aktualne ceny napraw drukarek Zebra: wymiana głowicy od 520 zł, naprawa mechanizmu od 150 zł, diagnostyka bezpłatna przy zleceniu naprawy. Cennik serwisu dla ZD420, ZD621, ZT411, GK420.',
     coverImage: '/blog/ile-kosztuje-naprawa-drukarki-zebra-cennik-2026.jpeg',
     author: {
       name: 'Zespół TAKMA',
@@ -6913,7 +6913,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
     tags: ['cennik serwisu zebra', 'ile kosztuje naprawa', 'naprawa drukarki zebra', 'wymiana głowicy cena', 'serwis drukarek zebra', 'koszt naprawy', 'ZD420', 'ZD621', 'ZT411', 'GK420', 'cena serwisu'],
     seo: {
       metaTitle: 'Ile kosztuje naprawa drukarki Zebra? Cennik serwisu 2026',
-      metaDescription: 'Cennik napraw drukarek Zebra 2026: wymiana głowicy od 430 zł netto, naprawa mechanizmu 180-650 zł, bezpłatna diagnostyka przy zleceniu naprawy. ZD420, ZT411.',
+      metaDescription: 'Cennik napraw drukarek Zebra 2026: wymiana głowicy od 520 zł netto, naprawa mechanizmu 180-650 zł, bezpłatna diagnostyka przy zleceniu naprawy. ZD420, ZT411.',
       keywords: [
         'ile kosztuje naprawa drukarki zebra',
         'cennik naprawy drukarki zebra',
@@ -6932,15 +6932,15 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra?',
-          answer: 'Koszt naprawy drukarki Zebra zależy od typu usterki (ceny netto). Drukarki biurkowe: wymiana głowicy 430-890 zł, naprawa mechanizmu 180-320 zł, naprawa płyty głównej 350-580 zł. Drukarki przemysłowe: wymiana głowicy 1600-5020 zł, naprawa mechanizmu 300-650 zł, naprawa płyty głównej 800-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Koszt naprawy drukarki Zebra zależy od typu usterki (ceny netto). Drukarki biurkowe: wymiana głowicy 520-1140 zł, naprawa mechanizmu 180-320 zł, naprawa płyty głównej 350-580 zł. Drukarki przemysłowe: wymiana głowicy 2010-6030 zł, naprawa mechanizmu 300-650 zł, naprawa płyty głównej 800-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Ile kosztuje wymiana głowicy w drukarce Zebra?',
-          answer: 'Koszt wymiany głowicy zależy od modelu (ceny netto): ZD420 203dpi - 430-480 zł, ZD421 203dpi - 450-480 zł, ZD621 203dpi - 460-490 zł. Głowice 300dpi: 820-890 zł. Drukarki przemysłowe: ZT411 - 1600-5020 zł, ZT421 - 1800-2800 zł, ZT610 - 1950-2800 zł. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Koszt wymiany głowicy zależy od modelu (ceny netto): ZD420 203dpi - 520-560 zł, ZD421 i ZD621 203dpi - 570-600 zł. Głowice 300dpi: 1010-1140 zł. Drukarki przemysłowe: ZT411 - 2010-6030 zł, ZT421 - 2200-3410 zł, ZT610 - 2390-3420 zł. Cena obejmuje oryginalną głowicę Zebra (wg cennika sklepu) oraz montaż i kalibrację. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Czy diagnostyka drukarki Zebra jest płatna?',
-          answer: 'Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem (odbiór również bezpłatny) otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
+          answer: 'Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
         },
         {
           question: 'Ile trwa naprawa drukarki Zebra?',
@@ -6952,11 +6952,11 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Jakie są koszty naprawy drukarki Zebra ZD420/ZD421?',
-          answer: 'Typowe koszty naprawy ZD420/ZD421 (netto): wymiana głowicy 203dpi - 430-480 zł, głowica 300dpi - 820-890 zł, wymiana wałka dociskowego - 120-180 zł, naprawa mechanizmu - 180-280 zł, naprawa płyty głównej - 350-520 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Typowe koszty naprawy ZD420/ZD421 (netto): wymiana głowicy 203dpi - 520-600 zł, głowica 300dpi - 1010-1140 zł, wymiana wałka dociskowego - 120-180 zł, naprawa mechanizmu - 180-280 zł, naprawa płyty głównej - 350-520 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Ile kosztuje naprawa drukarki przemysłowej Zebra ZT411?',
-          answer: 'Koszty naprawy ZT411/ZT421/ZT610 (netto): wymiana głowicy 203dpi - 1600-1950 zł, głowica 300dpi - 1900-2800 zł, głowica 600dpi - 2800-5020 zł, naprawa mechanizmu - 300-650 zł, wymiana wałka - 200-390 zł, naprawa płyty głównej - 800-1540 zł. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Koszty naprawy ZT411/ZT421/ZT610 (netto): wymiana głowicy 203dpi - 2010-2450 zł, głowica 300dpi - 2330-3410 zł, głowica 600dpi - 3360-6030 zł, naprawa mechanizmu - 300-650 zł, wymiana wałka - 200-390 zł, naprawa płyty głównej - 800-1540 zł. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Czy serwis Zebra oferuje gwarancję na naprawy?',
@@ -6964,23 +6964,23 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Jak zamówić naprawę drukarki Zebra?',
-          answer: 'Proces naprawy: 1) Wypełnij formularz online lub zadzwoń. 2) Kurier odbierze drukarkę bezpłatnie (24-48h). 3) Otrzymasz wycenę w 24-48h. 4) Po akceptacji wyceny naprawa trwa 5–7 dni roboczych. 5) Odsyłamy naprawione urządzenie bezpłatnie.'
+          answer: 'Proces naprawy: 1) Wypełnij formularz online lub zadzwoń. 2) Kurier odbierze drukarkę z podanego adresu (24-48h). 3) Otrzymasz wycenę w 24-48h. 4) Po akceptacji wyceny naprawa trwa 5–7 dni roboczych. 5) Odsyłamy naprawione urządzenie kurierem.'
         },
         {
           question: 'Gdzie naprawić drukarkę Zebra?',
-          answer: 'TAKMA to autoryzowany serwis Zebra z 25-letnim doświadczeniem. Adres: ul. Poświęcka 1a, 51-128 Wrocław. Tel: +48 601 619 898. Obsługujemy całą Polskę - bezpłatny odbiór kurierem.'
+          answer: 'TAKMA to autoryzowany serwis Zebra z 25-letnim doświadczeniem. Adres: ul. Poświęcka 1a, 51-128 Wrocław. Tel: +48 601 619 898. Obsługujemy całą Polskę - odbiór kurierem.'
         }
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Naprawa drukarki Zebra kosztuje od **180 zł netto** (drobne naprawy) do **5000+ zł** (wymiana głowicy 600dpi w modelach przemysłowych). **Diagnostyka jest bezpłatna przy zleceniu naprawy.** Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Wymiana głowicy kosztuje **430-890 zł netto** dla drukarek biurkowych (ZD420/ZD621) i **1600-5020 zł netto** dla przemysłowych (ZT411/ZT610). Gwarancja na głowicę: 6 miesięcy. Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
+> **🎯 Szybka odpowiedź:** Naprawa drukarki Zebra kosztuje od **180 zł netto** (drobne naprawy) do **ok. 6000 zł** (wymiana głowicy 600dpi w modelach przemysłowych). **Diagnostyka jest bezpłatna przy zleceniu naprawy.** Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Wymiana głowicy kosztuje **520-1140 zł netto** dla drukarek biurkowych (ZD420/ZD621) i **2010-6030 zł netto** dla przemysłowych (ZT411/ZT610). Gwarancja na głowicę: 6 miesięcy. Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
 ## TL;DR - Cennik napraw drukarek Zebra 2026
 
 | Typ naprawy | Cena od-do |
 |-------------|------------|
 | **Diagnostyka** | bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h |
-| **Wymiana głowicy** | 430-5020 zł netto |
+| **Wymiana głowicy** | 520-6030 zł netto |
 | **Naprawa mechanizmu** | 150-400 zł |
 | **Wymiana wałka dociskowego** | 100-250 zł |
 | **Naprawa płyty głównej** | 300-800 zł |
@@ -7000,14 +7000,14 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 | Model drukarki | Typ | 203 dpi | 300 dpi | 600 dpi |
 |----------------|-----|---------|---------|---------|
-| ZD420 | Biurkowa | **430-480 zł** | **820-850 zł** | - |
-| ZD421 | Biurkowa | **450-480 zł** | **830-890 zł** | - |
-| ZD621 | Biurkowa premium | **460-490 zł** | **830-890 zł** | - |
-| ZT411 | Przemysłowa | **1 600 zł** | **1 900 zł** | **5 020 zł** |
-| ZT421 | Przemysłowa | **1 800 zł** | **2 800 zł** | **2 800 zł** |
-| ZT610 | Przemysłowa hi-end | **1 950 zł** | **2 200 zł** | **2 800 zł** |
+| ZD420 | Biurkowa | **520-560 zł** | **1 010-1 040 zł** | - |
+| ZD421 | Biurkowa | **570-600 zł** | **1 110-1 140 zł** | - |
+| ZD621 | Biurkowa premium | **570-600 zł** | **1 110-1 140 zł** | - |
+| ZT411 | Przemysłowa | **2 010-2 030 zł** | **2 330-2 350 zł** | **6 010-6 030 zł** |
+| ZT421 | Przemysłowa | **2 200-2 230 zł** | **3 390-3 410 zł** | - |
+| ZT610 | Przemysłowa hi-end | **2 390-2 450 zł** | **2 660-2 710 zł** | **3 360-3 420 zł** |
 
-*Ceny zawierają oryginalną głowicę Zebra i usługę wymiany. Gwarancja: 6 miesięcy.*
+*Ceny zawierają oryginalną głowicę Zebra wg cennika [sklepu](/sklep/glowice) (listopad 2026) oraz montaż i kalibrację: 50-80 zł w drukarkach biurkowych, 80-100 zł w ZT411/ZT421 i 100-150 zł w ZT610. Ceny głowic się zmieniają, dlatego wiążącą wycenę podajemy przed naprawą. Gwarancja: 6 miesięcy.*
 
 > **🛒 Kup głowicę drukującą online:**
 > - [Głowice do drukarek biurkowych](/sklep/glowice/drukarki-biurkowe) (ZD420, ZD421, ZD621, GK420)
@@ -7053,8 +7053,8 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 | Naprawa | ZD420 | ZD421 | ZD621 |
 |---------|-------|-------|-------|
-| Wymiana głowicy 203dpi | 430-480 zł | 450-480 zł | 460-490 zł |
-| Wymiana głowicy 300dpi | 820-850 zł | 830-890 zł | 830-890 zł |
+| Wymiana głowicy 203dpi | 520-560 zł | 570-600 zł | 570-600 zł |
+| Wymiana głowicy 300dpi | 1 010-1 040 zł | 1 110-1 140 zł | 1 110-1 140 zł |
 | Naprawa mechanizmu | 180-280 zł | 180-280 zł | 200-320 zł |
 | Wymiana wałka | 120-180 zł | 120-180 zł | 140-200 zł |
 | Naprawa płyty głównej | 350-500 zł | 380-520 zł | 420-580 zł |
@@ -7067,9 +7067,9 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 | Naprawa | ZT411 | ZT421 | ZT610 |
 |---------|-------|-------|-------|
-| Wymiana głowicy 203dpi | 1 600 zł | 1 800 zł | 1 950 zł |
-| Wymiana głowicy 300dpi | 1 900 zł | 2 800 zł | 2 200 zł |
-| Wymiana głowicy 600dpi | 5 020 zł | 2 800 zł | 2 800 zł |
+| Wymiana głowicy 203dpi | 2 010-2 030 zł | 2 200-2 230 zł | 2 390-2 450 zł |
+| Wymiana głowicy 300dpi | 2 330-2 350 zł | 3 390-3 410 zł | 2 660-2 710 zł |
+| Wymiana głowicy 600dpi | 6 010-6 030 zł | - | 3 360-3 420 zł |
 | Naprawa mechanizmu | 300-500 zł | 320-550 zł | 400-650 zł |
 | Wymiana wałka | 200-290 zł | 280-390 zł | 200-290 zł |
 | Naprawa płyty głównej | 800-1540 zł | 800-1540 zł | 800-1540 zł |
@@ -7107,8 +7107,8 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 | Scenariusz | Naprawa | Nowa drukarka | Rekomendacja |
 |------------|---------|---------------|--------------|
-| ZD420, 2 lata, wymiana głowicy | 350 zł | ~2500 zł | ✅ Napraw |
-| GK420, 8 lat, płyta główna + głowica | 700 zł | ~2000 zł (ZD421) | ❌ Kup nową |
+| ZD420, 2 lata, wymiana głowicy | ok. 550 zł | ~2500 zł | ✅ Napraw |
+| GK420, 8 lat, płyta główna + głowica | ok. 1000 zł | ~2000 zł (ZD421) | ❌ Kup nową |
 | ZT411, 3 lata, naprawa mechanizmu | 400 zł | ~8000 zł | ✅ Napraw |
 
 ---
@@ -7118,11 +7118,11 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 ### Krok po kroku:
 
 1. **Zgłoszenie** — wypełnij [formularz online](/#formularz) lub zadzwoń
-2. **Odbiór kurierem** — bezpłatny, w ciągu 24-48h
+2. **Odbiór kurierem** — z podanego adresu, w ciągu 24-48h
 3. **Diagnostyka** — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h
 4. **Akceptacja wyceny** — decyzja należy do Ciebie
 5. **Naprawa** — 5–7 dni roboczych
-6. **Odesłanie** — bezpłatna wysyłka z gwarancją
+6. **Odesłanie** — kurierem, z gwarancją na naprawę
 
 ### Co zawiera cena naprawy?
 
@@ -7154,7 +7154,7 @@ Jeśli masz wiele drukarek lub zależy Ci na przewidywalnych kosztach, rozważ [
 
 Koszt zależy od typu usterki:
 - **Drobne naprawy** (czyszczenie, kalibracja): 80-150 zł
-- **Wymiana głowicy**: 430-5020 zł netto (zależnie od modelu)
+- **Wymiana głowicy**: 520-6030 zł netto (zależnie od modelu)
 - **Naprawa mechanizmu**: 150-400 zł
 - **Naprawa elektroniki**: 300-800 zł
 
@@ -7162,7 +7162,7 @@ Diagnostyka jest **bezpłatna przy zleceniu naprawy**. Przy rezygnacji z naprawy
 
 ### Czy diagnostyka jest płatna?
 
-Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę bezpłatnie. Po diagnostyce przekazujemy szczegółową wycenę.
+Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę z podanego adresu. Po diagnostyce przekazujemy szczegółową wycenę.
 
 ### Ile trwa naprawa drukarki Zebra?
 
@@ -7179,17 +7179,17 @@ Używamy wyłącznie oryginalnych części Zebra.
 ### Jakie są koszty naprawy ZD420?
 
 Typowe koszty dla Zebra ZD420/ZD421 (netto):
-- Wymiana głowicy 203dpi: 430-480 zł
-- Wymiana głowicy 300dpi: 820-890 zł
+- Wymiana głowicy 203dpi: 520-600 zł
+- Wymiana głowicy 300dpi: 1010-1140 zł
 - Naprawa mechanizmu: 180-280 zł
 - Naprawa płyty głównej: 350-520 zł
 
 ### Ile kosztuje naprawa drukarki przemysłowej ZT411?
 
 Drukarki przemysłowe (netto):
-- Wymiana głowicy 203dpi: 1 600 zł
-- Wymiana głowicy 300dpi: 1 900 zł
-- Wymiana głowicy 600dpi: 5 020 zł
+- Wymiana głowicy 203dpi: 2 010-2 450 zł
+- Wymiana głowicy 300dpi: 2 330-3 410 zł
+- Wymiana głowicy 600dpi: 3 360-6 030 zł
 - Naprawa mechanizmu: 300-500 zł
 - Naprawa płyty głównej: 800-1540 zł
 
@@ -7200,7 +7200,7 @@ Przy cenie nowej ZT411 (~8000 zł) naprawy są prawie zawsze opłacalne.
 **TAKMA** to autoryzowany serwis Zebra z 25-letnim doświadczeniem:
 - Adres: ul. Poświęcka 1a, 51-128 Wrocław
 - Tel: +48 601 619 898
-- **Obsługujemy całą Polskę** - bezpłatny odbiór kurierem
+- **Obsługujemy całą Polskę** - odbiór kurierem
 
 [Zgłoś naprawę online →](/#formularz)
 
@@ -7211,7 +7211,7 @@ Przy cenie nowej ZT411 (~8000 zł) naprawy są prawie zawsze opłacalne.
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę (głowica 6 mies., inne 12 mies.)
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -7349,7 +7349,7 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD420?',
-          answer: 'Koszt naprawy Zebra ZD420 zależy od usterki: wymiana głowicy 203dpi: 430-480 zł netto, głowicy 300dpi: 820-850 zł netto, naprawa mechanizmu: 180-350 zł, czyszczenie i kalibracja: 80-120 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD420 zależy od usterki: wymiana głowicy 203dpi: 520-560 zł netto, głowicy 300dpi: 1010-1040 zł netto, naprawa mechanizmu: 180-350 zł, czyszczenie i kalibracja: 80-120 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznacza czerwona dioda w drukarce Zebra ZD420?',
@@ -7390,7 +7390,7 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZD420** i **ZD421** to najpopularniejsze modele biurkowe - naprawiamy ich setki rocznie. Najczęstsze problemy: **błąd Media Out** (kalibracja), **Ribbon Out** (złe ładowanie), **blady wydruk** (głowica). Większość zgłoszeń to kalibracja, ładowanie taśmy i czyszczenie, czyli rzeczy, które robisz sam w kilka minut. Koszt naprawy: od **80 zł** (czyszczenie) do **850 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZD420** i **ZD421** to najpopularniejsze modele biurkowe - naprawiamy ich setki rocznie. Najczęstsze problemy: **błąd Media Out** (kalibracja), **Ribbon Out** (złe ładowanie), **blady wydruk** (głowica). Większość zgłoszeń to kalibracja, ładowanie taśmy i czyszczenie, czyli rzeczy, które robisz sam w kilka minut. Koszt naprawy: od **80 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR - Diagnostyka ZD420/ZD421 w pigułce
 
@@ -7535,8 +7535,8 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 **Zużyta głowica** - wymaga serwisu.
 
 **Koszt wymiany głowicy ZD420/ZD421:**
-- 203 dpi: **430-480 zł netto**
-- 300 dpi: **820-850 zł netto**
+- 203 dpi: **520-600 zł netto**
+- 300 dpi: **1010-1140 zł netto**
 
 > **🛒 Kup głowicę online:** [Głowice do ZD420/ZD421](/sklep/glowice/drukarki-biurkowe/zebra-zd421t) - oryginalne części Zebra z gwarancją
 
@@ -7574,8 +7574,8 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 |--------|------------|-----------|
 | **Diagnostyka** | bezpłatna przy zleceniu naprawy* | - |
 | Czyszczenie + kalibracja | 80-120 zł | 1 miesiąc |
-| **Wymiana głowicy 203dpi** | 430-480 zł | 6 miesięcy |
-| **Wymiana głowicy 300dpi** | 820-850 zł | 6 miesięcy |
+| **Wymiana głowicy 203dpi** | 520-560 zł | 6 miesięcy |
+| **Wymiana głowicy 300dpi** | 1010-1040 zł | 6 miesięcy |
 | [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-biurkowe) | 180-250 zł | 12 miesięcy |
 | Naprawa mechanizmu | 250-350 zł | 12 miesięcy |
 | Naprawa płyty głównej | 350-600 zł | 12 miesięcy |
@@ -7610,7 +7610,7 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja 6-12 miesięcy** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -7767,7 +7767,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
         },
         {
           question: 'Ile kosztuje naprawa najczęstszych awarii drukarki Zebra?',
-          answer: 'Orientacyjne koszty netto: wymiana głowicy 430-5020 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz za darmo samodzielnie.'
+          answer: 'Orientacyjne koszty netto: wymiana głowicy 520-6030 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz za darmo samodzielnie.'
         },
         {
           question: 'Kiedy drukarkę Zebra oddać do serwisu?',
@@ -7790,7 +7790,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 
 | # | Awaria | Częstość | Sam naprawisz? | Koszt serwisu |
 |---|--------|----------|----------------|---------------|
-| 1 | Zużyta głowica (białe linie) | ⭐⭐⭐⭐⭐ | ❌ Serwis | 430-5020 zł |
+| 1 | Zużyta głowica (białe linie) | ⭐⭐⭐⭐⭐ | ❌ Serwis | 520-6030 zł |
 | 2 | Błąd kalibracji / Media Out | ⭐⭐⭐⭐⭐ | ✅ Tak | Bezpłatnie |
 | 3 | Ribbon Out / problemy z ribbonem | ⭐⭐⭐⭐ | ✅ Tak | Bezpłatnie |
 | 4 | Blady wydruk | ⭐⭐⭐⭐ | ✅/❌ | 0-500 zł |
@@ -7818,8 +7818,8 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 2. Jeśli po 2-3 czyszczeniach problem pozostaje → **wymiana głowicy**
 
 ### Koszt naprawy:
-- Drukarki biurkowe (ZD420/ZD621): **430-890 zł netto**
-- Drukarki przemysłowe (ZT411/ZT610): **1600-5020 zł netto**
+- Drukarki biurkowe (ZD420/ZD621): **520-1140 zł netto**
+- Drukarki przemysłowe (ZT411/ZT610): **2010-6030 zł netto**
 
 > **🛒 Kup głowicę online:** [Głowice biurkowe](/sklep/glowice/drukarki-biurkowe) | [Głowice przemysłowe](/sklep/glowice/drukarki-przemyslowe)
 
@@ -7891,7 +7891,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 
 📖 **Szczegółowy poradnik:** [Blady wydruk - przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
 
-### Koszt: 0 zł (ustawienia) do 430-890 zł (wymiana głowicy)
+### Koszt: 0 zł (ustawienia) do 520-1140 zł (wymiana głowicy)
 
 ---
 
@@ -8067,7 +8067,7 @@ W tym artykule znajdziesz szczegółową diagnostykę dla: problemów z ribbonem
 
 | Problem | Dlaczego serwis? | Koszt netto |
 |---------|------------------|-------------|
-| Wymiana głowicy | Specjalistyczne części | 430-5020 zł |
+| Wymiana głowicy | Specjalistyczne części | 520-6030 zł |
 | Naprawa mechanizmu | Demontaż, diagnoza | 180-650 zł |
 | Naprawa płyty głównej | Elektronika | 350-1540 zł |
 | Wymiana zasilacza | Oryginalne części | 150-350 zł |
@@ -8100,8 +8100,8 @@ Jeśli czyszczenie nie pomaga po 2-3 próbach → wymiana głowicy.
 
 Orientacyjne koszty (netto):
 - **Kalibracja, czyszczenie**: bezpłatnie (sam)
-- **Wymiana głowicy biurkowej**: 430-890 zł
-- **Wymiana głowicy przemysłowej**: 1600-5020 zł
+- **Wymiana głowicy biurkowej**: 520-1140 zł
+- **Wymiana głowicy przemysłowej**: 2010-6030 zł
 - **Naprawa mechanizmu**: 180-650 zł
 - **Naprawa płyty głównej**: 350-1540 zł
 
@@ -8128,7 +8128,7 @@ Profilaktyka:
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -8171,7 +8171,7 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
     tags: ['ZT411', 'ZT421', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT411', 'naprawa ZT421', 'diagnostyka', 'kody błędów', 'troubleshooting', 'drukarka 6 cali'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT411/ZT421 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Drukarka Zebra ZT411 lub ZT421 nie działa? Diagnostyka wyświetlacza, najczęstsze usterki i rozwiązania. Cennik napraw: głowica od 1600 zł. Konserwacja i reset.',
+      metaDescription: 'Drukarka Zebra ZT411 lub ZT421 nie działa? Diagnostyka wyświetlacza, najczęstsze usterki i rozwiązania. Cennik napraw: wymiana głowicy od 2010 zł. Konserwacja i reset.',
       keywords: [
         'serwis drukarki zebra zt411',
         'serwis drukarki zebra zt421',
@@ -8215,7 +8215,7 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT411?',
-          answer: 'Koszt naprawy Zebra ZT411 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 1600-1700 zł, głowicy 300dpi: 1900-2100 zł, głowicy 600dpi: 2800-5020 zł, naprawa mechanizmu: 300-650 zł, naprawa obcinacza: 200-400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT411 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2010-2030 zł, głowicy 300dpi: 2330-2350 zł, głowicy 600dpi: 6010-6030 zł, naprawa mechanizmu: 300-650 zł, naprawa obcinacza: 200-400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznacza czerwony ekran w drukarce Zebra ZT411?',
@@ -8251,12 +8251,12 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
         },
         {
           question: 'Czy mogę samodzielnie wymienić głowicę w ZT411?',
-          answer: 'Tak, wymiana głowicy w ZT411/ZT421 jest możliwa samodzielnie - nie wymaga narzędzi. Jednak ze względu na wysoką cenę głowicy (1600-5020 zł) zalecamy serwis profesjonalny dla gwarancji na montaż i kalibracji.'
+          answer: 'Tak, wymiana głowicy w ZT411/ZT421 jest możliwa samodzielnie - nie wymaga narzędzi. Jednak ze względu na wysoką cenę głowicy (ok. 1900-5900 zł netto) zalecamy serwis profesjonalny dla gwarancji na montaż i kalibracji.'
         }
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZT411** (4") i **ZT421** (6") to przemysłowe workhorse'y - naprawiamy je w zakładach produkcyjnych i centrach logistycznych. Najczęstsze problemy: **PAPER OUT** (kalibracja), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/darkness). **Kolorowy wyświetlacz dotykowy** pokazuje dokładny błąd. Koszt naprawy: od **300 zł** (mechanizm) do **5020 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZT411** (4") i **ZT421** (6") to przemysłowe workhorse'y - naprawiamy je w zakładach produkcyjnych i centrach logistycznych. Najczęstsze problemy: **PAPER OUT** (kalibracja), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/darkness). **Kolorowy wyświetlacz dotykowy** pokazuje dokładny błąd. Koszt naprawy: od **300 zł** (mechanizm) do **6030 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR - Diagnostyka ZT411/ZT421 w pigułce
 
@@ -8268,7 +8268,7 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 | Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Bezpłatnie |
 | Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-400 zł |
 | Blady wydruk | - | ✅/❌ | 0-2100 zł |
-| Białe linie | - | ❌ Serwis | 1600-5020 zł |
+| Białe linie | - | ❌ Serwis | 2010-6030 zł |
 | Nie włącza się | - | ❌ Serwis | 350-1540 zł |
 
 ---
@@ -8527,11 +8527,11 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 
 | Model | Rozdzielczość | Cena netto | Gwarancja |
 |-------|---------------|------------|-----------|
-| ZT411 | 203 dpi | 1600-1700 zł | 6 miesięcy |
-| ZT411 | 300 dpi | 1900-2100 zł | 6 miesięcy |
-| ZT411 | 600 dpi | 2800-5020 zł | 6 miesięcy |
-| ZT421 | 203 dpi | 1800-1950 zł | 6 miesięcy |
-| ZT421 | 300 dpi | 2100-2800 zł | 6 miesięcy |
+| ZT411 | 203 dpi | 2010-2030 zł | 6 miesięcy |
+| ZT411 | 300 dpi | 2330-2350 zł | 6 miesięcy |
+| ZT411 | 600 dpi | 6010-6030 zł | 6 miesięcy |
+| ZT421 | 203 dpi | 2200-2230 zł | 6 miesięcy |
+| ZT421 | 300 dpi | 3390-3410 zł | 6 miesięcy |
 
 > **🛒 Kup głowicę online:**
 > - [Głowica do ZT411](/sklep/glowice/drukarki-przemyslowe/zebra-zt411) - oryginalne części Zebra
@@ -8562,7 +8562,7 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -8704,7 +8704,7 @@ Jeśli drukarka ma za sobą kilka lat pracy na trzy zmiany i naprawa przestaje s
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra?',
-          answer: 'Ceny napraw drukarek Zebra zaczynają się od 150 zł za czyszczenie mechanizmu. Wymiana głowicy drukującej kosztuje 450-2400 zł w zależności od modelu. Sprawdź cennik na serwis-zebry.pl/cennik. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Ceny napraw drukarek Zebra zaczynają się od 150 zł za czyszczenie mechanizmu. Wymiana głowicy drukującej kosztuje 520-3000 zł w zależności od modelu (203 dpi). Sprawdź cennik na serwis-zebry.pl/cennik. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jak długo trwa naprawa drukarki Zebra?',
@@ -8754,7 +8754,7 @@ Jeśli drukarka ma za sobą kilka lat pracy na trzy zmiany i naprawa przestaje s
 - **35%** przypadków – ribbon załadowany odwrotnie (strona barwiąca do dołu)
 - **25%** przypadków – problemy z kalibracją sensora gap/black mark
 - **15%** przypadków – zużyta lub uszkodzona głowica drukująca
-- **150-2400 zł** – typowy koszt naprawy (czyszczenie do wymiany głowicy)
+- **150-3000 zł** – typowy koszt naprawy (czyszczenie do wymiany głowicy)
 - **5–7 dni roboczych** – standardowy czas naprawy w autoryzowanym serwisie
 - **1-3 mln cm** – żywotność głowicy drukującej
 - **IPA 99%** – alkohol izopropylowy do czyszczenia głowicy
@@ -8854,7 +8854,7 @@ Przyłóż kawałek białej kartki do ribbonu i przetrzyj palcem. Strona, która
 
 > **⚠️ Uwaga:** Jeśli czyszczenie nie pomaga, głowica może wymagać wymiany. Jest to część eksploatacyjna o żywotności 1-3 milionów cm wydruku.
 
-**Koszt wymiany głowicy w naszym serwisie: 450-2400 zł** (w zależności od modelu)
+**Koszt wymiany głowicy w naszym serwisie: 520-3000 zł** (w zależności od modelu, głowice 203 dpi)
 
 ---
 
@@ -8935,7 +8935,7 @@ Powyższe rozwiązania dotyczą **wszystkich modeli** drukarek Zebra. Oto najcz�
 |-------|----------------|---------------------|
 | **Zebra GK420d** | Czerwona dioda, nie reaguje | Reset (wyłącz 30 sek.) |
 | **Zebra GK420t** | RIBBON OUT mimo ribbonu | Sprawdź czujnik ribbonu |
-| **Zebra GC420d** | Puste etykiety | Sprawdź orientację ribbonu |
+| **Zebra GC420d** | Puste etykiety | Użyj etykiet termicznych (GC420d drukuje bez taśmy), stroną do druku do góry |
 | **Zebra GC420t** | Blady wydruk | Zwiększ Darkness lub wymień ribbon |
 | **Zebra GX420d** | Nie kalibruje | FEED przy włączonej drukarce, puść po 2 mignięciach |
 | **Zebra GX420t** | Przeskakuje etykiety | Ustaw gap/black mark sensor |
@@ -9067,7 +9067,7 @@ Sprawdź również inne artykuły i zasoby, które mogą Ci pomóc:
 Najczęstsze przyczyny to: **nieprawidłowo załadowany ribbon** (35% przypadków), **problemy z kalibracją sensora** (25%), **zużyta głowica drukująca** (15%), **problemy ze sterownikami** (10%), **błędne ustawienia formatu etykiety** (10%) oraz problemy z zasilaniem lub połączeniem (5%).
 
 ### Ile kosztuje naprawa drukarki Zebra?
-Ceny napraw drukarek Zebra zaczynają się od **150 zł** za czyszczenie mechanizmu. [Wymiana głowicy drukującej](/sklep/glowice) kosztuje **450-2400 zł** w zależności od modelu. Sprawdź nasz [pełny cennik napraw](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu). Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Ceny napraw drukarek Zebra zaczynają się od **150 zł** za czyszczenie mechanizmu. [Wymiana głowicy drukującej](/sklep/glowice) kosztuje **520-3000 zł** w zależności od modelu (203 dpi). Sprawdź nasz [pełny cennik napraw](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu). Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Jak długo trwa naprawa drukarki Zebra?
 Standardowa naprawa trwa **5–7 dni roboczych**. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. [Zgłoś naprawę online](/formularz) - oddzwonimy w 24h.
@@ -9214,7 +9214,7 @@ Skontaktuj się z nami - jako **autoryzowany serwis Zebra** obsługujemy równie
         },
         {
           question: 'Ile kosztuje wymiana głowicy drukarki Zebra?',
-          answer: 'Koszty wymiany głowicy Zebra (część + usługa): ZD220/ZD230 - 250-360 zł, ZD420/ZD421 - 330-430 zł, ZD620/ZD621 - 400-530 zł, ZT230 - 480-600 zł, ZT411/ZT421 - 580-800 zł. Regularne czyszczenie wydłuża żywotność głowicy 2-3 krotnie, co znacząco obniża koszty eksploatacji.'
+          answer: 'Koszty wymiany głowicy Zebra (część + usługa): ZD220/ZD230 - 550-580 zł, ZD420/ZD620 - 520-560 zł, ZD421/ZD621 - 570-600 zł, ZT230 - 1610-1630 zł, ZT411/ZT421 - 2010-2230 zł (głowice 203 dpi, netto). Regularne czyszczenie wydłuża żywotność głowicy 2-3 krotnie, co znacząco obniża koszty eksploatacji.'
         }
       ]
     },
@@ -9496,7 +9496,7 @@ Jeśli czyszczenie nie pomaga lub wolisz zlecić konserwację specjalistom:
     tags: ['głowica drukująca', 'wymiana głowicy', 'koszt naprawy', 'drukarka zebra', 'GK420', 'ZD420', 'ZT410', 'cena głowicy', 'part number', 'żywotność głowicy'],
     seo: {
       metaTitle: 'Wymiana głowicy drukarki Zebra - kiedy i ile kosztuje? [2026]',
-      metaDescription: 'Kiedy wymienić głowicę drukarki Zebra? Objawy zużycia: białe linie, blady wydruk. Ceny 250-2500 zł. Czy samemu? Part numbers dla GK420, ZD420, ZT410. Żywotność głowicy w km wydruku.',
+      metaDescription: 'Kiedy wymienić głowicę drukarki Zebra? Objawy zużycia: białe linie, blady wydruk. Głowice od ok. 500 zł netto. Czy samemu? Part numbers dla GK420, ZD420, ZT410. Żywotność głowicy w km wydruku.',
       keywords: [
         // Główne frazy
         'wymiana głowicy zebra', 'głowica drukująca zebra cena', 'zebra printhead replacement',
@@ -9569,23 +9569,29 @@ Głowica składa się z tysięcy mikroskopijnych elementów grzejnych. W drukarc
 
 ## Ile kosztuje wymiana głowicy?
 
-### Cennik wymiany głowicy w Serwis Zebra:
+### Ceny oryginalnych głowic Zebra w naszym sklepie:
 
-| Model drukarki | Cena głowicy | Koszt wymiany | Razem |
-|----------------|--------------|---------------|-------|
-| ZD220, ZD230 | 200-280 zł | 50-80 zł | 250-360 zł |
-| ZD420, ZD421 | 280-350 zł | 50-80 zł | 330-430 zł |
-| ZD620, ZD621 | 350-450 zł | 50-80 zł | 400-530 zł |
-| ZT230 | 400-500 zł | 80-100 zł | 480-600 zł |
-| ZT411, ZT421 | 500-700 zł | 80-100 zł | 580-800 zł |
-| ZT610, ZT620 | 700-1000 zł | 100-150 zł | 800-1150 zł |
+| Model drukarki | Głowica 203 DPI | Głowica 300 DPI |
+|----------------|-----------------|-----------------|
+| ZD220, ZD230 | ok. 500 zł | – |
+| GK420d | ok. 500 zł | – |
+| ZD420, ZD620 | ok. 470 zł | ok. 950 zł |
+| ZD421, ZD621 | ok. 520 zł | ok. 1060 zł |
+| ZT210, ZT220, ZT230 | ok. 1530 zł | ok. 2050 zł |
+| ZT411 | ok. 1930 zł | ok. 2250 zł |
+| ZT510 | ok. 2030 zł | ok. 2250 zł |
+| ZT421 | ok. 2120 zł | ok. 3310 zł |
+| ZT610 | ok. 2290 zł | ok. 2560 zł |
+| ZT620 | ok. 2840 zł | ok. 3240 zł |
+
+Głowice 600 DPI: do ZT610 ok. 3260 zł, do ZT411 ok. 5930 zł.
 
 > **🛒 Kup głowicę drukującą online:**
-> - [Głowice do drukarek biurkowych](/sklep/glowice/drukarki-biurkowe) (ZD220, ZD420, ZD621, GK420)
-> - [Głowice do drukarek przemysłowych](/sklep/glowice/drukarki-przemyslowe) (ZT230, ZT411, ZT610)
+> - [Głowice do drukarek biurkowych](/sklep/glowice/drukarki-biurkowe) (ZD220, ZD230, ZD421, ZD621, GK420)
+> - [Głowice do drukarek przemysłowych](/sklep/glowice/drukarki-przemyslowe) (ZT230, ZT411, ZT421, ZT610)
 > - [Wszystkie głowice Zebra →](/sklep/glowice)
 
-*Ceny netto, orientacyjne. Dokładna wycena po diagnozie.*
+*Ceny netto oryginalnych głowic Zebra ze sklepu serwis-zebry.pl (listopad 2026), orientacyjne: aktualną cenę i dostępność zobaczysz przy produkcie. Montaż i kalibracja w serwisie: 50-80 zł w drukarkach biurkowych, 80-100 zł w ZT230/ZT411/ZT421, 100-150 zł w ZT610/ZT620 (netto); wiążącą wycenę podajemy przed naprawą.*
 
 ### Co wpływa na cenę?
 
@@ -9614,7 +9620,7 @@ Głowica składa się z tysięcy mikroskopijnych elementów grzejnych. W drukarc
 **Zalety:**
 - Profesjonalny montaż
 - Kalibracja po wymianie
-- Gwarancja 12 miesięcy
+- Gwarancja 6 miesięcy na wymianę głowicy
 - Oryginalne części Zebra
 - Kompleksowy przegląd drukarki
 
@@ -9667,7 +9673,7 @@ Głowica składa się z tysięcy mikroskopijnych elementów grzejnych. W drukarc
 - Możliwe problemy z jakością
 - Ryzyko uszkodzenia drukarki
 
-**Nasza rekomendacja:** Dla drukarek używanych w biznesie zawsze zalecamy **oryginalne głowice Zebra**. Oszczędność 100-200 zł nie rekompensuje ryzyka awarii i przestoju produkcji.
+**Nasza rekomendacja:** Dla drukarek używanych w biznesie zawsze zalecamy **oryginalne głowice Zebra**. Oszczędność kilkuset złotych nie rekompensuje ryzyka awarii i przestoju produkcji.
 
 ---
 
@@ -9678,7 +9684,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Diagnostyka** problemu*  
 [CHECK] **Oryginalne głowice** Zebra
 [CHECK] **Profesjonalny montaż** + kalibracja
-[CHECK] **Gwarancja 12 miesięcy** na naprawę
+[CHECK] **Gwarancja 6 miesięcy** na wymianę głowicy
 [CHECK] **Odbiór kurierem** z całej Polski
 
 *Diagnostyka bezpłatna w przypadku realizacji naprawy w naszym serwisie. W innym przypadku koszt diagnostyki wynosi 99 zł + VAT.
@@ -9728,7 +9734,7 @@ Oryginalne głowice do drukarek Zebra ZD i ZT kupisz w kategorii [głowice do dr
   {
     slug: 'zebra-gk420-czerwona-dioda-diagnostyka',
     title: 'Czerwona dioda w Zebra GK420d/GK420t - co oznacza i jak naprawić?',
-    excerpt: 'Czerwona lampka w drukarce Zebra serii GK420 może oznaczać różne problemy. Poznaj wszystkie sekwencje mrugania i dowiedz się, jak je naprawić samodzielnie.',
+    excerpt: 'Czerwona dioda w drukarce Zebra serii GK420 może oznaczać różne problemy. Poznaj wszystkie sekwencje mrugania i dowiedz się, jak je naprawić samodzielnie.',
     coverImage: '/blog/czerwona-dioda-zebra-gk420-blad.jpeg',
     author: {
       name: 'Zespół TAKMA',
@@ -9742,7 +9748,7 @@ Oryginalne głowice do drukarek Zebra ZD i ZT kupisz w kategorii [głowice do dr
     tags: ['GK420d', 'GK420t', 'czerwona dioda', 'troubleshooting', 'diagnostyka', 'LED', 'kody błędów', 'mruganie', 'pulsowanie', 'ribbon', 'etykiety'],
     seo: {
       metaTitle: 'Zebra GK420d czerwona dioda - co oznacza i jak naprawić? [2026]',
-      metaDescription: 'Czerwona dioda w Zebra GK420d/GK420t? Co oznacza mruganie: 1x, 2x, 3x, ciągłe? Diagnostyka krok po kroku. Problemy: ribbon, etykiety, głowica, przegrzanie. Kiedy serwis?',
+      metaDescription: 'Czerwona dioda w Zebra GK420d/GK420t miga? Wszystkie sygnały diody wg instrukcji Zebra: czerwona, pomarańczowa, sekwencje kolorów. Co zrobić i kiedy serwis.',
       keywords: [
         // Główne frazy
         'zebra gk420d czerwona dioda', 'gk420 czerwona lampka', 'zebra gk420 red light',
@@ -9767,145 +9773,159 @@ Oryginalne głowice do drukarek Zebra ZD i ZT kupisz w kategorii [głowice do dr
     content: `
 ## Problem: Czerwona dioda w drukarce Zebra GK420
 
-Drukarki Zebra serii GK (GK420d, GK420t, GX420d, GX420t) mają minimalistyczny interfejs - tylko **jeden przycisk** i **jedną diodę LED**. To sprawia, że interpretacja błędów może być trudna, bo drukarka "komunikuje się" poprzez różne sekwencje świecenia i mrugania.
+Drukarki Zebra serii GK (GK420d, GK420t, GX420d, GX420t) mają minimalistyczny interfejs - tylko **jeden przycisk** (Feed) i **jedną diodę statusu**. Dioda świeci na zielono, pomarańczowo (w instrukcji Zebry: amber) albo czerwono - światłem ciągłym, migającym lub w sekwencjach kolorów.
 
-W tym artykule wyjaśniamy wszystkie możliwe stany diody i jak naprawić każdy z problemów.
+Poniżej wszystkie stany diody według instrukcji Zebra GK420d / GK420t (tabela „Status Light Descriptions and Error Resolutions”) i co zrobić przy każdym z nich.
 
 ---
 
 ## Tabela szybkiej diagnostyki
 
-| Stan diody | Co oznacza | Rozwiązanie |
-|------------|------------|-------------|
-| **Ciągła czerwona** | Głowica otwarta (Head Open) | Zamknij pokrywę drukarki |
-| **Migająca czerwona** | Brak papieru (Media Out) | Załaduj nową rolkę etykiet |
-| **Czerwona + żółta** | Przegrzanie głowicy | Wyłącz drukarkę na 15 min |
-| **Szybkie miganie** | Błąd pamięci/firmware | Reset do ustawień fabrycznych |
-| **2x mignięcie** | Błąd kalibracji | Wykonaj kalibrację Smart Cal |
-| **Ciągła zielona** | Drukarka gotowa | Brak błędu ✓ |
+| Stan diody | Co oznacza | Co zrobić |
+|------------|------------|-----------|
+| **Ciągła zielona** | Drukarka gotowa | Nic - to normalny stan ✓ |
+| **Migająca zielona** | Drukarka odbiera dane | Poczekaj - po odebraniu danych dioda świeci na zielono |
+| **Podwójne zielone mignięcia** | Pauza | Naciśnij Feed |
+| **Migająca czerwona** | Brak etykiet, brak taśmy (GK420t) albo otwarta pokrywa | Załóż etykiety i taśmę, zamknij pokrywę, naciśnij Feed |
+| **Migająca pomarańczowa** | Przegrzana głowica | Poczekaj - drukarka sama wznowi druk |
+| **Ciągła pomarańczowa** | Ok. 10 s po włączeniu: normalny start. Dłużej: nieudany test startowy, błąd pamięci albo głowica musi ostygnąć | Wyłącz na min. 5 min; jeśli dalej świeci - serwis |
+| **Zielona i czerwona na przemian** | Pamięć flash nie jest zaprogramowana | Serwis |
+| **Czerwona, czerwona, zielona** | Krytyczna awaria głowicy albo silnika | Serwis |
+| **Czerwona, pomarańczowa, zielona** | Drukarka porządkuje pamięć (defragmentacja) | Nie wyłączaj - poczekaj, nawet kilka minut |
+| **Brak świecenia** | Drukarka nie dostaje prądu | Sprawdź włącznik, kabel i zasilacz |
+
+> **⚠️ W tabeli Zebry dla GK420 nie ma ciągłej czerwonej diody.** Otwarta pokrywa (Head Open) i brak etykiet (Media Out) dają ten sam sygnał - **migającą czerwoną diodę**. Szybkie miganie na czerwono zaraz po włączeniu to tryb wgrywania firmware (punkt 5).
 
 ---
 
-## 1. Ciągła czerwona dioda - "Head Open"
+## 1. Migająca czerwona dioda - Media Out, Ribbon Out, Head Open
 
 ### Przyczyna
 
-Drukarka wykrywa, że pokrywa (głowica) jest otwarta. Jest to **najczęstszy błąd** w serii GK420.
+Drukarka się zatrzymała, bo:
+- skończyły się etykiety albo nie są prawidłowo przeprowadzone przez prowadnice (**Media Out**),
+- w GK420t skończyła się lub zerwała taśma barwiąca (**Ribbon Out**),
+- pokrywa nie jest domknięta (**Head Open**).
+
+To **najczęstszy sygnał** w serii GK420.
 
 ### Rozwiązania
 
-**Krok 1: Sprawdź pokrywę**
-- Upewnij się, że pokrywa jest całkowicie zamknięta
-- Powinno być słyszalne kliknięcie zatrzasku
-
-**Krok 2: Sprawdź czujnik otwarcia**
-- Znajdź mały mikrostyk (przełącznik) przy zawiasie głowicy
-- Sprawdź, czy nie jest zabrudzony lub uszkodzony
-- Delikatnie oczyść sprężonym powietrzem
-
-**Krok 3: Sprawdź mechanizm zatrzasku**
-- Zatrzask powinien pewnie trzymać głowicę
-- Jeśli jest luźny - może być uszkodzony
-
-> **💡 Wskazówka:** Jeśli pokrywa jest zamknięta, ale błąd nie znika - prawdopodobnie uszkodzony jest mikrostyk czujnika. To wymaga naprawy serwisowej.
-
----
-
-## 2. Migająca czerwona dioda - "Media Out"
-
-### Przyczyna
-
-Drukarka nie wykrywa etykiet. Może to oznaczać:
-- Brak papieru
-- Źle załadowany papier
-- Rozkalibrowany czujnik
-
-### Rozwiązania
-
-**Krok 1: Sprawdź rolkę etykiet**
-- Czy jest papier na rolce?
-- Czy etykiety są prawidłowo przeprowadzone przez prowadnice?
+**Krok 1: Załóż etykiety i taśmę, zamknij pokrywę**
+- Sprawdź, czy na rolce są etykiety i czy leżą równo w prowadnicach
+- W GK420t sprawdź, czy taśma barwiąca jest założona i nie jest zerwana
+- Zatrzaśnij pokrywę - powinno być słyszalne kliknięcie zatrzasku
+- Naciśnij **Feed**, żeby wznowić druk
 
 **Krok 2: Wykonaj kalibrację (Smart Calibration)**
 
-To najważniejsza procedura dla serii GK420!
+Etykiety założone, a dioda dalej miga? Czujnik mógł się rozkalibrować - kalibracja to najważniejsza procedura dla serii GK420.
 
-1. Upewnij się, że etykiety są załadowane
-2. Wyłącz drukarkę
-3. **Przytrzymaj przycisk Feed**
-4. Włącz drukarkę trzymając przycisk
-5. Gdy dioda mignie **2 razy** - puść przycisk
-6. Drukarka wykalibruje czujnik automatycznie
+1. Upewnij się, że etykiety są załadowane, a pokrywa zamknięta
+2. **Włącz** drukarkę i poczekaj, aż dioda zaświeci na zielono
+3. **Przytrzymaj przycisk Feed** - dioda zacznie migać seriami
+4. Po **1 mignięciu** (wydruk konfiguracji) trzymaj dalej
+5. Gdy dioda mignie **2 razy** - od razu puść przycisk
+6. Drukarka wysunie od jednej do czterech etykiet i ustawi czujnik
+
+> **⚠️ Ważne:** Nie włączaj drukarki z wciśniętym Feed - ta kombinacja uruchamia wgrywanie firmware albo diagnostykę komunikacji, a nie kalibrację. Nie trzymaj też przycisku do **4 mignięć**, bo wtedy drukarka wraca do ustawień fabrycznych.
 
 **Krok 3: Sprawdź typ etykiet**
 
 | Typ etykiet | Czujnik | Ustawienie |
 |-------------|---------|------------|
 | Z przerwami (gap) | Transmisyjny | Web Sensing |
-| Ciągłe (continuous) | Refleksyjny | Mark Sensing |
+| Ciągłe (continuous) | - | Continuous |
 | Z czarną linią | Refleksyjny | Mark Sensing |
 
 > **⚠️ Uwaga:** Jeśli używasz etykiet transparentnych lub o nietypowej grubości, standardowa kalibracja może nie działać. W takim przypadku wymagana jest ręczna konfiguracja czujników.
 
+**Krok 4: Pokrywa zamknięta, a dioda dalej miga?**
+- Jeśli etykiety (i taśma w GK420t) są założone prawidłowo, a pokrywa jest domknięta, może być uszkodzony **czujnik otwarcia głowicy** (znajduje się wewnątrz drukarki) albo zatrzask pokrywy
+- To wymaga naprawy serwisowej
+
 ---
 
-## 3. Dioda czerwona + żółta - Przegrzanie
+## 2. Migająca pomarańczowa dioda - przegrzana głowica
 
 ### Przyczyna
 
-Głowica drukująca osiągnęła zbyt wysoką temperaturę. Drukarka automatycznie wstrzymuje pracę, aby chronić głowicę przed uszkodzeniem.
+Głowica drukująca jest za gorąca. Drukarka sama wstrzymuje druk, żeby ją chronić, i **wznawia go, gdy głowica ostygnie**.
 
 ### Rozwiązania
 
-**Krok 1: Wyłącz drukarkę**
-- Odczekaj minimum **15-20 minut** na ostygnięcie
+**Krok 1: Poczekaj**
+- Nie musisz nic robić - druk ruszy sam po ostygnięciu głowicy
 
 **Krok 2: Sprawdź warunki pracy**
-- Temperatura otoczenia powinna wynosić 5-40°C
-- Drukarka nie może stać przy grzejniku lub w nasłonecznionym miejscu
+- Drukarka nie może stać przy grzejniku ani w pełnym słońcu
+- Nie zastawiaj jej i usuń kurz z wnętrza
 
-**Krok 3: Zmniejsz intensywność druku**
+**Krok 3: Zmniejsz intensywność druku (gdy przegrzewanie się powtarza)**
 - Obniż ustawienie "Darkness" (zaczernienie) w sterowniku
 - Zmniejsz prędkość druku
 - Rób przerwy przy dużych wolumenach
 
-**Krok 4: Sprawdź wentylację**
-- Otwory wentylacyjne nie mogą być zasłonięte
-- Usuń kurz z wnętrza drukarki
+---
+
+## 3. Ciągła pomarańczowa dioda - start, test startowy, pamięć
+
+- **Przez ok. 10 sekund po włączeniu** - to normalny start, potem dioda zmienia się na zieloną.
+- **Nie gaśnie zaraz po włączeniu** - drukarka nie przeszła testu startowego (POST). To naprawa serwisowa.
+- **Zapaliła się po drukowaniu** - błąd pamięci albo głowica musi ostygnąć. Wyłącz drukarkę na **co najmniej 5 minut** i włącz ponownie. Jeśli pomarańczowa dioda dalej świeci, drukarka wymaga serwisu.
 
 ---
 
-## 4. Szybkie miganie - Błąd pamięci lub firmware
+## 4. Sekwencje kolorów - kiedy serwis, a kiedy czekać
 
-### Przyczyna
+| Sekwencja | Znaczenie | Co zrobić |
+|-----------|-----------|-----------|
+| Zielona i czerwona na przemian | Pamięć flash nie jest zaprogramowana | 🔴 Serwis |
+| Czerwona, czerwona, zielona | Krytyczna awaria głowicy albo silnika | 🔴 Serwis |
+| Czerwona, pomarańczowa, zielona | Defragmentacja pamięci (np. po resecie fabrycznym) | 🟡 Poczekaj |
 
-Drukarka napotkała błąd systemowy. Może to być:
-- Uszkodzony firmware
-- Błąd pamięci (Out of Memory)
-- Konflikt konfiguracji
+> **⚠️ Uwaga:** Nie wyłączaj ani nie resetuj drukarki, gdy dioda miga na czerwono, pomarańczowo i zielono. Zebra ostrzega, że przerwanie defragmentacji może uszkodzić drukarkę. Przy zapełnionej pamięci trwa to nawet kilka minut.
 
-### Rozwiązania
+---
 
-**Krok 1: Restart drukarki**
-- Wyłącz, odczekaj 30 sekund, włącz
+## 5. Szybkie miganie na czerwono po włączeniu - tryb wgrywania firmware
 
-**Krok 2: Reset do ustawień fabrycznych**
+Jeśli ktoś włączył drukarkę **z wciśniętym przyciskiem Feed**, dioda najpierw szybko miga na czerwono (wejście w tryb wgrywania firmware), a po puszczeniu przycisku powoli miga na przemian na czerwono i zielono - drukarka czeka na plik z firmware. To nie awaria.
 
-1. Wyłącz drukarkę
-2. **Przytrzymaj przycisk Feed**
-3. Włącz drukarkę trzymając przycisk
-4. Gdy dioda mignie **6 razy** - puść przycisk
-5. Drukarka przywróci ustawienia domyślne
+**Rozwiązanie:** wyłącz drukarkę i włącz ją ponownie **bez trzymania Feed**.
+
+> **💡 Wskazówka:** Powolne miganie czerwona/zielona w trybie firmware łatwo pomylić z sekwencją „zielona i czerwona na przemian” (pamięć flash niezaprogramowana). Zanim wyślesz drukarkę do serwisu, wyłącz ją i włącz normalnie.
+
+**Reset do ustawień fabrycznych** (gdy chcesz przywrócić ustawienia):
+
+1. Włącz drukarkę i zamknij pokrywę
+2. **Przytrzymaj przycisk Feed** - dioda zacznie migać seriami
+3. Gdy dioda mignie **4 razy** - puść przycisk
+4. Drukarka przywróci ustawienia fabryczne, wykona kalibrację i uporządkuje pamięć (sekwencja czerwona-pomarańczowa-zielona - nie wyłączaj jej wtedy)
 
 > **⚠️ Uwaga:** Po resecie konieczna będzie ponowna konfiguracja (prędkość, ciemność, typ etykiet).
 
-**Krok 3: Aktualizacja firmware**
+**Aktualizacja firmware**
 - Pobierz najnowszy firmware ze strony Zebra
 - Wgraj przez Zebra Setup Utilities
 
 ---
 
-## 5. Problemy z jakością wydruku przy czerwonej diodzie
+## 6. Dioda nie świeci - brak zasilania
+
+**Krok 1: Sprawdź zasilanie**
+- Włącznik z tyłu drukarki
+- Kabel w gniazdku i w zasilaczu
+- Wtyk zasilacza w gnieździe drukarki
+- Odłącz kabel od gniazdka na 30 sekund, podłącz ponownie i włącz drukarkę
+
+**Krok 2: Sprawdź zasilacz**
+- Zasilacz GK420 jest zewnętrzny - wymienisz go sam, bez otwierania drukarki
+- Używaj oryginalnego zasilacza Zebra: [zasilacz 60 W do GK420 (P1025950-042)](/sklep/zasilacze/drukarki-biurkowe/zebra-gk420-gt800-zd410/zasilacz-60w-zebra-gk420-gt800-zd410-p1025950-042)
+
+---
+
+## 7. Problemy z jakością wydruku
 
 Czasem drukarka pozornie działa (drukuje), ale jakość wydruku jest zła. To może wskazywać na problemy, które wkrótce spowodują czerwoną diodę.
 
@@ -9919,7 +9939,7 @@ Czasem drukarka pozornie działa (drukuje), ale jakość wydruku jest zła. To m
 **Rozwiązanie:**
 1. Zwiększ "Darkness" w sterowniku (zalecane: 20-25)
 2. Wyczyść głowicę alkoholem IPA 99%
-3. Sprawdź, czy zasilacz to oryginał Zebra (20V)
+3. Sprawdź, czy zasilacz to oryginał Zebra (do GK420: 60 W / 24 V)
 
 ### "Duchy" na etykiecie (podwójny obraz)
 
@@ -9938,22 +9958,7 @@ Czasem drukarka pozornie działa (drukuje), ale jakość wydruku jest zła. To m
 
 **Rozwiązanie:**
 1. Wyczyść głowicę
-2. Jeśli nie pomoże - [wymiana głowicy](/sklep/glowice/drukarki-biurkowe/zebra-gk420t) (250-400 zł)
-
----
-
-## Sekwencje diody - pełna tabela diagnostyczna
-
-| Sekwencja | Opis | Priorytet |
-|-----------|------|-----------|
-| Zielona ciągła | Gotowa do pracy | ✅ OK |
-| Zielona pulsująca | Odbiera dane | ✅ OK |
-| Żółta ciągła | Uruchamianie | ⏳ Czekaj |
-| Czerwona ciągła | Head Open | 🔴 Napraw |
-| Czerwona migająca | Media Out | 🔴 Napraw |
-| Czerwona + żółta | Przegrzanie | 🟡 Czekaj |
-| Szybkie miganie | Błąd krytyczny | 🔴 Reset |
-| Brak świecenia | Brak zasilania | 🔴 Sprawdź kabel |
+2. Jeśli nie pomoże - [wymiana głowicy](/sklep/glowice/drukarki-biurkowe/zebra-gk420t) (510-590 zł)
 
 ---
 
@@ -9961,11 +9966,11 @@ Czasem drukarka pozornie działa (drukuje), ale jakość wydruku jest zła. To m
 
 Niektóre problemy wymagają interwencji profesjonalisty:
 
-[CHECK] Czerwona dioda **mimo zamkniętej pokrywy** - uszkodzony czujnik
-[CHECK] **Powtarzające się przegrzewanie** - problem z elektroniką
-[CHECK] Błąd **nie znika po resecie** - uszkodzony firmware/płyta
+[CHECK] Dioda miga na czerwono **mimo zamkniętej pokrywy i założonych etykiet** - uszkodzony czujnik
+[CHECK] **Ciągła pomarańczowa** nie gaśnie po włączeniu ani po 5 minutach przerwy
+[CHECK] Sekwencje **zielona-czerwona na przemian** lub **czerwona-czerwona-zielona**
+[CHECK] **Powtarzające się przegrzewanie** mimo niższego zaczernienia
 [CHECK] **Białe pasy po czyszczeniu** - wymiana głowicy
-[CHECK] **Zacięcia papieru** - zużyty mechanizm
 
 ---
 
@@ -9996,17 +10001,23 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 
 ## FAQ - Najczęściej zadawane pytania
 
-### Dlaczego drukarka GK420 świeci na czerwono mimo zamkniętej pokrywy?
-Prawdopodobnie uszkodzony jest mikrostyk czujnika otwarcia głowicy. To częsty problem w starszych drukarkach. Wymaga naprawy serwisowej (koszt ok. 100-200 zł).
+### Dlaczego dioda GK420 miga na czerwono mimo zamkniętej pokrywy?
+Migająca czerwona dioda oznacza też brak etykiet albo (w GK420t) brak taśmy. Sprawdź nośnik i zrób kalibrację (Feed, puść po dwóch mignięciach). Jeśli etykiety są, pokrywa jest domknięta, a dioda dalej miga, prawdopodobnie uszkodzony jest czujnik otwarcia głowicy. Wymaga naprawy serwisowej (koszt ok. 100-200 zł).
+
+### Co oznacza pomarańczowa dioda w GK420?
+Migająca pomarańczowa oznacza przegrzaną głowicę - drukarka sama wznowi druk po ostygnięciu. Ciągła pomarańczowa przez ok. 10 sekund po włączeniu to normalny start; jeśli nie gaśnie, drukarka nie przeszła testu startowego albo ma błąd pamięci.
+
+### Co oznacza szybkie miganie na czerwono po włączeniu GK420?
+Drukarka weszła w tryb wgrywania firmware, bo została włączona z wciśniętym przyciskiem Feed. Wyłącz ją i włącz ponownie bez trzymania przycisku.
 
 ### Jak wykonać kalibrację w GK420d?
-Wyłącz drukarkę, przytrzymaj przycisk Feed, włącz drukarkę trzymając przycisk, puść gdy dioda mignie 2 razy. Drukarka automatycznie skalibruje czujniki.
+Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk Feed i puść go zaraz po dwóch mignięciach diody (po pierwszym mignięciu trzymaj dalej). Drukarka wysunie od jednej do czterech etykiet i ustawi czujnik. Nie włączaj drukarki z wciśniętym Feed - tak uruchamia się wgrywanie firmware, a nie kalibracja.
 
 ### Czy mogę używać zamiennika zasilacza do GK420?
-Nie zalecamy. Zasilacze zamienniki często mają niższą moc, co skutkuje bladym wydrukiem i przegrzewaniem. Oryginalny zasilacz Zebra to 20V/2.5A.
+Nie zalecamy. Zasilacze zamienniki często mają niższą moc, co skutkuje bladym wydrukiem i restartami. Do GK420 pasuje oryginalny zasilacz Zebra 60 W / 24 V (P1025950-042).
 
 ### Ile kosztuje naprawa GK420 z czerwoną diodą?
-Zależy od przyczyny: wymiana czujnika 100-200 zł, wymiana głowicy 250-400 zł, naprawa płyty głównej 300-500 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Zależy od przyczyny: wymiana czujnika 100-200 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 300-500 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Czy seria GK420 jest jeszcze wspierana?
 Zebra oficjalnie zakończyła produkcję serii GK, ale jako autoryzowany serwis nadal naprawiamy te drukarki i mamy dostęp do części zamiennych.
@@ -10017,11 +10028,21 @@ Zebra oficjalnie zakończyła produkcję serii GK, ale jako autoryzowany serwis 
     title: 'Blady wydruk w drukarce Zebra - 5 przyczyn i jak je naprawić',
     excerpt: 'Drukarka Zebra drukuje za jasno? Poznaj 5 najczęstszych przyczyn bladego wydruku i dowiedz się, jak je naprawić samodzielnie lub kiedy oddać do serwisu.',
     coverImage: '/blog/blady-wydruk-drukarka-zebra-rozwiazanie.jpeg',
+    filmy: [{
+      youtubeId: 'yZccBbO3CcE',
+      tytul: 'Blady wydruk w drukarce Zebra? 5 najczęstszych przyczyn i jak to naprawić (ZD421, GK420, ZT411)',
+      opis: 'Animowany poradnik serwis-zebry.pl: 5 przyczyn bladego wydruku w drukarkach Zebra — za niskie zaczernienie (Darkness) albo za wysoka prędkość druku (Speed) w sterowniku ZDesigner, źle dobrana lub odwrotnie założona taśma barwiąca (Wax, Wax-Resin, Resin), brudna głowica, zużyty wałek dociskowy i nieoryginalny zasilacz w drukarkach biurkowych.',
+      kadr: '/wideo/blady-wydruk-zebra.jpg',
+      czas: 'PT2M37S',
+      dodano: '2026-11-30T18:00:00+01:00',
+      podpis: 'Film: 5 przyczyn bladego wydruku w drukarce Zebra i jak je naprawić (2:37).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-01',
+    updatedAt: '2026-11-30',
     readingTime: 8,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -10072,6 +10093,10 @@ W tym artykule omówimy **5 najczęstszych przyczyn** tego problemu i pokażemy,
 | Blady + przerywany | Brudna głowica | Wyczyść IPA 99% |
 | Blady tylko przy ribbon | Zły typ taśmy | Dopasuj ribbon do etykiet |
 
+Wolisz szybką diagnozę na wideo (2:37)? Przechodzimy po kolei przez wszystkie 5 przyczyn bladego wydruku — od ustawień Darkness i Print Speed oraz doboru taśmy Wax/Resin, po czyszczenie głowicy IPA 99%, kontrolę wałka dociskowego i dobór oryginalnego zasilacza.
+
+{{film:yZccBbO3CcE}}
+
 ---
 
 ## 1. Niewłaściwy zasilacz (najczęstsza przyczyna!)
@@ -10096,18 +10121,19 @@ Głowica drukująca nie nagrzewa się wystarczająco, szczególnie przy:
 
 **Krok 1:** Sprawdź parametry zasilacza
 
-| Model drukarki | Wymagany zasilacz |
-|----------------|-------------------|
-| GK420d/GK420t | 20V / 2.5A (50W) |
-| ZD420/ZD421 | 24V / 2.5A (60W) |
-| ZD620/ZD621 | 24V / 2.5A (60W) |
-| ZT411/ZT421 | 24V / 4.17A (100W) |
+| Model drukarki | Oryginalny zasilacz Zebra |
+|----------------|---------------------------|
+| GK420d/GK420t | 24 V / 60 W — P1025950-042 |
+| ZD411/ZD421/ZD621 | 24 V — P1079903-026 |
+| ZD220/ZD230 | P1080383-704 |
 
-**Krok 2:** Porównaj z etykietą na zasilaczu
+Drukarki przemysłowe serii ZT (ZT230, ZT411, ZT421, ZT610) mają **zasilacz wewnętrzny** — podłączasz je zwykłym kablem sieciowym 230 V, więc problem zamiennika zasilacza ich nie dotyczy.
+
+**Krok 2:** Porównaj z tabliczką na zasilaczu — napięcie i moc muszą się zgadzać z oryginałem
 
 **Krok 3:** Jeśli parametry się nie zgadzają - wymień na oryginalny zasilacz Zebra
 
-> **💡 Pro tip:** Oryginalny zasilacz Zebra kosztuje ok. 150-250 zł. To niewielka inwestycja w porównaniu do kosztów uszkodzonej głowicy (450-2400 zł).
+> **💡 Pro tip:** Oryginalny zasilacz do biurkowej drukarki Zebra kosztuje ok. 460–600 zł netto ([zasilacze w sklepie](/sklep/zasilacze), ceny z listopada 2026). Sprawdź zasilacz, zanim kupisz nową głowicę: jeśli winny jest słaby zamiennik, nowa głowica nie poprawi wydruku.
 
 ---
 
@@ -10138,7 +10164,7 @@ Wałek dociskowy to gumowy element, który dociska etykietę do głowicy drukuj�
    - Nie ma nacięć ani rowków
 
 **Wymiana wałka:**
-- Koszt części: 80-150 zł
+- Koszt oryginalnego wałka: ok. 80 zł netto do biurkowych ZD, ok. 220–340 zł netto do przemysłowych ZT (ceny ze sklepu, listopad 2026)
 - Koszt wymiany w serwisie: 150-290 zł
 - Zalecana wymiana co 2-3 lata przy intensywnym użytkowaniu
 
@@ -10156,14 +10182,14 @@ Ustawienie **Darkness** (Zaczernienie/Temperatura) w sterowniku ZDesigner lub Se
 
 ### Rozwiązanie krok po kroku
 
-**Windows - Sterownik ZDesigner:**
+**Windows - Sterownik ZDesigner (V8 / V10):**
 
 1. Otwórz **Panel sterowania** → **Urządzenia i drukarki**
 2. Kliknij prawym na drukarkę Zebra → **Preferencje drukowania**
-3. Zakładka **Opcje** lub **Options**
-4. Znajdź suwak **Darkness** lub **Zaczernienie**
-5. Zwiększ wartość (zalecane: 20-25 dla większości etykiet)
-6. Kliknij **OK** i wydrukuj testową etykietę
+3. Zakładka **Print Options** (w starszym sterowniku V5: **Options**)
+4. Rozwiń listę **Darkness** — skala ma zakres **0–30**
+5. Zwiększ wartość o 2–3 (zalecane: 20-25 dla większości etykiet)
+6. Kliknij **Zastosuj** i **OK**, potem wydrukuj testową etykietę
 
 **Bezpośrednio na drukarce (modele z wyświetlaczem):**
 
@@ -10178,9 +10204,11 @@ Ustawienie **Darkness** (Zaczernienie/Temperatura) w sterowniku ZDesigner lub Se
 | Papierowe termiczne | 18-22 | 4-6 ips |
 | Papierowe termotransferowe | 20-25 | 3-5 ips |
 | Syntetyczne (PP, PE) | 25-30 | 2-4 ips |
-| Tekstylne | 28-32 | 2-3 ips |
+| Tekstylne | 25-30 | 2-3 ips |
 
-> **💡 Pro tip:** Zmniejszenie prędkości druku (Print Speed) może poprawić jakość wydruku **bez zwiększania temperatury**. To oszczędza żywotność głowicy!
+Skala Darkness w drukarkach Zebra kończy się na 30 — wartości w tabeli są orientacyjne i zależą od etykiet oraz taśmy.
+
+> **💡 Pro tip:** Zmniejszenie prędkości druku (Speed w zakładce Print Options) może poprawić jakość wydruku **bez zwiększania temperatury**. To oszczędza żywotność głowicy!
 
 ---
 
@@ -10228,7 +10256,7 @@ Jeśli po dokładnym czyszczeniu nadal są:
 - Nierówna jakość druku
 - Brak poprawy mimo zwiększenia Darkness
 
-**Koszt wymiany głowicy:** 450-2400 zł (w zależności od modelu)
+**Koszt wymiany głowicy:** 520-3000 zł (w zależności od modelu)
 
 > **🛒 Kup oryginalną głowicę online:**
 > - [Głowice do drukarek biurkowych](/sklep/glowice/drukarki-biurkowe) (ZD420, ZD421, ZD621, GK420)
@@ -10337,7 +10365,7 @@ Zalecamy czyszczenie po każdej wymianie rolki etykiet lub taśmy ribbon. Przy i
 Nagłe pogorszenie jakości często wskazuje na uszkodzenie głowicy lub problem z ribbon. Sprawdź najpierw czy taśma jest prawidłowo założona i nie jest zerwana.
 
 ### Ile kosztuje naprawa bladego wydruku?
-Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 150-290 zł, wymiana głowicy 450-2400 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 150-290 zł, wymiana głowicy 520-3000 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 `
   },
   {
@@ -20196,7 +20224,7 @@ Przed kontaktem z serwisem sprawdź:
 
 Jeśli powyższe rozwiązania nie pomogły lub błąd wymaga serwisu:
 
-> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), wysyłka kurierem na nasz koszt.
+> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), odbiór kurierem z całej Polski.
 
 > 📞 **Pilna sprawa?** Zadzwoń: **+48 601 619 898** — serwis drukarek kart Zebra w całej Polsce.
 
@@ -24027,7 +24055,7 @@ Jako **Zebra Premier Partner** i **Authorized Repair Center** oferujemy:
 - Naprawy na oryginalnych częściach z gwarancją producenta
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
 - Bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
-- Darmowy transport kurierski
+- Odbiór kurierem z całej Polski
 - Indywidualne umowy serwisowe dla firm
 
 ---
@@ -24164,7 +24192,7 @@ Tak, alternatywą jest **indywidualna umowa serwisowa** z autoryzowanym serwisem
 - Naprawy na oryginalnych częściach z gwarancją
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
 - Bezpłatną diagnostykę przy zleceniu naprawy (99 zł netto przy rezygnacji)
-- Darmowy transport kurierski
+- Odbiór kurierem z całej Polski
 - Elastyczne warunki umowy
 - Pełna komunikacja po polsku
 
@@ -24205,6 +24233,7 @@ Czas nie obejmuje transportu — warto uwzględnić 1-2 dni na dostawę kuriersk
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-22',
+    updatedAt: '2026-11-29', // link do /podglad-zpl zamiast labelary.com
     readingTime: 12,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -24501,7 +24530,7 @@ Jeśli Zebra Designer nie spełnia Twoich wymagań, rozważ:
 | **NiceLabel** | od 2000 zł | Enterprise, zaawansowane |
 | **BarTender** | od 3000 zł | Korporacje, automatyzacja |
 | **ZebraDesigner for XML** | Darmowy | Programiści, integracje |
-| **Labelary** | Darmowy (online) | Testy ZPL, proste etykiety |
+| **[Podgląd ZPL](/podglad-zpl)** | Online, bez instalacji | Testy kodu ZPL bez drukarki |
 
 ---
 
@@ -25817,6 +25846,7 @@ Wszystkie modele wymienione w tym artykule są dostępne w sprzedaży:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-26',
+    updatedAt: '2026-11-29', // link do /podglad-zpl zamiast labelary.com
     readingTime: 20,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -25982,7 +26012,7 @@ Każda etykieta w ZPL ma prostą strukturę:
     ^FO50,100^BQN,2,5^FDQA,https://serwis-zebry.pl^FS
     ^XZ
 
-> **💡 Wskazówka:** Prefix "QA," przed danymi w ^BQ oznacza tryb alfanumeryczny.
+> **💡 Wskazówka:** Prefix "QA," przed danymi w ^BQ to dwa ustawienia: **Q** – poziom korekcji błędów (wysoki), **A** – automatyczny tryb wprowadzania danych.
 
 ### Przykład 4: Ramka wokół tekstu
 
@@ -26066,12 +26096,14 @@ Drukuje 3 kopie etykiety
 
 | Rozdzielczość | Punktów/mm | Punktów/cal |
 |---------------|------------|-------------|
-| **200 dpi** | 8 | 200 |
+| **203 dpi** | 8 | 203 |
 | **300 dpi** | 12 | 300 |
 | **600 dpi** | 24 | 600 |
 
-**Przelicznik dla 200 dpi:**
-- 1 cal = 200 punktów
+> Standardowa rozdzielczość drukarek Zebra to **203 dpi** (często w skrócie „200 dpi”) – 8 punktów na milimetr.
+
+**Przelicznik dla 203 dpi:**
+- 1 cal = 203 punkty
 - 1 mm ≈ 8 punktów
 - 1 cm ≈ 80 punktów
 
@@ -26109,10 +26141,10 @@ Drukuje 3 kopie etykiety
 |-----------|------|
 | **Zebra Setup Utilities** | Wysyłanie plików ZPL na drukarkę |
 | **ZebraDesigner** | Projektowanie etykiet z eksportem do ZPL |
-| **Labelary.com** | Podgląd etykiet ZPL online (bez drukarki!) |
+| **[Podgląd ZPL](/podglad-zpl)** | Podgląd etykiety w przeglądarce, bez drukarki |
 | **VS Code / Notatnik** | Edycja kodu ZPL |
 
-> **💡 Wskazówka:** Na **labelary.com/viewer.html** możesz testować kod ZPL bez drukarki!
+> **💡 Wskazówka:** Kod ZPL przetestujesz bez drukarki w naszym [podglądzie ZPL](/podglad-zpl): wklejasz kod i od razu widzisz etykietę. Kod nie trafia na żaden serwer.
 
 ---
 
@@ -26151,11 +26183,21 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
     title: 'Jak zainstalować sterowniki Zebra w Windows 11? Rozwiązywanie problemów [2026]',
     excerpt: 'Drukarka Zebra nie działa w Windows 11? Instrukcja instalacji sterowników ZDesigner krok po kroku. Rozwiązania dla problemów z aktualizacją KB5055528, offline, brak sterownika.',
     coverImage: '/blog/sterowniki-zebra-windows-11-zdesigner.jpeg',
+    filmy: [{
+      youtubeId: 'Lc2o_B-rxp4',
+      tytul: 'Sterowniki Zebra Windows 11 – instalacja ZDesigner v10 vs v5 i naprawa po aktualizacji',
+      opis: 'Animowany poradnik serwis-zebry.pl: który sterownik wybrać (ZDesigner v10 dla drukarek Link-OS z serii ZD, ZT, ZQ albo v5 dla GK420, GC420, GT800, LP 2844), instalacja krok po kroku, naprawa po aktualizacji Windows 11 („Sterownik jest niedostępny”), drukarka offline (Bufor wydruku, port) oraz krzaki i puste etykiety (Generic / Text Only, rozdzielczość, język ZPL).',
+      kadr: '/wideo/sterowniki-zebra-windows-11.jpg',
+      czas: 'PT3M1S',
+      dodano: '2026-12-01T12:00:00+01:00',
+      podpis: 'Film: sterowniki Zebra w Windows 11 — v10 czy v5, instalacja i naprawa (3:01).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-12-01',
     readingTime: 12,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26188,16 +26230,20 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
       ]
     },
     content: `
-**Krótka odpowiedź:** Aby zainstalować sterowniki Zebra w Windows 11, pobierz **ZDesigner v10** z [naszej strony](/sterowniki) i uruchom instalator jako administrator. Wyjątek: drukarki sprzed Link-OS (GK420d, GK420t, GC420d, GC420t, GT800, LP2844) wymagają **ZDesigner v5** — v10 ich nie obsługuje. Jeśli drukarka przestała działać po aktualizacji Windows – reinstalacja sterownika rozwiązuje problem w **95% przypadków**.
+**Krótka odpowiedź:** Aby zainstalować sterowniki Zebra w Windows 11, pobierz **ZDesigner v10** z [naszej strony](/sterowniki) i uruchom instalator jako administrator. Wyjątek: drukarki sprzed Link-OS (GK420d, GK420t, GC420d, GC420t, GT800, LP2844) wymagają **ZDesigner v5** — v10 ich nie obsługuje. Jeśli drukarka przestała działać po aktualizacji Windows, zacznij od czystej reinstalacji sterownika (punkt 6).
 
-> **⚠️ Drukarka Zebra nie działa po aktualizacji Windows 11?** To częsty problem! Aktualizacje systemu (szczególnie KB5055528) usuwają lub uszkadzają sterowniki drukarek. Ten poradnik pokaże Ci jak zainstalować sterowniki ZDesigner krok po kroku i rozwiązać najczęstsze błędy.
+> **⚠️ Drukarka Zebra nie działa po aktualizacji Windows 11?** Po aktualizacji systemu (np. KB5055528 albo przejściu na wersję 24H2) drukarka potrafi zniknąć z listy albo pokazać status „Sterownik jest niedostępny” (Driver unavailable). Ten poradnik pokaże Ci jak zainstalować sterowniki ZDesigner krok po kroku i rozwiązać najczęstsze błędy.
+
+Wolisz instrukcję na wideo (3:01)? Pokazujemy po kolei: który sterownik wybrać (ZDesigner v10 czy v5), instalację krok po kroku, naprawę po aktualizacji Windows 11, drukarkę offline oraz krzaki i puste etykiety.
+
+{{film:Lc2o_B-rxp4}}
 
 ---
 
 ## Najważniejsze fakty (statystyki)
 
-- **95%** problemów ze sterownikami Zebra rozwiązuje reinstalacja ZDesigner v10
-- Aktualizacja **KB5055528** usunęła sterowniki u tysięcy użytkowników Windows 11
+- Najczęstszy błąd to zły sterownik: drukarki GK420, GC420, GT800 i LP/TLP 2844 potrzebują **ZDesigner v5**, a nie v10
+- Microsoft w opisie aktualizacji **KB5055528** nie podaje problemów z drukarkami — jeśli drukarka przestała działać po aktualizacji, zrób czystą reinstalację sterownika (punkt 6)
 - **ZDesigner v10** to zalecany sterownik dla Windows 11 (w tym 24H2) dla drukarek serii ZD, ZT, ZQ i ZC, także dla ZT210, ZT220 i ZT230; starsze modele GK, GC, GT800 i LP/TLP 28xx obsługuje **ZDesigner v5**
 - Instalacja trwa **2-5 minut** przy połączeniu USB
 
@@ -26210,8 +26256,8 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 | Drukarka widoczna jako "Offline" | Uszkodzony/niekompatybilny sterownik |
 | Drukarka w ogóle niewidoczna | Brak sterownika USB |
 | Drukuje puste etykiety | Zły typ sterownika (Generic zamiast ZDesigner) |
-| Błąd "Driver unavailable" | Sterownik usunięty przez aktualizację Windows |
-| Drukarka znika po restarcie | Konflikt z aktualizacją KB5055528 |
+| Błąd "Driver unavailable" (Sterownik jest niedostępny) | Sterownik uszkodzony albo usunięty, np. po aktualizacji Windows |
+| Drukarka znika po restarcie lub aktualizacji | Sterownik podmieniony albo usunięty — czysta reinstalacja (punkt 6) |
 
 ---
 
@@ -26237,7 +26283,7 @@ Zebra oferuje **dwa główne typy sterowników**:
 - Potrzebny też dla starszych aplikacji i niektórych programów ERP wymagających v5
 - Mniej funkcji konfiguracyjnych niż v10
 
-> **⚠️ Uwaga:** Nie instaluj ZDesigner v10 na drukarkach serii GK i GC. Zebra na stronach wsparcia tych modeli udostępnia wyłącznie sterownik v5, a instalacja v10 potrafi sprawić, że drukarka przestanie odpowiadać. Jeśli zdążyłeś zainstalować v10 — odinstaluj go, uruchom komputer ponownie i zainstaluj v5.
+> **⚠️ Uwaga:** Nie instaluj ZDesigner v10 na drukarkach serii GK i GC. Zebra na stronach wsparcia tych modeli udostępnia sterownik v5 — v10 jest dla drukarek Link-OS i tych modeli nie obsługuje. Jeśli zdążyłeś zainstalować v10 — odinstaluj go, uruchom komputer ponownie i zainstaluj v5.
 
 > **💡 Wskazówka:** Masz drukarkę z serii ZD, ZT, ZQ lub ZC? Zacznij od ZDesigner v10. Masz GK, GC, GT800 albo LP/TLP 28xx? Od razu bierz v5.
 
@@ -26286,27 +26332,24 @@ Zebra oferuje **dwa główne typy sterowników**:
 ### Krok 1: Uruchom instalator
 
 1. Pobierz plik **zddriver-v10xxxxx-certified.zip**
-2. Wypakuj archiwum
-3. Kliknij prawym na **Setup.exe** → **Uruchom jako administrator**
+2. Wypakuj archiwum — w środku jest jeden instalator **zddriver-v10xxxxx-certified.exe**
+3. Kliknij go prawym przyciskiem → **Uruchom jako administrator**
+4. Na ostatnim ekranie instalatora zostaw zaznaczone **Run the Printer Installation Wizard** i kliknij **Finish**
 
-### Krok 2: Wybierz typ instalacji
+(Sterownik v5 dla GK420/GC420 to jeden plik **.exe** — uruchamiasz go tak samo, jako administrator.)
 
-| Opcja | Kiedy wybrać? |
-|-------|---------------|
-| **Install Printer** | Masz drukarkę podłączoną USB/siecią |
-| **Install Driver Only** | Chcesz tylko zainstalować sterownik |
-| **Repair** | Naprawiasz istniejącą instalację |
+### Krok 2: Kreator instalacji drukarki
 
-Wybierz **"Install Printer"** dla standardowej instalacji.
+W kreatorze (Printer Installation Wizard) kliknij **Next**, potem **Install Printer Driver** i zaakceptuj licencję.
 
 ### Krok 3: Wybierz port
 
 | Typ połączenia | Port do wyboru |
 |----------------|----------------|
-| **USB** | USBxxx (pojawi się po podłączeniu drukarki) |
-| **Ethernet** | Standard TCP/IP Port → Podaj IP drukarki |
-| **Bluetooth** | COMx (port Bluetooth) |
-| **WiFi** | Standard TCP/IP Port → Podaj IP drukarki |
+| **USB** | **USB Port** — podłącz drukarkę dopiero teraz (jeśli była podłączona, odłącz i podłącz kabel ponownie) |
+| **Ethernet / Wi-Fi** | **Network Port** — kreator przeszuka sieć; postępuj według poleceń |
+| **Bluetooth** | **Bluetooth Port** |
+| **Inne (np. COM)** | **Other** |
 
 ### Krok 4: Wybierz model drukarki
 
@@ -26319,10 +26362,9 @@ Znajdź **dokładny model** drukarki na liście. Np.:
 
 ### Krok 5: Zakończ instalację
 
-1. Kliknij **Next** → **Finish**
-2. Podłącz drukarkę (jeśli USB)
-3. Poczekaj na rozpoznanie przez Windows
-4. **Wydrukuj stronę testową** (prawy klik na drukarkę → Właściwości drukarki → Wydrukuj stronę testową)
+1. Jeśli kreator zapyta, wskaż model i rozdzielczość (obie są na etykiecie konfiguracyjnej drukarki)
+2. Poczekaj na rozpoznanie przez Windows
+3. **Wydrukuj stronę testową** (prawy klik na drukarkę → Właściwości drukarki → Wydrukuj stronę testową)
 
 ---
 
@@ -26331,7 +26373,7 @@ Znajdź **dokładny model** drukarki na liście. Np.:
 ### Krok 1: Sprawdź IP drukarki
 
 Na drukarce wydrukuj **etykietę konfiguracyjną**:
-- ZD420/ZD620: Przytrzymaj przycisk CANCEL przez 3 sekundy
+- ZD420/ZD620/ZD421/ZD621: przy włączonej drukarce przytrzymaj **FEED + CANCEL** przez 2 sekundy (drukuje raport konfiguracji drukarki i sieci)
 - ZT410/ZT610: Menu → Sieć → Info
 
 ### Krok 2: Pinguj drukarkę
@@ -26342,10 +26384,7 @@ Jeśli odpowiada – możesz kontynuować.
 
 ### Krok 3: Dodaj port TCP/IP
 
-W instalatorze wybierz:
-1. **Standard TCP/IP Port**
-2. Wpisz adres IP drukarki
-3. Odznacz **"Query the printer..."** (szybsza instalacja)
+W kreatorze instalacji ZDesigner wybierz **Network Port** — kreator przeszuka sieć i pokaże drukarkę. Adres IP z etykiety konfiguracyjnej pozwala sprawdzić, czy to właściwe urządzenie.
 
 ### Krok 4: Ustaw stały IP (zalecane)
 
@@ -26371,7 +26410,7 @@ W Zebra Setup Utilities:
 | Sterownik niekompatybilny | Przeinstaluj ZDesigner v10 |
 | Port USB zmieniony | Usuń i dodaj drukarkę ponownie |
 | Spooler uszkodzony | Restart usługi Print Spooler |
-| Aktualizacja KB5055528 | Zobacz sekcja poniżej |
+| Sterownik podmieniony po aktualizacji Windows | Punkt 6 |
 
 ### Rozwiązanie 1: Restart Print Spooler
 
@@ -26399,7 +26438,9 @@ Lub w PowerShell (jako administrator):
 
 ---
 
-## 6. Problem: Aktualizacja KB5055528 (i podobne)
+## 6. Problem: drukarka nie działa po aktualizacji Windows 11 (np. KB5055528)
+
+Microsoft w opisie KB5055528 (kwiecień 2025) nie podaje problemów z drukarkami — poniższe objawy mogą się pojawić po dowolnej dużej aktualizacji.
 
 ### Objaw:
 
@@ -26421,21 +26462,23 @@ Microsoft czasem zastępuje sterowniki producentów "generycznymi" sterownikami 
 3. **Widok → Pokaż ukryte urządzenia**
 4. Rozwiń **Drukarki** i **Kolejki wydruku**
 5. Usuń wszystkie wpisy Zebra (prawy klik → Odinstaluj)
-6. Rozwiń **Kontrolery USB** → usuń "USB Printing Support" dla Zebra
+6. Rozwiń **Kontrolery uniwersalnej magistrali szeregowej** → usuń **Obsługa drukowania USB** (USB Printing Support) dla Zebry
 
 **Krok 2: Wyczyść folder sterowników**
 
-W PowerShell (jako administrator):
+W Terminalu (PowerShell) uruchomionym jako administrator wyświetl pakiety sterowników Zebra:
 
-    pnputil /enum-drivers | findstr "Zebra"
+    Get-WindowsDriver -Online | Where-Object ProviderName -like "*Zebra*" | Select-Object Driver, OriginalFileName, Version
 
-Zanotuj nazwy oem (np. oem45.inf), potem:
+W kolumnie **Driver** są nazwy typu oem45.inf. Usuń każdy z nich (wstaw swój numer):
 
-    pnputil /delete-driver oemXX.inf /force
+    pnputil /delete-driver oem45.inf /uninstall /force
 
-**Krok 3: Przeinstaluj ZDesigner v10**
+(Samo **pnputil /enum-drivers | findstr "Zebra"** nie pokaże nazwy oem — jest w innej linii niż nazwa producenta.)
 
-1. Pobierz najnowszą wersję ZDesigner v10
+**Krok 3: Przeinstaluj sterownik**
+
+1. Pobierz najnowszą wersję ZDesigner v10 (dla GK420, GC420, GT800, LP/TLP 2844 — v5)
 2. Zainstaluj jako administrator
 3. Podłącz drukarkę
 
@@ -26530,7 +26573,7 @@ Dla drukarek WiFi (np. ZD621 z WiFi):
 
 | Problem | Rozwiązanie |
 |---------|-------------|
-| "Driver unavailable" | Przeinstaluj ZDesigner v10 jako admin |
+| "Driver unavailable" | Przeinstaluj ZDesigner (v10, a dla GK/GC — v5) jako admin |
 | Drukarka offline | Restart Print Spooler + sprawdź port |
 | Drukuje krzaki | Sprawdź język (ZPL) i rozdzielczość |
 | Znika po restarcie | Ustaw IP statyczne / sprawdź USB |
@@ -26544,11 +26587,11 @@ Dla drukarek WiFi (np. ZD621 z WiFi):
 
 ### Dlaczego drukarka Zebra znika po aktualizacji Windows 11?
 
-Aktualizacje Windows 11 (szczególnie **KB5055528**) często usuwają lub nadpisują sterowniki drukarek. Microsoft zmienia sposób obsługi sterowników USB, co powoduje konflikty ze starszymi wersjami ZDesigner. **Rozwiązanie:** Zainstaluj ponownie ZDesigner v10 po każdej dużej aktualizacji Windows.
+Po dużej aktualizacji Windows 11 sterownik drukarki bywa podmieniony na generyczny albo usunięty, a kolejka drukarki zostaje bez sterownika. Microsoft w opisie **KB5055528** nie podaje problemów z drukarkami, więc nie musi to być wina konkretnej łatki. **Rozwiązanie:** usuń stare wpisy (Menedżer urządzeń z ukrytymi urządzeniami, pakiety oem*.inf) i zainstaluj ponownie ZDesigner — v10, a dla GK420/GC420 v5.
 
 ### Jak naprawić błąd "Driver unavailable" w drukarce Zebra?
 
-Błąd "Driver unavailable" oznacza, że Windows nie może załadować sterownika drukarki. **Rozwiązanie:** Odinstaluj drukarkę z Menedżera urządzeń, pobierz najnowszy ZDesigner v10 i zainstaluj jako administrator. W 95% przypadków to rozwiązuje problem.
+Błąd "Driver unavailable" oznacza, że Windows nie może załadować sterownika drukarki. **Rozwiązanie:** Odinstaluj drukarkę z Menedżera urządzeń, pobierz najnowszy ZDesigner v10 i zainstaluj jako administrator.
 
 ### Czy sterowniki Zebra działają na Windows 11 24H2?
 
@@ -26572,7 +26615,7 @@ Do drukarek **ZD220** i **ZD230** zalecany jest sterownik **ZDesigner v10**. W i
 
 ### Czy mogę mieć zainstalowane ZDesigner v5 i v10 jednocześnie?
 
-Tak, ale **zalecamy używanie tylko v10** dla nowych instalacji. ZDesigner v5 instaluj tylko jeśli Twoja aplikacja (np. starszy program ERP) wymaga tej konkretnej wersji. Oba sterowniki mogą współistnieć.
+Tak, oba sterowniki mogą współistnieć. Dla drukarek Link-OS (ZD, ZT, ZQ) używaj v10, a dla drukarek sprzed Link-OS (GK420, GC420, GT800, LP/TLP 2844) — v5. v5 przyda się też, gdy wymaga go starsza aplikacja (np. program ERP).
 
 ### Sterownik się instaluje, ale drukarka nie działa – co robić?
 
@@ -26583,7 +26626,7 @@ Tak, ale **zalecamy używanie tylko v10** dla nowych instalacji. ZDesigner v5 in
 
 ### Czy sterowniki Zebra działają z Windows 11 ARM (Surface)?
 
-**ZDesigner v10** obsługuje Windows 11 ARM, ale niektóre starsze modele drukarek (GK420, GT800) mogą mieć ograniczoną kompatybilność. Nowsze modele (ZD421, ZD621, ZT411) działają bez problemów.
+**ZDesigner v10** obsługuje Windows 11 ARM dla drukarek Link-OS (ZD421, ZD621, ZT411 i inne). Starsze GK420 i GT800 v10 w ogóle nie obsługuje — potrzebny jest v5.
 
 ### Gdzie znajdę numer seryjny drukarki Zebra?
 
@@ -26622,6 +26665,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-11-30',
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -26670,7 +26714,9 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 | **Kompatybilność** | Lepsza współpraca z Windows 11, nowymi aplikacjami |
 | **Wydajność** | Szybszy druk, lepsza obsługa dużych zadań |
 
-> **⚠️ UWAGA:** Aktualizacja firmware **kasuje ustawienia drukarki**! Zapisz konfigurację przed aktualizacją.
+> **⚠️ UWAGA:** Aktualizacja firmware może **przywrócić ustawienia fabryczne** drukarki. Zapisz konfigurację przed aktualizacją (punkt 4).
+
+> **🔒 Drukarki kupione w UE od sierpnia 2025:** od Link-OS 7.4.2 nowe drukarki Zebra sprzedawane w Unii Europejskiej działają w trybie chronionym (Advanced Security Mode). Aktualizacja firmware, FTP, strony www drukarki i aktualizacja z pendrive'a (USB Mirror) są w nich **domyślnie wyłączone**. Najpierw zezwól na aktualizację (np. w Zebra Nucleus Connector → kreator zabezpieczeń → Allow Firmware Updates). Więcej: [tryb chroniony i dyrektywa RED](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja).
 
 ---
 
@@ -26733,45 +26779,43 @@ Jako **autoryzowany serwis Zebra** udostępniamy sprawdzone wersje firmware i na
 
 | Rozszerzenie | Typ | Użycie |
 |--------------|-----|--------|
-| **.zpl** | Plik firmware ZPL | Można wysłać bezpośrednio na drukarkę |
-| **.nrd** | Plik binarny | Dla ZDownloader |
-| **.zip** | Archiwum | Rozpakuj przed użyciem |
+| **.zip** | Archiwum pobrane ze strony Zebry | Rozpakuj przed użyciem |
+| **.zpl** | Plik firmware (np. V93.21.39Z.zpl) | Ten plik wysyłasz na drukarkę — także w GK420/GC420 |
+
+> **⚠️ Każda seria ma własną gałąź firmware** (np. ZD421/ZD621 — V93, ZT411/ZT421 — V92, ZD220/ZD230 — V89, ZD420/ZD620 — V84). Pobieraj plik zawsze pod dokładny model — tabela na końcu wpisu.
 
 ---
 
 ## 3. Metoda 1: Aktualizacja przez USB (najprostsza)
 
+Metoda dla drukarek z portem **USB Host** (np. ZD421, ZD621, ZD420, ZD620, ZT411, ZT610). **ZD220/ZD230 nie mają portu USB Host** — w nich użyj Zebra Setup Utilities albo ZDownloadera. Zebra nazywa tę funkcję **USB Mirror**.
+
 ### Co potrzebujesz:
-- Pendrive USB (FAT32, max 32GB)
-- Plik firmware (.zpl)
+- Pendrive sformatowany w systemie **FAT** (Zebra obsługuje pamięci do 1 TB)
+- Plik firmware (.zpl) pod dokładny model drukarki
 
 ### Krok po kroku:
 
 **1. Przygotuj pendrive:**
-- Sformatuj jako **FAT32**
-- Skopiuj plik firmware do **głównego katalogu** (nie w folderze!)
+- Sformatuj w systemie **FAT**
+- Utwórz folder **Zebra**, a w nim podfolder **appl**
+- Skopiuj plik firmware do **Zebra/appl** (nie do głównego katalogu!)
+- Nazwa pliku: 1–16 znaków, bez podkreśleń (zamiast _ użyj kropki)
 
 **2. Włóż pendrive do drukarki:**
-- Wyłącz drukarkę
-- Włóż pendrive do portu USB Host (nie USB do komputera!)
-- Włącz drukarkę
+- Włóż pendrive do portu USB Host włączonej drukarki (nie do portu USB do komputera!)
 
-**3. Aktualizacja automatyczna:**
-
-Dla **ZD420/ZD620** z wyświetlaczem:
-- Menu pojawi się automatycznie
-- Wybierz plik firmware → **Aktualizuj**
-
-Dla **ZD220/ZD230** (bez wyświetlacza):
-- Przytrzymaj FEED + CANCEL podczas włączania
-- Drukarka automatycznie wykryje i zainstaluje firmware
+**3. Aktualizacja automatyczna (USB Mirror):**
+- Jeśli wersja na pendrivie różni się od zainstalowanej, drukarka sama pobierze firmware, zrestartuje się i wydrukuje etykietę konfiguracyjną
+- Na drukarkach z wyświetlaczem na koniec zobaczysz komunikat **MIRROR PROCESSING FINISHED**
+- W drukarkach kupionych w UE od sierpnia 2025 funkcja jest domyślnie wyłączona (ustawienie usb.mirror.enable)
 
 **4. Poczekaj na restart:**
 - Diody będą migać podczas aktualizacji
 - **NIE WYŁĄCZAJ DRUKARKI!**
 - Po zakończeniu drukarka zrestartuje się automatycznie
 
-> **💡 Wskazówka:** Jeśli drukarka nie wykrywa pendrive – spróbuj innego (niektóre USB 3.0 nie działają).
+> **💡 Wskazówka:** Jeśli drukarka nie wykrywa pendrive'a — sprawdź format (FAT), folder Zebra/appl i nazwę pliku, albo spróbuj innej pamięci.
 
 ---
 
@@ -26793,13 +26837,22 @@ Dla **ZD220/ZD230** (bez wyświetlacza):
 
 **Krok 4:** Przejdź do zakładki **Action**
 
-**Krok 5:** Kliknij **Send File to Printer**
+**Krok 5:** Załaduj etykiety i kliknij **Send file**
 
-**Krok 6:** Wybierz plik firmware (.zpl)
+**Krok 6:** Przyciskiem **...** wskaż rozpakowany plik firmware (.zpl)
 
-**Krok 7:** Kliknij **Send** i poczekaj
+**Krok 7:** Kliknij **Send** i poczekaj — dioda STATUS miga na zielono
 
-**Krok 8:** Drukarka zrestartuje się automatycznie
+**Krok 8:** Drukarka zrestartuje się i wydrukuje etykietę konfiguracyjną (aktualizacja następuje tylko, gdy wersja różni się od zainstalowanej)
+
+### Kopia ustawień przed aktualizacją (ZSU)
+
+W ZSU nie ma funkcji „Store/Restore”. Ustawienia zapiszesz tak (Zebra, artykuł 000014988):
+1. Wybierz drukarkę → **Configure Printer Settings**
+2. Na ostatnim oknie kreatora wybierz **Save Settings To File** → **Finish**
+3. Powstanie plik z komendami ustawień (np. config.zpl)
+
+Po aktualizacji przywrócisz ustawienia, wysyłając ten plik na drukarkę przez **Send file**.
 
 > **⚠️ WAŻNE:** Nie zamykaj ZSU i nie odłączaj drukarki podczas aktualizacji!
 
@@ -26818,28 +26871,26 @@ ZDownloader to oficjalne narzędzie Zebra do aktualizacji firmware.
 
 **Krok 1:** Uruchom ZDownloader
 
-**Krok 2:** Kliknij **Auto-Detect** lub wybierz port ręcznie
+**Krok 2:** **Printer → Auto-Detect** (drukarki USB i Ethernet; drukarkę USB dodasz tylko tak) albo **Printer → Add** (port szeregowy, równoległy, sieć)
 
-**Krok 3:** Po wykryciu drukarki kliknij **Configure**
+**Krok 3:** **File → Select File** — wskaż rozpakowany plik firmware (.zpl); pojawi się w kolumnie **Download File**
 
-**Krok 4:** Przejdź do **Firmware** → **Download Firmware**
+**Krok 4:** **Printer → Download to Selected** (albo przycisk na pasku narzędzi — do wszystkich drukarek z listy)
 
-**Krok 5:** Wybierz plik firmware (.nrd lub .zpl)
-
-**Krok 6:** Kliknij **Download** i poczekaj
+**Krok 5:** Postęp każdej drukarki widzisz w kolumnie **Download Status**
 
 ### Zalety ZDownloader:
-- Pokazuje postęp aktualizacji
-- Obsługuje wiele drukarek jednocześnie
-- Może pobrać firmware bezpośrednio z Zebra
+- Wiele drukarek naraz (Tools → Options → Maximum Simultaneous Downloads)
+- Działa też ze starszymi drukarkami (np. GK420)
+- Zebra zaleca go do drukarek w trybie wymuszonego pobierania firmware (Forced Download)
 
 ---
 
 ## 6. Metoda 4: Przez sieć (Ethernet/WiFi)
 
-### Metoda 4a: FTP
+### FTP
 
-Drukarki Zebra mają wbudowany serwer FTP.
+Drukarki Zebra mają wbudowany serwer FTP (port 21). W drukarkach z UE od sierpnia 2025 (tryb chroniony) FTP jest domyślnie wyłączone.
 
 **Krok 1:** Sprawdź IP drukarki
 
@@ -26851,21 +26902,15 @@ Drukarki Zebra mają wbudowany serwer FTP.
 - Hasło: (puste)
 - Port: 21
 
-**Krok 4:** Skopiuj plik firmware do drukarki
+**Krok 4:** Skopiuj plik firmware do drukarki — w wierszu poleceń:
+
+    ftp 192.168.1.100
+    put V93.21.39Z.zpl
+    bye
 
 **Krok 5:** Drukarka automatycznie zainstaluje firmware i zrestartuje się
 
-### Metoda 4b: Strona www drukarki
-
-Nowsze drukarki (ZD420, ZD620, ZT410, ZT610) mają interfejs www:
-
-**Krok 1:** Wpisz IP drukarki w przeglądarce
-
-**Krok 2:** Przejdź do **Printer Settings** → **Firmware**
-
-**Krok 3:** Kliknij **Choose File** → wybierz firmware
-
-**Krok 4:** Kliknij **Upload** → poczekaj na instalację
+> Zebra nie podaje wgrywania firmware przez stronę www drukarki — strona www służy do podglądu i ustawień.
 
 ---
 
@@ -26881,7 +26926,7 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 ### Przez sieć (raw TCP):
 
-    echo -e "$(cat firmware.zpl)" | nc 192.168.1.100 9100
+    nc 192.168.1.100 9100 < firmware.zpl
 
 ---
 
@@ -26919,11 +26964,11 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 | Przyczyna | Rozwiązanie |
 |-----------|-------------|
-| Zły format | Sformatuj jako FAT32 |
-| Za duży pendrive | Użyj max 32GB |
-| USB 3.0 | Spróbuj USB 2.0 |
-| Plik w folderze | Skopiuj do głównego katalogu |
-| Zły port USB | Użyj portu USB Host (nie Device) |
+| Zły format | Sformatuj w systemie FAT |
+| Plik w złym miejscu | Skopiuj do folderu Zebra/appl |
+| Za długa nazwa pliku | 1–16 znaków, bez podkreśleń |
+| Funkcja wyłączona | Drukarki z UE od 08.2025: włącz USB Mirror w ustawieniach zabezpieczeń |
+| Zły port USB | Użyj portu USB Host (nie Device); ZD220/ZD230 go nie mają |
 
 ### Problem: Aktualizacja się zawiesza
 
@@ -26931,7 +26976,7 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 |-----------|-------------|
 | Uszkodzony plik | Pobierz firmware ponownie |
 | Za mało pamięci | Usuń czcionki/grafiki z drukarki |
-| Zły typ pliku | Użyj .zpl dla ZPL, .nrd dla ZDownloader |
+| Zły plik | Rozpakowany .zpl pod dokładny model (sprawdź gałąź Vxx) |
 
 ### Problem: Drukarka nie włącza się po aktualizacji
 
@@ -26939,8 +26984,18 @@ Otwórz plik firmware (.zpl) w notatniku i wyślij całą zawartość na drukark
 
 Jeśli nadal nie działa:
 1. Odłącz zasilanie na 30 sekund
-2. Przytrzymaj FEED + CANCEL podczas włączania
-3. Drukarka wejdzie w tryb recovery
+2. Uruchom tryb wymuszonego pobierania firmware (Forced Download) — kombinacja zależy od modelu:
+
+| Model | Jak wejść w tryb wymuszonego pobierania? |
+|-------|------------------------------------------|
+| **GK420d/GK420t** | Przy wyłączonej drukarce przytrzymaj FEED i włącz zasilanie; puść FEED, gdy dioda miga na bursztynowo-czerwono |
+| **ZD220/ZD230** | Przytrzymaj FEED przy włączaniu, aż dioda STATUS zacznie migać na przemian bursztynowo i czerwono |
+| **ZD410/ZD420/ZD620** | Przy wyłączonej drukarce przytrzymaj PAUSE + FEED + CANCEL i włącz zasilanie, aż diody STATUS i PAUSE zamigają na pomarańczowo |
+| **ZT411/ZT421** | Przy wyłączonej drukarce przytrzymaj wszystkie trzy przyciski i włącz zasilanie, aż na ekranie pojawi się Forced Download |
+
+3. Wyślij plik firmware programem **ZDownloader**
+
+> W drukarkach w trybie chronionym (UE od 08.2025) tryb wymuszonego pobierania kasuje wszystkie dane i ustawienia użytkownika.
 
 > **🔧 Jeśli recovery nie pomoże:** [Zgłoś do serwisu →](/#formularz)
 
@@ -26999,13 +27054,16 @@ Tak, ale jest to wolne i niezalecane. Lepiej użyj USB lub sieci.
 
 | Model | Aktualna seria firmware | Metody aktualizacji |
 |-------|------------------------|---------------------|
-| **ZD420/ZD421** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZD620/ZD621** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZD220/ZD230** | V84.xx.xxZ | USB, ZSU |
-| **ZT410/ZT420** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **ZT610/ZT620** | V84.xx.xxZ | USB, ZSU, FTP, WWW |
-| **GK420d/GK420t** | V68.xx.xxZ | ZSU, COPY |
-| **GC420d/GC420t** | V68.xx.xxZ | ZSU, COPY |
+| **ZD420/ZD620** | V84.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZD421/ZD621** | V93.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZD220/ZD230** | V89.xx.xxZ | ZSU, ZDownloader (brak USB Host) |
+| **ZT410/ZT420** | V75.xx.xxZ | ZSU, ZDownloader, FTP |
+| **ZT411/ZT421** | V92.xx.xxZ | USB Host, ZSU, ZDownloader, FTP |
+| **ZT610/ZT620** | V80 (do Link-OS 6.8 r1) / V96 (od 6.8 r2) | USB Host, ZSU, ZDownloader, FTP |
+| **GK420d/GK420t** | V61.xx.xxZ | ZSU, ZDownloader, COPY |
+| **GC420d/GC420t** | V71.xx.xxZ | ZSU, ZDownloader, COPY |
+
+Źródło: Zebra, Link-OS 7.4 Release Notes (tabela „Printer Firmware Versions”) i noty wydań G-Series.
 
 ---
 
@@ -27189,8 +27247,8 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
           'Zaakceptuj licencję i zainstaluj program',
           'Podłącz drukarkę kablem USB lub przez sieć',
           'Uruchom ZSU i kliknij Refresh',
-          'Wybierz drukarkę i kliknij Configure Printer Settings',
-          'Skonfiguruj sieć, kalibrację lub inne ustawienia',
+          'Wybierz drukarkę: sieć ustawisz w Configure Printer Connectivity, ustawienia druku w Configure Printer Settings',
+          'Kalibrację uruchomisz w Open Printer Tools → Action → Calibrate Media',
           'Kliknij Apply aby zapisać zmiany'
         ]
       },
@@ -27209,7 +27267,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
         },
         {
           question: 'Jak skonfigurować IP statyczne w drukarce Zebra?',
-          answer: 'W Zebra Setup Utilities wybierz drukarkę, kliknij Configure Printer Settings, przejdź do zakładki Network. Wyłącz DHCP i wpisz: IP Address (np. 192.168.1.100), Subnet Mask (255.255.255.0), Gateway (192.168.1.1). Kliknij Apply.'
+          answer: 'W Zebra Setup Utilities wybierz drukarkę i kliknij Configure Printer Connectivity (osobny przycisk w oknie głównym). Wybierz połączenie przewodowe (Wired), wyłącz DHCP i wpisz: IP Address (np. 192.168.1.100), Subnet Mask (255.255.255.0), Default Gateway (192.168.1.1), a potem wyślij ustawienia do drukarki. Po restarcie dodaj drukarkę w systemie pod nowym adresem IP.'
         },
         {
           question: 'Jak zaktualizować firmware drukarki Zebra przez ZSU?',
@@ -27225,11 +27283,11 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
         },
         {
           question: 'Jak wysłać komendę ZPL przez Zebra Setup Utilities?',
-          answer: 'Wybierz drukarkę → Open Printer Tools → zakładka Direct Communication. Wpisz komendę ZPL (np. ~WC dla strony testowej) i kliknij Send. Zaznacz Enable Bi-directional Communication aby widzieć odpowiedzi drukarki.'
+          answer: 'Wybierz drukarkę i kliknij Open Communication With Printer (osobny przycisk w oknie głównym ZSU). W górnym polu wpisz komendę ZPL lub SGD (np. ~WC — etykieta konfiguracyjna) i kliknij Send To Printer. Odpowiedź drukarki pojawi się w dolnym polu.'
         },
         {
           question: 'Czy TAKMA pomaga w konfiguracji drukarek Zebra zdalnie?',
-          answer: 'Tak, jako autoryzowany serwis Zebra oferujemy bezpłatną pomoc zdalną w konfiguracji drukarek przez Zebra Setup Utilities. Pomagamy klientom z całej Polski - zadzwoń +48 601 619 898.'
+          answer: 'Tak, jako autoryzowany serwis Zebra pomagamy zdalnie w konfiguracji drukarek przez Zebra Setup Utilities. Pomagamy klientom z całej Polski - zadzwoń +48 601 619 898.'
         }
       ]
     },
@@ -27326,8 +27384,10 @@ Po uruchomieniu Zebra Setup Utilities zobaczysz główne okno programu.
 |---------|------|
 | **Lista drukarek** | Wykryte drukarki USB i sieciowe |
 | **Install New Printer** | Dodaj nową drukarkę |
-| **Configure Printer** | Konfiguruj wybraną drukarkę |
-| **Open Printer Tools** | Zaawansowane narzędzia |
+| **Configure Printer Settings** | Ustawienia druku (nośnik, tryb, szerokość) |
+| **Configure Printer Connectivity** | Sieć: przewodowa, Wi-Fi, Bluetooth, IP |
+| **Open Printer Tools** | Narzędzia: kalibracja, wysyłanie plików, etykieta konfiguracyjna |
+| **Open Communication With Printer** | Wysyłanie komend ZPL/SGD i odczyt odpowiedzi |
 | **Refresh** | Odśwież listę drukarek |
 
 ---
@@ -27363,9 +27423,9 @@ Drukarki z DHCP mogą zmieniać IP po restarcie, co powoduje problemy z drukowan
 
 **Krok 1:** Wybierz drukarkę z listy
 
-**Krok 2:** Kliknij **Configure Printer Settings**
+**Krok 2:** Kliknij **Configure Printer Connectivity** (osobny przycisk w oknie głównym — nie zakładka w Configure Printer Settings)
 
-**Krok 3:** Przejdź do zakładki **Network** (lub **Connectivity**)
+**Krok 3:** Wybierz połączenie przewodowe (**Wired**) i wyłącz DHCP
 
 **Krok 4:** Ustaw parametry:
 
@@ -27468,13 +27528,13 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 
 ## 8. Wysyłanie komend ZPL
 
-### Direct Communication:
+### Open Communication With Printer:
 
-**Krok 1:** Wybierz drukarkę → **Open Printer Tools**
+**Krok 1:** Wybierz drukarkę na liście
 
-**Krok 2:** Przejdź do zakładki **Direct Communication**
+**Krok 2:** Kliknij **Open Communication With Printer** (osobny przycisk w oknie głównym)
 
-**Krok 3:** Wpisz komendę ZPL w polu tekstowym
+**Krok 3:** Wpisz komendę ZPL lub SGD w górnym polu
 
 **Krok 4:** Kliknij **Send to Printer**
 
@@ -27484,16 +27544,16 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 |---------|-----------|
 | \`~WC\` | Wydrukuj etykietę konfiguracyjną |
 | \`^XA^JUS^XZ\` | Zapisz ustawienia do pamięci |
-| \`^XA^JUN^XZ\` | Przywróć ustawienia fabryczne |
+| \`^XA^JUF^XZ\` | Przywróć ustawienia fabryczne drukarki |
+| \`^XA^JUN^XZ\` | Przywróć fabryczne ustawienia sieci |
 | \`~HD\` | Wyświetl diagnostic info |
 | \`! U1 getvar "appl.name"\` | Sprawdź wersję firmware |
 | \`! U1 getvar "ip.addr"\` | Sprawdź IP drukarki |
 
 ### Odbieranie odpowiedzi:
 
-1. Zaznacz **Enable Bi-directional Communication**
-2. Wyślij komendę
-3. Odpowiedź pojawi się w polu poniżej
+1. Wyślij komendę (np. \`! U1 getvar "ip.addr"\`)
+2. Odpowiedź drukarki pojawi się w dolnym polu okna
 
 ---
 
@@ -27576,10 +27636,11 @@ Otrzymasz pełną konfigurację drukarki w formacie tekstowym.
 
 | Akcja | Jak zrobić? |
 |-------|-------------|
-| **Szybki test druku** | Direct Comm → \`~WC\` → Send |
-| **Reset do fabrycznych** | Direct Comm → \`^XA^JUN^XZ\` → Send |
-| **Sprawdź IP** | Direct Comm → \`! U1 getvar "ip.addr"\` |
-| **Sprawdź firmware** | Direct Comm → \`! U1 getvar "appl.name"\` |
+| **Szybki test druku** | Open Communication → \`~WC\` → Send |
+| **Reset do fabrycznych** | Open Communication → \`^XA^JUF^XZ\` → Send |
+| **Reset samej sieci** | Open Communication → \`^XA^JUN^XZ\` → Send |
+| **Sprawdź IP** | Open Communication → \`! U1 getvar "ip.addr"\` |
+| **Sprawdź firmware** | Open Communication → \`! U1 getvar "appl.name"\` |
 
 ### Przydatne skróty klawiszowe:
 
@@ -27614,14 +27675,15 @@ Zebra oferuje również inne narzędzia do zarządzania drukarkami:
 |-----------|--------------|-----------|
 | **Zebra Setup Utilities** | Pełna konfiguracja, firmware, ZPL | Windows |
 | **Zebra Browser Print** | Drukowanie z przeglądarki | Windows, Mac, Linux |
-| **Zebra PrintConnect** | Zarządzanie flotą drukarek (enterprise) | Windows |
-| **Link-OS Printer Profile Manager** | Backup/przywracanie profili | Windows |
+| **Zebra PrintConnect** | Druk z aplikacji mobilnych | Android |
+| **Printer Profile Manager Enterprise (PPME)** | Zarządzanie flotą drukarek w firmie: konfiguracja, firmware, profile | Serwer Windows, przeglądarka |
 | **ZebraDesigner 3** | Projektowanie etykiet | Windows |
 
 > **💡 Kiedy wybrać co?**
 > - **ZSU** – pełna konfiguracja pojedynczej drukarki
 > - **Browser Print** – druk z aplikacji webowych
-> - **PrintConnect** – zarządzanie wieloma drukarkami w firmie
+> - **PrintConnect** – druk z urządzeń z Androidem
+> - **PPME** – zarządzanie wieloma drukarkami w firmie
 
 ---
 
@@ -27661,11 +27723,21 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
     title: 'Błąd "Ribbon Out" w drukarce Zebra mimo załadowanej taśmy – jak naprawić? [2026]',
     excerpt: 'Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy? Poradnik: czujnik ribbona, ustawienia trybu druku, czyszczenie, kalibracja. Rozwiązania dla ZD421, ZD621, ZD220, ZD230, ZT411, ZT421.',
     coverImage: '/blog/blad-ribbon-out-drukarka-zebra.jpeg',
+    filmy: [{
+      youtubeId: 'uZ9yX-PrPu0',
+      tytul: 'Błąd Ribbon Out w drukarce Zebra mimo taśmy – 6 przyczyn i szybka naprawa (ZD421t, ZT411, ZD220)',
+      opis: 'Animowany poradnik serwis-zebry.pl: 6 przyczyn błędu Ribbon Out w drukarkach termotransferowych Zebra — tryb Direct Thermal / Thermal Transfer w drukarce i w sterowniku ZDesigner (i alert Ribbon In), taśma ślizgająca się na rolce odbiorczej, taśma niedochodząca do czujnika, odwrotny nawój taśmy (barwnik musi być na zewnątrz rolki, CSO) i jej szerokość, brudny czujnik, kalibracja ręczna z założoną taśmą i reset bez utraty ustawień sieci.',
+      kadr: '/wideo/ribbon-out-zebra.jpg',
+      czas: 'PT3M32S',
+      dodano: '2026-12-02T16:00:00+01:00',
+      podpis: 'Film: błąd Ribbon Out w drukarce Zebra — 6 przyczyn i naprawa (3:32).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-27',
+    updatedAt: '2026-12-02', // film Ribbon Out (uZ9yX-PrPu0) nad punktem 1; 30.11: poprawki wg dokumentacji Zebry
     readingTime: 10,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -27673,7 +27745,7 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
     tags: ['Ribbon Out', 'taśma', 'ribbon', 'błąd', 'czujnik', 'termotransfer', 'ZD421', 'ZD621', 'ZD220', 'ZD230', 'ZT411', 'ZT421', 'troubleshooting'],
     seo: {
       metaTitle: 'Błąd "Ribbon Out" w drukarce Zebra mimo taśmy – jak naprawić? [2026]',
-      metaDescription: 'Drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy? Sprawdź czujnik ribbona, tryb druku, kierunek nawoju. Poradnik dla ZD421, ZD621, ZD220, ZD230, ZT411.',
+      metaDescription: 'Drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy? Sprawdź tryb druku w drukarce i sterowniku, nawój CSO, rolkę odbiorczą, czujnik i kalibrację. Poradnik dla ZD421, ZD621, ZD220, ZD230, ZT411.',
       keywords: [
         'ribbon out zebra',
         'drukarka zebra ribbon out',
@@ -27701,127 +27773,131 @@ Jako **autoryzowany serwis Zebra** (TAKMA, Wrocław) pomożemy Ci:
       ]
     },
     content: `
-**Krótka odpowiedź:** Błąd "Ribbon Out" mimo włożonej taśmy w **80% przypadków** oznacza ustawiony tryb **Direct Thermal** zamiast Thermal Transfer. **Rozwiązanie:** Menu → Print → Print Method → Thermal Transfer, lub wyślij komendę ZPL: \`^XA^MTT^JUS^XZ\`
+**Krótka odpowiedź:** Komunikat **"Ribbon Out"** oznacza, że drukarka pracuje w trybie **Thermal Transfer** i nie wykrywa taśmy barwiącej. Drukujesz **bez taśmy** na etykietach termicznych? Przełącz tryb na **Direct Thermal** — w drukarce (\`^XA^MTD^JUS^XZ\`) **i w sterowniku**. Taśma **jest założona**? Sprawdź, czy jest nawinięta i napięta na rolce odbiorczej, czy ma barwnik na zewnątrz (nawój CSO), wyczyść czujnik i zrób **kalibrację ręczną z założoną taśmą**.
 
-> **⚠️ Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy?** To jeden z najczęstszych problemów w drukarkach termotransferowych Zebra ZD421, ZD621, ZD220, ZD230, ZT411, ZT421, ZT610. Przyczyn może być kilka – od złego trybu druku, przez brudny czujnik, po uszkodzony ribbon.
+> **⚠️ Drukarka Zebra pokazuje "Ribbon Out" mimo włożonej taśmy?** To jeden z najczęstszych problemów w drukarkach termotransferowych Zebra ZD421t, ZD621t, ZD220t, ZD230t, GK420t, ZT411, ZT421 i ZT610. Przyczyn może być kilka — od złego trybu druku w drukarce lub sterowniku, przez źle założoną taśmę i brudny czujnik, po kalibrację zrobioną bez taśmy.
 
 ---
 
-## Statystyki – przyczyny błędu Ribbon Out
+## Jak wygląda błąd Ribbon Out?
 
-- **80%** przypadków – zły tryb druku (Direct Thermal zamiast Thermal Transfer)
-- **10%** przypadków – taśma założona odwrotnie lub nie podłączona do rolki odbiorczej
-- **8%** przypadków – brudny czujnik ribbona
-- **2%** przypadków – uszkodzony czujnik (wymaga serwisu)
+| Drukarka | Sygnał błędu |
+|----------|--------------|
+| **ZD621** (ekran) | Komunikat **RIBBON OUT** na wyświetlaczu |
+| **ZT411 / ZT421 / ZT610** | Komunikat **RIBBON OUT**, dioda STATUS świeci na czerwono, SUPPLIES miga na czerwono |
+| **ZD421t** | Dioda STATUS świeci na czerwono, SUPPLIES miga na czerwono |
+| **ZD220t / ZD230t** | Dioda STATUS miga na czerwono |
+| **GK420t** | Dioda miga na czerwono |
 
 ---
 
 ## Możliwe przyczyny błędu "Ribbon Out"
 
-| Przyczyna | Prawdopodobieństwo | Łatwość naprawy |
+| Przyczyna | Kiedy podejrzewać | Łatwość naprawy |
 |-----------|-------------------|-----------------|
-| **Zły tryb druku (Direct Thermal)** | ⭐⭐⭐⭐⭐ | Łatwa |
-| **Taśma założona odwrotnie** | ⭐⭐⭐⭐ | Łatwa |
-| **Brudny czujnik ribbona** | ⭐⭐⭐⭐ | Łatwa |
-| **Taśma nie na rolce odbiorczej** | ⭐⭐⭐ | Łatwa |
-| **Zły typ taśmy** | ⭐⭐ | Średnia |
-| **Uszkodzony czujnik** | ⭐ | Wymaga serwisu |
+| **Tryb Thermal Transfer przy druku bez taśmy** (w drukarce lub w sterowniku) | Drukujesz na etykietach termicznych bez taśmy | Łatwa |
+| **Taśma ślizga się na rolce odbiorczej** | Błąd pojawia się po kilku etykietach | Łatwa |
+| **Taśma nie dochodzi do czujnika albo się skończyła** | Błąd zaraz po założeniu taśmy | Łatwa |
+| **Odwrotny nawój taśmy (CSI zamiast CSO)** | Nowa taśma, często od innego producenta | Łatwa |
+| **Brudny czujnik taśmy** | Błąd pojawia się sporadycznie | Łatwa |
+| **Kalibracja bez taśmy lub pod inne etykiety** | Błąd po zmianie materiałów | Łatwa |
+| **Uszkodzony czujnik** | Błąd przy każdej taśmie, mimo wszystkich kroków | Wymaga serwisu |
 
 ---
 
-**1. Sprawdź tryb druku (najczęstsza przyczyna!)**
+Wolisz szybką diagnozę na wideo (3:32)? Pokazujemy, jak przełączyć tryb Direct Thermal / Thermal Transfer w drukarce i sterowniku, sprawdzić nawój CSO i rolkę odbiorczą, wyczyścić czujnik i zrobić kalibrację ręczną z założoną taśmą.
 
-*Problem:*
+{{film:uZ9yX-PrPu0}}
 
-Drukarka jest ustawiona na **Direct Thermal** (druk termiczny bezpośredni), a powinna być na **Thermal Transfer** (termotransfer).
+**1. Sprawdź tryb druku — w drukarce i w sterowniku**
 
-W trybie Direct Thermal drukarka **nie szuka taśmy** – drukuje bezpośrednio na etykietach termicznych. Jeśli włożysz taśmę do drukarki w tym trybie, może pokazać "Ribbon Out" lub po prostu ją ignorować.
+*Dwa przypadki:*
+
+- **Drukujesz bez taśmy** na etykietach termicznych, a drukarka zgłasza Ribbon Out → pracuje w trybie **Thermal Transfer** (termotransfer) i czeka na taśmę. Przełącz ją na **Direct Thermal** (druk termiczny).
+- **Drukujesz z taśmą barwiącą** → tryb musi być ustawiony na **Thermal Transfer**. Gdy taśma jest założona, a drukarka pracuje w trybie Direct Thermal, drukarki ZT pokazują ostrzeżenie **RIBBON IN** (taśma założona w trybie druku termicznego).
 
 *Jak sprawdzić tryb druku?*
 
-**Metoda 1: Etykieta konfiguracyjna**
+**Metoda 1: Etykieta konfiguracyjna** — znajdź linię **PRINT METHOD**:
+- **THERMAL-TRANS** — termotransfer (z taśmą)
+- **DIRECT-THERMAL** — druk termiczny (bez taśmy)
 
-Wydrukuj etykietę konfiguracyjną i znajdź linię:
-- **PRINT METHOD: THERMAL-TRANS** ✅ (termotransfer)
-- **PRINT METHOD: DIRECT-THERMAL** ❌ (druk bezpośredni)
+**Metoda 2: Komenda SGD** (Zebra Setup Utilities → Open Communication With Printer):
 
-**Metoda 2: Wyświetlacz (ZD621/ZT411/ZT421/ZT610)**
+    ! U1 getvar "ezpl.print_method"
 
-Menu → Print → Print Method
+Odpowiedź: **"thermal trans"** (termotransfer) albo **"direct thermal"** (druk termiczny).
 
-*Jak zmienić na Thermal Transfer?*
+*Jak zmienić tryb druku?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **Print** → **Print Method**
-2. Wybierz **Thermal Transfer**
-3. Zapisz
+**ZD621, ZT411, ZT421, ZT610, ZT620 (ekran dotykowy):**
+Menu → **Print** → **Print Quality** → **Print Type** → Thermal Transfer albo Direct Thermal
 
-**ZT411/ZT421/ZT610/ZT620:**
-1. Menu → **Print** → **Print Method**
-2. Wybierz **Thermal Trans**
-
-**ZD220/ZD230/ZD421 (bez wyświetlacza - przez ZPL):**
-
-Wyślij komendę ZPL:
+**ZD421, ZD220, ZD230, GK420 (bez wyświetlacza) — komenda ZPL:**
 
     ^XA^MTT^JUS^XZ
 
-Gdzie:
-- **^MTT** = Media Type Thermal Transfer
-- **^JUS** = Zapisz ustawienia
+(termotransfer, druk z taśmą) albo
+
+    ^XA^MTD^JUS^XZ
+
+(druk termiczny, bez taśmy). Gdzie:
+- **^MTT** = Thermal Transfer, **^MTD** = Direct Thermal
+- **^JUS** = zapisz ustawienia na stałe
 
 **Przez Zebra Setup Utilities:**
-1. Otwórz ZSU → wybierz drukarkę
-2. **Configure Printer Settings** → **Media**
-3. **Print Method** → **Thermal Transfer**
-4. **Apply**
+1. Wybierz drukarkę → **Configure Printer Settings**
+2. Przejdź **Next** przez okno rozmiaru etykiety oraz okno prędkości i zaczernienia
+3. W oknie nośnika ustaw **Print Mode**: Thermal Transfer albo Direct Thermal
+4. Dokończ kreator (**Finish**)
 
-> **💡 Wskazówka:** Po zmianie trybu zrób **kalibrację** drukarki!
+**W sterowniku ZDesigner (ważne!):**
+Preferencje drukowania → **Print Options** → **Printing mode**. Ustawienie sterownika nadpisuje ustawienie drukarki — jeśli w sterowniku zostanie Thermal Transfer, błąd wróci przy każdym wydruku z programu, mimo zmiany w menu drukarki.
+
+*Jakie masz etykiety? Test paznokciem:*
+
+Przeciągnij mocno paznokciem po etykiecie:
+- **Czarny ślad** — etykieta termiczna → Direct Thermal, bez taśmy
+- **Brak śladu** — etykieta wymaga taśmy → Thermal Transfer
 
 ---
 
-**2. Sprawdź kierunek założenia taśmy**
+**2. Sprawdź nawój taśmy — barwnik na zewnątrz (CSO)**
 
 *Problem:*
 
-Taśma (ribbon) jest założona **odwrotnie** – stroną barwiącą do góry zamiast do dołu.
+Drukarki Zebra używają taśm z barwnikiem **na zewnątrz rolki** (**CSO – Coated Side Out**). Taśma nawinięta odwrotnie (barwnik do środka, **CSI**) nie pasuje do standardowej drukarki — nie drukuje albo powoduje błędy.
 
-*Jak sprawdzić?*
+- **GK420t, ZD220t, ZD230t, ZT230** — wyłącznie taśma z barwnikiem na zewnątrz
+- **ZD421t, ZD621t** — taśmy Zebra z barwnikiem na zewnątrz
+- **ZT411, ZT421, ZT510, ZT610, ZT620** — standardowo barwnik na zewnątrz; taśmę z barwnikiem do środka założysz tylko po zamontowaniu opcjonalnego trzpienia
 
-**Test naklejki:**
-1. Odwiń kawałek taśmy
-2. Przyklej kawałek taśmy klejącej (np. scotch) do **zewnętrznej strony**
-3. Odklej
-4. Jeśli na taśmie klejącej **jest barwnik** – ta strona powinna być **skierowana do etykiety**
+*Test przylepny (procedura Zebry):*
+1. Przyklej róg etykiety do **zewnętrznej strony** rolki taśmy
+2. Oderwij etykietę
+3. **Barwnik na etykiecie** = barwnik na zewnątrz — taśma pasuje
+4. **Brak barwnika** = barwnik jest w środku — powtórz test na drugiej stronie dla pewności
 
-*Prawidłowe założenie:*
-
-| Model | Strona barwiąca |
-|-------|-----------------|
-| **ZD421t/ZD621t** | W DÓŁ (do etykiety) |
-| **ZD220/ZD230** | W DÓŁ (do etykiety) |
-| **ZT411/ZT421/ZT610/ZT620** | W DÓŁ (do etykiety) |
-| **ZT230/ZT510** | W DÓŁ (do etykiety) |
+*Test zarysowania (gdy nie masz pod ręką etykiet):*
+Odwiń kawałek taśmy, połóż go zewnętrzną stroną na kartce papieru i zarysuj paznokciem od wewnątrz. Ślad na kartce = barwnik na zewnątrz.
 
 *Typy nawoju taśmy:*
 
-| Typ | Opis | Zastosowanie |
-|-----|------|--------------|
-| **CSI (Coated Side In)** | Barwnik wewnątrz rolki | Większość drukarek Zebra |
-| **CSO (Coated Side Out)** | Barwnik na zewnątrz | Niektóre starsze modele |
+| Typ | Opis | Drukarki Zebra |
+|-----|------|----------------|
+| **CSO (Coated Side Out)** | Barwnik na zewnątrz rolki | **Standard w drukarkach Zebra** |
+| **CSI (Coated Side In)** | Barwnik wewnątrz rolki | Tylko ZT411, ZT421, ZT510, ZT610, ZT620 z opcjonalnym trzpieniem |
 
-> **⚠️ WAŻNE:** Sprawdź specyfikację swojej drukarki – większość Zebra wymaga **CSI** (barwnik wewnątrz).
+> **💡 Zasada:** Strona z barwnikiem zawsze dotyka etykiety.
 
 ---
 
-**3. Wyczyść czujnik ribbona**
+**3. Wyczyść czujnik taśmy**
 
 *Gdzie jest czujnik?*
 
-Czujnik ribbona znajduje się zazwyczaj:
-- **ZD421t/ZD621t/ZD220/ZD230:** Pod mechanizmem głowicy, z przodu
-- **ZT411/ZT421/ZT610/ZT620:** Przy wałku napędowym taśmy
-- **ZT230/ZT510:** Pod pokrywą, obok głowicy
+- **Drukarki biurkowe (ZD421t, ZD621t, ZD220t, ZD230t, GK420t):** czujnik jest w mechanizmie głowicy (w GK420t niewidoczny bez rozkręcania). Koniec taśmy drukarka rozpoznaje po **odblaskowym odcinku** na końcu taśm Zebra.
+- **Drukarki przemysłowe ZT:** czujnik jest przy głowicy, od strony wewnętrznej ściany mechanizmu — taśma musi przechodzić pod głowicą aż do tej ściany, inaczej czujnik jej nie widzi.
 
 *Jak wyczyścić?*
 
@@ -27829,100 +27905,103 @@ Czujnik ribbona znajduje się zazwyczaj:
 
 **Krok 2:** Otwórz pokrywę i wyjmij taśmę
 
-**Krok 3:** Zlokalizuj czujnik (mały element optyczny)
+**Krok 3:** Przedmuchaj okolice głowicy i czujników **sprężonym powietrzem z puszki** (nie używaj kompresora)
 
-**Krok 4:** Przetrzyj czujnik:
-- **Suchą** ściereczką bezpyłową
-- Lub **alkoholem izopropylowym (IPA 99%)** na patyczku
+**Krok 4:** Widoczny czujnik przetrzyj wacikiem **lekko** zwilżonym **alkoholem izopropylowym** (Zebra zaleca czystość min. 99,7%)
 
-**Krok 5:** Poczekaj 2 minuty na wyschnięcie
+**Krok 5:** Poczekaj, aż alkohol **całkowicie odparuje** — zbyt mokry wacik wydłuża schnięcie
 
 **Krok 6:** Załóż taśmę i włącz drukarkę
 
-> **💡 Wskazówka:** Czyść czujnik ribbona przy każdej wymianie taśmy – kurz i resztki barwnika mogą zakłócać odczyt.
+> **💡 Wskazówka:** Przy wymianie taśmy przedmuchaj okolice głowicy — pył z etykiet i drobinki barwnika zakłócają odczyt czujnika.
 
 ---
 
-**4. Sprawdź czy taśma jest na rolce odbiorczej**
+**4. Sprawdź założenie taśmy i rolkę odbiorczą**
 
 *Problem:*
 
-Taśma jest włożona, ale **nie jest nawinięta na rolkę odbiorczą** (take-up spindle).
+Taśma jest włożona, ale **nie jest nawinięta na rolkę odbiorczą** (take-up) albo ślizga się na niej — wtedy błąd pojawia się dopiero po kilku etykietach.
 
 *Rozwiązanie:*
 
-1. Odwiń ~20 cm taśmy z rolki
-2. Przełóż przez głowicę drukującą
-3. **Nawiń na rolkę odbiorczą** (2-3 obroty)
-4. Upewnij się, że taśma jest naprężona
-5. Zamknij pokrywę
+1. Odwiń ok. 20 cm taśmy z rolki
+2. Przełóż ją pod głowicą drukującą
+3. **Przymocuj do rolki odbiorczej** i nawiń kilka obrotów
+4. Upewnij się, że taśma jest **równo naprężona**, bez fałd
+5. W drukarkach ZT dosuń rolkę taśmy do końca trzpienia — taśma musi przechodzić pod głowicą aż do wewnętrznej ściany drukarki
+6. Zamknij pokrywę
+
+> **💡 Koniec rolki:** W drukarkach biurkowych odblaskowy odcinek na końcu taśmy Zebra oznacza, że taśma się skończyła — wtedy Ribbon Out jest prawidłowym komunikatem.
 
 ### Schemat prowadzenia taśmy:
 
     Rolka z taśmą (Supply)
            ↓
-    [Przez głowicę drukującą]
+    [Pod głowicą drukującą]
            ↓
     Rolka odbiorcza (Take-up)
 
 ---
 
-**5. Sprawdź typ i szerokość taśmy**
+**5. Sprawdź szerokość i typ taśmy**
 
-*Problem:*
+Zebra zaleca, aby taśma była **co najmniej tak szeroka jak etykieta** (razem z podkładem). Węższa taśma odsłania głowicę i przyspiesza jej zużycie.
 
-Taśma jest **za wąska** lub **niekompatybilna** z drukarką.
+*Szerokość taśmy wg specyfikacji Zebra:*
 
-*Minimalna szerokość taśmy:*
-
-| Model | Min. szerokość taśmy |
-|-------|---------------------|
-| **ZD421t/ZD621t** | Min. 33 mm |
-| **ZD220/ZD230** | Min. 33 mm |
-| **ZT411/ZT421** | Min. 25 mm (zależnie od czujnika) |
-| **ZT610/ZT620** | Min. 25 mm |
-| **ZT230/ZT510** | Min. 25 mm |
+| Model | Szerokość taśmy |
+|-------|-----------------|
+| **ZD421t / ZD621t** | 33–110 mm |
+| **ZD220t / ZD230t** | 33–110 mm |
+| **GK420t** | 33,8–109 mm |
+| **ZT230** | 51–110 mm |
+| **ZT411** | 51–110 mm |
+| **ZT421** | 51–174 mm |
+| **ZT510** | 20–110 mm |
+| **ZT610** | 20–110 mm |
+| **ZT620** | 51–170 mm |
 
 *Typy taśmy:*
 
 | Typ | Zastosowanie | Trwałość |
 |-----|--------------|----------|
-| **Wax** | Papier matowy, zwykłe etykiety | Niska |
-| **Wax/Resin** | Papier powlekany, syntetyczne | Średnia |
-| **Resin** | Folia, plastik, wysoka odporność | Wysoka |
-
-> **⚠️ UWAGA:** Użycie zbyt wąskiej taśmy może powodować błąd "Ribbon Out" – czujnik nie wykrywa taśmy.
+| **Wax** (woskowa) | Papier matowy, zwykłe etykiety | Niska |
+| **Wax/Resin** (woskowo-żywiczna) | Papier powlekany, syntetyczne | Średnia |
+| **Resin** (żywiczna) | Folia, plastik, wysoka odporność | Wysoka |
 
 ---
 
-**6. Kalibracja czujnika ribbona**
+**6. Kalibracja czujników — z założoną taśmą**
 
 *Kiedy kalibrować?*
 
-- Po zmianie typu taśmy
+- Po zmianie taśmy lub etykiet
 - Po czyszczeniu czujnika
-- Gdy błąd "Ribbon Out" pojawia się sporadycznie
+- Gdy drukarkę skalibrowano **bez taśmy** albo pod inne materiały
+
+> **⚠️ WAŻNE:** Kalibruj zawsze **z założoną taśmą i etykietami**. Drukarka skalibrowana bez taśmy potrafi zgłaszać Ribbon Out mimo prawidłowo założonej taśmy.
 
 *Jak skalibrować?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **Print** → **Sensors** → **Manual Calibration**
-2. Postępuj zgodnie z poleceniami kreatora — drukarka skalibruje czujnik nośnika i taśmy
+**ZD421 / ZD621 — kalibracja ręczna (czujnik etykiet i taśmy):**
+Przytrzymaj jednocześnie **PAUSE + FEED + CANCEL** przez 2 sekundy.
+(Samo **PAUSE + CANCEL** uruchamia SmartCal, który kalibruje czujnik etykiet — nie taśmy.)
 
-**ZD421 (bez wyświetlacza):**
-Przytrzymaj **PAUSE + CANCEL** przez 2 sekundy albo wyślij komendę: ~JC
+**ZD621 (ekran dotykowy):**
+Menu → **Print** → **Sensors** → **Manual Calibration** — postępuj według poleceń na ekranie.
 
-**ZD220/ZD230:**
-Przy włączonej drukarce przytrzymaj **FEED**: po pierwszym mignięciu trzymaj dalej i puść zaraz po serii dwóch mignięć. Możesz też wysłać komendę: ~JC
+**ZT411 / ZT421 / ZT610 / ZT620 (ekran dotykowy):**
+Menu → **Print** → **Sensors** → **Manual Calibration** → **Start Calibration**. W ZT610 i ZT620 możesz też przytrzymać **PAUSE + FEED + CANCEL** przez 2 sekundy.
 
-**ZT411/ZT421/ZT610/ZT620 (ekran dotykowy):**
-1. Menu → **Print** → **Sensors** → **Manual Calibration** → **Start Calibration**
+**ZD220 / ZD230 / GK420t:**
+Wyślij komendę ZPL \`~JC\` (np. przez Zebra Setup Utilities).
 
 **Komenda ZPL (uniwersalna):**
 
     ~JC
 
-Ta komenda uruchamia pełną kalibrację czujników.
+Według dokumentacji Zebry \`~JC\` mierzy długość etykiety i ustawia czujniki **nośnika i taśmy**.
 
 ---
 
@@ -27930,47 +28009,55 @@ Ta komenda uruchamia pełną kalibrację czujników.
 
 *Kiedy resetować?*
 
-Gdy inne metody nie pomagają – reset przywraca domyślne ustawienia czujników.
+Gdy kalibracja nie pomaga — przy złej kalibracji Zebra zaleca przywrócić ustawienia domyślne i powtórzyć kalibrację ręczną.
 
 *Jak zresetować?*
 
-**ZD621 (z wyświetlaczem):**
-1. Menu → **System** → **Factory Defaults**
-2. Potwierdź
+**ZD621 (ekran):** Menu → **System** → **Settings** → **Restore Defaults** → **Printer**
+
+**ZT411 / ZT421 / ZT610:** Menu → **System** → **Settings** → **Restore Defaults** → **Restore Printer**
 
 **ZD421 (bez wyświetlacza):**
-Wyłącz drukarkę, przytrzymaj PAUSE + FEED i włącz zasilanie
+Wyłącz drukarkę, przytrzymaj **PAUSE + FEED** i włącz zasilanie. (PAUSE + CANCEL przy włączaniu resetuje ustawienia sieci.)
 
-**ZD220/ZD230:**
-Przy włączonej drukarce przytrzymaj FEED i puść zaraz po serii trzech mignięć
+**ZD220 / ZD230:**
+Przy włączonej drukarce przytrzymaj **FEED** i puść zaraz po serii trzech mignięć.
 
 **Komenda ZPL:**
 
-    ^XA^JUN^XZ
+    ^XA^JUF^XZ
 
-> **⚠️ UWAGA:** Reset kasuje WSZYSTKIE ustawienia! Po resecie musisz ponownie skonfigurować drukarkę.
+a potem zapis:
+
+    ^XA^JUS^XZ
+
+\`^JUF\` przywraca ustawienia fabryczne drukarki bez zmiany ustawień sieci (\`^XA^JUN^XZ\` resetuje tylko sieć). Bez \`^JUS\` przywrócone ustawienia znikną po wyłączeniu drukarki.
+
+> **⚠️ UWAGA:** Reset kasuje ustawienia drukarki (oprócz sieci). Po resecie ustaw tryb druku i zrób kalibrację ręczną z założoną taśmą.
 
 ---
 
 **8. Diagnostyka zaawansowana**
 
-*Sprawdź status czujnika ribbona:*
+*Sprawdź błędy drukarki:*
 
-Wyślij komendę ZPL:
+Wyślij komendę (Zebra Setup Utilities → Open Communication With Printer):
 
-    ! U1 getvar "device.sensor.ribbon"
+    ~HQES
 
-Odpowiedź:
-- **"ok"** – czujnik widzi taśmę
-- **"out"** – czujnik nie widzi taśmy
+W odpowiedzi linia **ERRORS** z wartością **00000002** oznacza Ribbon Out (brak taśmy).
 
 *Sprawdź tryb druku:*
 
-    ! U1 getvar "media.type"
+    ! U1 getvar "ezpl.print_method"
 
 Odpowiedź:
-- **"thermal-transfer"** – tryb termotransferowy ✅
-- **"direct-thermal"** – tryb bezpośredni (zmień!)
+- **"thermal trans"** — termotransfer ✅ (druk z taśmą)
+- **"direct thermal"** — druk termiczny (bez taśmy)
+
+*Profil czujników:*
+
+Komenda \`~JG\` drukuje profil czujników. W ZT610 i ZT620 wykres pokazuje linię **RIBBON** i próg **OUT** — przydaje się przy diagnozie w serwisie.
 
 ---
 
@@ -27983,11 +28070,11 @@ Odpowiedź:
 | **Błąd przy każdej taśmie** | Niezależnie od typu i producenta |
 | **Błąd po czyszczeniu** | Czujnik wyczyszczony, ale błąd pozostaje |
 | **Sporadyczne błędy** | Czasem działa, czasem nie (luźne połączenie) |
-| **Brak reakcji na kalibrację** | Kalibracja nie pomaga |
+| **Brak reakcji na kalibrację** | Kalibracja ręczna i reset nie pomagają |
 
 *Rozwiązanie:*
 
-Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
+Czujnik taśmy można wymienić – to stosunkowo tania naprawa.
 
 > **🔧 Zgłoś do serwisu:** [Formularz naprawy →](/#formularz)
 
@@ -27997,11 +28084,12 @@ Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
 
 | Problem | Sprawdź | Rozwiązanie |
 |---------|---------|-------------|
-| Ribbon Out zaraz po włożeniu taśmy | Tryb druku | Zmień na Thermal Transfer |
-| Ribbon Out po kilku etykietach | Naprężenie taśmy | Sprawdź rolkę odbiorczą |
+| Ribbon Out przy druku bez taśmy | Tryb druku w drukarce i sterowniku | Direct Thermal (\`^XA^MTD^JUS^XZ\`) |
+| Ribbon Out zaraz po włożeniu taśmy | Nawój, prowadzenie taśmy, kalibracja | Barwnik na zewnątrz, taśma pod głowicą do końca, kalibracja ręczna |
+| Ribbon Out po kilku etykietach | Naprężenie taśmy | Nawiń taśmę na rolkę odbiorczą |
 | Ribbon Out sporadycznie | Czujnik | Wyczyść czujnik |
-| Ribbon Out z każdą taśmą | Czujnik/tryb | Reset + kalibracja |
-| Ribbon Out tylko z wąską taśmą | Szerokość | Użyj szerszej taśmy |
+| Ribbon Out z każdą taśmą | Kalibracja, czujnik | Reset + kalibracja ręczna z taśmą, potem serwis |
+| RIBBON IN (ZT) | Tryb druku | Thermal Transfer przy druku z taśmą |
 
 ---
 
@@ -28009,30 +28097,36 @@ Czujnik ribbona można wymienić – to stosunkowo tania naprawa.
 
 ### Dlaczego drukarka Zebra pokazuje Ribbon Out mimo włożonej taśmy?
 
-W **80% przypadków** przyczyną jest ustawiony tryb **Direct Thermal** zamiast Thermal Transfer. W tym trybie drukarka ignoruje taśmę i zgłasza błąd. Zmień tryb: Menu → Print → Print Method → Thermal Transfer lub wyślij komendę ZPL: \`^XA^MTT^JUS^XZ\`
+Najczęściej taśma nie jest nawinięta i napięta na rolce odbiorczej, ma barwnik po złej stronie (drukarki Zebra wymagają nawoju CSO — barwnik na zewnątrz), nie dochodzi pod głowicą do czujnika albo drukarkę skalibrowano bez taśmy. Sprawdź założenie taśmy, wyczyść czujnik i zrób kalibrację ręczną z założoną taśmą (\`~JC\`).
+
+### Drukuję bez taśmy, a drukarka pokazuje Ribbon Out — co zrobić?
+
+Drukarka pracuje w trybie Thermal Transfer i czeka na taśmę. Przełącz tryb na Direct Thermal: Menu → Print → Print Quality → Print Type (ZD621, ZT411) albo komendą ZPL \`^XA^MTD^JUS^XZ\`. Zmień tryb również w sterowniku (Preferencje drukowania → Print Options → Printing mode) — ustawienie sterownika nadpisuje drukarkę.
 
 ### Jak zmienić tryb druku z Direct Thermal na Thermal Transfer?
 
-**Z wyświetlaczem (ZD621, ZT411):** Menu → Print → Print Method → Thermal Transfer
+**Z wyświetlaczem (ZD621, ZT411, ZT421, ZT610):** Menu → Print → Print Quality → Print Type → Thermal Transfer
 
-**Bez wyświetlacza (ZD220, ZD230, ZD421):** Wyślij komendę ZPL przez Zebra Setup Utilities: \`^XA^MTT^JUS^XZ\`
+**Bez wyświetlacza (ZD220, ZD230, ZD421, GK420):** Wyślij komendę ZPL przez Zebra Setup Utilities: \`^XA^MTT^JUS^XZ\`
 
-### Jak sprawdzić czy taśma jest założona prawidłowo?
+Pamiętaj o tym samym ustawieniu w sterowniku ZDesigner.
 
-**Test naklejki:** Przyklej taśmę klejącą do zewnętrznej strony ribbona i odklej. Jeśli na taśmie klejącej jest barwnik – ta strona powinna być skierowana **w dół do etykiety**. Większość drukarek Zebra wymaga taśmy CSI (Coated Side In).
+### Jak sprawdzić, czy taśma jest założona prawidłowo?
 
-### Jak wyczyścić czujnik ribbona w drukarce Zebra?
+**Test przylepny:** Przyklej róg etykiety do zewnętrznej strony rolki taśmy i oderwij. Jeśli na etykiecie jest barwnik — taśma ma barwnik na zewnątrz (CSO), czyli taki, jakiego wymagają drukarki Zebra. Strona z barwnikiem musi dotykać etykiety.
+
+### Jak wyczyścić czujnik taśmy w drukarce Zebra?
 
 1. Wyłącz drukarkę i odłącz zasilanie
 2. Otwórz pokrywę i wyjmij taśmę
-3. Zlokalizuj czujnik (mały element optyczny pod głowicą)
-4. Przetrzyj alkoholem izopropylowym (IPA 99%) na patyczku
-5. Poczekaj 2 minuty na wyschnięcie
+3. Przedmuchaj okolice głowicy sprężonym powietrzem z puszki
+4. Widoczny czujnik przetrzyj wacikiem lekko zwilżonym alkoholem izopropylowym (min. 99,7%)
+5. Poczekaj, aż alkohol całkowicie odparuje
 6. Załóż taśmę i włącz drukarkę
 
 ### Jaka szerokość taśmy do drukarki Zebra ZD421 / ZD621?
 
-Drukarki ZD421 i ZD621 obsługują taśmy o szerokości **33-110 mm**. Taśma powinna być **szersza niż etykieta** o minimum 5 mm, aby zapewnić pełne pokrycie wydruku.
+Drukarki ZD421t i ZD621t obsługują taśmy o szerokości **33–110 mm**. Taśma powinna być **co najmniej tak szeroka jak etykieta** (z podkładem) — węższa przyspiesza zużycie głowicy.
 
 ### Czy mogę drukować bez taśmy w drukarce Zebra?
 
@@ -28044,15 +28138,20 @@ Tak, ale tylko na **etykietach termicznych** (z powłoką termoczułą) w trybie
 
 ### Czy mogę użyć taśmy innego producenta niż Zebra?
 
-Tak, ale upewnij się że:
-- Szerokość jest odpowiednia dla drukarki
-- Typ nawoju (CSI/CSO) pasuje do modelu
+Tak, ale upewnij się, że:
+- Szerokość jest odpowiednia dla drukarki i etykiety
+- Taśma ma barwnik na zewnątrz (CSO)
+- W drukarkach biurkowych ma odblaskowy odcinek na końcu — po nim drukarka rozpoznaje koniec taśmy
 - Jakość jest wystarczająca (tanie taśmy = słaba jakość druku)
 
 ### Co oznacza CSI i CSO w taśmach termotransferowych?
 
-- **CSI (Coated Side In)** – barwnik wewnątrz rolki, **wymagany przez większość drukarek Zebra**
-- **CSO (Coated Side Out)** – barwnik na zewnątrz rolki, dla niektórych starszych modeli
+- **CSO (Coated Side Out)** – barwnik na zewnątrz rolki, **standard w drukarkach Zebra**
+- **CSI (Coated Side In)** – barwnik wewnątrz rolki; w drukarkach Zebra tylko w ZT411, ZT421, ZT510, ZT610 i ZT620 z opcjonalnym trzpieniem
+
+### Co oznacza komunikat RIBBON IN?
+
+Taśma jest założona, ale drukarka pracuje w trybie druku termicznego (Direct Thermal). Jeśli drukujesz z taśmą, przełącz tryb na Thermal Transfer.
 
 ### Ile kosztuje wymiana czujnika ribbona w drukarce Zebra?
 
@@ -28060,7 +28159,7 @@ Orientacyjnie **200-400 zł** za część + robociznę. W autoryzowanym serwisie
 
 ### Błąd Ribbon Out pojawia się po kilku etykietach – co robić?
 
-Sprawdź czy taśma jest prawidłowo podłączona do **rolki odbiorczej** (take-up spindle). Jeśli taśma nie nawija się, czujnik po chwili zgłosi błąd. Upewnij się też, że naprężenie taśmy jest prawidłowe.
+Sprawdź, czy taśma jest prawidłowo przymocowana do **rolki odbiorczej** (take-up) i równo naprężona. Jeśli taśma się ślizga, czujnik po chwili zgłosi błąd.
 
 ---
 
@@ -28068,13 +28167,13 @@ Sprawdź czy taśma jest prawidłowo podłączona do **rolki odbiorczej** (take-
 
 | # | Krok | Sprawdzone? |
 |---|------|-------------|
-| 1 | Sprawdź tryb druku (Thermal Transfer) | ⬜ |
-| 2 | Sprawdź kierunek taśmy (barwnik w dół) | ⬜ |
-| 3 | Sprawdź czy taśma jest na rolce odbiorczej | ⬜ |
-| 4 | Wyczyść czujnik ribbona | ⬜ |
+| 1 | Sprawdź tryb druku w drukarce i w sterowniku | ⬜ |
+| 2 | Sprawdź nawój taśmy (barwnik na zewnątrz, do etykiety) | ⬜ |
+| 3 | Sprawdź, czy taśma jest na rolce odbiorczej i napięta | ⬜ |
+| 4 | Wyczyść czujnik taśmy | ⬜ |
 | 5 | Sprawdź szerokość taśmy | ⬜ |
-| 6 | Skalibruj drukarkę (~JC) | ⬜ |
-| 7 | Reset do fabrycznych (^JUN) | ⬜ |
+| 6 | Zrób kalibrację ręczną z założoną taśmą (~JC) | ⬜ |
+| 7 | Reset do fabrycznych (^JUF + ^JUS) i ponowna kalibracja | ⬜ |
 | 8 | **Jeśli błąd pozostaje → SERWIS** | ⬜ |
 
 ---
@@ -28089,7 +28188,7 @@ Błąd "Ribbon Out" nie ustępuje mimo wszystkich prób w Twojej drukarce Zebra 
 
 Jako **autoryzowany serwis Zebra** pomożemy Ci:
 - Zdiagnozować problem zdalnie
-- Wymienić czujnik ribbona
+- Wymienić czujnik taśmy
 - Skonfigurować drukarkę
 - Dobrać odpowiednią taśmę
 `
@@ -30067,7 +30166,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
     tags: ['GK420d', 'GK420t', 'GC420d', 'GC420t', 'GX420d', 'GX420t', 'G-Series', 'serwis', 'naprawa', 'diagnostyka', 'LED', 'głowica', 'wałek dociskowy', 'konserwacja', 'kalibracja'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra GK420/GC420 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Serwis Zebra GK420/GC420: diagnostyka LED, kalibracja, wymiana głowicy 250-400 zł. Czerwona dioda? Poradnik krok po kroku. GK420d, GK420t, GC420. Odbiór 24h.',
+      metaDescription: 'Serwis Zebra GK420/GC420: diagnostyka LED, kalibracja, wymiana głowicy 510-590 zł. Czerwona dioda? Poradnik krok po kroku. GK420d, GK420t, GC420. Odbiór 24h.',
       keywords: [
         'serwis zebra gk420',
         'naprawa zebra gk420',
@@ -30128,7 +30227,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
-          answer: 'Koszt naprawy GK420 zależy od usterki: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana głowicy 250-400 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy GK420 zależy od usterki: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jak często czyścić głowicę w drukarce GK420?',
@@ -30165,7 +30264,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra serii G** (GK420, GC420, GX420) to jedne z najpopularniejszych modeli biurkowych, wciąż używane w tysiącach firm. **Czerwona dioda** najczęściej oznacza brak etykiet lub otwartą pokrywę. **Koszt naprawy**: od 80 zł (czyszczenie) do 400 zł (wymiana głowicy). **Kalibracja**: FEED przytrzymaj → 2 migania → zwolnij. Jako [autoryzowany serwis drukarek Zebra](/serwis-drukarek-zebra) naprawiamy wszystkie modele serii G z **12-miesięczną gwarancją**.
+> **🎯 Szybka odpowiedź:** Drukarki **Zebra serii G** (GK420, GC420, GX420) to jedne z najpopularniejszych modeli biurkowych, wciąż używane w tysiącach firm. **Czerwona dioda** najczęściej oznacza brak etykiet lub otwartą pokrywę. **Koszt naprawy**: od 80 zł (czyszczenie) do 590 zł (wymiana głowicy). **Kalibracja**: FEED przytrzymaj → 2 migania → zwolnij. Jako [autoryzowany serwis drukarek Zebra](/serwis-drukarek-zebra) naprawiamy wszystkie modele serii G z **12-miesięczną gwarancją**.
 
 ## TL;DR - Serwis Zebra GK420/GC420
 
@@ -30175,7 +30274,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
 | **Kalibracja** | FEED przytrzymaj → 2 migania → zwolnij |
 | **Reset fabryczny** | FEED przytrzymaj → 4 migania → zwolnij |
 | **Czyszczenie głowicy** | Po każdej rolce etykiet, IPA 90% |
-| **Wymiana głowicy** | 250-400 zł (część + usługa) |
+| **Wymiana głowicy** | 510-590 zł (część + usługa) |
 | **[Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe)** | 120-180 zł |
 | **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
 | **Gwarancja naprawy** | 12 miesięcy |
@@ -30251,7 +30350,7 @@ Wydruk zbyt jasny, kody kreskowe nie skanują się.
 |-----------|-------------|-------|
 | Zabrudzona głowica | Wyczyść IPA 90% | Bezpłatnie |
 | Zbyt niska temperatura | Zwiększ Darkness | Bezpłatnie |
-| Zużyta głowica | Wymiana w serwisie | 250-400 zł |
+| Zużyta głowica | Wymiana w serwisie | 510-590 zł |
 | Niewłaściwe etykiety | Użyj oryginalnych Zebra | - |
 | Zasilacz 70W w GX | Wymień na 100W | 150-200 zł |
 
@@ -30275,7 +30374,7 @@ Oznaczają uszkodzone elementy grzejne głowicy.
 | 2 | Powtórz czyszczenie 2-3x | Sprawdź czy linie znikły |
 | 3 | Jeśli linie pozostają | **Wymiana głowicy** |
 
-**Koszt wymiany głowicy GK420/GC420:** 250-400 zł (część + usługa + kalibracja)
+**Koszt wymiany głowicy GK420/GC420:** 510-590 zł (część + usługa + kalibracja)
 
 > **🛒 Kup głowicę online:** [Głowice do GK420/GC420](/sklep/glowice/drukarki-biurkowe/zebra-gk420t) - oryginalne części Zebra z gwarancją
 
@@ -30426,7 +30525,7 @@ Wydruk przesuwa się między etykietami.
 |--------|-------------|-----------|
 | Czyszczenie + konserwacja | 80-150 zł | 3 mies. |
 | Wymiana wałka dociskowego | 120-180 zł | 12 mies. |
-| Wymiana głowicy 203 DPI | 250-400 zł | 6 mies. |
+| Wymiana głowicy 203 DPI | 510-590 zł | 6 mies. |
 | Naprawa płyty głównej | 350-500 zł | 12 mies. |
 | Wymiana silnika | 200-350 zł | 12 mies. |
 | Wymiana czujników | 150-250 zł | 12 mies. |
@@ -30493,7 +30592,7 @@ Oddaj do serwisu gdy:
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** z całej Polski
+- ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra
 - ✅ **Gwarancja 12 miesięcy** na naprawę
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -30541,7 +30640,7 @@ Rozwiązanie: załaduj etykiety, zamknij pokrywę do kliknięcia, wykonaj kalibr
 
 ### Ile kosztuje wymiana głowicy w GK420?
 
-Wymiana głowicy w GK420/GC420/GX420 kosztuje **250-400 zł netto** (część + usługa + kalibracja). Gwarancja na głowicę: 6 miesięcy. [Sprawdź pełny cennik →](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
+Wymiana głowicy w GK420/GC420/GX420 kosztuje **510-590 zł netto** (część + usługa + kalibracja). Gwarancja na głowicę: 6 miesięcy. [Sprawdź pełny cennik →](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
 
 ### Czy warto naprawiać starą drukarkę GK420?
 
@@ -30963,7 +31062,7 @@ Oddaj do serwisu gdy:
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** z całej Polski
+- ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra (baterie, głowice, moduły)
 - ✅ **Gwarancja 12 miesięcy** na naprawę
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -31076,7 +31175,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD621?',
-          answer: 'Koszt naprawy Zebra ZD621 zależy od usterki: wymiana głowicy 203dpi: 480-530 zł netto, głowicy 300dpi: 850-920 zł netto, naprawa mechanizmu: 200-400 zł, czyszczenie i kalibracja: 100-150 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD621 zależy od usterki: wymiana głowicy 203dpi: 570-600 zł netto, głowicy 300dpi: 1110-1140 zł netto, naprawa mechanizmu: 200-400 zł, czyszczenie i kalibracja: 100-150 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jaka jest różnica między Zebra ZD620 a ZD621?',
@@ -31117,7 +31216,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** **Zebra ZD620** i **ZD621** to drukarki premium klasy desktop z wyświetlaczem dotykowym i Link-OS. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **PRINTHEAD OVER TEMP** (przegrzanie), **CUT ERROR** (zablokowana gilotyna). Koszt naprawy: od **100 zł** (czyszczenie) do **920 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](/zgloszenie)
+> **🎯 Szybka odpowiedź:** **Zebra ZD620** i **ZD621** to drukarki premium klasy desktop z wyświetlaczem dotykowym i Link-OS. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **PRINTHEAD OVER TEMP** (przegrzanie), **CUT ERROR** (zablokowana gilotyna). Koszt naprawy: od **100 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](/zgloszenie)
 
 ## TL;DR - Serwis ZD620/ZD621 w pigułce
 
@@ -31129,11 +31228,11 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
 | HEAD OPEN | Otwarta pokrywa | ✅ Zamknij | Bezpłatnie |
 | PRINTHEAD OVER TEMP | Przegrzanie głowicy | ✅ Poczekaj | Bezpłatnie |
 | PRINTHEAD UNDER TEMP | Za zimna głowica | ✅ Rozgrzej | Bezpłatnie |
-| PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 480-920 zł |
+| PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 570-1140 zł |
 | CUT ERROR | Zablokowana gilotyna | ❌ Serwis | 200-400 zł |
 | OUT OF MEMORY | Pełna pamięć | ✅/❌ | 0-150 zł |
-| Blady wydruk | Brudna/zużyta głowica | ✅/❌ | 0-920 zł |
-| Białe pionowe linie | Uszkodzona głowica | ❌ Serwis | 480-920 zł |
+| Blady wydruk | Brudna/zużyta głowica | ✅/❌ | 0-1140 zł |
+| Białe pionowe linie | Uszkodzona głowica | ❌ Serwis | 570-1140 zł |
 
 ---
 
@@ -31382,8 +31481,8 @@ Open Printer Tools → Action → Load printer defaults
 | Naprawa mechanizmu podawania | 200-400 zł | 6 miesięcy |
 | Naprawa gilotyny | 250-450 zł | 6 miesięcy |
 | Naprawa płyty głównej | 350-600 zł | 6 miesięcy |
-| **Wymiana głowicy 203dpi** | 480-530 zł | 6 miesięcy |
-| **Wymiana głowicy 300dpi** | 850-920 zł | 6 miesięcy |
+| **Wymiana głowicy 203dpi** | 570-600 zł | 6 miesięcy |
+| **Wymiana głowicy 300dpi** | 1110-1140 zł | 6 miesięcy |
 | [Wymiana wałka platena](/sklep/walki-dociskowe/drukarki-biurkowe) | 150-200 zł | 6 miesięcy |
 | Wymiana czujnika | 120-250 zł | 6 miesięcy |
 | Naprawa modułu WiFi/BT | 200-350 zł | 6 miesięcy |
@@ -31483,7 +31582,7 @@ Open Printer Tools → Action → Load printer defaults
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD220?',
-          answer: 'Koszt naprawy Zebra ZD220 zależy od usterki: wymiana głowicy 203dpi: 350-420 zł netto, naprawa mechanizmu podawania: 150-300 zł, czyszczenie i kalibracja: 80-120 zł, wymiana wałka platena: 120-180 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD220 zależy od usterki: wymiana głowicy 203dpi: 550-580 zł netto, naprawa mechanizmu podawania: 150-300 zł, czyszczenie i kalibracja: 80-120 zł, wymiana wałka platena: 120-180 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznacza migająca czerwona dioda w drukarce Zebra ZD220?',
@@ -31524,7 +31623,7 @@ Open Printer Tools → Action → Load printer defaults
       ]
     },
     content: `
-> **Szybka odpowiedź:** **Zebra ZD220** to najpopularniejsza drukarka etykiet klasy entry-level — następca legendarnej GK420. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **puste etykiety** (zła strona materiału), **PRINTHEAD SHUTDOWN** (zużyta głowica). Koszt naprawy: od **80 zł** (czyszczenie) do **420 zł** (głowica 203dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](https://www.serwis-zebry.pl/#formularz)
+> **Szybka odpowiedź:** **Zebra ZD220** to najpopularniejsza drukarka etykiet klasy entry-level — następca legendarnej GK420. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **puste etykiety** (zła strona materiału), **PRINTHEAD SHUTDOWN** (zużyta głowica). Koszt naprawy: od **80 zł** (czyszczenie) do **580 zł** (głowica 203dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](https://www.serwis-zebry.pl/#formularz)
 
 ## TL;DR - Serwis ZD220 w pigułce
 
@@ -31536,9 +31635,9 @@ Open Printer Tools → Action → Load printer defaults
 | STATUS miga pomarańczowo | Przegrzanie głowicy | ✅ Poczekaj | Bezpłatnie |
 | Puste etykiety | Zła strona materiału/brudna głowica | ✅ Obróć/wyczyść | Bezpłatnie |
 | Blady wydruk | Niska ciemność/brudna głowica | ✅ Wyczyść/ustaw | Bezpłatnie |
-| PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 350-420 zł |
+| PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 550-580 zł |
 | CUT ERROR (z gilotyna) | Zablokowana gilotyna | ❌ Serwis | 180-350 zł |
-| Białe pionowe linie | Uszkodzone elementy głowicy | ❌ Serwis | 350-420 zł |
+| Białe pionowe linie | Uszkodzone elementy głowicy | ❌ Serwis | 550-580 zł |
 | Drukuje co drugą etykietę | Błędna kalibracja | ✅ SmartCal | Bezpłatnie |
 | Zniekształcony wydruk | Zły czujnik/brudny wałek | ✅/❌ | 0-180 zł |
 | Drukarka się zawiesza | Uszkodzony firmware/pamięć | ❌ Serwis | 100-300 zł |
@@ -31921,7 +32020,7 @@ Zebra ZD220 nie ma wyświetlacza — komunikuje się **jedną diodą LED STATUS*
 | Czyszczenie + kalibracja | 80-120 zł | 30 dni |
 | Naprawa mechanizmu podawania | 150-300 zł | 6 miesięcy |
 | Naprawa płyty głównej | 250-450 zł | 6 miesięcy |
-| **Wymiana głowicy 203dpi** | **350-420 zł** | 6 miesięcy |
+| **Wymiana głowicy 203dpi** | **550-580 zł** | 6 miesięcy |
 | [Wymiana wałka platena](/sklep/walki-dociskowe/drukarki-biurkowe) | 120-180 zł | 6 miesięcy |
 | Wymiana czujnika materiału | 100-200 zł | 6 miesięcy |
 | Naprawa portu USB | 150-250 zł | 6 miesięcy |
@@ -32075,7 +32174,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT231?',
-          answer: 'Cennik napraw ZT231: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 900 zł, wymiana głowicy 300 dpi — od 1200 zł, naprawa płyty głównej — od 800 zł, naprawa gilotyny — od 400 zł, naprawa modułu RFID — od 600 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT231: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 800 zł, naprawa gilotyny — od 400 zł, naprawa modułu RFID — od 600 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT231 do ustawień fabrycznych?',
@@ -32748,8 +32847,8 @@ Weryfikacja połączenia z komputerem:
 | Czyszczenie i konserwacja | 200 zł |
 | Kalibracja sensorów | 150 zł |
 | Regulacja docisku głowicy | 150 zł |
-| [Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe) | 900 zł |
-| [Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 200 zł |
+| [Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 450 zł |
+| [Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 910 zł |
 | [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-przemyslowe) | 450 zł |
 | Naprawa płyty głównej MLB | 800 zł |
 | Wymiana zasilacza | 500 zł |
@@ -32916,7 +33015,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT111?',
-          answer: 'Cennik napraw ZT111: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 800 zł, wymiana głowicy 300 dpi — od 1100 zł, naprawa płyty głównej — od 700 zł, naprawa gilotyny — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT111: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 700 zł, naprawa gilotyny — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT111 do ustawień fabrycznych?',
@@ -33410,8 +33509,8 @@ Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
 |--------|---------|
 | **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
 | Czyszczenie i konserwacja | 200 zł |
-| [Wymiana głowicy drukującej 203 dpi](/sklep/glowice/drukarki-przemyslowe) | 800 zł |
-| [Wymiana głowicy drukującej 300 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 100 zł |
+| [Wymiana głowicy drukującej 203 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 450 zł |
+| [Wymiana głowicy drukującej 300 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 910 zł |
 | [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-przemyslowe) | 300 zł |
 | Naprawa/wymiana płyty głównej (MLB) | 700 zł |
 | Naprawa zasilacza | 400 zł |
@@ -33548,7 +33647,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?',
-          answer: 'Cennik napraw ZT220/ZT230: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 750 zł, wymiana głowicy 300 dpi — od 1050 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny (ZT230) — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT220/ZT230: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny (ZT230) — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?',
@@ -34042,8 +34141,8 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 |--------|-----------------|
 | **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
 | **Czyszczenie i konserwacja** | 200 zł |
-| **[Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe)** | 750 zł |
-| **[Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe)** | 1 050 zł |
+| **[Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe)** | 1 610 zł |
+| **[Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe)** | 2 130 zł |
 | **Naprawa płyty głównej (MLB)** | 650 zł |
 | **[Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-przemyslowe)** | 300 zł |
 | **Naprawa gilotyny (ZT230)** | 400 zł |
@@ -34055,7 +34154,7 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 
 Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
-> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Wysyłka drukarki kurierem na nasz koszt. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ---
 
@@ -34079,7 +34178,7 @@ Kalibrację uruchamia się, przytrzymując **PAUSE + CANCEL** przez 2 sekundy pr
 
 **Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?**
 
-Cennik: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy 203 dpi — od 750 zł, wymiana głowicy 300 dpi — od 1050 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny — od 400 zł, wymiana wałka — od 300 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
+Cennik: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny — od 400 zł, wymiana wałka — od 300 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
 
 **Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?**
 
@@ -35297,7 +35396,7 @@ USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel 
         },
         {
           question: 'Jak długo trwa naprawa terminala TC21/TC26?',
-          answer: 'Standardowa naprawa TC21/TC26 trwa 2-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa skanera: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Odbiór kurierem z całej Polski w cenie.'
+          answer: 'Standardowa naprawa TC21/TC26 trwa 2-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa skanera: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Odbiór kurierem z całej Polski.'
         }
       ]
     },
@@ -35733,7 +35832,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
 ## Zgłoś naprawę TC21/TC26
 
 - **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
-- **Bezpłatny odbiór kurierem** z całej Polski
+- **Odbiór kurierem** z całej Polski
 - **Naprawa 2-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 12 miesięcy** na każdą naprawę
 - **Oryginalne części Zebra** w magazynie
@@ -38355,7 +38454,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
     tags: ['ZT610', 'ZT620', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT610', 'naprawa ZT620', 'diagnostyka', 'kody błędów', 'troubleshooting', 'drukarka 6 cali', 'Xi4 następca', 'drukarka premium'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT610/ZT620 — diagnostyka i naprawa [2026]',
-      metaDescription: 'Drukarka Zebra ZT610 lub ZT620 nie działa? Diagnostyka 5 LED, komunikaty błędów, kalibracja czujników. Cennik napraw: głowica od 1950 zł. Konserwacja i reset fabryczny.',
+      metaDescription: 'Drukarka Zebra ZT610 lub ZT620 nie działa? Diagnostyka 5 LED, komunikaty błędów, kalibracja czujników. Cennik napraw: wymiana głowicy od 2390 zł. Konserwacja i reset fabryczny.',
       keywords: [
         'serwis drukarki zebra zt610',
         'serwis drukarki zebra zt620',
@@ -38403,7 +38502,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT610?',
-          answer: 'Koszt naprawy Zebra ZT610 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 1950 zł, głowicy 300dpi: 2200 zł, głowicy 600dpi: 2800 zł, naprawa mechanizmu: 350-700 zł, naprawa obcinacza: 250-450 zł, naprawa płyty głównej: 900-1600 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT610 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2390-2450 zł, głowicy 300dpi: 2660-2710 zł, głowicy 600dpi: 3360-3420 zł, naprawa mechanizmu: 350-700 zł, naprawa obcinacza: 250-450 zł, naprawa płyty głównej: 900-1600 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznaczają diody LED w drukarce Zebra ZT610?',
@@ -38444,7 +38543,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
       ]
     },
     content: `
-> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **PAPER OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **2800 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **PAPER OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **3420 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT610/ZT620 w pigułce
 
@@ -38892,11 +38991,11 @@ Przesuń paznokciem po powierzchni materiału:
 
 | Model | Rozdzielczość | Cena netto | Gwarancja |
 |-------|---------------|------------|-----------|
-| ZT610 | 203 dpi | 1 950 zł | 6 miesięcy |
-| ZT610 | 300 dpi | 2 200 zł | 6 miesięcy |
-| ZT610 | 600 dpi | 2 800 zł | 6 miesięcy |
-| ZT620 | 203 dpi | 2 100 zł | 6 miesięcy |
-| ZT620 | 300 dpi | 2 400 zł | 6 miesięcy |
+| ZT610 | 203 dpi | 2 390-2 450 zł | 6 miesięcy |
+| ZT610 | 300 dpi | 2 660-2 710 zł | 6 miesięcy |
+| ZT610 | 600 dpi | 3 360-3 420 zł | 6 miesięcy |
+| ZT620 | 203 dpi | 2 950-3 000 zł | 6 miesięcy |
+| ZT620 | 300 dpi | 3 340-3 390 zł | 6 miesięcy |
 
 > [Głowice do drukarek przemysłowych →](/sklep/glowice/drukarki-przemyslowe) — oryginalne części Zebra z gwarancją 6 miesięcy
 
@@ -38927,7 +39026,7 @@ Przesuń paznokciem po powierzchni materiału:
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -38976,7 +39075,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
     tags: ['ZT510', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT510', 'diagnostyka', 'kody błędów', 'troubleshooting', 'kalibracja', 'ribbon out', 'paper out'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT510 — diagnostyka i naprawa [2026]',
-      metaDescription: 'Drukarka Zebra ZT510 nie działa? Diagnostyka 5 LED, komunikaty błędów, kalibracja czujników, fałszywy RIBBON OUT. Cennik napraw: głowica od 1400 zł. Konserwacja, reset fabryczny.',
+      metaDescription: 'Drukarka Zebra ZT510 nie działa? Diagnostyka 5 LED, komunikaty błędów, kalibracja czujników, fałszywy RIBBON OUT. Cennik napraw: wymiana głowicy od 2110 zł. Konserwacja, reset fabryczny.',
       keywords: [
         'serwis drukarki zebra zt510',
         'naprawa zebra zt510',
@@ -39014,7 +39113,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT510?',
-          answer: 'Koszt naprawy Zebra ZT510 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 1400-1550 zł, głowicy 300dpi: 1700-1900 zł, naprawa mechanizmu: 300-600 zł, naprawa obcinacza: 200-400 zł, naprawa płyty głównej: 800-1400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT510 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2110-2130 zł, głowicy 300dpi: 2330-2350 zł, naprawa mechanizmu: 300-600 zł, naprawa obcinacza: 200-400 zł, naprawa płyty głównej: 800-1400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznaczają diody LED w drukarce Zebra ZT510?',
@@ -39055,7 +39154,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **PAPER OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **1900 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **PAPER OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **2350 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT510 w pigułce
 
@@ -39441,8 +39540,8 @@ ZT510 obsługuje 6 trybów:
 
 | Model | Rozdzielczość | Cena netto | Gwarancja |
 |-------|---------------|------------|-----------|
-| ZT510 | 203 dpi | 1 400-1 550 zł | 6 miesięcy |
-| ZT510 | 300 dpi | 1 700-1 900 zł | 6 miesięcy |
+| ZT510 | 203 dpi | 2 110-2 130 zł | 6 miesięcy |
+| ZT510 | 300 dpi | 2 330-2 350 zł | 6 miesięcy |
 
 > [Głowice do drukarek przemysłowych →](/sklep/glowice/drukarki-przemyslowe) — oryginalne części Zebra z gwarancją 6 miesięcy
 
@@ -39473,7 +39572,7 @@ ZT510 obsługuje 6 trybów:
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
@@ -40035,7 +40134,7 @@ TC501 obsługuje **Bluetooth 6.0** z BLE Audio 5.3. Problemy z parowaniem skaner
 | Czyszczenie po zalaniu | 300-500 zł | 3 mies. |
 | **Express (24-48h)** | **+50% do ceny** | Jak wyżej |
 
-> Ceny netto. Odbiór kurierem w całej Polsce bezpłatny. Czas naprawy: 3-5 dni roboczych.
+> Ceny netto. Odbiór kurierem w całej Polsce. Czas naprawy: 3-5 dni roboczych.
 
 ---
 
@@ -40058,7 +40157,7 @@ TC501 jest nowym urządzeniem, więc naprawa prawie zawsze się opłaca. Orienta
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 - ✅ **Bezpłatna diagnostyka** i wycena
-- ✅ **Bezpłatny odbiór kurierem** w całej Polsce
+- ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
 - ✅ **3-5 dni** czas naprawy

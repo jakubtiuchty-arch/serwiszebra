@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — kalibracja ZT220, ZT230, ZT410, ZT420, ZT510</title>
+<style>
+  :root {
+    --navy: #0a1228;
+    --navy2: #121f45;
+    --cyan: #22d3ee;
+    --green: #a3e635;
+    --yellow: #facc15;
+    --text: #ffffff;
+    --muted: #b8c4dc;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide {
+    width: 1920px; height: 1080px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(900px 600px at 78% 30%, rgba(34, 211, 238, 0.16), transparent 70%),
+      radial-gradient(700px 500px at 12% 92%, rgba(163, 230, 53, 0.10), transparent 70%),
+      linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color: var(--text);
+    padding: 96px 120px;
+    display: flex; flex-direction: column;
+    margin-bottom: 40px;
+  }
+  /* cienkie „wyładowania" jak w miniaturach v4 — tylko akcent na krawędzi */
+  .slide::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(115deg, transparent 0 86%, rgba(34, 211, 238, 0.55) 86.2%, transparent 86.6%),
+      linear-gradient(100deg, transparent 0 91%, rgba(163, 230, 53, 0.45) 91.15%, transparent 91.5%),
+      linear-gradient(125deg, transparent 0 95%, rgba(250, 204, 21, 0.4) 95.1%, transparent 95.4%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+  .kicker { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
+  .brand { display: flex; align-items: center; gap: 16px; background: #fff; color: #111; border-radius: 999px; padding: 10px 26px 10px 22px; font-size: 22px; font-weight: 600; }
+  .brand img { height: 34px; }
+  .brand img.takma { height: 40px; }
+  .brand img.zebra { height: 36px; padding-left: 18px; border-left: 2px solid #e5e7eb; }
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+  .badge { align-self: flex-start; width: fit-content; font-size: 30px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); background: var(--cyan); border-radius: 14px; padding: 10px 24px; margin-bottom: 34px; }
+  .badge.green { background: var(--green); }
+  .badge.yellow { background: var(--yellow); }
+  h1 { font-size: 96px; font-weight: 800; line-height: 1.04; letter-spacing: -0.02em; }
+  h2 { font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -0.015em; }
+  .sub { font-size: 40px; line-height: 1.4; color: var(--muted); margin-top: 30px; max-width: 1500px; }
+  .hl { color: var(--cyan); }
+  .hl-g { color: var(--green); }
+  .hl-y { color: var(--yellow); }
+  .row { display: flex; gap: 80px; align-items: center; }
+  .codecard {
+    background: var(--card); border-radius: 28px; padding: 40px 56px;
+    box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.85), 0 0 80px rgba(34, 211, 238, 0.35);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .codecard img { image-rendering: pixelated; display: block; }
+  .pause { position: relative; z-index: 1; display: flex; align-items: center; gap: 20px; font-size: 32px; font-weight: 600; color: #fff; }
+  .pause .ico { width: 56px; height: 56px; border-radius: 50%; background: var(--yellow); display: flex; align-items: center; justify-content: center; gap: 7px; }
+  .pause .ico i { width: 8px; height: 22px; background: var(--navy); border-radius: 2px; }
+  ul.list { list-style: none; margin-top: 44px; display: flex; flex-direction: column; gap: 26px; }
+  ul.list li { font-size: 44px; line-height: 1.3; display: flex; gap: 26px; align-items: baseline; }
+  ul.list li b { color: var(--cyan); font-weight: 800; min-width: 60px; }
+  .notepad { background: #fff; color: #111; border-radius: 18px; width: 760px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); overflow: hidden; }
+  .notepad .bar { background: #e5e7eb; padding: 14px 22px; font-size: 22px; color: #374151; }
+  .notepad pre { font-family: 'JetBrains Mono', monospace; font-size: 34px; line-height: 1.6; padding: 26px 30px; }
+  .notepad pre span { background: rgba(163, 230, 53, 0.35); }
+  .cell { display: inline-block; border: 3px solid #9ca3af; padding: 16px 26px; font-family: 'JetBrains Mono', monospace; font-size: 30px; background: #fff; color: #111; min-width: 230px; }
+  .cell.on { border-color: var(--green); box-shadow: 0 0 0 4px rgba(163,230,53,0.5); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 50px; }
+  .box { border-radius: 26px; padding: 40px 44px; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size: 44px; font-weight: 800; margin-bottom: 16px; }
+  .box p { font-size: 34px; line-height: 1.4; color: var(--muted); }
+  .grid-codes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 40px; margin-top: 36px; }
+  .mini { background: #fff; border-radius: 20px; padding: 22px; display: flex; align-items: center; justify-content: center; height: 250px; }
+  .mini img { max-width: 100%; max-height: 210px; }
+  .url { font-family: 'JetBrains Mono', monospace; font-size: 34px; color: var(--cyan); background: rgba(34,211,238,0.10); border: 2px solid rgba(34,211,238,0.5); border-radius: 16px; padding: 18px 28px; display: inline-block; margin-top: 34px; }
+
+
+  kbd { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.8em; background: #fff; color: var(--navy); border-radius: 10px; padding: 4px 14px; box-shadow: 0 4px 0 #94a3b8; }
+  code { font-family: 'JetBrains Mono', monospace; color: var(--cyan); background: rgba(34,211,238,0.12); padding: 2px 10px; border-radius: 8px; }
+  .dim { color: var(--muted); font-size: 0.8em; }
+  .photo { background: #fff; border-radius: 26px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(0,0,0,0.45); flex-shrink: 0; }
+  .photo img { width: 100%; height: 100%; object-fit: contain; }
+  .shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 34px; margin-top: 46px; }
+  .sc { display: flex; gap: 26px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 18px 26px 18px 18px; }
+  .sc .ph { width: 170px; height: 150px; border-radius: 16px; background: #fff; overflow: hidden; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .sc .ph img { width: 100%; height: 100%; object-fit: contain; }
+  .sc .ph-txt { background: rgba(255,255,255,0.08); color: var(--muted); font-size: 52px; font-weight: 800; }
+  .sc .m { font-size: 25px; font-weight: 700; color: var(--cyan); letter-spacing: 0.02em; margin-bottom: 12px; }
+  .sc .k { font-size: 33px; font-weight: 600; line-height: 1.35; }
+  ol.steps { list-style: none; counter-reset: s; margin-top: 36px; display: flex; flex-direction: column; gap: 26px; }
+  ol.steps li { counter-increment: s; font-size: 42px; line-height: 1.35; display: flex; gap: 24px; align-items: baseline; }
+  ol.steps li::before { content: counter(s); font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 50%; width: 54px; height: 54px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 30px; transform: translateY(-4px); }
+  .panel { position: relative; background: #2b2f36; border-radius: 22px; padding: 22px 30px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.08), 0 20px 50px rgba(0,0,0,0.4); }
+  .panel .leds { display: flex; gap: 16px; margin-bottom: 18px; }
+  .panel .led { font-size: 15px; font-weight: 700; color: #9ca3af; display: flex; align-items: center; gap: 7px; letter-spacing: 0.04em; }
+  .panel .led::before { content: ''; width: 14px; height: 14px; border-radius: 50%; background: #4b5563; }
+  .panel .led.on { color: #bef264; } .panel .led.on::before { background: #84cc16; box-shadow: 0 0 14px #84cc16; }
+  .panel .btns { display: flex; gap: 16px; }
+  .panel .btn { font-size: 24px; font-weight: 800; color: #d1d5db; background: #3f444d; border-radius: 999px; padding: 12px 26px; }
+  .panel .btn.hot { background: var(--cyan); color: var(--navy); box-shadow: 0 0 24px rgba(34,211,238,0.7); }
+  .panel .sec { position: absolute; right: -26px; top: -26px; background: var(--yellow); color: var(--navy); font-weight: 800; font-size: 28px; border-radius: 999px; padding: 8px 18px; }
+  .blinks { margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }
+  .bk { display: flex; gap: 28px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 22px 30px; }
+  .bk.go { border-color: var(--green); background: rgba(163,230,53,0.12); }
+  .bk .dots { display: flex; gap: 12px; width: 120px; }
+  .bk .dots i { width: 40px; height: 40px; border-radius: 50%; background: #84cc16; box-shadow: 0 0 22px #84cc16; }
+  .bk b { display: block; font-size: 40px; } .bk.go b { color: var(--green); }
+  .bk span { font-size: 30px; color: var(--muted); }
+  .warn { border: 6px solid #ef4444; border-radius: 34px; padding: 50px 56px; background: rgba(239,68,68,0.08); box-shadow: 0 0 80px rgba(239,68,68,0.25); }
+  .warn .split { grid-template-columns: 1fr 1fr; }
+  .box.red { border-color: rgba(248,113,113,0.6); }
+  .box.red h3 { color: #fca5a5; }
+  .path { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px; }
+  .path span { font-size: 34px; font-weight: 700; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 12px 22px; }
+  .path span.go { background: var(--cyan); color: var(--navy); border-color: var(--cyan); }
+  .path kbd { font-size: 30px; }
+  .path em { font-style: normal; font-size: 40px; color: var(--cyan); }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 50px; }
+  .grid4 > div { background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 24px; padding: 34px; font-size: 36px; font-weight: 600; line-height: 1.3; }
+  .grid4 b { display: block; font-size: 60px; color: var(--cyan); margin-bottom: 12px; }
+
+
+  .models { font-size: 36px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 16px 30px; margin-top: 40px; letter-spacing: 0.03em; width: fit-content; box-shadow: 0 0 40px rgba(34,211,238,0.35); }
+  .chips { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 36px; }
+  .chips span { font-size: 30px; font-weight: 600; border: 2px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.06); border-radius: 999px; padding: 10px 26px; }
+  .chips span.red { border-color: rgba(248,113,113,0.7); color: #fca5a5; }
+  .realpanel { position: relative; width: 1080px; height: 420px; flex-shrink: 0; }
+  .realpanel img { width: 1080px; height: 420px; border-radius: 26px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); display: block; }
+  .realpanel .ring { position: absolute; border-radius: 999px; border: 7px solid; }
+  .realpanel .ring.c { border-color: var(--cyan); box-shadow: 0 0 30px rgba(34,211,238,0.8); }
+  .realpanel .ring.g { border-color: var(--green); box-shadow: 0 0 30px rgba(163,230,53,0.8); border-radius: 18px; }
+  .realpanel .tag { position: absolute; font-size: 34px; font-weight: 800; padding: 6px 20px; border-radius: 12px; color: var(--navy); }
+  .realpanel .tag.c { background: var(--cyan); } .realpanel .tag.g { background: var(--green); }
+  .realpanel .clock { position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 52px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .grid-models { display: grid; grid-template-columns: repeat(3, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .txt-red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
+</style>
+<style>
+  .zt { position: relative; flex-shrink: 0; }
+  .zt .photo { width: 100%; height: 100%; }
+  .zt .ring { position: absolute; border: 6px solid var(--cyan); border-radius: 14px; box-shadow: 0 0 26px rgba(34,211,238,0.8); }
+  .zt .ring.g { border-color: var(--green); box-shadow: 0 0 26px rgba(163,230,53,0.8); }
+  .zt .tag { position: absolute; font-size: 28px; font-weight: 800; padding: 6px 16px; border-radius: 12px; color: var(--navy); background: var(--cyan); white-space: nowrap; }
+  .zt .tag.g { background: var(--green); }
+  .path.num span { position: relative; }
+  .path.num span b { position: absolute; top: -22px; left: -14px; width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 24px; display: flex; align-items: center; justify-content: center; }
+  .grid-models { display: grid; grid-template-columns: repeat(2, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 44px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 30px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .txt-red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
+</style>
+</head>
+<style>
+  .svgcard { background: rgba(255,255,255,0.05); border: 2px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 26px 30px; }
+  .svgcard svg text { font-family: Inter, sans-serif; }
+  .ok { color: var(--green); } .no { color: #f87171; }
+  .clock2 { position: absolute; width: 150px; height: 150px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 56px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .ledrow { display: flex; gap: 26px; margin-top: 26px; }
+  .ledrow span { display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 700; color: var(--muted); }
+  .ledrow span::before { content: ''; width: 44px; height: 44px; border-radius: 50%; background: #4b5563; }
+  .ledrow span.y { color: #fde68a; } .ledrow span.y::before { background: #f59e0b; box-shadow: 0 0 18px #f59e0b; }
+  .ledrow span.r { color: #fca5a5; } .ledrow span.r::before { background: #ef4444; box-shadow: 0 0 18px #ef4444; }
+  .mboxes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+  .mbox { font-size: 38px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; letter-spacing: 0.03em; box-shadow: 0 0 30px rgba(34,211,238,0.35); }
+  .lcd { font-family: 'JetBrains Mono', monospace; font-size: 34px; background: #cfd5cf; color: #2b2f2b; border: 10px solid #2b2f36; border-radius: 14px; padding: 22px 30px; display: inline-block; margin-top: 26px; letter-spacing: 0.06em; }
+</style>
+<body>
+
+<!-- t01 INTRO -->
+<section class="slide" id="t01">
+  <div class="top"><div class="kicker">Kalibracja · seria ZT z przyciskami</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h1 style="font-size:88px">Kalibracja ręczna<br><span class="hl-y">PAUSE + CANCEL</span></h1>
+      <div class="mboxes"><span class="mbox" data-anim>ZT220</span><span class="mbox" data-anim>ZT230</span><span class="mbox" data-anim>ZT410</span><span class="mbox" data-anim>ZT420</span><span class="mbox" data-anim>ZT510</span></div>
+      <div class="chips"><span>Puste etykiety</span><span>Przesunięty wydruk</span><span>Przyciski na panelu</span></div>
+    </div>
+    <div class="zt" style="width:600px;height:600px"><div class="photo"><img src="zt510_1.webp" alt="Zebra ZT510"></div></div>
+  </div></div>
+</section>
+
+<!-- t02 START: PAUSE + CANCEL 2 s (zbliżenie panelu; lewy dół wolny na banerek) -->
+<section class="slide" id="t02">
+  <div class="top"><div class="kicker">Krok 1 · start kalibracji</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="justify-content:flex-start;padding-top:40px"><div class="row" style="gap:60px;align-items:flex-start">
+    <div style="flex:1;padding-top:60px">
+      <p class="sub" style="margin-top:0">Drukarka gotowa · etykiety założone</p>
+      <h2 style="margin-top:40px">Przytrzymaj<br><kbd>PAUSE</kbd> + <kbd>CANCEL</kbd></h2>
+      <p class="sub" style="margin-top:34px;font-size:48px;color:#fff;font-weight:800">przez <span class="hl-y">2 sekundy</span></p>
+    </div>
+    <div class="zt" style="width:380px;height:778px;margin-right:60px"><div class="photo" style="border-radius:30px"><img src="panel-zt510.png" alt="Panel Zebra ZT510" style="object-fit:cover"></div>
+      <i class="ring" style="left:9.5%;top:73.5%;width:27.5%;height:8.5%;border-width:8px"></i><b class="tag" style="left:-30%;top:66%;font-size:34px">PAUSE</b>
+      <i class="ring" style="left:63.5%;top:73.5%;width:28%;height:8.5%;border-width:8px"></i><b class="tag" style="left:64%;top:66%;font-size:34px">CANCEL</b>
+      <div class="clock2" style="right:-110px;top:-10px">2 s</div></div>
+  </div></div>
+</section>
+
+<!-- t03 20 CM PODKŁADU -->
+<section class="slide" id="t03">
+  <div class="top"><div class="kicker">Krok 2 · sam podkład</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Wysuń <span class="hl-y">~20 cm</span> i zdejmij etykiety</h2>
+    <div class="svgcard" style="margin-top:44px"><svg viewBox="0 0 1600 420" width="100%" height="420">
+      <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#22d3ee"/></marker>
+        <marker id="a2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#facc15"/></marker></defs>
+      <rect x="40" y="200" width="1520" height="140" fill="#e9dfc7"/>
+      <rect x="52" y="212" width="180" height="116" rx="10" fill="#fff"/><rect x="252" y="212" width="180" height="116" rx="10" fill="#fff"/><rect x="452" y="212" width="180" height="116" rx="10" fill="#fff"/>
+      <rect x="652" y="212" width="180" height="116" rx="10" fill="#fff" opacity="0.18" stroke="#fff" stroke-dasharray="10 8" stroke-width="3"/>
+      <rect x="852" y="212" width="180" height="116" rx="10" fill="#fff" opacity="0.18" stroke="#fff" stroke-dasharray="10 8" stroke-width="3"/>
+      <rect x="1052" y="212" width="180" height="116" rx="10" fill="#fff" opacity="0.18" stroke="#fff" stroke-dasharray="10 8" stroke-width="3"/>
+      <rect x="1252" y="212" width="180" height="116" rx="10" fill="#fff" opacity="0.18" stroke="#fff" stroke-dasharray="10 8" stroke-width="3"/>
+      <g transform="translate(1200 40) rotate(-14)"><rect width="150" height="96" rx="10" fill="#fff"/></g>
+      <g transform="translate(1390 70) rotate(9)"><rect width="150" height="96" rx="10" fill="#fff"/></g>
+      <path d="M1060 110 C 1110 90, 1150 80, 1185 82" stroke="#facc15" stroke-width="7" fill="none" marker-end="url(#a2)"/>
+      <text x="1040" y="122" font-size="40" font-weight="800" fill="#facc15" text-anchor="end">zdejmij etykiety</text>
+      <path d="M645 370 L1555 370" stroke="#22d3ee" stroke-width="6"/><path d="M645 352 L645 388 M1555 352 L1555 388" stroke="#22d3ee" stroke-width="6"/>
+      <text x="1100" y="410" font-size="36" font-weight="800" fill="#22d3ee" text-anchor="middle">≈ 20 cm · zostaje sam podkład</text>
+      <text x="60" y="180" font-size="34" fill="#b8c4dc">etykiety w drukarce</text>
+          </svg></div>
+    <p class="sub" style="font-size:36px;margin-top:26px">Najpierw <b style="color:#fff">otwórz głowicę</b>.</p>
+  </div>
+</section>
+
+<!-- t04 POMIAR PODKŁADU -->
+<section class="slide" id="t04">
+  <div class="top"><div class="kicker">Krok 3 · pomiar podkładu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="svgcard" style="width:940px;flex-shrink:0"><svg viewBox="0 0 960 470" width="100%" height="520">
+      <circle cx="90" cy="70" r="46" fill="none" stroke="#94a3b8" stroke-width="12"/><circle cx="90" cy="70" r="18" fill="#94a3b8"/><path d="M48 28 L132 112 M132 28 L48 112" stroke="#ef4444" stroke-width="12" stroke-linecap="round"/><text x="156" y="82" font-size="36" font-weight="800" fill="#fca5a5">taśma barwiąca wyjęta</text>
+      <rect x="20" y="160" width="920" height="150" fill="#e9dfc7"/>
+      <rect x="32" y="172" width="162" height="126" rx="10" fill="#fff"/><rect x="214" y="172" width="162" height="126" rx="10" fill="#fff"/>
+      <circle cx="660" cy="235" r="34" fill="#a3e635" opacity="0.95"/><circle cx="660" cy="235" r="48" fill="none" stroke="#a3e635" stroke-width="5" opacity="0.7"/>
+      <path d="M660 150 L660 128" stroke="#a3e635" stroke-width="5"/><text x="660" y="118" font-size="36" font-weight="800" fill="#a3e635" text-anchor="middle">czujnik</text>
+      <text x="480" y="380" font-size="42" font-weight="800" fill="#a3e635" text-anchor="middle">✓ pod czujnikiem sam podkład</text>
+      <text x="30" y="345" font-size="30" fill="#b8c4dc">etykiety</text><text x="930" y="345" font-size="30" fill="#b8c4dc" text-anchor="end">podkład</text>
+    </svg></div>
+    <div style="flex:1">
+      <ol class="steps" style="margin-top:0">
+        <li><span>Cofnij nośnik: <b class="hl-g">sam podkład</b> między czujnikami</span></li>
+        <li><span>Wyjmij taśmę barwiącą</span></li>
+        <li><span>Zamknij głowicę</span></li>
+        <li><span><kbd>PAUSE</kbd> — pomiar podkładu</span></li>
+      </ol>
+    </div>
+  </div></div>
+</section>
+
+<!-- t05 ETYKIETA POD CZUJNIKIEM -->
+<section class="slide" id="t05">
+  <div class="top"><div class="kicker">Krok 4 · etykieta pod czujnikiem</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="svgcard" style="width:940px;flex-shrink:0"><svg viewBox="0 0 960 470" width="100%" height="520">
+      <circle cx="90" cy="70" r="46" fill="none" stroke="#a3e635" stroke-width="12"/><circle cx="90" cy="70" r="18" fill="#a3e635"/><text x="156" y="82" font-size="36" font-weight="800" fill="#a3e635">taśma barwiąca założona</text>
+      <rect x="20" y="160" width="920" height="150" fill="#e9dfc7"/>
+      <rect x="32" y="172" width="162" height="126" rx="10" fill="#fff"/><rect x="214" y="172" width="162" height="126" rx="10" fill="#fff"/><rect x="396" y="172" width="162" height="126" rx="10" fill="#fff"/><rect x="578" y="172" width="162" height="126" rx="10" fill="#fff"/><rect x="760" y="172" width="162" height="126" rx="10" fill="#fff"/>
+      <circle cx="660" cy="235" r="34" fill="#a3e635" opacity="0.95"/><circle cx="660" cy="235" r="48" fill="none" stroke="#a3e635" stroke-width="5" opacity="0.7"/>
+      <path d="M660 150 L660 128" stroke="#a3e635" stroke-width="5"/><text x="660" y="118" font-size="36" font-weight="800" fill="#a3e635" text-anchor="middle">czujnik</text>
+      <text x="480" y="380" font-size="42" font-weight="800" fill="#a3e635" text-anchor="middle">✓ pod czujnikiem etykieta</text>
+      <text x="30" y="345" font-size="30" fill="#b8c4dc">etykiety</text><text x="930" y="345" font-size="30" fill="#b8c4dc" text-anchor="end">podkład</text>
+    </svg></div>
+    <div style="flex:1">
+      <ol class="steps" style="margin-top:0">
+        <li><span>Otwórz głowicę</span></li>
+        <li><span>Przesuń nośnik: <b class="hl-g">etykieta</b> pod czujnikiem</span></li>
+        <li><span>Załóż taśmę barwiącą</span></li>
+        <li><span>Zamknij głowicę</span></li>
+      </ol>
+    </div>
+  </div></div>
+</section>
+
+<!-- t06 PAUSE + TEST FEED (zbliżenie) -->
+<section class="slide" id="t06">
+  <div class="top"><div class="kicker">Krok 5 · sprawdzenie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>Naciśnij <kbd>PAUSE</kbd></h2>
+      <p class="sub" style="margin-top:16px">Drukarka wznowi drukowanie.</p>
+      <h2 style="margin-top:50px">Test: raz <kbd>FEED</kbd></h2>
+      <p class="sub" style="margin-top:16px">Wysuwa się <b class="hl-g">dokładnie jedna etykieta</b> — gotowe.</p>
+    </div>
+    <div class="zt" style="width:380px;height:778px;margin-right:60px"><div class="photo" style="border-radius:30px"><img src="panel-zt510.png" alt="Panel Zebra ZT510" style="object-fit:cover"></div>
+      <i class="ring" style="left:9.5%;top:73.5%;width:27.5%;height:8.5%;border-width:8px"></i><b class="tag" style="left:-30%;top:66%;font-size:34px">PAUSE</b>
+      <i class="ring g" style="left:36.5%;top:73.5%;width:27.5%;height:8.5%;border-width:8px"></i><b class="tag g" style="left:38%;top:66%;font-size:34px">FEED</b></div>
+  </div></div>
+</section>
+
+<!-- t07 WYŚWIETLACZ / DIODY -->
+<section class="slide" id="t07">
+  <div class="top"><div class="kicker">Co pokazuje drukarka</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="split" style="margin-top:0;gap:50px">
+      <div class="box" style="padding:50px 50px"><h3 class="hl" style="font-size:50px">ZT230 · ZT410 · ZT420 · ZT510</h3><p style="font-size:46px;color:#fff;font-weight:800;margin-top:14px">Polecenia na wyświetlaczu</p><img src="lcd-zt510.png" alt="Wyświetlacz ZT510" style="width:560px;border-radius:18px;margin-top:34px;display:block"></div>
+      <div class="box" style="padding:50px 50px"><h3 class="hl" style="font-size:50px">ZT220</h3><p style="font-size:46px;color:#fff;font-weight:800;margin-top:14px">Bez wyświetlacza —<br>etapy pokazują diody</p><div class="ledrow" style="flex-direction:column;gap:26px;margin-top:40px"><span class="y" style="font-size:44px">PAUSE</span><span class="r" style="font-size:44px">SUPPLIES</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- t08 CZUJNIK STAŁY -->
+<section class="slide" id="t08">
+  <div class="top"><div class="kicker">Pozycja czujnika</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <div class="grid-models" style="margin-top:0"><span data-anim>ZT220</span><span data-anim>ZT230</span><span data-anim>ZT410</span><span data-anim>ZT420</span></div>
+      <h2 style="margin-top:46px">Czujnik <span class="hl">stały</span></h2>
+      <p class="sub" style="margin-top:20px"><b style="color:#fff">11 mm</b> od wewnętrznej krawędzi ścieżki nośnika — <b class="hl-g">nie trzeba go ustawiać</b>.</p>
+    </div>
+    <div class="svgcard" style="width:700px;flex-shrink:0"><svg viewBox="0 0 700 620" width="100%" height="620">
+      <defs><marker id="m1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#facc15"/></marker>
+        <marker id="m2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8z" fill="#facc15"/></marker></defs>
+      <rect x="40" y="40" width="34" height="520" fill="#64748b"/>
+      
+      <rect x="74" y="40" width="420" height="520" fill="#e9dfc7"/>
+      <rect x="86" y="56" width="396" height="150" rx="10" fill="#fff"/><rect x="86" y="222" width="396" height="150" rx="10" fill="#fff"/><rect x="86" y="388" width="396" height="150" rx="10" fill="#fff"/>
+      <circle cx="140" cy="214" r="20" fill="#22d3ee"/><circle cx="140" cy="214" r="30" fill="none" stroke="#22d3ee" stroke-width="4" opacity="0.6"/>
+      <path d="M80 140 L134 140" stroke="#facc15" stroke-width="6" marker-start="url(#m2)" marker-end="url(#m1)"/>
+      <text x="150" y="132" font-size="44" font-weight="800" fill="#facc15">11 mm</text>
+      <text x="512" y="226" font-size="42" font-weight="800" fill="#22d3ee">czujnik</text>
+      <path d="M505 214 L170 214" stroke="#22d3ee" stroke-width="5" stroke-dasharray="10 7"/>
+      <text x="512" y="380" font-size="36" fill="#b8c4dc">etykiety</text>
+      <text x="57" y="598" font-size="34" font-weight="700" fill="#e2e8f0">↑ wewnętrzna krawędź</text>
+    </svg></div>
+  </div></div>
+</section>
+
+<!-- t09 ZT510: CZUJNIK RUCHOMY -->
+<section class="slide" id="t09">
+  <div class="top"><div class="kicker">ZT510 · czujnik ruchomy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2 style="font-size:62px">ZT510: <span class="hl-g">górny czujnik</span> nad przerwę lub znacznik</h2>
+    <div class="split" style="margin-top:30px;gap:50px">
+      <div class="box red" style="padding:24px 32px"><h3 style="font-size:40px">✗ Czujnik obok znacznika</h3><svg viewBox="0 0 640 300" width="100%" height="300">
+      <defs><marker id="sz" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="40" width="600" height="160" fill="#e9dfc7"/>
+      <rect x="30" y="50" width="160" height="140" rx="8" fill="#fff"/><rect x="230" y="50" width="160" height="140" rx="8" fill="#fff"/><rect x="430" y="50" width="160" height="140" rx="8" fill="#fff"/>
+      <rect x="196" y="46" width="28" height="22" fill="#111"/><rect x="396" y="46" width="28" height="22" fill="#111"/>
+      <line x1="310" y1="30" x2="310" y2="212" stroke="#64748b" stroke-width="4" stroke-dasharray="8 6"/>
+      <circle cx="310" cy="122" r="20" fill="#f87171" opacity="0.9"/><circle cx="310" cy="122" r="28" fill="none" stroke="#f87171" stroke-width="3" opacity="0.6"/>
+      <text x="346" y="131" font-size="26" font-weight="800" fill="#f87171">czujnik</text>
+      <text x="232" y="232" font-size="20" fill="#94a3b8">szczelina czujnika</text>
+      <path d="M40 240 L200 240" stroke="#94a3b8" stroke-width="4" marker-end="url(#sz)"/><text x="40" y="276" font-size="24" fill="#b8c4dc">kierunek etykiet</text>
+      <text x="400" y="26" font-size="26" font-weight="700" fill="#fff">czarny znacznik</text><path d="M420 31 L414 44" stroke="#fff" stroke-width="3"/>
+    </svg><p>Znaczniki przechodzą obok — drukarka ich nie widzi</p></div>
+      <div class="box" style="padding:24px 32px;border-color:rgba(163,230,53,0.7)"><h3 class="hl-g" style="font-size:40px">✓ Czujnik nad znacznikiem</h3><svg viewBox="0 0 640 300" width="100%" height="300">
+      <defs><marker id="gr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#a3e635"/></marker>
+        <marker id="sz2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="40" width="600" height="160" fill="#e9dfc7"/>
+      <rect x="30" y="50" width="160" height="140" rx="8" fill="#fff"/><rect x="230" y="50" width="160" height="140" rx="8" fill="#fff"/><rect x="430" y="50" width="160" height="140" rx="8" fill="#fff"/>
+      <rect x="196" y="46" width="28" height="22" fill="#111"/><rect x="396" y="46" width="28" height="22" fill="#111"/>
+      <line x1="310" y1="30" x2="310" y2="212" stroke="#64748b" stroke-width="4" stroke-dasharray="8 6"/>
+      <circle cx="310" cy="62" r="20" fill="#a3e635" opacity="0.9"/><circle cx="310" cy="62" r="28" fill="none" stroke="#a3e635" stroke-width="3" opacity="0.6"/>
+      <text x="346" y="110" font-size="26" font-weight="800" fill="#a3e635">czujnik</text>
+      <text x="232" y="232" font-size="20" fill="#94a3b8">szczelina czujnika</text>
+      <path d="M310 160 L310 100" stroke="#a3e635" stroke-width="6" marker-end="url(#gr)"/><text x="322" y="150" font-size="26" font-weight="800" fill="#a3e635">przesuń</text>
+      <path d="M40 240 L200 240" stroke="#94a3b8" stroke-width="4" marker-end="url(#sz2)"/><text x="40" y="276" font-size="24" fill="#b8c4dc">kierunek etykiet</text>
+      <text x="400" y="26" font-size="26" font-weight="700" fill="#fff">czarny znacznik</text><path d="M420 31 L414 44" stroke="#fff" stroke-width="3"/>
+    </svg><p>Dolny czujnik ustaw <b style="color:#fff">dokładnie pod górnym</b></p></div>
+    </div>
+    <p class="sub" style="margin-top:26px;font-size:40px">Potem <b class="hl-y">powtórz kalibrację</b>.</p>
+  </div>
+</section>
+
+<!-- t10 AUTOKALIBRACJA -->
+<section class="slide" id="t10">
+  <div class="top"><div class="kicker">Wskazówka · kalibracja automatyczna</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Kalibracja po włączeniu<br>albo zamknięciu głowicy</h2>
+    <div class="split" style="margin-top:50px">
+      <div class="box"><h3>Power Up Action</h3><p>po włączeniu → <b class="hl-g">CALIBRATE</b></p></div>
+      <div class="box"><h3>Head Close Action</h3><p>po zamknięciu głowicy → <b class="hl-g">CALIBRATE</b></p></div>
+    </div>
+    <p class="sub" style="font-size:32px">Modele z wyświetlaczem: ZT230, ZT410, ZT420, ZT510.</p>
+  </div>
+</section>
+
+<!-- t11 TAKŻE STARSZE ZT610 / ZT620 -->
+<section class="slide" id="t11">
+  <div class="top"><div class="kicker">Ta sama procedura</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2><kbd>PAUSE</kbd> + <kbd>CANCEL</kbd> · <span class="hl-y">2 s</span></h2>
+      <div class="grid-models" style="grid-template-columns:repeat(3,auto)"><span data-anim>ZT220</span><span data-anim>ZT230</span><span data-anim>ZT410</span><span data-anim>ZT420</span><span data-anim>ZT510</span></div>
+      <p class="sub" style="margin-top:40px">Także starsze <b style="color:#fff">ZT610 i ZT620 bez ekranu dotykowego</b>.</p>
+    </div>
+    <div class="zt" style="width:560px;height:560px"><div class="photo"><img src="zt510_2.webp" alt="Zebra ZT510"></div></div>
+  </div></div>
+</section>
+
+<!-- t12 DALEJ PROBLEM (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="t12">
+  <div class="top"><div class="kicker">Kalibracja nie pomogła?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="led-red"><i></i><i></i><i></i></div>
+    <h2>Dalej puste etykiety<br>albo <span class="txt-red">brak nośnika</span>?</h2>
+    <p class="sub" style="text-align:right">4 przyczyny nieudanej kalibracji — w kolejnym filmie</p>
+  </div>
+</section>
+
+<!-- t13 SERWIS (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="t13">
+  <div class="top"><div class="kicker">Uszkodzony czujnik lub wałek?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="mboxes" style="justify-content:flex-end;margin:0 0 40px 0"><span class="mbox" data-anim>ZT220</span><span class="mbox" data-anim>ZT230</span><span class="mbox" data-anim>ZT410</span><span class="mbox" data-anim>ZT420</span><span class="mbox" data-anim>ZT510</span></div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url" style="margin-top:0">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Odbiór kurierem · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p>
+  </div>
+</section>
+
+</body>
+</html>

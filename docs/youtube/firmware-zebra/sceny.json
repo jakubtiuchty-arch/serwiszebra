@@ -1,0 +1,155 @@
+{
+  "tytul": "Aktualizacja firmware drukarki Zebra — ZSU, ZDownloader, pendrive i FTP",
+  "uwagi": "Film do wpisu jak-zaktualizowac-firmware-drukarki-zebra (scenariusz Jakuba 30.11, f01–f08) sprawdzony z dokumentacją Zebry: tryb chroniony UE (Link-OS 7.4.2, od 08.2025) blokuje firmware/FTP/USB Mirror; pendrive: FAT, folder Zebra/appl, do 1 TB; ZSU bez Store/Restore (Configure Printer Settings → Save Settings To File); ZDownloader: Printer → Auto-Detect, File → Select File, Printer → Download to Selected; brak wgrywania przez stronę WWW; gałęzie V84/V93/V89/V75/V92/V96/V61/V71. Lektor ElevenLabs Piotr, eleven_v4.",
+  "sceny": [
+    {
+      "plansza": "f01.png",
+      "tekst": "Czy chcesz zaktualizować firmware w drukarce Zebra, żeby naprawić błąd albo dodać nową funkcję? Zobacz bezpieczne metody krok po kroku i czego nie robić, żeby nie zablokować drukarki.",
+      "tekstOd": 0.0,
+      "tekstDo": 9.76,
+      "od": 0.0,
+      "do": 9.91
+    },
+    {
+      "plansza": "f02.png",
+      "tekst": "Najpierw złota zasada serwisu: jeśli drukarka działa stabilnie i nie potrzebujesz nowej funkcji ani poprawki bezpieczeństwa, nie aktualizuj jej na siłę.",
+      "tekstOd": 10.26,
+      "tekstDo": 18.27,
+      "od": 9.91,
+      "do": 18.42
+    },
+    {
+      "plansza": "f03.png",
+      "tekst": "Uwaga na nowe drukarki Zebra kupione w Unii Europejskiej od sierpnia 2025. Aktualizacja firmware jest w nich domyślnie zablokowana przez tryb chroniony. Najpierw zezwól na nią w kreatorze zabezpieczeń Zebry. Pokazujemy to w osobnym filmie.",
+      "tekstOd": 18.77,
+      "tekstDo": 32.18,
+      "od": 18.42,
+      "do": 32.33
+    },
+    {
+      "plansza": "f04.png",
+      "tekst": "Jeśli aktualizacja jest potrzebna, sprawdź obecną wersję. Wydrukuj etykietę konfiguracyjną: w drukarkach ZD i ZT przytrzymaj FEED i CANCEL przez dwie sekundy, a w GK420 i ZD220 przytrzymaj FEED i puść po jednym mignięciu.",
+      "tekstOd": 32.68,
+      "tekstDo": 47.87,
+      "od": 32.33,
+      "do": 48.02
+    },
+    {
+      "plansza": "f05.png",
+      "tekst": "Wersję odczytasz też w Zebra Setup Utilities poleceniem getvar. Gotowe polecenie masz w opisie. Pobierz firmware dokładnie pod swój model, bo każda seria ma własną wersję, i rozpakuj archiwum.",
+      "tekstOd": 48.37,
+      "tekstDo": 59.19,
+      "od": 48.02,
+      "do": 59.34
+    },
+    {
+      "plansza": "f06.png",
+      "tekst": "Zanim wgrasz plik, zapisz ustawienia, bo aktualizacja może przywrócić ustawienia fabryczne. W Zebra Setup Utilities uruchom kreator konfiguracji drukarki i na ostatnim ekranie zapisz ustawienia do pliku.",
+      "tekstOd": 59.69,
+      "tekstDo": 70.35,
+      "od": 59.34,
+      "do": 70.5
+    },
+    {
+      "plansza": "f07.png",
+      "tekst": "Pierwsza metoda to Zebra Setup Utilities. Wybierz drukarkę, otwórz narzędzia drukarki, w zakładce akcji wybierz wysłanie pliku, wskaż plik firmware i kliknij wyślij. Drukarka sama się zrestartuje.",
+      "tekstOd": 70.85,
+      "tekstDo": 82.57,
+      "od": 70.5,
+      "do": 82.72
+    },
+    {
+      "plansza": "f08.png",
+      "tekst": "Druga metoda, wygodna przy kilku drukarkach naraz, to program ZDownloader. Wykryj drukarki automatycznie, wybierz plik firmware i wyślij go do zaznaczonych drukarek. Postęp widzisz w kolumnie statusu.",
+      "tekstOd": 83.07,
+      "tekstDo": 93.99,
+      "od": 82.72,
+      "do": 94.14
+    },
+    {
+      "plansza": "f09.png",
+      "tekst": "Drukarki z gniazdem na pendrive, na przykład ZD421 i ZT411, zaktualizujesz też z pendrive'a. Sformatuj go w systemie FAT i skopiuj plik firmware do folderu Zebra, a w nim do podfolderu appl, nie do głównego katalogu.",
+      "tekstOd": 94.49,
+      "tekstDo": 109.15,
+      "od": 94.14,
+      "do": 109.3
+    },
+    {
+      "plansza": "f10.png",
+      "tekst": "Włóż pendrive do włączonej drukarki. Drukarka sama wgra firmware, zrestartuje się i wydrukuje etykietę konfiguracyjną. ZD220 i ZD230 nie mają takiego gniazda.",
+      "tekstOd": 109.65,
+      "tekstDo": 120.32,
+      "od": 109.3,
+      "do": 120.47
+    },
+    {
+      "plansza": "f11.png",
+      "tekst": "Drukarkę sieciową zaktualizujesz też przez FTP, wysyłając plik na jej adres. W drukarkach w trybie chronionym FTP i pendrive są domyślnie wyłączone. Przez Bluetooth nie aktualizuj, bo połączenie łatwo się zrywa.",
+      "tekstOd": 120.82,
+      "tekstDo": 132.54,
+      "od": 120.47,
+      "do": 132.69
+    },
+    {
+      "plansza": "f12.png",
+      "tekst": "Przy każdej metodzie, dopóki trwa wgrywanie i miga dioda, nie wyłączaj zasilania, nie odpinaj kabla i nie zamykaj programu.",
+      "tekstOd": 133.04,
+      "tekstDo": 139.57,
+      "od": 132.69,
+      "do": 139.72
+    },
+    {
+      "plansza": "f13.png",
+      "tekst": "Po restarcie sprawdź nową wersję na etykiecie konfiguracyjnej, wyślij zapisany plik ustawień, skalibruj czujnik i wydrukuj etykietę testową.",
+      "tekstOd": 140.07,
+      "tekstDo": 147.23,
+      "od": 139.72,
+      "do": 147.38
+    },
+    {
+      "plansza": "f14.png",
+      "tekst": "A jeśli drukarka po aktualizacji nie wstaje? Odczekaj pięć do dziesięciu minut. Potem odłącz ją od prądu na trzydzieści sekund i uruchom tryb wymuszonego wgrywania firmware. Kombinację dla swojego modelu masz na ekranie.",
+      "tekstOd": 147.73,
+      "tekstDo": 158.7,
+      "od": 147.38,
+      "do": 158.85
+    },
+    {
+      "plansza": "f15.png",
+      "tekst": "W tym trybie wyślij plik jeszcze raz programem ZDownloader. Narzędzia pobierzesz z serwis-zebry.pl, a firmware ze strony wsparcia Zebry dla swojego modelu. Linki masz w opisie.",
+      "tekstOd": 159.2,
+      "tekstDo": 168.79,
+      "od": 158.85,
+      "do": 168.94
+    },
+    {
+      "plansza": "f16.png",
+      "tekst": "A jeśli nie wiesz, którą wersję wybrać, albo aktualizacja została przerwana i drukarka nie wstaje, zgłoś ją do autoryzowanego serwisu Zebra.",
+      "tekstOd": 169.29,
+      "tekstDo": 176.13,
+      "od": 168.94,
+      "do": 176.28
+    },
+    {
+      "plansza": "f17.png",
+      "tekst": "Pomożemy zdalnie albo odbierzemy drukarkę kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Wszystko na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 176.63,
+      "tekstDo": 184.9,
+      "od": 176.28,
+      "do": 189.9
+    }
+  ],
+  "baner": {
+    "plansza": "f13.png",
+    "start": 1,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "koniec": 189.9,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

@@ -36,3 +36,11 @@ next-env.d.ts
 
 # Google Cloud credentials
 google-cloud-key.json
+# Filmy Remotion: wyrenderowane pliki
+/wideo/out/
+
+# Python: pliki tymczasowe skryptów
+__pycache__/
+
+# Efekty dźwiękowe Epidemic Sound (licencja na film) — repo jest publiczne, pliki tylko lokalnie
+docs/youtube/*/dzwieki/

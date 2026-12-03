@@ -1,0 +1,88 @@
+import React from 'react'
+import { Composition } from 'remotion'
+import { Film, type FilmProps } from './Film'
+import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
+import { Tc201Reklama } from './tc201/Tc201Reklama'
+import tc201Reklama from '../../docs/youtube/tc201-reklama/sceny.json'
+import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
+import film02 from '../../docs/youtube/02-kalibracja-drukarki/sceny.json'
+import kalibracja1 from '../../docs/youtube/kalibracja-1-zd400-zd600/sceny.json'
+import kalibracja2 from '../../docs/youtube/kalibracja-2-gk-gx-gc/sceny.json'
+import kalibracja3 from '../../docs/youtube/kalibracja-3-zt/sceny.json'
+import kalibracja4 from '../../docs/youtube/kalibracja-4-zt-przyciski/sceny.json'
+import nieDrukuje from '../../docs/youtube/drukarka-nie-drukuje-7-przyczyn/sceny.json'
+import zsu from '../../docs/youtube/zebra-setup-utilities/sceny.json'
+import jezykZpl from '../../docs/youtube/jezyk-zpl/sceny.json'
+import wymianaGlowicy from '../../docs/youtube/wymiana-glowicy/sceny.json'
+import gk420Dioda from '../../docs/youtube/gk420-czerwona-dioda/sceny.json'
+import bladyWydruk from '../../docs/youtube/blady-wydruk/sceny.json'
+import shortKalibracja from '../../docs/youtube/short-kalibracja-nie-pomaga/sceny.json'
+import shortGk420Dioda from '../../docs/youtube/short-gk420-dioda/sceny.json'
+import shortBladyWydruk from '../../docs/youtube/short-blady-wydruk/sceny.json'
+import sterownikiWindows11 from '../../docs/youtube/sterowniki-windows-11/sceny.json'
+import shortSterowniki from '../../docs/youtube/short-sterowniki-windows-11/sceny.json'
+import firmwareZebra from '../../docs/youtube/firmware-zebra/sceny.json'
+import ribbonOut from '../../docs/youtube/ribbon-out/sceny.json'
+import shortFirmware from '../../docs/youtube/short-firmware-zebra/sceny.json'
+
+const FPS = 30
+
+// Każdy film: katalog w docs/youtube/ z plansze/*.png i sceny.json; pionowy = Short 9:16 (1080×1920)
+const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: boolean }[] = [
+  { id: 'Film01-SkanerEnterTab', katalog: '01-skaner-enter-tab', dane: film01 },
+  { id: 'Film02-KalibracjaDrukarki', katalog: '02-kalibracja-drukarki', dane: film02 },
+  { id: 'Kalibracja1-ZD400-ZD600', katalog: 'kalibracja-1-zd400-zd600', dane: kalibracja1 },
+  { id: 'Kalibracja2-GK-GX-GC', katalog: 'kalibracja-2-gk-gx-gc', dane: kalibracja2 },
+  { id: 'Kalibracja3-ZT', katalog: 'kalibracja-3-zt', dane: kalibracja3 },
+  { id: 'Kalibracja4-ZT-Przyciski', katalog: 'kalibracja-4-zt-przyciski', dane: kalibracja4 },
+  { id: 'NieDrukuje-7-Przyczyn', katalog: 'drukarka-nie-drukuje-7-przyczyn', dane: nieDrukuje },
+  { id: 'ZebraSetupUtilities', katalog: 'zebra-setup-utilities', dane: zsu },
+  { id: 'JezykZPL', katalog: 'jezyk-zpl', dane: jezykZpl },
+  { id: 'WymianaGlowicy', katalog: 'wymiana-glowicy', dane: wymianaGlowicy },
+  { id: 'GK420-CzerwonaDioda', katalog: 'gk420-czerwona-dioda', dane: gk420Dioda },
+  { id: 'BladyWydruk', katalog: 'blady-wydruk', dane: bladyWydruk },
+  { id: 'SterownikiWindows11', katalog: 'sterowniki-windows-11', dane: sterownikiWindows11 },
+  { id: 'FirmwareZebra', katalog: 'firmware-zebra', dane: firmwareZebra },
+  { id: 'RibbonOut', katalog: 'ribbon-out', dane: ribbonOut },
+  { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
+  { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
+  { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
+  { id: 'Short-Sterowniki-Windows11', katalog: 'short-sterowniki-windows-11', dane: shortSterowniki, pionowy: true },
+  { id: 'Short-FirmwareZebra', katalog: 'short-firmware-zebra', dane: shortFirmware, pionowy: true },
+]
+
+export const Root: React.FC = () => (
+  <>
+    {FILMY.map((f) => (
+      <Composition
+        key={f.id}
+        id={f.id}
+        component={Film}
+        durationInFrames={Math.round(f.dane.koniec * FPS)}
+        fps={FPS}
+        width={f.pionowy ? 1080 : 1920}
+        height={f.pionowy ? 1920 : 1080}
+        defaultProps={{ katalog: f.katalog, dane: f.dane, napisy: false, lektor: f.dane.lektor ?? null } satisfies FilmProps}
+      />
+    ))}
+    {/* Film produktowy z zdjęć producenta w scenie three.js (bez lektora) */}
+    <Composition
+      id="TC201-3D"
+      component={Tc201Film}
+      durationInFrames={TC201_CZAS * TC201_FPS}
+      fps={TC201_FPS}
+      width={1920}
+      height={1080}
+    />
+    {/* Reklama TC201 z lektorem: ta sama scena 3D, ujęcia zsynchronizowane ze scenami sceny.json */}
+    <Composition
+      id="TC201-Reklama"
+      component={Tc201Reklama}
+      durationInFrames={Math.max(1, Math.round(tc201Reklama.koniec * TC201_FPS))}
+      fps={TC201_FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{ dane: tc201Reklama, lektor: 'tc201-reklama/lektor.mp3', muzyka: 'tc201-reklama/muzyka.mp3' }}
+    />
+  </>
+)

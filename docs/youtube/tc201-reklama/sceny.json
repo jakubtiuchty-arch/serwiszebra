@@ -1,0 +1,80 @@
+{
+  "tytul": "Zebra TC201 — reklama: nowa generacja terminali TC2",
+  "uwagi": "Reklama TC201 (zlecenie Jakuba 1.12.2026) na podstawie karty katalogowej Zebry (TC201 spec sheet, 06/16/2026) i strony takma.com.pl/produkt/zebra-tc201. Obraz: scena three.js ze zdjęć producenta (wideo/src/tc201/). Lektor ElevenLabs, eleven_v4, tempo 1,25×.",
+  "koniec": 103.68,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 9.29,
+      "tekst": "Czy Twoje terminale TC21 i TC22 nie nadążają już za aplikacjami? Poznaj Zebrę TC201, nową generację kompaktowych terminali Zebra.",
+      "tekstOd": 0.0,
+      "tekstDo": 9.14
+    },
+    {
+      "od": 9.29,
+      "do": 18.18,
+      "tekst": "Procesor Qualcomm Dragonwing daje nawet o 150 procent więcej wydajności niż starsze terminale TC2, więc pracownik uruchamia wszystkie potrzebne aplikacje naraz.",
+      "tekstOd": 9.64,
+      "tekstDo": 18.03
+    },
+    {
+      "od": 18.18,
+      "do": 27.37,
+      "tekst": "Sześciocalowy ekran Full HD+ chroni szkło Corning Gorilla Glass, tak samo jak okno skanera. Ekran reaguje na dotyk w cienkich rękawiczkach i nie myli kropli wody z palcem.",
+      "tekstOd": 18.53,
+      "tekstDo": 27.22
+    },
+    {
+      "od": 27.37,
+      "do": 37.56,
+      "tekst": "To najbardziej wytrzymały terminal w serii TC2: szczelny w klasie IP68, znosi upadki na beton z ponad półtora metra i pracuje od minus dwudziestu do plus pięćdziesięciu stopni.",
+      "tekstOd": 27.72,
+      "tekstDo": 37.41
+    },
+    {
+      "od": 37.56,
+      "do": 49.37,
+      "tekst": "Do wyboru są dwa skanery: standardowy SR500 z żółtym celownikiem i AC670, który czyta kody kreskowe nawet z trzydziestu metrów i robi kolorowe zdjęcia. Bez schylania się i wchodzenia na drabinę.",
+      "tekstOd": 37.91,
+      "tekstDo": 49.22
+    },
+    {
+      "od": 49.37,
+      "do": 58.45,
+      "tekst": "TC201 pracuje w Wi-Fi 7, a wersja z modemem także w sieci 5G, z fizyczną kartą SIM i dwiema eSIM. Do tego Bluetooth 6 i NFC.",
+      "tekstOd": 49.72,
+      "tekstDo": 58.3
+    },
+    {
+      "od": 58.45,
+      "do": 72.24,
+      "tekst": "Baterię wymienia sam użytkownik: standardowa ma 3800, a rozszerzona 5200 miliamperogodzin. Wybrane wersje pozwalają wymienić ją bez wyłączania terminala, a baterie z TC22 i TC27 pasują do nowego modelu.",
+      "tekstOd": 58.8,
+      "tekstDo": 72.09
+    },
+    {
+      "od": 72.24,
+      "do": 81.91,
+      "tekst": "Dane chronią certyfikaty bezpieczeństwa FIPS i Common Criteria, a w wybranych wersjach układ Secure Element. Sztuczna inteligencja usuwa echo i hałas z rozmów.",
+      "tekstOd": 72.59,
+      "tekstDo": 81.76
+    },
+    {
+      "od": 81.91,
+      "do": 91.32,
+      "tekst": "Wybierz wersję dla siebie: tylko Wi-Fi albo z 5G, ze skanerem standardowym, dalekiego zasięgu albo bez skanera, z sześcioma albo ośmioma gigabajtami pamięci RAM.",
+      "tekstOd": 82.26,
+      "tekstDo": 91.17
+    },
+    {
+      "od": 91.32,
+      "do": 103.68,
+      "tekst": "Zebrę TC201 zamówisz w TAKMA, autoryzowanym partnerze Zebra, na takma.com.pl. Link masz w opisie.",
+      "tekstOd": 91.67,
+      "tekstDo": 98.68
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

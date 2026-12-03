@@ -1,0 +1,32 @@
+W drukarce Zebra GK420d, GK420t, GX420d i GX420t migająca czerwona dioda oznacza, że drukarka się zatrzymała: skończyły się etykiety, w GK420t skończyła się taśma barwiąca albo pokrywa nie jest domknięta. Migająca pomarańczowa to przegrzana głowica, ciągła pomarańczowa dłużej niż ok. 10 s po włączeniu – nieudany test startowy albo błąd pamięci, a sekwencje kolorów (zielona i czerwona na przemian, czerwona-czerwona-zielona) oznaczają naprawę w serwisie. Znaczenia według instrukcji Zebra GK420d / GK420t.
+
+🛒 Oryginalne części do Zebra GK420 w naszym sklepie:
+• Głowica 203 dpi do GK420d / GX420d (105934-037): https://www.serwis-zebry.pl/sklep/glowice/drukarki-biurkowe/zebra-gk420d/glowica-203-dpi-zebra-gk420d
+• Głowica 203 dpi do GK420t / GX420t (105934-038): https://www.serwis-zebry.pl/sklep/glowice/drukarki-biurkowe/zebra-gk420t/glowica-203-dpi-zebra-gk420t
+• Zasilacz 60 W do GK420 (P1025950-042): https://www.serwis-zebry.pl/sklep/zasilacze/drukarki-biurkowe/zebra-gk420-gt800-zd410/zasilacz-60w-zebra-gk420-gt800-zd410-p1025950-042
+
+🔧 Dioda nie gaśnie? Zleć naprawę w autoryzowanym serwisie Zebra:
+Zebra zakończyła produkcję serii GK420, ale nadal ją naprawiamy na oryginalnych częściach. Odbiór kurierem z całej Polski, wycena przed naprawą, gwarancja na naprawę:
+https://www.serwis-zebry.pl
+
+🎬 Kalibracja Zebra GK420 krok po kroku (FEED, 2 mignięcia):
+https://youtu.be/JSZGhg0Z3Fw
+
+📖 Pełny poradnik z tabelą wszystkich sygnałów diody GK420:
+https://www.serwis-zebry.pl/blog/zebra-gk420-czerwona-dioda-diagnostyka
+
+⏱️ Rozdziały:
+00:00 Dioda w Zebra GK420 – ściągawka wszystkich sygnałów
+00:17 Migająca czerwona – brak etykiet, taśmy (Ribbon Out) lub otwarta pokrywa (Head Open)
+00:34 Dalej mruga? Kalibracja (FEED, 2 mignięcia), czarny znacznik, czujnik pokrywy
+01:02 Migająca pomarańczowa – przegrzana głowica
+01:19 Ciągła pomarańczowa – start, test startowy, błąd pamięci
+01:38 Sekwencje kolorów – serwis, tryb wgrywania firmware, porządkowanie pamięci
+02:17 Dioda nie świeci – zasilanie i zasilacz
+02:34 Seria GK420 / GX420, części w sklepie i serwis Zebra
+
+🖨️ Modele: Zebra GK420d, GK420t, GX420d, GX420t.
+
+Źródło znaczeń diody: instrukcja Zebra GK420d / GK420t, tabela „Status Light Descriptions and Error Resolutions” i „Feed Button Modes”. Grafika panelu w filmie jest poglądowa.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

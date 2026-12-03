@@ -1106,7 +1106,7 @@ export default function VideoTutorialsPage() {
               <p className="text-sm text-gray-500">
                 Jeśli mimo obejrzenia poradnika problem nadal występuje, skorzystaj z naszego <Link href="/" className="text-blue-600 hover:underline">ChatAI do diagnostyki</Link> lub 
                 zgłoś urządzenie do <Link href="/#formularz" className="text-blue-600 hover:underline">autoryzowanego serwisu gwarancyjnego Zebra</Link>. 
-                Oferujemy naprawy z darmowym odbiorem kurierem z całej Polski.
+                Oferujemy naprawy z odbiorem kurierem z całej Polski.
               </p>
             </div>
           </div>

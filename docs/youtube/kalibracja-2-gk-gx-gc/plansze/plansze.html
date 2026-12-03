@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — kalibracja serii GK / GX / GC</title>
+<style>
+  :root {
+    --navy: #0a1228;
+    --navy2: #121f45;
+    --cyan: #22d3ee;
+    --green: #a3e635;
+    --yellow: #facc15;
+    --text: #ffffff;
+    --muted: #b8c4dc;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide {
+    width: 1920px; height: 1080px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(900px 600px at 78% 30%, rgba(34, 211, 238, 0.16), transparent 70%),
+      radial-gradient(700px 500px at 12% 92%, rgba(163, 230, 53, 0.10), transparent 70%),
+      linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color: var(--text);
+    padding: 96px 120px;
+    display: flex; flex-direction: column;
+    margin-bottom: 40px;
+  }
+  /* cienkie „wyładowania" jak w miniaturach v4 — tylko akcent na krawędzi */
+  .slide::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(115deg, transparent 0 86%, rgba(34, 211, 238, 0.55) 86.2%, transparent 86.6%),
+      linear-gradient(100deg, transparent 0 91%, rgba(163, 230, 53, 0.45) 91.15%, transparent 91.5%),
+      linear-gradient(125deg, transparent 0 95%, rgba(250, 204, 21, 0.4) 95.1%, transparent 95.4%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+  .kicker { font-size: 26px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
+  .brand { display: flex; align-items: center; gap: 16px; background: #fff; color: #111; border-radius: 999px; padding: 10px 26px 10px 22px; font-size: 22px; font-weight: 600; }
+  .brand img { height: 34px; }
+  .brand img.takma { height: 40px; }
+  .brand img.zebra { height: 36px; padding-left: 18px; border-left: 2px solid #e5e7eb; }
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+  .badge { align-self: flex-start; width: fit-content; font-size: 30px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); background: var(--cyan); border-radius: 14px; padding: 10px 24px; margin-bottom: 34px; }
+  .badge.green { background: var(--green); }
+  .badge.yellow { background: var(--yellow); }
+  h1 { font-size: 96px; font-weight: 800; line-height: 1.04; letter-spacing: -0.02em; }
+  h2 { font-size: 76px; font-weight: 800; line-height: 1.08; letter-spacing: -0.015em; }
+  .sub { font-size: 40px; line-height: 1.4; color: var(--muted); margin-top: 30px; max-width: 1500px; }
+  .hl { color: var(--cyan); }
+  .hl-g { color: var(--green); }
+  .hl-y { color: var(--yellow); }
+  .row { display: flex; gap: 80px; align-items: center; }
+  .codecard {
+    background: var(--card); border-radius: 28px; padding: 40px 56px;
+    box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.85), 0 0 80px rgba(34, 211, 238, 0.35);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .codecard img { image-rendering: pixelated; display: block; }
+  .pause { position: relative; z-index: 1; display: flex; align-items: center; gap: 20px; font-size: 32px; font-weight: 600; color: #fff; }
+  .pause .ico { width: 56px; height: 56px; border-radius: 50%; background: var(--yellow); display: flex; align-items: center; justify-content: center; gap: 7px; }
+  .pause .ico i { width: 8px; height: 22px; background: var(--navy); border-radius: 2px; }
+  ul.list { list-style: none; margin-top: 44px; display: flex; flex-direction: column; gap: 26px; }
+  ul.list li { font-size: 44px; line-height: 1.3; display: flex; gap: 26px; align-items: baseline; }
+  ul.list li b { color: var(--cyan); font-weight: 800; min-width: 60px; }
+  .notepad { background: #fff; color: #111; border-radius: 18px; width: 760px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); overflow: hidden; }
+  .notepad .bar { background: #e5e7eb; padding: 14px 22px; font-size: 22px; color: #374151; }
+  .notepad pre { font-family: 'JetBrains Mono', monospace; font-size: 34px; line-height: 1.6; padding: 26px 30px; }
+  .notepad pre span { background: rgba(163, 230, 53, 0.35); }
+  .cell { display: inline-block; border: 3px solid #9ca3af; padding: 16px 26px; font-family: 'JetBrains Mono', monospace; font-size: 30px; background: #fff; color: #111; min-width: 230px; }
+  .cell.on { border-color: var(--green); box-shadow: 0 0 0 4px rgba(163,230,53,0.5); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 50px; }
+  .box { border-radius: 26px; padding: 40px 44px; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size: 44px; font-weight: 800; margin-bottom: 16px; }
+  .box p { font-size: 34px; line-height: 1.4; color: var(--muted); }
+  .grid-codes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 40px; margin-top: 36px; }
+  .mini { background: #fff; border-radius: 20px; padding: 22px; display: flex; align-items: center; justify-content: center; height: 250px; }
+  .mini img { max-width: 100%; max-height: 210px; }
+  .url { font-family: 'JetBrains Mono', monospace; font-size: 34px; color: var(--cyan); background: rgba(34,211,238,0.10); border: 2px solid rgba(34,211,238,0.5); border-radius: 16px; padding: 18px 28px; display: inline-block; margin-top: 34px; }
+
+
+  kbd { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 0.8em; background: #fff; color: var(--navy); border-radius: 10px; padding: 4px 14px; box-shadow: 0 4px 0 #94a3b8; }
+  code { font-family: 'JetBrains Mono', monospace; color: var(--cyan); background: rgba(34,211,238,0.12); padding: 2px 10px; border-radius: 8px; }
+  .dim { color: var(--muted); font-size: 0.8em; }
+  .photo { background: #fff; border-radius: 26px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(0,0,0,0.45); flex-shrink: 0; }
+  .photo img { width: 100%; height: 100%; object-fit: contain; }
+  .shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 34px; margin-top: 46px; }
+  .sc { display: flex; gap: 26px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 18px 26px 18px 18px; }
+  .sc .ph { width: 170px; height: 150px; border-radius: 16px; background: #fff; overflow: hidden; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .sc .ph img { width: 100%; height: 100%; object-fit: contain; }
+  .sc .ph-txt { background: rgba(255,255,255,0.08); color: var(--muted); font-size: 52px; font-weight: 800; }
+  .sc .m { font-size: 25px; font-weight: 700; color: var(--cyan); letter-spacing: 0.02em; margin-bottom: 12px; }
+  .sc .k { font-size: 33px; font-weight: 600; line-height: 1.35; }
+  ol.steps { list-style: none; counter-reset: s; margin-top: 36px; display: flex; flex-direction: column; gap: 26px; }
+  ol.steps li { counter-increment: s; font-size: 42px; line-height: 1.35; display: flex; gap: 24px; align-items: baseline; }
+  ol.steps li::before { content: counter(s); font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 50%; width: 54px; height: 54px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 30px; transform: translateY(-4px); }
+  .panel { position: relative; background: #2b2f36; border-radius: 22px; padding: 22px 30px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.08), 0 20px 50px rgba(0,0,0,0.4); }
+  .panel .leds { display: flex; gap: 16px; margin-bottom: 18px; }
+  .panel .led { font-size: 15px; font-weight: 700; color: #9ca3af; display: flex; align-items: center; gap: 7px; letter-spacing: 0.04em; }
+  .panel .led::before { content: ''; width: 14px; height: 14px; border-radius: 50%; background: #4b5563; }
+  .panel .led.on { color: #bef264; } .panel .led.on::before { background: #84cc16; box-shadow: 0 0 14px #84cc16; }
+  .panel .btns { display: flex; gap: 16px; }
+  .panel .btn { font-size: 24px; font-weight: 800; color: #d1d5db; background: #3f444d; border-radius: 999px; padding: 12px 26px; }
+  .panel .btn.hot { background: var(--cyan); color: var(--navy); box-shadow: 0 0 24px rgba(34,211,238,0.7); }
+  .panel .sec { position: absolute; right: -26px; top: -26px; background: var(--yellow); color: var(--navy); font-weight: 800; font-size: 28px; border-radius: 999px; padding: 8px 18px; }
+  .blinks { margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }
+  .bk { display: flex; gap: 28px; align-items: center; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 22px 30px; }
+  .bk.go { border-color: var(--green); background: rgba(163,230,53,0.12); }
+  .bk .dots { display: flex; gap: 12px; width: 120px; }
+  .bk .dots i { width: 40px; height: 40px; border-radius: 50%; background: #84cc16; box-shadow: 0 0 22px #84cc16; }
+  .bk b { display: block; font-size: 40px; } .bk.go b { color: var(--green); }
+  .bk span { font-size: 30px; color: var(--muted); }
+  .warn { border: 6px solid #ef4444; border-radius: 34px; padding: 50px 56px; background: rgba(239,68,68,0.08); box-shadow: 0 0 80px rgba(239,68,68,0.25); }
+  .warn .split { grid-template-columns: 1fr 1fr; }
+  .box.red { border-color: rgba(248,113,113,0.6); }
+  .box.red h3 { color: #fca5a5; }
+  .path { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px; }
+  .path span { font-size: 34px; font-weight: 700; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 12px 22px; }
+  .path span.go { background: var(--cyan); color: var(--navy); border-color: var(--cyan); }
+  .path kbd { font-size: 30px; }
+  .path em { font-style: normal; font-size: 40px; color: var(--cyan); }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 50px; }
+  .grid4 > div { background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.14); border-radius: 24px; padding: 34px; font-size: 36px; font-weight: 600; line-height: 1.3; }
+  .grid4 b { display: block; font-size: 60px; color: var(--cyan); margin-bottom: 12px; }
+
+
+  .models { font-size: 36px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 16px 30px; margin-top: 40px; letter-spacing: 0.03em; width: fit-content; box-shadow: 0 0 40px rgba(34,211,238,0.35); }
+  .chips { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 36px; }
+  .chips span { font-size: 30px; font-weight: 600; border: 2px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.06); border-radius: 999px; padding: 10px 26px; }
+  .chips span.red { border-color: rgba(248,113,113,0.7); color: #fca5a5; }
+  .realpanel { position: relative; width: 1080px; height: 420px; flex-shrink: 0; }
+  .realpanel img { width: 1080px; height: 420px; border-radius: 26px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); display: block; }
+  .realpanel .ring { position: absolute; border-radius: 999px; border: 7px solid; }
+  .realpanel .ring.c { border-color: var(--cyan); box-shadow: 0 0 30px rgba(34,211,238,0.8); }
+  .realpanel .ring.g { border-color: var(--green); box-shadow: 0 0 30px rgba(163,230,53,0.8); border-radius: 18px; }
+  .realpanel .tag { position: absolute; font-size: 34px; font-weight: 800; padding: 6px 20px; border-radius: 12px; color: var(--navy); }
+  .realpanel .tag.c { background: var(--cyan); } .realpanel .tag.g { background: var(--green); }
+  .realpanel .clock { position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 52px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+</style>
+<style>
+  .dots { display: flex; gap: 14px; }
+  .dots i { width: 44px; height: 44px; border-radius: 50%; background: #84cc16; box-shadow: 0 0 22px #84cc16; }
+  .dots.red i { background: #ef4444; box-shadow: 0 0 22px #ef4444; }
+  .dots.yel i { background: var(--yellow); box-shadow: 0 0 22px rgba(250,204,21,0.8); }
+  .bk .dots { width: 150px; gap: 12px; }
+  .bk.go { box-shadow: 0 0 50px rgba(163,230,53,0.25); }
+  .bk b.big { font-size: 46px; }
+  .gkphoto { position: relative; flex-shrink: 0; }
+  .gkphoto .photo { width: 100%; height: 100%; }
+  .gkphoto .ring { position: absolute; border: 7px solid var(--cyan); border-radius: 18px; box-shadow: 0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .ring.g { border-color: var(--green); box-shadow: 0 0 30px rgba(163,230,53,0.8); }
+  .gkphoto .tag { position: absolute; font-size: 30px; font-weight: 800; padding: 6px 18px; border-radius: 12px; color: var(--navy); background: var(--cyan); white-space: nowrap; }
+  .gkphoto .tag.g { background: var(--green); }
+  .bigwarn { font-size: 84px; font-weight: 800; line-height: 1.05; color: #fca5a5; }
+  .labels-out { display: flex; flex-direction: column; align-items: center; }
+  .grid-models { display: grid; grid-template-columns: repeat(3, auto); gap: 18px; margin-top: 44px; width: fit-content; }
+  .grid-models span { font-size: 40px; font-weight: 800; color: var(--navy); background: var(--cyan); border-radius: 16px; padding: 14px 26px; text-align: center; }
+  .led-red { display: flex; gap: 18px; margin-bottom: 34px; }
+  .led-red i { width: 46px; height: 46px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 30px #ef4444; }
+  .led-red i:nth-child(2) { opacity: 0.35; box-shadow: none; }
+  .red { color: #f87171; }
+  .linkopis { font-size: 32px; font-weight: 800; color: var(--navy); background: var(--yellow); border-radius: 14px; padding: 14px 24px; }
+</style>
+</head>
+<body>
+
+<!-- g01 INTRO -->
+<section class="slide" id="g01">
+  <div class="top"><div class="kicker">Kalibracja · seria GK / GX / GC</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h1 style="font-size:92px">Kalibracja <span class="hl-y">w 10 s</span><br>przyciskiem <span class="hl">FEED</span></h1>
+      <div class="models">GK420d/t · GX420d/t · GC420d/t</div>
+      <div class="chips"><span>Puste etykiety</span><span>Przesunięty wydruk</span><span class="red">Uwaga na reset</span></div>
+    </div>
+    <div class="gkphoto" style="width:620px;height:620px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div></div>
+  </div></div>
+</section>
+
+<!-- g02 PRZYGOTOWANIE -->
+<section class="slide" id="g02">
+  <div class="top"><div class="kicker">Krok 1 · przygotowanie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <ol class="steps">
+        <li><span>Sprawdź, czy etykiety leżą równo</span></li>
+        <li><span>Dokładnie zatrzaśnij pokrywę</span></li>
+        <li><span>Włącz drukarkę i poczekaj: <b class="hl-g">dioda świeci na stałe na zielono</b></span></li>
+      </ol>
+    </div>
+    <div class="gkphoto" style="width:600px;height:600px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="ring g" style="left:59.4%;top:55.4%;width:5.6%;height:5.6%;border-radius:50%"></i><b class="tag g" style="left:49%;top:63.5%">Dioda</b></div>
+  </div></div>
+</section>
+
+<!-- g03 PRZYTRZYMAJ FEED -->
+<section class="slide" id="g03">
+  <div class="top"><div class="kicker">Krok 2 · kalibracja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <h2>Przytrzymaj <kbd>FEED</kbd></h2>
+      <div class="blinks">
+        <div class="bk"><div class="dots"><i></i></div><div><b>1 mignięcie</b><span>wydruk konfiguracji · trzymaj dalej</span></div></div>
+        <div class="bk go"><div class="dots"><i></i><i></i></div><div><b class="big">2 mignięcia — natychmiast PUŚĆ</b><span>kalibracja</span></div></div>
+      </div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:560px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div><i class="ring" style="left:63.4%;top:51.0%;width:12%;height:9.8%"></i><b class="tag" style="left:62.5%;top:41.5%">FEED</b></div>
+  </div></div>
+</section>
+
+<!-- g04 POMIAR -->
+<section class="slide" id="g04">
+  <div class="top"><div class="kicker">Krok 3 · pomiar</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:80px;align-items:center">
+    <div style="flex:1">
+      <h2>Drukarka wysunie<br><span class="hl">od 1 do 4 etykiet</span></h2>
+      <p class="sub">Zmierzy przerwy i zapisze ustawienia czujnika mediów.</p>
+    </div>
+    <svg viewBox="0 0 520 620" width="520" height="620">
+      <rect x="40" y="0" width="440" height="120" rx="26" fill="#334155"/>
+      <rect x="70" y="96" width="380" height="16" rx="8" fill="#0a1228"/>
+      <rect x="90" y="104" width="340" height="500" fill="#e9dfc7"/>
+      <rect x="105" y="124" width="310" height="100" rx="10" fill="#fff"/>
+      <rect x="105" y="244" width="310" height="100" rx="10" fill="#fff"/>
+      <rect x="105" y="364" width="310" height="100" rx="10" fill="#fff"/>
+      <rect x="105" y="484" width="310" height="100" rx="10" fill="#fff"/>
+      <path d="M470 150 L470 560" stroke="#22d3ee" stroke-width="6" stroke-dasharray="14 10"/>
+      <path d="M455 540 L470 566 L485 540" stroke="#22d3ee" stroke-width="6" fill="none"/>
+    </svg>
+  </div></div>
+</section>
+
+<!-- g05 UWAGA 1: 4 MIGNIĘCIA -->
+<section class="slide" id="g05">
+  <div class="top"><div class="kicker">Pułapka 1 · nie trzymaj za długo</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="warn">
+      <div class="row" style="gap:50px;align-items:center">
+        <div class="dots red"><i></i><i></i><i></i><i></i></div>
+        <div class="bigwarn">4 mignięcia = reset fabryczny</div>
+      </div>
+      <p class="sub" style="margin-top:34px">Puszczenie FEED po 4 mignięciach przywraca ustawienia fabryczne i <b style="color:#fff">kasuje konfigurację</b>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- g06 UWAGA 2: WŁĄCZANIE Z FEED -->
+<section class="slide" id="g06">
+  <div class="top"><div class="kicker">Pułapka 2 · włączanie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="warn">
+      <h2 style="color:#fca5a5">Nie włączaj drukarki<br>z wciśniętym <kbd>FEED</kbd></h2>
+      <div class="split" style="margin-top:40px">
+        <div class="box red"><h3>Włączenie + FEED</h3><p>Tryb wgrywania firmware albo diagnostyka komunikacji</p></div>
+        <div class="box red"><h3>To nie kalibracja</h3><p>Kalibrację robisz przy <b style="color:#fff">włączonej</b> drukarce</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- g07 7 MIGNIĘĆ -->
+<section class="slide" id="g07">
+  <div class="top"><div class="kicker">Etykiety z nadrukiem wstępnym</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="dots yel" style="margin-bottom:40px"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <h2><span class="hl-y">7 mignięć</span> = kalibracja ręczna</h2>
+    <p class="sub">Drukarka wydrukuje też <b style="color:#fff">profil sensora</b>.</p>
+    <div class="box" style="margin-top:46px;border-color:rgba(250,204,21,0.6)">
+      <p>Gdy masz etykiety z nadrukiem wstępnym albo trudnym podkładem, a zwykła kalibracja nie wystarcza.</p>
+    </div>
+  </div>
+</section>
+
+<!-- g08 CZUJNIK STAŁY -->
+<section class="slide" id="g08">
+  <div class="top"><div class="kicker">Czujnik przerwy</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>GK420: czujnik<br><span class="hl">zamontowany na stałe</span></h2>
+      <p class="sub">Nie przesuwa się go ręcznie.</p>
+      <p class="sub" style="font-size:32px">GX420: fabrycznie może mieć ruchomy czujnik czarnej linii.</p>
+    </div>
+    <svg viewBox="190 -5 320 140" width="680" height="298">
+      <rect x="200" y="0" width="300" height="130" fill="#e9dfc7"/>
+      <rect x="215" y="8" width="270" height="52" rx="6" fill="#fff"/><rect x="215" y="72" width="270" height="52" rx="6" fill="#fff"/>
+      <circle cx="350" cy="66" r="16" fill="#22d3ee"/>
+      <rect x="336" y="88" width="28" height="22" rx="4" fill="#0a1228"/>
+      <path d="M342 88 v-6 a8 8 0 0 1 16 0 v6" stroke="#0a1228" stroke-width="4" fill="none"/>
+    </svg>
+  </div></div>
+</section>
+
+<!-- g09 TA SAMA PROCEDURA -->
+<section class="slide" id="g09">
+  <div class="top"><div class="kicker">Ta sama procedura</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>Działa w całej serii<br><span class="hl">GK / GX / GC</span></h2>
+      <div class="grid-models">
+        <span>GK420d</span><span>GK420t</span><span>GX420d</span><span>GX420t</span><span>GC420d</span><span>GC420t</span>
+      </div>
+    </div>
+    <div class="gkphoto" style="width:560px;height:560px"><div class="photo"><img src="gk420d.jpg" alt="Zebra GK420d"></div></div>
+  </div></div>
+</section>
+
+<!-- g10 CZERWONA DIODA → FILM (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="g10">
+  <div class="top"><div class="kicker">Kalibracja nie pomogła?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="led-red"><i></i><i></i><i></i></div>
+    <h2>Dalej mruga<br><span class="red">czerwona dioda</span>?</h2>
+    <p class="sub" style="text-align:right">4 przyczyny nieudanej kalibracji — w kolejnym filmie</p>
+  </div>
+</section>
+
+<!-- g11 SERWIS (lewa połowa wolna na elementy końcowe YouTube) -->
+<section class="slide" id="g11">
+  <div class="top"><div class="kicker">Uszkodzony sensor lub wałek?</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body" style="align-items:flex-end;text-align:right">
+    <div class="models" style="margin:0 0 40px auto">GK420d/t · GX420d/t · GC420d/t</div>
+    <h2>Autoryzowany<br>serwis Zebra</h2>
+    <div style="display:flex;gap:22px;align-items:center;justify-content:flex-end;margin-top:34px"><div class="url" style="margin-top:0">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+    <p class="sub" style="text-align:right;font-size:32px">Bezpłatny odbiór kurierem · wycena przed naprawą<br><b style="color:#fff">+48 601 619 898</b></p>
+  </div>
+</section>
+
+</body>
+</html>

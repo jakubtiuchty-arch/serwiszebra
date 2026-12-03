@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:02,641
+Czy twoja drukarka Zebra nie działa w Windows 11,
+
+2
+00:00:02,691 --> 00:00:05,937
+jest w trybie offline albo zniknęła po aktualizacji systemu?
+
+3
+00:00:05,987 --> 00:00:07,639
+Zobacz, który sterownik wybrać,
+
+4
+00:00:07,689 --> 00:00:10,550
+jak go zainstalować i jak naprawić najczęstsze błędy.
+
+5
+00:00:11,100 --> 00:00:15,576
+Zacznij od wyboru sterownika, bo tutaj dochodzi do najczęstszych pomyłek.
+
+6
+00:00:15,626 --> 00:00:17,002
+Do drukarek z serii ZD,
+
+7
+00:00:17,052 --> 00:00:20,846
+ZT i mobilnych ZQ pobierz sterownik Zebry w wersji dziesiątej.
+
+8
+00:00:20,896 --> 00:00:24,070
+Ma certyfikat Microsoftu i działa w Windows 10 i 11.
+
+9
+00:00:24,620 --> 00:00:28,255
+Wyjątek to starsze drukarki, na przykład GK420 i GC420.
+
+10
+00:00:28,305 --> 00:00:30,131
+Pełną listę masz na ekranie.
+
+11
+00:00:30,181 --> 00:00:33,614
+Dla nich Zebra udostępnia sterownik w wersji piątej,
+
+12
+00:00:33,664 --> 00:00:36,160
+bo wersja dziesiąta ich nie obsługuje.
+
+13
+00:00:36,710 --> 00:00:40,859
+Przed instalacją odłącz drukarkę od komputera i odinstaluj stare sterowniki Zebry.
+
+14
+00:00:40,909 --> 00:00:42,139
+Wypakuj pobrane archiwum,
+
+15
+00:00:42,189 --> 00:00:46,030
+kliknij instalator prawym przyciskiem myszy i uruchom go jako administrator.
+
+16
+00:00:46,580 --> 00:00:50,800
+Na ostatnim ekranie instalatora zostaw zaznaczone uruchomienie kreatora instalacji
+
+17
+00:00:50,850 --> 00:00:51,269
+drukarki.
+
+18
+00:00:51,319 --> 00:00:55,070
+W kreatorze wybierz instalację sterownika drukarki i zaakceptuj licencję.
+
+19
+00:00:55,620 --> 00:00:56,835
+Teraz wybierz połączenie.
+
+20
+00:00:56,885 --> 00:01:00,832
+Przy połączeniu kablem wybierz pierwszą opcję i dopiero wtedy podłącz drukarkę.
+
+21
+00:01:00,882 --> 00:01:04,880
+Jeśli drukarka działa w sieci, wybierz port sieciowy, a kreator sam jej poszuka.
+
+22
+00:01:05,430 --> 00:01:10,660
+Jeśli kreator zapyta o model, wskaż dokładny model i rozdzielczość głowicy,
+
+23
+00:01:10,710 --> 00:01:12,561
+na przykład ZD421, 203 dpi.
+
+24
+00:01:12,611 --> 00:01:15,236
+Zła rozdzielczość psuje skalę etykiet.
+
+25
+00:01:15,286 --> 00:01:17,630
+Na koniec wydrukuj stronę testową.
+
+26
+00:01:18,180 --> 00:01:22,049
+Drukarka zniknęła po aktualizacji Windows albo ma status: Sterownik jest
+
+27
+00:01:22,099 --> 00:01:22,702
+niedostępny?
+
+28
+00:01:22,752 --> 00:01:25,533
+Windows potrafi podmienić sterownik Zebry na własny.
+
+29
+00:01:25,583 --> 00:01:28,690
+Pomaga czysta reinstalacja, ale najpierw usuń stare wpisy.
+
+30
+00:01:29,240 --> 00:01:31,469
+Odłącz drukarkę i otwórz Menedżer urządzeń.
+
+31
+00:01:31,519 --> 00:01:34,066
+W menu Widok włącz pokazywanie ukrytych urządzeń,
+
+32
+00:01:34,116 --> 00:01:36,239
+a potem odinstaluj wszystkie wpisy Zebry,
+
+33
+00:01:36,289 --> 00:01:38,730
+także obsługę drukowania zaznaczoną na ekranie.
+
+34
+00:01:39,280 --> 00:01:43,147
+Potem otwórz Terminal jako administrator i usuń pakiety sterowników Zebry.
+
+35
+00:01:43,197 --> 00:01:45,317
+Oba polecenia masz na ekranie i w opisie.
+
+36
+00:01:45,367 --> 00:01:48,070
+Dopiero wtedy zainstaluj właściwy sterownik od nowa.
+
+37
+00:01:48,620 --> 00:01:51,612
+A jeśli drukarka ma status offline, sprawdź dwie rzeczy.
+
+38
+00:01:51,662 --> 00:01:55,631
+Najpierw uruchom ponownie usługę Bufor wydruku: w oknie Usługi albo jednym
+
+39
+00:01:55,681 --> 00:01:56,880
+poleceniem w Terminalu.
+
+40
+00:01:57,430 --> 00:02:00,228
+Potem wejdź we właściwości drukarki, w zakładkę Porty,
+
+41
+00:02:00,278 --> 00:02:01,968
+i zaznacz aktualny port drukarki.
+
+42
+00:02:02,018 --> 00:02:05,870
+Po przełożeniu kabla do innego gniazda Windows potrafi utworzyć nowy port.
+
+43
+00:02:06,420 --> 00:02:08,838
+Drukarka drukuje krzaki albo puste etykiety?
+
+44
+00:02:08,888 --> 00:02:12,819
+We właściwościach drukarki, w zakładce Zaawansowane, sprawdź sterownik.
+
+45
+00:02:12,869 --> 00:02:17,530
+Jeśli widzisz ogólny sterownik tekstowy, usuń drukarkę i zainstaluj sterownik Zebry.
+
+46
+00:02:18,080 --> 00:02:22,786
+Sprawdź też, czy nazwa sterownika ma właściwą rozdzielczość i język,
+
+47
+00:02:22,836 --> 00:02:25,444
+na przykład ZD421, 203 dpi, język ZPL.
+
+48
+00:02:25,494 --> 00:02:29,850
+Oba parametry znajdziesz na etykiecie konfiguracyjnej drukarki.
+
+49
+00:02:30,400 --> 00:02:34,352
+Sterowniki Zebry w wersji dziesiątej i piątej pobierzesz z naszej strony
+
+50
+00:02:34,402 --> 00:02:35,242
+serwis-zebry.pl.
+
+51
+00:02:35,292 --> 00:02:37,910
+Link masz w opisie, razem z poleceniami z filmu.
+
+52
+00:02:38,460 --> 00:02:41,461
+A jeśli po czystej instalacji komputer dalej nie widzi drukarki,
+
+53
+00:02:41,511 --> 00:02:43,558
+przyczyną może być uszkodzone gniazdo kabla,
+
+54
+00:02:43,608 --> 00:02:45,560
+karta sieciowa albo płyta główna drukarki.
+
+55
+00:02:46,110 --> 00:02:50,380
+Wtedy zgłoś drukarkę do autoryzowanego serwisu Zebra na serwis-zebry.pl.
+
+56
+00:02:50,430 --> 00:02:54,760
+Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą.
+
+57
+00:02:54,810 --> 00:02:55,900
+Link masz w opisie.

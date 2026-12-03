@@ -162,7 +162,7 @@ const faq = [
   },
   {
     question: 'Jak wysłać drukarkę kart do serwisu?',
-    answer: 'Należy wypełnić formularz zgłoszenia naprawy. Zamawiamy kuriera DPD, który odbiera drukarkę ze wskazanego adresu, zwykle w ciągu 24 godzin. Po naprawie odsyłamy drukarkę na nasz koszt.',
+    answer: 'Należy wypełnić formularz zgłoszenia naprawy. Zamawiamy kuriera DPD, który odbiera drukarkę ze wskazanego adresu, zwykle w ciągu 24 godzin. Po naprawie odsyłamy drukarkę kurierem.',
   },
   {
     question: 'Drukarka zacina karty. Czy trzeba ją od razu wysłać do serwisu?',
