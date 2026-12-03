@@ -905,6 +905,71 @@ sprawdz('znajdzWersjeUrzadzen: ZD421t, a nie ZD421d o podobnym numerze',
 sprawdz('opisWersjiUrzadzenia: ZD421t 300 dpi w wierszu bloku', trafienieZD421t[0] ? opisWersjiUrzadzenia(trafienieZD421t[0]) : '',
   'ZD4A043-30EM00EZ: Drukarka etykiet Zebra ZD421t (model ZD421t), wersja: 300 dpi, USB', 'wiersz bloku')
 
+// --- runda 16: głowica albo wałek ze sklepu serwisu po opisie (alerty 2.12.2026) ----------
+// Klienci pytali o głowicę do ZD621t i o wałek do ZD621t 300 dpi nazwą i modelem, bez numeru katalogowego.
+// Sklep serwisu ma obie części, ale KROK 2.5 szukał tylko po numerze, więc czat odsyłał do TAKMA.
+// Katalog poniżej to wycinek tabeli products (stan z 3.12.2026). Głowica do ZD621d ma w compatible_models
+// ZD621t, więc dobór idzie po device_model.
+const kodCzesci = ts.transpileModule(
+  wytnij('// === Głowica albo wałek ze sklepu serwisu po opisie', '// === Koniec: głowica albo wałek po opisie ==='),
+  { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText
+const { rozpoznajCzescZOpisu, dobierzCzesci } = await import(`data:text/javascript,${encodeURIComponent(
+  kodCzesci + '\nexport { rozpoznajCzescZOpisu, dobierzCzesci }')}`)
+const katalogCzesci = [
+  { sku: 'P1112640-050', name: 'Głowica do ZD621d', product_type: 'glowica', device_model: 'ZD621d', resolution_dpi: 203, compatible_models: ['ZD621t'] },
+  { sku: 'P1112640-051', name: 'Głowica do ZD621d', product_type: 'glowica', device_model: 'ZD621d', resolution_dpi: 300 },
+  { sku: 'P1112640-240', name: 'Głowica do ZD621t', product_type: 'glowica', device_model: 'ZD621t', resolution_dpi: 203 },
+  { sku: 'P1112640-241', name: 'Głowica do ZD621t', product_type: 'glowica', device_model: 'ZD621t', resolution_dpi: 300 },
+  { sku: 'P1112640-218', name: 'Głowica do ZD421t', product_type: 'glowica', device_model: 'ZD421t', resolution_dpi: 203 },
+  { sku: 'P1112640-061', name: 'Wałek do ZD421d / ZD621d', product_type: 'walek', device_model: 'ZD421d / ZD621d', resolution_dpi: 203 },
+  { sku: 'P1112640-062', name: 'Wałek do ZD421d / ZD621d', product_type: 'walek', device_model: 'ZD421d / ZD621d', resolution_dpi: 300 },
+  { sku: 'P1112640-216', name: 'Wałek do ZD421t', product_type: 'walek', device_model: 'ZD421t', resolution_dpi: 203 },
+  { sku: 'P1112640-217', name: 'Wałek do ZD421t', product_type: 'walek', device_model: 'ZD421t', resolution_dpi: 300 },
+  { sku: 'P1112640-251', name: 'Wałek do ZD621t', product_type: 'walek', device_model: 'ZD621t', resolution_dpi: 203 },
+  { sku: 'P1112640-252', name: 'Wałek do ZD621t', product_type: 'walek', device_model: 'ZD621t', resolution_dpi: 300 },
+  { sku: 'P1112640-233', name: 'Dyspenser do ZD621t', product_type: 'dyspenser', device_model: 'ZD621t', resolution_dpi: null },
+]
+const czesciDla = (wiadomosci) => {
+  const zapytanie = rozpoznajCzescZOpisu(wiadomosci)
+  return zapytanie ? dobierzCzesci(zapytanie, katalogCzesci).map((p) => p.sku).sort().join(',') : 'brak'
+}
+for (const [nazwa, wiadomosci, oczekiwane] of [
+  ['głowica 203 dpi do ZD621t', ['Szukam głowicy 203dpi do Zebry ZD621T'], 'P1112640-240'],
+  ['głowica do ZD621d nie trafia do ZD621t', ['głowica 300 dpi ZD621t'], 'P1112640-241'],
+  ['wariant z drugiej wiadomości, poprawiony model', ['Jaki wałek dociskowy pasuje do ZD421?', 'Z faktury: termotransferowa ZD621, 300 dpi, USB'],
+    'P1112640-062,P1112640-252'],
+  ['wałek do ZD421t bez rozdzielczości', ['wałek do ZD421t'], 'P1112640-216,P1112640-217'],
+  ['seria bez wariantu: d i t', ['głowica do ZD621, 203 dpi'], 'P1112640-050,P1112640-240'],
+  ['dawna wzmianka o głowicy w diagnozie', ['Czyściłem głowicę w ZD621t, dalej jest pas', 'Nadal to samo', 'ZD621t'], 'brak'],
+  ['część w starszej wiadomości, ostatnia bez modelu', ['głowica do ZD621t', 'A ile trwa wysyłka?'], 'brak'],
+  ['część bez modelu', ['ile kosztuje głowica?'], 'brak'],
+  ['inna część niż głowica i wałek', ['dyspenser do ZD621t'], 'brak'],
+]) sprawdz('dobierzCzesci: ' + nazwa, czesciDla(wiadomosci), oczekiwane, wiadomosci.join(' | '))
+
+// Trasa: wyszukiwanie po opisie tylko bez trafienia po numerze, z całej rozmowy klienta, bez compatible_models
+const krokCzesci = src.slice(src.indexOf('// === KROK 2.5'), src.indexOf('// === KROK 2.6'))
+sprawdz('trasa: części po opisie z wiadomości klienta', /rozpoznajCzescZOpisu\(userMessagesFrom\(messages\)\)/.test(krokCzesci), true, 'KROK 2.5')
+sprawdz('trasa: części po opisie tylko bez trafienia po numerze', /if \(!productContext\)/.test(krokCzesci), true, 'KROK 2.5')
+sprawdz('trasa: dobór bez compatible_models', /compatible_models/.test(krokCzesci), false, 'KROK 2.5')
+const blokCzesci = src.slice(src.indexOf('CZĘŚCI Z NASZEGO SKLEPU PASUJĄCE DO OPISU KLIENTA'), src.indexOf('// Model i wersja urządzenia z katalogu sklepu'))
+for (const [nazwa, wzor] of [
+  ['zakaz szablonu TAKMA', /NIE używaj szablonu odsyłającego do sklepu TAKMA/],
+  ['wariant z naklejki, gdy niepewny', /poproś o potwierdzenie wariantu z naklejki/],
+  ['poprawiony model', /dobierz część do modelu z ostatniej wiadomości/],
+  ['usterka najpierw diagnoza', /prowadź diagnozę według zasad/],
+]) sprawdz('blok części po opisie: ' + nazwa, blokCzesci.length > 0 && wzor.test(blokCzesci), true, nazwa)
+sprawdz('prompt: blok sklepu także przy opisie części',
+  /Blok \[SKLEP_PRODUKTY\] dostajesz też wtedy, gdy klient opisał głowicę albo wałek dociskowy/.test(src), true, 'zasada numerów')
+sprawdz('prompt: zakup części najpierw z bloku sklepu',
+  (src.match(/zakupu samej części \(wtedy pozycja z bloku \[SKLEP_PRODUKTY\]/g) || []).length, 2, 'wyjątek zakupu części')
+
+// Gwarancja na wymianę głowicy w naszym serwisie: 6 miesięcy (decyzja właściciela z 29.11.2026)
+const gwarancjaPrompt = src.slice(src.indexOf('GWARANCJA PRODUCENTA — PODAWAJ TYLKO TE LICZBY'), src.indexOf('JAK O TYM MÓWIĆ:'))
+sprawdz('prompt: 12 miesięcy na naszą naprawę', /Nasza naprawa: 12 miesięcy gwarancji/.test(gwarancjaPrompt), true, 'gwarancja')
+sprawdz('prompt: 6 miesięcy na wymianę głowicy', /na wymianę głowicy drukującej w naszym serwisie dajemy 6 miesięcy gwarancji/.test(gwarancjaPrompt), true, 'gwarancja')
+sprawdz('prompt: proces naprawy z wyjątkiem głowicy',
+  /12 miesięcy gwarancji na naprawę \(na wymianę głowicy drukującej 6 miesięcy\)/.test(src), true, 'PROCES NAPRAWY')
+
 // --- wynik -----------------------------------------------------------------
 console.log(`\nZaliczone: ${zaliczone}/${zaliczone + bledy.length}`)
 if (bledy.length) {

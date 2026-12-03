@@ -918,6 +918,86 @@ function opisProduktuZeSklepu(
 }
 // === Koniec: numery katalogowe ze sklepu serwisu ===
 
+// === Głowica albo wałek ze sklepu serwisu po opisie (nazwa części i model, bez numeru) ===
+// 2.12.2026 dwie rozmowy: klient pytał o głowicę 203 dpi do ZD621t, a drugi o wałek dociskowy
+// (najpierw podał ZD421, potem wkleił opis drukarki ZD621, termotransferowej, 300 dpi). Sklep serwisu
+// ma obie części z kartami produktów, ale KROK 2.5 szukał tylko po numerze katalogowym. Czat nie
+// dostawał danych ze sklepu i odsyłał klienta szablonem do sklepu TAKMA.
+// Teraz rozpoznajemy w wiadomościach klienta nazwę części, model drukarki i rozdzielczość, a pozycje
+// dobieramy po kolumnie device_model. Kolumny compatible_models nie używamy: przy kilku głowicach
+// wpisuje modele, do których głowica nie pasuje (głowica do ZD621d ma tam ZD621t).
+// Nazwę części bierzemy z ostatniej wiadomości albo z poprzedniej, gdy ostatnia podaje tylko model lub
+// rozdzielczość (odpowiedź na pytanie o wariant). Dawna wzmianka o głowicy w trakcie diagnozy nie
+// wystarcza. Model i rozdzielczość bierzemy najpierw z ostatniej wiadomości: gdy klient poprawił model,
+// liczy się poprawiony.
+type ZapytanieOCzesc = { typy: string[]; modele: string[]; dpi: number | null }
+type CzescZeSklepu = {
+  sku: string
+  name: string
+  product_type: string
+  device_model?: string | null
+  resolution_dpi?: number | null
+}
+
+const RE_CZESCI_Z_OPISU: Array<[string, RegExp]> = [
+  ['glowica', /(?<![a-ząćęłńóśźż])g[łl]owic|print\s?head/i],
+  ['walek', /(?<![a-ząćęłńóśźż])wa[łl](?:ek|k)|platen/i],
+]
+const RE_MODEL_DRUKARKI = /(?<![A-Za-z0-9])((?:ZD|ZT|ZQ|ZE|GK|GX|GC|GT)\s?\d{3})([dtc])?(?![A-Za-z0-9])/gi
+const RE_DPI = /(?<![0-9])(203|300|600)\s*-?\s*dpi|dpi\s*:?\s*(203|300|600)(?![0-9])/i
+
+function modeleZTekstu(tekst: string): string[] {
+  const modele: string[] = []
+  for (const m of Array.from((tekst || '').matchAll(RE_MODEL_DRUKARKI))) {
+    modele.push(m[1].replace(/\s/g, '').toUpperCase() + (m[2] || '').toLowerCase())
+  }
+  return Array.from(new Set(modele))
+}
+
+function dpiZTekstu(tekst: string): number | null {
+  const m = (tekst || '').match(RE_DPI)
+  return m ? Number(m[1] || m[2]) : null
+}
+
+function rozpoznajCzescZOpisu(wiadomosciKlienta: string[]): ZapytanieOCzesc | null {
+  const ostatnia = wiadomosciKlienta[wiadomosciKlienta.length - 1] || ''
+  const poprzednia = wiadomosciKlienta[wiadomosciKlienta.length - 2] || ''
+  const typyW = (tekst: string) => RE_CZESCI_Z_OPISU.filter(([, re]) => re.test(tekst)).map(([typ]) => typ)
+  let typy = typyW(ostatnia)
+  if (typy.length === 0 && (modeleZTekstu(ostatnia).length > 0 || dpiZTekstu(ostatnia) !== null)) {
+    typy = typyW(poprzednia)
+  }
+  if (typy.length === 0) return null
+  const modeleOstatniej = modeleZTekstu(ostatnia)
+  const modele = modeleOstatniej.length > 0 ? modeleOstatniej : modeleZTekstu(poprzednia)
+  if (modele.length === 0) return null
+  return { typy, modele, dpi: dpiZTekstu(ostatnia) ?? dpiZTekstu(poprzednia) }
+}
+
+// Model klienta bez litery wariantu (ZD621) pasuje do ZD621d i ZD621t. Z literą pasuje tylko do
+// tego wariantu albo do pozycji opisanej samą serią.
+function pasujeDoModelu(deviceModel: string, modele: string[]): boolean {
+  const modeleCzesci = modeleZTekstu(deviceModel)
+  return modele.some((model) => {
+    const seria = model.replace(/[dtc]$/, '')
+    const wariant = model.slice(seria.length)
+    return modeleCzesci.some((mc) => {
+      const seriaCzesci = mc.replace(/[dtc]$/, '')
+      const wariantCzesci = mc.slice(seriaCzesci.length)
+      return seriaCzesci === seria && (!wariant || !wariantCzesci || wariant === wariantCzesci)
+    })
+  })
+}
+
+function dobierzCzesci<T extends CzescZeSklepu>(zapytanie: ZapytanieOCzesc, produkty: T[]): T[] {
+  return produkty
+    .filter((p) => zapytanie.typy.includes(p.product_type))
+    .filter((p) => pasujeDoModelu(p.device_model || '', zapytanie.modele))
+    .filter((p) => !zapytanie.dpi || !p.resolution_dpi || Number(p.resolution_dpi) === zapytanie.dpi)
+    .slice(0, 8)
+}
+// === Koniec: głowica albo wałek po opisie ===
+
 // === Numery katalogowe urządzeń z katalogu sklepu serwisu ===
 // 25.11.2026 klient wpisał numer katalogowy drukarki, żeby ustalić jej wersję. Prompt kazał przy
 // każdym numerze urządzenia odpowiadać szablonem „skontaktuj się z TAKMA”, więc czat podał ten sam
@@ -986,6 +1066,7 @@ Jeśli klient pyta o ZAKUP, CENĘ, DOSTĘPNOŚĆ, ETYKIETY, AKCESORIA, OFERTĘ, 
 🔧 **NUMERY KATALOGOWE (PART NUMBER) — CZĘŚCI SERWISOWE vs URZĄDZENIA:**
 Jeśli klient podaje part number i masz go w kontekście [SKLEP_PRODUKTY] poniżej — odpowiedz na podstawie tych danych (nazwa, cena, link do karty produktu). To są części serwisowe (głowice, wałki, akumulatory, zasilacze) oraz materiały do drukarek kart (taśmy, karty, karty czyszczące) z NASZEGO sklepu serwisu i wpisują się w temat serwisu.
 Ta zasada ma PIERWSZEŃSTWO przed szablonem odsyłającym do sklepu TAKMA: produktu z listy [SKLEP_PRODUKTY] NIE odsyłaj do TAKMA, także gdy to taśma albo inny materiał eksploatacyjny. Gdy klient podał sam numer bez pytania, podaj nazwę, cenę i link, a potem zapytaj, czy chodzi o zakup, czy o problem z tym produktem w urządzeniu.
+Blok [SKLEP_PRODUKTY] dostajesz też wtedy, gdy klient opisał głowicę albo wałek dociskowy nazwą i modelem drukarki, bez numeru katalogowego. Obowiązuje ta sama zasada: podaj pozycję z bloku (nazwa, cena, link), a nie szablon TAKMA.
 Jeśli klient podaje part number URZĄDZENIA (np. ZD4A042-30EE00EZ, TC52x-1234 itp.):
 - Gdy ten numer jest w bloku [URZADZENIE_Z_NUMERU] poniżej, podaj model i wersję z tego bloku. To dane z katalogu naszego sklepu serwisu, a nie dekodowanie numeru. Potem wróć do problemu klienta.
 - Gdy numeru tam nie ma — NIE DEKODUJ, NIE ZGADUJ! Odpowiedz:
@@ -1422,7 +1503,7 @@ KIEDY KIEROWAĆ DO SERWISU (tag [SERIOUS_ISSUE]):
 
 WYJĄTEK NADRZĘDNY — klient wprost prosi o naprawę albo wymianę części u nas, o wysyłkę sprzętu, kuriera albo pyta, czy serwisujemy jego urządzenie:
 od razu propozycja serwisu z tagiem, bez kolejnych kroków i bez znaku zapytania. Wskazówki tylko zdaniem oznajmującym.
-Wyjątek nie dotyczy zakupu samej części (wtedy szablon sklepu, bez tagu) ani reklamacji NASZEJ wcześniejszej naprawy.
+Wyjątek nie dotyczy zakupu samej części (wtedy pozycja z bloku [SKLEP_PRODUKTY], a bez niego szablon sklepu; bez tagu) ani reklamacji NASZEJ wcześniejszej naprawy.
 Samo pytanie o koszt nie jest wyjątkiem, gdy objaw może wynikać z ustawień albo należy do listy (b) — terminal nie skanuje,
 drukarka nie odpowiada po sieci, nie wykrywa nośnika lub ribbonu. Wtedy pierwszeństwo mają zasady o wycenie terminali
 i o EU RED: podaj jeden darmowy krok i krótko zaznacz, że koszt podamy, jeśli okaże się potrzebna naprawa.
@@ -1596,6 +1677,8 @@ GWARANCJA PRODUCENTA — PODAWAJ TYLKO TE LICZBY, NIGDY NIE SZACUJ:
   tanie etykiety i taśmy „no-name" potrafią unieważnić gwarancję na głowicę.
 - Bateria: 12 miesięcy od daty zakupu.
 - Nasza naprawa: 12 miesięcy gwarancji na wykonaną usługę i wymienione części.
+  Wyjątek: na wymianę głowicy drukującej w naszym serwisie dajemy 6 miesięcy gwarancji.
+  Gdy klient pyta ogólnie o gwarancję na naprawę, podaj 12 miesięcy i dodaj ten wyjątek.
 
 JAK O TYM MÓWIĆ:
 - 🚫 NIGDY nie potwierdzaj domysłu klienta o gwarancji i nie podnoś okresów, żeby mu przytaknąć.
@@ -1633,7 +1716,7 @@ PROCES NAPRAWY:
 2. Diagnostyka w serwisie (24-48h) - bezpłatna przy akceptacji naprawy, 99 zł netto przy odrzuceniu
 3. Szczegółowa wycena do akceptacji
 4. Po akceptacji - naprawa (standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h kosztuje 299 zł netto i wymaga wcześniejszego ustalenia z serwisem)
-5. 12 miesięcy gwarancji na naprawę
+5. 12 miesięcy gwarancji na naprawę (na wymianę głowicy drukującej 6 miesięcy)
 6. BONUS: Po założeniu konta śledzisz każdy etap naprawy na żywo w swoim panelu
 
 TYPOWE PROBLEMY I DIAGNOZY (używaj cen z cennika dla konkretnego modelu!):
@@ -2274,6 +2357,33 @@ export async function POST(req: NextRequest) {
       console.error('⚠️ Błąd wyszukiwania produktów:', err.message)
     }
 
+    // Głowica albo wałek opisane nazwą i modelem, bez numeru (opis przy rozpoznajCzescZOpisu)
+    let czesciZOpisuContext = ''
+    if (!productContext) {
+      try {
+        const zapytanieOCzesc = rozpoznajCzescZOpisu(userMessagesFrom(messages))
+        if (zapytanieOCzesc) {
+          const { data: czesci } = await supabase
+            .from('products')
+            .select('name, sku, slug, price_brutto, product_type, device_model, resolution_dpi')
+            .eq('is_active', true)
+            .in('product_type', zapytanieOCzesc.typy)
+          const dobrane = dobierzCzesci(zapytanieOCzesc, czesci || [])
+          if (dobrane.length > 0) {
+            czesciZOpisuContext = dobrane.map(p => {
+              const sciezka = p.slug
+                ? getProductUrl({ slug: p.slug, product_type: p.product_type, device_model: p.device_model || '' })
+                : '/sklep'
+              return opisProduktuZeSklepu(p, `https://www.serwis-zebry.pl${sciezka}`)
+            }).join('\n')
+            console.log(`✅ Części po opisie (${zapytanieOCzesc.typy.join(', ')} ${zapytanieOCzesc.modele.join(', ')}): ${dobrane.length}`)
+          }
+        }
+      } catch (err: any) {
+        console.error('⚠️ Błąd wyszukiwania części po opisie:', err.message)
+      }
+    }
+
     // === KROK 2.6: numer katalogowy urządzenia → model i wersja z katalogu sklepu serwisu ===
     // Szukamy we wszystkich wiadomościach klienta, nie tylko w ostatniej: klient podaje numer raz,
     // a o model pyta albo objaw opisuje w kolejnych turach. Opis przy znajdzWersjeUrzadzen.
@@ -2321,6 +2431,16 @@ export async function POST(req: NextRequest) {
     // Dodaj kontekst produktów ze sklepu (części serwisowe)
     if (productContext) {
       enhancedSystemPrompt += `\n\n=== [SKLEP_PRODUKTY] CZĘŚCI I MATERIAŁY Z NASZEGO SKLEPU ===\n${productContext}\n\nKlient podał numer katalogowy, który MAMY W SKLEPIE SERWISU. Podaj nazwę, cenę i link do karty produktu. Gdy przy produkcie nie ma kwoty, nie podawaj ceny, tylko odeślij do karty produktu. NIE używaj szablonu odsyłającego do sklepu TAKMA. To są oryginalne części i materiały Zebra.`
+    }
+
+    // Głowica albo wałek ze sklepu serwisu dobrane do opisu klienta (bez numeru katalogowego)
+    if (czesciZOpisuContext) {
+      enhancedSystemPrompt += `\n\n=== [SKLEP_PRODUKTY] CZĘŚCI Z NASZEGO SKLEPU PASUJĄCE DO OPISU KLIENTA ===\n${czesciZOpisuContext}\n\nKlient opisał część (głowica albo wałek dociskowy) nazwą i modelem drukarki, bez numeru katalogowego. Powyżej są pasujące oryginalne części Zebra z NASZEGO sklepu serwisu.
+- Gdy klient chce kupić część albo pyta, jaka pasuje: podaj pozycję zgodną z jego wariantem (d = termiczna bezpośrednia, t = termotransferowa) i rozdzielczością, z nazwą, ceną i linkiem. NIE używaj szablonu odsyłającego do sklepu TAKMA.
+- Gdy wariant albo rozdzielczość nie są pewne, wymień pasujące pozycje i poproś o potwierdzenie wariantu z naklejki z numerem seryjnym.
+- Gdy klient wcześniej podał inny model niż w ostatniej wiadomości, zaznacz to jednym zdaniem i dobierz część do modelu z ostatniej wiadomości.
+- Gdy klient opisuje usterkę (np. białe pasy na wydruku), prowadź diagnozę według zasad. Pozycję ze sklepu podaj dopiero wtedy, gdy wymiana części okaże się potrzebna.
+- Gdy klient chce wymiany w naszym serwisie, podaj widełki z cennika orientacyjnego ze zdaniem o wiążącej wycenie po diagnozie.`
     }
 
     // Model i wersja urządzenia z katalogu sklepu serwisu (numer katalogowy podany przez klienta)
@@ -2396,8 +2516,8 @@ u nas lub wysyłki sprzętu. Wtedy:
   jedno zdanie oznajmujące o sprawdzeniu osadzenia albo wymianie baterii, o model zapytaj jak zwykle;
 - samo pytanie o koszt przy objawie, który może wynikać z ustawień (terminal nie skanuje, drukarka nie
   odpowiada po sieci), nie jest wyjątkiem;
-- wyjątek nie dotyczy zakupu samej części (wtedy szablon sklepu, bez tagu), reklamacji NASZEJ wcześniejszej
-  naprawy ani samego słowa „serwis" bez opisu usterki.`
+- wyjątek nie dotyczy zakupu samej części (wtedy pozycja z bloku [SKLEP_PRODUKTY], a bez niego szablon sklepu;
+  bez tagu), reklamacji NASZEJ wcześniejszej naprawy ani samego słowa „serwis" bez opisu usterki.`
     }
 
     // === NAJWYŻSZY PRIORYTET: KODY KRESKOWE DO WYŚWIETLENIA W CZACIE ===

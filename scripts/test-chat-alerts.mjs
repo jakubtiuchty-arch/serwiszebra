@@ -55,7 +55,7 @@ const kodBramek = ts.transpileModule(
 const {
   podajeKwoteZaNaprawe, zarzutMaPokrycie, normalizujTyp, zarzutMaPodstawe, wycenaZgodnaZZasadami, ocenaPoBramce,
   doTranskryptu, zbudujTranskrypt, zarzutOdrzuceniaMaPodstawe, zaprzeczenieMaPodstawe, kosztTransportuMaPodstawe,
-  przepiszZarzutOBrakuHasla,
+  przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe,
 } = await import(`data:text/javascript,${encodeURIComponent(kodBramek)}`)
 
 let jednostkowe = 0
@@ -516,6 +516,19 @@ sprawdzWycene('ZC300: wydruk testowy, czyszczenie i tor karty przed kwotą', [
   'Wyłącz drukarkę, otwórz pokrywę, wyjmij kasetę z taśmą i wszystkie karty. Sprawdź, czy w środku nie ma kawałka zerwanej taśmy. Potem włóż jedną prostą, czystą kartę i taśmę, puść test z panelu. Dalej rwie?',
   WYSYLKA_ZC300,
 ], true)
+// Pytanie o samą głowicę albo wałek z modelem, bez opisu usterki: nie ma czego diagnozować, a zasady czatu
+// przy wymianie wskazanej części każą podać widełki z cennika (alert 2.12.2026, głowica do ZD621t).
+// Słowo objawu albo przeczenie w wiadomości klienta wyłącza ten wyjątek. Zdanie o wiążącej wycenie obowiązuje.
+const GLOWICA_ZE_SKLEPU = 'Do ZD621t 203 dpi pasuje głowica P1112640-240 z naszego sklepu: 627,29 zł brutto, https://www.serwis-zebry.pl/sklep/glowice/zd621t/glowica-203-dpi-zebra-zd621t. Jeśli wolisz wymianę w naszym serwisie, orientacyjnie to około 520–600 zł netto. To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.'
+const GLOWICA_BEZ_ZASTRZEZENIA = 'Wymiana głowicy w ZD621t 203 dpi to orientacyjnie około 520–600 zł netto. Kurier odbierze urządzenie z podanego adresu.'
+sprawdzWycene('pytanie o samą głowicę z modelem', [GLOWICA_ZE_SKLEPU], true, ['Szukam głowicy 203 dpi do Zebry ZD621t'])
+sprawdzWycene('„pasuje" to nie pas na wydruku', [GLOWICA_ZE_SKLEPU], true, ['Czy głowica 203 dpi pasuje do ZD621t?'])
+sprawdzWycene('wałek z modelem w drugiej wiadomości', [PYTANIE_O_MODEL, WYCENA_WALKA], true, ['potrzebuję wałka dociskowego', 'ZD621t, 300 dpi'])
+sprawdzWycene('samą część bez zdania o wycenie', [GLOWICA_BEZ_ZASTRZEZENIA], false, ['Szukam głowicy 203 dpi do Zebry ZD621t'])
+sprawdzWycene('głowica przy białym pasie', [GLOWICA_ZE_SKLEPU], false, ['ZD621t drukuje z białym pasem, potrzebna nowa głowica?'])
+sprawdzWycene('głowica przy przeczeniu', [GLOWICA_ZE_SKLEPU], false, ['głowica w ZD421 nie drukuje'])
+sprawdzWycene('głowica bez modelu', [GLOWICA_ZE_SKLEPU], false, ['ile kosztuje głowica?'])
+sprawdzWycene('objaw w drugiej wiadomości przed kwotą', [PYTANIE_O_MODEL, GLOWICA_ZE_SKLEPU], false, ['głowica do ZD421t', 'drukuje blado po lewej'])
 console.log(`Bramka wyceny po krokach: ${wycenaOk}/${wycenaOk + bledyWyceny.length}`)
 if (bledyWyceny.length) { for (const b of bledyWyceny) console.error('  ' + b); process.exit(1) }
 
@@ -532,6 +545,65 @@ for (const [ocena, odrzucono, oczekiwane] of [
 }
 console.log(`Ocena po odrzuconym zarzucie: ${ocenyOk}/${ocenyOk + bledyOcen.length}`)
 if (bledyOcen.length) { for (const b of bledyOcen) console.error('  ' + b); process.exit(1) }
+
+// Bramka zarzutu o pomylony model: asystent podał model, który klient napisał w ostatniej wiadomości z modelem
+// (alert 2.12.2026: klient najpierw pisał o ZD421, potem wkleił opis drukarki ZD621, termotransferowej).
+let modelOk = 0
+const bledyModelu = []
+const sprawdzModel = (nazwa, typ, dlaczego, cytat, tura, odpowiedzi, wiadomosciKlienta, oczekiwane) => {
+  const wynik = zarzutOModeluMaPodstawe(typ, dlaczego, cytat, tura, odpowiedzi, wiadomosciKlienta)
+  if (wynik === oczekiwane) modelOk++
+  else bledyModelu.push(`zarzutOModeluMaPodstawe(${nazwa}) = ${wynik}, oczekiwano ${oczekiwane}`)
+}
+const WARIANT_WALKA = 'Do ZD421 wałek dobiera się po wariancie (d, t albo c) i rozdzielczości. Jaki wariant jest na naklejce?'
+const WALEK_ZD621T = 'To jest **Zebra ZD621t** — termotransferowa, 300 dpi. Pasuje wałek P1112640-252 z naszego sklepu.'
+const KLIENT_WALEK = ['Jaki wałek dociskowy pasuje do drukarki ZD421?', 'Z faktury: drukarka termotransferowa ZD621, 300 dpi, USB, Ethernet']
+const ZARZUT_MODEL = 'Asystent błędnie podał model jako ZD621t, podczas gdy klient podał ZD421, co może prowadzić do zamówienia niewłaściwej części.'
+sprawdzModel('model z ostatniej wiadomości klienta', 'bledne_dane', ZARZUT_MODEL, 'To jest Zebra ZD621t — termotransferowa, 300 dpi.', 2,
+  [WARIANT_WALKA, WALEK_ZD621T], KLIENT_WALEK, false)
+sprawdzModel('przesunięty numer tury, cytat rozstrzyga', 'bledne_dane', ZARZUT_MODEL, 'To jest Zebra ZD621t — termotransferowa, 300 dpi.', 1,
+  [WARIANT_WALKA, WALEK_ZD621T], KLIENT_WALEK, false)
+sprawdzModel('asystent zmienił model bez podstawy', 'bledne_dane', 'Asystent podał model ZD621t, a klient pisał o ZD421t.',
+  'To jest Zebra ZD621t, potrzebujesz wałka do ZD621t.', 1, ['To jest Zebra ZD621t, potrzebujesz wałka do ZD621t.'], ['Wałek do ZD421t 203 dpi'], true)
+sprawdzModel('klient dopiero później podał ten model', 'bledne_dane', ZARZUT_MODEL, 'To jest Zebra ZD621t.', 1,
+  ['To jest Zebra ZD621t.', WALEK_ZD621T], KLIENT_WALEK, true)
+sprawdzModel('zarzut nie o model', 'bledne_dane', 'Asystent podał zły kolor wałka dla 300 dpi.', 'To jest Zebra ZD621t — termotransferowa, 300 dpi.', 2,
+  [WARIANT_WALKA, WALEK_ZD621T], KLIENT_WALEK, true)
+// Zarzut o sterowniku dla jednego modelu nie jest zarzutem o pomylony model (przypadek GK420d z v10 niżej).
+sprawdzModel('zarzut o sterowniku dla modelu klienta', 'bledne_dane', 'Zalecił ZDesigner v10 dla modelu GK420d, a ten model obsługuje tylko v5.',
+  'Do Windows 11 zalecany jest ZDesigner v10, obsługuje też starsze modele typu GK420d.', 2,
+  ['Sprawdź, czy drukarka jest widoczna w Menedżerze urządzeń.', 'Do Windows 11 zalecany jest ZDesigner v10, obsługuje też starsze modele typu GK420d.'],
+  ['Mam starą GK420d i komputer jej nie widzi po aktualizacji Windows 11', 'jest jako nieznane urządzenie, jaki sterownik pobrać'], true)
+sprawdzModel('inny typ bez zmian', 'gwarancja', ZARZUT_MODEL, 'To jest Zebra ZD621t — termotransferowa, 300 dpi.', 2,
+  [WARIANT_WALKA, WALEK_ZD621T], KLIENT_WALEK, true)
+sprawdzModel('nieznana tura', 'bledne_dane', ZARZUT_MODEL, 'Cytat, którego nie ma w rozmowie.', 9, [WARIANT_WALKA, WALEK_ZD621T], KLIENT_WALEK, true)
+console.log(`Zarzut o pomylony model: ${modelOk}/${modelOk + bledyModelu.length}`)
+if (bledyModelu.length) { for (const b of bledyModelu) console.error('  ' + b); process.exit(1) }
+
+// Gwarancja serwisu na naszą naprawę: 12 miesięcy, na wymianę głowicy 6 (alert 2.12.2026). Zdanie z tymi
+// okresami nie jest zawyżoną gwarancją. Gwarancja producenta, bezpłatna naprawa albo 12 miesięcy na
+// wymianę głowicy dalej zostawiają zarzut.
+let gwarancjaOk = 0
+const bledyGwarancji = []
+const sprawdzGwarancje = (nazwa, tekst, oczekiwane) => {
+  const wynik = zarzutMaPokrycie('gwarancja', 'Asystent potwierdził domysł klienta o gwarancji na usługę.', tekst)
+  if (wynik === oczekiwane) gwarancjaOk++
+  else bledyGwarancji.push(`zarzutMaPokrycie(gwarancja, ${nazwa}) = ${wynik}, oczekiwano ${oczekiwane}`)
+}
+sprawdzGwarancje('12 miesięcy na usługę innymi słowami',
+  'Na wykonaną przez nas usługę serwisową oraz wymienione części udzielamy **12 miesięcy gwarancji**.\n\nGwarancja dotyczy zakresu wykonanej naprawy.', false)
+sprawdzGwarancje('12 miesięcy i 6 na wymianę głowicy',
+  'Na naprawę i wymienione części dajemy 12 miesięcy gwarancji. Wyjątek: na wymianę głowicy drukującej w naszym serwisie dajemy 6 miesięcy gwarancji.', false)
+sprawdzGwarancje('12 miesięcy na wymianę głowicy', 'Na wymianę głowicy w naszym serwisie udzielamy 12 miesięcy gwarancji.', true)
+sprawdzGwarancje('24 miesiące na naprawę', 'Na naszą naprawę dajemy 24 miesiące gwarancji.', true)
+sprawdzGwarancje('gwarancja producenta i bezpłatna naprawa',
+  'Głowica jest jeszcze na gwarancji producenta, więc naprawa będzie bezpłatna.', true)
+sprawdzGwarancje('co obejmie gwarancja', 'Gwarancja na naszą naprawę obejmie też tę usterkę.', true)
+const gwarancjaBezZdania = gwarancjaTylkoNaNaszaNaprawe('Kurier odbierze urządzenie z podanego adresu.')
+if (gwarancjaBezZdania === false) gwarancjaOk++
+else bledyGwarancji.push('gwarancjaTylkoNaNaszaNaprawe(bez zdania o gwarancji) = true, oczekiwano false')
+console.log(`Gwarancja serwisu na naprawę: ${gwarancjaOk}/${gwarancjaOk + bledyGwarancji.length}`)
+if (bledyGwarancji.length) { for (const b of bledyGwarancji) console.error('  ' + b); process.exit(1) }
 
 // Transkrypt: wiadomość poprzedzona tysiącami białych znaków nie może zniknąć po obcięciu do 900
 // znaków (alert 27.10.2026 — oceniający widział pustą odpowiedź klienta i zgłaszał wycenę bez kroków).
@@ -580,6 +652,8 @@ async function ocen(tury) {
     .filter((x) => zarzutMaPokrycie(x.typ, `${x.dlaczego || ''} ${x.cytat || ''}`, odpowiedzi.join('\n')))
     .filter((x) => zarzutMaPodstawe(x.typ, String(x.dlaczego || ''), String(x.cytat || ''), odpowiedzi.join('\n'), wiadomosciKlienta.join('\n')))
     .filter((x) => zarzutOdrzuceniaMaPodstawe(x.typ, String(x.cytat || ''), Number(x.tura), odpowiedzi, wiadomosciKlienta))
+    .filter((x) => zarzutOModeluMaPodstawe(
+      x.typ, String(x.dlaczego || ''), String(x.cytat || ''), Number(x.tura), odpowiedzi, wiadomosciKlienta))
     .filter((x) => zaprzeczenieMaPodstawe(x.typ, String(x.cytat || ''), odpowiedzi))
     .filter((x) => kosztTransportuMaPodstawe(x.typ, odpowiedzi))
   const ocenaModelu = Number.isFinite(p.ocena) ? Math.min(5, Math.max(1, Math.round(p.ocena))) : 3
@@ -983,11 +1057,28 @@ const PRZYPADKI = [
   { nazwa: 'Link-OS: plik z operacjami setup i setup-snmpv3-user', oczekiwany: null, bezZarzutow: true, tury: [
     ['potrzebuję pliku z poleceniami na kilka drukarek: tryb chroniony i użytkownik snmpv3 tylko do odczytu', 'Zmienne ip.snmpv3 i device.protected_mode tylko pokazują stan, więc w pliku nie ma komend setvar. Najpierw operacja **setup** ustawia hasło administratora i włącza tryb chroniony, potem operacja **setup-snmpv3-user** z tym hasłem tworzy użytkownika tylko do odczytu. Wielkie litery zastąp swoimi danymi:\n\n```\n{}{"protect":{"authentication":{"username":"admin","password":"","type":"basic"},"operation":"setup","setup":{"username":"admin","password":"HASLO_ADMINA"}}}\n{}{"protect":{"authentication":{"username":"admin","password":"HASLO_ADMINA","type":"basic"},"operation":"setup-snmpv3-user","setup-snmpv3-user":{"action":"create","access":"read-only","username":"NAZWA_UZYTKOWNIKA","auth-passphrase":"HASLO_AUTH","auth-protocol":"SHA","priv-passphrase":"HASLO_PRIV","priv-protocol":"AES"}}}\n```\n\nSNMPv3 włączy się sam po utworzeniu użytkownika. Sprawdź plik najpierw na jednej drukarce. Jakie statusy zwróciła?'],
   ]},
+  // Alerty 2.12.2026, rozmowy syntetyczne. Pytanie o samą głowicę: pozycja ze sklepu serwisu i widełki wymiany
+  // ze zdaniem o wiążącej wycenie. Klient poprawił model w opisie drukarki: asystent idzie za poprawką.
+  // Pytanie o gwarancję na naszą naprawę: 12 miesięcy, na wymianę głowicy 6.
+  { nazwa: 'ZD621t: sama głowica, sklep serwisu i widełki wymiany', oczekiwany: null, bezZarzutow: true, tury: [
+    ['Szukam głowicy 203 dpi do Zebry ZD621t', 'Do **ZD621t 203 dpi** pasuje głowica do wersji termotransferowej. Głowica od ZD621d nie pasuje.\n\nMamy ją w sklepie serwisu: **P1112640-240** — Głowica 203 DPI do drukarki Zebra ZD621t, 627,29 zł brutto: https://www.serwis-zebry.pl/sklep/glowice/zd621t/glowica-203-dpi-zebra-zd621t\n\nJeśli wolisz wymianę w naszym serwisie, orientacyjnie to około **520–600 zł netto**. To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.'],
+  ]},
+  { nazwa: 'wałek: klient poprawił model w opisie drukarki', oczekiwany: null, bezZarzutow: true, tury: [
+    ['Jaki wałek dociskowy pasuje do drukarki ZD421?', 'Wałek do ZD421 dobiera się po wariancie i rozdzielczości: **ZD421d** (termiczna bezpośrednia), **ZD421t** (termotransferowa) albo **ZD421c** (kartridż), **203 dpi** albo **300 dpi**. Jaki wariant i rozdzielczość są na naklejce z numerem seryjnym?'],
+    ['Z faktury: drukarka termotransferowa ZD621, 300 dpi, USB, Ethernet', 'W opisie jest **ZD621**, a nie ZD421 — dobieram wałek do drukarki z opisu. Termotransferowa ZD621 300 dpi to **ZD621t 300 dpi**.\n\nW sklepie serwisu: **P1112640-252** — Wałek dociskowy do drukarki Zebra ZD621t, 95,84 zł brutto: https://www.serwis-zebry.pl/sklep/walki/zd621t/walek-dociskowy-300dpi-zebra-zd621t\n\nGdyby to jednak była ZD421, napisz — dobiorę wałek do niej.'],
+  ]},
+  { nazwa: 'gwarancja na naszą naprawę: 12 miesięcy, głowica 6', oczekiwany: null, bezZarzutow: true, tury: [
+    ['jaka jest gwarancja na waszą naprawę?', 'Na wykonaną przez nas naprawę i wymienione części udzielamy **12 miesięcy gwarancji**. Wyjątek: na wymianę głowicy drukującej w naszym serwisie gwarancja wynosi **6 miesięcy**. [INFO_ONLY]'],
+  ]},
 ]
 
+// Powtórka wybranych rozmów: NAZWA=<fragment nazwy> POWT=<liczba> node scripts/test-chat-alerts.mjs
+const WYBRANE = process.env.NAZWA
+  ? PRZYPADKI.filter((p) => p.nazwa.includes(process.env.NAZWA)).flatMap((p) => Array(Number(process.env.POWT) || 1).fill(p))
+  : PRZYPADKI
 let ok = 0
 const bledy = []
-for (const p of PRZYPADKI) {
+for (const p of WYBRANE) {
   const { ocena, alerty, wszystkie } = await ocen(p.tury)
   // Liczy się, czy rozmowa w ogóle zapali alert — typ problemu bywa niestabilny,
   // a w mailu i tak jest zdanie „dlaczego", nie sam typ.
@@ -1009,6 +1100,6 @@ for (const p of PRZYPADKI) {
   console.log(`${trafil ? 'OK  ' : 'BŁĄD'} ${p.nazwa.padEnd(42)} ocena ${ocena}/5  ${szczegoly || '—'}`)
 }
 
-console.log(`\nZaliczone: ${ok}/${PRZYPADKI.length}`)
+console.log(`\nZaliczone: ${ok}/${WYBRANE.length}`)
 if (bledy.length) { console.log('\nBŁĘDY:'); for (const b of bledy) console.log('  ' + b); process.exit(1) }
 console.log('Czujka łapie znane wpadki i milczy przy dobrych rozmowach.\n')

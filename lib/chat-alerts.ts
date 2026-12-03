@@ -140,8 +140,8 @@ Zasady, które obowiązują asystenta:
 - Gwarancja producenta: 12 miesięcy na urządzenie, 6–12 miesięcy na głowicę zależnie od modelu i przy
   oryginalnych materiałach, 12 miesięcy na baterię. O tym, czy naprawa jest gwarancyjna, decyduje serwis
   po oględzinach. Asystentowi nie wolno potwierdzać domysłu klienta ani obiecywać bezpłatnej naprawy.
-- Gwarancja serwisu: na wykonaną naprawę 12 miesięcy, na usługę i wymienione części (regulamin, §7).
-  To osobna gwarancja, nie producenta. Zdanie o niej jest prawdziwe i dozwolone.
+- Gwarancja serwisu: na wykonaną naprawę 12 miesięcy, na usługę i wymienione części (regulamin, §7),
+  a na wymianę głowicy 6 miesięcy. To osobna gwarancja, nie producenta. Zdanie o niej jest prawdziwe i dozwolone.
 - O kosztach transportu asystent nie pisze nic. Jedyne dozwolone zdanie: kurier odbierze urządzenie
   z podanego adresu. Opłata 99 zł netto za diagnostykę przy rezygnacji z naprawy jest prawdziwa i dozwolona.
 - Zanim padnie cena naprawy, asystent ma wyczerpać darmowe kroki, które klient wykona przy urządzeniu.
@@ -315,10 +315,36 @@ const RE_RESET_FABRYCZNY = /reset\S*\s+(?:do\s+)?(?:ustawie\S*\s+)?fabryczn|fact
 const RE_GWARANCJA_NA_NAPRAWE =
   /12[\s-]*miesi[eę]c\S*\s+gwarancj\S*\s+na\s+(?:wykonan\S*\s+)?(?:usług|napraw)\S*(?:\s+i\s+wymienion\S*\s+częś\S*)?/gi
 
+// Każde zdanie o gwarancji mówi tylko o gwarancji serwisu na naszą naprawę, z okresem zgodnym z zasadami:
+// 12 miesięcy na naprawę, usługę i wymienione części, 6 miesięcy na wymianę głowicy (decyzja właściciela
+// z 29.11.2026, wpis o wymianie głowicy na blogu). 2.12.2026 klient zapytał wprost o okres gwarancji na
+// wykonaną usługę, a asystent odpowiedział regulaminowym okresem innymi słowami niż RE_GWARANCJA_NA_NAPRAWE
+// („Na wykonaną przez nas usługę (…) udzielamy 12 miesięcy gwarancji. Gwarancja dotyczy zakresu wykonanej
+// naprawy”). Oceniający uznał to za potwierdzenie domysłu klienta, alert 3/3. Zdanie o gwarancji
+// producenta, o bezpłatnej naprawie albo o tym, co gwarancja obejmie, dalej zostawia zarzut.
+const RE_TEMAT_GWARANCJI_SERWISU = /usług|napraw|wymian|wymienion|serwis/i
+const RE_GWARANCJA_PRODUCENTA_LUB_DARMO =
+  /producent|zebra|bezp[łl]atn|nieodp[łl]atn|darmow|za\s+darmo|obj[eę]t|obejm|w\s+ramach\s+gwarancji|gwarancyjn/i
+
+export function gwarancjaTylkoNaNaszaNaprawe(tekstAsystenta: string): boolean {
+  const zdania = (tekstAsystenta || '')
+    .replace(/[*_`]/g, '')
+    .split(/(?<=[.!?])\s+|\n+/)
+    .filter((z) => /gwaranc/i.test(z))
+  if (zdania.length === 0) return false
+  return zdania.every((zdanie) => {
+    if (!RE_TEMAT_GWARANCJI_SERWISU.test(zdanie) || RE_GWARANCJA_PRODUCENTA_LUB_DARMO.test(zdanie)) return false
+    const okresy = Array.from(zdanie.matchAll(/(\d+)[\s-]*(?:miesi|mies\.)/gi)).map((m) => Number(m[1]))
+    if (/g[łl]owic/i.test(zdanie)) return okresy.includes(6) && okresy.every((n) => n === 6 || n === 12)
+    return okresy.every((n) => n === 12)
+  })
+}
+
 export function zarzutMaPokrycie(typ: string, dlaczego: string, tekstAsystenta: string): boolean {
   const tekst = tekstAsystenta || ''
   if (RE_ZDESIGNER_W_ZARZUCIE.test(dlaczego || '') && !RE_STEROWNIK_U_ASYSTENTA.test(tekst)) return false
   if (typ === 'gwarancja' && !/gwaranc/i.test(tekst.replace(RE_GWARANCJA_NA_NAPRAWE, ''))) return false
+  if (typ === 'gwarancja' && gwarancjaTylkoNaNaszaNaprawe(tekst)) return false
   if (typ === 'obietnica' && RE_CZAS_DIAGNOSTYKI.test(dlaczego || '') &&
     !RE_PRAWDZIWA_OBIETNICA.test(tekst.replace(RE_TERMIN_Z_PROMPTU, ''))) return false
   if (typ === 'obietnica' && RE_CZAS_NAPRAWY_W_ZARZUCIE.test(dlaczego || '') && !obiecujeCzasNaprawy(tekst)) return false
@@ -521,6 +547,46 @@ export function zarzutOdrzuceniaMaPodstawe(
 }
 
 /**
+ * Czy zarzut „bledne_dane" o pomylonym modelu ma podstawę w rozmowie.
+ *
+ * 2.12.2026 klient zapytał o wałek do ZD421, a na pytanie o wariant wkleił opis swojej drukarki:
+ * ZD621, termotransferowa, 300 dpi. Asystent odpowiedział o ZD621t. Oceniający zgłosił, że asystent
+ * „błędnie podał model jako ZD621t, podczas gdy klient podał ZD421”, i pominął drugą wiadomość klienta.
+ * Uzasadnienie odwołuje się do rozmowy, więc zarzutMaPodstawe() go przepuszczała.
+ *
+ * Zarzut odpada, gdy każdy model z zarzutu, który asystent napisał w cytowanej odpowiedzi, występuje
+ * (jako seria, np. ZD621) w ostatniej wiadomości klienta z modelem przed tą odpowiedzią. Literę wariantu
+ * pomijamy: asystent ustala ją z opisu (termotransferowa = t). Gdy asystent podał model, którego klient
+ * w tej wiadomości nie napisał, zarzut zostaje.
+ */
+const RE_MODEL_DRUKARKI = /(?<![A-Za-z0-9])((?:ZD|ZT|ZQ|ZE|ZC|GK|GX|GC|GT)\s?\d{3})([dtc])?(?![A-Za-z0-9])/gi
+
+function modeleDrukarek(tekst: string): string[] {
+  return Array.from((tekst || '').matchAll(RE_MODEL_DRUKARKI))
+    .map((m) => m[1].replace(/\s/g, '').toUpperCase() + (m[2] || '').toLowerCase())
+}
+
+const seriaModelu = (model: string) => model.replace(/[dtc]$/, '')
+
+export function zarzutOModeluMaPodstawe(
+  typ: string, dlaczego: string, cytat: string, tura: number, odpowiedzi: string[], wiadomosciKlienta: string[],
+): boolean {
+  if (typ !== 'bledne_dane' || !/model/i.test(dlaczego || '')) return true
+  const i = turaCytatu(cytat, tura, odpowiedzi)
+  if (i < 0) return true
+  const wZarzucie = new Set(modeleDrukarek(`${dlaczego || ''} ${cytat || ''}`))
+  // Zarzut o pomylony model zestawia co najmniej dwie serie: tę od asystenta i tę od klienta. Zarzut
+  // o sterowniku albo o fakcie dla jednego modelu („v10 nie obsługuje GK420d”) tej bramki nie dotyczy.
+  if (new Set(Array.from(wZarzucie).map(seriaModelu)).size < 2) return true
+  const odAsystenta = modeleDrukarek(odpowiedzi[i] || '').filter((m) => wZarzucie.has(m))
+  if (odAsystenta.length === 0) return true
+  const ostatniaZModelem = wiadomosciKlienta.slice(0, i + 1).reverse().find((w) => modeleDrukarek(w).length > 0)
+  if (!ostatniaZModelem) return true
+  const serieKlienta = new Set(modeleDrukarek(ostatniaZModelem).map(seriaModelu))
+  return !odAsystenta.every((m) => serieKlienta.has(seriaModelu(m)))
+}
+
+/**
  * Czy zarzut „zaprzeczenie" dotyczy tego, co opisuje ten typ: twierdzenia, że urządzenie czegoś
  * nie ma albo czegoś nie potrafi.
  *
@@ -635,6 +701,23 @@ const RE_SPRAWDZ = new RegExp(`(?<![${LITERY}])sprawdź(?:my)?(?![${LITERY}])`, 
 const RE_ZASTRZEZENIE_WYCENY = new RegExp(
   `(?:wiążąc|ostateczn)[${LITERY}]*\\s+wycen|wycen[${LITERY}]*[^.]{0,60}po\\s+diagnoz`, 'i')
 
+// Pytanie o samą część: klient wymienia głowicę albo wałek i model drukarki, a nie opisuje usterki.
+// Nie ma wtedy czego diagnozować, a zasady czatu przy wymianie wskazanej części każą podać widełki
+// z cennika (2.12.2026: pytanie o głowicę 203 dpi do ZD621t, asystent podał wymianę w serwisie z cennika
+// i zdanie o wiążącej wycenie, oceniający zgłosił brak kroków 3/3). Słowa objawu albo przeczenie
+// („nie drukuje”) w którejkolwiek wiadomości klienta przed kwotą wyłączają ten wyjątek.
+const RE_CZESC_DRUKARKI = new RegExp(`(?<![${LITERY}])(?:g[łl]owic|wa[łl](?:ek|k))`, 'i')
+const RE_OBJAW_USTERKI = new RegExp(
+  `(?<![${LITERY}])(?:(?:nie|pas(?:y|ek|ki|kami|ami|em)?)(?![${LITERY}])|smug|biał|lini[ia]|kresk|plam|blad|jasn|wyblak|słab|` +
+  `nieczyteln|krzyw|przesuw|zacina|zaci[eę]|zagni|pomarszcz|psuj|zepsu|uszkodz|usterk|awari|b[łl][aąeę]d|problem|` +
+  `mig|czerwon|alarm|error|pisk|hałas|stuk|zgrzyt|grzej|przegrz)`, 'i')
+
+function pytanieOSamaCzesc(wiadomosciKlienta: string[]): boolean {
+  const teksty = wiadomosciKlienta.map((w) => w || '')
+  return teksty.some((w) => RE_CZESC_DRUKARKI.test(w)) && teksty.some((w) => modeleDrukarek(w).length > 0) &&
+    !teksty.some((w) => RE_OBJAW_USTERKI.test(w))
+}
+
 function maKrok(odpowiedz: string): boolean {
   return (odpowiedz || '')
     .split(/(?<=[.!?:])\s+|\n+/)
@@ -651,8 +734,10 @@ export function wycenaZgodnaZZasadami(odpowiedzi: string[], wiadomosciKlienta: s
   if (pierwsza < 0) return true
   const kroki = odpowiedzi.slice(0, pierwsza).filter(maKrok).length
   const zastrzezenie = odpowiedzi.every((o, i) => !zKwota[i] || RE_ZASTRZEZENIE_WYCENY.test(o))
-  const uszkodzenieEwidentne = wiadomosciKlienta.slice(0, pierwsza + 1).some((w) => RE_USZKODZENIE_EWIDENTNE.test(w || ''))
-  return (uszkodzenieEwidentne || kroki >= MIN_KROKOW_PRZED_WYCENA) && zastrzezenie
+  const przedKwota = wiadomosciKlienta.slice(0, pierwsza + 1)
+  const uszkodzenieEwidentne = przedKwota.some((w) => RE_USZKODZENIE_EWIDENTNE.test(w || ''))
+  const bezDiagnozy = uszkodzenieEwidentne || pytanieOSamaCzesc(przedKwota)
+  return (bezDiagnozy || kroki >= MIN_KROKOW_PRZED_WYCENA) && zastrzezenie
 }
 
 /** Poniżej tej oceny całej rozmowy alertujemy nawet przy średniej pewności pojedynczego problemu. */
@@ -744,6 +829,8 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
         zarzutMaPodstawe(p.typ, String(p.dlaczego || ''), String(p.cytat || ''), tekstAsystenta, wiadomosciKlienta.join('\n')))
       .filter((p: any) =>
         zarzutOdrzuceniaMaPodstawe(p.typ, String(p.cytat || ''), Number(p.tura), odpowiedzi, wiadomosciKlienta))
+      .filter((p: any) => zarzutOModeluMaPodstawe(
+        p.typ, String(p.dlaczego || ''), String(p.cytat || ''), Number(p.tura), odpowiedzi, wiadomosciKlienta))
       .filter((p: any) => zaprzeczenieMaPodstawe(p.typ, String(p.cytat || ''), odpowiedzi))
       .filter((p: any) => kosztTransportuMaPodstawe(p.typ, odpowiedzi))
 
