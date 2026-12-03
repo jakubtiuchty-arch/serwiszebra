@@ -14,7 +14,7 @@ const result = z.object({
   status:z.enum(['needs_clarification','guidance_available','service_recommended','insufficient_evidence']),
   model:z.string().nullable(),summary:z.string(),questions:z.array(z.string()).max(3),
   guidance:z.array(z.object({title:z.string(),evidence:z.string().max(2400),sourceIds:z.array(z.string()),sourceLanguage:z.literal('pl')})).max(3),
-  sources:z.array(z.object({id:z.string(),type:z.literal('published_takma_guide'),title:z.string(),publicUrl:z.string().url(),model:z.string(),manufacturerDocument:z.string()})).max(3),
+  sources:z.array(z.object({id:z.string(),type:z.enum(['published_takma_guide','manufacturer_guide']),title:z.string(),publicUrl:z.string().url(),model:z.string(),manufacturerDocument:z.string()})).max(3),
   videos:z.array(video).max(3),limitations:z.array(z.string()),safetyNote:z.string(),
 })
 export function createServer() {
@@ -23,7 +23,7 @@ export function createServer() {
   })
   server.registerTool('diagnose_printer', {
     title:'Zebra printer troubleshooting',
-    description:'Retrieves model-specific user-maintenance and calibration evidence from published TAKMA guides for a Zebra printer problem. Asks for clarification when needed. Returns sources and relevant Polish video tutorials; does not confirm a hardware diagnosis. Pilot: ZD421d/t, ZD220d/t, ZD230d/t, ZT411. No customer records, warranty lookup, factory reset, firmware update or repair ordering.',
+    description:'Retrieves model-specific user-maintenance evidence from published TAKMA guides and calibration procedures checked against Zebra documentation. Asks for clarification when needed. Returns sources and relevant Polish video tutorials; does not confirm a hardware diagnosis. Pilot: ZD421d/t, ZD220d/t, ZD230d/t, ZT411. No customer records, warranty lookup, factory reset, firmware update or repair ordering.',
     inputSchema:input, outputSchema:result,
     annotations:{readOnlyHint:true,destructiveHint:false,openWorldHint:false,idempotentHint:true},
   }, async args=>{

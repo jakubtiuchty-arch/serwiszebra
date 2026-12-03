@@ -1,0 +1,29 @@
+{
+  "reviewedAt": "2026-12-03",
+  "method": "documentation_comparison",
+  "technicianApproval": "pending",
+  "procedures": [
+    {
+      "models": ["ZD421D", "ZD421T"],
+      "title": "SmartCal — przygotowanie i kalibracja",
+      "document": "Zebra ZD421/ZD621 User Guide — Running a SmartCal Media Calibration",
+      "url": "https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html",
+      "content": "1. Sprawdź prawidłowe założenie etykiet; przy druku termotransferowym także taśmy barwiącej. Zamknij pokrywę.\n2. Włącz drukarkę i poczekaj na gotowość: STATUS świeci stale na zielono.\n3. Przytrzymaj razem PAUSE + CANCEL przez 2 sekundy, następnie zwolnij oba przyciski.\n4. Pozwól drukarce przesunąć i zmierzyć etykiety. Zakończenie sygnalizuje stale zielony STATUS.\nTo polskie opracowanie procedury producenta. Jeśli SmartCal nie pomaga, nie zastępuj go resetem fabrycznym; potrzebna jest dalsza ocena."
+    },
+    {
+      "models": ["ZD220D", "ZD220T", "ZD230D", "ZD230T"],
+      "title": "SmartCal — sekwencje błysków FEED",
+      "document": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence",
+      "url": "https://support.zebra.com/article/000027417?language=pl",
+      "preparationSources": ["https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/zd200d-ug-en.pdf#page=31", "https://docs.zebra.com/us/en/printers/desktop/zd200-series-thermal-transfer-desktop-printer-user-guide/c-zd200t-ug-setup/t-zd200t-ug-running-a-smartcal-media-calibration.html"],
+      "content": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta."
+    },
+    {
+      "models": ["ZT411"],
+      "title": "Kalibracja czujników z ekranu drukarki",
+      "document": "Zebra ZT411/ZT421 User Guide — Performing Manual Sensor Calibration",
+      "url": "https://docs.zebra.com/us/en/printers/industrial/zt411-zt421-ug/c-zt4x1-configuration/r-zt4x1-calibrating-the-ribbon-and-media-sensors/t-zt4x1-performing-manual-sensor-calibration.html",
+      "content": "1. Na ekranie wybierz Print > Sensors > Manual Calibration.\n2. Wybierz Start Calibration.\n3. Wykonuj dokładnie kolejne polecenia wyświetlane przez drukarkę; Next przechodzi do następnego kroku. Nie zastępuj poleceń ekranu ogólną listą czynności.\n4. Po ukończeniu naciśnij PAUSE, aby ponownie umożliwić drukowanie. Przytrzymanie CANCEL pozwala przerwać procedurę.\nDla wersji linerless z obcinakiem obowiązują dodatkowe zalecenia producenta dotyczące toru materiału — przed próbą sprawdź wskazaną instrukcję z serwisantem. To polskie opracowanie dokumentacji producenta."
+    }
+  ]
+}

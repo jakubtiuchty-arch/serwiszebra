@@ -1,10 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "provenance": {
     "repository": "jakubtiuchty-arch/serwiszebra",
     "manualPath": "lib/polish-manuals.ts",
     "videoPath": "app/poradniki-wideo/page.tsx",
-    "sourceSha256": "2a657497e7bd7010f58ceb64aae99e1c7d0f61fb87b3bcc444bfc1d1f3449d69",
+    "calibrationReviewPath": "apps/diagnostics-mcp/data/calibration-review.json",
+    "sourceSha256": "2991f269ac206244e2e86340f6f5bb3f165533d364e275cd77a3eef58df926bf",
     "reviewStatus": "pilot_technician_review_required"
   },
   "models": [
@@ -86,7 +87,21 @@
           ],
           "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj czujniki (ruchomy czujnik pod materiałem i górny czujnik)\n3. Delikatnie przedmuchaj sprężonym powietrzem\n4. Przetrzyj patyczkiem nasączonym alkoholem\n5. Poczekaj aż wyschnie"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd421d:calibration",
+        "title": "ZD421d — SmartCal — przygotowanie i kalibracja",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Sprawdź prawidłowe założenie etykiet; przy druku termotransferowym także taśmy barwiącej. Zamknij pokrywę.\n2. Włącz drukarkę i poczekaj na gotowość: STATUS świeci stale na zielono.\n3. Przytrzymaj razem PAUSE + CANCEL przez 2 sekundy, następnie zwolnij oba przyciski.\n4. Pozwól drukarce przesunąć i zmierzyć etykiety. Zakończenie sygnalizuje stale zielony STATUS.\nTo polskie opracowanie procedury producenta. Jeśli SmartCal nie pomaga, nie zastępuj go resetem fabrycznym; potrzebna jest dalsza ocena.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html",
+          "document": "Zebra ZD421/ZD621 User Guide — Running a SmartCal Media Calibration",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZD421T",
@@ -182,7 +197,21 @@
           ],
           "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj czujniki (ruchomy czujnik pod materiałem i górny czujnik)\n3. Delikatnie przedmuchaj sprężonym powietrzem\n4. Przetrzyj patyczkiem nasączonym alkoholem\n5. Poczekaj aż wyschnie"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd421t:calibration",
+        "title": "ZD421t — SmartCal — przygotowanie i kalibracja",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Sprawdź prawidłowe założenie etykiet; przy druku termotransferowym także taśmy barwiącej. Zamknij pokrywę.\n2. Włącz drukarkę i poczekaj na gotowość: STATUS świeci stale na zielono.\n3. Przytrzymaj razem PAUSE + CANCEL przez 2 sekundy, następnie zwolnij oba przyciski.\n4. Pozwól drukarce przesunąć i zmierzyć etykiety. Zakończenie sygnalizuje stale zielony STATUS.\nTo polskie opracowanie procedury producenta. Jeśli SmartCal nie pomaga, nie zastępuj go resetem fabrycznym; potrzebna jest dalsza ocena.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html",
+          "document": "Zebra ZD421/ZD621 User Guide — Running a SmartCal Media Calibration",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZD220D",
@@ -262,7 +291,21 @@
           ],
           "content": "### Czyszczenie czujników\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Zlokalizuj ruchomy czujnik (pod ścieżką materiału)\n3. **Nie czyść okienka czujnika** – czyść tylko kanał, w którym się przesuwa\n4. Delikatnie przedmuchaj sprężonym powietrzem\n5. Poczekaj aż wyschnie"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd220d:calibration",
+        "title": "ZD220d — SmartCal — sekwencje błysków FEED",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://support.zebra.com/article/000027417?language=pl",
+          "document": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZD220T",
@@ -350,7 +393,21 @@
           ],
           "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd220t:calibration",
+        "title": "ZD220t — SmartCal — sekwencje błysków FEED",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://support.zebra.com/article/000027417?language=pl",
+          "document": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZD230D",
@@ -422,7 +479,21 @@
           ],
           "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd230d:calibration",
+        "title": "ZD230d — SmartCal — sekwencje błysków FEED",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://support.zebra.com/article/000027417?language=pl",
+          "document": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZD230T",
@@ -510,7 +581,21 @@
           ],
           "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zd230t:calibration",
+        "title": "ZD230t — SmartCal — sekwencje błysków FEED",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://support.zebra.com/article/000027417?language=pl",
+          "document": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     },
     {
       "model": "ZT411",
@@ -558,7 +643,21 @@
           ],
           "content": "### Czyszczenie głowicy i wałka\n\n> **Ostrzeżenie:** Głowica może być gorąca! Uwaga na ESD.\n\n1. Otwórz drzwi i wyjmij ribbon oraz materiał\n2. **Głowica:** Przetrzyj brązowy pasek wacikiem z alkoholem (99,7%)\n3. **Wałek:** Przetrzyj wacikiem obracając go ręcznie\n4. Poczekaj aż wyschnie\n5. Załaduj materiał i ribbon"
         }
-      ]
+      ],
+      "calibration": {
+        "id": "manufacturer:zt411:calibration",
+        "title": "ZT411 — Kalibracja czujników z ekranu drukarki",
+        "topics": [
+          "calibration"
+        ],
+        "content": "1. Na ekranie wybierz Print > Sensors > Manual Calibration.\n2. Wybierz Start Calibration.\n3. Wykonuj dokładnie kolejne polecenia wyświetlane przez drukarkę; Next przechodzi do następnego kroku. Nie zastępuj poleceń ekranu ogólną listą czynności.\n4. Po ukończeniu naciśnij PAUSE, aby ponownie umożliwić drukowanie. Przytrzymanie CANCEL pozwala przerwać procedurę.\nDla wersji linerless z obcinakiem obowiązują dodatkowe zalecenia producenta dotyczące toru materiału — przed próbą sprawdź wskazaną instrukcję z serwisantem. To polskie opracowanie dokumentacji producenta.",
+        "source": {
+          "type": "manufacturer_guide",
+          "publicUrl": "https://docs.zebra.com/us/en/printers/industrial/zt411-zt421-ug/c-zt4x1-configuration/r-zt4x1-calibrating-the-ribbon-and-media-sensors/t-zt4x1-performing-manual-sensor-calibration.html",
+          "document": "Zebra ZT411/ZT421 User Guide — Performing Manual Sensor Calibration",
+          "reviewedAt": "2026-12-03"
+        }
+      }
     }
   ],
   "videos": [

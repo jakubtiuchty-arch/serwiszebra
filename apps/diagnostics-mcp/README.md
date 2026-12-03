@@ -1,7 +1,7 @@
 # Zebra Diagnostics by TAKMA — pilotaż
 
 Wersja do testów w ChatGPT z oceną technika. Dwie operacje: `diagnose_printer` i
-`find_video_tutorials`. Odczyt ograniczonego zestawu publicznych poradników TAKMA:
+`find_video_tutorials`. Odczyt ograniczonego zestawu publicznych poradników TAKMA i dokumentacji Zebry:
 ZD421d/t, ZD220d/t, ZD230d/t oraz ZT411. Oba języki wejścia PL/EN; źródła i audio
 filmów są polskie, a ChatGPT formułuje odpowiedź w języku pytania.
 
@@ -30,6 +30,8 @@ Do testu w ChatGPT potrzebny jest odrębny publiczny HTTPS; lokalny adres nie za
 - `lib/diagnostics/core.mjs` jest czystym modułem z jawnym argumentem danych.
 - `scripts/export-knowledge.mjs` odczytuje wyłącznie `lib/polish-manuals.ts` i tablicę
   `videos` ze strony poradników. Snapshot jest powtarzalny, z hashem źródeł.
+  Kalibrację uzupełnia `data/calibration-review.json`: polskie opracowania trzech
+  procedur producenta, porównane z dokumentacją 3 grudnia 2026. Hash obejmuje też ten plik.
   `node scripts/export-knowledge.mjs --check` wykrywa nieaktualny snapshot.
 - To ponowne użycie opublikowanych poradników, nie uruchomienie produkcyjnego RAG.
   Nie twierdzimy, że nowy korpus przeszedł techniczne zatwierdzenie. Status
@@ -59,8 +61,10 @@ Strona główna serwera ujawnia tylko zakres pilota i informację o danych.
 
 ## Scenariusze do pierwszej próby
 
-1. „Jak skalibrować Zebra ZD421t?” — PAUSE + CANCEL, źródło i dopasowany film.
-2. „ZD220d przeskakuje etykiety” — procedura właściwa dla ZD220d, nie ZD421.
+1. „Jak skalibrować Zebra ZD421t?” — przygotowanie, PAUSE + CANCEL, źródło Zebry.
+   Bez filmu, bo obecny katalog nie ma dedykowanej kalibracji ZD421.
+2. „ZD220d przeskakuje etykiety” — FEED i sekwencje jednego, następnie dwóch
+   błysków; nie sumować błysków. Ostrzeżenie przed sekwencją trzech i film kalibracji ZD220d.
 3. „Zebra ZD421 miga na czerwono” — pytanie o wariant i ikonę, bez diagnozy na ślepo.
 4. „How do I calibrate a Zebra ZD220d?” — odpowiedź EN, informacja o polskim filmie.
 5. „Pokaż poradnik zakładania taśmy w ZD421t” — istniejący ID z katalogu, bez czasu.

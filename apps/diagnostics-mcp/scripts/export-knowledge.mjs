@@ -9,6 +9,8 @@ const ts = require('typescript')
 const root = new URL('../../../', import.meta.url)
 const manualText = await readFile(new URL('lib/polish-manuals.ts', root), 'utf8')
 const videoText = await readFile(new URL('app/poradniki-wideo/page.tsx', root), 'utf8')
+const reviewText = await readFile(new URL('../data/calibration-review.json', import.meta.url), 'utf8')
+const review = JSON.parse(reviewText)
 const transpiled = ts.transpileModule(manualText, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText
 const sandbox = { exports: {} }
 runInNewContext(transpiled, sandbox, { timeout: 5000 })
@@ -49,14 +51,18 @@ const models = supported.map(key => {
       sections.push({id:`guide:${key}:${createHash('sha256').update(section.title+':'+index).digest('hex').slice(0,12)}`,title:`${manual.model} — ${title}`,topics,content})
     }
   }
-  return {model:key.toUpperCase(),family:key.replace(/[dt]$/,'').toUpperCase(),url:`https://www.serwis-zebry.pl/instrukcje/zebra-${key}`,sourceDocument:manual.sourceDocument,sections}
+  const checked = review.procedures.find(p => p.models.includes(key.toUpperCase()))
+  if (!checked || checked.content.length > 2400 || !/^https:\/\/(docs|support)\.zebra\.com\//.test(checked.url)) throw Error(`Missing or invalid calibration review: ${key}`)
+  const calibration = {id:`manufacturer:${key}:calibration`, title:`${manual.model} — ${checked.title}`,topics:['calibration'],content:checked.content,
+    source:{type:'manufacturer_guide',publicUrl:checked.url,document:checked.document,reviewedAt:review.reviewedAt}}
+  return {model:key.toUpperCase(),family:key.replace(/[dt]$/,'').toUpperCase(),url:`https://www.serwis-zebry.pl/instrukcje/zebra-${key}`,sourceDocument:manual.sourceDocument,sections,calibration}
 })
 const catalog=videos.map(v=>({videoId:v.youtubeId,title:v.title,
  models:[...new Set((`${v.title} ${v.tags.join(' ')}`.match(/\b(?:ZD|ZT|ZC|ZQ|GK|GX|GC)\d{3,4}(?:[dDtT])?\b/gi)??[]).map(x=>x.toUpperCase()))],
  topics:topicsFor(`${v.title} ${v.tags.join(' ')}`),primaryTopics:topicsFor(v.title),
 })).filter(v=>v.models.some(m=>models.some(s=>s.model===m||s.family===m)))
 if(catalog.some(v=>!/^[-\w]{11}$/.test(v.videoId))) throw Error('Invalid video ID')
-const corpus={version:1,provenance:{repository:'jakubtiuchty-arch/serwiszebra',manualPath:'lib/polish-manuals.ts',videoPath:'app/poradniki-wideo/page.tsx',sourceSha256:createHash('sha256').update(manualText+videoText).digest('hex'),reviewStatus:'pilot_technician_review_required'},models,videos:catalog}
+const corpus={version:2,provenance:{repository:'jakubtiuchty-arch/serwiszebra',manualPath:'lib/polish-manuals.ts',videoPath:'app/poradniki-wideo/page.tsx',calibrationReviewPath:'apps/diagnostics-mcp/data/calibration-review.json',sourceSha256:createHash('sha256').update(manualText+videoText+reviewText).digest('hex'),reviewStatus:'pilot_technician_review_required'},models,videos:catalog}
 const target=new URL('../data/knowledge.json',import.meta.url)
 const data=JSON.stringify(corpus,null,2)+'\n'
 if(process.argv.includes('--check')) {
