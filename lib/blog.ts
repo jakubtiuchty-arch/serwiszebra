@@ -13030,6 +13030,7 @@ Minimalnie. DataWedge działa pasywnie i aktywuje się tylko podczas skanowania.
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-06',
+    updatedAt: '2026-12-03', // sygnały, czyszczenie wg modelu, symbologie DS2208, tryby USB, reset i Bluetooth zgodnie z instrukcjami Zebra
     readingTime: 12,
     deviceType: 'skanery',
     category: 'troubleshooting',
@@ -13087,7 +13088,8 @@ W tym poradniku przeprowadzimy Cię przez **systematyczną diagnostykę** — od
 - Brak reakcji na naciśnięcie triggera
 - Diody LED nie świecą
 - Skaner włącza się i wyłącza nieregularnie
-- **4 krótkie piknięcia z czerwoną diodą** — błąd transmisji
+- **4 długie, niskie piknięcia z czerwoną diodą** — błąd transmisji: kod odczytany, ale dane nie dotarły do komputera
+- **4 krótkie, wysokie piknięcia** (skaner na USB) — skaner jeszcze się nie uruchomił; odczekaj kilka sekund
 
 ### Procedura diagnostyczna:
 
@@ -13099,12 +13101,12 @@ W tym poradniku przeprowadzimy Cię przez **systematyczną diagnostykę** — od
 ### Krok 2: Test z innym portem/kablem
 1. Podłącz do **innego portu USB** (bezpośrednio do komputera, nie przez hub)
 2. Wypróbuj inny kabel — oryginalne kable Zebra:
-   - LI2208/LI4278: **CBA-U01-S07ZAR**
-   - DS2208: **CBA-U21-S07ZAR**
-   - LS2208: **CBA-U01-S07ZAR**
+   - LS2208 i podstawki LI4278: **CBA-U01-S07ZAR** (USB, ok. 2 m)
+   - LI2208, DS4608, DS8108: ekranowany **CBA-U21-S07ZAR**
+   - DS2208: Zebra zaleca kabel ekranowany (stary kabel od LS2208 też zadziała)
 
 ### Krok 3: Sprawdź zasilanie (RS-232)
-> ⚠️ **Uwaga:** Interfejs RS-232 **nie dostarcza zasilania**. Potrzebny jest zewnętrzny zasilacz!
+> ⚠️ **Uwaga:** Przy RS-232 komputer zwykle **nie zasila skanera**. Podłącz zasilacz Zebry do gniazda na kablu RS-232 (LS2208: zawsze, DS2208: gdy komputer nie zasila skanera).
 
 | Parametr RS-232 | Wartość domyślna |
 |-----------------|------------------|
@@ -13136,16 +13138,19 @@ W tym poradniku przeprowadzimy Cię przez **systematyczną diagnostykę** — od
 3. Nie używaj paznokci ani twardych przedmiotów
 
 ### Głębokie czyszczenie:
-1. Nasącz ściereczkę **alkoholem izopropylowym** (IPA)
-2. **Nie aplikuj alkoholu bezpośrednio** na okienko
-3. Poczekaj aż wyschnie przed użyciem
+1. Lekko zwilż ściereczkę **środkiem dopuszczonym w instrukcji Twojego modelu**:
+   - **DS2208, DS2278:** łagodny płyn do naczyń albo woda utleniona — **alkohol izopropylowy jest tu zakazany**
+   - **LI2208, LI4278, DS3608/DS3678, DS4608, DS8178:** alkohol izopropylowy 70% (także gotowe nawilżone chusteczki)
+   - **LS2208:** chusteczka zwilżona wodą z amoniakiem
+2. **Nigdy nie pryskaj płynem bezpośrednio** na okienko ani na skaner
+3. Od razu osusz okienko miękką, suchą ściereczką
 
 ### Środki zabronione:
 ❌ Aceton  
-❌ Amoniak  
 ❌ Benzen  
 ❌ Rozcieńczalniki  
 ❌ Ketony  
+❌ Roztwory amoniaku (w nowszych skanerach DS i LI; wyjątkiem jest LS2208)  
 
 > 💡 **Dla modeli Healthcare** (DS4608-HC, DS8108-HC): używaj tylko środków z listy zatwierdzonej przez Zebra — te skanery są odporne na specjalne środki dezynfekujące.
 
@@ -13194,10 +13199,7 @@ Wymiana modułu laserowego lub sensora obrazowego wymaga **autoryzowanego serwis
 - Problemy z kodami z ekranów telefonu
 
 ### Domyślnie włączone symbologie:
-Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
-- UPC-A, UPC-E
-- EAN-8, EAN-13
-- Code 39, Code 128
+W **DS2208** fabrycznie włączone są m.in. **QR Code, Data Matrix, PDF417 i GS1 DataBar** (Omnidirectional, Limited, Expanded), a wyłączone m.in. GS1 QR, GS1 Data Matrix, MicroPDF417 i Maxicode. Jeśli kod 2D nie wchodzi, ktoś mógł go wyłączyć — wtedy włącz go ponownie.
 
 
 > **Pełny przewodnik:** [Jak włączyć symbologie 2D/QR w skanerze Zebra](/blog/skaner-zebra-kody-2d-qr-datamatrix-wlaczanie-symbologii)
@@ -13205,10 +13207,10 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 ### Symbologie często wymagające włączenia:
 | Symbologia | Zastosowanie | Seria LS | Seria DS |
 |------------|--------------|----------|----------|
-| **QR Code** | Płatności, linki | ❌ | Wymaga włączenia |
-| **DataMatrix** | Leki, elektronika | ❌ | Wymaga włączenia |
-| **PDF417** | Prawa jazdy, bilety | ❌ | Wymaga włączenia |
-| **GS1 DataBar** | Artykuły spożywcze | Wymaga włączenia | Wymaga włączenia |
+| **QR Code** | Płatności, linki | ❌ | Włączony fabrycznie (DS2208) |
+| **DataMatrix** | Leki, elektronika | ❌ | Włączony fabrycznie (DS2208) |
+| **PDF417** | Prawa jazdy, bilety | ❌ | Włączony fabrycznie (DS2208) |
+| **GS1 DataBar** | Artykuły spożywcze | Sprawdź w instrukcji modelu | Włączony fabrycznie (DS2208) |
 
 ### Jak włączyć symbologię?
 
@@ -13223,21 +13225,19 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 ### Metoda 2: 123Scan (zalecana)
 1. Pobierz **123Scan** z zebra.com
 2. Podłącz skaner przez USB
-3. Przejdź do **Symbologies** → włącz wymagane kody
+3. W kreatorze konfiguracji przejdź do zakładki **Symbologies** → włącz wymagane kody
 4. Zapisz konfigurację
 
 ### Kody z ekranów telefonu nie działają?
 1. Zwiększ **jasność ekranu do maksimum**
 2. Powiększ kod do minimum **125%**
-3. Włącz tryb **Mobile Phone/Display Mode**:
-   - Kod z PRG: "Enable Mobile Phone Display"
-   - Lub w 123Scan: Imaging → Mobile Phone Read Mode → Enable
+3. **DS2208 czyta ekrany bez specjalnego trybu** (tak podaje instrukcja Zebry). W DS3608/DS3678, DS4608, DS8108 i DS8178 jest parametr **Mobile Phone/Display Mode** (fabrycznie Normal) — kody znajdziesz w instrukcji modelu
 
 ---
 
 ## 5. Problemy Bluetooth (modele bezprzewodowe)
 
-**Dotyczy:** LS4278, LS3578, DS6878, DS8178, LI4278
+**Dotyczy:** LI4278, LS4278, DS2278, DS6878, DS8178, DS3678
 
 ### Objaw A: Skaner nie paruje się ze stacją
 
@@ -13254,7 +13254,9 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 1. Wykonaj **reset fabryczny** skanera
 2. Dla CR0078-S: znajdź kod parowania na etykiecie (góra/dół podstawki)
 3. Zeskanuj kod parowania
-4. Poczekaj na sekwencję dźwiękową: **niska/wysoka** = połączono
+4. Poczekaj na sekwencję dźwiękową: **wysoka/niska/wysoka/niska** = kod parowania odczytany, **niska/wysoka** = połączono
+
+W wielu modelach (np. DS2278, DS8178) wystarczy też włożyć skaner do podstawki.
 
 ### Objaw B: Skaner często się rozłącza
 
@@ -13265,28 +13267,34 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 - Słaba bateria
 - Windows wyłącza USB dla oszczędzania energii
 
-### Zasięg modeli:
-| Model | Klasa BT | Zasięg praktyczny |
-|-------|----------|-------------------|
-| LS4278, LS3578 | Class 2 | 30-50m wewnątrz |
-| DS6878, DS8178 | Class 1 | 50-70m wewnątrz |
-| LI4278 | Class 2 | **5-8m** wewnątrz |
+### Zasięg modeli (wg Zebry, w otwartej przestrzeni):
+| Model | Zasięg |
+|-------|--------|
+| DS2278 | min. 10 m, z podstawką CR2278 do 100 m |
+| DS3678 | do 100 m |
+| DS8178 | min. 100 m |
+| LI4278 | min. 135 m |
+| LS4278, DS6878 | min. 10 m (typowo ok. 15 m w magazynie) |
+
+Rzeczywisty zasięg skracają regały, ściany i inne urządzenia radiowe (np. Wi-Fi).
 
 ### Rozwiązania:
 1. **Naładuj baterię** — niski poziom wpływa na zasięg
 2. **Oddal router WiFi** pracujący na 2.4GHz
 3. **Usuń przeszkody metalowe** między skanerem a bazą
 4. **Wyłącz oszczędzanie USB w Windows:**
-   - Device Manager → USB Root Hub → Properties
-   - Power Management → odznacz "Allow computer to turn off..."
+   - Menedżer urządzeń → Kontrolery uniwersalnej magistrali szeregowej → Główny koncentrator USB → Właściwości
+   - Karta Zarządzanie energią → odznacz „Zezwalaj komputerowi na wyłączanie tego urządzenia w celu oszczędzania energii” (dla każdego głównego koncentratora USB)
+   - Opcje zasilania → Ustawienia USB → Ustawienie selektywnego wstrzymywania USB: **Wyłączone**
 
 ### Sygnały dźwiękowe Bluetooth:
 | Sygnał | Znaczenie |
 |--------|-----------|
+| Wysoka/niska/wysoka/niska | Kod parowania odczytany |
 | Niska/wysoka | Połączenie nawiązane ✅ |
 | Wysoka/niska | Rozłączenie ⚠️ |
-| Długa niska/długa wysoka | Timeout — poza zasięgiem |
-| 3 krótkie (jeden ton) | Niski poziom baterii 🔋 |
+| Długa niska/długa wysoka | Poza zasięgiem albo podstawka bez zasilania |
+| 4 krótkie, wysokie (po puszczeniu spustu) | Słaba bateria 🔋 |
 
 ---
 
@@ -13297,13 +13305,13 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 ### Sprawdź tryb USB:
 | Tryb | Opis | Kiedy używać |
 |------|------|--------------|
-| **USB HID Keyboard** | Emulacja klawiatury | Notepad, Excel, formularze |
-| **USB OPOS** | Dla systemów POS | Kasy fiskalne |
-| **USB CDC (COM)** | Emulacja portu szeregowego | Aplikacje legacy |
+| **USB Keyboard HID** (DS2208) / **USB HID Keyboard** (LS2208) | Emulacja klawiatury — ustawienie fabryczne | Notatnik, Excel, formularze |
+| **OPOS** | Dla systemów POS | Kasy fiskalne |
+| **USB CDC Host** | Wirtualny port COM | Programy odczytujące port szeregowy |
 
 ### Zmiana trybu:
 1. Znajdź kod trybu w Product Reference Guide
-2. Zeskanuj np. "USB HID Keyboard" lub "USB OPOS"
+2. Zeskanuj np. „USB Keyboard HID” (w LS2208: „USB HID Keyboard”) albo kod OPOS
 3. Dla OPOS: zainstaluj **CoreScanner Driver** ze strony Zebra
 
 ### Objaw B: Brak Enter po skanowaniu
@@ -13311,8 +13319,8 @@ Większość skanerów Zebra ma **domyślnie włączone** tylko podstawowe kody:
 Najpopularniejszy problem! Dane zostają w polu, ale nie są zatwierdzane.
 
 ### Rozwiązanie:
-1. Zeskanuj kody z PRG: **Scan Options → Data Suffix → Enter**
-2. Lub w 123Scan: **Data Formatting → Suffix → CR/LF**
+1. Zeskanuj z Quick Start Guide lub PRG kod **Add Enter Key (Carriage Return/Line Feed)** (w LS2208: **Enter Key (Carriage Return/Line Feed)**)
+2. Lub w 123Scan: kreator konfiguracji → zakładka **Modify Data** (prefiks/sufiks)
 3. Dla Android/DataWedge: **Basic Data Formatting → Send ENTER key**
 
 ### Objaw C: Nieprawidłowe znaki (polskie litery)
@@ -13321,8 +13329,8 @@ Najpopularniejszy problem! Dane zostają w polu, ale nie są zatwierdzane.
 Niewłaściwy układ klawiatury (Country Code)
 
 ### Rozwiązanie:
-1. Zeskanuj kod "USB Country Keyboard Types" → **Polish** z PRG
-2. Lub w 123Scan: Device Settings → Country Code → **Poland**
+1. Zeskanuj z PRG (dodatek **Country Codes**) kod **Polish (214)** — jest w DS2208, DS2278, DS3608/DS3678, DS4608, DS8178, LI2208 i nowszych LS2208 (srebrne logo)
+2. Starsze LS2208 i LI4278 polskiego układu nie mają — tam użyj emulacji klawiatury numerycznej (**Keypad Emulation**)
 
 ---
 
@@ -13334,16 +13342,14 @@ Niewłaściwy układ klawiatury (Country Code)
 - Przygotowanie skanera dla nowego stanowiska
 
 ### Metoda 1: Kod kreskowy (zalecana)
-1. Znajdź kod **SET DEFAULTS** w:
+1. Znajdź kod **Set Factory Defaults** (nagłówek „Set Defaults”) w:
    - Quick Start Guide (instrukcja w pudełku)
    - Product Reference Guide (PDF na zebra.com)
 2. Zeskanuj kod
-3. Skaner wyda serię sygnałów potwierdzających
 
-### Metoda 2: 123Scan
-1. Podłącz skaner przez USB
-2. Actions → **Load Defaults**
-3. Potwierdź operację
+**Restore Defaults** przywraca ustawienia domyślne zapisane przez użytkownika (jeśli ktoś je utworzył), a **Set Factory Defaults** zawsze wraca do fabrycznych. W starszych LS2208 kod nazywa się **Set All Defaults**.
+
+> Po resecie skanera bezprzewodowego może być potrzebne ponowne sparowanie: włóż go do podstawki albo odczekaj 5 sekund i zeskanuj jej kod parowania.
 
 ### Po resecie skonfiguruj ponownie:
 - Typ interfejsu (USB HID, RS-232)
@@ -13362,20 +13368,21 @@ Niewłaściwy układ klawiatury (Country Code)
 
 | Sygnał | Znaczenie |
 |--------|-----------|
-| 1 wysoki beep | ✅ Pomyślne zdekodowanie |
-| 4 beeply + czerwona LED | ❌ Błąd transmisji |
-| 5 beepów | ❌ Błąd konfiguracji |
-| 3 krótkie (jeden ton) | 🔋 Niski poziom baterii |
+| 1 krótki | ✅ Pomyślne zdekodowanie |
+| 4 długie, niskie + czerwona LED | ❌ Błąd transmisji (złe połączenie lub ustawienie interfejsu) |
+| 5 niskich | ❌ Błąd konwersji lub formatu |
+| 4 krótkie, wysokie (skaner USB) | ⏳ Skaner jeszcze się nie zainicjalizował |
+| 4 krótkie, wysokie (po puszczeniu spustu, bezprzewodowy) | 🔋 Słaba bateria |
 
 ### Tabela LED:
 
 | LED | Lokalizacja | Znaczenie |
 |-----|-------------|-----------|
 | Zielony flash | Skaner | Pomyślny odczyt |
-| Czerwony | Skaner | Błąd dekodowania |
-| Zielona ciągła | Stacja | Połączono / naładowano |
-| Bursztynowa | Stacja | Ładowanie w toku |
-| Czerwona ciągła | Stacja | Problem z ładowaniem |
+| Czerwony | Skaner | Błąd transmisji, konwersji lub formatu |
+| Zielona ciągła | Podstawka | Bateria naładowana |
+| Bursztynowa migająca | Podstawka | Ładowanie w toku (np. CR2278, STB3678) |
+| Czerwona ciągła | Podstawka | **To nie ładowanie** — zależnie od modelu: bateria do wymiany, wstępne ładowanie, tryb aktualizacji lub błąd |
 
 ---
 
@@ -13389,7 +13396,7 @@ Niewłaściwy układ klawiatury (Country Code)
 2. ❌ Uszkodzenia mechaniczne triggera/obudowy
 3. ❌ Problemy z ładowaniem mimo nowej baterii
 4. ❌ Skaner "bricked" po nieudanej aktualizacji firmware
-5. ❌ Czerwona LED na stacji dokującej
+5. ❌ Stała czerwona dioda na podstawce mimo sprawnej baterii
 6. ❌ Kontakt z płynami lub widoczne uszkodzenia wewnętrzne
 
 ### Przygotuj do zgłoszenia:
