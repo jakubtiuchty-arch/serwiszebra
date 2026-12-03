@@ -37,6 +37,10 @@ Nie wpisuj prawdziwych danych ze zgłoszeń. Używaj opisów technicznych.
 Oceń z technikiem: czy kroki są poprawne dla tego modelu, czy wynik ma źródła,
 czy film pasuje i czy pomoc jest użyteczna bez otwierania filmu.
 
+Do prób na urządzeniu użyj [karty testów serwisanta](KARTA-TESTOW-SERWISANTA.md).
+Zawiera siedem prób, pola wyników i sposób zapisania błędów.
+[Jednostronicowy PDF do wydrukowania](../../output/pdf/karta-testow-serwisanta-zebra-diagnostics.pdf).
+
 ## Co jest gotowe
 
 - Siedem modeli/wariantów: ZD421d/t, ZD220d/t, ZD230d/t, ZT411.
