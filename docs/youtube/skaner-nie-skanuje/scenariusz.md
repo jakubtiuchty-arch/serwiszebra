@@ -112,3 +112,23 @@ Skaner Zebra nie skanuje? 7 najczęstszych przyczyn i jak naprawić (LS2208, DS2
 **Short:** `short-skaner-nie-wpisuje/`.
 
 **Na blogu po publikacji:** osadzić film we wpisie pod pierwszą tabelą „Szybka diagnostyka”, z polem `filmy` i kadrem `public/wideo/skaner-zebra-nie-skanuje.jpg`.
+
+## Wpis na blogu poprawiony (3.12.2026)
+
+`lib/blog.ts`, wpis `skaner-zebra-nie-skanuje-diagnostyka-rozwiazania`, `updatedAt: 2026-12-03`. Treść jest teraz zgodna z filmem i instrukcjami Zebry.
+- **Sygnały:**
+  - błąd transmisji = 4 długie, niskie;
+  - 4 krótkie, wysokie = USB jeszcze się nie uruchomił / słaba bateria;
+  - 5 niskich = błąd konwersji lub formatu;
+  - sekwencje Bluetooth jak w PRG.
+- **Kable:** CBA-U01 do LS2208 i podstawek LI4278, CBA-U21 ekranowany do LI2208/DS4608/DS8108; DS2208: Zebra zaleca kabel ekranowany.
+- **RS-232:** „komputer zwykle nie zasila”, zamiast „nie dostarcza zasilania”.
+- **Czyszczenie:** środki według modelu. W DS2208/DS2278 alkohol jest zakazany. Amoniak jest wyjątkiem w LS2208.
+- **Symbologie w DS2208:** QR, Data Matrix, PDF417 i GS1 DataBar są fabrycznie włączone. DS2208 nie ma trybu ekranu telefonu.
+- **Tryby USB:** nazwy z PRG.
+- **Sufiks Enter:** kod Add Enter Key; w 123Scan zakładka Modify Data.
+- **Polskie znaki:** Polish (214) z Country Codes; brak w LI4278 i starszych LS2208 (Keypad Emulation).
+- **Zasięg Bluetooth:** podany dla każdego modelu (było „LI4278 5–8 m”). Ścieżka Windows po polsku i selektywne wstrzymywanie USB.
+- **Reset:** Set Factory Defaults / Restore Defaults / Set All Defaults. Usunięte „123Scan → Actions → Load Defaults”. Po resecie może być potrzebne ponowne parowanie.
+- **Podstawka:** stała czerwona dioda ≠ ładowanie.
+- **Ceny w FAQ:** bez zmian, choć są sprzeczne z /serwis-skanerow-zebra. Decyzja należy do Jakuba.
