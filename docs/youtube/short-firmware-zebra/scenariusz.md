@@ -33,7 +33,7 @@ Aktualizujesz firmware w drukarce Zebra? 3 błędy, które potrafią ją zabloko
 
 **Wgrany 30.11.2026, publikacja piątek 4.12.2026 8:00: https://youtube.com/shorts/05v1jbI7OEk** — tytuł, opis, 8 tagów, język polski, napisy PL. Plik do wgrania: x265 1550 kb/s + AAC 96 kb/s = 9,0 MB.
 
-**Powiązany film:** https://youtu.be/CS773yN9fdU — „Podobny film” da się wybrać dopiero po publikacji filmu (3.12.2026 16:00); podpina go zadanie `short-firmware-podobny-film` 3.12.2026 16:20, przed publikacją Shorta.
+**Powiązany film:** https://youtu.be/CS773yN9fdU — **podpięty jako „Podobny film” 3.12.2026 ok. 17:00** (zadanie `short-firmware-podobny-film`, po publikacji filmu 3.12.2026 16:00; wyszukiwanie „firmware” w oknie wyboru). Short po zapisie nadal „Zaplanowany”: publiczny 4.12.2026 8:00.
 
 **Opis:** `opis-youtube.txt`
 
