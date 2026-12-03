@@ -11,333 +11,333 @@ albo nie czyta kodów QR?
 Zobacz siedem najczęstszych przyczyn i jak je usunąć.
 
 4
-00:00:08,720 --> 00:00:10,093
+00:00:08,720 --> 00:00:10,087
 Zacznij od najprostszego.
 
 5
-00:00:10,143 --> 00:00:12,027
+00:00:10,137 --> 00:00:12,014
 Brak wiązki po naciśnięciu spustu?
 
 6
-00:00:12,077 --> 00:00:15,612
+00:00:12,064 --> 00:00:15,586
 Wypnij i mocno dopnij kabel przy rączce skanera i w komputerze.
 
 7
-00:00:15,662 --> 00:00:19,140
+00:00:15,636 --> 00:00:19,100
 Podłącz go prosto do portu USB w komputerze, bez rozdzielacza.
 
 8
-00:00:19,690 --> 00:00:24,378
+00:00:19,650 --> 00:00:24,338
 Cztery długie, niskie piknięcia i czerwona dioda to błąd transmisji: skaner odczytał
 
 9
-00:00:24,428 --> 00:00:26,014
+00:00:24,388 --> 00:00:25,974
 kod, ale nie przesłał danych.
 
 10
-00:00:26,064 --> 00:00:29,455
+00:00:26,024 --> 00:00:29,415
 Zwykle winny jest luźny kabel albo złe ustawienie interfejsu.
 
 11
-00:00:29,505 --> 00:00:32,783
+00:00:29,465 --> 00:00:32,743
 Cztery krótkie, wysokie piknięcia w skanerze na USB znaczą,
 
 12
-00:00:32,833 --> 00:00:34,419
+00:00:32,793 --> 00:00:34,379
 że jeszcze się nie uruchomił.
 
 13
-00:00:34,469 --> 00:00:35,660
+00:00:34,429 --> 00:00:35,620
 Odczekaj kilka sekund.
 
 14
-00:00:36,210 --> 00:00:38,478
+00:00:36,170 --> 00:00:38,438
 Masz skaner na porcie szeregowym RS-232?
 
 15
-00:00:38,528 --> 00:00:40,217
+00:00:38,488 --> 00:00:40,177
 Komputer zwykle go nie zasila,
 
 16
-00:00:40,267 --> 00:00:43,520
+00:00:40,227 --> 00:00:43,480
 więc do gniazda na kablu trzeba podłączyć zasilacz Zebry.
 
 17
-00:00:44,070 --> 00:00:48,300
+00:00:44,030 --> 00:00:48,265
 Skaner świeci, ale łapie kod dopiero za którymś razem albo tylko z bliska?
 
 18
-00:00:48,350 --> 00:00:49,283
+00:00:48,315 --> 00:00:49,250
 Obejrzyj okienko.
 
 19
-00:00:49,333 --> 00:00:51,770
+00:00:49,300 --> 00:00:51,740
 Kurz i tłuste ślady mocno osłabiają odczyt.
 
 20
-00:00:52,320 --> 00:00:55,330
+00:00:52,290 --> 00:00:55,296
 Przetrzyj je miękką ściereczką albo chusteczką do okularów,
 
 21
-00:00:55,380 --> 00:00:58,026
+00:00:55,346 --> 00:00:57,989
 lekko zwilżoną środkiem z instrukcji twojego modelu.
 
 22
-00:00:58,076 --> 00:01:00,930
+00:00:58,039 --> 00:01:00,890
 Nigdy nie pryskaj płynem na skaner i nie używaj acetonu.
 
 23
-00:01:01,480 --> 00:01:02,635
+00:01:01,440 --> 00:01:02,615
 Uważaj z alkoholem.
 
 24
-00:01:02,685 --> 00:01:05,045
+00:01:02,665 --> 00:01:05,064
 W części modeli, na przykład w DS2208,
 
 25
-00:01:05,095 --> 00:01:08,216
+00:01:05,114 --> 00:01:08,286
 Zebra go zakazuje i zaleca łagodny płyn do naczyń.
 
 26
-00:01:08,266 --> 00:01:11,260
+00:01:08,336 --> 00:01:11,380
 Głęboko porysowane okienko wymienisz w serwisie.
 
 27
-00:01:11,810 --> 00:01:15,429
+00:01:11,930 --> 00:01:15,549
 Skaner czyta zwykłe kody kreskowe, ale ignoruje kody QR?
 
 28
-00:01:15,479 --> 00:01:17,460
+00:01:15,599 --> 00:01:17,580
 Sprawdź litery w nazwie modelu.
 
 29
-00:01:17,510 --> 00:01:19,819
+00:01:17,630 --> 00:01:19,939
 LS to skaner laserowy, a LI liniowy.
 
 30
-00:01:19,869 --> 00:01:24,143
+00:01:19,989 --> 00:01:24,263
 Oba czytają tylko kody jednowymiarowe, więc kodu QR nie odczytają.
 
 31
-00:01:24,193 --> 00:01:25,060
+00:01:24,313 --> 00:01:25,180
 To nie awaria.
 
 32
-00:01:25,610 --> 00:01:29,411
+00:01:25,730 --> 00:01:29,450
 Skanery DS czytają też kody QR, Data Matrix i PDF417.
 
 33
-00:01:29,461 --> 00:01:32,536
+00:01:29,500 --> 00:01:32,509
 W popularnym DS2208 są włączone fabrycznie.
 
 34
-00:01:32,586 --> 00:01:35,516
+00:01:32,559 --> 00:01:35,425
 Jeśli nie wchodzą, ktoś mógł je wyłączyć.
 
 35
-00:01:35,566 --> 00:01:40,021
+00:01:35,475 --> 00:01:39,835
 Włączysz je kodem z instrukcji albo w programie Zebra 123Scan,
 
 36
-00:01:40,071 --> 00:01:41,620
+00:01:39,885 --> 00:01:41,400
 w zakładce symbologii.
 
 37
-00:01:42,170 --> 00:01:44,127
+00:01:41,950 --> 00:01:43,935
 Kod z ekranu telefonu nie wchodzi?
 
 38
-00:01:44,177 --> 00:01:46,312
+00:01:43,985 --> 00:01:46,149
 Rozjaśnij wyświetlacz i powiększ kod.
 
 39
-00:01:46,362 --> 00:01:48,791
+00:01:46,199 --> 00:01:48,662
 DS2208 czyta ekrany bez specjalnego trybu,
 
 40
-00:01:48,841 --> 00:01:53,160
+00:01:48,712 --> 00:01:53,090
 a w części modeli możesz dodatkowo włączyć tryb odczytu z ekranu telefonu.
 
 41
-00:01:53,710 --> 00:01:55,610
+00:01:53,640 --> 00:01:55,540
 Skaner pika jak przy dobrym odczycie,
 
 42
-00:01:55,660 --> 00:01:58,878
+00:01:55,590 --> 00:01:58,808
 ale w Excelu albo w programie magazynowym nic się nie pojawia?
 
 43
-00:01:58,928 --> 00:02:00,987
+00:01:58,858 --> 00:02:00,917
 Zebra wskazuje wtedy zły typ interfejsu.
 
 44
-00:02:01,037 --> 00:02:04,360
+00:02:00,967 --> 00:02:04,290
 Do większości programów skaner musi działać jako klawiatura USB.
 
 45
-00:02:04,910 --> 00:02:09,200
+00:02:04,840 --> 00:02:09,126
 Skaner mógł zostać przełączony w tryb wirtualnego portu COM albo w inny tryb dla
 
 46
-00:02:09,250 --> 00:02:10,231
+00:02:09,176 --> 00:02:10,156
 programów kasowych.
 
 47
-00:02:10,281 --> 00:02:14,680
+00:02:10,206 --> 00:02:14,600
 Zeskanuj z instrukcji kod trybu klawiatury USB i sprawdź, czy kabel dobrze siedzi.
 
 48
-00:02:15,230 --> 00:02:18,549
+00:02:15,150 --> 00:02:18,469
 Kod wpisuje się do pola, ale kursor nie przeskakuje dalej?
 
 49
-00:02:18,599 --> 00:02:20,001
+00:02:18,519 --> 00:02:19,921
 Brakuje Entera po kodzie.
 
 50
-00:02:20,051 --> 00:02:24,358
+00:02:19,971 --> 00:02:24,278
 Zeskanuj z instrukcji kod dodający Enter albo ustaw go w programie 123Scan,
 
 51
-00:02:24,408 --> 00:02:25,810
+00:02:24,328 --> 00:02:25,730
 w kreatorze konfiguracji.
 
 52
-00:02:26,360 --> 00:02:29,435
+00:02:26,280 --> 00:02:29,347
 Zamiast polskich liter albo cyfr pojawiają się dziwne znaki?
 
 53
-00:02:29,485 --> 00:02:32,299
+00:02:29,397 --> 00:02:32,204
 Ustaw w skanerze ten sam układ klawiatury co w Windows.
 
 54
-00:02:32,349 --> 00:02:35,945
+00:02:32,254 --> 00:02:35,840
 W nowszych skanerach kod dla Polski znajdziesz na liście kodów krajów.
 
 55
-00:02:35,995 --> 00:02:38,080
+00:02:35,890 --> 00:02:37,970
 Starsze modele polskiego układu nie mają.
 
 56
-00:02:38,630 --> 00:02:43,044
+00:02:38,520 --> 00:02:42,934
 W skanerach bezprzewodowych najczęstsze są dwa problemy: brak parowania z podstawką
 
 57
-00:02:43,094 --> 00:02:43,959
+00:02:42,984 --> 00:02:43,849
 albo rozłączanie.
 
 58
-00:02:44,009 --> 00:02:46,487
+00:02:43,899 --> 00:02:46,377
 Zeskanuj kod parowania z naklejki na podstawce.
 
 59
-00:02:46,537 --> 00:02:49,338
+00:02:46,427 --> 00:02:49,228
 W wielu modelach wystarczy też włożyć do niej skaner.
 
 60
-00:02:49,388 --> 00:02:52,350
+00:02:49,278 --> 00:02:52,240
 Sygnał niski, wysoki oznacza, że połączenie jest gotowe.
 
 61
-00:02:52,900 --> 00:02:54,214
+00:02:52,790 --> 00:02:54,103
 Skaner sam się rozłącza?
 
 62
-00:02:54,264 --> 00:02:58,705
+00:02:54,153 --> 00:02:58,590
 Cztery krótkie, wysokie piknięcia po puszczeniu spustu oznaczają słabą baterię.
 
 63
-00:02:58,755 --> 00:03:00,012
+00:02:58,640 --> 00:02:59,896
 Naładuj ją w podstawce.
 
 64
-00:03:00,062 --> 00:03:04,560
+00:02:59,946 --> 00:03:04,440
 Zasięg skracają też regały, ściany i inne urządzenia radiowe, na przykład Wi-Fi.
 
 65
-00:03:05,110 --> 00:03:07,190
+00:03:04,990 --> 00:03:07,067
 Gdy skaner znika po uśpieniu komputera,
 
 66
-00:03:07,240 --> 00:03:10,086
+00:03:07,117 --> 00:03:09,957
 wyłącz w Windows oszczędzanie energii dla portów USB.
 
 67
-00:03:10,136 --> 00:03:14,401
+00:03:10,007 --> 00:03:14,264
 Zrobisz to w Menedżerze urządzeń, we właściwościach głównego koncentratora USB,
 
 68
-00:03:14,451 --> 00:03:16,040
+00:03:14,314 --> 00:03:15,900
 na karcie Zarządzanie energią.
 
 69
-00:03:16,590 --> 00:03:19,936
+00:03:16,450 --> 00:03:19,783
 Nic nie pomogło albo ktoś przypadkiem zeskanował kod konfiguracyjny?
 
 70
-00:03:19,986 --> 00:03:21,434
+00:03:19,833 --> 00:03:21,275
 Przywróć ustawienia fabryczne.
 
 71
-00:03:21,484 --> 00:03:24,430
+00:03:21,325 --> 00:03:24,260
 Zeskanuj z instrukcji kod przywracania ustawień fabrycznych.
 
 72
-00:03:24,980 --> 00:03:28,257
+00:03:24,810 --> 00:03:28,079
 Reset nie zmienia oprogramowania skanera, tylko jego ustawienia.
 
 73
-00:03:28,307 --> 00:03:31,167
+00:03:28,129 --> 00:03:30,984
 Potem ustaw ponownie Enter po kodzie i układ klawiatury,
 
 74
-00:03:31,217 --> 00:03:34,130
+00:03:31,034 --> 00:03:33,940
 a skaner bezprzewodowy może wymagać ponownego sparowania.
 
 75
-00:03:34,680 --> 00:03:37,102
+00:03:34,490 --> 00:03:36,899
 Te kroki działają w skanerach widocznych na ekranie,
 
 76
-00:03:37,152 --> 00:03:38,670
+00:03:36,949 --> 00:03:38,460
 od przewodowych po bezprzewodowe.
 
 77
-00:03:39,220 --> 00:03:40,782
+00:03:39,010 --> 00:03:40,570
 Kiedy potrzebny jest serwis?
 
 78
-00:03:40,832 --> 00:03:43,545
+00:03:40,620 --> 00:03:43,331
 Gdy mimo sprawnego kabla i resetu nie ma wiązki,
 
 79
-00:03:43,595 --> 00:03:46,135
+00:03:43,381 --> 00:03:45,919
 pękł spust albo skaner miał kontakt z cieczą.
 
 80
-00:03:46,185 --> 00:03:49,071
+00:03:45,969 --> 00:03:48,852
 Stała czerwona dioda na podstawce to nie ładowanie.
 
 81
-00:03:49,121 --> 00:03:50,510
+00:03:48,902 --> 00:03:50,290
 Najpierw sprawdź baterię.
 
 82
-00:03:51,060 --> 00:03:55,491
+00:03:50,840 --> 00:03:55,267
 Okienko, moduł skanujący i elektronikę naprawisz w naszym autoryzowanym serwisie
 
 83
-00:03:55,541 --> 00:03:59,131
+00:03:55,317 --> 00:03:58,905
 Zebra, z odbiorem kurierem z całej Polski i wyceną przed naprawą.
 
 84
-00:03:59,181 --> 00:04:00,531
+00:03:58,955 --> 00:04:00,304
 Wejdź na serwis-zebry.pl.
 
 85
-00:04:00,581 --> 00:04:01,596
+00:04:00,354 --> 00:04:01,368
 Link masz w opisie.
 
 86
-00:04:01,646 --> 00:04:04,340
+00:04:01,418 --> 00:04:04,110
 Znajdziesz tam też instrukcje skanerów po polsku.

@@ -1,7 +1,8 @@
 """Tekst dla ElevenLabs z sceny.json, z polską wymową (docs/youtube/wymowa.json).
 
 - słowa ze słownika: PAUSE → pauza, FEED → fid, Sensors → sensor,
-- numery modeli: ZD411 → „ZD czterysta jedenaście”, DS2208 → „DS dwa tysiące dwieście osiem”,
+- numery modeli: trzycyfrowe słownie (ZD411 → „ZD czterysta jedenaście”),
+  czterocyfrowe cyframi (DS2208 → „DS dwa dwa zero osiem”, Jakub 3.12.2026),
 - sceny rozdzielone [long pause] (lektor-tempo.py tnie po tych pauzach).
 
 Użycie: python3 scripts/tekst-lektora.py kalibracja-1-zd400-zd600 [numery scen od 1, domyślnie wszystkie]
@@ -40,12 +41,20 @@ def slownie(n: int) -> str:
     return ' '.join(c for c in czesci if c)
 
 
+def numer_modelu(cyfry: str) -> str:
+    if len(cyfry) == 4:
+        return ' '.join('zero' if c == '0' else JEDN[int(c)] for c in cyfry)
+    return slownie(int(cyfry))
+
+
 def wymowa(tekst: str, slowa: dict[str, str]) -> str:
     for slowo, jak in sorted(slowa.items(), key=lambda kv: -len(kv[0])):
         # granice słowa jak \b, ale działają też dla haseł z ~ i ^ na brzegu (~WC, ^XA^JUS^XZ)
         tekst = re.sub(rf'(?<!\w){re.escape(slowo)}(?!\w)', jak, tekst)
-    # ZD411, ZT230, DS2208, GK420d… → litery + liczba słownie (sufiks d/t/R odpada z wymowy)
-    return re.sub(r'\b([A-Z]{2,3})(\d{3,4})[a-zA-Z]?\b', lambda m: f'{m[1]} {slownie(int(m[2]))}', tekst)
+    # ZD411, ZT230, GK420d… → litery + liczba słownie (sufiks d/t/R odpada z wymowy);
+    # DS2208, LS2208, LI4278… (cztery cyfry) → litery + cyfry po kolei: „de es dwa dwa zero osiem”
+    # (litery wg wymowa.json, jeśli tam są: DS → de es, LS → el es, LI → el i)
+    return re.sub(r'\b([A-Z]{2,3})(\d{3,4})[a-zA-Z]?\b', lambda m: f'{slowa.get(m[1], m[1])} {numer_modelu(m[2])}', tekst)
 
 
 def main() -> None:

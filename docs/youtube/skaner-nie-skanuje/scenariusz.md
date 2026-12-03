@@ -66,6 +66,7 @@ Fakty sprawdzone w instrukcjach Zebry (PRG/QSG LS2208, DS2208, DS2278, LI4278, D
 16. **Lektor nie wymienia listy modeli**, tylko mówi „skanery widoczne na ekranie” (zasada z 3.12).
 17. **„Wycena w 24 h” → „wycena przed naprawą”** (jak w poprzednich filmach). Bez „darmowej/bezpłatnej diagnostyki”.
 18. **Wymowa** w `wymowa.json`: 123Scan, QR, Data Matrix, PDF417, RS-232, LS/LI/DS, COM, Excelu, Wi-Fi.
+19. **Numery modeli cyframi** (Jakub 3.12 po obejrzeniu: „DS dwa dwa zero osiem, dwa dwa siedem osiem — tak czytaj”): DS2208 → „de es dwa dwa zero osiem” zamiast „dwa tysiące dwieście osiem”. Sceny c07, c09 i c10 nagrane ponownie (ElevenLabs, generacja A1M6qmWw0GP5dzb33SvP) i wstawione przez `lektor-podmien.py`; reszta lektora bez zmian. Czasy scen przesunęły się najwyżej o 0,22 s — rozdziały, karta (3:39) i ekran końcowy (3:51) bez zmian, film 4:09.
 
 ## Scenariusz
 
