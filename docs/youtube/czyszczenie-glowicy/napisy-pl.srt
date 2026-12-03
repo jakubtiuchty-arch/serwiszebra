@@ -15,213 +15,217 @@ Zobacz, jak w kilka minut prawidłowo wyczyścić głowicę i czego nie robić,
 żeby jej nie zniszczyć.
 
 5
-00:00:10,470 --> 00:00:13,424
+00:00:10,470 --> 00:00:13,421
 Zanim otworzysz drukarkę, przygotuj właściwe środki.
 
 6
-00:00:13,474 --> 00:00:18,161
+00:00:13,471 --> 00:00:18,154
 Potrzebujesz alkoholu izopropylowego 99%, patyczków, które nie zostawiają włókien,
 
 7
-00:00:18,211 --> 00:00:21,800
+00:00:18,204 --> 00:00:21,790
 albo pisaka czyszczącego Zebra i sprężonego powietrza w puszce.
 
 8
-00:00:22,350 --> 00:00:23,384
+00:00:22,340 --> 00:00:23,373
 Czego nie używać?
 
 9
-00:00:23,434 --> 00:00:26,191
+00:00:23,423 --> 00:00:26,177
 Alkoholu 70% z apteki, bo zawiera dużo wody.
 
 10
-00:00:26,241 --> 00:00:30,974
+00:00:26,227 --> 00:00:30,956
 Do tego wody, detergentów, acetonu i ostrych narzędzi do zdrapywania kleju,
 
 11
-00:00:31,024 --> 00:00:33,270
+00:00:31,006 --> 00:00:33,250
 bo niszczą powłokę ochronną głowicy.
 
 12
-00:00:33,820 --> 00:00:35,824
+00:00:33,800 --> 00:00:35,798
 Nie dotykaj też listwy grzejnej palcami.
 
 13
-00:00:35,874 --> 00:00:37,673
+00:00:35,848 --> 00:00:37,641
 Tłuszcz ze skóry zostaje na głowicy,
 
 14
-00:00:37,723 --> 00:00:40,190
+00:00:37,691 --> 00:00:40,150
 a wyładowanie elektrostatyczne może ją uszkodzić.
 
 15
-00:00:40,740 --> 00:00:42,416
+00:00:40,700 --> 00:00:42,375
 Krok pierwszy: bezpieczeństwo.
 
 16
-00:00:42,466 --> 00:00:47,192
+00:00:42,425 --> 00:00:47,146
 Wyłącz drukarkę, odłącz zasilacz i odczekaj dwie, trzy minuty, aż głowica ostygnie.
 
 17
-00:00:47,242 --> 00:00:51,680
+00:00:47,196 --> 00:00:51,630
 Gorąca głowica może poparzyć, a nagłe schłodzenie alkoholem może ją uszkodzić.
 
 18
-00:00:52,230 --> 00:00:55,580
+00:00:52,180 --> 00:00:55,530
 Potem otwórz pokrywę i wyjmij etykiety oraz taśmę barwiącą.
 
 19
-00:00:56,130 --> 00:00:57,225
+00:00:56,080 --> 00:00:57,174
 Krok drugi: głowica.
 
 20
-00:00:57,275 --> 00:00:59,802
+00:00:57,224 --> 00:00:59,747
 Przetrzyj ciemny pasek, czyli listwę grzejną,
 
 21
-00:00:59,852 --> 00:01:03,410
+00:00:59,797 --> 00:01:03,350
 nowym pisakiem czyszczącym albo patyczkiem zwilżonym alkoholem.
 
 22
-00:01:03,960 --> 00:01:06,919
+00:01:03,900 --> 00:01:06,856
 W drukarkach biurkowych prowadź go od środka do brzegów,
 
 23
-00:01:06,969 --> 00:01:09,445
+00:01:06,906 --> 00:01:09,379
 a w przemysłowych od jednego końca do drugiego.
 
 24
-00:01:09,495 --> 00:01:13,260
+00:01:09,429 --> 00:01:13,190
 Zawsze w jedną stronę, nie tam i z powrotem, żeby nie rozmazywać kleju.
 
 25
-00:01:13,810 --> 00:01:16,554
-Powtarzaj świeżym patyczkiem, aż zostanie na nim czysto.
+00:01:13,740 --> 00:01:15,853
+Przecieraj kolejnymi, nowymi patyczkami.
 
 26
-00:01:16,604 --> 00:01:18,500
-Zużytego patyczka nie zwilżaj ponownie.
+00:01:15,903 --> 00:01:19,261
+Gdy patyczek po przetarciu zostaje czysty, głowica jest czysta.
 
 27
-00:01:19,050 --> 00:01:22,710
-Krok trzeci: wałek dociskowy, czyli czarny gumowy wałek pod głowicą.
+00:01:19,311 --> 00:01:21,370
+Zużytego patyczka nie zwilżaj ponownie.
 
 28
-00:01:22,760 --> 00:01:27,074
-Przetrzyj go na całym obwodzie ściereczką albo patyczkiem bardzo lekko zwilżonym
+00:01:21,920 --> 00:01:25,576
+Krok trzeci: wałek dociskowy, czyli czarny gumowy wałek pod głowicą.
 
 29
-00:01:27,124 --> 00:01:27,620
-alkoholem.
+00:01:25,626 --> 00:01:29,935
+Przetrzyj go na całym obwodzie ściereczką albo patyczkiem bardzo lekko zwilżonym
 
 30
-00:01:28,170 --> 00:01:30,879
-W drukarkach biurkowych wałek wyjmiesz bez narzędzi,
+00:01:29,985 --> 00:01:30,480
+alkoholem.
 
 31
-00:01:30,929 --> 00:01:32,736
-a w przemysłowych obracasz go ręką.
+00:01:31,030 --> 00:01:33,736
+W drukarkach biurkowych wałek wyjmiesz bez narzędzi,
 
 32
-00:01:32,786 --> 00:01:37,140
-Klej na wałku powoduje smugi i ślizganie się etykiet, a może też uszkodzić głowicę.
+00:01:33,786 --> 00:01:35,591
+a w przemysłowych obracasz go ręką.
 
 33
-00:01:37,690 --> 00:01:39,330
-Krok czwarty: czujnik etykiet.
+00:01:35,641 --> 00:01:39,990
+Klej na wałku powoduje smugi i ślizganie się etykiet, a może też uszkodzić głowicę.
 
 34
-00:01:39,380 --> 00:01:42,879
-Przedmuchaj go sprężonym powietrzem z puszki, nie ze sprężarki.
+00:01:40,540 --> 00:01:42,176
+Krok czwarty: czujnik etykiet.
 
 35
-00:01:42,929 --> 00:01:46,710
-Resztki kleju zbierz patyczkiem z odrobiną alkoholu, a potem suchym.
+00:01:42,226 --> 00:01:45,718
+Przedmuchaj go sprężonym powietrzem z puszki, nie ze sprężarki.
 
 36
-00:01:47,260 --> 00:01:50,953
-Na koniec odczekaj dwie, trzy minuty, aż alkohol całkiem odparuje.
+00:01:45,768 --> 00:01:49,540
+Resztki kleju zbierz patyczkiem z odrobiną alkoholu, a potem suchym.
 
 37
-00:01:51,003 --> 00:01:54,810
-Załóż etykiety i taśmę, zamknij pokrywę i wydrukuj etykietę testową.
+00:01:50,090 --> 00:01:53,769
+Na koniec odczekaj dwie, trzy minuty, aż alkohol całkiem odparuje.
 
 38
-00:01:55,360 --> 00:01:59,530
-Najwygodniejsze są pisaki czyszczące Zebra, nasączone alkoholem izopropylowym.
+00:01:53,819 --> 00:01:57,610
+Załóż etykiety i taśmę, zamknij pokrywę i wydrukuj etykietę testową.
 
 39
-00:01:59,580 --> 00:02:03,100
-Do każdego czyszczenia bierz nowy pisak, bo używany przenosi brud.
+00:01:58,160 --> 00:02:02,324
+Najwygodniejsze są pisaki czyszczące Zebra, nasączone alkoholem izopropylowym.
 
 40
-00:02:03,650 --> 00:02:04,999
-Jak często czyścić głowicę?
+00:02:02,374 --> 00:02:05,890
+Do każdego czyszczenia bierz nowy pisak, bo używany przenosi brud.
 
 41
-00:02:05,049 --> 00:02:08,367
-Zebra zaleca czyszczenie przy każdej nowej rolce taśmy barwiącej,
+00:02:06,440 --> 00:02:07,787
+Jak często czyścić głowicę?
 
 42
-00:02:08,417 --> 00:02:11,320
-a w drukarkach bez taśmy przy każdej nowej rolce etykiet.
+00:02:07,837 --> 00:02:11,151
+Zebra zaleca czyszczenie przy każdej nowej rolce taśmy barwiącej,
 
 43
-00:02:11,870 --> 00:02:15,136
-Orientacyjnie: przy lekkiej pracy, do stu etykiet dziennie,
+00:02:11,201 --> 00:02:14,100
+a w drukarkach bez taśmy przy każdej nowej rolce etykiet.
 
 44
-00:02:15,186 --> 00:02:16,879
-raz na dwa do czterech tygodni.
+00:02:14,650 --> 00:02:17,903
+Orientacyjnie: przy lekkiej pracy, do stu etykiet dziennie,
 
 45
-00:02:16,929 --> 00:02:21,600
-Przy średniej raz w tygodniu, a powyżej pięciuset etykiet dziennie nawet codziennie.
+00:02:17,953 --> 00:02:19,638
+raz na dwa do czterech tygodni.
 
 46
-00:02:22,150 --> 00:02:25,410
-Taka rutyna potrafi nawet dwu-, trzykrotnie wydłużyć życie głowicy.
+00:02:19,688 --> 00:02:24,340
+Przy średniej raz w tygodniu, a powyżej pięciuset etykiet dziennie nawet codziennie.
 
 47
-00:02:25,960 --> 00:02:35,358
-Te kroki działają w drukarkach etykiet Zebra: od biurkowych ZD220, ZD421,
+00:02:24,890 --> 00:02:28,140
+Taka rutyna potrafi nawet dwu-, trzykrotnie wydłużyć życie głowicy.
 
 48
-00:02:35,408 --> 00:02:41,830
-ZD621 i GK420 po przemysłowe ZT230, ZT411 i ZT610.
+00:02:28,690 --> 00:02:31,676
+Te kroki działają we wszystkich drukarkach widocznych na ekranie,
 
 49
-00:02:42,380 --> 00:02:46,469
-Jeśli po dwóch, trzech czyszczeniach pionowe białe linie zostają w tym samym miejscu,
+00:02:31,726 --> 00:02:33,030
+od biurkowych po przemysłowe.
 
 50
-00:02:46,519 --> 00:02:49,050
-punkty grzejne są wypalone i głowicę trzeba wymienić.
+00:02:33,580 --> 00:02:37,651
+Jeśli po dwóch, trzech czyszczeniach pionowe białe linie zostają w tym samym miejscu,
 
 51
-00:02:49,600 --> 00:02:53,912
-Oryginalne głowice Zebra i wałki dociskowe do drukarek biurkowych i przemysłowych
+00:02:37,701 --> 00:02:40,220
+punkty grzejne są wypalone i głowicę trzeba wymienić.
 
 52
-00:02:53,962 --> 00:02:56,227
-kupisz w naszym sklepie na serwis-zebry.pl.
+00:02:40,770 --> 00:02:45,070
+Oryginalne głowice Zebra i wałki dociskowe do drukarek biurkowych i przemysłowych
 
 53
-00:02:56,277 --> 00:02:57,250
-Link masz w opisie.
+00:02:45,120 --> 00:02:47,380
+kupisz w naszym sklepie na serwis-zebry.pl.
 
 54
-00:02:57,800 --> 00:02:59,478
-A jeśli wolisz wymianę w serwisie,
+00:02:47,430 --> 00:02:48,400
+Link masz w opisie.
 
 55
-00:02:59,528 --> 00:03:02,273
-zgłoś drukarkę do naszego autoryzowanego serwisu Zebra.
+00:02:48,950 --> 00:02:50,625
+A jeśli wolisz wymianę w serwisie,
 
 56
-00:03:02,323 --> 00:03:05,882
-Odbierzemy ją kurierem z całej Polski, wycenę dostaniesz przed naprawą,
+00:02:50,675 --> 00:02:53,415
+zgłoś drukarkę do naszego autoryzowanego serwisu Zebra.
 
 57
-00:03:05,932 --> 00:03:08,220
+00:02:53,465 --> 00:02:57,017
+Odbierzemy ją kurierem z całej Polski, wycenę dostaniesz przed naprawą,
+
+58
+00:02:57,067 --> 00:02:59,350
 a na wymianę głowicy sześć miesięcy gwarancji.
