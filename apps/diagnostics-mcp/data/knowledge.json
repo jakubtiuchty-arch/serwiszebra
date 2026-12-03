@@ -29,7 +29,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków"
         },
         {
           "id": "guide:zd421d:11feda169eee",
@@ -77,7 +77,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę"
         },
         {
           "id": "guide:zd421d:0de5b81bc33e",
@@ -123,7 +123,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania etykiet\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania etykiet\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon"
         },
         {
           "id": "guide:zd421t:1042db327cfe",
@@ -187,7 +187,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę"
         },
         {
           "id": "guide:zd421t:8c17edbba66b",
@@ -233,7 +233,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik na spodzie materiału\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik na spodzie materiału\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków"
         },
         {
           "id": "guide:zd220d:11feda169eee",
@@ -281,7 +281,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę"
         },
         {
           "id": "guide:zd220d:0de5b81bc33e",
@@ -327,7 +327,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon"
         },
         {
           "id": "guide:zd220t:1042db327cfe",
@@ -391,7 +391,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę"
         }
       ],
       "calibration": {
@@ -429,7 +429,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Zamknij pokrywę** – dociśnij pokrywę aż do usłyszenia kliknięcia zatrzasków"
         },
         {
           "id": "guide:zd230d:11feda169eee",
@@ -477,7 +477,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę"
         }
       ],
       "calibration": {
@@ -515,7 +515,7 @@
           "topics": [
             "media"
           ],
-          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon\n\n> 📘 **Problem z wykrywaniem etykiet?** Kalibracja drukarki Zebra - poradnik"
+          "content": "### Procedura ładowania\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi i unieś pokrywę\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod prowadnicami materiału, nad wałkiem napędowym\n5. **Ustaw czujnik ruchomy**:\n   - Dla etykiet z przerwą (gap): czujnik w pozycji środkowej\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon"
         },
         {
           "id": "guide:zd230t:1042db327cfe",
@@ -579,7 +579,7 @@
           "topics": [
             "cleaning"
           ],
-          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę\n\n> 📘 **Kiedy wymienić głowicę?** Wymiana głowicy drukarki Zebra - kiedy konieczna, ile kosztuje"
+          "content": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij ribbon (jeśli jest załadowany)\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj ribbon i materiał, zamknij pokrywę"
         }
       ],
       "calibration": {

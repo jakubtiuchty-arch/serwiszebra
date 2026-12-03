@@ -7,7 +7,7 @@ for(const name of ['http','local']) await build({
  entryPoints:[fileURLToPath(new URL(`src/${name}.mjs`,base))],outfile:fileURLToPath(new URL(`dist/${name}.mjs`,base)),
  bundle:true,platform:'node',format:'esm',target:'node22',packages:'external',
 })
-console.log('Built isolated MCP pilot (no database or model API credentials).')
+console.log('Built isolated MCP service (no database or model API credentials).')
 // A deployable artifact includes no portal code, environment files or source repair data.
 const {cp,writeFile,readFile}=await import('node:fs/promises')
 const release=new URL('release/',base)

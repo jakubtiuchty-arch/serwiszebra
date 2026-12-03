@@ -1,6 +1,6 @@
 {
-  "name": "takma-zebra-diagnostics-pilot",
-  "version": "0.1.0",
+  "name": "takma-zebra-diagnostics",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "engines": {

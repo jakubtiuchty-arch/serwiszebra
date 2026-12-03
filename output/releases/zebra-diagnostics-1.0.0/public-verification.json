@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "checkedAt": "2026-12-03T20:11:28.317Z",
+  "origin": "https://diagnostics.serwis-zebry.pl",
+  "checks": [
+    {
+      "name": "public /assets/site.css",
+      "passed": true
+    },
+    {
+      "name": "public /review/results.json",
+      "passed": true
+    },
+    {
+      "name": "public /support",
+      "passed": true
+    },
+    {
+      "name": "public /review",
+      "passed": true
+    },
+    {
+      "name": "public /terms",
+      "passed": true
+    },
+    {
+      "name": "public /",
+      "passed": true
+    },
+    {
+      "name": "public /privacy",
+      "passed": true
+    },
+    {
+      "name": "public /assets/icon.png",
+      "passed": true
+    },
+    {
+      "name": "public /review/demo.mp4",
+      "passed": true
+    },
+    {
+      "name": "health status and method bounds",
+      "passed": true
+    },
+    {
+      "name": "video range requests",
+      "passed": true
+    },
+    {
+      "name": "MCP rejects GET, foreign origin, bad media, oversized body and unknown fields",
+      "passed": true
+    },
+    {
+      "name": "no portal/database/import/secret routes and no invented domain challenge",
+      "passed": true
+    },
+    {
+      "name": "SDK handshake and 8 cases https://diagnostics.serwis-zebry.pl/mcp",
+      "passed": true
+    },
+    {
+      "name": "SDK handshake and 8 cases https://takma-zebra-diagnostics-pilot.vercel.app/mcp",
+      "passed": true
+    }
+  ]
+}

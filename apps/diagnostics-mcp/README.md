@@ -1,6 +1,6 @@
-# Zebra Diagnostics by TAKMA — pilotaż
+# Zebra Diagnostics by TAKMA — wersja 1.0.0
 
-Wersja do testów w ChatGPT z oceną technika. Dwie operacje: `diagnose_printer` i
+Wersja przygotowana do publicznego zgłoszenia. Dwie operacje: `diagnose_printer` i
 `find_video_tutorials`. Odczyt ograniczonego zestawu publicznych poradników TAKMA i dokumentacji Zebry:
 ZD421d/t, ZD220d/t, ZD230d/t oraz ZT411. Oba języki wejścia PL/EN; źródła i audio
 filmów są polskie, a ChatGPT formułuje odpowiedź w języku pytania.
@@ -35,13 +35,18 @@ Do testu w ChatGPT potrzebny jest odrębny publiczny HTTPS; lokalny adres nie za
   `node scripts/export-knowledge.mjs --check` wykrywa nieaktualny snapshot.
 - To ponowne użycie opublikowanych poradników, nie uruchomienie produkcyjnego RAG.
   Nie twierdzimy, że nowy korpus przeszedł techniczne zatwierdzenie. Status
-  `pilot_technician_review_required` wymaga sprawdzenia przed szerszym dostępem.
+  `pilot_technician_review_required` zachowano jako stan pochodzenia korpusu.
+  Właściciel zgłosił pomyślne próby ZD421; nie przypisujemy temu formalnego
+  zatwierdzenia wszystkich wariantów ani GK420. Dokumentacja producenta i testy
+  oprogramowania nie zastępują prób każdego modelu na fizycznym urządzeniu.
 - Fragmenty są ograniczone do tematów użytkownika. Nie zwracamy pełnego manuala,
   surowych rekordów bazy, timestampów filmów, gwarancji ani wycen.
 - Dane wejściowe: 2000 znaków opisu, krótki model/kod, PL/EN. Schemat odrzuca inne
   pola. HTTP ogranicza body do 16 KiB, nie przyjmuje batchy JSON-RPC i GET/DELETE.
-- 60 żądań/minutę na adres w obrębie instancji, licznik hashu w pamięci. To osłona
-  pilota, nie rozproszony limit globalny. Przed szerszym startem dodać limit WAF.
+- 300 żądań/minutę na adres połączenia w obrębie instancji, licznik skrótu w pamięci.
+  Na hostingu adres może być współdzielony przez infrastrukturę pośrednią.
+  To osłona lokalna, nie rozproszony limit użytkownika. Przygotowano osobny szkic
+  reguły WAF 600 POST/min/IP z reakcją log; szkic nie jest opublikowany i nie blokuje ruchu.
 - MCP ma tylko dwie narzędziowe funkcje odczytowe; żadnego SQL, plików, fetch URL,
   ingestii, zamawiania kuriera, zgłoszeń i płatności.
 
@@ -52,12 +57,32 @@ Tę paczkę wdrażać jako **osobny projekt Vercel** na Node 22, region Frankfur
 Nie ustawiać sekretów portalu i nie wdrażać tej paczki do istniejącego projektu strony.
 W `release/` można wykonać `npm install --package-lock-only --ignore-scripts`, by
 utrwalić zależności przed uploadem. Docelowy endpoint: `https://HOST/mcp`.
-Kod ufa Host równemu VERCEL_URL albo VERCEL_PROJECT_PRODUCTION_URL.
+Na Vercel kod ufa dokładnemu hostowi `diagnostics.serwis-zebry.pl`, staremu aliasowi
+`takma-zebra-diagnostics-pilot.vercel.app`, VERCEL_URL albo
+VERCEL_PROJECT_PRODUCTION_URL; lokalnie tylko jawnym allowedHosts.
 
 W ChatGPT: Plugins → Add custom MCP server, URL powyżej, brak uwierzytelnienia.
 Interfejs i dostępność mogą zależeć od konta/workspace. Jest to prywatne połączenie
 użytkownika do serwera testowego, bez zgłoszenia do publicznego katalogu.
-Strona główna serwera ujawnia tylko zakres pilota i informację o danych.
+Publiczny endpoint: `https://diagnostics.serwis-zebry.pl/mcp`.
+Strony `/`, `/support`, `/privacy`, `/terms`, `/review` i `/healthz` są odrębne
+od portalu napraw. Publiczna dostępność serwera nie oznacza publikacji w katalogu ChatGPT.
+
+## Materiały zgłoszeniowe
+
+`node scripts/check-review.mjs [HTTPS_MCP_URL]` wykonuje 8 rzeczywistych wywołań SDK
+na syntetycznych pytaniach; zapisuje tylko te pytania i wyniki do `public/review/results.json`.
+Nie zapisuje rozmów użytkowników. `python3 scripts/build-submission.py` wymaga lokalnie
+Pillow, jsonschema i ffmpeg; sprawdza kanoniczne schematy Agent Plugins 1.0.0,
+tworzy oryginalne ikony, 120-sekundowy film z wynikami narzędzi i ZIP w `output/releases/`.
+Film jest jawnie oznaczony jako demonstracja wyników MCP, nie nagranie ChatGPT ani test drukarki.
+Nie zawiera danych klientów. Pliki ZIP obejmują wyłącznie `plugin.json`, `mcp.json` i cztery PNG.
+Paczka nie przyznaje licencji na kod i nie zawiera sekretów ani osobistego identyfikatora pilota.
+
+Weryfikacja schematów lokalnych nie zastępuje walidacji portalu OpenAI. Panel zablokował
+upload przed wyborem zweryfikowanego wydawcy; weryfikacja Business zażądała domyślnej
+metody płatności. Po weryfikacji: With MCP → upload ZIP → połączenie/scan → token domeny
+→ przegląd oświadczeń i zgłoszenie właściciela → po akceptacji osobne Publish.
 
 ## Scenariusze do pierwszej próby
 

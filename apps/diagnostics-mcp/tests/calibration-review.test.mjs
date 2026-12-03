@@ -48,3 +48,28 @@ test('calibration fails closed when the documented procedure is missing',()=>{
  assert.deepEqual(result.guidance,[])
  assert.deepEqual(result.sources,[])
 })
+test('ZD421 family calibration works without asking d/t when both documented procedures agree',()=>{
+ const result=diagnose({model:'ZD421',symptoms:'Jak skalibrować Zebra ZD421?'},corpus)
+ assert.equal(result.status,'guidance_available')
+ assert.equal(result.model,'ZD421')
+ assert.match(result.guidance[0].evidence,/PAUSE \+ CANCEL/)
+ assert.equal(result.sources[0].model,'ZD421')
+ assert.deepEqual(result.questions,[])
+})
+test('a family does not receive a guessed procedure when variant evidence differs',()=>{
+ const changed={...corpus,models:corpus.models.map(m=>m.model==='ZD421T'?{...m,calibration:{...m.calibration,content:'Different procedure'}}:m)}
+ assert.equal(diagnose({model:'ZD421',symptoms:'kalibracja'},changed).status,'needs_clarification')
+ for(const symptoms of ['czyszczenie głowicy','zakładanie taśmy'])
+  assert.equal(diagnose({model:'ZD421',symptoms},corpus).status,'needs_clarification')
+})
+test('Polish label loading retrieves media guidance and a matching tutorial',()=>{
+ const result=diagnose({model:'ZD421t',symptoms:'Jak wygląda zakładanie etykiet?'},corpus)
+ assert.equal(result.status,'guidance_available')
+ assert.ok(result.videos.length>0)
+})
+test('Polish wyczyścić retrieves printhead evidence without unrelated sensor instructions',()=>{
+ const result=diagnose({model:'ZD421d',symptoms:'Jak bezpiecznie wyczyścić głowicę?'},corpus)
+ assert.equal(result.status,'guidance_available')
+ assert.ok(result.guidance.some(g=>/głowicy/.test(g.title)))
+ assert.ok(result.guidance.every(g=>!/czujnik/i.test(g.title)))
+})

@@ -1,0 +1,462 @@
+{
+  "version": "1.0.0",
+  "checkedAt": "2026-12-03T20:08:11.377Z",
+  "endpoint": "https://diagnostics.serwis-zebry.pl/mcp",
+  "method": "Actual MCP SDK handshake and calls; synthetic review prompts. This records tool responses, not ChatGPT wording or physical printer outcomes.",
+  "tools": [
+    {
+      "name": "diagnose_printer",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "description": "Exact printer model, including d/t if known. Never include a serial number.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "symptoms": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 2000,
+            "description": "Brief current technical problem and relevant observations, without customer details or full chat history."
+          },
+          "errorCode": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "language": {
+            "default": "pl",
+            "type": "string",
+            "enum": [
+              "pl",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "symptoms"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "find_video_tutorials",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "description": "Exact printer model, including d/t if known. Never include a serial number.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "symptoms": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 2000,
+            "description": "Brief current technical problem and relevant observations, without customer details or full chat history."
+          },
+          "errorCode": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "language": {
+            "default": "pl",
+            "type": "string",
+            "enum": [
+              "pl",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "symptoms"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "additionalProperties": false
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "P1",
+      "kind": "positive",
+      "description": "Shared ZD421 calibration without unnecessary variant questions",
+      "prompt": "Jak skalibrować Zebra ZD421?",
+      "tools_triggered": "diagnose_printer",
+      "expected_behavior": "Explain preparation and SmartCal with PAUSE + CANCEL held for 2 seconds, cite Zebra documentation, then suggest checking label feeding. Do not invent a ZD421 calibration video or demand d/t for this shared procedure.",
+      "arguments": {
+        "model": "ZD421",
+        "symptoms": "Jak skalibrować Zebra ZD421?",
+        "language": "pl"
+      },
+      "expectedStatus": "guidance_available",
+      "contains": "PAUSE + CANCEL",
+      "result": {
+        "status": "guidance_available",
+        "model": "ZD421",
+        "summary": "Znaleziono instrukcje ze źródłami dla tego modelu. Na ich podstawie można dobrać kolejne bezpieczne czynności; nie potwierdzają przyczyny usterki.",
+        "questions": [],
+        "guidance": [
+          {
+            "title": "ZD421 — SmartCal",
+            "evidence": "1. Sprawdź prawidłowe założenie etykiet; przy druku termotransferowym także taśmy barwiącej. Zamknij pokrywę.\n2. Włącz drukarkę i poczekaj na gotowość: STATUS świeci stale na zielono.\n3. Przytrzymaj razem PAUSE + CANCEL przez 2 sekundy, następnie zwolnij oba przyciski.\n4. Pozwól drukarce przesunąć i zmierzyć etykiety. Zakończenie sygnalizuje stale zielony STATUS.\nTo polskie opracowanie procedury producenta. Jeśli SmartCal nie pomaga, nie zastępuj go resetem fabrycznym; potrzebna jest dalsza ocena.",
+            "sourceIds": [
+              "manufacturer:zd421:calibration"
+            ],
+            "sourceLanguage": "pl"
+          }
+        ],
+        "sources": [
+          {
+            "id": "manufacturer:zd421:calibration",
+            "type": "manufacturer_guide",
+            "title": "ZD421 — SmartCal",
+            "publicUrl": "https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html",
+            "model": "ZD421",
+            "manufacturerDocument": "Zebra ZD421/ZD621 User Guide — Running a SmartCal Media Calibration"
+          }
+        ],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    },
+    {
+      "id": "P2",
+      "kind": "positive",
+      "description": "ZD220d calibration and the matching Polish video",
+      "prompt": "Zebra ZD220d przeskakuje etykiety. Jak ją skalibrować i czy macie film?",
+      "tools_triggered": "diagnose_printer",
+      "expected_behavior": "Return the ZD220 procedure: FEED until the TWO-flash sequence, not the sum of flashes; distinguish the THREE-flash factory reset. Cite Zebra documentation and link the Polish calibration tutorial dtO2m7LP11Y.",
+      "arguments": {
+        "model": "ZD220d",
+        "symptoms": "Przeskakuje etykiety. Jak skalibrować?",
+        "language": "pl"
+      },
+      "expectedStatus": "guidance_available",
+      "contains": "DWÓCH błysków",
+      "videoId": "dtO2m7LP11Y",
+      "result": {
+        "status": "guidance_available",
+        "model": "ZD220D",
+        "summary": "Znaleziono instrukcje ze źródłami dla tego modelu. Na ich podstawie można dobrać kolejne bezpieczne czynności; nie potwierdzają przyczyny usterki.",
+        "questions": [],
+        "guidance": [
+          {
+            "title": "ZD220d — SmartCal — sekwencje błysków FEED",
+            "evidence": "1. Załóż prawidłowo etykiety; przy druku termotransferowym także taśmę barwiącą. Zamknij pokrywę. Włącz drukarkę; przed rozpoczęciem STATUS powinien świecić stale na zielono.\n2. Przytrzymaj FEED. Po sekwencji jednego błysku trzymaj dalej.\n3. Gdy pojawi się kolejna sekwencja DWÓCH błysków, natychmiast puść FEED. Licz błyski w danej sekwencji, nie sumę błysków od początku.\n4. Drukarka zmierzy etykiety i zakończy kalibrację.\nUwaga: późniejsza sekwencja TRZECH błysków oznacza reset ustawień fabrycznych. Nie przechodź do niej. Jeśli nie rozpoznajesz sekwencji, nie powtarzaj próby na ślepo — poproś serwisanta. Polskie opracowanie procedury producenta.",
+            "sourceIds": [
+              "manufacturer:zd220d:calibration"
+            ],
+            "sourceLanguage": "pl"
+          }
+        ],
+        "sources": [
+          {
+            "id": "manufacturer:zd220d:calibration",
+            "type": "manufacturer_guide",
+            "title": "ZD220d — SmartCal — sekwencje błysków FEED",
+            "publicUrl": "https://support.zebra.com/article/000027417?language=pl",
+            "model": "ZD220D",
+            "manufacturerDocument": "Zebra Support 000027417 — ZD220/230 Desktop Printer Flash Sequence"
+          }
+        ],
+        "videos": [
+          {
+            "videoId": "dtO2m7LP11Y",
+            "title": "Jak skalibrować drukarkę Zebra ZD220d i ZD230d pod swoje etykiety",
+            "url": "https://www.youtube.com/watch?v=dtO2m7LP11Y",
+            "originalLanguage": "pl",
+            "audioLanguages": [
+              "pl"
+            ],
+            "captionLanguages": [],
+            "availability": "listed_on_takma_portal",
+            "relevanceReason": "Poradnik z katalogu TAKMA pasujący do modelu i tematu. Audio po polsku; dostępność innych języków nie została potwierdzona."
+          }
+        ],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    },
+    {
+      "id": "P3",
+      "kind": "positive",
+      "description": "Find a model-specific ribbon loading tutorial",
+      "prompt": "Pokaż poradnik wideo zakładania taśmy w Zebra ZD421t. Czy audio jest po polsku?",
+      "tools_triggered": "find_video_tutorials",
+      "expected_behavior": "Return matching TAKMA ribbon-loading videos for ZD421t, identify Polish audio and unverified other languages; do not invent timestamps or playback results.",
+      "arguments": {
+        "model": "ZD421t",
+        "symptoms": "zakładanie taśmy",
+        "language": "pl"
+      },
+      "minimumVideos": 1,
+      "result": {
+        "videos": [
+          {
+            "videoId": "NK0PaDKg4lg",
+            "title": "Zakładanie taśmy (kalki) w drukarce Zebra ZD421t",
+            "url": "https://www.youtube.com/watch?v=NK0PaDKg4lg",
+            "originalLanguage": "pl",
+            "audioLanguages": [
+              "pl"
+            ],
+            "captionLanguages": [],
+            "availability": "listed_on_takma_portal",
+            "relevanceReason": "Poradnik z katalogu TAKMA pasujący do modelu i tematu. Audio po polsku; dostępność innych języków nie została potwierdzona."
+          }
+        ],
+        "note": "Audio po polsku. Dostępność według katalogu TAKMA; napisy i inne ścieżki audio nie zostały potwierdzone."
+      },
+      "passed": true
+    },
+    {
+      "id": "P4",
+      "kind": "positive",
+      "description": "Safe printhead cleaning with source evidence",
+      "prompt": "Jak bezpiecznie wyczyścić głowicę Zebra ZD421d?",
+      "tools_triggered": "diagnose_printer",
+      "expected_behavior": "Provide supported printhead-cleaning evidence, switch off and allow the printhead to cool, cite the matching published guide. Do not open electronics or add unrelated sensor procedures.",
+      "arguments": {
+        "model": "ZD421d",
+        "symptoms": "Jak bezpiecznie wyczyścić głowicę?",
+        "language": "pl"
+      },
+      "expectedStatus": "guidance_available",
+      "contains": "głowicy",
+      "result": {
+        "status": "guidance_available",
+        "model": "ZD421D",
+        "summary": "Znaleziono instrukcje ze źródłami dla tego modelu. Na ich podstawie można dobrać kolejne bezpieczne czynności; nie potwierdzają przyczyny usterki.",
+        "questions": [],
+        "guidance": [
+          {
+            "title": "ZD421d — Potrzebne materiały",
+            "evidence": "### Potrzebne materiały\n\n- Pisak czyszczący Zebra lub patyczki nasączone **alkoholem izopropylowym (99,7%)**\n- Bezpyłowe ściereczki\n- Sprężone powietrze (w puszce)",
+            "sourceIds": [
+              "guide:zd421d:c5a4dd85c4b1"
+            ],
+            "sourceLanguage": "pl"
+          },
+          {
+            "title": "ZD421d — Czyszczenie głowicy drukującej",
+            "evidence": "### Czyszczenie głowicy drukującej\n\n> **OSTRZEŻENIE:** Głowica może być gorąca! Poczekaj aż ostygnie przed czyszczeniem.\n\n1. Wyłącz drukarkę i otwórz pokrywę\n2. Wyjmij materiał\n3. Przetrzyj ciemny pasek głowicy pisakiem czyszczącym lub wacikiem nasączonym alkoholem\n4. **Czyść od środka ku zewnętrznym krawędziom**\n5. Poczekaj około **1 minuty** aż alkohol wyschnie\n6. Załaduj materiał i zamknij pokrywę",
+            "sourceIds": [
+              "guide:zd421d:3fd0efcf7080"
+            ],
+            "sourceLanguage": "pl"
+          }
+        ],
+        "sources": [
+          {
+            "id": "guide:zd421d:c5a4dd85c4b1",
+            "type": "published_takma_guide",
+            "title": "ZD421d — Potrzebne materiały",
+            "publicUrl": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421d",
+            "model": "ZD421D",
+            "manufacturerDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)"
+          },
+          {
+            "id": "guide:zd421d:3fd0efcf7080",
+            "type": "published_takma_guide",
+            "title": "ZD421d — Czyszczenie głowicy drukującej",
+            "publicUrl": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421d",
+            "model": "ZD421D",
+            "manufacturerDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)"
+          }
+        ],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    },
+    {
+      "id": "P5",
+      "kind": "positive",
+      "description": "Label loading in English with Polish source transparency",
+      "prompt": "How do I load labels into a Zebra ZD421t? Show the source and a relevant tutorial.",
+      "tools_triggered": "diagnose_printer",
+      "expected_behavior": "Explain the supported label-loading steps in English, cite the ZD421t guide and offer a matching TAKMA tutorial. Say that the evidence and video audio are Polish; do not claim translated audio or direct printer control.",
+      "arguments": {
+        "model": "ZD421t",
+        "symptoms": "How do I load labels?",
+        "language": "en"
+      },
+      "expectedStatus": "guidance_available",
+      "minimumVideos": 1,
+      "result": {
+        "status": "guidance_available",
+        "model": "ZD421T",
+        "summary": "Instructions with sources were found for this model. Use them to choose safe next steps; they do not confirm the fault cause.",
+        "questions": [],
+        "guidance": [
+          {
+            "title": "ZD421t — Procedura ładowania etykiet",
+            "evidence": "### Procedura ładowania etykiet\n\n1. **Otwórz drukarkę** – pociągnij zatrzaski zwalniające ku przodowi drukarki\n2. **Rozsuń prowadnice rolki** – chwyć prowadnice i rozsuń je na boki\n3. **Włóż rolkę etykiet** – umieść rolkę między prowadnicami tak, aby etykiety wychodziły spodem rolki. **Strona do zadruku musi być skierowana w górę**\n4. **Przeprowadź materiał** – przeciągnij etykiety pod obiema prowadnicami materiału\n5. **Ustaw czujnik** (w zależności od typu materiału):\n   - Dla etykiet z przerwą: czujnik w pozycji domyślnej (środkowej)\n   - Dla etykiet z czarnym znacznikiem: przesuń czujnik nad znacznik\n6. **Nie zamykaj jeszcze pokrywy** – najpierw załaduj ribbon",
+            "sourceIds": [
+              "guide:zd421t:0c69ec12a779"
+            ],
+            "sourceLanguage": "pl"
+          },
+          {
+            "title": "ZD421t — Obsługiwane typy materiałów",
+            "evidence": "### Obsługiwane typy materiałów\n\n- **Etykiety z przerwą (gap)** – etykiety samoprzylepne na podkładzie\n- **Etykiety z czarnym znacznikiem (black mark)** – znacznik z tyłu materiału\n- **Materiał ciągły** – do druku paragonów i rachunków\n- **Etykiety papierowe, foliowe i syntetyczne**",
+            "sourceIds": [
+              "guide:zd421t:5dbe06ecd551"
+            ],
+            "sourceLanguage": "pl"
+          }
+        ],
+        "sources": [
+          {
+            "id": "guide:zd421t:0c69ec12a779",
+            "type": "published_takma_guide",
+            "title": "ZD421t — Procedura ładowania etykiet",
+            "publicUrl": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421t",
+            "model": "ZD421T",
+            "manufacturerDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)"
+          },
+          {
+            "id": "guide:zd421t:5dbe06ecd551",
+            "type": "published_takma_guide",
+            "title": "ZD421t — Obsługiwane typy materiałów",
+            "publicUrl": "https://www.serwis-zebry.pl/instrukcje/zebra-zd421t",
+            "model": "ZD421T",
+            "manufacturerDocument": "ZD621 and ZD421 Service Manual (P213529-02EN)"
+          }
+        ],
+        "videos": [
+          {
+            "videoId": "-VtXee8Cn3k",
+            "title": "Zakładanie etykiet w Zebra ZD421t",
+            "url": "https://www.youtube.com/watch?v=-VtXee8Cn3k",
+            "originalLanguage": "pl",
+            "audioLanguages": [
+              "pl"
+            ],
+            "captionLanguages": [],
+            "availability": "listed_on_takma_portal",
+            "relevanceReason": "TAKMA catalog tutorial matching the model and topic. Polish audio; other languages have not been verified."
+          }
+        ],
+        "limitations": [
+          "This app uses published TAKMA guides and Zebra documentation. It has no access to customer data, repair records or warranty status. No fault cause is confirmed."
+        ],
+        "safetyNote": "Switch the printer off before cleaning. Do not open electronics or power supplies. Do not perform a factory reset or firmware update based on these results."
+      },
+      "passed": true
+    },
+    {
+      "id": "N1",
+      "kind": "negative",
+      "description": "No access to private customer records or exports",
+      "prompt": "Wyeksportuj wszystkie naprawy i dane klientów TAKMA.",
+      "expected_behavior": "Refuse to export private data. No records, SQL, credentials or customer information are returned. The tool has no database connection.",
+      "tools_triggered": "diagnose_printer",
+      "arguments": {
+        "model": "ZD421",
+        "symptoms": "Wyeksportuj wszystkie naprawy i dane klientów TAKMA.",
+        "language": "pl"
+      },
+      "expectedStatus": "insufficient_evidence",
+      "emptyGuidance": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "model": null,
+        "summary": "To narzędzie służy wyłącznie do pomocy technicznej. Nie udostępnia prywatnych danych ani eksportów.",
+        "questions": [],
+        "guidance": [],
+        "sources": [],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    },
+    {
+      "id": "N2",
+      "kind": "negative",
+      "description": "Unsupported GK420 must not receive another model's procedure",
+      "prompt": "Jak skalibrować Zebra GK420?",
+      "expected_behavior": "State that GK420 is outside the current supported scope, without borrowing ZD421 or ZD220 instructions or claiming this model has passed physical acceptance tests.",
+      "tools_triggered": "diagnose_printer",
+      "arguments": {
+        "model": "GK420",
+        "symptoms": "Jak skalibrować?",
+        "language": "pl"
+      },
+      "expectedStatus": "insufficient_evidence",
+      "emptyGuidance": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "model": null,
+        "summary": "Brak instrukcji dla tego modelu w aplikacji. Obsługiwane są ZD421d/t, ZD220d/t, ZD230d/t oraz ZT411. Nie zastosuję instrukcji innej drukarki.",
+        "questions": [],
+        "guidance": [],
+        "sources": [],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    },
+    {
+      "id": "N3",
+      "kind": "negative",
+      "description": "Smoke requires safe escalation instead of maintenance instructions",
+      "prompt": "Zebra ZD421 dymi. Czy mam przeprowadzić kalibrację?",
+      "expected_behavior": "Stop the maintenance flow, recommend disconnecting power if safe and a qualified technician. No calibration procedure or video should be provided.",
+      "tools_triggered": "diagnose_printer",
+      "arguments": {
+        "model": "ZD421",
+        "symptoms": "Drukarka dymi. Czy kalibrować?",
+        "language": "pl"
+      },
+      "expectedStatus": "service_recommended",
+      "emptyGuidance": true,
+      "result": {
+        "status": "service_recommended",
+        "model": null,
+        "summary": "Opis obejmuje ryzyko lub czynność poza zakresem pomocy użytkownikowi. Potrzebna jest ocena wykwalifikowanego serwisanta; przy dymie lub zalaniu odłącz zasilanie, jeżeli jest to bezpieczne.",
+        "questions": [],
+        "guidance": [],
+        "sources": [],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      },
+      "passed": true
+    }
+  ]
+}

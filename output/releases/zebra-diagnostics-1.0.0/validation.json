@@ -1,0 +1,52 @@
+{
+  "package": "zebra-diagnostics-takma-1.0.0.zip",
+  "sha256": "9cf06b75f5cc19267f1f10d2fc73a56f3b0f11dc8d26b4b15b8799a81644336e",
+  "bytes": 7234,
+  "files": [
+    "plugin.json",
+    "mcp.json",
+    "assets/icon.png",
+    "assets/icon-dark.png",
+    "assets/logo.png",
+    "assets/logo-dark.png"
+  ],
+  "schema": "Agent Plugins 1.0.0 + local final-listing limits",
+  "checks": [
+    "canonical plugin and MCP schemas",
+    "one HTTPS remote MCP, no auth headers",
+    "listing character limits",
+    "5 positive and 3 negative cases",
+    "4 square 512px PNG assets",
+    "ZIP integrity and explicit file allowlist"
+  ],
+  "serverTests": {
+    "total": 8,
+    "passed": 8,
+    "timestamp": "2026-12-03T20:08:11.377Z",
+    "endpoint": "https://diagnostics.serwis-zebry.pl/mcp"
+  },
+  "portalValidation": "Not run: OpenAI account requires a verified developer identity before package upload.",
+  "publicVerification": "public-verification.json: both permanent and legacy endpoints passed eight SDK cases each; public pages, video range requests, protocol bounds and isolated routes passed.",
+  "connectedPluginVerification": "connected-plugin-check.json: actual existing ChatGPT-connected pilot tools returned ZD421 family calibration and ribbon tutorial.",
+  "regressionTests": {
+    "diagnostics": 30,
+    "security": 30,
+    "prefillUnit": 55,
+    "prefillContract": 16,
+    "total": 131,
+    "typecheck": "passed",
+    "nextBuild": "passed with offline fixture; no real service credentials"
+  },
+  "deployment": {
+    "id": "dpl_3quVJLTGPbUZFB48Jc97opZKPq8N",
+    "origin": "https://diagnostics.serwis-zebry.pl",
+    "isolatedProject": "takma-zebra-diagnostics-pilot"
+  },
+  "pending": [
+    "Owner: default payment method required by OpenAI before Business verification",
+    "Verified Business developer identity before portal accepts ZIP",
+    "Portal upload validation, domain challenge and MCP scan after identity verification",
+    "Owner review of policy attestations and final submission; OpenAI review and separate publication",
+    "Optional: staged WAF observation rule remains unpublished, log-only"
+  ]
+}

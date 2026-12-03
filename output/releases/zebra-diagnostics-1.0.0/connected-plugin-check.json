@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "method": "Actual connected pilot plugin tool calls after public deployment; not an end-to-end conversational eval.",
+  "checks": [
+    {
+      "tool": "diagnose_printer",
+      "fulfilled": true,
+      "result": {
+        "status": "guidance_available",
+        "model": "ZD421",
+        "summary": "Znaleziono instrukcje ze źródłami dla tego modelu. Na ich podstawie można dobrać kolejne bezpieczne czynności; nie potwierdzają przyczyny usterki.",
+        "questions": [],
+        "guidance": [
+          {
+            "title": "ZD421 — SmartCal",
+            "evidence": "1. Sprawdź prawidłowe założenie etykiet; przy druku termotransferowym także taśmy barwiącej. Zamknij pokrywę.\n2. Włącz drukarkę i poczekaj na gotowość: STATUS świeci stale na zielono.\n3. Przytrzymaj razem PAUSE + CANCEL przez 2 sekundy, następnie zwolnij oba przyciski.\n4. Pozwól drukarce przesunąć i zmierzyć etykiety. Zakończenie sygnalizuje stale zielony STATUS.\nTo polskie opracowanie procedury producenta. Jeśli SmartCal nie pomaga, nie zastępuj go resetem fabrycznym; potrzebna jest dalsza ocena.",
+            "sourceIds": [
+              "manufacturer:zd421:calibration"
+            ],
+            "sourceLanguage": "pl"
+          }
+        ],
+        "sources": [
+          {
+            "id": "manufacturer:zd421:calibration",
+            "type": "manufacturer_guide",
+            "title": "ZD421 — SmartCal",
+            "publicUrl": "https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html",
+            "model": "ZD421",
+            "manufacturerDocument": "Zebra ZD421/ZD621 User Guide — Running a SmartCal Media Calibration"
+          }
+        ],
+        "videos": [],
+        "limitations": [
+          "Aplikacja korzysta z publicznych poradników TAKMA i dokumentacji Zebry. Nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Przyczyna awarii nie jest potwierdzona."
+        ],
+        "safetyNote": "Wyłącz urządzenie przed czyszczeniem. Nie otwieraj elektroniki ani zasilacza. Nie wykonuj resetu fabrycznego lub aktualizacji firmware na podstawie tych wyników."
+      }
+    },
+    {
+      "tool": "find_video_tutorials",
+      "fulfilled": true,
+      "result": {
+        "videos": [
+          {
+            "videoId": "NK0PaDKg4lg",
+            "title": "Zakładanie taśmy (kalki) w drukarce Zebra ZD421t",
+            "url": "https://www.youtube.com/watch?v=NK0PaDKg4lg",
+            "originalLanguage": "pl",
+            "audioLanguages": [
+              "pl"
+            ],
+            "captionLanguages": [],
+            "availability": "listed_on_takma_portal",
+            "relevanceReason": "Poradnik z katalogu TAKMA pasujący do modelu i tematu. Audio po polsku; dostępność innych języków nie została potwierdzona."
+          }
+        ],
+        "note": "Audio po polsku. Dostępność według katalogu TAKMA; napisy i inne ścieżki audio nie zostały potwierdzone."
+      }
+    }
+  ]
+}

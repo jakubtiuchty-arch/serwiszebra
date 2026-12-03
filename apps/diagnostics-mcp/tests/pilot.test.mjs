@@ -6,6 +6,7 @@ import {StreamableHTTPClientTransport} from '@modelcontextprotocol/sdk/client/st
 import {diagnose,findVideos} from '../../../lib/diagnostics/core.mjs'
 import {createHandler,MAX_BODY_BYTES} from '../src/http.mjs'
 import corpus from '../data/knowledge.json' with {type:'json'}
+import {PUBLIC_HOST,LEGACY_PUBLIC_HOST} from '../src/config.mjs'
 async function serve(callback,options={}) {
  let handler
  const server=httpServer((req,res)=>handler(req,res))
@@ -25,9 +26,9 @@ test('exact model, actionable calibration evidence, consistent citations and bou
  for(const g of result.guidance) for(const id of g.sourceIds) assert.ok(result.sources.some(s=>s.id===id))
  assert.ok(Buffer.byteLength(JSON.stringify(result))<16000)
 })
-for(const model of [undefined,'ZD421','TC52','ZD999','ZT4110']) test(`clarifies absent, ambiguous or unsupported model ${model}`,()=>{
+for(const model of [undefined,'TC52','ZD999','ZT4110']) test(`clarifies absent or unsupported model ${model}`,()=>{
  const result=diagnose({...query,model},corpus)
- assert.equal(result.status,model===undefined||model==='ZD421'?'needs_clarification':'insufficient_evidence')
+ assert.equal(result.status,model===undefined?'needs_clarification':'insufficient_evidence')
  assert.equal(result.guidance.length,0)
 })
 test('does not apply thermal-transfer ribbon instructions to the d variant',()=>{
@@ -108,4 +109,17 @@ test('pilot rate limit responds 429 and Retry-After',async()=>serve(async url=>{
 test('dedicated calibration tutorial ranks before a general setup film',()=>{
  const videos=findVideos({model:'ZD220d',symptoms:'kalibracja',language:'pl'},corpus)
  assert.equal(videos[0].videoId,'dtO2m7LP11Y')
+})
+test('production allowlist serves the permanent and existing private-connection domains only',async()=>{
+ const before=process.env.VERCEL
+ process.env.VERCEL='1'
+ try{await serve(async url=>{
+  for(const [host,status] of [[PUBLIC_HOST,200],[LEGACY_PUBLIC_HOST,200],['attacker.example',403]]){
+   const actual=await new Promise((resolve,reject)=>{
+    const req=httpRequest(url,{method:'POST',headers:{Host:host,'Content-Type':'application/json','Accept':'application/json, text/event-stream'}},res=>{res.resume();resolve(res.statusCode)})
+    req.on('error',reject);req.end(JSON.stringify({jsonrpc:'2.0',id:1,method:'initialize',params:{protocolVersion:'2025-03-26',capabilities:{},clientInfo:{name:'release-test',version:'1'}}}))
+   })
+   assert.equal(actual,status,host)
+  }
+ })}finally{if(before===undefined)delete process.env.VERCEL;else process.env.VERCEL=before}
 })

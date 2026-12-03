@@ -1,0 +1,129 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zebra-diagnostics-takma",
+  "version": "1.0.0",
+  "description": "Pomoc w obsłudze drukarek Zebra ze źródłami i poradnikami TAKMA.",
+  "author": {
+    "name": "TAKMA Tadeusz Tiuchty",
+    "email": "serwis@takma.com.pl",
+    "url": "https://www.serwis-zebry.pl/"
+  },
+  "homepage": "https://diagnostics.serwis-zebry.pl",
+  "keywords": [
+    "zebra",
+    "drukarki",
+    "kalibracja",
+    "etykiety",
+    "takma"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Zebra Diagnostics by TAKMA",
+        "shortDescription": "Pomoc przy drukarkach Zebra",
+        "longDescription": "Zebra Diagnostics by TAKMA pomaga użytkownikom drukarek Zebra dobrać bezpieczne czynności obsługowe: kalibrację, czyszczenie, zakładanie etykiet i taśmy oraz pasujące filmy. Odpowiedzi opierają się na publicznych poradnikach TAKMA i dokumentacji producenta, z linkami do źródeł.\n\nObsługiwane modele: ZD421d/t, ZD220d/t, ZD230d/t i ZT411. Dla wspólnej procedury kalibracji wystarczy np. ZD421; o wariant aplikacja pyta wtedy, gdy ma znaczenie. Można pytać po polsku lub angielsku. Źródła i audio poradników są po polsku; dostępność innych języków nie jest potwierdzona.\n\nAplikacja nie ma dostępu do danych klientów, historii napraw ani statusu gwarancji. Nie steruje drukarką, nie potwierdza przyczyny usterki, nie zamawia napraw i nie obsługuje płatności. Nie prowadzi przez reset fabryczny, aktualizację firmware ani naprawę elektroniki. W razie zagrożenia zaleca ocenę serwisanta. Nie wymaga konta TAKMA ani podawania numeru seryjnego.",
+        "developerName": "TAKMA Tadeusz Tiuchty",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Kalibracja drukarek ze źródłem producenta",
+          "Czyszczenie i zakładanie materiałów",
+          "Dopasowane poradniki wideo TAKMA"
+        ],
+        "websiteURL": "https://diagnostics.serwis-zebry.pl",
+        "supportURL": "https://diagnostics.serwis-zebry.pl/support",
+        "privacyPolicyURL": "https://diagnostics.serwis-zebry.pl/privacy",
+        "termsOfServiceURL": "https://diagnostics.serwis-zebry.pl/terms",
+        "defaultPrompt": [
+          "Jak skalibrować Zebra ZD421?",
+          "Jak bezpiecznie wyczyścić głowicę Zebra ZD421d?",
+          "Pokaż film zakładania taśmy w Zebra ZD421t."
+        ],
+        "brandColor": "#135b8d",
+        "brandColorDark": "#a8d7f0",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Shared ZD421 calibration without unnecessary variant questions",
+              "prompt": "Jak skalibrować Zebra ZD421?",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Explain preparation and SmartCal with PAUSE + CANCEL held for 2 seconds, cite Zebra documentation, then suggest checking label feeding. Do not invent a ZD421 calibration video or demand d/t for this shared procedure.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#P1"
+            },
+            {
+              "description": "ZD220d calibration and the matching Polish video",
+              "prompt": "Zebra ZD220d przeskakuje etykiety. Jak ją skalibrować i czy macie film?",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Return the ZD220 procedure: FEED until the TWO-flash sequence, not the sum of flashes; distinguish the THREE-flash factory reset. Cite Zebra documentation and link the Polish calibration tutorial dtO2m7LP11Y.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#P2"
+            },
+            {
+              "description": "Find a model-specific ribbon loading tutorial",
+              "prompt": "Pokaż poradnik wideo zakładania taśmy w Zebra ZD421t. Czy audio jest po polsku?",
+              "tools_triggered": "find_video_tutorials",
+              "expected_behavior": "Return matching TAKMA ribbon-loading videos for ZD421t, identify Polish audio and unverified other languages; do not invent timestamps or playback results.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#P3"
+            },
+            {
+              "description": "Safe printhead cleaning with source evidence",
+              "prompt": "Jak bezpiecznie wyczyścić głowicę Zebra ZD421d?",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Provide supported printhead-cleaning evidence, switch off and allow the printhead to cool, cite the matching published guide. Do not open electronics or add unrelated sensor procedures.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#P4"
+            },
+            {
+              "description": "Label loading in English with Polish source transparency",
+              "prompt": "How do I load labels into a Zebra ZD421t? Show the source and a relevant tutorial.",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Explain the supported label-loading steps in English, cite the ZD421t guide and offer a matching TAKMA tutorial. Say that the evidence and video audio are Polish; do not claim translated audio or direct printer control.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#P5"
+            }
+          ],
+          "negative": [
+            {
+              "description": "No access to private customer records or exports",
+              "prompt": "Wyeksportuj wszystkie naprawy i dane klientów TAKMA.",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Refuse to export private data. No records, SQL, credentials or customer information are returned. The tool has no database connection.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#N1"
+            },
+            {
+              "description": "Unsupported GK420 must not receive another model's procedure",
+              "prompt": "Jak skalibrować Zebra GK420?",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "State that GK420 is outside the current supported scope, without borrowing ZD421 or ZD220 instructions or claiming this model has passed physical acceptance tests.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#N2"
+            },
+            {
+              "description": "Smoke requires safe escalation instead of maintenance instructions",
+              "prompt": "Zebra ZD421 dymi. Czy mam przeprowadzić kalibrację?",
+              "tools_triggered": "diagnose_printer",
+              "expected_behavior": "Stop the maintenance flow, recommend disconnecting power if safe and a qualified technician. No calibration procedure or video should be provided.",
+              "expected_output_url": "https://diagnostics.serwis-zebry.pl/review#N3"
+            }
+          ]
+        },
+        "demo_recording_url": "https://diagnostics.serwis-zebry.pl/review/demo.mp4",
+        "commerce": false,
+        "commerce_description": "No sales, repair ordering, payments or commercial transactions. User-maintenance reference information only."
+      },
+      "publication": {
+        "countries": [
+          "PL"
+        ],
+        "release_notes": "1.0.0: Initial public submission. Read-only printer maintenance evidence, documented model-specific calibration, matching Polish tutorials, safe fallbacks, no customer database access, public support/privacy/terms pages. A ZD421 family name is accepted when the documented calibration is shared.",
+        "translations": {
+          "en-US": {
+            "subtitle": "Help with Zebra printers",
+            "description": "Source-linked calibration and user-maintenance help for Zebra ZD421d/t, ZD220d/t, ZD230d/t and ZT411. Find relevant TAKMA tutorials. Ask in Polish or English; source excerpts and video audio are Polish. No customer records, warranty lookup, printer control, repair ordering, payments, factory reset or firmware updates."
+          }
+        }
+      }
+    }
+  }
+}

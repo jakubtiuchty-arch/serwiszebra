@@ -44,7 +44,7 @@ const models = supported.map(key => {
       if (!raw.trim().startsWith('### ')) continue
       const lines=raw.trim().split('\n'); const title=lines[0].replace(/^#+\s*/, '')
       if (/reset|fabrycz|firmware|aktualiza|wymiana|demont|hasl|obcin|gilotyn|docisku/i.test(normalize(title))) continue
-      const content=raw.trim().replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      const content=raw.trim().replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/^>.*📘.*$/gm,'').trim()
       const topics=topicsFor(section.title)
       if (!topics.length || content.length<100 || content.length>2400) continue
       if (/lutowan|plyt.{0,10}glown|rozbierz|zasilacz.{0,12}otw/i.test(normalize(content))) continue
