@@ -26,6 +26,8 @@ import ribbonOut from '../../docs/youtube/ribbon-out/sceny.json'
 import shortFirmware from '../../docs/youtube/short-firmware-zebra/sceny.json'
 import czyszczenieGlowicy from '../../docs/youtube/czyszczenie-glowicy/sceny.json'
 import shortCzyszczenie from '../../docs/youtube/short-czyszczenie-glowicy/sceny.json'
+import skanerNieSkanuje from '../../docs/youtube/skaner-nie-skanuje/sceny.json'
+import shortSkaner from '../../docs/youtube/short-skaner-nie-wpisuje/sceny.json'
 
 const FPS = 30
 
@@ -47,12 +49,14 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'FirmwareZebra', katalog: 'firmware-zebra', dane: firmwareZebra },
   { id: 'RibbonOut', katalog: 'ribbon-out', dane: ribbonOut },
   { id: 'CzyszczenieGlowicy', katalog: 'czyszczenie-glowicy', dane: czyszczenieGlowicy },
+  { id: 'SkanerNieSkanuje', katalog: 'skaner-nie-skanuje', dane: skanerNieSkanuje },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
   { id: 'Short-Sterowniki-Windows11', katalog: 'short-sterowniki-windows-11', dane: shortSterowniki, pionowy: true },
   { id: 'Short-FirmwareZebra', katalog: 'short-firmware-zebra', dane: shortFirmware, pionowy: true },
   { id: 'Short-CzyszczenieGlowicy', katalog: 'short-czyszczenie-glowicy', dane: shortCzyszczenie, pionowy: true },
+  { id: 'Short-SkanerNieWpisuje', katalog: 'short-skaner-nie-wpisuje', dane: shortSkaner, pionowy: true },
 ]
 
 export const Root: React.FC = () => (

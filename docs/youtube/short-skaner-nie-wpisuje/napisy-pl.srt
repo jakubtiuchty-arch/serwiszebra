@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,663
+Czy twój skaner Zebra pika jak przy dobrym odczycie,
+
+2
+00:00:02,713 --> 00:00:05,897
+ale w Excelu albo w programie magazynowym nic się nie pojawia?
+
+3
+00:00:05,947 --> 00:00:06,940
+Sprawdź trzy rzeczy.
+
+4
+00:00:07,490 --> 00:00:08,612
+Pierwsza: tryb USB.
+
+5
+00:00:08,662 --> 00:00:13,052
+Skaner mógł zostać przełączony na wirtualny port COM zamiast klawiatury.
+
+6
+00:00:13,102 --> 00:00:15,950
+Zeskanuj z instrukcji kod trybu klawiatury USB.
+
+7
+00:00:16,500 --> 00:00:19,038
+Druga: kod się wpisuje, ale nie zatwierdza.
+
+8
+00:00:19,088 --> 00:00:20,542
+Brakuje Entera po kodzie.
+
+9
+00:00:20,592 --> 00:00:23,010
+Zeskanuj z instrukcji kod dodający Enter.
+
+10
+00:00:23,560 --> 00:00:25,556
+Trzecia: ktoś przestawił konfigurację.
+
+11
+00:00:25,606 --> 00:00:28,195
+Przywróć ustawienia fabryczne kodem z instrukcji,
+
+12
+00:00:28,245 --> 00:00:30,780
+a potem ustaw ponownie Enter i układ klawiatury.
+
+13
+00:00:31,330 --> 00:00:35,316
+Pełną diagnostykę skanerów Zebra, z kodami QR i skanerami bezprzewodowymi,
+
+14
+00:00:35,366 --> 00:00:36,680
+masz w powiązanym filmie.

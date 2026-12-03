@@ -1,0 +1,55 @@
+{
+  "tytul": "Short: skaner Zebra pika, ale nie wpisuje kodu",
+  "uwagi": "Short 9:16 do filmu „Skaner Zebra nie skanuje – 7 przyczyn” (skaner-nie-skanuje). Pomysł Jakuba (3.12) poprawiony: pierwsze zdanie z „Czy”, nazwy kodów wg instrukcji Zebry (USB Keyboard HID, Add Enter Key, Set Factory Defaults — lektor mówi po polsku), bez „darmowego 123Scan”, tytuł bez „w 20 sekund”. Lektor ElevenLabs Piotr, eleven_v4, 1,25×.",
+  "koniec": 37.73,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 7.14,
+      "plansza": "s01.png",
+      "tekst": "Czy twój skaner Zebra pika jak przy dobrym odczycie, ale w Excelu albo w programie magazynowym nic się nie pojawia? Sprawdź trzy rzeczy.",
+      "tekstOd": 0.0,
+      "tekstDo": 6.99
+    },
+    {
+      "od": 7.14,
+      "do": 16.15,
+      "plansza": "s02.png",
+      "tekst": "Pierwsza: tryb USB. Skaner mógł zostać przełączony na wirtualny port COM zamiast klawiatury. Zeskanuj z instrukcji kod trybu klawiatury USB.",
+      "tekstOd": 7.49,
+      "tekstDo": 16.0
+    },
+    {
+      "od": 16.15,
+      "do": 23.21,
+      "plansza": "s03.png",
+      "tekst": "Druga: kod się wpisuje, ale nie zatwierdza. Brakuje Entera po kodzie. Zeskanuj z instrukcji kod dodający Enter.",
+      "tekstOd": 16.5,
+      "tekstDo": 23.06
+    },
+    {
+      "od": 23.21,
+      "do": 30.98,
+      "plansza": "s04.png",
+      "tekst": "Trzecia: ktoś przestawił konfigurację. Przywróć ustawienia fabryczne kodem z instrukcji, a potem ustaw ponownie Enter i układ klawiatury.",
+      "tekstOd": 23.56,
+      "tekstDo": 30.83
+    },
+    {
+      "od": 30.98,
+      "do": 37.73,
+      "plansza": "s05.png",
+      "tekst": "Pełną diagnostykę skanerów Zebra, z kodami QR i skanerami bezprzewodowymi, masz w powiązanym filmie.",
+      "tekstOd": 31.33,
+      "tekstDo": 36.73
+    }
+  ]
+}

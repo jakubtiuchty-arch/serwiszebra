@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — skaner Zebra nie skanuje</title>
+<style>
+
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1920px; height:1080px; position:relative; overflow:hidden;
+    background: radial-gradient(900px 600px at 78% 30%, rgba(34,211,238,0.16), transparent 70%),
+                radial-gradient(700px 500px at 12% 92%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(160deg, var(--navy2), var(--navy) 60%);
+    color:var(--text); padding:96px 120px; display:flex; flex-direction:column; margin-bottom:40px; }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(115deg, transparent 0 86%, rgba(34,211,238,0.55) 86.2%, transparent 86.6%),
+                linear-gradient(100deg, transparent 0 91%, rgba(163,230,53,0.45) 91.15%, transparent 91.5%),
+                linear-gradient(125deg, transparent 0 95%, rgba(250,204,21,0.4) 95.1%, transparent 95.4%); }
+  .top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+  .kicker { font-size:26px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  .brand { display:flex; align-items:center; gap:16px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 22px; font-size:22px; font-weight:600; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:36px; padding-left:18px; border-left:2px solid #e5e7eb; }
+  .body { flex:1; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:1; }
+  .row { display:flex; gap:70px; align-items:center; }
+  .badge { align-self:flex-start; width:fit-content; font-size:30px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:14px; padding:10px 24px; margin-bottom:30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); } .badge.y { background:var(--yellow); } .badge.s { background:#e5e7eb; }
+  h1 { font-size:92px; font-weight:800; line-height:1.04; letter-spacing:-0.02em; }
+  h2 { font-size:72px; font-weight:800; line-height:1.08; letter-spacing:-0.015em; }
+  .sub { font-size:38px; line-height:1.4; color:var(--muted); margin-top:26px; max-width:1500px; }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.8em; background:#fff; color:var(--navy); border-radius:10px; padding:4px 14px; box-shadow:0 4px 0 #94a3b8; }
+  ul.list { list-style:none; margin-top:36px; display:flex; flex-direction:column; gap:22px; }
+  ul.list li { font-size:42px; line-height:1.3; display:flex; gap:22px; align-items:baseline; }
+  ul.list li::before { content:''; width:18px; height:18px; border-radius:50%; background:var(--cyan); flex-shrink:0; transform:translateY(-6px); }
+  ul.list.r li::before { background:#ef4444; } ul.list.a li::before { background:var(--amber); }
+  ol.steps { list-style:none; counter-reset:s; margin-top:34px; display:flex; flex-direction:column; gap:24px; }
+  ol.steps li { counter-increment:s; font-size:42px; line-height:1.32; display:flex; gap:24px; align-items:baseline; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:54px; height:54px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:30px; transform:translateY(-4px); }
+  .box { border-radius:26px; padding:34px 40px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); }
+  .box h3 { font-size:42px; font-weight:800; margin-bottom:12px; } .box p { font-size:32px; line-height:1.4; color:var(--muted); }
+  .box.r { border-color:rgba(248,113,113,0.65); background:rgba(239,68,68,0.08); } .box.r h3 { color:#fca5a5; }
+  .box.g { border-color:rgba(163,230,53,0.6); background:rgba(163,230,53,0.08); } .box.g h3 { color:var(--green); }
+  .box.a { border-color:rgba(245,158,11,0.65); background:rgba(245,158,11,0.08); } .box.a h3 { color:#fcd34d; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:40px; }
+  .photo { background:#fff; border-radius:26px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); flex-shrink:0; }
+  .photo img { width:100%; height:100%; object-fit:contain; }
+  .gkphoto { position:relative; flex-shrink:0; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .gfx { display:flex; flex-direction:column; align-items:center; gap:34px; flex-shrink:0; }
+  .rytm { display:flex; gap:16px; align-items:center; padding:20px 28px; border-radius:22px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,52px); height:var(--d,52px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,52px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:24px; color:var(--muted); font-weight:600; margin-left:10px; white-space:nowrap; }
+  .cheat { display:grid; grid-template-columns:1fr 1fr; gap:16px 30px; margin-top:6px; }
+  .ch { display:flex; align-items:center; gap:20px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.12); border-radius:18px; padding:12px 20px; }
+  .ch .rytm { padding:8px 12px; gap:8px; border-radius:14px; width:240px; justify-content:flex-start; --d:28px; }
+  .ch .rytm i { border-width:2px; }
+  .ch .t { flex:1; } .ch .t b { display:block; font-size:27px; font-weight:800; } .ch .t span { font-size:23px; color:var(--muted); }
+  .ch .k { font-size:20px; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; padding:6px 14px; border-radius:10px; white-space:nowrap; }
+  .k.ok { background:rgba(163,230,53,0.2); color:var(--green); } .k.sam { background:rgba(34,211,238,0.18); color:var(--cyan); }
+  .k.czek { background:rgba(245,158,11,0.2); color:#fcd34d; } .k.serw { background:rgba(239,68,68,0.22); color:#fca5a5; }
+  .src { font-size:22px; color:var(--muted); margin-top:18px; }
+  .seq { display:flex; flex-direction:column; gap:26px; margin-top:34px; }
+  .seqrow { display:flex; align-items:center; gap:34px; }
+  .seqrow .txt { font-size:40px; font-weight:700; line-height:1.25; } .seqrow .txt span { display:block; font-size:30px; font-weight:500; color:var(--muted); }
+  .warn { border:6px solid #ef4444; border-radius:30px; padding:34px 44px; background:rgba(239,68,68,0.08); box-shadow:0 0 70px rgba(239,68,68,0.22); }
+  .warn.a { border-color:var(--amber); background:rgba(245,158,11,0.08); box-shadow:0 0 70px rgba(245,158,11,0.22); }
+  .bk { display:flex; gap:28px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:20px 28px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:12px; width:120px; } .bk .dots i { width:40px; height:40px; border-radius:50%; background:#84cc16; box-shadow:0 0 22px #84cc16; }
+  .bk b { display:block; font-size:40px; } .bk.go b { color:var(--green); } .bk span { font-size:30px; color:var(--muted); }
+  .blinks { margin-top:34px; display:flex; flex-direction:column; gap:20px; }
+  .chips { display:flex; gap:16px; flex-wrap:wrap; margin-top:34px; max-width:1000px; }
+  .chips span { font-size:30px; font-weight:600; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:10px 24px; display:flex; align-items:center; gap:12px; }
+  .chips span i { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .models { font-size:34px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 28px; margin-top:36px; letter-spacing:0.03em; width:fit-content; box-shadow:0 0 40px rgba(34,211,238,0.35); }
+  .grid-models { display:grid; grid-template-columns:repeat(2, auto); gap:22px; margin-top:44px; width:fit-content; }
+  .grid-models span { font-size:46px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:16px 34px; text-align:center; }
+  .url { font-family:'JetBrains Mono',monospace; font-size:34px; color:var(--cyan); background:rgba(34,211,238,0.10); border:2px solid rgba(34,211,238,0.5); border-radius:16px; padding:18px 28px; display:inline-block; }
+  .linkopis { font-size:32px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:14px; padding:14px 24px; white-space:nowrap; }
+  .prod { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 30px 20px 20px; }
+  .prod .ph { width:230px; height:190px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .prod .ph img { width:100%; height:100%; object-fit:contain; }
+  .prod b { display:block; font-size:38px; } .prod span { font-size:28px; color:var(--muted); }
+  .cardhint { position:absolute; right:120px; top:190px; display:flex; align-items:center; gap:16px; font-size:30px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:16px; padding:14px 24px; box-shadow:0 0 40px rgba(250,204,21,0.4); z-index:2; }
+  .ok { color:var(--green); }
+
+  .lbl { background:#fff; border-radius:18px; padding:14px; box-shadow:0 24px 60px rgba(0,0,0,0.45); position:relative; }
+  .lbl img { display:block; width:100%; }
+  .lbl .st { position:absolute; top:-22px; left:22px; font-size:28px; font-weight:800; padding:6px 18px; border-radius:12px; }
+  .st.bad { background:#ef4444; color:#fff; } .st.ok { background:var(--green); color:var(--navy); }
+  .shot { position:relative; background:#fff; border-radius:18px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; }
+  .shot img { display:block; width:100%; }
+  .shot .ring { position:absolute; border:6px solid var(--cyan); border-radius:12px; box-shadow:0 0 26px rgba(34,211,238,0.9); }
+  .src2 { font-size:22px; color:var(--muted); margin-top:14px; }
+  table.t { border-collapse:separate; border-spacing:0 14px; margin-top:26px; }
+  table.t td { font-size:40px; padding:18px 30px; background:rgba(255,255,255,0.06); border-top:2px solid rgba(255,255,255,0.14); border-bottom:2px solid rgba(255,255,255,0.14); }
+  table.t td:first-child { border-left:2px solid rgba(255,255,255,0.14); border-radius:20px 0 0 20px; }
+  table.t td:last-child { border-right:2px solid rgba(255,255,255,0.14); border-radius:0 20px 20px 0; font-weight:800; color:var(--cyan); text-align:right; white-space:nowrap; }
+  .rib { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:40px; }
+  .rib .c { border-radius:26px; padding:30px 30px 34px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.16); display:flex; flex-direction:column; gap:16px; align-items:flex-start; }
+  .rib .c b.m { font-size:40px; line-height:1.15; } .rib .c span.ar { font-size:36px; color:var(--muted); }
+  .rib .c .tp { font-size:46px; font-weight:800; color:var(--navy); border-radius:14px; padding:10px 22px; letter-spacing:0.02em; }
+  .no { display:flex; gap:20px; margin-top:30px; flex-wrap:wrap; }
+  .no span { font-size:32px; font-weight:700; border:3px solid #ef4444; color:#fca5a5; border-radius:999px; padding:10px 26px; }
+  .no span::before { content:'✕ '; }
+  .price { display:flex; flex-direction:column; gap:20px; }
+  .price .p { display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:18px 30px 18px 18px; }
+  .price .p .ph { width:200px; height:150px; border-radius:16px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .price .p .ph img { width:100%; height:100%; object-fit:contain; }
+  .price .p b { display:block; font-size:36px; } .price .p span { font-size:28px; color:var(--muted); }
+  .price .p em { font-style:normal; font-size:46px; font-weight:800; color:var(--green); margin-left:auto; white-space:nowrap; padding-left:20px; }
+  .grp { margin-top:34px; } .grp h4 { font-size:30px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  .grp .gm { display:flex; gap:18px; flex-wrap:wrap; }
+  .grp .gm span { font-size:44px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:14px 30px; }
+  .grp .gm.zt span { background:var(--yellow); }
+
+  .mode { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:44px; }
+  .mode .c { border-radius:28px; padding:34px 38px; background:rgba(255,255,255,0.05); border:3px solid rgba(255,255,255,0.14); display:flex; flex-direction:column; gap:18px; }
+  .mode .c.on { border-color:var(--cyan); background:rgba(34,211,238,0.10); box-shadow:0 0 40px rgba(34,211,238,0.25); }
+  .mode .c.dim { opacity:0.45; }
+  .mode .c .w { font-size:34px; color:var(--muted); } .mode .c .w b { color:#fff; }
+  .mode .c .m { font-size:50px; font-weight:800; } .mode .c .pl { font-size:32px; color:var(--muted); margin-top:-10px; }
+  .mode .c code, code.z { font-family:'JetBrains Mono',monospace; font-size:40px; font-weight:700; color:var(--navy); background:var(--yellow); border-radius:12px; padding:8px 20px; width:fit-content; }
+  .alert { display:inline-flex; align-items:center; gap:18px; background:#111827; border:4px solid #ef4444; border-radius:18px; padding:18px 30px; font-family:'JetBrains Mono',monospace; font-size:52px; font-weight:800; color:#fca5a5; letter-spacing:0.04em; box-shadow:0 0 40px rgba(239,68,68,0.45); }
+  .alert i { width:26px; height:26px; border-radius:50%; background:#ef4444; box-shadow:0 0 18px #ef4444; }
+  .alert.a { border-color:var(--amber); color:#fcd34d; box-shadow:0 0 40px rgba(245,158,11,0.4); } .alert.a i { background:var(--amber); box-shadow:0 0 18px var(--amber); }
+  .path { font-size:38px; font-weight:700; display:flex; gap:14px; flex-wrap:wrap; align-items:center; margin-top:18px; }
+  .path span { background:#fff; color:var(--navy); border-radius:12px; padding:8px 20px; } .path em { font-style:normal; color:var(--cyan); }
+  .wtab { border-collapse:separate; border-spacing:0 12px; margin-top:26px; }
+  .wtab td { font-size:38px; padding:16px 28px; background:rgba(255,255,255,0.06); border-top:2px solid rgba(255,255,255,0.14); border-bottom:2px solid rgba(255,255,255,0.14); }
+  .wtab td:first-child { border-left:2px solid rgba(255,255,255,0.14); border-radius:20px 0 0 20px; font-weight:700; }
+  .wtab td:last-child { border-right:2px solid rgba(255,255,255,0.14); border-radius:0 20px 20px 0; font-weight:800; color:var(--cyan); text-align:right; white-space:nowrap; }
+  .cmd { background:#0b1020; border:2px solid rgba(255,255,255,0.16); border-radius:20px; padding:24px 30px; font-family:'JetBrains Mono',monospace; font-size:36px; color:#e5e7eb; line-height:1.5; }
+  .cmd .k { color:var(--yellow); font-weight:700; } .cmd .c2 { color:var(--muted); font-size:28px; font-family:'Inter',sans-serif; }
+
+  .sig { display:flex; flex-direction:column; gap:18px; margin-top:34px; }
+  .sig .r { display:flex; align-items:center; gap:30px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:22px; padding:18px 30px; }
+  .sig .r b.m { width:520px; font-size:38px; flex-shrink:0; }
+  .sig .r .v { display:flex; align-items:center; gap:26px; font-size:34px; }
+  .led { display:inline-flex; align-items:center; gap:12px; font-weight:700; }
+  .led i { width:30px; height:30px; border-radius:50%; background:#ef4444; box-shadow:0 0 18px #ef4444; display:inline-block; }
+  .led i.bl { background:repeating-linear-gradient(90deg,#ef4444 0 50%,#4b1113 50% 100%); box-shadow:0 0 18px rgba(239,68,68,0.6); }
+  .led small { color:var(--muted); font-weight:500; font-size:28px; }
+  .alert.sm { font-size:34px; padding:10px 22px; border-width:3px; } .alert.sm i { width:18px; height:18px; }
+  .pnl { position:relative; flex-shrink:0; border-radius:22px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); }
+  .pnl img { display:block; width:100%; }
+  .pnl .ring { position:absolute; border:7px solid var(--cyan); border-radius:22px; box-shadow:0 0 30px rgba(34,211,238,0.9); }
+  .vs { display:grid; grid-template-columns:1fr 1fr; gap:36px; margin-top:40px; }
+
+  /* czyszczenie głowicy — dodatki */
+  .zrodlo { position:absolute; right:120px; bottom:34px; font-size:20px; color:var(--muted); z-index:2; opacity:0.85; }
+  .kadr { position:relative; border-radius:24px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; background:#fff; }
+  .kadr img { display:block; width:100%; }
+  .kadr.ciemny { background:#000; }
+  .kadr .ring { position:absolute; border:6px solid var(--cyan); border-radius:12px; box-shadow:0 0 26px rgba(34,211,238,0.9); }
+  .kadr .ring.r { border-color:#ef4444; box-shadow:0 0 26px rgba(239,68,68,0.9); }
+  .kadr .tag { position:absolute; font-size:28px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; transform:translateX(-50%); }
+  .kadr .zakaz { position:absolute; right:30px; bottom:26px; width:110px; height:110px; border-radius:50%; background:#ef4444; color:#fff; font-size:70px; font-weight:800; display:flex; align-items:center; justify-content:center; box-shadow:0 0 40px rgba(239,68,68,0.7); }
+  .chips3 { display:flex; flex-direction:column; gap:18px; margin-top:46px; }
+  .chips3 span { font-size:38px; width:fit-content; border:2px solid rgba(34,211,238,0.55); background:rgba(34,211,238,0.10); border-radius:16px; padding:12px 26px; color:#fff; }
+  .chips3 span b { color:var(--cyan); }
+  .dwie { display:grid; grid-template-columns:1fr 1fr; gap:44px; }
+  .kol { border-radius:30px; padding:40px 44px 46px; border:3px solid; }
+  .kol.ok { border-color:var(--green); background:rgba(163,230,53,0.08); box-shadow:0 0 50px rgba(163,230,53,0.18); }
+  .kol.zle { border-color:#ef4444; background:rgba(239,68,68,0.08); box-shadow:0 0 50px rgba(239,68,68,0.2); }
+  .kol.wyg { opacity:0.3; box-shadow:none; }
+  .kol .naglowek { font-size:40px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
+  .kol.ok .naglowek { color:var(--green); } .kol.zle .naglowek { color:#fca5a5; }
+  .kol ul.list { margin-top:30px; gap:26px; }
+  .kol ul.list li { font-size:38px; }
+  .kol ul.list li span { display:flex; flex-direction:column; } .kol ul.list li small { font-size:28px; color:var(--muted); font-weight:500; margin-top:4px; }
+  ul.list.g li::before { background:var(--green); }
+  ul.list li.x { color:#fca5a5; } ul.list li.x::before { background:#ef4444; }
+  .zegar { display:flex; flex-direction:column; align-items:center; gap:26px; flex-shrink:0; }
+  .tarcza { width:420px; height:420px; border-radius:50%; border:14px solid var(--cyan); box-shadow:0 0 60px rgba(34,211,238,0.4), inset 0 0 40px rgba(34,211,238,0.15); display:flex; flex-direction:column; align-items:center; justify-content:center; background:rgba(34,211,238,0.06); }
+  .tarcza b { font-size:150px; font-weight:800; line-height:1; } .tarcza span { font-size:50px; color:var(--muted); font-weight:700; }
+  .zegar .podpis { font-size:34px; color:var(--muted); }
+  .kier { border-radius:24px; padding:26px 30px; background:rgba(255,255,255,0.05); border:3px solid rgba(255,255,255,0.16); display:flex; flex-direction:column; gap:6px; }
+  .kier.on { border-color:var(--cyan); background:rgba(34,211,238,0.10); box-shadow:0 0 40px rgba(34,211,238,0.25); }
+  .kier b { font-size:40px; } .kier span { font-size:32px; color:var(--muted); } .kier i.s { font-style:normal; font-size:40px; font-weight:800; color:var(--cyan); margin-top:6px; letter-spacing:0.05em; }
+  .nie span { font-size:34px; font-weight:700; border:3px solid #ef4444; color:#fca5a5; border-radius:999px; padding:12px 30px; background:rgba(239,68,68,0.08); }
+  .waciki { display:flex; gap:50px; align-items:flex-end; flex-shrink:0; }
+  .waciki div { display:flex; flex-direction:column; align-items:center; gap:24px; }
+  .waciki i { display:block; width:120px; height:190px; border-radius:60px 60px 50px 50px; position:relative; }
+  .waciki i::after { content:''; position:absolute; left:52px; top:180px; width:16px; height:300px; background:#e8d7b8; border-radius:8px; }
+  .waciki span { font-size:38px; font-weight:800; margin-top:300px; }
+  .no2 span { font-size:36px; font-weight:700; color:#fff; background:rgba(239,68,68,0.25); border-radius:14px; padding:10px 24px; }
+  .zasada { margin-top:50px; display:flex; flex-direction:column; gap:26px; max-width:1500px; }
+  .zasada .z1 { border:4px solid var(--cyan); border-radius:30px; padding:34px 44px; background:rgba(34,211,238,0.10); box-shadow:0 0 60px rgba(34,211,238,0.25); display:flex; flex-direction:column; gap:14px; }
+  .zasada .z1 b { font-size:56px; line-height:1.15; }
+  .tag2 { font-size:26px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:10px; padding:6px 16px; width:fit-content; }
+  .zasada .z2 { font-size:40px; color:var(--muted); padding-left:10px; } .zasada .z2 b { color:#fff; }
+  .czest { display:flex; flex-direction:column; gap:26px; margin-top:44px; }
+  .czest .w { display:grid; grid-template-columns:330px 1fr auto; align-items:center; gap:30px; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.16); border-radius:24px; padding:24px 40px; }
+  .czest .w b { font-size:58px; color:var(--cyan); } .czest .w span { font-size:38px; color:var(--muted); } .czest .w em { font-style:normal; font-size:46px; font-weight:800; color:#fff; text-align:right; }
+  .wielka { font-size:300px; font-weight:800; line-height:1; color:var(--green); letter-spacing:-0.03em; text-shadow:0 0 80px rgba(163,230,53,0.45); }
+  .wym { font-size:64px; font-weight:800; margin-top:24px; color:var(--muted); } .wym span { color:var(--navy); background:#fca5a5; border-radius:16px; padding:6px 24px; }
+  .kafle { display:grid; grid-template-columns:1.15fr 1fr; gap:40px; }
+  .kafel { border-radius:30px; padding:36px 40px; border:3px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.05); display:flex; flex-direction:column; gap:22px; }
+  .kafel.on { border-color:var(--cyan); background:rgba(34,211,238,0.08); }
+  .kafel .kt { font-size:44px; font-weight:800; color:var(--cyan); text-transform:uppercase; letter-spacing:0.05em; }
+  .kafel .prod .ph { width:190px; height:150px; } .kafel .prod b { font-size:36px; } .kafel .prod span { font-size:28px; }
+  .kafel ul.list li { font-size:38px; }
+  .grp .gm span { font-size:40px; padding:12px 24px; }
+  .waciki2 { display:flex; flex-direction:column; align-items:center; gap:30px; flex-shrink:0; }
+  .waciki2 .tytul { font-size:32px; font-weight:700; color:var(--muted); }
+  .waciki2 .rzad { display:flex; gap:44px; align-items:flex-start; }
+  .waciki2 .rzad div { display:flex; flex-direction:column; align-items:center; width:190px; }
+  .waciki2 i { display:block; width:110px; height:170px; border-radius:55px 55px 46px 46px; position:relative; margin-bottom:250px; }
+  .waciki2 i::after { content:''; position:absolute; left:47px; top:162px; width:16px; height:240px; background:#e8d7b8; border-radius:8px; }
+  .waciki2 b { font-size:32px; font-weight:800; } .waciki2 span { font-size:30px; color:var(--muted); margin-top:4px; } .waciki2 span.ok { color:var(--green); font-weight:800; }
+
+  /* skaner nie skanuje — dodatki */
+  .objawy { display:grid; grid-template-columns:1fr 1fr; gap:18px 22px; margin-top:44px; width:fit-content; }
+  .objawy span { font-size:36px; font-weight:700; border:3px solid rgba(239,68,68,0.7); background:rgba(239,68,68,0.10); color:#fecaca; border-radius:18px; padding:14px 26px; }
+  .liczba7 { display:inline-flex; align-items:center; gap:18px; margin-top:40px; font-size:40px; font-weight:800; color:var(--navy); background:var(--yellow); border-radius:16px; padding:12px 30px; width:fit-content; }
+  .duet { display:flex; gap:34px; align-items:flex-end; flex-shrink:0; }
+  .duet .photo { width:360px; height:560px; }
+  .duet .photo.w { width:520px; height:480px; }
+  .karta { background:#fff; border-radius:26px; padding:26px 30px 18px; box-shadow:0 30px 80px rgba(0,0,0,0.45); display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .karta img { display:block; }
+  .karta .podp { font-size:24px; color:#334155; margin-top:12px; font-weight:600; text-align:center; }
+  .pod { font-size:28px; color:var(--muted); margin-top:16px; line-height:1.35; }
+  .pod b { color:#fff; }
+  /* sygnały dźwiękowe */
+  .piki { display:flex; flex-direction:column; gap:30px; margin-top:44px; }
+  .pik { display:grid; grid-template-columns:520px 1fr; gap:44px; align-items:center; background:rgba(255,255,255,0.05); border:2px solid rgba(255,255,255,0.14); border-radius:28px; padding:30px 40px; }
+  .pik.r { border-color:rgba(239,68,68,0.6); background:rgba(239,68,68,0.07); }
+  .pik.g { border-color:rgba(163,230,53,0.55); background:rgba(163,230,53,0.06); }
+  .tony { height:120px; display:flex; gap:22px; align-items:stretch; position:relative; padding:0 10px; border-left:3px solid rgba(255,255,255,0.25); border-bottom:3px solid rgba(255,255,255,0.25); }
+  .tony i { display:block; height:26px; border-radius:13px; background:var(--cyan); box-shadow:0 0 18px rgba(34,211,238,0.6); align-self:flex-end; margin-bottom:18px; }
+  .tony i.d { width:96px; } .tony i.k { width:34px; }
+  .tony i.hi { align-self:flex-start; margin-top:14px; margin-bottom:0; }
+  .tony .led { position:static; align-self:center; margin-left:26px; flex-shrink:0; width:46px; height:46px; border-radius:50%; background:#ef4444; box-shadow:0 0 30px #ef4444; }
+  .tony .led.g { background:var(--green); box-shadow:0 0 30px var(--green); }
+  .pik .t b { display:block; font-size:42px; font-weight:800; line-height:1.15; }
+  .pik .t span { display:block; font-size:32px; color:var(--muted); margin-top:8px; }
+  .pik .t em { font-style:normal; display:block; font-size:26px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--cyan); margin-bottom:8px; }
+  .pik.r .t em { color:#fca5a5; }
+  .legenda { font-size:26px; color:var(--muted); margin-top:24px; }
+  /* schemat RS-232 */
+  .schemat { display:flex; align-items:center; gap:0; margin-top:60px; }
+  .schemat .el { border:3px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:26px; padding:30px 36px; font-size:40px; font-weight:800; text-align:center; min-width:300px; }
+  .schemat .el span { display:block; font-size:28px; font-weight:600; color:var(--muted); margin-top:6px; }
+  .schemat .el.on { border-color:var(--yellow); background:rgba(250,204,21,0.10); box-shadow:0 0 50px rgba(250,204,21,0.25); }
+  .schemat .kab { width:150px; height:8px; background:rgba(255,255,255,0.4); position:relative; }
+  .schemat .kab b { position:absolute; left:50%; top:-56px; transform:translateX(-50%); font-size:26px; color:var(--muted); white-space:nowrap; font-weight:700; }
+  .zas { display:flex; flex-direction:column; align-items:center; }
+  .zas .pion { width:8px; height:90px; background:var(--yellow); }
+  /* okienko */
+  .lupa { position:relative; width:560px; height:760px; flex-shrink:0; }
+  .lupa .photo { width:560px; height:760px; }
+  .lupa .ring { position:absolute; border:7px solid var(--cyan); border-radius:50%; box-shadow:0 0 30px rgba(34,211,238,0.9); }
+  .lupa .tag { position:absolute; font-size:30px; font-weight:800; padding:8px 20px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .objlist { display:flex; flex-direction:column; gap:20px; margin-top:40px; }
+  .objlist span { font-size:40px; font-weight:700; width:fit-content; border-left:8px solid var(--amber); padding:6px 0 6px 24px; }
+  /* tabela modeli */
+  .mtab { border-collapse:separate; border-spacing:0 14px; margin-top:30px; width:100%; }
+  .mtab td { font-size:34px; padding:20px 30px; background:rgba(255,255,255,0.06); border-top:2px solid rgba(255,255,255,0.14); border-bottom:2px solid rgba(255,255,255,0.14); vertical-align:middle; }
+  .mtab td:first-child { border-left:2px solid rgba(255,255,255,0.14); border-radius:20px 0 0 20px; font-weight:800; white-space:nowrap; width:1%; }
+  .mtab td:last-child { border-right:2px solid rgba(255,255,255,0.14); border-radius:0 20px 20px 0; }
+  .mtab tr.r td { background:rgba(239,68,68,0.10); border-color:rgba(239,68,68,0.55); }
+  .mtab tr.g td { background:rgba(163,230,53,0.07); border-color:rgba(163,230,53,0.45); }
+  .mtab td small { display:block; font-size:26px; color:var(--muted); font-weight:500; margin-top:4px; }
+  .mtab td .x { color:#fca5a5; font-weight:800; } .mtab td .v { color:var(--green); font-weight:800; }
+  /* trzy technologie */
+  .trzy { display:grid; grid-template-columns:repeat(3, 1fr); gap:36px; margin-top:40px; }
+  .tech { border-radius:30px; padding:26px 26px 30px; border:3px solid rgba(239,68,68,0.55); background:rgba(239,68,68,0.06); display:flex; flex-direction:column; gap:14px; align-items:center; text-align:center; }
+  .tech.ok { border-color:var(--green); background:rgba(163,230,53,0.08); box-shadow:0 0 50px rgba(163,230,53,0.18); }
+  .tech .photo { width:100%; height:290px; }
+  .tech .lit { font-size:64px; font-weight:800; letter-spacing:0.04em; line-height:1; margin-top:8px; }
+  .tech .co { font-size:32px; color:var(--muted); }
+  .tech .wynik { font-size:34px; font-weight:800; border-radius:14px; padding:10px 22px; color:#fecaca; background:rgba(239,68,68,0.22); }
+  .tech.ok .wynik { color:var(--navy); background:var(--green); }
+  /* tabela symbologii */
+  .sym { display:flex; flex-direction:column; gap:16px; margin-top:30px; }
+  .sym div { display:flex; justify-content:space-between; align-items:center; gap:40px; font-size:38px; font-weight:700; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:18px; padding:16px 28px; }
+  .sym div em { font-style:normal; font-size:28px; font-weight:800; color:var(--navy); background:var(--green); border-radius:10px; padding:6px 16px; white-space:nowrap; }
+  .metoda { border-radius:26px; padding:28px 34px; background:rgba(34,211,238,0.08); border:3px solid rgba(34,211,238,0.5); display:flex; flex-direction:column; gap:12px; }
+  .metoda .n { font-size:26px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--cyan); }
+  .metoda b { font-size:38px; line-height:1.25; } .metoda span { font-size:30px; color:var(--muted); }
+  code.k { font-family:'JetBrains Mono',monospace; font-size:30px; font-weight:700; color:var(--navy); background:var(--yellow); border-radius:10px; padding:4px 14px; white-space:nowrap; }
+  /* telefon */
+  .tel { width:380px; height:740px; border-radius:60px; background:#0b0f1a; border:14px solid #1f2937; box-shadow:0 30px 80px rgba(0,0,0,0.55), 0 0 0 3px rgba(255,255,255,0.15); display:flex; align-items:center; justify-content:center; position:relative; flex-shrink:0; }
+  .tel .ekran { width:300px; height:620px; border-radius:36px; background:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:24px; box-shadow:0 0 70px rgba(255,255,255,0.35); }
+  .tel .ekran img { width:250px; image-rendering:pixelated; }
+  .tel .ekran span { font-size:22px; color:#334155; font-weight:700; }
+  .tel .slonce { position:absolute; top:-30px; right:-40px; width:110px; height:110px; border-radius:50%; background:var(--yellow); color:var(--navy); font-size:60px; font-weight:800; display:flex; align-items:center; justify-content:center; box-shadow:0 0 40px rgba(250,204,21,0.7); }
+  /* arkusz Excela */
+  .xls { border-radius:16px; overflow:hidden; background:#fff; width:640px; flex-shrink:0; box-shadow:0 30px 80px rgba(0,0,0,0.5); }
+  .xls .pasek { background:#107c41; color:#fff; font-size:26px; font-weight:700; padding:12px 22px; }
+  .xls table { border-collapse:collapse; width:100%; }
+  .xls td, .xls th { border:1px solid #d1d5db; height:62px; font-size:28px; color:#111827; padding:0 16px; font-family:'JetBrains Mono',monospace; }
+  .xls th { background:#f3f4f6; color:#6b7280; font-weight:600; font-size:22px; height:40px; text-align:center; }
+  .xls th:first-child, .xls td:first-child { width:60px; text-align:center; background:#f3f4f6; color:#6b7280; font-size:22px; }
+  .xls td.akt { outline:4px solid #107c41; outline-offset:-3px; }
+  .xls td.kurs::after { content:'|'; color:#107c41; font-weight:800; animation:none; }
+  .dymek { font-size:38px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:20px; padding:14px 26px; width:fit-content; box-shadow:0 0 40px rgba(34,211,238,0.45); }
+  /* Notatnik */
+  .note { border-radius:16px; overflow:hidden; background:#fff; width:640px; box-shadow:0 30px 80px rgba(0,0,0,0.5); flex-shrink:0; }
+  .note .pasek { background:#e5e7eb; color:#111827; font-size:24px; font-weight:700; padding:10px 20px; }
+  .note pre { font-family:'JetBrains Mono',monospace; font-size:32px; color:#111827; padding:22px 26px; line-height:1.6; margin:0; }
+  .note pre i { font-style:normal; color:#16a34a; font-weight:800; }
+  /* układ klawiatury */
+  .uklad { display:grid; grid-template-columns:1fr auto 1fr; gap:30px; align-items:center; margin-top:44px; }
+  .uklad .u { border-radius:26px; padding:28px 32px; border:3px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.05); text-align:center; }
+  .uklad .u .n { font-size:26px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+  .uklad .u b { display:block; font-size:44px; margin-top:8px; }
+  .uklad .u.r { border-color:rgba(239,68,68,0.6); background:rgba(239,68,68,0.08); }
+  .uklad .u.g { border-color:var(--green); background:rgba(163,230,53,0.08); }
+  .uklad .ne { font-size:80px; font-weight:800; color:#fca5a5; }
+  .wynik2 { display:flex; gap:30px; align-items:center; margin-top:34px; font-family:'JetBrains Mono',monospace; font-size:48px; font-weight:700; }
+  .wynik2 .zle { color:#fca5a5; background:rgba(239,68,68,0.12); border:3px solid rgba(239,68,68,0.6); border-radius:16px; padding:10px 26px; }
+  .wynik2 .dobrze { color:var(--navy); background:var(--green); border-radius:16px; padding:13px 29px; }
+  .wynik2 i { font-style:normal; color:var(--muted); font-family:'Inter',sans-serif; }
+  /* checkbox Windows */
+  .okno { background:#f9fafb; color:#111827; border-radius:14px; box-shadow:0 30px 80px rgba(0,0,0,0.5); overflow:hidden; width:1000px; }
+  .okno .tyt { background:#fff; border-bottom:1px solid #e5e7eb; font-size:24px; padding:14px 22px; font-weight:600; }
+  .okno .zakl { display:flex; gap:6px; padding:14px 22px 0; border-bottom:2px solid #e5e7eb; }
+  .okno .zakl span { font-size:22px; padding:10px 18px; color:#6b7280; }
+  .okno .zakl span.on { color:#111827; border:2px solid #e5e7eb; border-bottom:2px solid #f9fafb; margin-bottom:-2px; background:#f9fafb; border-radius:8px 8px 0 0; font-weight:700; }
+  .okno .tresc { padding:34px 30px 40px; display:flex; gap:20px; align-items:flex-start; }
+  .okno .cb { width:40px; height:40px; border:3px solid #374151; border-radius:6px; flex-shrink:0; background:#fff; position:relative; }
+  .okno .tresc p { font-size:30px; line-height:1.35; }
+  .okno .uwaga { position:relative; }
+  .okno .uwaga::after { content:''; position:absolute; inset:-14px -16px; border:5px solid #ef4444; border-radius:12px; box-shadow:0 0 24px rgba(239,68,68,0.6); }
+  /* lista kontrolna */
+  .check { display:flex; flex-direction:column; gap:22px; margin-top:40px; }
+  .check div { display:flex; align-items:center; gap:26px; font-size:42px; font-weight:700; background:rgba(255,255,255,0.05); border:2px solid rgba(255,255,255,0.14); border-radius:22px; padding:20px 30px; }
+  .check div i { width:56px; height:56px; border-radius:12px; border:4px solid var(--green); color:var(--green); font-style:normal; font-size:40px; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .check div span { font-size:30px; color:var(--muted); font-weight:500; margin-left:auto; text-align:right; }
+  /* modele */
+  .mfoto { display:grid; grid-template-columns:repeat(2, 260px); gap:22px; flex-shrink:0; }
+  .mfoto .photo { width:260px; height:300px; }
+  /* serwis */
+  .serw { display:flex; flex-direction:column; gap:20px; margin-top:30px; }
+  .serw div { font-size:40px; font-weight:700; display:flex; gap:22px; align-items:center; }
+  .serw div::before { content:'✕'; color:#fca5a5; font-weight:800; font-size:36px; width:58px; height:58px; border-radius:50%; border:3px solid rgba(239,68,68,0.7); display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .instr { font-size:28px; color:var(--muted); margin-top:6px; line-height:1.4; }
+  .instr b { color:#fff; }
+
+  .metoda .path span { color:var(--navy); font-size:30px; }
+  .rs { display:flex; align-items:center; margin-top:70px; padding-bottom:230px; }
+  .rs .el { border:3px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:26px; padding:30px 36px; font-size:42px; font-weight:800; text-align:center; min-width:320px; }
+  .rs .el span { display:block; font-size:28px; font-weight:600; color:var(--muted); margin-top:6px; }
+  .rs .kab2 { flex:1; height:10px; background:rgba(255,255,255,0.45); position:relative; }
+  .rs .kab2 b { position:absolute; left:50%; top:-58px; transform:translateX(-50%); font-size:30px; color:var(--muted); white-space:nowrap; font-weight:700; }
+  .rs .kab2 .gn { position:absolute; left:50%; top:-11px; width:32px; height:32px; border-radius:50%; background:var(--yellow); transform:translateX(-50%); box-shadow:0 0 24px rgba(250,204,21,0.7); }
+  .rs .kab2 .pion { position:absolute; left:50%; top:10px; width:8px; height:110px; background:var(--yellow); transform:translateX(-50%); }
+  .rs .kab2 .zs { position:absolute; left:50%; top:120px; transform:translateX(-50%); border:3px solid var(--yellow); background:rgba(250,204,21,0.10); box-shadow:0 0 50px rgba(250,204,21,0.25); border-radius:26px; padding:24px 34px; font-size:40px; font-weight:800; text-align:center; white-space:nowrap; }
+  .rs .kab2 .zs span { display:block; font-size:28px; font-weight:600; color:var(--muted); margin-top:6px; }
+
+</style>
+</head>
+<body>
+<!-- c01 -->
+<section class="slide" id="c01">
+  <div class="top"><div class="kicker">Poradnik serwisu Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <h1>Skaner Zebra<br><span class="hl">nie skanuje?</span></h1>
+      <div class="objawy">
+        <span>Brak wiązki</span>
+        <span>Pika, ale nie wpisuje</span>
+        <span>Nie czyta kodów QR</span>
+        <span>Rozłącza się</span>
+      </div>
+      <div class="liczba7">7 najczęstszych przyczyn</div>
+    </div>
+    <div class="duet">
+      <div class="photo"><img src="ds2208.jpg"></div>
+      <div class="photo"><img src="ds3608.jpg"></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zdjęcia: Zebra Technologies</div>
+</section>
+
+<!-- c02 -->
+<section class="slide" id="c02">
+  <div class="top"><div class="kicker">Przyczyna 1 · Kabel i zasilanie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <span class="badge">1. Kabel i zasilanie</span>
+      <h2 style="margin-top:26px">Brak wiązki po naciśnięciu spustu?</h2>
+      <ol class="steps">
+        <li><span>Wypnij i mocno dopnij kabel <b>przy rączce skanera</b></span></li>
+        <li><span>Dopnij wtyk USB <b>w komputerze</b></span></li>
+        <li><span>Podłącz prosto do portu w komputerze, <b>bez rozdzielacza (huba)</b></span></li>
+      </ol>
+    </div>
+    <div class="karta" style="width:760px"><img src="rys-usb.png" style="width:700px"><div class="podp">Skaner DS2208 podłączony kablem USB</div></div>
+  </div></div>
+  <div class="zrodlo">Rysunek: Zebra Technologies, DS2208 Quick Start Guide</div>
+</section>
+
+<!-- c03 -->
+<section class="slide" id="c03">
+  <div class="top"><div class="kicker">Przyczyna 1 · Sygnały skanera</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Co mówi skaner?</h2>
+    <div class="piki">
+      <div class="pik r">
+        <div class="tony"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><span class="led"></span></div>
+        <div class="t"><em>4 długie, niskie + czerwona dioda</em><b>Błąd transmisji</b><span>Kod odczytany, ale dane nie dotarły do komputera: luźny kabel albo złe ustawienie interfejsu</span></div>
+      </div>
+      <div class="pik">
+        <div class="tony"><i class="k hi"></i><i class="k hi"></i><i class="k hi"></i><i class="k hi"></i></div>
+        <div class="t"><em>4 krótkie, wysokie (skaner na USB)</em><b>Skaner jeszcze się nie uruchomił</b><span>Odczekaj kilka sekund i zeskanuj ponownie</span></div>
+      </div>
+    </div>
+    <div class="legenda">Wyżej na wykresie = wyższy dźwięk · dłuższy pasek = dłuższe piknięcie</div>
+  </div>
+  <div class="zrodlo">Źródło: instrukcje Zebra LS2208 i DS2208 (Beeper Definitions)</div>
+</section>
+
+<!-- c04 -->
+<section class="slide" id="c04">
+  <div class="top"><div class="kicker">Przyczyna 1 · Port RS-232</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Skaner na porcie <span class="hl">RS-232?</span></h2>
+    <p class="sub">Komputer zwykle nie zasila skanera przez port szeregowy. Do gniazda na kablu RS-232 podłącz zasilacz Zebry.</p>
+    <div class="rs">
+      <div class="el">Skaner</div>
+      <div class="kab2"><b>kabel RS-232</b><div class="gn"></div><div class="pion"></div><div class="zs">Zasilacz Zebry<span>do gniazda na kablu</span></div></div>
+      <div class="el">Komputer<span>port COM</span></div>
+    </div>
+    <p class="pod" style="margin-top:0">LS2208: przy RS-232 zasilacz zawsze · DS2208: gdy komputer nie zasila skanera</p>
+  </div>
+  <div class="zrodlo">Źródło: instrukcje Zebra LS2208 i DS2208 (Connecting an RS-232 Interface)</div>
+</section>
+
+<!-- c05 -->
+<section class="slide" id="c05">
+  <div class="top"><div class="kicker">Przyczyna 2 · Okienko skanera</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:80px;align-items:center">
+    <div style="flex:1;margin-top:-120px">
+      <span class="badge">2. Brudne okienko</span>
+      <h2 style="margin-top:26px">Łapie kod dopiero<br>za którymś razem?</h2>
+      <div class="objlist">
+        <span>Czyta tylko z bliska</span>
+        <span>Kod wchodzi za trzecim, piątym razem</span>
+        <span>Duże kody tak, małe nie</span>
+      </div>
+    </div>
+    <div class="lupa">
+      <div class="photo"><img src="ds2208.jpg"></div>
+      <div class="ring" style="left:203px;top:60px;width:230px;height:180px"></div>
+      <div class="tag" style="left:236px;top:262px">okienko</div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zdjęcie: Zebra Technologies (DS2208)</div>
+</section>
+
+<!-- c06 -->
+<section class="slide" id="c06">
+  <div class="top"><div class="kicker">Przyczyna 2 · Czyszczenie okienka</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div class="dwie">
+      <div class="kol ok">
+        <div class="naglowek">✓ Tak</div>
+        <ul class="list g">
+          <li><span><b>Miękka ściereczka</b><small>albo chusteczka do okularów</small></span></li>
+          <li><span><b>Lekko zwilżona</b><small>środkiem z instrukcji Twojego modelu</small></span></li>
+          <li><span><b>Okienko od razu osusz</b><small>suchą, miękką ściereczką</small></span></li>
+        </ul>
+      </div>
+      <div class="kol zle">
+        <div class="naglowek">✕ Nie</div>
+        <ul class="list r">
+          <li><span><b>Pryskanie płynem na skaner</b></span></li>
+          <li><span><b>Aceton</b></span></li>
+          <li><span><b>Paznokcie i twarde przedmioty</b></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="zrodlo">Źródło: instrukcje Zebra (Maintenance)</div>
+</section>
+
+<!-- c07 -->
+<section class="slide" id="c07">
+  <div class="top"><div class="kicker">Przyczyna 2 · Czym czyścić</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Alkohol? <span class="hl">Zależy od modelu</span></h2>
+    <table class="mtab">
+      <tr class="r"><td>DS2208, DS2278</td><td><span class="x">Alkohol zakazany</span><small>łagodny płyn do naczyń albo woda utleniona</small></td></tr>
+      <tr class="g"><td>LI2208, LI4278, DS3608, DS3678, DS4608, DS8178</td><td><span class="v">Alkohol izopropylowy 70% dozwolony</span><small>także gotowe nawilżone chusteczki</small></td></tr>
+      <tr><td>LS2208</td><td>Chusteczka zwilżona wodą z amoniakiem<small>wg instrukcji LS2208</small></td></tr>
+    </table>
+    <p class="pod" style="margin-top:30px"><b>Głęboko porysowane okienko</b> wymienisz w serwisie.</p>
+  </div>
+  <div class="zrodlo">Źródło: instrukcje Zebra (Approved Cleaning Agents / Known Harmful Ingredients)</div>
+</section>
+
+<!-- c08 -->
+<section class="slide" id="c08">
+  <div class="top"><div class="kicker">Przyczyna 3 · Kody QR</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <span class="badge">3. Nie czyta kodów QR</span>
+    <h2 style="margin-top:20px">Sprawdź litery w nazwie modelu</h2>
+    <div class="trzy">
+      <div class="tech"><div class="photo"><img src="ls2208.jpg"></div><div class="lit">LS</div><div class="co">laser · tylko kody 1D</div><div class="wynik">QR ✕</div></div>
+      <div class="tech"><div class="photo"><img src="li2208.jpg"></div><div class="lit">LI</div><div class="co">imager liniowy · tylko 1D</div><div class="wynik">QR ✕</div></div>
+      <div class="tech ok"><div class="photo"><img src="ds2208.jpg"></div><div class="lit">DS</div><div class="co">imager 2D · 1D i 2D</div><div class="wynik">QR ✓</div></div>
+    </div>
+  </div>
+  <div class="zrodlo">Zdjęcia: Zebra Technologies</div>
+</section>
+
+<!-- c09 -->
+<section class="slide" id="c09">
+  <div class="top"><div class="kicker">Przyczyna 3 · Symbologie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:flex-start">
+    <div style="flex:1">
+      <h2>DS2208: fabrycznie<br><span class="hl">włączone</span></h2>
+      <div class="sym">
+        <div>QR Code<em>włączony</em></div>
+        <div>Data Matrix<em>włączony</em></div>
+        <div>PDF417<em>włączony</em></div>
+        <div>GS1 DataBar<em>włączony</em></div>
+      </div>
+      <p class="pod">Nie wchodzą? Ktoś mógł je wyłączyć.</p>
+    </div>
+    <div style="width:820px;display:flex;flex-direction:column;gap:28px;margin-top:20px">
+      <div class="metoda"><div class="n">Sposób 1</div><b>Kod z instrukcji modelu</b><span>np. <code class="k">Enable QR Code</code> · <code class="k">Enable Data Matrix</code></span></div>
+      <div class="metoda"><div class="n">Sposób 2</div><b>Program Zebra 123Scan</b><div class="path" style="font-size:30px"><span>kreator konfiguracji</span><em>→</em><span>Symbologies</span></div></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Źródło: Zebra DS2208 Product Reference Guide (Symbology Parameter Defaults), dokumentacja 123Scan</div>
+</section>
+
+<!-- c10 -->
+<section class="slide" id="c10">
+  <div class="top"><div class="kicker">Przyczyna 3 · Kod z ekranu telefonu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:90px;align-items:center">
+    <div class="tel"><div class="ekran"><img src="qr-telefon.png"><span>jasność 100%</span></div><div class="slonce">☀</div></div>
+    <div style="flex:1">
+      <h2>Kod z telefonu nie wchodzi?</h2>
+      <ol class="steps">
+        <li><span><b>Rozjaśnij</b> ekran telefonu</span></li>
+        <li><span><b>Powiększ</b> kod na ekranie</span></li>
+      </ol>
+      <table class="mtab" style="margin-top:34px">
+        <tr><td>DS2208</td><td>czyta ekrany <b>bez specjalnego trybu</b></td></tr>
+        <tr><td>DS3608, DS4608, DS8178</td><td>tryb <code class="k">Mobile Phone/Display Mode</code><small>fabrycznie: Normal</small></td></tr>
+      </table>
+    </div>
+  </div></div>
+  <div class="zrodlo">Źródło: instrukcje Zebra DS2208, DS36X8, DS4608, DS8178</div>
+</section>
+
+<!-- c11 -->
+<section class="slide" id="c11">
+  <div class="top"><div class="kicker">Przyczyna 4 · Pika, ale nie wpisuje</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:26px;flex-shrink:0">
+      <div class="dymek">♪ pik!</div>
+      <div class="xls">
+        <div class="pasek">Excel · Arkusz1</div>
+        <table>
+          <tr><th></th><th>A</th><th>B</th></tr>
+          <tr><td>1</td><td class="akt kurs"></td><td></td></tr>
+          <tr><td>2</td><td></td><td></td></tr>
+          <tr><td>3</td><td></td><td></td></tr>
+        </table>
+      </div>
+    </div>
+    <div style="flex:1">
+      <span class="badge">4. Zły tryb USB</span>
+      <h2 style="margin-top:20px;font-size:62px">Zebra: skaner ustawiony na zły typ interfejsu</h2>
+      <div class="mode" style="grid-template-columns:1fr;gap:22px;margin-top:30px">
+        <div class="c on"><div class="m" style="font-size:42px">✓ Klawiatura USB</div><div class="w"><code class="k">USB Keyboard HID</code> · fabrycznie · Notatnik, Excel, przeglądarka</div></div>
+        <div class="c dim"><div class="m" style="font-size:42px">Port COM i tryby kasowe</div><div class="w">USB CDC Host, SNAPI, OPOS · tylko z programami, które ich wymagają</div></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Źródło: Zebra DS2208 Product Reference Guide (Troubleshooting, USB Device Type)</div>
+</section>
+
+<!-- c12 -->
+<section class="slide" id="c12">
+  <div class="top"><div class="kicker">Przyczyna 4 · Tryb klawiatury USB</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <h2>Przywróć tryb<br><span class="hl">klawiatury USB</span></h2>
+      <ol class="steps">
+        <li><span>Zeskanuj kod <code class="k">USB Keyboard HID</code> z instrukcji swojego modelu</span></li>
+        <li><span>Sprawdź, czy kabel <b>dobrze siedzi</b></span></li>
+      </ol>
+      <p class="pod">W LS2208 ten kod nazywa się <b>USB HID Keyboard</b>.</p>
+    </div>
+    <div class="karta" style="width:760px;padding:40px 40px 26px"><img src="kod-usb-hid.png" style="width:640px"><div class="podp">Kod z instrukcji Zebra DS2208</div></div>
+  </div></div>
+  <div class="zrodlo">Kod: Zebra DS2208 Quick Start Guide</div>
+</section>
+
+<!-- c13 -->
+<section class="slide" id="c13">
+  <div class="top"><div class="kicker">Przyczyna 4 · Enter po kodzie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div style="flex:1">
+      <h2>Kursor nie przeskakuje dalej?</h2>
+      <p class="sub" style="margin-top:16px">Brakuje Entera po kodzie.</p>
+      <div class="karta" style="width:820px;margin-top:30px;padding:34px 34px 20px"><img src="kod-add-enter.png" style="width:750px"><div class="podp">Kod z instrukcji Zebra DS2208 · w LS2208: „Enter Key (Carriage Return/Line Feed)”</div></div>
+      <div class="path" style="font-size:32px;margin-top:30px"><span>123Scan</span><em>→</em><span>kreator konfiguracji</span><em>→</em><span>Modify Data</span></div>
+    </div>
+    <div class="note">
+      <div class="pasek">Notatnik</div>
+      <pre>5901234123457<i>⏎</i>
+5901234123464<i>⏎</i>
+5901234123471<i>⏎</i>
+|</pre>
+    </div>
+  </div></div>
+  <div class="zrodlo">Kod: Zebra DS2208 Quick Start Guide · 123Scan: dokumentacja Zebra</div>
+</section>
+
+<!-- c14 -->
+<section class="slide" id="c14">
+  <div class="top"><div class="kicker">Przyczyna 4 · Polskie znaki</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Dziwne znaki zamiast liter i cyfr?</h2>
+    <div class="uklad">
+      <div class="u r"><div class="n">Skaner</div><b>US English</b><div class="pod" style="margin-top:6px">fabrycznie</div></div>
+      <div class="ne">≠</div>
+      <div class="u"><div class="n">Windows</div><b>Polski</b></div>
+    </div>
+    <div class="path" style="margin-top:40px"><span>Instrukcja skanera</span><em>→</em><span>Country Codes</span><em>→</em><span>Polish (214)</span></div>
+    <p class="pod" style="margin-top:26px">Polskiego układu <b>nie mają</b> LI4278 i starsze LS2208. Tam instrukcja zaleca emulację klawiatury numerycznej (<b>Keypad Emulation</b>).</p>
+  </div>
+  <div class="zrodlo">Źródło: instrukcje Zebra DS2208, LS2208, LI4278 (Country Codes)</div>
+</section>
+
+<!-- c15 -->
+<section class="slide" id="c15">
+  <div class="top"><div class="kicker">Przyczyna 5 · Skanery bezprzewodowe</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:center">
+    <div class="photo" style="width:600px;height:560px"><img src="li4278.jpg"></div>
+    <div style="flex:1">
+      <span class="badge">5. Bluetooth</span>
+      <h2 style="margin-top:20px;font-size:62px">Parowanie z podstawką</h2>
+      <ol class="steps" style="margin-top:24px">
+        <li><span>Zeskanuj <b>kod parowania z naklejki</b> na podstawce</span></li>
+        <li><span>W wielu modelach wystarczy <b>włożyć skaner</b> do podstawki</span></li>
+      </ol>
+      <table class="mtab" style="margin-top:24px">
+        <tr><td>niski → wysoki</td><td><span class="v">Połączono</span></td></tr>
+        <tr><td>wysoki → niski</td><td>Rozłączono</td></tr>
+        <tr><td>długi niski → długi wysoki</td><td>Poza zasięgiem albo podstawka bez zasilania</td></tr>
+      </table>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zdjęcie i sygnały: Zebra Technologies (LI4278, DS2278, DS3678)</div>
+</section>
+
+<!-- c16 -->
+<section class="slide" id="c16">
+  <div class="top"><div class="kicker">Przyczyna 5 · Rozłączanie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:flex-start">
+    <div style="flex:1">
+      <h2 style="font-size:62px">Skaner sam się rozłącza?</h2>
+      <div class="pik r" style="grid-template-columns:330px 1fr;margin-top:34px;padding:26px 30px">
+        <div class="tony" style="height:100px"><i class="k hi"></i><i class="k hi"></i><i class="k hi"></i><i class="k hi"></i></div>
+        <div class="t"><em>4 krótkie, wysokie</em><b>Słaba bateria</b><span>po puszczeniu spustu · naładuj w podstawce</span></div>
+      </div>
+      <p class="pod" style="margin-top:30px">Zasięg skracają <b>regały, ściany</b> i inne urządzenia radiowe, np. <b>Wi-Fi</b>.</p>
+    </div>
+    <div style="width:760px">
+      <div class="pod" style="margin-top:0;font-weight:700;color:#fff;font-size:32px">Zasięg wg Zebry (otwarta przestrzeń)</div>
+      <table class="mtab" style="margin-top:10px">
+        <tr><td>DS2278</td><td>min. 10 m<small>z podstawką CR2278 do 100 m</small></td></tr>
+        <tr><td>DS3678</td><td>do 100 m</td></tr>
+        <tr><td>DS8178</td><td>min. 100 m</td></tr>
+        <tr><td>LI4278</td><td>min. 135 m</td></tr>
+      </table>
+    </div>
+  </div></div>
+  <div class="zrodlo">Źródło: instrukcje Zebra DS2278, DS36X8, DS8178, LI4278</div>
+</section>
+
+<!-- c17 -->
+<section class="slide" id="c17">
+  <div class="top"><div class="kicker">Przyczyna 5 · Windows</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2 style="font-size:62px">Skaner znika po uśpieniu komputera?</h2>
+    <div class="path" style="font-size:32px;margin-top:26px"><span>Menedżer urządzeń</span><em>→</em><span>Kontrolery uniwersalnej magistrali szeregowej</span><em>→</em><span>Główny koncentrator USB</span><em>→</em><span>Właściwości</span></div>
+    <div class="okno" style="margin-top:34px">
+      <div class="tyt">Właściwości: Główny koncentrator USB</div>
+      <div class="zakl"><span>Ogólne</span><span>Sterownik</span><span>Szczegóły</span><span>Zdarzenia</span><span class="on">Zarządzanie energią</span></div>
+      <div class="tresc"><div class="uwaga" style="display:flex;gap:20px;align-items:flex-start"><div class="cb"></div><p>Zezwalaj komputerowi na wyłączanie tego urządzenia<br>w celu oszczędzania energii</p></div></div>
+    </div>
+    <p class="pod" style="margin-top:26px">Odznacz dla każdego głównego koncentratora USB · Także: Opcje zasilania → Ustawienia USB → <b>selektywne wstrzymywanie USB: wyłączone</b></p>
+  </div>
+  <div class="zrodlo">Okno poglądowe · źródła: Microsoft, Zebra (artykuły 000018178, 000018492)</div>
+</section>
+
+<!-- c18 -->
+<section class="slide" id="c18">
+  <div class="top"><div class="kicker">Przyczyna 6 · Błędna konfiguracja</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <span class="badge">6. Reset do ustawień fabrycznych</span>
+      <h2 style="margin-top:20px">Nic nie pomogło?</h2>
+      <p class="sub">Albo ktoś przypadkiem zeskanował kod konfiguracyjny. Zeskanuj z instrukcji kod <b style="color:#fff">Set Factory Defaults</b>.</p>
+      <p class="pod" style="margin-top:30px"><b>Restore Defaults</b> wraca do ustawień zapisanych przez użytkownika · starsze LS2208: <b>Set All Defaults</b></p>
+    </div>
+    <div class="karta" style="width:560px;padding:44px 40px 26px"><img src="kod-set-factory-defaults.png" style="width:420px"><div class="podp">Kod z instrukcji Zebra DS2208</div></div>
+  </div></div>
+  <div class="zrodlo">Kod: Zebra DS2208 Quick Start Guide</div>
+</section>
+
+<!-- c19 -->
+<section class="slide" id="c19">
+  <div class="top"><div class="kicker">Przyczyna 6 · Po resecie</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <h2>Po resecie ustaw ponownie</h2>
+    <div class="check">
+      <div><i>✓</i>Enter po kodzie<span>kod „Add Enter Key”</span></div>
+      <div><i>✓</i>Układ klawiatury<span>Polish (214)</span></div>
+      <div><i>✓</i>Parowanie z podstawką<span>skanery bezprzewodowe</span></div>
+      <div><i>✓</i>Tryb USB<span>fabrycznie: klawiatura</span></div>
+    </div>
+    <p class="pod" style="margin-top:30px">Reset nie zmienia oprogramowania skanera (firmware), tylko ustawienia.</p>
+  </div>
+</section>
+
+<!-- c20 -->
+<section class="slide" id="c20">
+  <div class="top"><div class="kicker">Dotyczy skanerów Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:70px;align-items:center">
+    <div style="flex:1">
+      <div class="grp"><h4>Przewodowe</h4><div class="gm"><span>LS2208</span><span>LI2208</span><span>DS2208</span><span>DS4608</span><span>DS8108</span><span>DS3608</span></div></div>
+      <div class="grp" style="margin-top:46px"><h4>Bezprzewodowe</h4><div class="gm zt"><span>LI4278</span><span>LS4278</span><span>DS2278</span><span>DS6878</span><span>DS8178</span><span>DS3678</span></div></div>
+    </div>
+    <div class="mfoto">
+      <div class="photo"><img src="ls2208.jpg"></div>
+      <div class="photo"><img src="ds2208.jpg"></div>
+      <div class="photo"><img src="ds3608.jpg"></div>
+      <div class="photo"><img src="ds8178.jpg"></div>
+    </div>
+  </div></div>
+  <div class="zrodlo">Zdjęcia: Zebra Technologies</div>
+</section>
+
+<!-- c21 -->
+<section class="slide" id="c21">
+  <div class="top"><div class="kicker">Przyczyna 7 · Usterka sprzętu</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body"><div class="row" style="gap:60px;align-items:flex-start">
+    <div style="flex:1">
+      <span class="badge r">7. Kiedy serwis?</span>
+      <div class="serw">
+        <div>Brak wiązki mimo sprawnego kabla i resetu</div>
+        <div>Pęknięty spust</div>
+        <div>Kontakt z cieczą</div>
+        <div>Głęboko porysowane okienko</div>
+      </div>
+    </div>
+    <div class="warn a" style="width:700px;margin-top:70px">
+      <div class="tag2" style="background:var(--amber)">Podstawka</div>
+      <b style="display:block;font-size:46px;margin-top:18px;line-height:1.2">Stała czerwona dioda to nie ładowanie</b>
+      <p class="pod" style="font-size:30px">Zależnie od modelu: bateria do wymiany, wstępne ładowanie albo błąd. <b>Najpierw sprawdź baterię.</b></p>
+    </div>
+  </div></div>
+  <div class="zrodlo">Źródło: instrukcje Zebra DS2278, DS36X8, DS8178, LI4278 (LED Definitions)</div>
+</section>
+
+<!-- c22 -->
+<section class="slide" id="c22">
+  <div class="top"><div class="kicker">Autoryzowany serwis Zebra</div><div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div></div>
+  <div class="body">
+    <div style="margin-left:auto;width:820px;display:flex;flex-direction:column;gap:26px">
+      <div class="kafel on">
+        <div class="kt">Serwis skanerów Zebra</div>
+        <ul class="list">
+          <li><span>Wymiana okienka i modułu skanującego</span></li>
+          <li><span>Naprawa elektroniki i spustu</span></li>
+          <li><span>Odbiór kurierem z całej Polski</span></li>
+          <li><span>Wycena przed naprawą</span></li>
+        </ul>
+      </div>
+      <div style="display:flex;gap:20px;align-items:center"><div class="url">serwis-zebry.pl</div><div class="linkopis">Link masz w opisie ↓</div></div>
+      <p class="instr">Instrukcje po polsku: <b>DS2208, LS2208, LI4278, DS2278, DS3608</b><br><b style="color:#fff;font-size:32px">+48 601 619 898</b></p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

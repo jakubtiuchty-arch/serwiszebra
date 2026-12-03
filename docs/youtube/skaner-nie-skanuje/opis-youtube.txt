@@ -1,0 +1,37 @@
+Gdy skaner kodów kreskowych Zebra nie skanuje, przyczyną jest najczęściej luźny kabel (4 długie, niskie piknięcia i czerwona dioda to błąd transmisji), brudne okienko, skaner 1D (seria LS i LI) przy kodzie QR, wyłączona symbologia, zły tryb USB zamiast klawiatury (USB Keyboard HID), brak Entera po kodzie, inny układ klawiatury niż w Windows, rozłączający się Bluetooth albo błędna konfiguracja, którą usuwa kod Set Factory Defaults z instrukcji skanera.
+
+🔧 AUTORYZOWANY SERWIS SKANERÓW ZEBRA:
+Wymiana okienka i modułu skanującego, naprawa elektroniki i spustu, odbiór kurierem z całej Polski, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-skanerow-zebra
+
+📖 Pełny poradnik diagnostyczny z tabelami sygnałów:
+https://www.serwis-zebry.pl/blog/skaner-zebra-nie-skanuje-diagnostyka-rozwiazania
+
+📚 Więcej poradników:
+• Parowanie skanera Bluetooth Zebra: https://www.serwis-zebry.pl/blog/parowanie-skanera-bluetooth-zebra-poradnik
+• Kody QR i Data Matrix – włączanie symbologii: https://www.serwis-zebry.pl/blog/skaner-zebra-kody-2d-qr-datamatrix-wlaczanie-symbologii
+• Enter lub Tab po skanie – konfiguracja kodami: https://www.serwis-zebry.pl/blog/konfiguracja-skanera-zebra-kodami-kreskowymi-enter-tab
+
+📘 Instrukcje skanerów po polsku:
+• DS2208: https://www.serwis-zebry.pl/instrukcje/zebra-ds2208/instrukcja-po-polsku
+• LS2208: https://www.serwis-zebry.pl/instrukcje/zebra-ls2208/instrukcja-po-polsku
+• LI4278: https://www.serwis-zebry.pl/instrukcje/zebra-li4278/instrukcja-po-polsku
+• DS2278: https://www.serwis-zebry.pl/instrukcje/zebra-ds2278/instrukcja-po-polsku
+• DS3608: https://www.serwis-zebry.pl/instrukcje/zebra-ds3608xr/instrukcja-po-polsku
+
+⏱️ Rozdziały:
+00:00 Skaner Zebra nie skanuje – 1. Kabel, zasilanie RS-232 i sygnały dźwiękowe
+00:43 2. Brudne okienko – czym czyścić (alkohol zależy od modelu)
+01:11 3. Nie czyta kodów QR – LS i LI (1D) a DS (2D), symbologie, ekran telefonu
+01:53 4. Pika, ale nie wpisuje – tryb USB, Enter po kodzie, polskie znaki
+02:38 5. Skanery bezprzewodowe – parowanie, bateria, zasięg, oszczędzanie energii USB
+03:16 6. Reset do ustawień fabrycznych (Set Factory Defaults)
+03:34 7. Kiedy serwis – usterka sprzętu, czerwona dioda na podstawce
+
+📱 Dotyczy skanerów Zebra:
+Przewodowe: LS2208, LI2208, DS2208, DS4608, DS8108, DS3608.
+Bezprzewodowe: LI4278, LS4278, DS2278, DS6878, DS8178, DS3678.
+
+Źródła: instrukcje Zebra (Product Reference Guide i Quick Start Guide) LS2208, DS2208, DS2278, LI4278, DS36X8, DS4608, DS8178, dokumentacja 123Scan, artykuły Zebra 000018178 i 000018492. Zdjęcia, rysunek i kody kreskowe: Zebra Technologies.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.

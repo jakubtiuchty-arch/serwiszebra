@@ -1,0 +1,200 @@
+{
+  "tytul": "Skaner Zebra nie skanuje – 7 najczęstszych przyczyn",
+  "uwagi": "Materiał Jakuba (3.12.2026, s01–s08) sprawdzony z wpisem skaner-zebra-nie-skanuje-diagnostyka-rozwiazania i instrukcjami Zebry (PRG/QSG LS2208, DS2208, DS2278, LI4278, DS36X8, DS8178, DS4608): błąd transmisji = 4 długie niskie piknięcia, czyszczenie wg modelu (w DS2208/DS2278 alkohol zakazany), symbologie 2D w DS2208 fabrycznie włączone, DS2208 bez trybu ekranu telefonu, kody USB Keyboard HID / Add Enter Key / Set Factory Defaults, słaba bateria = 4 krótkie wysokie, stała czerwona na podstawce ≠ ładowanie; bez ścieżki 123Scan Actions → Load Defaults; bez sklepu (sklep nie sprzedaje skanerów, kabli ani baterii do skanerów) i bez cen (sprzeczne ceny na stronie). Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×. Zdjęcia, rysunek i kody: Zebra Technologies.",
+  "koniec": 249.39,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "baner": {
+    "plansza": "c05.png",
+    "start": 1.0,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 8.37,
+      "plansza": "c01.png",
+      "tekst": "Czy twój skaner Zebra przestał skanować, pika, ale nie wpisuje kodu, albo nie czyta kodów QR? Zobacz siedem najczęstszych przyczyn i jak je usunąć.",
+      "tekstOd": 0.0,
+      "tekstDo": 8.22
+    },
+    {
+      "od": 8.37,
+      "do": 19.34,
+      "plansza": "c02.png",
+      "tekst": "Zacznij od najprostszego. Brak wiązki po naciśnięciu spustu? Wypnij i mocno dopnij kabel przy rączce skanera i w komputerze. Podłącz go prosto do portu USB w komputerze, bez rozdzielacza.",
+      "tekstOd": 8.72,
+      "tekstDo": 19.19
+    },
+    {
+      "od": 19.34,
+      "do": 35.86,
+      "plansza": "c03.png",
+      "tekst": "Cztery długie, niskie piknięcia i czerwona dioda to błąd transmisji: skaner odczytał kod, ale nie przesłał danych. Zwykle winny jest luźny kabel albo złe ustawienie interfejsu. Cztery krótkie, wysokie piknięcia w skanerze na USB znaczą, że jeszcze się nie uruchomił. Odczekaj kilka sekund.",
+      "tekstOd": 19.69,
+      "tekstDo": 35.71
+    },
+    {
+      "od": 35.86,
+      "do": 43.72,
+      "plansza": "c04.png",
+      "tekst": "Masz skaner na porcie szeregowym RS-232? Komputer zwykle go nie zasila, więc do gniazda na kablu trzeba podłączyć zasilacz Zebry.",
+      "tekstOd": 36.21,
+      "tekstDo": 43.57
+    },
+    {
+      "od": 43.72,
+      "do": 51.97,
+      "plansza": "c05.png",
+      "tekst": "Skaner świeci, ale łapie kod dopiero za którymś razem albo tylko z bliska? Obejrzyj okienko. Kurz i tłuste ślady mocno osłabiają odczyt.",
+      "tekstOd": 44.07,
+      "tekstDo": 51.82
+    },
+    {
+      "od": 51.97,
+      "do": 61.13,
+      "plansza": "c06.png",
+      "tekst": "Przetrzyj je miękką ściereczką albo chusteczką do okularów, lekko zwilżoną środkiem z instrukcji twojego modelu. Nigdy nie pryskaj płynem na skaner i nie używaj acetonu.",
+      "tekstOd": 52.32,
+      "tekstDo": 60.98
+    },
+    {
+      "od": 61.13,
+      "do": 71.46,
+      "plansza": "c07.png",
+      "tekst": "Uważaj z alkoholem. W części modeli, na przykład w DS2208, Zebra go zakazuje i zaleca łagodny płyn do naczyń. Głęboko porysowane okienko wymienisz w serwisie.",
+      "tekstOd": 61.48,
+      "tekstDo": 71.31
+    },
+    {
+      "od": 71.46,
+      "do": 85.26,
+      "plansza": "c08.png",
+      "tekst": "Skaner czyta zwykłe kody kreskowe, ale ignoruje kody QR? Sprawdź litery w nazwie modelu. LS to skaner laserowy, a LI liniowy. Oba czytają tylko kody jednowymiarowe, więc kodu QR nie odczytają. To nie awaria.",
+      "tekstOd": 71.81,
+      "tekstDo": 85.11
+    },
+    {
+      "od": 85.26,
+      "do": 101.82,
+      "plansza": "c09.png",
+      "tekst": "Skanery DS czytają też kody QR, Data Matrix i PDF417. W popularnym DS2208 są włączone fabrycznie. Jeśli nie wchodzą, ktoś mógł je wyłączyć. Włączysz je kodem z instrukcji albo w programie Zebra 123Scan, w zakładce symbologii.",
+      "tekstOd": 85.61,
+      "tekstDo": 101.67
+    },
+    {
+      "od": 101.82,
+      "do": 113.36,
+      "plansza": "c10.png",
+      "tekst": "Kod z ekranu telefonu nie wchodzi? Rozjaśnij wyświetlacz i powiększ kod. DS2208 czyta ekrany bez specjalnego trybu, a w części modeli możesz dodatkowo włączyć tryb odczytu z ekranu telefonu.",
+      "tekstOd": 102.17,
+      "tekstDo": 113.21
+    },
+    {
+      "od": 113.36,
+      "do": 124.56,
+      "plansza": "c11.png",
+      "tekst": "Skaner pika jak przy dobrym odczycie, ale w Excelu albo w programie magazynowym nic się nie pojawia? Zebra wskazuje wtedy zły typ interfejsu. Do większości programów skaner musi działać jako klawiatura USB.",
+      "tekstOd": 113.71,
+      "tekstDo": 124.41
+    },
+    {
+      "od": 124.56,
+      "do": 134.88,
+      "plansza": "c12.png",
+      "tekst": "Skaner mógł zostać przełączony w tryb wirtualnego portu COM albo w inny tryb dla programów kasowych. Zeskanuj z instrukcji kod trybu klawiatury USB i sprawdź, czy kabel dobrze siedzi.",
+      "tekstOd": 124.91,
+      "tekstDo": 134.73
+    },
+    {
+      "od": 134.88,
+      "do": 146.01,
+      "plansza": "c13.png",
+      "tekst": "Kod wpisuje się do pola, ale kursor nie przeskakuje dalej? Brakuje Entera po kodzie. Zeskanuj z instrukcji kod dodający Enter albo ustaw go w programie 123Scan, w kreatorze konfiguracji.",
+      "tekstOd": 135.23,
+      "tekstDo": 145.86
+    },
+    {
+      "od": 146.01,
+      "do": 158.28,
+      "plansza": "c14.png",
+      "tekst": "Zamiast polskich liter albo cyfr pojawiają się dziwne znaki? Ustaw w skanerze ten sam układ klawiatury co w Windows. W nowszych skanerach kod dla Polski znajdziesz na liście kodów krajów. Starsze modele polskiego układu nie mają.",
+      "tekstOd": 146.36,
+      "tekstDo": 158.13
+    },
+    {
+      "od": 158.28,
+      "do": 172.55,
+      "plansza": "c15.png",
+      "tekst": "W skanerach bezprzewodowych najczęstsze są dwa problemy: brak parowania z podstawką albo rozłączanie. Zeskanuj kod parowania z naklejki na podstawce. W wielu modelach wystarczy też włożyć do niej skaner. Sygnał niski, wysoki oznacza, że połączenie jest gotowe.",
+      "tekstOd": 158.63,
+      "tekstDo": 172.4
+    },
+    {
+      "od": 172.55,
+      "do": 184.76,
+      "plansza": "c16.png",
+      "tekst": "Skaner sam się rozłącza? Cztery krótkie, wysokie piknięcia po puszczeniu spustu oznaczają słabą baterię. Naładuj ją w podstawce. Zasięg skracają też regały, ściany i inne urządzenia radiowe, na przykład Wi-Fi.",
+      "tekstOd": 172.9,
+      "tekstDo": 184.61
+    },
+    {
+      "od": 184.76,
+      "do": 196.24,
+      "plansza": "c17.png",
+      "tekst": "Gdy skaner znika po uśpieniu komputera, wyłącz w Windows oszczędzanie energii dla portów USB. Zrobisz to w Menedżerze urządzeń, we właściwościach głównego koncentratora USB, na karcie Zarządzanie energią.",
+      "tekstOd": 185.11,
+      "tekstDo": 196.09
+    },
+    {
+      "od": 196.24,
+      "do": 204.63,
+      "plansza": "c18.png",
+      "tekst": "Nic nie pomogło albo ktoś przypadkiem zeskanował kod konfiguracyjny? Przywróć ustawienia fabryczne. Zeskanuj z instrukcji kod przywracania ustawień fabrycznych.",
+      "tekstOd": 196.59,
+      "tekstDo": 204.48
+    },
+    {
+      "od": 204.63,
+      "do": 214.33,
+      "plansza": "c19.png",
+      "tekst": "Reset nie zmienia oprogramowania skanera, tylko jego ustawienia. Potem ustaw ponownie Enter po kodzie i układ klawiatury, a skaner bezprzewodowy może wymagać ponownego sparowania.",
+      "tekstOd": 204.98,
+      "tekstDo": 214.18
+    },
+    {
+      "od": 214.33,
+      "do": 218.87,
+      "plansza": "c20.png",
+      "tekst": "Te kroki działają w skanerach widocznych na ekranie, od przewodowych po bezprzewodowe.",
+      "tekstOd": 214.68,
+      "tekstDo": 218.72
+    },
+    {
+      "od": 218.87,
+      "do": 230.71,
+      "plansza": "c21.png",
+      "tekst": "Kiedy potrzebny jest serwis? Gdy mimo sprawnego kabla i resetu nie ma wiązki, pękł spust albo skaner miał kontakt z cieczą. Stała czerwona dioda na podstawce to nie ładowanie. Najpierw sprawdź baterię.",
+      "tekstOd": 219.22,
+      "tekstDo": 230.56
+    },
+    {
+      "od": 230.71,
+      "do": 249.39,
+      "plansza": "c22.png",
+      "tekst": "Okienko, moduł skanujący i elektronikę naprawisz w naszym autoryzowanym serwisie Zebra, z odbiorem kurierem z całej Polski i wyceną przed naprawą. Wejdź na serwis-zebry.pl. Link masz w opisie. Znajdziesz tam też instrukcje skanerów po polsku.",
+      "tekstOd": 231.06,
+      "tekstDo": 244.39
+    }
+  ]
+}

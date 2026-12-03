@@ -146,6 +146,17 @@
     "150 procent": "sto pięćdziesiąt procent",
     "RAM": "ram",
     "FIPS": "fips",
-    "70%": "siedemdziesiąt procent"
+    "70%": "siedemdziesiąt procent",
+    "123Scan": "jeden dwa trzy skan",
+    "Data Matrix": "data matriks",
+    "PDF417": "pe de ef czterysta siedemnaście",
+    "RS-232": "er es dwieście trzydzieści dwa",
+    "LS": "el es",
+    "LI": "el i",
+    "DS": "de es",
+    "COM": "kom",
+    "Excelu": "Ekscelu",
+    "Entera": "entera",
+    "Enter": "enter"
   }
 }
