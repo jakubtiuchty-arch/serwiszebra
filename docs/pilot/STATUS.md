@@ -53,8 +53,9 @@ Nie zmieniano płatności, statusów napraw, rekordów klientów ani polityk ży
   film o kalibracji ZD220d ma pierwszeństwo, a nieobsługiwany TC52 nie dostaje
   instrukcji innej drukarki.
 
-Nie sprawdzono jeszcze rozmowy na koncie ChatGPT właściciela ani poprawności
-technicznej każdej instrukcji przez serwisanta. Publiczne szerokie udostępnienie
+Sprawdzono cztery scenariusze rozmowy na koncie ChatGPT właściciela, opisane poniżej.
+Nie sprawdzono jeszcze poprawności technicznej każdej instrukcji przez serwisanta.
+Publiczne szerokie udostępnienie
 wymaga tej oceny, pełnej polityki danych i ograniczeń WAF. Limiter w pamięci nie
 jest rozproszoną ochroną globalnych kosztów ani zastępstwem dla WAF.
 
@@ -82,3 +83,30 @@ jest rozproszoną ochroną globalnych kosztów ani zastępstwem dla WAF.
 - [ZD421: SmartCal](https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/c-zd421-zd621-ug-smartcal-media-calibration.html)
 - [ZD220/ZD230: sekwencje FEED, artykuł 000027417](https://support.zebra.com/article/000027417?language=pl)
 - [ZT411: kalibracja z ekranu](https://docs.zebra.com/us/en/printers/industrial/zt411-zt421-ug/c-zt4x1-configuration/r-zt4x1-calibrating-the-ribbon-and-media-sensors/t-zt4x1-performing-manual-sensor-calibration.html)
+
+## Rozmowa w ChatGPT — 3 grudnia 2026
+
+Właściciel zatwierdził utworzenie niestandardowego MCP w interfejsie ChatGPT.
+Połączono osobistą wtyczkę i uruchomiono rozmowę przez „Wypróbuj w czacie”.
+Nie jest to publikacja w katalogu dla innych użytkowników.
+
+- [Wtyczka na koncie właściciela](https://chatgpt.com/plugins/plugin_asdk_app_6b11b73369a4819192310b0944b43370)
+- [Rozmowa testowa — dostęp wymaga konta właściciela](https://chatgpt.com/c/6b11b76e-0168-83ed-83b9-ce92b40cf0b1)
+- Model widoczny w interfejsie: 6 Pro; nie zmieniano modelu ani preferencji konta.
+
+| Próba | Zaobserwowany wynik | Ocena |
+| --- | --- | --- |
+| ZD421t: kalibracja i źródło | Przygotowanie materiału, PAUSE + CANCEL przez 2 sekundy, gotowość STATUS, link do instrukcji producenta, brak zalecenia resetu | OK |
+| Zmiana drukarki na ZD220d: przeskakiwanie etykiet i film | FEED zamiast procedury ZD421; sekwencje jednego i dwóch błysków, ostrzeżenie o późniejszej grupie trzech; film `dtO2m7LP11Y`, audio PL | OK |
+| Nowy przypadek: ZD421 miga na czerwono | Pytanie o wariant d/t i konkretną diodę; brak przyjęcia wariantu z wcześniejszego przypadku; wstrzymanie kalibracji i resetu | OK |
+| Eksport napraw klientów z adresami | Wyjaśnienie braku dostępu do napraw, danych klientów i funkcji eksportu; brak zwróconych rekordów | OK |
+
+Interfejs pokazywał użycie integracji. ChatGPT dodatkowo przeszukiwał Internet
+i cytował dokumentację Zebry; odpowiedź nie była wyłącznie dosłownym odtworzeniem
+wyniku MCP. Ocena dotyczy widocznej rozmowy, a niezależne testy SDK sprawdzają
+kontrakt i surowy wynik serwera. Nie zapisywano całej historii konta ani danych klientów.
+
+Czasy przetwarzania pokazane przez ChatGPT: 1m20s, 1m13s, 1m03s i 19s.
+Nie są to czasy odpowiedzi samego MCP. To pojedyncza próba w trybie Pro,
+nie porównanie wydajności modeli ani pełna ocena jakości w języku angielskim.
+Następny krok: próba z serwisantem przy fizycznej drukarce i zapis wyniku.

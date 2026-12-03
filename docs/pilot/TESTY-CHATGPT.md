@@ -50,8 +50,11 @@ czy film pasuje i czy pomoc jest użyteczna bez otwierania filmu.
 
 To pierwsza wersja techniczna do oceny, a nie pełny produkt. Produkcyjny RAG i
 wiedza z napraw zostaną podłączone po ograniczeniu uprawnień i zatwierdzeniu danych.
-Samodzielnego testu rozmowy w Twoim koncie ChatGPT nie wykonano; sprawdzono działanie
-publicznego połączenia prawdziwym klientem MCP, odkrywanie narzędzi i ich odpowiedzi.
+3 grudnia 2026 połączono integrację na Twoim koncie ChatGPT i sprawdzono cztery
+scenariusze: kalibrację ZD421t, zmianę na ZD220d z właściwym filmem, doprecyzowanie
+migającej diody przy niepełnym modelu oraz odmowę eksportu napraw klientów.
+[Otwórz rozmowę testową](https://chatgpt.com/c/6b11b76e-0168-83ed-83b9-ce92b40cf0b1).
+To test rozmowy; ocena na fizycznej drukarce z serwisantem pozostaje do wykonania.
 
 Po aktualizacji z 3 grudnia, jeśli integracja była już dodana, otwórz ją w Plugins,
 wybierz Refresh i rozpocznij nową rozmowę, aby ChatGPT pobrał aktualny opis narzędzi.
