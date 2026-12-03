@@ -110,3 +110,16 @@ Czasy przetwarzania pokazane przez ChatGPT: 1m20s, 1m13s, 1m03s i 19s.
 Nie są to czasy odpowiedzi samego MCP. To pojedyncza próba w trybie Pro,
 nie porównanie wydajności modeli ani pełna ocena jakości w języku angielskim.
 Następny krok: próba z serwisantem przy fizycznej drukarce i zapis wyniku.
+
+## Wynik zgłoszony przez właściciela
+
+Właściciel przekazał, że testy przeszły bez problemu, i wskazał rodziny ZD421
+oraz GK420. Nie podał jeszcze wariantów d/t, warunków prób ani nie potwierdził,
+czy obejmowały wykonanie czynności na urządzeniach. To zgłoszony wynik,
+nie pełna akceptacja techniczna wszystkich scenariuszy.
+
+Kontrola publicznego MCP po tym zgłoszeniu: ZD421 bez końcówki wymaga
+doprecyzowania, a GK420 zwraca `insufficient_evidence`, bez instrukcji i źródeł,
+ponieważ nie należy do zakresu pilotażu. Jeśli rozmowa zawierała instrukcję GK420,
+jej pochodzenie wymaga sprawdzenia; sama poprawna odpowiedź ChatGPT nie potwierdza
+obsługi tego modelu przez MCP. Statusu zatwierdzenia korpusu nie zmieniono.
