@@ -32,6 +32,12 @@ klimat taki, do czego to urządzenie się nadaje. Użyj bardziej three.js — wy
 - Render bez MSAA (z multisamplingiem bloom dawał czarny kadr, a głębia ostrości — artefakty w snopach), krawędzie
   wygładza SMAA. Wiązki jako wstęgi zwrócone do kamery (walec patrzący wzdłuż osi był niewidoczny).
 
+### Stan (3.12.2026) — wstrzymana
+
+Jakub o wersji 2: „Nie, to jest lipa, ale na razie to zostawiamy”. Film nie jest wgrany i nie wgrywać go bez nowej
+decyzji Jakuba. Przed kolejnym podejściem zapytać, co konkretnie nie gra. Obie wersje (studio i świat 3D) opierają się
+na płaskich zdjęciach producenta wstawionych w scenę, więc to może być ograniczenie samego podejścia.
+
 ## Sceny
 
 | # | Lektor | Obraz / plansza | Źródło |
