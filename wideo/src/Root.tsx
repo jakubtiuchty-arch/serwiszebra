@@ -25,6 +25,7 @@ import firmwareZebra from '../../docs/youtube/firmware-zebra/sceny.json'
 import ribbonOut from '../../docs/youtube/ribbon-out/sceny.json'
 import shortFirmware from '../../docs/youtube/short-firmware-zebra/sceny.json'
 import czyszczenieGlowicy from '../../docs/youtube/czyszczenie-glowicy/sceny.json'
+import shortCzyszczenie from '../../docs/youtube/short-czyszczenie-glowicy/sceny.json'
 
 const FPS = 30
 
@@ -51,6 +52,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
   { id: 'Short-Sterowniki-Windows11', katalog: 'short-sterowniki-windows-11', dane: shortSterowniki, pionowy: true },
   { id: 'Short-FirmwareZebra', katalog: 'short-firmware-zebra', dane: shortFirmware, pionowy: true },
+  { id: 'Short-CzyszczenieGlowicy', katalog: 'short-czyszczenie-glowicy', dane: shortCzyszczenie, pionowy: true },
 ]
 
 export const Root: React.FC = () => (

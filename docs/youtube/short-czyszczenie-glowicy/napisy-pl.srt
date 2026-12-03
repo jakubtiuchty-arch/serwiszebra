@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:01,782
+Czy czyścisz głowicę drukarki Zebra?
+
+2
+00:00:01,832 --> 00:00:05,600
+Uważaj na trzy błędy, przez które zamiast ją uratować, możesz ją zniszczyć.
+
+3
+00:00:06,150 --> 00:00:09,408
+Błąd pierwszy: alkohol 70% z apteki albo woda.
+
+4
+00:00:09,458 --> 00:00:15,449
+Używaj wyłącznie alkoholu izopropylowego 99%: prawie nie zawiera wody i nie zostawia
+
+5
+00:00:15,499 --> 00:00:15,880
+osadu.
+
+6
+00:00:16,430 --> 00:00:18,826
+Błąd drugi: czyszczenie zaraz po drukowaniu.
+
+7
+00:00:18,876 --> 00:00:22,496
+Wyłącz drukarkę i odczekaj dwie, trzy minuty, aż głowica ostygnie,
+
+8
+00:00:22,546 --> 00:00:25,220
+bo nagłe schłodzenie alkoholem może ją uszkodzić.
+
+9
+00:00:25,770 --> 00:00:29,635
+Błąd trzeci: zdrapywanie kleju nożykiem i wycieranie tam i z powrotem.
+
+10
+00:00:29,685 --> 00:00:34,110
+Przecieraj tylko w jedną stronę, a w drukarkach biurkowych od środka do brzegów.
+
+11
+00:00:34,660 --> 00:00:38,120
+Pełną instrukcję z czyszczeniem wałka i czujnika masz w powiązanym filmie.

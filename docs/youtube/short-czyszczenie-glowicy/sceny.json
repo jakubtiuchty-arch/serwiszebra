@@ -1,0 +1,55 @@
+{
+  "tytul": "Short: 3 błędy przy czyszczeniu głowicy drukarki Zebra",
+  "uwagi": "Short 9:16 do filmu „Jak wyczyścić głowicę drukarki Zebra” (czyszczenie-glowicy). Pomysł Jakuba (3.12) poprawiony: pierwsze zdanie z „Czy”, „możesz ją zniszczyć” zamiast „od razu ją zniszczysz”, IPA w lektorze jako alkohol izopropylowy, szok termiczny jak w filmie (nagłe schłodzenie alkoholem), kierunek wg Zebry (biurkowe od środka do brzegów), „czujnik” zamiast „sensory”. Bez „Link masz w opisie”. Lektor ElevenLabs Piotr, eleven_v4, 1,25×.",
+  "koniec": 39.17,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 5.8,
+      "plansza": "s01.png",
+      "tekst": "Czy czyścisz głowicę drukarki Zebra? Uważaj na trzy błędy, przez które zamiast ją uratować, możesz ją zniszczyć.",
+      "tekstOd": 0.0,
+      "tekstDo": 5.65
+    },
+    {
+      "od": 5.8,
+      "do": 16.08,
+      "plansza": "s02.png",
+      "tekst": "Błąd pierwszy: alkohol 70% z apteki albo woda. Używaj wyłącznie alkoholu izopropylowego 99%: prawie nie zawiera wody i nie zostawia osadu.",
+      "tekstOd": 6.15,
+      "tekstDo": 15.93
+    },
+    {
+      "od": 16.08,
+      "do": 25.42,
+      "plansza": "s03.png",
+      "tekst": "Błąd drugi: czyszczenie zaraz po drukowaniu. Wyłącz drukarkę i odczekaj dwie, trzy minuty, aż głowica ostygnie, bo nagłe schłodzenie alkoholem może ją uszkodzić.",
+      "tekstOd": 16.43,
+      "tekstDo": 25.27
+    },
+    {
+      "od": 25.42,
+      "do": 34.31,
+      "plansza": "s04.png",
+      "tekst": "Błąd trzeci: zdrapywanie kleju nożykiem i wycieranie tam i z powrotem. Przecieraj tylko w jedną stronę, a w drukarkach biurkowych od środka do brzegów.",
+      "tekstOd": 25.77,
+      "tekstDo": 34.16
+    },
+    {
+      "od": 34.31,
+      "do": 39.17,
+      "plansza": "s05.png",
+      "tekst": "Pełną instrukcję z czyszczeniem wałka i czujnika masz w powiązanym filmie.",
+      "tekstOd": 34.66,
+      "tekstDo": 38.17
+    }
+  ]
+}
