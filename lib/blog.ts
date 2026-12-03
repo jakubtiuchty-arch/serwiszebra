@@ -9110,6 +9110,7 @@ Skontaktuj się z nami - jako **autoryzowany serwis Zebra** obsługujemy równie
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2026-01-26',
+    updatedAt: '2026-12-03', // kierunek czyszczenia wg instrukcji Zebra, wałek, pisak, cennik wymiany głowicy zgodny z cennikiem napraw
     readingTime: 6,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -9232,7 +9233,7 @@ Skontaktuj się z nami - jako **autoryzowany serwis Zebra** obsługujemy równie
 | 5 | Odczekaj, zamontuj, testuj | 3 min |
 | **Razem** | | **~10 min** |
 
-**Materiały:** Alkohol IPA 99%, patyczki bawełniane, sprężone powietrze (opcjonalnie karty czyszczące Zebra)
+**Materiały:** Alkohol IPA 99%, patyczki bawełniane albo pisak czyszczący Zebra, sprężone powietrze w puszce
 
 ---
 
@@ -9261,8 +9262,8 @@ Głowica drukująca to najważniejszy element drukarki etykiet Zebra. Jej prawid
 
 1. **Alkohol izopropylowy (IPA) 99%** - NIE używaj alkoholu z apteki (70%)
 2. **Patyczki bawełniane** bez luźnych włókien lub specjalne patyczki Zebra
-3. **Karty czyszczące** Zebra (opcjonalnie, ale zalecane)
-4. **Sprężone powietrze** do usuwania kurzu
+3. **Pisak czyszczący Zebra** albo karty czyszczące (opcjonalnie)
+4. **Sprężone powietrze w puszce** do usuwania kurzu (nie ze sprężarki)
 
 > **⚠️ Ważne:** Nigdy nie używaj ostrych narzędzi do czyszczenia głowicy!
 
@@ -9277,20 +9278,20 @@ Głowica drukująca to najważniejszy element drukarki etykiet Zebra. Jej prawid
 4. Wyjmij ribbon i etykiety
 
 ### Krok 2: Czyszczenie głowicy
-1. Zwilż patyczek alkoholem IPA 99%
-2. **Delikatnie przetrzyj** głowicę od jednego końca do drugiego
-3. Wykonaj ruch **tylko w jednym kierunku** (nie tam i z powrotem!)
+1. Weź nowy pisak czyszczący Zebra albo zwilż patyczek alkoholem IPA 99%
+2. **Delikatnie przetrzyj** ciemny pasek głowicy (listwę grzejną): w drukarkach biurkowych (ZD, GK) **od środka do brzegów**, w przemysłowych ZT od jednego końca do drugiego – tak zaleca Zebra w instrukcjach
+3. Wykonaj ruch **tylko w jednym kierunku** (nie tam i z powrotem!), żeby zepchnąć klej poza ścieżkę etykiet
 4. Powtórz z nowym patyczkiem aż będzie czysty
 
 ### Krok 3: Czyszczenie wałka dociskowego (platen roller)
-1. Obróć wałek ręcznie
-2. Przetrzyj całą powierzchnię zwilżonym patyczkiem
-3. Usuń wszelkie pozostałości kleju i kurzu
+1. W drukarkach biurkowych wyjmij wałek (zatrzaski łożysk, bez narzędzi), w przemysłowych ZT obracaj go ręką
+2. Przetrzyj całą powierzchnię patyczkiem lub ściereczką **bardzo lekko** zwilżoną IPA – nadmiar alkoholu może dostać się do elektroniki
+3. Usuń wszelkie pozostałości kleju i kurzu – klej na wałku powoduje smugi, ślizganie się etykiet i może uszkodzić głowicę
 
 ### Krok 4: Czyszczenie sensorów
 1. Zlokalizuj sensor gap/black mark
-2. Delikatnie przedmuchaj sprężonym powietrzem
-3. Przetrzyj suchym patyczkiem
+2. Delikatnie przedmuchaj sprężonym powietrzem z puszki (nie ze sprężarki)
+3. Przetrzyj suchym patyczkiem; resztki kleju zbierz patyczkiem z odrobiną IPA
 
 ### Krok 5: Montaż i test
 1. Poczekaj **2-3 minuty** aż alkohol wyparuje
@@ -9300,9 +9301,9 @@ Głowica drukująca to najważniejszy element drukarki etykiet Zebra. Jej prawid
 
 ---
 
-## Użycie kart czyszczących Zebra
+## Pisak i karty czyszczące
 
-Karty czyszczące to najwygodniejsza metoda konserwacji:
+Zebra w instrukcjach drukarek etykiet zaleca **pisak czyszczący** (np. 105950-035, nasączony alkoholem izopropylowym) – do każdego czyszczenia nowy, bo używany przenosi brud na głowicę. Karty czyszczące do drukarek termicznych oferują producenci akcesoriów. Jeśli ich używasz:
 
 1. Wyjmij ribbon i etykiety
 2. Włóż kartę czyszczącą jak etykietę
@@ -9425,13 +9426,15 @@ Brudny wałek = smugi, nierówny transport etykiet, zacięcia. Jeśli wałek jes
 
 Orientacyjne koszty (część + usługa):
 
-| Model | Koszt wymiany |
+| Model | Koszt wymiany (203 dpi, netto) |
 |-------|---------------|
-| ZD220, ZD230 | 250-360 zł |
-| ZD420, ZD421 | 330-430 zł |
-| ZD620, ZD621 | 400-530 zł |
-| ZT230, ZT410 | 480-600 zł |
-| ZT411, ZT421 | 580-800 zł |
+| ZD220, ZD230 | 550-580 zł |
+| ZD420, ZD620 | 520-560 zł |
+| ZD421, ZD621 | 570-600 zł |
+| ZT230 | 1 610-1 630 zł |
+| ZT411, ZT421 | 2 010-2 230 zł |
+
+*Oryginalna głowica Zebra wg cennika sklepu (listopad 2026) + montaż i kalibracja. Ceny głowic się zmieniają, dlatego wiążącą wycenę podajemy przed naprawą. Gwarancja na wymianę głowicy: 6 miesięcy.*
 
 > **🛒 Kup głowicę online:**
 > - [Głowice biurkowe (ZD420, ZD621, GK420)](/sklep/glowice/drukarki-biurkowe)
