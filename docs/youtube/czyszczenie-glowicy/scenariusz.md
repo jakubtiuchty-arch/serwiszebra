@@ -62,12 +62,15 @@ Odrzucone: propozycja 2 („w 5 minut” — wpis mówi 5–10 minut; „uniknij
 
 **Opis:** `opis-youtube.txt` (rozdziały z `sceny.json`, każdy ≥ 10 s; linki do sklepu sprawdzone 3.12.2026: `/sklep/glowice/drukarki-biurkowe`, `/sklep/glowice/drukarki-przemyslowe`, `/sklep/walki-dociskowe` — 200, produkty na stronie; filmy w opisie publiczne).
 
-**Tagi:** jak wyczyścić głowicę drukarki zebra, czyszczenie głowicy zebra, czym wyczyścić głowicę zebra, ipa 99 głowica zebra, konserwacja drukarki zebra, czyszczenie wałka dociskowego zebra, zebra platen roller cleaning, pisak czyszczący zebra, zebra cleaning pen, zebra białe pasy po czyszczeniu, zebra blady wydruk czyszczenie, zebra zd421 czyszczenie głowicy, zebra gk420 czyszczenie głowicy, zebra zt411 czyszczenie głowicy, zebra zd220 czyszczenie, oryginalne głowice zebra sklep, serwis drukarek zebra, serwis-zebry.pl
+**Tagi:** jak wyczyścić głowicę drukarki zebra, czyszczenie głowicy zebra, czym wyczyścić głowicę zebra, ipa 99 głowica zebra, konserwacja drukarki zebra, czyszczenie wałka dociskowego zebra, zebra platen roller cleaning, pisak czyszczący zebra, zebra białe pasy po czyszczeniu, zebra blady wydruk czyszczenie, zebra zd421 czyszczenie głowicy, zebra gk420 czyszczenie głowicy, zebra zt411 czyszczenie głowicy, oryginalne głowice zebra sklep, serwis drukarek zebra, serwis-zebry.pl
+(18 → 16 tagów 3.12: limit YouTube 500 znaków; usunięte „zebra zd220 czyszczenie” i „zebra cleaning pen”.)
 („karty czyszczące zebra / zebra cleaning card” zamienione na pisak — film o kartach nie mówi.)
 
-**Karta:** c19 (2:34) → „Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje” (https://youtu.be/mKDNDY1r8OA, opublikowany 3.12.2026), zwiastun „Film: wymiana głowicy”.
-**Ekran końcowy:** lewa połowa c21, od 2:49 do końca (3:04).
-**Miniatura:** od Jakuba.
+**Karta:** ustawiona 3.12 — c19 (2:34) → „Wymiana głowicy w drukarce Zebra – kiedy jest konieczna i ile kosztuje” (https://youtu.be/mKDNDY1r8OA, opublikowany 3.12.2026), zwiastun „Film: wymiana głowicy”.
+**Ekran końcowy:** lewa połowa c21, od 2:49 do końca (3:04) — ustawiony 3.12 (import z „Wymiany głowicy”: Subskrybuj + film dopasowany do widza).
+**Miniatura:** od Jakuba (3.12) → `miniatura.jpg` (1280×720).
+
+**YouTube (3.12.2026):** wgrany jako HEVC 9,35 MB (`-b:v 330k`, audio 64k), tytuł, opis z rozdziałami, 16 tagów, język polski, napisy PL, karta i ekran końcowy; **zaplanowany na piątek 4.12.2026 9:00 (GMT+1): https://youtu.be/OHHDtCMccqk**. Zadanie `blog-czyszczenie-glowicy-osadzenie-filmu` (4.12 9:05) osadza film we wpisie.
 
 **Na blogu po publikacji:** osadzić film we wpisie pod „Szybką odpowiedzią” (nad TL;DR), z akapitem i polem `filmy` (VideoObject) oraz kadrem `public/wideo/czyszczenie-glowicy-zebra.jpg` z miniatury — tak jak przy Ribbon Out.
 
