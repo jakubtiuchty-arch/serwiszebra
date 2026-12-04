@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { parseSearchQuery } from '@/lib/search'
+import terminalCatalog from '@/lib/terminals.json'
 import {
   ocenModel,
   rozpoznajIntencjeUrzadzenia,
@@ -27,6 +28,18 @@ export async function GET(request: Request) {
      * drukarka biurkowa" zwracała wałki dociskowe do drukarek biurkowych.
      */
     const intencja = rozpoznajIntencjeUrzadzenia(q, parsed.deviceModel)
+    // Terminal nie przechodzi przez punktację drukarek (szerokość druku/DPI).
+    // Dotyczy też PN-ów — każdy z nich musi prowadzić do karty modelu.
+    if (!intencja.czesc && /\b(?:terminal\w*|kolektor\w*|tc\d{2,}[a-z0-9-]*)/i.test(q)) {
+      const pnModel = terminalCatalog.find(model => model.variants.some(variant => variant.pn === q.trim().toUpperCase()))?.model
+      const namedModel = pnModel || q.match(/\btc\d{2,}/i)?.[0]
+      let query = supabase.from('products').select('*').eq('product_type', 'terminal').eq('is_active', true)
+      if (namedModel) query = query.ilike('device_model', namedModel)
+      const { data, error } = await query.order('price', { ascending: parsed.sortIntent !== 'price_desc' }).limit(limit)
+      if (error) throw error
+      const products = (data || []).filter(product => intencja.budzet === null || Number(product.price) <= intencja.budzet).map(product => ({ ...product, image_url: product.image_urls?.[0] || product.image_url, match_type: 'urzadzenie', powod: 'Terminal mobilny — wybierz konfigurację na karcie' }))
+      return NextResponse.json({ [mode === 'autocomplete' ? 'results' : 'products']: products, parsed: { ...parsed, urzadzenie: true } })
+    }
     const urzadzenia: WynikUrzadzenia[] = []
 
     if (intencja.urzadzenie && q.length >= 2) {

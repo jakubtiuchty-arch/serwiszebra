@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "zebra-tc201",
+    "model": "TC201",
+    "name": "Terminal mobilny Zebra TC201",
+    "images": [
+      "/sklep_photo/urzadzenia/tc201_3.webp",
+      "/sklep_photo/urzadzenia/tc201_1.webp",
+      "/sklep_photo/urzadzenia/tc201_4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "TC2010-0S3P6BA00-A6",
+        "label": "Wi-Fi 7, SR500, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "6/64 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC2010-0S3P6BE00-A6",
+        "label": "Wi-Fi 7, SR500, 6/64 GB, 5200 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "6/64 GB",
+          "Bateria": "5200 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC2010-083P4BA01-A6",
+        "label": "Wi-Fi 7, SR500, 8/128 GB, 3800 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC2010-083P4BA11-A6",
+        "label": "Wi-Fi 7, SR500, 8/128 GB, 3800 mAh, Hot swap, Secure Element",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "Hot swap, Secure Element"
+        }
+      },
+      {
+        "pn": "TC2010-0S3S6BA00-A6",
+        "label": "Wi-Fi 7, AC670, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "6/64 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC2010-083S4BA01-A6",
+        "label": "Wi-Fi 7, AC670, 8/128 GB, 3800 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "8/128 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC201G-3S3P6BA00-A6",
+        "label": "5G + Wi-Fi 7, SR500, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "6/64 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC201G-3S3P6BE00-A6",
+        "label": "5G + Wi-Fi 7, SR500, 6/64 GB, 5200 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "6/64 GB",
+          "Bateria": "5200 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC201G-383P4BA01-A6",
+        "label": "5G + Wi-Fi 7, SR500, 8/128 GB, 3800 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC201G-383P4BA11-A6",
+        "label": "5G + Wi-Fi 7, SR500, 8/128 GB, 3800 mAh, Hot swap, Secure Element",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "Hot swap, Secure Element"
+        }
+      },
+      {
+        "pn": "TC201G-383P4BE01-A6",
+        "label": "5G + Wi-Fi 7, SR500, 8/128 GB, 5200 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5200 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC201G-3S3S6BA00-A6",
+        "label": "5G + Wi-Fi 7, AC670, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "6/64 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC201G-3N306BA00-A6",
+        "label": "5G + Wi-Fi 7, Brak, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "Brak",
+          "Pamięć": "6/64 GB",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      }
+    ]
+  }
+]

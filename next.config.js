@@ -41,6 +41,11 @@ const nextConfig = {
   // Redirecty 301 dla zmienionych URL-i
   async redirects() {
     return [
+      ...require('./lib/terminals.json').map((model) => ({
+        source: `/sklep/${model.slug}`,
+        destination: `/sklep/terminale-mobilne/${model.slug}`,
+        permanent: true,
+      })),
       // Drukarki kart mają product_type 'drukarka', więc szablon /sklep/drukarki-etykiet/[slug]
       // renderował je pod drugim adresem z własnym canonicalem (duplikat, audyt SEO 9.10.2026).
       // Lista z katalogu — nowa drukarka kart dostaje przekierowanie sama; ?pn= przechodzi dalej.

@@ -3,6 +3,7 @@ import Image from 'next/image'
 import type { BlogPost } from '@/lib/blog'
 import { modeleWTekscie, urlKarty, URL_KART, type ModelSklepu } from '@/lib/modele-sklepu'
 import { TRESC_KART } from '@/lib/device-content'
+import terminals from '@/lib/terminals.json'
 
 /**
  * Ramka „ten model w sklepie" pod nagłówkiem wpisu o drukarce. Wpisy blogowe
@@ -13,6 +14,8 @@ import { TRESC_KART } from '@/lib/device-content'
  * etykiet dostaje link do huba kategorii. Wpisy o drukarkach kart i opasek — nic.
  */
 export default function KupTenModel({ post }: { post: BlogPost }) {
+  const terminal = terminals.find(model => new RegExp(`\\b${model.model}\\b`, 'i').test(post.title))
+  if (terminal) return <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-4 sm:p-5" aria-label="Ten terminal w sklepie"><p className="text-sm font-semibold text-gray-900">Zebra {terminal.model} w sklepie TAKMA</p><p className="mt-2 text-sm text-gray-700">Porównaj konfiguracje skanera, łączności i baterii. Sprawdź aktualne ceny oraz wyposażenie do ładowania.</p><Link href={`/sklep/terminale-mobilne/${terminal.slug}`} className="mt-3 inline-block text-sm font-semibold text-blue-700 hover:underline">Zobacz wersje i ceny Zebra {terminal.model} →</Link></aside>
   if (post.deviceType !== 'drukarki') return null
   if (post.subDeviceType && !['etykiet', 'mobilne'].includes(post.subDeviceType)) return null
 

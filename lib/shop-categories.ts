@@ -404,7 +404,7 @@ export function getProductUrl(product: {
 
   // Urządzenia stoją poza drzewem części: karta drukarki to
   // /sklep/drukarki-etykiet/<slug>, nie /sklep/<slug>
-  if (product.product_type === 'drukarka') {
+  if (product.product_type === 'drukarka' || product.product_type === 'terminal') {
     return deviceUrl(product.slug)
   }
 

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { deviceUrl } from '@/lib/device-url'
+import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { pobierzStany, stanDlaPN } from '@/lib/stock-server'
 import { trescKarty } from '@/lib/device-content'
 
@@ -48,7 +48,7 @@ export async function GET() {
   const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 
   const res = await fetch(
-    `${supabaseUrl}/rest/v1/products?product_type=eq.drukarka&is_active=eq.true` +
+    `${supabaseUrl}/rest/v1/products?product_type=in.(drukarka,terminal)&is_active=eq.true` +
       '&select=name,slug,description,device_model,image_urls,attributes',
     { headers: { apikey: supabaseKey }, cache: 'no-store' }
   )
@@ -72,7 +72,7 @@ export async function GET() {
     return warianty.map((v) => {
       const stan = stanDlaPN(stany, v.pn)
       const cena = stan?.brutto && stan.brutto > 0 ? stan.brutto : null
-      const naStanie = (stan?.totalStock ?? 0) > 0
+      const naStanie = !!stan && stan.stockPL + stan.stockEU > 0
 
       // Cechy różnicujące jako mapa — model językowy dostaje wprost, CZYM
       // ta wersja różni się od pozostałych w grupie
@@ -101,7 +101,7 @@ export async function GET() {
         seller_name: 'TAKMA — Autoryzowany Serwis Zebra',
         seller_url: SITE,
         // Drukarki kart Zebra (PN serii ZC) mają 3 lata gwarancji producenta na drukarkę i głowicę
-        warranty: warianty.length > 0 && warianty.every((w) => /^ZC\d{2}-/.test(w.pn))
+        warranty: isTerminalSlug(d.slug) ? '12 miesięcy gwarancji producenta' : warianty.length > 0 && warianty.every((w) => /^ZC\d{2}-/.test(w.pn))
           ? '3 lata na drukarkę i głowicę, serwis gwarancyjny na miejscu'
           : '24 miesiące, serwis gwarancyjny na miejscu',
         is_eligible_search: true,

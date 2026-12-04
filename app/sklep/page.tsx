@@ -82,12 +82,12 @@ export default function SklepPage() {
             </h1>
 
             <p className="text-sm text-gray-200 mb-4 max-w-xl">
-              Drukarki etykiet i kart Zebra oraz oryginalne części zamienne:
+              Drukarki etykiet i kart, terminale mobilne Zebra oraz oryginalne części zamienne:
               głowice 203, 300 i 600 dpi, wałki dociskowe, akumulatory i moduły łączności.
               Ceny i stany magazynowe pobieramy na żywo od dystrybutorów, a naprawy
               gwarancyjne prowadzimy we własnym autoryzowanym serwisie Zebry.
             </p>
-
+            <Link href="/sklep/terminale-mobilne" className="w-fit text-sm font-semibold text-[#A8F000] underline underline-offset-4">Terminale mobilne Zebra — konfiguracje TC201 →</Link>
           </div>
         </section>
 

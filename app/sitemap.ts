@@ -42,6 +42,8 @@ const STRONY_STATYCZNE: Array<[string, string, Czestosc, number]> = [
   ['/sklep', '2026-10-08', 'weekly', 0.8],
   ['/sklep/materialy-do-drukarek-kart', '2026-10-08', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra', '2026-10-10', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne', '2026-12-04', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc201', '2026-12-04', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc100', '2026-10-10', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc300', '2026-10-10', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc350', '2026-10-09', 'weekly', 0.9],

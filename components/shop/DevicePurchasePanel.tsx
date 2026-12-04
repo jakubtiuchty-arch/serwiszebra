@@ -72,6 +72,7 @@ interface DevicePurchasePanelProps {
   serwis?: RodzajSerwisu
   /** Model do zdania o naprawach w banerze, np. „ZC300” */
   model?: string | null
+  gwarancja?: { okres: string; opis: string; wsparcie: string }
 }
 
 const zl = (v: number) =>
@@ -101,6 +102,7 @@ export default function DevicePurchasePanel({
   wybranyPn,
   serwis,
   model,
+  gwarancja,
 }: DevicePurchasePanelProps) {
   // Wejście z adresu wariantu (`?pn=`) ma od razu pokazywać JEGO cenę i stan,
   // a nie najtańszą wersję, której klient wcale nie wybierał
@@ -353,8 +355,8 @@ export default function DevicePurchasePanel({
             />
             {/* Drukarki kart Zebra (PN serii ZC: ZC100, ZC300, ZC350) mają 3 lata gwarancji producenta
                 na drukarkę i głowicę; drukarki etykiet 24 miesiące */}
-            <span className="mt-1 block text-[11px] font-semibold text-gray-900">Gwarancja {variants.length > 0 && variants.every(v => /^ZC\d{2}-/.test(v.pn)) ? '3 lata' : '24 mies.'}</span>
-            <span className="block text-[10px] text-gray-500">naprawy w naszym serwisie</span>
+            <span className="mt-1 block text-[11px] font-semibold text-gray-900">Gwarancja {gwarancja?.okres || (variants.length > 0 && variants.every(v => /^ZC\d{2}-/.test(v.pn)) ? '3 lata' : '24 mies.')}</span>
+            <span className="block text-[10px] text-gray-500">{gwarancja?.opis || 'naprawy w naszym serwisie'}</span>
           </li>
         </ul>
 
@@ -367,8 +369,7 @@ export default function DevicePurchasePanel({
           <BanerSerwisu rodzaj={serwis} model={model} />
         ) : (
           <p className="mt-3 border-t border-gray-100 pt-3 text-[11px] leading-relaxed text-gray-500">
-            Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy
-            prowadzimy w naszym serwisie, na oryginalnych częściach.
+            {gwarancja?.wsparcie || 'Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy prowadzimy w naszym serwisie, na oryginalnych częściach.'}
           </p>
         )}
         </div>

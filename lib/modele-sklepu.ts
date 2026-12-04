@@ -62,12 +62,16 @@ export const MODELE_KART: ModelSklepu[] = [
 
 export const URL_KART = '/sklep/drukarki-etykiet'
 
+export const MODELE_TERMINALI: ModelSklepu[] = [
+  { slug: 'zebra-tc201', model: 'TC201', kluczInstrukcji: 'TC201', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+]
+
 export const urlKarty = (m: ModelSklepu) => `${m.sciezka || URL_KART}/${m.slug}`
 
 export const modeleKlasy = (klasa: KlasaSlug) => MODELE_SKLEPU.filter((m) => m.klasa === klasa && !m.sciezka)
 
 export const modelDlaInstrukcji = (kluczInstrukcji: string) =>
-  [...MODELE_SKLEPU, ...MODELE_KART].find((m) => m.kluczInstrukcji === kluczInstrukcji.toUpperCase())
+  [...MODELE_SKLEPU, ...MODELE_KART, ...MODELE_TERMINALI].find((m) => m.kluczInstrukcji === kluczInstrukcji.toUpperCase())
 
 /**
  * Modele, o których mówi tekst (tytuł wpisu, tagi). „ZD421" bez litery
@@ -76,7 +80,7 @@ export const modelDlaInstrukcji = (kluczInstrukcji: string) =>
  */
 export function modeleWTekscie(tekst: string): ModelSklepu[] {
   const t = tekst.toUpperCase().replace(/\s+PLUS\b/g, 'PLUS')
-  return [...MODELE_SKLEPU, ...MODELE_KART].filter((m) => {
+  return [...MODELE_SKLEPU, ...MODELE_KART, ...MODELE_TERMINALI].filter((m) => {
     const pelny = m.kluczInstrukcji
     const rodzina = pelny.replace(/PLUS$/, '').replace(/[DT]$/, '')
     return new RegExp(`\\b${pelny}\\b`).test(t) || new RegExp(`\\b${rodzina}(?![0-9A-Z])`).test(t)

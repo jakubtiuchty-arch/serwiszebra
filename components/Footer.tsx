@@ -141,6 +141,7 @@ export default function Footer() {
                 {[
                   { href: '/sklep/drukarki-etykiet', label: 'Drukarki etykiet Zebra', external: false },
                   { href: '/sklep/drukarki-kart-zebra', label: 'Drukarki kart Zebra', external: false },
+                  { href: '/sklep/terminale-mobilne', label: 'Terminale mobilne Zebra', external: false },
                   { href: '/blog', label: 'Blog', external: false },
                   { href: '/sterowniki', label: 'Sterowniki', external: false },
                   { href: '/podglad-zpl', label: 'Podgląd ZPL', external: false },

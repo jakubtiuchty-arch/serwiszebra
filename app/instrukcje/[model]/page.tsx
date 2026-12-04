@@ -413,10 +413,10 @@ export default async function ModelPage({ params }: { params: { model: string } 
             >
               <span>
                 <span className="block text-sm font-semibold text-gray-900">
-                  {`Drukarka etykiet Zebra ${kartaSklepu.model} — cena i dostępność w sklepie`}
+                  {`${kartaSklepu.sciezka === '/sklep/terminale-mobilne' ? 'Terminal mobilny' : 'Drukarka etykiet'} Zebra ${kartaSklepu.model} — cena i dostępność w sklepie`}
                 </span>
                 <span className="block text-xs text-gray-600">
-                  Stan magazynowy na żywo, gwarancja realizowana w naszym serwisie
+                  {kartaSklepu.sciezka === '/sklep/terminale-mobilne' ? 'Konfiguracje, wyposażenie i aktualna dostępność terminala' : 'Stan magazynowy na żywo, gwarancja realizowana w naszym serwisie'}
                 </span>
               </span>
               <span className="whitespace-nowrap rounded-lg bg-gray-900 px-4 py-2 text-sm font-semibold text-white">

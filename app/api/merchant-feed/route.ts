@@ -6,7 +6,7 @@ import { trescKarty } from '@/lib/device-content'
 import { MODELE_SKLEPU, type KlasaSlug } from '@/lib/modele-sklepu'
 import type { DeviceVariant } from '@/components/shop/DevicePurchasePanel'
 import { gtinyDlaPN } from '@/lib/gtin-drukarek'
-import { deviceUrl } from '@/lib/device-url'
+import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -121,7 +121,7 @@ interface DbDrukarka {
 
 async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
   const res = await fetch(
-    `${supabaseUrl}/rest/v1/products?is_active=eq.true&product_type=eq.drukarka` +
+    `${supabaseUrl}/rest/v1/products?is_active=eq.true&product_type=in.(drukarka,terminal)` +
       `&select=name,slug,description,device_model,image_urls,attributes&order=name.asc`,
     { headers: { apikey: supabaseKey }, cache: 'no-store' }
   )
@@ -149,6 +149,7 @@ async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
     }
     const klasa = klasy.get(d.slug)
     const kartowa = deviceUrl(d.slug).startsWith('/sklep/drukarki-kart-zebra/')
+    const terminalowa = isTerminalSlug(d.slug)
     const opisModelu = stripHtml(d.description || d.name)
 
     for (const v of d.attributes?.variants || []) {
@@ -189,10 +190,11 @@ async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
         ...gtinyDlaPN(v.pn).filter(isValidGtin).map((g) => `      <g:gtin>${g}</g:gtin>`),
         `      <g:condition>new</g:condition>`,
         `      <g:item_group_id>${escapeXml(d.device_model || d.slug)}</g:item_group_id>`,
-        `      <g:google_product_category>${kartowa ? KATEGORIA_DRUKAREK_KART : KATEGORIA_DRUKAREK}</g:google_product_category>`,
+        ...(terminalowa ? [] : [`      <g:google_product_category>${kartowa ? KATEGORIA_DRUKAREK_KART : KATEGORIA_DRUKAREK}</g:google_product_category>`]),
       ]
       if (klasa) lines.push(`      <g:product_type>${escapeXml(KLASA_ETYKIETA[klasa])}</g:product_type>`)
       else if (kartowa) lines.push(`      <g:product_type>Drukarki kart Zebra</g:product_type>`)
+      else if (terminalowa) lines.push(`      <g:product_type>Terminale mobilne Zebra</g:product_type>`)
       lines.push('    </item>')
       items.push(lines.join('\n'))
     }

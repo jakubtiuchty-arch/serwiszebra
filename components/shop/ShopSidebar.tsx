@@ -158,6 +158,11 @@ export default function ShopSidebar({
             </div>}
           </div>
 
+          <div className="py-1">
+            <Link href="/sklep/terminale-mobilne" onClick={handleLinkClick} className={`block rounded-lg px-2 py-2 text-sm font-medium hover:bg-gray-50 ${currentProductType === 'terminal' ? 'bg-blue-50 text-blue-700' : 'text-gray-800'}`}>Terminale mobilne</Link>
+            {currentProductType === 'terminal' && <Link href="/sklep/terminale-mobilne/zebra-tc201" onClick={handleLinkClick} className="ml-3 block border-l-2 border-gray-100 px-3 py-2 text-sm text-gray-600 hover:text-blue-700">Zebra TC201</Link>}
+          </div>
+
           {getEnabledCategories().map((productType) => {
             const isExpanded = expandedProductTypes.includes(productType.id)
             const isCurrent = currentProductType === productType.id

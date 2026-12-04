@@ -245,6 +245,8 @@ export default function ShopMainPage() {
             </div>}
           </div>
 
+          <Link href="/sklep/terminale-mobilne" onClick={() => setShowMobileFilters(false)} className="block rounded-lg px-2 py-2 text-sm font-medium text-gray-800 hover:bg-gray-50 hover:text-blue-600">Terminale mobilne</Link>
+
           {getEnabledCategories().map((productType) => {
           const isProductTypeExpanded = expandedProductTypes.includes(productType.id)
 

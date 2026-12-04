@@ -1,6 +1,6 @@
 'use client'
 
-import { deviceUrl } from '@/lib/device-url'
+import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { useEffect, useMemo, useState } from 'react'
 import { ShoppingCart, Check } from 'lucide-react'
 import PowiadomODostepnosci from './PowiadomODostepnosci'
@@ -64,13 +64,15 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
     ],
   },
   Łączność: {
-    wstep: 'Jak drukarka łączy się z komputerem lub telefonem:',
+    wstep: 'Sposób połączenia urządzenia:',
     pozycje: [
       ['USB', 'kabel do jednego stanowiska'],
       ['Ethernet', 'kabel sieciowy, drukarka widoczna dla wielu komputerów'],
       ['Bluetooth', 'łączy się z telefonem albo terminalem w zasięgu kilku metrów'],
       ['Wi-Fi 5', 'sieć bezprzewodowa; standard spotykany najczęściej'],
       ['Wi-Fi 6', 'nowsza sieć — lepsza tam, gdzie naraz pracuje wiele urządzeń'],
+      ['Wi-Fi 7', 'praca w firmowej sieci; korzyści standardu zależą od punktów dostępowych'],
+      ['5G + Wi-Fi 7', 'także sieć komórkowa poza zasięgiem firmowego Wi-Fi'],
     ],
   },
   Panel: {
@@ -107,6 +109,18 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
       ['Nawijak etykiet', 'odklejak, który nawija zadrukowane etykiety z powrotem na pełną rolkę'],
       ['Gilotyna', 'odcina wydruk; do przywieszek i etykiet o zmiennej długości'],
     ],
+  },
+  Skaner: {
+    wstep: 'Moduł odczytu kodów w wybranym numerze katalogowym:',
+    pozycje: [['SR500', 'standardowy zasięg do skanowania z ręki'], ['AC670', 'większa odległość odczytu, zależna od etykiety i warunków'], ['Brak', 'konfiguracja bez dedykowanego modułu skanującego']],
+  },
+  Pamięć: {
+    wstep: 'Pamięć operacyjna RAM / miejsce na aplikacje i dane:',
+    pozycje: [['6/64 GB', '6 GB RAM i 64 GB pamięci Flash'], ['8/128 GB', '8 GB RAM i 128 GB pamięci Flash']],
+  },
+  Bateria: {
+    wstep: 'Pojemność akumulatora dołączonego do tej konfiguracji:',
+    pozycje: [['3800 mAh', 'akumulator standardowy'], ['5200 mAh', 'akumulator rozszerzony; hot swap to osobna opcja']],
   },
   // Drukarki kart — zestaw startowy QuikCard według Zebry: ta sama drukarka plus materiały i program
   Zestaw: {
@@ -274,7 +288,7 @@ export default function DeviceVariantsTable({
       sku: v.pn,
       price: s?.netto ?? fallbackNetto,
       price_brutto: s?.brutto ?? fallbackBrutto,
-      product_type: 'drukarka',
+      product_type: isTerminalSlug(slug) ? 'terminal' : 'drukarka',
       stock: s?.total ?? 1,
       variant_pn: v.pn,
       // Zestaw startowy trafia do koszyka ze zdjęciem pudełka, nie samej drukarki

@@ -26,6 +26,7 @@ interface Props {
   model?: string | null
   /** Baner zestawu startowego pod tabelą — tylko karty z wersją „Zestaw startowy” (ZC100, ZC300) */
   zestawStartowy?: TrescZestawu
+  gwarancja?: { okres: string; opis: string; wsparcie: string }
 }
 
 /**
@@ -55,6 +56,7 @@ export default function DeviceBuyBlock({
   serwis,
   model,
   zestawStartowy,
+  gwarancja,
 }: Props) {
   const [wybranyPn, setWybranyPn] = useState<string | undefined>(wybranyPnStart)
 
@@ -140,6 +142,7 @@ export default function DeviceBuyBlock({
         wybranyPn={wybranyPn}
         serwis={serwis}
         model={model}
+        gwarancja={gwarancja}
       />
 
       <DeviceVariantsTable

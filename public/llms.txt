@@ -74,6 +74,12 @@ Adres sklepu: https://www.serwis-zebry.pl/sklep
 - BTRY-MPP-34MA1-01 — Akumulator ZQ630 Extended
 - BTRY-ET6x-2IN1-01 — Akumulator ET60/ET65 Standard
 
+## Sklep — Terminale mobilne Zebra
+
+- Kategoria: https://www.serwis-zebry.pl/sklep/terminale-mobilne
+- Zebra TC201: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc201
+  Terminal Android z ekranem 6 cali. Konfiguracje Wi-Fi 7 lub 5G, SR500 albo AC670, pamięć 6/64 lub 8/128 GB. Hot swap wyłącznie w wybranych PN. Ceny i dostępność: https://www.serwis-zebry.pl/api/llm-feed
+
 ## Sklep — Drukarki etykiet Zebra (sprzedaż nowych urządzeń)
 
 Adres kategorii: https://www.serwis-zebry.pl/sklep/drukarki-etykiet/biurkowe
