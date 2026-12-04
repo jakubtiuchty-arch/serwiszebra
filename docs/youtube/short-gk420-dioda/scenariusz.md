@@ -35,7 +35,9 @@ Zebra GK420 mruga na czerwono? Co oznacza dioda #Shorts
 
 **Wgrany 29.11.2026 jako prywatny:** https://youtube.com/shorts/km60jyq-7wA — tytuł, opis, tagi, język polski, napisy PL.
 
-**Powiązany film:** https://youtu.be/XGLT4jIpT60 — w Studio: Elementy filmu → „Podobny film”. Do podpięcia dopiero po publikacji filmu (4.12.2026 9:00): wybór pokazuje tylko filmy już publiczne. Potem opublikować Shorta. Strzałka na planszy s07 wskazuje ten link pod Shortem.
+**Powiązany film:** https://youtu.be/XGLT4jIpT60 — w Studio: Elementy filmu → „Podobny film”. Podpięty 4.12.2026 po publikacji filmu (wybór pokazuje tylko filmy już publiczne). Strzałka na planszy s07 wskazuje ten link pod Shortem.
+
+**Opublikowany 4.12.2026 (~9:30) jako publiczny:** https://youtube.com/shorts/km60jyq-7wA — pod Shortem link „Zebra GK420d / GK420t czerwona dioda – co oznacza mruganie i jak naprawić?” (`watch?v=XGLT4jIpT60`).
 
 **Opis:**
 
