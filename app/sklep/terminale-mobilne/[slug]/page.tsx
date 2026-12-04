@@ -4,7 +4,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ShopSubheader from '@/components/shop/ShopSubheader'
 import DeviceBuyBlock from '@/components/shop/DeviceBuyBlock'
-import TerminalSections from '@/components/shop/TerminalSections'
+import TerminalSections, { TerminalFaq } from '@/components/shop/TerminalSections'
 import TerminalAccessories from '@/components/shop/TerminalAccessories'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
 import content from '@/lib/terminal-content.json'
@@ -54,10 +54,11 @@ export default async function TerminalPage({ params, searchParams }: { params: P
   return <><Header currentPage="other" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
     <ShopSubheader breadcrumbs={[{ label: 'Sklep', href: '/sklep' }, { label: content.category.h1, href: content.category.path }, { label: product.name, href: content.product.path }]} />
-    <nav aria-label="Sekcje strony" className="border-b bg-white"><div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-1 px-4 py-3 text-xs sm:gap-3">{[['#warianty', 'Wersje i ceny'], ['#opis', 'Opis'], ['#specyfikacja', 'Specyfikacja'], ['#faq', 'FAQ'], ['#akcesoria', 'AKCESORIA']].map(([href, label]) => <a key={href} href={href} className="rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100">{label}</a>)}</div></nav>
+    <nav aria-label="Sekcje strony" className="border-b bg-white"><div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-1 px-4 py-3 text-xs sm:gap-3">{[['#warianty', 'Wersje i ceny'], ['#opis', 'Opis'], ['#specyfikacja', 'Specyfikacja'], ['#akcesoria', 'AKCESORIA'], ['#faq', 'FAQ']].map(([href, label]) => <a key={href} href={href} className="rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100">{label}</a>)}</div></nav>
     <main id="main-content" className="min-h-screen bg-gray-50"><article className="mx-auto max-w-7xl px-4 py-5 sm:py-7">
       <DeviceBuyBlock productId={product.id} name={product.name} slug={product.slug} images={product.images} fallbackNetto={Number(product.price)} fallbackBrutto={Number(product.price_brutto)} variants={product.variants} stanyPoczatkowe={initialStock} wybranyPnStart={selectedPn} model={product.model} pokazPn={false} gwarancja={{ okres: '12 mies.', opis: 'gwarancja producenta', wsparcie: 'Sprzęt pochodzi z oficjalnej dystrybucji Zebra. Zapytaj o zakres gwarancji producenta i dostępne kontrakty Zebra OneCare dla wybranej konfiguracji.' }} />
       <TerminalSections />
       <TerminalAccessories items={accessories.map(({ id, sku, slug, name, group, product_type, url, image, netto, brutto, stockPL, stockEU }) => ({ id, sku, slug, name, group, product_type, url, image, netto, brutto, stockPL, stockEU }))} />
+      <TerminalFaq />
     </article></main><Footer /></>
 }

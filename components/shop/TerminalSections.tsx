@@ -6,7 +6,7 @@ const box = 'mb-6 scroll-mt-24 rounded-xl border border-gray-200 bg-white p-5 sm
 export default function TerminalSections() {
   return <>
     <section id="opis" aria-labelledby="opis-heading" className={box}>
-      <h2 id="opis-heading" className="mb-4 text-xl font-bold text-gray-900">Opis Zebra TC201</h2>
+      <h2 id="opis-heading" className="mb-4 text-xl font-bold text-gray-900">Zebra TC201</h2>
       <div className="max-w-3xl"><ShopMarkdown text={content.product.intro} /></div>
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         {content.product.description_sections.map(section => <div key={section.title} className="min-w-0 border-t border-gray-100 pt-5">
@@ -28,12 +28,15 @@ export default function TerminalSections() {
       </tbody></table>
       <p className="mt-4 text-xs leading-relaxed text-gray-500">Dane sprawdzono 4 grudnia 2026 na podstawie <a className="underline" href="https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc201.html">specyfikacji producenta TC201</a>. Funkcje zależą od konfiguracji. Praca w chłodni wymaga dodatkowej oceny zmian temperatury, kondensacji i obsługi w rękawicach.</p>
     </section>
-    <section id="faq" aria-labelledby="faq-heading" className={box}>
+  </>
+}
+
+export function TerminalFaq() {
+  return <section id="faq" aria-labelledby="faq-heading" className={box}>
       <h2 id="faq-heading" className="mb-4 text-xl font-bold text-gray-900">FAQ — pytania o Zebra TC201</h2>
       <div className="divide-y divide-gray-100">{content.product.faq.map(item => <details key={item.question} className="group py-4 first:pt-0">
         <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-sm font-semibold text-gray-900 [&::-webkit-details-marker]:hidden"><h3>{item.question}</h3><span aria-hidden="true" className="shrink-0 text-lg leading-5 text-gray-400 group-open:rotate-45">+</span></summary>
         <div className="mt-3 max-w-3xl"><ShopMarkdown text={item.answer} /></div>
       </details>)}</div>
     </section>
-  </>
 }
