@@ -227,7 +227,7 @@ export default function DevicePurchasePanel({
             <>
               <div className="flex items-baseline gap-2">
                 {!wybrany && <span className="text-sm text-gray-500">od</span>}
-                <span className={`font-bold text-gray-900 ${czyTC201 ? 'text-4xl sm:text-5xl' : 'text-2xl sm:text-3xl'}`}>{zl(netto)} zł</span>
+                <span className={`font-bold text-gray-900 ${czyTC201 ? 'text-[1.8rem] leading-10 sm:text-[2.4rem] sm:leading-none' : 'text-2xl sm:text-3xl'}`}>{zl(netto)} zł</span>
                 <span className="text-sm text-gray-500">netto</span>
               </div>
               {/* pl-[3px] — wyrównanie optyczne: cyfry w text-3xl mają większe
