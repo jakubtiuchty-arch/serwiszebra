@@ -114,7 +114,7 @@ Skaner Zebra nie skanuje? 7 najczęstszych przyczyn i jak naprawić (LS2208, DS2
 **YouTube (4.12.2026, w nocy):** HEVC 9,5 MB (230 kb/s, audio 64 kb/s), tytuł, opis z rozdziałami, 17 tagów, język polski, napisy PL, karta 3:39 → 8sGEOWW19oI (zwiastun „Jak zgłosić naprawę online?”), ekran końcowy 3:51; **zaplanowany na piątek 4.12.2026 13:00 (Jakub: „Jutro na 13:00”): https://youtu.be/Dzffe0yEvSw**. Osadzenie we wpisie: zadanie 4.12 13:05.
 **Short:** `short-skaner-nie-wpisuje/`.
 
-**Na blogu po publikacji:** osadzić film we wpisie pod pierwszą tabelą „Szybka diagnostyka”, z polem `filmy` i kadrem `public/wideo/skaner-zebra-nie-skanuje.jpg`.
+**Na blogu po publikacji:** osadzić film we wpisie pod pierwszą tabelą „Szybka diagnostyka”, z polem `filmy` i kadrem `public/wideo/skaner-zebra-nie-skanuje.jpg`. **Zrobione: film osadzony 4.12.2026 (commit 4e4fcb1)** — https://www.serwis-zebry.pl/blog/skaner-zebra-nie-skanuje-diagnostyka-rozwiazania.
 
 ## Wpis na blogu poprawiony (3.12.2026)
 
