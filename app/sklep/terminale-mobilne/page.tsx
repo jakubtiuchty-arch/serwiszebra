@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   title: content.category.title,
   description: content.category.description,
   alternates: { canonical: URL },
-  openGraph: { title: content.category.title, description: content.category.description, url: URL, type: 'website', locale: 'pl_PL', images: ['/sklep_photo/urzadzenia/tc201_3.webp'] },
-  twitter: { card: 'summary_large_image', title: content.category.title, description: content.category.description, images: ['/sklep_photo/urzadzenia/tc201_3.webp'] },
+  openGraph: { title: content.category.title, description: content.category.description, url: URL, type: 'website', locale: 'pl_PL', images: ['/sklep_photo/urzadzenia/tc201_1.webp'] },
+  twitter: { card: 'summary_large_image', title: content.category.title, description: content.category.description, images: ['/sklep_photo/urzadzenia/tc201_1.webp'] },
 }
 
 export default async function TerminalCategory() {
