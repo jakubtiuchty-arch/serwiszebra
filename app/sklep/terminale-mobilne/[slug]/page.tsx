@@ -4,7 +4,9 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ShopSubheader from '@/components/shop/ShopSubheader'
 import DeviceBuyBlock from '@/components/shop/DeviceBuyBlock'
-import ShopMarkdown from '@/components/shop/ShopMarkdown'
+import TerminalSections from '@/components/shop/TerminalSections'
+import TerminalAccessories from '@/components/shop/TerminalAccessories'
+import { terminalAccessories } from '@/lib/terminal-accessory-shop'
 import content from '@/lib/terminal-content.json'
 import { getTerminal } from '@/lib/terminal-shop'
 import { pobierzStany, stanDlaPN } from '@/lib/stock-server'
@@ -29,7 +31,7 @@ export default async function TerminalPage({ params, searchParams }: { params: P
   if (!product) notFound()
   const requestedPn = (await searchParams).pn
   const selectedPn = product.variants.some(variant => variant.pn === requestedPn) ? requestedPn : undefined
-  const stock = await pobierzStany(product.variants.map(variant => variant.pn))
+  const [stock, accessories] = await Promise.all([pobierzStany(product.variants.map(variant => variant.pn)), terminalAccessories()])
   const initialStock = Object.fromEntries(product.variants.flatMap(variant => {
     const offer = stanDlaPN(stock, variant.pn)
     return offer ? [[variant.pn, { netto: offer.netto, brutto: offer.brutto, stockPL: offer.stockPL, stockEU: offer.stockEU, wDostawie: offer.inDelivery, total: offer.totalStock, deliveryText: offer.deliveryText }]] : []
@@ -52,9 +54,10 @@ export default async function TerminalPage({ params, searchParams }: { params: P
   return <><Header currentPage="other" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
     <ShopSubheader breadcrumbs={[{ label: 'Sklep', href: '/sklep' }, { label: content.category.h1, href: content.category.path }, { label: product.name, href: content.product.path }]} />
-    <nav aria-label="Sekcje strony" className="border-b bg-white"><div className="mx-auto flex max-w-5xl gap-2 overflow-x-auto px-4 py-3 text-xs sm:justify-center">{[['#warianty', 'Wersje i ceny'], ['#opis', 'Dobór i wyposażenie'], ['#zebra-tc201-i-drukarka-etykiet', 'Współpraca z drukarką'], ['#najwazniejsze-parametry-zebra-tc201', 'Specyfikacja'], ['#pytania-przed-zakupem-zebra-tc201', 'Pytania']].map(([href, label]) => <a key={href} href={href} className="whitespace-nowrap rounded-full px-3 py-1.5 text-gray-700 hover:bg-gray-100">{label}</a>)}</div></nav>
-    <main id="main-content" className="min-h-screen bg-gray-50"><article className="mx-auto max-w-5xl px-4 py-5 sm:py-7">
+    <nav aria-label="Sekcje strony" className="border-b bg-white"><div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-1 px-4 py-3 text-xs sm:gap-3">{[['#warianty', 'Wersje i ceny'], ['#opis', 'Opis'], ['#specyfikacja', 'Specyfikacja'], ['#faq', 'FAQ'], ['#akcesoria', 'AKCESORIA']].map(([href, label]) => <a key={href} href={href} className="rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100">{label}</a>)}</div></nav>
+    <main id="main-content" className="min-h-screen bg-gray-50"><article className="mx-auto max-w-6xl px-4 py-5 sm:py-7">
       <DeviceBuyBlock productId={product.id} name={product.name} slug={product.slug} images={product.images} fallbackNetto={Number(product.price)} fallbackBrutto={Number(product.price_brutto)} variants={product.variants} stanyPoczatkowe={initialStock} wybranyPnStart={selectedPn} model={product.model} gwarancja={{ okres: '12 mies.', opis: 'gwarancja producenta', wsparcie: 'Sprzęt pochodzi z oficjalnej dystrybucji Zebra. Zapytaj o zakres gwarancji producenta i dostępne kontrakty Zebra OneCare dla wybranej konfiguracji.' }} />
-      <section id="opis" className="mb-5 scroll-mt-24 rounded-xl border border-gray-200 bg-white p-5 sm:p-7"><ShopMarkdown text={content.product.intro} /><ShopMarkdown text={content.product.body} /><p className="mt-6 border-t pt-4 text-xs text-gray-500">Dane i dokumentację sprawdzono: 4 grudnia 2026. Ceny i dostępność przy wariantach są aktualizowane oddzielnie.</p></section>
+      <TerminalSections />
+      <TerminalAccessories items={accessories.map(({ id, sku, slug, name, group, product_type, url, image, netto, brutto, stockPL, stockEU }) => ({ id, sku, slug, name, group, product_type, url, image, netto, brutto, stockPL, stockEU }))} />
     </article></main><Footer /></>
 }

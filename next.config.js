@@ -41,6 +41,11 @@ const nextConfig = {
   // Redirecty 301 dla zmienionych URL-i
   async redirects() {
     return [
+      ...Object.entries(require('./lib/terminal-accessory-urls.json')).map(([slug, destination]) => ({
+        source: `/sklep/${slug}`,
+        destination,
+        permanent: true,
+      })),
       ...require('./lib/terminals.json').map((model) => ({
         source: `/sklep/${model.slug}`,
         destination: `/sklep/terminale-mobilne/${model.slug}`,

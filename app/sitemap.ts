@@ -5,6 +5,7 @@ import { getEnabledCategories, getCategoryPathForProduct } from '@/lib/shop-cate
 import { hasPolishManual } from '@/lib/polish-manuals'
 import { MODELE_SKLEPU, modeleKlasy, type KlasaSlug } from '@/lib/modele-sklepu'
 import { TRESC_KART } from '@/lib/device-content'
+import terminalAccessoryUrls from '@/lib/terminal-accessory-urls.json'
 
 /**
  * `lastmod` musi być prawdziwą datą zmiany. Do 4.09.2026 każdy z ~300 adresów
@@ -32,6 +33,8 @@ const supabase = createClient(
 )
 
 const baseUrl = 'https://www.serwis-zebry.pl'
+// Publikacja kart zależy od aktywacji produktu po wdrożeniu zdjęć i kodu.
+export const dynamic = 'force-dynamic'
 
 type Czestosc = MetadataRoute.Sitemap[number]['changeFrequency']
 
@@ -201,6 +204,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     if (products) {
       for (const product of products) {
+        const accessoryUrl = (terminalAccessoryUrls as Record<string, string>)[product.slug]
+        if (accessoryUrl) {
+          shopPages.push({ url: `${baseUrl}${accessoryUrl}`, lastModified: new Date('2026-12-04'), changeFrequency: 'weekly', priority: 0.8 })
+          continue
+        }
         if (product.product_type === 'material_kart') {
           shopPages.push({ url: `${baseUrl}/sklep/materialy-do-drukarek-kart/${product.slug}`, lastModified: new Date('2026-10-08'), changeFrequency: 'weekly', priority: 0.9 })
           continue

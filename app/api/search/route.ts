@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { parseSearchQuery } from '@/lib/search'
 import terminalCatalog from '@/lib/terminals.json'
+import terminalAccessoryCatalog from '@/lib/terminal-accessories.json'
 import {
   ocenModel,
   rozpoznajIntencjeUrzadzenia,
@@ -20,6 +21,12 @@ export async function GET(request: Request) {
 
     // Parsuj zapytanie
     const parsed = parseSearchQuery(q)
+    const accessory = terminalAccessoryCatalog.find(item => item.sku === q.toUpperCase())
+    if (accessory) {
+      const { data, error } = await supabase.from('products').select('*').eq('sku', accessory.sku).eq('is_active', true)
+      if (error) throw error
+      return NextResponse.json({ [mode === 'autocomplete' ? 'results' : 'products']: (data || []).map(product => ({ ...product, image_url: accessory.image, match_type: 'pn' })), parsed })
+    }
 
     /**
      * Ścieżka urządzeń. Uruchamia się, gdy pytanie dotyczy sprzętu, a nie

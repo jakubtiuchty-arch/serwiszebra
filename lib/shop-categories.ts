@@ -1,4 +1,5 @@
 import { deviceUrl } from './device-url'
+import terminalAccessoryUrls from './terminal-accessory-urls.json'
 // Hierarchia kategorii sklepu
 // URL: /sklep/{productType}/{printerCategory}/{model}/{product-slug}
 
@@ -395,6 +396,8 @@ export function getProductUrl(product: {
   product_type: string
   device_model: string
 }): string {
+  const accessoryUrl = (terminalAccessoryUrls as Record<string, string>)[product.slug]
+  if (accessoryUrl) return accessoryUrl
   if (product.product_type === 'material_kart') return `/sklep/materialy-do-drukarek-kart/${product.slug}`
 
   // Usługi mają własne strony poza katalogiem części

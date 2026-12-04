@@ -7,6 +7,7 @@ import { MODELE_SKLEPU, type KlasaSlug } from '@/lib/modele-sklepu'
 import type { DeviceVariant } from '@/components/shop/DevicePurchasePanel'
 import { gtinyDlaPN } from '@/lib/gtin-drukarek'
 import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
+import { terminalAccessories } from '@/lib/terminal-accessory-shop'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -274,6 +275,21 @@ export async function GET() {
     if (googleCategory) lines.push(`      <g:google_product_category>${escapeXml(googleCategory)}</g:google_product_category>`)
     lines.push('    </item>')
     items.push(lines.join('\n'))
+  }
+
+  // Akcesoria TC201 mają własne karty. Nie publikujemy niepotwierdzonych cen
+  // ani ofert tylko w dostawie bez znanej daty wysyłki.
+  for (const accessory of await terminalAccessories()) {
+    if (!(accessory.brutto > 0) || (accessory.stockPL + accessory.stockEU === 0 && accessory.inDelivery > 0)) continue
+    if (items.some(item => item.includes(`<g:id>${escapeXml(accessory.sku)}</g:id>`))) continue
+    items.push([
+      '    <item>', `<g:id>${escapeXml(accessory.sku)}</g:id>`, `<title>${escapeXml(truncate(accessory.name, 150))}</title>`,
+      `<description>${escapeXml(truncate([accessory.description, ...accessory.facts].join(' '), 4900))}</description>`,
+      `<link>${escapeXml(SITE_URL + accessory.url)}</link>`, `<g:image_link>${escapeXml(SITE_URL + accessory.image)}</g:image_link>`,
+      `<g:price>${accessory.brutto.toFixed(2)} PLN</g:price>`, `<g:availability>${accessory.stockPL + accessory.stockEU > 0 ? 'in_stock' : 'out_of_stock'}</g:availability>`,
+      `<g:brand>${escapeXml(accessory.brand)}</g:brand>`, `<g:mpn>${escapeXml(accessory.sku)}</g:mpn>`, '<g:condition>new</g:condition>',
+      `<g:product_type>Akcesoria do terminali mobilnych &gt; ${escapeXml(accessory.group)}</g:product_type>`, '    </item>',
+    ].join('\n'))
   }
 
   const xml = [

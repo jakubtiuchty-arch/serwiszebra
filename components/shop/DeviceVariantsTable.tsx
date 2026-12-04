@@ -299,6 +299,7 @@ export default function DeviceVariantsTable({
   }
 
   if (variants.length === 0) return null
+  const terminal = isTerminalSlug(slug)
 
   const Magazyn = ({ s }: { s?: StanWariantu }) => {
     if (!s) return <span className="text-gray-400">…</span>
@@ -413,7 +414,7 @@ export default function DeviceVariantsTable({
       </p>
 
       {/* MOBILE — karta na wariant, wszystko widoczne bez przewijania w bok */}
-      <ul className="list-none space-y-3 p-4 sm:hidden">
+      <ul className={terminal ? 'grid list-none gap-3 p-4 md:grid-cols-2 lg:hidden' : 'list-none space-y-3 p-4 sm:hidden'}>
         {doPokazania.map((v) => {
           const s = stany[v.pn]
           const wyrozniony = v.pn === wybranyPn
@@ -503,8 +504,31 @@ export default function DeviceVariantsTable({
         })}
       </ul>
 
-      {/* DESKTOP — tabela porównawcza */}
-      <div className="hidden overflow-x-auto sm:block">
+      {terminal && <div className="hidden lg:block">
+        <table className="w-full table-fixed text-sm">
+          <caption className="sr-only">Warianty Zebra {name.replace(/^.*Zebra /, '')} — konfiguracja, cena i dostępność</caption>
+          <colgroup><col className="w-[26%]" /><col className="w-[34%]" /><col className="w-[23%]" /><col className="w-[17%]" /></colgroup>
+          <thead><tr className="border-b bg-gray-100 text-left text-xs text-gray-600">
+            <th scope="col" className="px-4 py-3">Part Number</th><th scope="col" className="px-3 py-3">Konfiguracja</th><th scope="col" className="px-3 py-3">Cena netto / dostępność</th><th scope="col" className="px-3 py-3 text-center">Akcja</th>
+          </tr></thead>
+          <tbody>{doPokazania.map(v => {
+            const s = stany[v.pn]
+            const wyrozniony = v.pn === wybranyPn
+            return <tr key={v.pn} {...(wyrozniony ? { [ZNACZNIK]: 'true' } : {})} onClick={() => onWybierz?.(v.pn)} className={`cursor-pointer border-b border-gray-100 last:border-0 hover:bg-gray-50 ${wyrozniony ? 'bg-blue-50/70' : ''}`}>
+              <td className="px-4 py-4 align-top"><label className="flex cursor-pointer items-start gap-2">
+                <input type="radio" name="wariant-terminal" checked={wyrozniony} onChange={() => onWybierz?.(v.pn)} onClick={e => e.stopPropagation()} aria-label={`Wybierz wersję ${v.pn}`} className="mt-0.5 h-4 w-4 shrink-0 accent-blue-600" />
+                <span className="min-w-0 break-words font-mono text-xs font-semibold leading-5 text-gray-900">{v.pn}</span>
+              </label>{wyrozniony && <span className="ml-6 mt-1 inline-block text-xs font-medium text-blue-700">Wybrana wersja</span>}</td>
+              <td className="px-3 py-4 align-top"><dl className="grid grid-cols-2 gap-x-3 gap-y-2 text-xs">{kolumnyCech.map(nazwa => <div key={nazwa} className={nazwa === 'Opcje' ? 'col-span-2 min-w-0' : 'min-w-0'}><dt className="text-gray-500">{nazwa}</dt><dd className="break-words font-medium text-gray-800">{v.cechy?.[nazwa] || '—'}</dd></div>)}</dl></td>
+              <td className="px-3 py-4 align-top"><p className="font-semibold text-gray-900">{!s ? '…' : s.netto > 0 ? `${zl(s.netto)} zł` : 'Wycena indywidualna'}</p><div className="mt-2 text-xs text-gray-600"><Magazyn s={s} /></div></td>
+              <td className="px-3 py-4 text-center align-top"><PrzyciskWariantu v={v} /></td>
+            </tr>
+          })}</tbody>
+        </table>
+      </div>}
+
+      {/* DESKTOP — tabela porównawcza drukarek */}
+      {!terminal && <div className="hidden overflow-x-auto sm:block">
         <table className="w-full text-sm">
           {/* Stałe proporcje kolumn — bez nich przeglądarka oddaje cały luz
               najszerszej kolumnie i między Łącznością a ceną rośnie pusty pas,
@@ -633,7 +657,7 @@ export default function DeviceVariantsTable({
             })}
           </tbody>
         </table>
-      </div>
+      </div>}
 
     </section>
   )

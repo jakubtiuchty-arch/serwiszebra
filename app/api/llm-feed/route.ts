@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { pobierzStany, stanDlaPN } from '@/lib/stock-server'
 import { trescKarty } from '@/lib/device-content'
+import { terminalAccessories } from '@/lib/terminal-accessory-shop'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -110,8 +111,14 @@ export async function GET() {
     })
   })
 
+  const accessories = (await terminalAccessories()).filter(item => item.brutto > 0).map(item => ({
+    item_id: item.sku, title: item.name, description: [item.description, ...item.facts].join(' '), url: SITE + item.url,
+    image_url: SITE + item.image, brand: item.brand, mpn: item.sku, condition: 'new', price: `${item.brutto.toFixed(2)} PLN`,
+    availability: item.stockPL + item.stockEU > 0 ? 'in_stock' : 'out_of_stock', seller_name: 'TAKMA', seller_url: SITE,
+    is_eligible_search: true, is_eligible_checkout: item.stockPL + item.stockEU > 0,
+  }))
   return NextResponse.json(
-    { products: pozycje },
+    { products: [...pozycje, ...accessories] },
     {
       headers: {
         'Content-Type': 'application/json; charset=utf-8',

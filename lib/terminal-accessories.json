@@ -1,0 +1,1854 @@
+[
+  {
+    "sku": "CRD-TCVTB-1D",
+    "slug": "zebra-tc201-crd-tcvtb-1d",
+    "name": "Stacja Zebra TC201 — 1 terminal, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-1d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-1d.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-1D — stacja Zebra TC201 — 1 terminal, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-1d"
+  },
+  {
+    "sku": "SG-TCVT-BOOT-01",
+    "slug": "zebra-tc201-sg-tcvt-boot-01",
+    "name": "Osłona ochronna Zebra TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tcvt-boot-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tcvt-boot-01.webp",
+    "image_alt": "Osłona ochronna Zebra TC201",
+    "brand": "Zebra",
+    "description": "SG-TCVT-BOOT-01 — osłona ochronna Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Osłona chroni obudowę terminala Zebra TC201",
+      "Pasuje do baterii standardowej, baterii rozszerzonej i paska na dłoń",
+      "Uchwyt pistoletowy TRG-TC2L-SNP1-01 wymaga tej osłony",
+      "Osłona nie pasuje do uchwytów na przedramię"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tcvt-boot-01"
+  },
+  {
+    "sku": "TRG-TC2L-SNP1-01",
+    "slug": "zebra-uchwyt-pistoletowy-tc22-tc27",
+    "name": "Uchwyt pistoletowy Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-uchwyt-pistoletowy-tc22-tc27",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/trg-tc2l-snp1-01.webp",
+    "image_alt": "Uchwyt pistoletowy Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "TRG-TC2L-SNP1-01 — uchwyt pistoletowy Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt ma elektryczny spust skanera"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-uchwyt-pistoletowy-tc22-tc27"
+  },
+  {
+    "sku": "BTRY-TC2L-3XMAXX-01",
+    "slug": "akumulator-extended-btry-tc2l-3xmaxx-01",
+    "name": "Akumulator 5200 mAh do Zebra TC22 / TC27 / TC201",
+    "group": "Baterie",
+    "product_type": "akumulator",
+    "url": "/sklep/akumulatory/terminale/zebra-tc22-tc27/akumulator-extended-btry-tc2l-3xmaxx-01",
+    "existing": true,
+    "image": "/sklep_photo/terminale/akcesoria/btry-tc2l-3xmaxx-01.webp",
+    "image_alt": "Akumulator 5200 mAh do Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "Akumulator BTRY-TC2L-3XMAXX-01 o pojemności 5200 mAh do terminali Zebra TC22, TC27 i TC201. Przy kompletowaniu zestawu sprawdź sposób ładowania baterii oraz funkcję hot swap w wybranym terminalu.",
+    "facts": [
+      "Bateria PowerPrecision Li-ion 5200 mAh do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-bateria-5200mah-tc22-tc27"
+  },
+  {
+    "sku": "CRD-TCVT-1D",
+    "slug": "zebra-tc201-crd-tcvt-1d",
+    "name": "Stacja Zebra TC201 — 1 terminal, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-1d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-1d.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-1D — stacja Zebra TC201 — 1 terminal, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-1d"
+  },
+  {
+    "sku": "BTRY-TC2L-2XMAXX-01",
+    "slug": "akumulator-standard-btry-tc2l-2xmaxx-01",
+    "name": "Akumulator 3800 mAh do Zebra TC22 / TC27 / TC201",
+    "group": "Baterie",
+    "product_type": "akumulator",
+    "url": "/sklep/akumulatory/terminale/zebra-tc22-tc27/akumulator-standard-btry-tc2l-2xmaxx-01",
+    "existing": true,
+    "image": "/sklep_photo/terminale/akcesoria/btry-tc2l-2xmaxx-01.webp",
+    "image_alt": "Akumulator 3800 mAh do Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "Akumulator BTRY-TC2L-2XMAXX-01 o pojemności 3800 mAh do terminali Zebra TC22, TC27 i TC201. Przy kompletowaniu zestawu sprawdź sposób ładowania baterii oraz funkcję hot swap w wybranym terminalu.",
+    "facts": [
+      "Bateria PowerPrecision Li-ion 3800 mAh do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-bateria-3800mah-tc22-tc27"
+  },
+  {
+    "sku": "SG-TC2L-HSTRP1-01",
+    "slug": "zebra-tc201-sg-tc2l-hstrp1-01",
+    "name": "Pasek na dłoń Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-hstrp1-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-hstrp1-01.webp",
+    "image_alt": "Pasek na dłoń Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-HSTRP1-01 — pasek na dłoń Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek pomaga utrzymać terminal w dłoni"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-hstrp1-01"
+  },
+  {
+    "sku": "SG-TC2L-HLSTR1-01",
+    "slug": "zebra-kabura-do-paska-tc22-tc27",
+    "name": "Kabura Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-kabura-do-paska-tc22-tc27",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-hlstr1-01.webp",
+    "image_alt": "Kabura Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-HLSTR1-01 — kabura Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Kabura służy do noszenia terminala na pasku"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-kabura-do-paska-tc22-tc27"
+  },
+  {
+    "sku": "SG-TCVT-SCRNPT-01",
+    "slug": "zebra-tc201-sg-tcvt-scrnpt-01",
+    "name": "Szkło ochronne ekranu Zebra TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tcvt-scrnpt-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tcvt-scrnpt-01.webp",
+    "image_alt": "Szkło ochronne ekranu Zebra TC201",
+    "brand": "Zebra",
+    "description": "SG-TCVT-SCRNPT-01 — szkło ochronne ekranu Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Szkło hartowane ochronne ekranu Zebra TC201 — jedna sztuka",
+      "W zestawie akcesoria do czyszczenia i instrukcja montażu"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tcvt-scrnpt-01"
+  },
+  {
+    "sku": "PWR-WUA5V45W1EU",
+    "slug": "zebra-tc201-pwr-wua5v45w1eu",
+    "name": "Zasilacz Zebra USB-C 45 W EU",
+    "group": "Zasilanie i przewody",
+    "product_type": "zasilacz",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-pwr-wua5v45w1eu",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/pwr-wua5v45w1eu.webp",
+    "image_alt": "Zasilacz Zebra USB-C 45 W EU — widok akcesorium",
+    "brand": "Zebra",
+    "description": "PWR-WUA5V45W1EU — zasilacz Zebra USB-C 45 W EU. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zasilacz Zebra USB-C ładuje terminale i tablety przez przewód USB-C",
+      "Obsługuje USB Power Delivery 3.1 i dostarcza moc do 45 W",
+      "Ma europejską wtyczkę sieciową",
+      "Przewód USB-C jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201, TC501, TC701, EM45, EM45 RFID, ET40, ET45, ET401, WT5400; zgodne urządzenia USB-C; TC53 / TC58 / TC53e / TC58e przez stację ProClip 216475",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-pwr-wua5v45w1eu"
+  },
+  {
+    "sku": "CBL-EC5X-USBC3A-01",
+    "slug": "zebra-cable-usbc-et4x",
+    "name": "Przewód USB-C Zebra — 1 m",
+    "group": "Zasilanie i przewody",
+    "product_type": "kabel",
+    "url": "/sklep/akcesoria-terminali/zebra-cable-usbc-et4x",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/cbl-ec5x-usbc3a-01.webp",
+    "image_alt": "Przewód USB-C do USB-C Zebra CBL-EC5X-USBC3A-01 — długość 1 m",
+    "brand": "Zebra",
+    "description": "CBL-EC5X-USBC3A-01 — przewód USB-C Zebra — 1 m. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Przewód USB-C do USB-C ma długość 1 m",
+      "Obsługuje ładowanie i transmisję danych USB 3.0 SuperSpeed",
+      "Łączy zgodne urządzenie Zebra z zasilaczem lub komputerem"
+    ],
+    "compatibility": "Zebra EM45, EM45 RFID, EC50, EC55, TC201, ET40, ET45, ET401, WT5400; zgodne stacje TC201, TC501 i TC701 oraz ładowarka CRDCUP-TC5A7A-4B",
+    "source": "https://www.takma.com.pl/produkt/zebra-cable-usbc-et4x"
+  },
+  {
+    "sku": "CRD-TCVTB-2D",
+    "slug": "zebra-tc201-crd-tcvtb-2d",
+    "name": "Stacja Zebra TC201 — 2 terminale, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-2d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-2d.webp",
+    "image_alt": "Stacja Zebra TC201 — 2 terminale, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-2D — stacja Zebra TC201 — 2 terminale, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje dwa terminale Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-2d"
+  },
+  {
+    "sku": "CRD-TCVT-2D",
+    "slug": "zebra-tc201-crd-tcvt-2d",
+    "name": "Stacja Zebra TC201 — 2 terminale, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-2d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-2d.webp",
+    "image_alt": "Stacja Zebra TC201 — 2 terminale, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-2D — stacja Zebra TC201 — 2 terminale, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje dwa terminale Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-2d"
+  },
+  {
+    "sku": "CRD-TCVTB-1D1B",
+    "slug": "zebra-tc201-crd-tcvtb-1d1b",
+    "name": "Stacja Zebra TC201 — 1 terminal i 1 bateria, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-1d1b",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-1d1b.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal i 1 bateria, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-1D1B — stacja Zebra TC201 — 1 terminal i 1 bateria, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201 i jedną baterię",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-1d1b"
+  },
+  {
+    "sku": "CRD-TCVT-1D1B",
+    "slug": "zebra-tc201-crd-tcvt-1d1b",
+    "name": "Stacja Zebra TC201 — 1 terminal i 1 bateria, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-1d1b",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-1d1b.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal i 1 bateria, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-1D1B — stacja Zebra TC201 — 1 terminal i 1 bateria, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201 i jedną baterię",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-1d1b"
+  },
+  {
+    "sku": "CRD-TCVTB-1DE",
+    "slug": "zebra-tc201-crd-tcvtb-1de",
+    "name": "Stacja Zebra TC201 — 1 terminal, Ethernet, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-1de",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-1de.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal, Ethernet, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-1DE — stacja Zebra TC201 — 1 terminal, Ethernet, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-1de"
+  },
+  {
+    "sku": "CRD-TCVT-1DE",
+    "slug": "zebra-tc201-crd-tcvt-1de",
+    "name": "Stacja Zebra TC201 — 1 terminal, Ethernet, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-1de",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-1de.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal, Ethernet, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-1DE — stacja Zebra TC201 — 1 terminal, Ethernet, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-1de"
+  },
+  {
+    "sku": "CRD-TCVTB-1D1BE",
+    "slug": "zebra-tc201-crd-tcvtb-1d1be",
+    "name": "Stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-1d1be",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-1d1be.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-1D1BE — stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201 i jedną baterię",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-1d1be"
+  },
+  {
+    "sku": "CRD-TCVT-1D1BE",
+    "slug": "zebra-tc201-crd-tcvt-1d1be",
+    "name": "Stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-1d1be",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-1d1be.webp",
+    "image_alt": "Stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-1D1BE — stacja Zebra TC201 — 1 terminal i 1 bateria, Ethernet, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje jeden terminal Zebra TC201 i jedną baterię",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Przewód USB-C i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-1d1be"
+  },
+  {
+    "sku": "CRD-TCVTB-5D-1",
+    "slug": "zebra-tc201-crd-tcvtb-5d-1",
+    "name": "Stacja Zebra TC201 — 5 terminali, z osłoną — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5d-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5d-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, z osłoną — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5D-1 — stacja Zebra TC201 — 5 terminali, z osłoną — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5d-1"
+  },
+  {
+    "sku": "CRD-TCVT-5D-1",
+    "slug": "zebra-tc201-crd-tcvt-5d-1",
+    "name": "Stacja Zebra TC201 — 5 terminali, bez osłony — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5d-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5d-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, bez osłony — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5D-1 — stacja Zebra TC201 — 5 terminali, bez osłony — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5d-1"
+  },
+  {
+    "sku": "CRD-TCVTB-5D5B-1",
+    "slug": "zebra-tc201-crd-tcvtb-5d5b-1",
+    "name": "Stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5d5b-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5d5b-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5D5B-1 — stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201 i pięć baterii",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5d5b-1"
+  },
+  {
+    "sku": "CRD-TCVT-5D5B-1",
+    "slug": "zebra-tc201-crd-tcvt-5d5b-1",
+    "name": "Stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5d5b-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5d5b-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5D5B-1 — stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201 i pięć baterii",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5d5b-1"
+  },
+  {
+    "sku": "CRD-TCVTB-5DE-1",
+    "slug": "zebra-tc201-crd-tcvtb-5de-1",
+    "name": "Stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5de-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5de-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5DE-1 — stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5de-1"
+  },
+  {
+    "sku": "CRD-TCVT-5DE-1",
+    "slug": "zebra-tc201-crd-tcvt-5de-1",
+    "name": "Stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5de-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5de-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5DE-1 — stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5de-1"
+  },
+  {
+    "sku": "CRD-TCVTB-5D",
+    "slug": "zebra-tc201-crd-tcvtb-5d",
+    "name": "Stacja Zebra TC201 — 5 terminali, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5d.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5D — stacja Zebra TC201 — 5 terminali, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5d"
+  },
+  {
+    "sku": "CRD-TCVT-5D",
+    "slug": "zebra-tc201-crd-tcvt-5d",
+    "name": "Stacja Zebra TC201 — 5 terminali, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5d.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5D — stacja Zebra TC201 — 5 terminali, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5d"
+  },
+  {
+    "sku": "CRD-TCVTB-5D5B",
+    "slug": "zebra-tc201-crd-tcvtb-5d5b",
+    "name": "Stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5d5b",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5d5b.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5D5B — stacja Zebra TC201 — 5 terminali i 5 baterii, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201 i pięć baterii",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5d5b"
+  },
+  {
+    "sku": "CRD-TCVT-5D5B",
+    "slug": "zebra-tc201-crd-tcvt-5d5b",
+    "name": "Stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5d5b",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5d5b.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5D5B — stacja Zebra TC201 — 5 terminali i 5 baterii, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201 i pięć baterii",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5d5b"
+  },
+  {
+    "sku": "CRD-TCVTB-5DE",
+    "slug": "zebra-tc201-crd-tcvtb-5de",
+    "name": "Stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-5de",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-5de.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-5DE — stacja Zebra TC201 — 5 terminali, Ethernet, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-5de"
+  },
+  {
+    "sku": "CRD-TCVT-5DE",
+    "slug": "zebra-tc201-crd-tcvt-5de",
+    "name": "Stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-5de",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-5de.webp",
+    "image_alt": "Stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-5DE — stacja Zebra TC201 — 5 terminali, Ethernet, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 5 terminali Zebra TC201",
+      "Stacja umożliwia połączenie Ethernet",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-5de"
+  },
+  {
+    "sku": "CRD-TCVTB-10D-1",
+    "slug": "zebra-tc201-crd-tcvtb-10d-1",
+    "name": "Stacja Zebra TC201 — 10 terminali, z osłoną — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-10d-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-10d-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 10 terminali, z osłoną — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-10D-1 — stacja Zebra TC201 — 10 terminali, z osłoną — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 10 terminali Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-10d-1"
+  },
+  {
+    "sku": "CRD-TCVT-10D-1",
+    "slug": "zebra-tc201-crd-tcvt-10d-1",
+    "name": "Stacja Zebra TC201 — 10 terminali, bez osłony — zestaw",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-10d-1",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-10d-1.webp",
+    "image_alt": "Stacja Zebra TC201 — 10 terminali, bez osłony — zestaw",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-10D-1 — stacja Zebra TC201 — 10 terminali, bez osłony — zestaw. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 10 terminali Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zestaw zawiera zasilacz PWR-BGA12V150W1WW i przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-10d-1"
+  },
+  {
+    "sku": "CRD-TCVTB-10D",
+    "slug": "zebra-tc201-crd-tcvtb-10d",
+    "name": "Stacja Zebra TC201 — 10 terminali, z osłoną",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvtb-10d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvtb-10d.webp",
+    "image_alt": "Stacja Zebra TC201 — 10 terminali, z osłoną",
+    "brand": "Zebra",
+    "description": "CRD-TCVTB-10D — stacja Zebra TC201 — 10 terminali, z osłoną. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 10 terminali Zebra TC201",
+      "Pasuje do terminala z osłoną SG-TCVT-BOOT-01",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvtb-10d"
+  },
+  {
+    "sku": "CRD-TCVT-10D",
+    "slug": "zebra-tc201-crd-tcvt-10d",
+    "name": "Stacja Zebra TC201 — 10 terminali, bez osłony",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tcvt-10d",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tcvt-10d.webp",
+    "image_alt": "Stacja Zebra TC201 — 10 terminali, bez osłony",
+    "brand": "Zebra",
+    "description": "CRD-TCVT-10D — stacja Zebra TC201 — 10 terminali, bez osłony. Wybierz tę konfigurację według liczby stanowisk, obecności osłony i potrzebnej komunikacji Ethernet. Parametry oraz wyposażenie tej wersji podano poniżej.",
+    "facts": [
+      "Stacja ShareCradle ładuje 10 terminali Zebra TC201",
+      "Pasuje do terminala bez osłony ochronnej",
+      "Zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tcvt-10d"
+  },
+  {
+    "sku": "SAC-TCVT-4B",
+    "slug": "zebra-tc201-sac-tcvt-4b",
+    "name": "Ładowarka 4 baterii Zebra TC201",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sac-tcvt-4b",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sac-tcvt-4b.webp",
+    "image_alt": "Ładowarka 4 baterii Zebra TC201",
+    "brand": "Zebra",
+    "description": "SAC-TCVT-4B — ładowarka 4 baterii Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Ładowarka czterech zapasowych baterii TC201",
+      "Zasilacz i przewód USB-C są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sac-tcvt-4b"
+  },
+  {
+    "sku": "CRD-TC2L-1SNWS-01",
+    "slug": "zebra-tc201-crd-tc2l-1snws-01",
+    "name": "Stacja Workstation Connect USB / Ethernet Zebra TC22 / TC27 / TC201",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-tc2l-1snws-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-tc2l-1snws-01.webp",
+    "image_alt": "Stacja Workstation Connect USB / Ethernet Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRD-TC2L-1SNWS-01 — stacja Workstation Connect USB / Ethernet Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Stacja łączy terminal z monitorem i urządzeniami peryferyjnymi"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-tc2l-1snws-01"
+  },
+  {
+    "sku": "SG-STYLUS-TCX-MTL-03",
+    "slug": "zebra-rysik-ekran-tc53-tc58",
+    "name": "Rysik do ekranów pojemnościowych Zebra — 3 szt.",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-rysik-ekran-tc53-tc58",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-stylus-tcx-mtl-03.webp",
+    "image_alt": "Rysik do ekranów pojemnościowych Zebra — 3 szt. — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-STYLUS-TCX-MTL-03 — rysik do ekranów pojemnościowych Zebra — 3 szt.. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zestaw zawiera trzy metalowe rysiki z końcówką z włókien",
+      "Rysiki służą do obsługi pojemnościowych ekranów dotykowych",
+      "Pasują do TC22, TC27, TC201 i innych zgodnych ekranów",
+      "Linka zabezpieczająca jest opcjonalna"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201, TC53, TC58, TC52, TC57 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-rysik-ekran-tc53-tc58"
+  },
+  {
+    "sku": "50-12500-066",
+    "slug": "zebra-smyczka-tc22-tc27",
+    "name": "Pasek nadgarstkowy do uchwytu Zebra — TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-smyczka-tc22-tc27",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/50-12500-066.webp",
+    "image_alt": "Pasek nadgarstkowy do uchwytu Zebra — TC22 / TC27 / TC201 — widok akcesorium",
+    "brand": "Zebra",
+    "description": "50-12500-066 — pasek nadgarstkowy do uchwytu Zebra — TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek mocuje się do dolnej części uchwytu pistoletowego TRG-TC2L-SNP1-01",
+      "Pomaga zabezpieczyć terminal przed upuszczeniem",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-smyczka-tc22-tc27"
+  },
+  {
+    "sku": "SG-PD40-WLD1-01",
+    "slug": "zebra-smycz-uchwyt-pistoletowy-tc53-tc58",
+    "name": "Smycz Zebra do uchwytu pistoletowego",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-smycz-uchwyt-pistoletowy-tc53-tc58",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-pd40-wld1-01.webp",
+    "image_alt": "Smycz Zebra do uchwytu pistoletowego — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-PD40-WLD1-01 — smycz Zebra do uchwytu pistoletowego. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek nadgarstkowy zabezpiecza uchwyt pistoletowy terminala Zebra TC53, TC58 lub TC201 przed upuszczeniem"
+    ],
+    "compatibility": "TC53, TC58 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-smycz-uchwyt-pistoletowy-tc53-tc58"
+  },
+  {
+    "sku": "SG-TC2L-ARMNT-01",
+    "slug": "zebra-tc201-sg-tc2l-armnt-01",
+    "name": "Uchwyt na przedramię M Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-armnt-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-armnt-01.webp",
+    "image_alt": "Uchwyt na przedramię M Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-ARMNT-01 — uchwyt na przedramię M Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt mocuje TC22 lub TC27 na przedramieniu"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-armnt-01"
+  },
+  {
+    "sku": "SG-TC2L-ARMNT-02",
+    "slug": "zebra-tc201-sg-tc2l-armnt-02",
+    "name": "Uchwyt na przedramię L Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-armnt-02",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-armnt-02.webp",
+    "image_alt": "Uchwyt na przedramię L Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-ARMNT-02 — uchwyt na przedramię L Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt mocuje TC22 lub TC27 na przedramieniu"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-armnt-02"
+  },
+  {
+    "sku": "SG-TC2L-WMADP1-02",
+    "slug": "zebra-tc201-sg-tc2l-wmadp1-02",
+    "name": "Uchwyt nadgarstkowy BOA Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-wmadp1-02",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-wmadp1-02.webp",
+    "image_alt": "Uchwyt nadgarstkowy BOA Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-WMADP1-02 — uchwyt nadgarstkowy BOA Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt mocuje TC22 lub TC27 na nadgarstku"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-wmadp1-02"
+  },
+  {
+    "sku": "PWR-BGA12V150W1WW",
+    "slug": "zebra-tc201-pwr-bga12v150w1ww",
+    "name": "Zasilacz Zebra 150 W — 12 V",
+    "group": "Zasilanie i przewody",
+    "product_type": "zasilacz",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-pwr-bga12v150w1ww",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/pwr-bga12v150w1ww.webp",
+    "image_alt": "Zasilacz Zebra 150 W — 12 V — widok akcesorium",
+    "brand": "Zebra",
+    "description": "PWR-BGA12V150W1WW — zasilacz Zebra 150 W — 12 V. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zasilacz dostarcza zasilanie do stacji wielostanowiskowych Zebra",
+      "Napięcie wejściowe wynosi 100–240 V AC",
+      "Napięcie wyjściowe wynosi 12 V DC",
+      "Prąd wyjściowy wynosi 12,5 A",
+      "Moc wynosi 150 W",
+      "Zestaw zawiera przewód DC",
+      "Przewód sieciowy jest sprzedawany osobno"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-pwr-bga12v150w1ww"
+  },
+  {
+    "sku": "50-16000-220R",
+    "slug": "zebra-tc201-50-16000-220r",
+    "name": "Przewód sieciowy Zebra — Europa, C13",
+    "group": "Zasilanie i przewody",
+    "product_type": "kabel",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-50-16000-220r",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/50-16000-220r.webp",
+    "image_alt": "Przewód sieciowy Zebra 50-16000-220R — czarny przewód z uziemioną wtyczką europejską i złączem C13",
+    "brand": "Zebra",
+    "description": "50-16000-220R — przewód sieciowy Zebra — Europa, C13. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zebra 50-16000-220R — przewód sieciowy 1,8 m z uziemioną wtyczką europejską i złączem C13 do zasilaczy Zebra stacji, ładowarek i skanerów ladowych"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701 | Zebra MP7200, SP7208-H (z zasilaczem PWR-BGA12V50W0WW) | Zebra RS2100 przez stację CRD-RS2X-20SCHG-01 i zasilacz PWR-BGA12V108W0WW | Zebra RS5100 przez stację CRD-RS51-4SCHG-01 (zasilacz 50 W) lub CRD-RS51-20SCHG-01 (zasilacz 108 W) | Zebra RS6100 przez stację CRD-RS61-4SCHG-01 (zasilacz 50 W) lub CRD-RS61-20SCHG-01 (zasilacz 108 W) | Zebra RS5100 / RS6100 przez ładowarkę baterii SAC-RS51-8SCHG-01 (zasilacz 50 W) lub SAC-RS51-40SCHG-01 (zasilacz 108 W) | Zebra WT5400 / WT6400 przez stacje i ładowarki baterii (zasilacz 50 W lub 108 W) | Zebra RFD40, RFD9030, RFD9090 (z zasilaczem PWR-BGA12V50W0WW)",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-50-16000-220r"
+  },
+  {
+    "sku": "CHG-AUTO-USB1-01",
+    "slug": "zebra-tc201-chg-auto-usb1-01",
+    "name": "Ładowarka samochodowa USB-A Zebra — 2 porty",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-chg-auto-usb1-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/chg-auto-usb1-01.webp",
+    "image_alt": "Ładowarka samochodowa USB-A Zebra — 2 porty — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CHG-AUTO-USB1-01 — ładowarka samochodowa USB-A Zebra — 2 porty. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Ładowarka podłącza się do gniazda zapalniczki",
+      "Ma dwa porty USB-A",
+      "Ładuje TC22, TC27 lub TC201 przez osobny przewód USB-A / USB-C"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-chg-auto-usb1-01"
+  },
+  {
+    "sku": "CBL-TC5X-USBC2A-01",
+    "slug": "zebra-tc201-cbl-tc5x-usbc2a-01",
+    "name": "Przewód USB-A / USB-C 1 m Zebra",
+    "group": "Zasilanie i przewody",
+    "product_type": "kabel",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-cbl-tc5x-usbc2a-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/cbl-tc5x-usbc2a-01.webp",
+    "image_alt": "Przewód USB-A / USB-C 1 m Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CBL-TC5X-USBC2A-01 — przewód USB-A / USB-C 1 m Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Przewód USB-A / USB-C długości 1 m służy do komunikacji i ładowania zgodnych terminali Zebra",
+      "Do ładowania w pojeździe użyj ładowarki USB-A",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra RS2100 przez stację CRD-RS2X-2SCHG-01 | Zebra RS5100 / RS6100 przez stację CRD-RS5X6-2SCHG-01 | Zebra WT5400 (złącze USB-C) | Zebra MC2200 / MC2700 | Zebra HC20 / HC25 / HC50 / HC55 | Zebra TC22R, TC53e-RFID | Zebra RFD40",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-cbl-tc5x-usbc2a-01"
+  },
+  {
+    "sku": "ADPTR-TC2L-USBC-01",
+    "slug": "zebra-tc201-adptr-tc2l-usbc-01",
+    "name": "Adapter ładowania stykowego Zebra TC22 / TC27 / TC201",
+    "group": "Zasilanie i przewody",
+    "product_type": "kabel",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-adptr-tc2l-usbc-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/adptr-tc2l-usbc-01.webp",
+    "image_alt": "Adapter ładowania stykowego Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "ADPTR-TC2L-USBC-01 — adapter ładowania stykowego Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Adapter łączy port USB-C z dolnymi stykami ładowania terminala"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-adptr-tc2l-usbc-01"
+  },
+  {
+    "sku": "PWR-BGA12V50W0WW",
+    "slug": "zasilacz-50w-stacje-dokujace-zebra-pwr-bga12v50w0ww",
+    "name": "Zasilacz sieciowy Zebra 50 W",
+    "group": "Zasilanie i przewody",
+    "product_type": "zasilacz",
+    "url": "/sklep/zasilacze/terminale/stacje-tc-mc/zasilacz-50w-stacje-dokujace-zebra-pwr-bga12v50w0ww",
+    "existing": true,
+    "image": "/sklep_photo/terminale/akcesoria/pwr-bga12v50w0ww.webp",
+    "image_alt": "Zasilacz sieciowy Zebra PWR-BGA12V50W0WW 50 W — czarna obudowa, widok od strony tabliczki znamionowej",
+    "brand": "Zebra",
+    "description": "PWR-BGA12V50W0WW — zasilacz sieciowy Zebra 50 W. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zebra PWR-BGA12V50W0WW — zasilacz sieciowy 12 V DC, 4,16 A, 50 W do jednogniazdowych stacji i ładowarek terminali Zebra oraz skanerów ladowych MP7200 i SP7208-H"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201, ET65 (zgodne stacje lub ładowarki) | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra MP7200 (z przewodem CBL-DC-388A1-01) | Zebra SP7208-H — port AUX (z przewodem CBL-DC-376A1-01) | Zebra RS5100 przez stację CRD-RS51-4SCHG-01 | Zebra RS6100 przez stację CRD-RS61-4SCHG-01 | Zebra RS5100 / RS6100 przez ładowarkę baterii SAC-RS51-8SCHG-01 | Zebra WT5400 / WT6400 przez stację CRD-WT5X6-1S1BC-01 lub ładowarkę baterii SAC-WT5X6-4SC-01 | Zebra RFD40, RFD9030, RFD9090 przez stację lub nakładkę USB CBL-RFD49-USB1-01",
+    "source": "https://www.takma.com.pl/produkt/zebra-zasilacz-50w"
+  },
+  {
+    "sku": "3PTY-PCLIP-945081",
+    "slug": "zebra-tc201-3pty-pclip-945081",
+    "name": "Zasilacz ProClip do stałej instalacji TC201",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pclip-945081",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pclip-945081.webp",
+    "image_alt": "Zasilacz ProClip do stałej instalacji TC201 — widok akcesorium",
+    "brand": "Zebra",
+    "description": "3PTY-PCLIP-945081 — zasilacz ProClip do stałej instalacji TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zasilacz ProClip służy do stałego podłączenia zgodnego uchwytu ProClip ze stykami ładowania do instalacji pojazdu"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pclip-945081"
+  },
+  {
+    "sku": "3PTY-PCLIP-945082",
+    "slug": "zebra-tc201-3pty-pclip-945082",
+    "name": "Zasilacz ProClip do zapalniczki TC201",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pclip-945082",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pclip-945082.webp",
+    "image_alt": "Zasilacz ProClip do zapalniczki TC201 — widok akcesorium",
+    "brand": "Zebra",
+    "description": "3PTY-PCLIP-945082 — zasilacz ProClip do zapalniczki TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Zasilacz ProClip łączy zgodny uchwyt ProClip ze stykami ładowania z gniazdem zapalniczki pojazdu"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pclip-945082"
+  },
+  {
+    "sku": "3PTY-PKG-DS-ZEB-602",
+    "slug": "zebra-tc201-3pty-pkg-ds-zeb-602",
+    "name": "Uchwyt Havis TC22 / TC27 / TC201, bez osłony — zestaw",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pkg-ds-zeb-602",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pkg-ds-zeb-602.webp",
+    "image_alt": "Uchwyt Havis TC22 / TC27 / TC201, bez osłony — zestaw — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-PKG-DS-ZEB-602 — uchwyt Havis TC22 / TC27 / TC201, bez osłony — zestaw. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt Havis mocuje TC22, TC27 lub TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pkg-ds-zeb-602"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24U",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24u",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, bez ładowania",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24u",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24u.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, bez ładowania — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24U — uchwyt RAM TC22 / TC27 / TC201, z osłoną, bez ładowania. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24u"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24PU",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24pu",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, ładowanie USB-A",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24pu",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24pu.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, ładowanie USB-A — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24PU — uchwyt RAM TC22 / TC27 / TC201, z osłoną, ładowanie USB-A. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24pu"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24PLU",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24plu",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, blokada, ładowanie USB-A",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24plu",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24plu.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z osłoną, blokada, ładowanie USB-A — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24PLU — uchwyt RAM TC22 / TC27 / TC201, z osłoną, blokada, ładowanie USB-A. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24plu"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24-1U",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24-1u",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, bez ładowania",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24-1u",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24-1u.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, bez ładowania — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24-1U — uchwyt RAM TC22 / TC27 / TC201, z wkładkami, bez ładowania. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24-1u"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24P-1U",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24p-1u",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, ładowanie USB-A",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24p-1u",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24p-1u.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, ładowanie USB-A — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24P-1U — uchwyt RAM TC22 / TC27 / TC201, z wkładkami, ładowanie USB-A. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24p-1u"
+  },
+  {
+    "sku": "3PTY-RAM-HOL-ZE24PL-1U",
+    "slug": "zebra-tc201-3pty-ram-hol-ze24pl-1u",
+    "name": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, blokada, ładowanie USB-A",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-hol-ze24pl-1u",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-hol-ze24pl-1u.webp",
+    "image_alt": "Uchwyt RAM TC22 / TC27 / TC201, z wkładkami, blokada, ładowanie USB-A — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-HOL-ZE24PL-1U — uchwyt RAM TC22 / TC27 / TC201, z wkładkami, blokada, ładowanie USB-A. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt RAM mocuje TC22 lub TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-hol-ze24pl-1u"
+  },
+  {
+    "sku": "3PTY-PCLIP-712348",
+    "slug": "zebra-tc201-3pty-pclip-712348",
+    "name": "Uchwyt ProClip TC22 / TC27 / TC201 — zapalniczka, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pclip-712348",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pclip-712348.webp",
+    "image_alt": "Uchwyt ProClip TC22 / TC27 / TC201 — zapalniczka, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-PCLIP-712348 — uchwyt ProClip TC22 / TC27 / TC201 — zapalniczka, z osłoną. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt ProClip mocuje TC22 lub TC27 w osłonie ochronnej"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pclip-712348"
+  },
+  {
+    "sku": "3PTY-PCLIP-713348",
+    "slug": "zebra-tc201-3pty-pclip-713348",
+    "name": "Uchwyt ProClip TC22 / TC27 / TC201 — stała instalacja, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pclip-713348",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pclip-713348.webp",
+    "image_alt": "Uchwyt ProClip TC22 / TC27 / TC201 — stała instalacja, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-PCLIP-713348 — uchwyt ProClip TC22 / TC27 / TC201 — stała instalacja, z osłoną. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt ProClip mocuje TC22 lub TC27 w osłonie ochronnej"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pclip-713348"
+  },
+  {
+    "sku": "3PTY-PCLIP-711348",
+    "slug": "zebra-tc201-3pty-pclip-711348",
+    "name": "Uchwyt ProClip TC22 / TC27 / TC201 — bez ładowania, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-pclip-711348",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-pclip-711348.webp",
+    "image_alt": "Uchwyt ProClip TC22 / TC27 / TC201 — bez ładowania, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-PCLIP-711348 — uchwyt ProClip TC22 / TC27 / TC201 — bez ładowania, z osłoną. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt ProClip mocuje TC22 lub TC27 w osłonie ochronnej"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-pclip-711348"
+  },
+  {
+    "sku": "3PTY-DS-ZEB-601",
+    "slug": "zebra-tc201-3pty-ds-zeb-601",
+    "name": "Uchwyt Havis TC22 / TC27 / TC201, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ds-zeb-601",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ds-zeb-601.webp",
+    "image_alt": "Uchwyt Havis TC22 / TC27 / TC201, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-DS-ZEB-601 — uchwyt Havis TC22 / TC27 / TC201, z osłoną. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt Havis mocuje TC22, TC27 lub TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ds-zeb-601"
+  },
+  {
+    "sku": "3PTY-DS-ZEB-602",
+    "slug": "zebra-tc201-3pty-ds-zeb-602",
+    "name": "Uchwyt Havis TC22 / TC27 / TC201, bez osłony",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ds-zeb-602",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ds-zeb-602.webp",
+    "image_alt": "Uchwyt Havis TC22 / TC27 / TC201, bez osłony — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-DS-ZEB-602 — uchwyt Havis TC22 / TC27 / TC201, bez osłony. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt Havis mocuje TC22, TC27 lub TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ds-zeb-602"
+  },
+  {
+    "sku": "3PTY-RAM-102U-B-247",
+    "slug": "zebra-tc201-3pty-ram-102u-b-247",
+    "name": "Mocowanie RAM C do profilu pojazdu lub wózka",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-102u-b-247",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-102u-b-247.webp",
+    "image_alt": "Mocowanie RAM C do profilu pojazdu lub wózka — widok akcesorium",
+    "brand": "RAM Mounts",
+    "description": "3PTY-RAM-102U-B-247 — mocowanie RAM C do profilu pojazdu lub wózka. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Mocowanie RAM C służy do montażu zgodnego uchwytu terminala na profilu pojazdu lub wózka",
+      "Uchwyt terminala i zasilacz są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-102u-b-247"
+  },
+  {
+    "sku": "3PTY-RAM-138U",
+    "slug": "zebra-tc201-3pty-ram-138u",
+    "name": "Mocowanie RAM do płaskiej powierzchni TC201",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-3pty-ram-138u",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/3pty-ram-138u.webp",
+    "image_alt": "Mocowanie RAM do płaskiej powierzchni TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "3PTY-RAM-138U — mocowanie RAM do płaskiej powierzchni TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Mocowanie do uchwytu RAM TC201",
+      "Uchwyt terminala i osprzęt instalacyjny osobno"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-3pty-ram-138u"
+  },
+  {
+    "sku": "HDST-USBC-PTT1-01",
+    "slug": "zebra-tc201-hdst-usbc-ptt1-01",
+    "name": "Słuchawka USB-C PTT Zebra",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hdst-usbc-ptt1-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hdst-usbc-ptt1-01.webp",
+    "image_alt": "Słuchawka USB-C PTT Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HDST-USBC-PTT1-01 — słuchawka USB-C PTT Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Słuchawka mono z mikrofonem podłącza się do portu USB-C",
+      "Ma przyciski głośności i PTT",
+      "Współpracuje z PTT Express i PTT Pro",
+      "Słuchawkę możesz założyć na prawe lub lewe ucho",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hdst-usbc-ptt1-01"
+  },
+  {
+    "sku": "HS2100-OTH",
+    "slug": "zebra-tc201-hs2100-oth",
+    "name": "Słuchawka przewodowa Zebra HS2100 — pałąk nad głową",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hs2100-oth",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hs2100-oth.webp",
+    "image_alt": "Słuchawka przewodowa Zebra HS2100 — pałąk nad głową — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HS2100-OTH — słuchawka przewodowa Zebra HS2100 — pałąk nad głową. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Słuchawka przewodowa HS2100 służy do pracy głosowej",
+      "Zestaw zawiera moduł mikrofonu i pałąk nad głową",
+      "Obrót wysięgnika wycisza mikrofon",
+      "Połączenie audio 3,5 mm obsługuje TC53",
+      "Nie obsługuje TC58, TC53e ani TC58e"
+    ],
+    "compatibility": "Zebra TC53 przez adapter 3,5 mm; TC22, TC27, TC201 przez adapter audio USB-C",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hs2100-oth"
+  },
+  {
+    "sku": "HS3100-OTH",
+    "slug": "zebra-tc201-hs3100-oth",
+    "name": "Słuchawka Bluetooth Zebra HS3100 — pałąk nad głową",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hs3100-oth",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hs3100-oth.webp",
+    "image_alt": "Słuchawka Bluetooth Zebra HS3100 — pałąk nad głową — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HS3100-OTH — słuchawka Bluetooth Zebra HS3100 — pałąk nad głową. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Słuchawka Bluetooth HS3100 służy do pracy głosowej",
+      "Zestaw zawiera moduł mikrofonu i pałąk nad głową",
+      "Łączy się przez Bluetooth z TC22, TC27, TC201, TC501 lub TC701"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hs3100-oth"
+  },
+  {
+    "sku": "HS3100-BTN-L",
+    "slug": "zebra-tc201-hs3100-btn-l",
+    "name": "Słuchawka Bluetooth Zebra HS3100 — pałąk za głową",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hs3100-btn-l",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hs3100-btn-l.webp",
+    "image_alt": "Słuchawka Bluetooth Zebra HS3100 — pałąk za głową — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HS3100-BTN-L — słuchawka Bluetooth Zebra HS3100 — pałąk za głową. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Słuchawka Bluetooth HS3100 ma pałąk za głową i słuchawkę na lewe ucho",
+      "Służy do pracy głosowej",
+      "Łączy się przez Bluetooth z TC22, TC27, TC201, TC501 lub TC701"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hs3100-btn-l"
+  },
+  {
+    "sku": "HS3100-OTH-SB",
+    "slug": "zebra-tc201-hs3100-oth-sb",
+    "name": "Słuchawka Bluetooth Zebra HS3100 — krótki mikrofon",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hs3100-oth-sb",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hs3100-oth-sb.webp",
+    "image_alt": "Słuchawka Bluetooth Zebra HS3100 — krótki mikrofon — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HS3100-OTH-SB — słuchawka Bluetooth Zebra HS3100 — krótki mikrofon. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Słuchawka Bluetooth HS3100 ma krótki mikrofon i pałąk nad głową",
+      "Służy do pracy głosowej",
+      "Zestaw zawiera moduł krótkiego mikrofonu i pałąk HSX100",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hs3100-oth-sb"
+  },
+  {
+    "sku": "BRKT-SCRD-SMRK-01",
+    "slug": "zebra-tc201-brkt-scrd-smrk-01",
+    "name": "Uchwyt montażowy ShareCradle Zebra",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-brkt-scrd-smrk-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/brkt-scrd-smrk-01.webp",
+    "image_alt": "Uchwyt montażowy ShareCradle Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "BRKT-SCRD-SMRK-01 — uchwyt montażowy ShareCradle Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Uchwyt mocuje zgodną wielostanowiskową stację ShareCradle do ściany albo szafy rack 19 cali",
+      "Ma kanały przewodów i wyjmowaną półkę zasilacza",
+      "Pasuje także do zgodnych stacji TC201",
+      "Stacje i ładowarki nie są w zestawie"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701 | Zebra RS5100 (stacja CRD-RS51-20SCHG-01) | Zebra RS6100 (stacja CRD-RS61-20SCHG-01) | Zebra RS5100 / RS6100 (ładowarka baterii SAC-RS51-40SCHG-01) | Zebra WT5400 / WT6400 (stacje 5- i 10-gniazdowe, ładowarki 4 i 20 baterii) | Zebra WT6400 (stacja Ethernet CRD-WT64-5S5BE-01)",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-brkt-scrd-smrk-01"
+  },
+  {
+    "sku": "SG-WT4027050-01R",
+    "slug": "zebra-tc201-sg-wt4027050-01r",
+    "name": "Rękaw pod uchwyt na przedramię Zebra — 5 szt.",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-wt4027050-01r",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-wt4027050-01r.webp",
+    "image_alt": "Rękaw pod uchwyt na przedramię Zebra — 5 szt. — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-WT4027050-01R — rękaw pod uchwyt na przedramię Zebra — 5 szt.. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Rękaw zakłada się pod pasek uchwytu nadgarstkowego",
+      "Oddziela pasek od skóry i wchłania pot",
+      "Zestaw zawiera pięć rękawów w uniwersalnym rozmiarze",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC501",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-wt4027050-01r"
+  },
+  {
+    "sku": "CBL-DC-388A2-01",
+    "slug": "zebra-et6x-cbl-dc-388a2-01",
+    "name": "Przewód DC Workstation Connect Zebra",
+    "group": "Zasilanie i przewody",
+    "product_type": "kabel",
+    "url": "/sklep/akcesoria-terminali/zebra-et6x-cbl-dc-388a2-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/cbl-dc-388a2-01.webp",
+    "image_alt": "Przewód DC Workstation Connect Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CBL-DC-388A2-01 — przewód DC Workstation Connect Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Przewód DC długości 1,8 m łączy zasilacz PWR-BGA12V50W0WW ze zgodną stacją Workstation Connect",
+      "Nie jest zasilaczem",
+      "Pasuje także do Zebra TC201",
+      "Obsługuje także stację Workstation Connect Zebra ET65 Android"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201, ET65 (zgodne stacje lub ładowarki) | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78",
+    "source": "https://www.takma.com.pl/produkt/zebra-et6x-cbl-dc-388a2-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L1CB-01",
+    "slug": "zebra-tc201-crdcup-tc2l1cb-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l1cb-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l1cb-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L1CB-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z osłoną. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l1cb-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L1C-01",
+    "slug": "zebra-tc201-crdcup-tc2l1c-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z wkładką",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l1c-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l1c-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z wkładką — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L1C-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., z wkładką. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l1c-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L1EB-01",
+    "slug": "zebra-tc201-crdcup-tc2l1eb-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l1eb-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l1eb-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L1EB-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z osłoną. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l1eb-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L1E-01",
+    "slug": "zebra-tc201-crdcup-tc2l1e-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z wkładką",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l1e-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l1e-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z wkładką — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L1E-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 1 szt., Ethernet, z wkładką. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l1e-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L5CB-01",
+    "slug": "zebra-tc201-crdcup-tc2l5cb-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l5cb-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l5cb-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L5CB-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z osłoną. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l5cb-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L5C-01",
+    "slug": "zebra-tc201-crdcup-tc2l5c-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z wkładką",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l5c-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l5c-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z wkładką — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L5C-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., z wkładką. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l5c-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L5EB-01",
+    "slug": "zebra-tc201-crdcup-tc2l5eb-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z osłoną",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l5eb-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l5eb-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z osłoną — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L5EB-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z osłoną. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l5eb-01"
+  },
+  {
+    "sku": "CRDCUP-TC2L5E-01",
+    "slug": "zebra-tc201-crdcup-tc2l5e-01",
+    "name": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z wkładką",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crdcup-tc2l5e-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crdcup-tc2l5e-01.webp",
+    "image_alt": "Gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z wkładką — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "CRDCUP-TC2L5E-01 — gniazdo ShareCradle TC22 / TC27 / TC201 — 5 szt., Ethernet, z wkładką. Element do kompletowania lub przebudowy zgodnej stacji ShareCradle. Dobierz liczbę gniazd, sposób komunikacji oraz wersję do terminala w osłonie lub bez osłony.",
+    "facts": [
+      "Gniazdo wymienne ShareCradle do Zebra TC22 i TC27"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crdcup-tc2l5e-01"
+  },
+  {
+    "sku": "HLD-TCVTB-01",
+    "slug": "zebra-tc201-hld-tcvtb-01",
+    "name": "Uchwyt stacji z osłoną Zebra TC201",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hld-tcvtb-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hld-tcvtb-01.webp",
+    "image_alt": "Uchwyt stacji z osłoną Zebra TC201",
+    "brand": "Zebra",
+    "description": "HLD-TCVTB-01 — uchwyt stacji z osłoną Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Część zamienna ShareCradle do TC201 z osłoną",
+      "Uchwyt jest fabrycznie częścią kompletnych stacji w wersji do osłony"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hld-tcvtb-01"
+  },
+  {
+    "sku": "HLD-TCVT-01",
+    "slug": "zebra-tc201-hld-tcvt-01",
+    "name": "Uchwyt stacji bez osłony Zebra TC201",
+    "group": "Montaż i części",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hld-tcvt-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hld-tcvt-01.webp",
+    "image_alt": "Uchwyt stacji bez osłony Zebra TC201",
+    "brand": "Zebra",
+    "description": "HLD-TCVT-01 — uchwyt stacji bez osłony Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Część zamienna ShareCradle do TC201 bez osłony"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hld-tcvt-01"
+  },
+  {
+    "sku": "CRD-ETHSNGLBASE-01",
+    "slug": "zebra-tc201-crd-ethsnglbase-01",
+    "name": "Baza ShareCradle Ethernet — 1 gniazdo — Zebra",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-ethsnglbase-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-ethsnglbase-01.webp",
+    "image_alt": "Baza ShareCradle Ethernet — 1 gniazdo — Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CRD-ETHSNGLBASE-01 — baza ShareCradle Ethernet — 1 gniazdo — Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Baza zapewnia komunikację Ethernet zgodnego gniazda ShareCradle",
+      "Sama baza nie przyjmuje terminala",
+      "Gniazdo i zasilanie są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-ethsnglbase-01"
+  },
+  {
+    "sku": "CRD-SCBASE-01",
+    "slug": "zebra-tc201-crd-scbase-01",
+    "name": "Baza wielostanowiskowa ładowania Zebra TC201",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-scbase-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-scbase-01.webp",
+    "image_alt": "Baza wielostanowiskowa ładowania Zebra TC201",
+    "brand": "Zebra",
+    "description": "CRD-SCBASE-01 — baza wielostanowiskowa ładowania Zebra TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Baza ShareCradle do konfiguracji wielostanowiskowych bez Ethernet",
+      "Nie zawiera kompletu gniazd TC201 ani zasilania"
+    ],
+    "compatibility": "Zebra TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-scbase-01"
+  },
+  {
+    "sku": "CRD-ETHBASE-01",
+    "slug": "zebra-tc201-crd-ethbase-01",
+    "name": "Baza ShareCradle Ethernet — wielostanowiskowa — Zebra",
+    "group": "Stacje i ładowarki",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-crd-ethbase-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/crd-ethbase-01.webp",
+    "image_alt": "Baza ShareCradle Ethernet — wielostanowiskowa — Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CRD-ETHBASE-01 — baza ShareCradle Ethernet — wielostanowiskowa — Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Baza służy do budowy zgodnej wielostanowiskowej stacji ShareCradle",
+      "Nie ma gniazd terminali",
+      "Obsługuje Ethernet ze zgodnymi gniazdami",
+      "Gniazda, zasilacz i przewód sieciowy są sprzedawane osobno"
+    ],
+    "compatibility": "Zebra TC201 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-crd-ethbase-01"
+  },
+  {
+    "sku": "CBL-HS2100-3MS1-01",
+    "slug": "zebra-tc201-cbl-hs2100-3ms1-01",
+    "name": "Przewód audio 3,5 mm Zebra HS2100 — 1,1 m",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-cbl-hs2100-3ms1-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/cbl-hs2100-3ms1-01.webp",
+    "image_alt": "Przewód audio 3,5 mm Zebra HS2100 — 1,1 m — widok akcesorium",
+    "brand": "Zebra",
+    "description": "CBL-HS2100-3MS1-01 — przewód audio 3,5 mm Zebra HS2100 — 1,1 m. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Przewód długości 1,1 m łączy słuchawkę HS2100 z gniazdem audio 3,5 mm",
+      "Ma złącze z blokadą i klips do odzieży",
+      "Do podłączenia z TC53 potrzebujesz adaptera CBL-TC51-HDST35-01",
+      "Połączenie z TC22, TC27 lub TC201 wymaga adaptera USB-C / 3,5 mm"
+    ],
+    "compatibility": "Zebra TC53 przez adapter 3,5 mm; TC22, TC27, TC201 przez adapter audio USB-C",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-cbl-hs2100-3ms1-01"
+  },
+  {
+    "sku": "SG-TC5NGTC7NG-TETHR-03",
+    "slug": "zebra-et6x-sg-tc5ngtc7ng-tethr-03",
+    "name": "Linka rysika Zebra — 3 szt.",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-et6x-sg-tc5ngtc7ng-tethr-03",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc5ngtc7ng-tethr-03.webp",
+    "image_alt": "Linka rysika Zebra — 3 szt. — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-TC5NGTC7NG-TETHR-03 — linka rysika Zebra — 3 szt.. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Linka zabezpiecza rysik przed zgubieniem",
+      "Możesz ją przymocować do terminala lub paska na dłoń",
+      "Zestaw nie zawiera rysika",
+      "Pasuje między innymi do rysika SG-STYLUS-TCX-MTL-03",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra MC3400, MC3450 | Zebra MC9400, MC9450 przez zgodną konfigurację | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-et6x-sg-tc5ngtc7ng-tethr-03"
+  },
+  {
+    "sku": "SG-NGWT-WSTPST-01",
+    "slug": "zebra-tc201-sg-ngwt-wstpst-01",
+    "name": "Pasek BOA S/M Zebra",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-ngwt-wstpst-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-ngwt-wstpst-01.webp",
+    "image_alt": "Pasek BOA S/M Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-NGWT-WSTPST-01 — pasek BOA S/M Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek zamienny BOA ma zakres regulacji 128–191 mm",
+      "Białe pokrętło oznacza rozmiar S/M",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC501",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-ngwt-wstpst-01"
+  },
+  {
+    "sku": "SG-NGWT-WSTPLN-01",
+    "slug": "zebra-tc201-sg-ngwt-wstpln-01",
+    "name": "Pasek BOA M/L Zebra",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-ngwt-wstpln-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-ngwt-wstpln-01.webp",
+    "image_alt": "Pasek BOA M/L Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-NGWT-WSTPLN-01 — pasek BOA M/L Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek zamienny BOA ma zakres regulacji 164–265 mm",
+      "Czarne pokrętło oznacza rozmiar M/L",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC501",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-ngwt-wstpln-01"
+  },
+  {
+    "sku": "SG-NGWT-WSTPXL-01",
+    "slug": "zebra-tc201-sg-ngwt-wstpxl-01",
+    "name": "Pasek BOA XL Zebra",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-ngwt-wstpxl-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-ngwt-wstpxl-01.webp",
+    "image_alt": "Pasek BOA XL Zebra — widok akcesorium",
+    "brand": "Zebra",
+    "description": "SG-NGWT-WSTPXL-01 — pasek BOA XL Zebra. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek zamienny BOA ma zakres regulacji 218–375 mm",
+      "Niebieskie pokrętło oznacza rozmiar XL",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC501",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-ngwt-wstpxl-01"
+  },
+  {
+    "sku": "SG-TC2L-ARMSTRAP-01",
+    "slug": "zebra-tc201-sg-tc2l-armstrap-01",
+    "name": "Pasek zamienny uchwytu na przedramię M Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-armstrap-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-armstrap-01.webp",
+    "image_alt": "Pasek zamienny uchwytu na przedramię M Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-ARMSTRAP-01 — pasek zamienny uchwytu na przedramię M Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek długości 30 cm zastępuje pasek uchwytu SG-TC2L-ARMNT-01"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-armstrap-01"
+  },
+  {
+    "sku": "SG-TC2L-ARMSTRAP-02",
+    "slug": "zebra-tc201-sg-tc2l-armstrap-02",
+    "name": "Pasek zamienny uchwytu na przedramię L Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-armstrap-02",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-armstrap-02.webp",
+    "image_alt": "Pasek zamienny uchwytu na przedramię L Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-ARMSTRAP-02 — pasek zamienny uchwytu na przedramię L Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Pasek długości 33 cm zastępuje pasek uchwytu SG-TC2L-ARMNT-02"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-armstrap-02"
+  },
+  {
+    "sku": "SG-TC2L-CMPD-01",
+    "slug": "zebra-tc201-sg-tc2l-cmpd-01",
+    "name": "Podkładka uchwytu na przedramię Zebra TC22 / TC27 / TC201",
+    "group": "Ochrona i noszenie",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-sg-tc2l-cmpd-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/sg-tc2l-cmpd-01.webp",
+    "image_alt": "Podkładka uchwytu na przedramię Zebra TC22 / TC27 / TC201 — zdjęcie poglądowe rodziny produktu",
+    "brand": "Zebra",
+    "description": "SG-TC2L-CMPD-01 — podkładka uchwytu na przedramię Zebra TC22 / TC27 / TC201. Przed zamówieniem porównaj numer katalogowy i wymagane elementy zestawu z informacjami poniżej.",
+    "facts": [
+      "Podkładka z miękkiej gumy zastępuje podkładkę w uchwytach SG-TC2L-ARMNT-01, SG-TC2L-ARMNT-02 i SG-TC2L-WMADP1-02"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-sg-tc2l-cmpd-01"
+  },
+  {
+    "sku": "HS3100-SBOOM-01",
+    "slug": "zebra-tc201-hs3100-sboom-01",
+    "name": "Moduł krótkiego mikrofonu Zebra HS3100",
+    "group": "Audio",
+    "product_type": "inne",
+    "url": "/sklep/akcesoria-terminali/zebra-tc201-hs3100-sboom-01",
+    "existing": false,
+    "image": "/sklep_photo/terminale/akcesoria/hs3100-sboom-01.webp",
+    "image_alt": "Moduł krótkiego mikrofonu Zebra HS3100 — widok akcesorium",
+    "brand": "Zebra",
+    "description": "HS3100-SBOOM-01 — moduł krótkiego mikrofonu Zebra HS3100. Sprawdź wymagany sposób połączenia i pozostałe elementy zestawu audio. Moduł, przewód i kompletna słuchawka to odrębne produkty.",
+    "facts": [
+      "Część zamienna HS3100 zawiera mikrofon, baterię i osłonę mikrofonu",
+      "Nie zawiera pałąka",
+      "Zamontuj moduł w zgodnym pałąku HSX100",
+      "Pasuje także do Zebra TC201"
+    ],
+    "compatibility": "Zebra TC22, TC27, TC201 | Zebra TC53 / TC58 / TC53e / TC58e | Zebra TC73 / TC78 | Zebra TC501 | Zebra TC701",
+    "source": "https://www.takma.com.pl/produkt/zebra-tc201-hs3100-sboom-01"
+  }
+]

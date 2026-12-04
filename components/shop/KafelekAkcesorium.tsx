@@ -27,6 +27,7 @@ export default function KafelekAkcesorium({
   brutto,
   brakNaMagazynie,
   doKoszyka,
+  cenaNaZapytanie = false,
 }: {
   href: string
   /** Nazwa na kafelku — bez powtórzonego PN */
@@ -44,6 +45,7 @@ export default function KafelekAkcesorium({
   brakNaMagazynie: boolean
   /** null — nie da się jeszcze dodać (cena się ładuje) */
   doKoszyka: Omit<CartItem, 'quantity'> | null
+  cenaNaZapytanie?: boolean
 }) {
   const addItem = useCartStore((s) => s.addItem)
   const [dodano, setDodano] = useState(false)
@@ -82,14 +84,14 @@ export default function KafelekAkcesorium({
         <div className="mt-2 flex flex-wrap items-end justify-between gap-x-3 gap-y-1.5">
           <span className="leading-tight">
             <span className="block text-sm font-semibold text-gray-900">
-              {netto !== null ? `${zl(netto)} zł` : '…'}
-              <span className="ml-1 text-xs font-normal text-gray-500">netto</span>
+              {cenaNaZapytanie ? 'Wycena na zapytanie' : netto !== null ? `${zl(netto)} zł` : '…'}
+              {!cenaNaZapytanie && <span className="ml-1 text-xs font-normal text-gray-500">netto</span>}
             </span>
             {brutto !== null && brutto > 0 && (
               <span className="block text-xs text-gray-500">{zl(brutto)} zł brutto</span>
             )}
           </span>
-          {brakNaMagazynie ? (
+          {cenaNaZapytanie ? <Link href={href} className="rounded-lg border border-gray-300 px-3 py-2 text-xs font-semibold text-gray-800 hover:bg-gray-50">Zapytaj o cenę</Link> : brakNaMagazynie ? (
             <PowiadomODostepnosci sku={pn} nazwa={pelna} url={href} />
           ) : (
             <button
