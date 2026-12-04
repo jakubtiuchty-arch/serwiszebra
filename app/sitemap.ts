@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { blogPosts } from '@/lib/blog'
-import { createClient } from '@supabase/supabase-js'
+import { createPureServiceClient } from '@/lib/supabase/server'
 import { getEnabledCategories, getCategoryPathForProduct } from '@/lib/shop-categories'
 import { hasPolishManual } from '@/lib/polish-manuals'
 import { MODELE_SKLEPU, modeleKlasy, type KlasaSlug } from '@/lib/modele-sklepu'
@@ -27,10 +27,7 @@ const cities = [
 ]
 
 // Supabase client
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-)
+const supabase = createPureServiceClient()
 
 const baseUrl = 'https://www.serwis-zebry.pl'
 // Publikacja kart zależy od aktywacji produktu po wdrożeniu zdjęć i kodu.

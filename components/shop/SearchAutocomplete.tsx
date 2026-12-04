@@ -501,7 +501,7 @@ export default function SearchAutocomplete({
                           {result.sku}
                         </span>
                         <span className="flex-shrink-0 whitespace-nowrap text-sm font-semibold text-gray-900">
-                          {result.price.toFixed(2).replace('.', ',')} zł
+                          {result.price > 0 ? `${result.price.toFixed(2).replace('.', ',')} zł` : 'Wycena na zapytanie'}
                         </span>
                       </div>
                     </div>

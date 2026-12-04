@@ -490,12 +490,12 @@ export default function ShopMainPage() {
                                 <div className="flex items-end justify-between">
                                   <div>
                                     <div className="text-base sm:text-lg font-bold text-gray-900">
-                                      {product.price.toFixed(2).replace('.', ',')} zł
+                                      {product.price > 0 ? `${product.price.toFixed(2).replace('.', ',')} zł` : 'Wycena na zapytanie'}
                                     </div>
-                                    <div className="text-[10px] sm:text-xs text-gray-500">netto</div>
+                                    {product.price > 0 && <div className="text-[10px] sm:text-xs text-gray-500">netto</div>}
                                   </div>
 
-                                  <button
+                                  {product.price > 0 && <button
                                     onClick={(e) => handleAddToCart(e, product)}
                                     className={`p-2 sm:p-2.5 rounded-lg text-white transition-colors ${
                                       isAvailable
@@ -504,7 +504,7 @@ export default function ShopMainPage() {
                                     }`}
                                   >
                                     <ShoppingCart className="w-4 h-4" />
-                                  </button>
+                                  </button>}
                                 </div>
                               </>
                             )
