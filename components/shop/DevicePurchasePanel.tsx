@@ -73,6 +73,7 @@ interface DevicePurchasePanelProps {
   /** Model do zdania o naprawach w banerze, np. „ZC300” */
   model?: string | null
   gwarancja?: { okres: string; opis: string; wsparcie: string }
+  pokazPn?: boolean
 }
 
 const zl = (v: number) =>
@@ -103,6 +104,7 @@ export default function DevicePurchasePanel({
   serwis,
   model,
   gwarancja,
+  pokazPn = true,
 }: DevicePurchasePanelProps) {
   // Wejście z adresu wariantu (`?pn=`) ma od razu pokazywać JEGO cenę i stan,
   // a nie najtańszą wersję, której klient wcale nie wybierał
@@ -206,13 +208,11 @@ export default function DevicePurchasePanel({
       {/* Szczegóły i zakup */}
       <div className="flex-1">
         <div className="rounded-xl border border-gray-200 bg-white p-4 sm:p-6">
-        <h1 className="text-lg sm:text-xl font-semibold text-gray-900 mb-1 sm:mb-1.5">{name}</h1>
-        {/* Wersja przy PN, nie przy cenie brutto — to numer katalogowy niesie
-            konfigurację (dpi, łączność), cena jest tylko jej skutkiem */}
-        <p className="text-xs text-gray-500 mb-4">
+        <h1 className={`text-lg sm:text-xl font-semibold text-gray-900 ${pokazPn || wybrany ? 'mb-1 sm:mb-1.5' : 'mb-4'}`}>{name}</h1>
+        {pokazPn ? <p className="text-xs text-gray-500 mb-4">
           PN: <span className="font-mono font-medium text-gray-600">{pn}</span>
           {wybrany && wariant?.label ? ` — wersja ${wariant.label}` : ''}
-        </p>
+        </p> : wybrany && wariant?.label ? <p className="text-xs text-gray-500 mb-4">Wersja: {wariant.label}</p> : null}
 
         {/* Cena */}
         <div className="mb-1">
