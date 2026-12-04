@@ -13025,12 +13025,21 @@ Minimalnie. DataWedge działa pasywnie i aktywuje się tylko podczas skanowania.
     title: 'Skaner Zebra nie skanuje – kompletna diagnostyka i rozwiązania krok po kroku',
     excerpt: 'Twój skaner Zebra przestał odczytywać kody? Przewodnik diagnostyczny od sprawdzenia zasilania, przez czyszczenie okienka, po konfigurację symbologii. Wszystkie serie: LS, DS, LI.',
     coverImage: '/blog/skaner-zebra-nie-skanuje-kodow.jpeg',
+    filmy: [{
+      youtubeId: 'Dzffe0yEvSw',
+      tytul: 'Skaner Zebra nie skanuje? 7 najczęstszych przyczyn i jak naprawić (LS2208, DS2208, DS3608, LI4278)',
+      opis: 'Animowany poradnik serwis-zebry.pl: kabel i zasilanie RS-232, sygnały dźwiękowe (4 długie, niskie piknięcia = błąd transmisji), czyszczenie okienka według modelu, kody QR w skanerach 1D (LS, LI) i 2D (DS), symbologie, kod z ekranu telefonu, tryb klawiatury USB, Enter po kodzie, polskie znaki, parowanie i bateria w skanerach bezprzewodowych, reset do ustawień fabrycznych i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/skaner-zebra-nie-skanuje.jpg',
+      czas: 'PT4M9S',
+      dodano: '2026-12-04T13:00:00+01:00',
+      podpis: 'Film: skaner Zebra nie skanuje – 7 najczęstszych przyczyn (4:09).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Certyfikowani technicy Zebra'
     },
     publishedAt: '2025-12-06',
-    updatedAt: '2026-12-03', // sygnały, czyszczenie wg modelu, symbologie DS2208, tryby USB, reset i Bluetooth zgodnie z instrukcjami Zebra
+    updatedAt: '2026-12-04', // sygnały, czyszczenie wg modelu, symbologie DS2208, tryby USB, reset i Bluetooth zgodnie z instrukcjami Zebra, film Dzffe0yEvSw
     readingTime: 12,
     deviceType: 'skanery',
     category: 'troubleshooting',
@@ -13079,6 +13088,10 @@ W tym poradniku przeprowadzimy Cię przez **systematyczną diagnostykę** — od
 | Niektóre kody działają, inne nie | Konfiguracja symbologii | [#4](#4-wylaczone-symbologie) |
 | Skaner rozłącza się (Bluetooth) | Bateria, zasięg, zakłócenia | [#5](#5-problemy-bluetooth-modele-bezprzewodowe) |
 | Dane nie trafiają do aplikacji | Tryb USB, brak Enter | [#6](#6-problemy-z-transmisja-danych) |
+
+Wolisz instrukcję na wideo (4:09)? W filmie pokazujemy po kolei siedem przyczyn: kabel i sygnały dźwiękowe, brudne okienko, kody QR w skanerach 1D i 2D, tryb USB i Enter po kodzie, skanery bezprzewodowe, reset do ustawień fabrycznych i objawy, przy których potrzebny jest serwis.
+
+{{film:Dzffe0yEvSw}}
 
 ---
 
