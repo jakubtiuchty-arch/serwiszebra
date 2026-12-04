@@ -122,6 +122,13 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
     wstep: 'Pojemność akumulatora dołączonego do tej konfiguracji:',
     pozycje: [['3800 mAh', 'akumulator standardowy'], ['5200 mAh', 'akumulator rozszerzony; hot swap to osobna opcja']],
   },
+  Opcje: {
+    wstep: 'Opcje zależą od wybranego numeru katalogowego. Znak „—” oznacza brak poniższych dodatków:',
+    pozycje: [
+      ['Hot swap', 'wymiana akumulatora bez wyłączania terminala; dostępna tylko w wersjach z tą opcją'],
+      ['Secure Element', 'dedykowany układ sprzętowy do ochrony kluczy kryptograficznych'],
+    ],
+  },
   // Drukarki kart — zestaw startowy QuikCard według Zebry: ta sama drukarka plus materiały i program
   Zestaw: {
     wstep: 'Co jest w pudełku:',
@@ -213,7 +220,9 @@ export default function DeviceVariantsTable({
   }
   /** Wartości danej cechy obecne w TYM urządzeniu — do zawężenia dymka */
   const wartosciCechy = (nazwa: string) =>
-    variants.map((v) => v.cechy?.[nazwa] ?? '').filter(Boolean)
+    variants.flatMap((v) => nazwa === 'Opcje'
+      ? (v.cechy?.[nazwa] ?? '').split(',').map(opcja => opcja.trim())
+      : [v.cechy?.[nazwa] ?? '']).filter(Boolean)
 
   const kolumnyCech = nazwyCech
     .filter((nazwa) => new Set(variants.map((v) => v.cechy?.[nazwa] ?? '')).size > 1)
