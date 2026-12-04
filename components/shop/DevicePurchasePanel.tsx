@@ -106,6 +106,8 @@ export default function DevicePurchasePanel({
   gwarancja,
   pokazPn = true,
 }: DevicePurchasePanelProps) {
+  const czyTC201 = model === 'TC201'
+  const rozmiarIkony = czyTC201 ? 16 : 24
   // Wejście z adresu wariantu (`?pn=`) ma od razu pokazywać JEGO cenę i stan,
   // a nie najtańszą wersję, której klient wcale nie wybierał
   const wybrany = wybranyPn && variants.some((v) => v.pn === wybranyPn) ? wybranyPn : null
@@ -225,7 +227,7 @@ export default function DevicePurchasePanel({
             <>
               <div className="flex items-baseline gap-2">
                 {!wybrany && <span className="text-sm text-gray-500">od</span>}
-                <span className="text-2xl font-bold text-gray-900 sm:text-3xl">{zl(netto)} zł</span>
+                <span className={`font-bold text-gray-900 ${czyTC201 ? 'text-4xl sm:text-5xl' : 'text-2xl sm:text-3xl'}`}>{zl(netto)} zł</span>
                 <span className="text-sm text-gray-500">netto</span>
               </div>
               {/* pl-[3px] — wyrównanie optyczne: cyfry w text-3xl mają większe
@@ -322,9 +324,9 @@ export default function DevicePurchasePanel({
             <Image
               src="/icons/line/dostawa.png"
               alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
+              width={rozmiarIkony}
+              height={rozmiarIkony}
+              className={`mx-auto ${czyTC201 ? 'h-4 w-4' : 'h-6 w-6'}`}
             />
             <span className="mt-1 block text-[11px] font-semibold text-gray-900">Dostawa 25 zł</span>
             <span className="block text-[10px] text-gray-500">kurierem</span>
@@ -333,9 +335,9 @@ export default function DevicePurchasePanel({
             <Image
               src="/icons/line/zwrot.png"
               alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
+              width={rozmiarIkony}
+              height={rozmiarIkony}
+              className={`mx-auto ${czyTC201 ? 'h-4 w-4' : 'h-6 w-6'}`}
             />
             <span className="mt-1 block text-[11px] font-semibold text-gray-900">Zwrot 14 dni</span>
             <a
@@ -349,9 +351,9 @@ export default function DevicePurchasePanel({
             <Image
               src="/icons/line/gwarancja.png"
               alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
+              width={rozmiarIkony}
+              height={rozmiarIkony}
+              className={`mx-auto ${czyTC201 ? 'h-4 w-4' : 'h-6 w-6'}`}
             />
             {/* Drukarki kart Zebra (PN serii ZC: ZC100, ZC300, ZC350) mają 3 lata gwarancji producenta
                 na drukarkę i głowicę; drukarki etykiet 24 miesiące */}
