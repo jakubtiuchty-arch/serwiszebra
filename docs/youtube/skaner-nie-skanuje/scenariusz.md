@@ -108,8 +108,10 @@ Skaner Zebra nie skanuje? 7 najczęstszych przyczyn i jak naprawić (LS2208, DS2
 - „kabel usb zebra cba-u01” zamieniony na „reset skanera zebra”, bo kabli w filmie i w sklepie nie ma.
 
 **Karta:** c21 (3:39) → „Autoryzowany Serwis Zebra online – jak zgłosić i naprawić drukarkę krok po kroku” (https://youtu.be/8sGEOWW19oI).
-**Ekran końcowy:** lewa połowa c22, od 3:51 do końca (4:09).
-**Miniatura:** od Jakuba.
+**Ekran końcowy:** lewa połowa c22, od 3:51 do końca (4:09): subskrypcja + konkretny film 8sGEOWW19oI (import układu z Ribbon Out, „dopasowany do widza” zamieniony na konkretny).
+**Miniatura:** od Jakuba (`miniatura.jpg`, 1280×720).
+
+**YouTube (4.12.2026, w nocy):** HEVC 9,5 MB (230 kb/s, audio 64 kb/s), tytuł, opis z rozdziałami, 17 tagów, język polski, napisy PL, karta 3:39 → 8sGEOWW19oI (zwiastun „Jak zgłosić naprawę online?”), ekran końcowy 3:51; **zaplanowany na piątek 4.12.2026 13:00 (Jakub: „Jutro na 13:00”): https://youtu.be/Dzffe0yEvSw**. Osadzenie we wpisie: zadanie 4.12 13:05.
 **Short:** `short-skaner-nie-wpisuje/`.
 
 **Na blogu po publikacji:** osadzić film we wpisie pod pierwszą tabelą „Szybka diagnostyka”, z polem `filmy` i kadrem `public/wideo/skaner-zebra-nie-skanuje.jpg`.

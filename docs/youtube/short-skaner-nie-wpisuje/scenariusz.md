@@ -51,3 +51,5 @@ Skaner Zebra pika jak przy dobrym odczycie, ale w Excelu albo programie magazyno
 **Tagi:** skaner zebra nie wpisuje, skaner zebra pika ale nie wpisuje, zebra usb keyboard hid, skaner zebra brak enter, reset skanera zebra, zebra ds2208, zebra ls2208, serwis skanerów zebra
 
 **Powiązany film:** film główny. Pole „Podobny film” pokazuje tylko filmy już opublikowane, więc Short trzeba zapisać jako prywatny albo zaplanowany i podpiąć film po jego publikacji.
+
+**YouTube (4.12.2026, w nocy):** HEVC 8,7 MB, tytuł, opis, 8 tagów, język polski, napisy PL; **zaplanowany na 4.12.2026 13:00: https://youtube.com/shorts/s-8Ude8hMOY**. „Podobny film” = Dzffe0yEvSw podepnie zadanie 4.12 13:20.
