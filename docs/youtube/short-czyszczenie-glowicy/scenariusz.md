@@ -51,6 +51,6 @@ Czyścisz głowicę drukarki Zebra? Unikaj trzech błędów:
 
 **Tagi:** czyszczenie głowicy zebra, jak wyczyścić głowicę zebra, błędy przy czyszczeniu głowicy, ipa 99 głowica zebra, alkohol do czyszczenia głowicy, głowica zebra zniszczona, zebra zd421 czyszczenie, serwis drukarek zebra
 
-**Powiązany film:** film główny (OHHDtCMccqk) — pole „Podobny film” pokazuje tylko filmy już opublikowane; podepnie go zadanie `short-czyszczenie-glowicy-podobny-film` (4.12.2026 9:45, po publikacji filmu o 9:00).
+**Powiązany film:** film główny (OHHDtCMccqk) — **podpięty jako „Podobny film” 4.12.2026 o 11:02** (zadanie `short-czyszczenie-glowicy-podobny-film`). Pole „Podobny film” pokazuje tylko filmy już opublikowane; film główny miał w Studio ustawioną publikację na 4.12.2026 11:00 (GMT+1), a nie 9:00, więc zadanie czekało do 11:00. Short dalej zaplanowany na 4.12.2026 12:00.
 
 **YouTube (3.12.2026):** wgrany jako HEVC 8,85 MB (`-b:v 1700k`, audio 96k), tytuł, opis, 8 tagów, język polski, napisy PL; **zaplanowany na piątek 4.12.2026 12:00 (GMT+1): https://youtube.com/shorts/E-0sKhowqDo**.
