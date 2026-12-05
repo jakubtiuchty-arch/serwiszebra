@@ -28,6 +28,7 @@ export default function KafelekAkcesorium({
   brakNaMagazynie,
   doKoszyka,
   cenaNaZapytanie = false,
+  ukryty = false,
 }: {
   href: string
   /** Nazwa na kafelku — bez powtórzonego PN */
@@ -46,6 +47,8 @@ export default function KafelekAkcesorium({
   /** null — nie da się jeszcze dodać (cena się ładuje) */
   doKoszyka: Omit<CartItem, 'quantity'> | null
   cenaNaZapytanie?: boolean
+  /** Ukrywa wizualnie element w DOM przy zachowaniu pełnej listy linków w SSR HTML */
+  ukryty?: boolean
 }) {
   const addItem = useCartStore((s) => s.addItem)
   const [dodano, setDodano] = useState(false)
@@ -59,7 +62,7 @@ export default function KafelekAkcesorium({
   }
 
   return (
-    <li className="flex gap-3 rounded-lg border border-gray-200 p-3">
+    <li className={`${ukryty ? 'hidden' : 'flex'} gap-3 rounded-lg border border-gray-200 p-3`}>
       <Link
         href={href}
         // Bez zdjęcia link miałby pustą nazwę dostępną (ikona jest dekoracyjna)

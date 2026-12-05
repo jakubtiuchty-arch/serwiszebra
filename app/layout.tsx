@@ -23,9 +23,13 @@ export const viewport = seoViewport
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.serwis-zebry.pl/#organization",
   "name": "TAKMA",
   "legalName": "TAKMA - Autoryzowany Serwis Zebra",
   "url": "https://www.serwis-zebry.pl",
+  "sameAs": [
+    "https://www.takma.com.pl"
+  ],
   "logo": "https://www.serwis-zebry.pl/takma_logo_1.png",
   "telephone": "+48601619898",
   "email": "serwis@takma.com.pl",

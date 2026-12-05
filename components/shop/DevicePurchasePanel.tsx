@@ -213,7 +213,7 @@ export default function DevicePurchasePanel({
         {pokazPn ? <p className="text-xs text-gray-500 mb-4">
           PN: <span className="font-mono font-medium text-gray-600">{pn}</span>
           {wybrany && wariant?.label ? ` — wersja ${wariant.label}` : ''}
-        </p> : wybrany && wariant?.label ? <p className="text-xs text-gray-500 mb-4">Wersja: {wariant.label}</p> : null}
+        </p> : wybrany && wariant?.label ? <p className="text-xs text-gray-500 mb-4">PN: <span className="font-mono font-medium text-gray-600">{pn}</span> — {wariant.label}</p> : null}
 
         {/* Cena */}
         <div className="mb-1">

@@ -3,6 +3,7 @@ import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { pobierzStany, stanDlaPN } from '@/lib/stock-server'
 import { trescKarty } from '@/lib/device-content'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
+import terminalContent from '@/lib/terminal-content.json'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -79,12 +80,23 @@ export async function GET() {
       // ta wersja różni się od pozostałych w grupie
       const variant_dict: Record<string, string> = { ...(v.cechy || {}) }
 
+      const isTerminal = isTerminalSlug(d.slug)
+      const isCardPrinter = warianty.length > 0 && warianty.every((w) => /^ZC\d{2}-/.test(w.pn))
+      const description = isTerminal
+        ? `${terminalContent.product.short_description} Konfiguracja ${v.pn}: ${v.label}. Integracja z WMS/ERP przez Zebra DataWedge, 12 mies. gwarancji producenta (oficjalna dystrybucja Zebra Technologies).`
+        : d.description || ''
+
       return {
         item_id: v.pn,
         title: `${d.name} — ${v.label}`,
-        description: d.description || '',
+        description,
         url: `${kartaUrl}?pn=${encodeURIComponent(v.pn)}`,
         brand: 'Zebra',
+        product_category: isTerminal
+          ? 'Terminale mobilne Zebra'
+          : isCardPrinter
+            ? 'Drukarki kart Zebra'
+            : 'Drukarki etykiet Zebra',
         // Zestaw startowy pokazuje pudełko z taśmą i kartami, nie samą drukarkę
         ...(v.zdjecie || zdjecie ? { image_url: `${SITE}${v.zdjecie || zdjecie}` } : {}),
         ...(cena ? { price: `${cena.toFixed(2)} PLN` } : {}),
@@ -97,12 +109,15 @@ export async function GET() {
         variant_dict,
         mpn: v.pn,
         condition: 'new',
+        shipping: 'PL::Kurier:25.00 PLN',
+        return_policy: `${SITE}/regulamin#odstapienie`,
+        return_window: 14,
         // Sprzedaż prowadzi autoryzowany serwis — to realne wyróżnienie wobec
         // sprzętu sprowadzanego przez brokerów z projektów na inne rynki
         seller_name: 'TAKMA — Autoryzowany Serwis Zebra',
         seller_url: SITE,
         // Drukarki kart Zebra (PN serii ZC) mają 3 lata gwarancji producenta na drukarkę i głowicę
-        warranty: isTerminalSlug(d.slug) ? '12 miesięcy gwarancji producenta' : warianty.length > 0 && warianty.every((w) => /^ZC\d{2}-/.test(w.pn))
+        warranty: isTerminal ? '12 miesięcy gwarancji producenta' : isCardPrinter
           ? '3 lata na drukarkę i głowicę, serwis gwarancyjny na miejscu'
           : '24 miesiące, serwis gwarancyjny na miejscu',
         is_eligible_search: true,
@@ -114,7 +129,10 @@ export async function GET() {
   const accessories = (await terminalAccessories()).filter(item => item.brutto > 0).map(item => ({
     item_id: item.sku, title: item.name, description: [item.description, ...item.facts].join(' '), url: SITE + item.url,
     image_url: SITE + item.image, brand: item.brand, mpn: item.sku, condition: 'new', price: `${item.brutto.toFixed(2)} PLN`,
-    availability: item.stockPL + item.stockEU > 0 ? 'in_stock' : 'out_of_stock', seller_name: 'TAKMA', seller_url: SITE,
+    product_category: `Akcesoria do terminali mobilnych Zebra > ${item.group}`,
+    availability: item.stockPL + item.stockEU > 0 ? 'in_stock' : 'out_of_stock',
+    shipping: 'PL::Kurier:25.00 PLN', return_policy: `${SITE}/regulamin#odstapienie`, return_window: 14,
+    seller_name: 'TAKMA — Autoryzowany Serwis Zebra', seller_url: SITE,
     is_eligible_search: true, is_eligible_checkout: item.stockPL + item.stockEU > 0,
   }))
   return NextResponse.json(

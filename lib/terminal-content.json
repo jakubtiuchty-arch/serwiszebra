@@ -1,10 +1,10 @@
 {
   "product": {
     "path": "/sklep/terminale-mobilne/zebra-tc201",
-    "title": "Zebra TC201 — wersje, cena i dobór terminala | TAKMA",
-    "description": "Zebra TC201: porównaj wersje Wi-Fi i 5G, skanery oraz wyposażenie do ładowania. Dobierz terminal do aplikacji magazynowej i drukarki Zebra z TAKMA.",
+    "title": "Zebra TC201 — cena, 13 wersji PN, specyfikacja i akcesoria | TAKMA",
+    "description": "Terminal mobilny Zebra TC201 (Android, Wi-Fi 7 / 5G, SR500 lub AC670 do 30 m, IP65/IP68). Porównaj 13 konfiguracji PN z cenami na żywo i 95 akcesoriami. Oficjalna dystrybucja TAKMA.",
     "h1": "Terminal mobilny Zebra TC201",
-    "short_description": "Terminal mobilny Zebra TC201 z Androidem. Do wyboru konfiguracje Wi-Fi i 5G, skanery SR500 lub AC670 oraz wersje pamięci 6/64 i 8/128 GB. Dobierz wyposażenie do ładowania i wymagania swojej aplikacji.",
+    "short_description": "Terminal mobilny Zebra TC201 z Androidem, ekranem 6 cali (2160 × 1080), procesorem Qualcomm Dragonwing Q-6690, Wi-Fi 7 lub 5G, skanerem SR500 albo AC670 (do 30 m), pamięcią 6/64 lub 8/128 GB oraz szczelnością IP65/IP68.",
     "breadcrumb": [
       "Sklep",
       "Terminale mobilne Zebra",
@@ -12,38 +12,122 @@
     ],
     "primary_cta": "Wybierz konfigurację",
     "secondary_cta": "Dobierz zestaw z TAKMA",
-    "intro": "Zebra TC201 to terminal mobilny z Androidem do obsługi towaru, inwentaryzacji i aplikacji firmowych. Do wyboru są wersje Wi-Fi i 5G, skanery SR500 lub AC670 oraz pamięć 6/64 lub 8/128 GB. Funkcje zależą od konkretnego numeru katalogowego — porównaj konfiguracje w tabeli powyżej.",
-    "body": "### SR500 czy AC670 — odległość skanowania\n\n**SR500** wybierz do odczytu z ręki, przyjęć i inwentaryzacji. **AC670** służy do skanowania z większej odległości — producent podaje zasięg do 30 m. Wynik zależy od wielkości kodu, jakości etykiety i oświetlenia. Przygotuj próbkę kodu oraz odległość odczytu przed doborem wersji.\n\nKonfiguracja bez skanera jest osobną wersją. Jeśli odczyt kodów jest podstawą pracy, wybierz PN z modułem SR500 lub AC670.\n\n### Wi-Fi lub 5G — miejsce pracy\n\nW magazynie lub sklepie zacznij od oceny zasięgu Wi-Fi przy regałach, bramach i na trasach między strefami. **Wariant 5G** jest przeznaczony także do pracy poza siecią firmową: na placu, w trasie i u klienta.\n\nTC201 obsługuje Wi-Fi 7 oraz wcześniejsze standardy. Korzyści z nowszych funkcji zależą od punktów dostępowych i konfiguracji sieci. Poza zasięgiem sprawdź sposób pracy offline w aplikacji.\n\n### Pamięć i wymiana baterii\n\nDostępne są konfiguracje **6/64 GB** oraz **8/128 GB**. Dobór oprzyj na wymaganiach aplikacji, liczbie programów i ilości danych zapisywanych lokalnie. Większa baza produktów lub zdjęcia mogą uzasadniać pojemniejszą wersję.\n\nWymienny akumulator nie oznacza hot swap. Wymiana bez wyłączania jest funkcją wybranych PN, m.in. **TC2010-083P4BA11-A6** i **TC201G-383P4BA11-A6**. Sprawdź tę opcję w tabeli, niezależnie od pojemności baterii.\n\n### WMS, ERP i drukarka Zebra\n\nZgodność z WMS lub ERP zależy od aplikacji, obsługiwanej wersji Androida i sposobu przekazywania skanu. DataWedge może przekazać odczyt do pola tekstowego albo przez Android Intent. Do sprawdzenia przygotuj nazwę aplikacji, przykładowy kod i oczekiwaną czynność po odczycie.\n\nJeśli proces kończy się wydrukiem, podaj model i interfejs drukarki. Sprawdź pełną operację: **skan → zapis w systemie → wydruk → odczyt etykiety**. Sam Bluetooth lub Wi-Fi w obu urządzeniach nie potwierdza zgodności całego procesu.",
-    "verified": "2026-12-04",
+    "recommended_pn": "TC2010-0S3P6BA00-A6",
+    "highlights": [
+      "Zebra TC201 to wzmocniony terminal mobilny z systemem Android, ekranem 6 cali (2160 × 1080) i procesorem Qualcomm Dragonwing Q-6690 (do 2,0 GHz), dostępny w 13 konfiguracjach PN.",
+      "Występuje w wariantach WLAN (Wi-Fi 7) do magazynu i sklepu oraz WWAN (5G + Wi-Fi 7) do pracy w terenie; wszystkie wersje oferują Bluetooth 6.0, szczelność IP65/IP68 oraz pracę od −20°C do +50°C.",
+      "Moduł skanujący zależy od PN: SR500 obsługuje szybki odczyt kodów 1D/2D z ręki, AC670 skanuje na daleki zasięg (do 30 m wg specyfikacji producenta), a konfiguracja TC201G-3N306BA00-A6 nie posiada skanera.",
+      "Pamięć 6/64 GB lub 8/128 GB oraz bateria 3800 mAh lub 5200 mAh wynikają z numeru katalogowego; funkcja hot swap (wymiana baterii bez wyłączania) dostępna jest wyłącznie w wybranych PN (TC2010-083P4BA11-A6 i TC201G-383P4BA11-A6).",
+      "Katalog akcesoriów obejmuje 95 pozycji — w tym 53 akcesoria współdzielone z Zebra TC22 / TC27 (m.in. akumulatory BTRY-TC2L-2XMAXX-01 i BTRY-TC2L-3XMAXX-01, uchwyt pistoletowy TRG-TC2L-SNP1-01, kabura SG-TC2L-HLSTR1-01) oraz dedykowane stacje serii CRD-TCVT* i osłony SG-TCVT*.",
+      "Sprzęt pochodzi z oficjalnej dystrybucji Zebra Technologies z 12-miesięczną gwarancją producenta; ceny i stany magazynowe w TAKMA (autoryzowany partner serwisowy Zebra) pobierane są na żywo, z wysyłką w 24h (PL) lub 2–3 dni robocze (EU)."
+    ],
+    "scenarios": [
+      {
+        "title": "Magazyn i sklep — odczyt z ręki (Wi-Fi 7)",
+        "pn": "TC2010-0S3P6BA00-A6",
+        "label": "Wi-Fi 7, SR500, 6/64 GB, 3800 mAh",
+        "text": "Najczęściej wybierana konfiguracja bazowa do przyjęć, kompletacji i inwentaryzacji w zasięgu sieci firmowej. Na dłuższe zmiany wybierz wariant z baterią 5200 mAh (TC2010-0S3P6BE00-A6)."
+      },
+      {
+        "title": "Wysokie regały — skanowanie dalekiego zasięgu",
+        "pn": "TC2010-0S3S6BA00-A6",
+        "label": "Wi-Fi 7, AC670 (do 30 m), 6/64 GB, 3800 mAh",
+        "text": "Do odczytu etykiet lokalizacyjnych z większej odległości lub z wózka. Dla bardziej wymagających aplikacji dostępna jest wersja 8/128 GB z Secure Element (TC2010-083S4BA01-A6), a z 5G: TC201G-3S3S6BA00-A6."
+      },
+      {
+        "title": "Praca wielozmianowa bez przerywania sesji (hot swap)",
+        "pn": "TC2010-083P4BA11-A6",
+        "label": "Wi-Fi 7, SR500, 8/128 GB, Hot swap, Secure Element",
+        "text": "Pozwala wymienić rozładowany akumulator bez zamykania aplikacji WMS i ponownego logowania. Wersja z modemem 5G i hot swap to TC201G-383P4BA11-A6."
+      },
+      {
+        "title": "Kurier, plac składowy, serwis w terenie (5G)",
+        "pn": "TC201G-3S3P6BA00-A6",
+        "label": "5G + Wi-Fi 7, SR500, 6/64 GB, 3800 mAh",
+        "text": "Łączność komórkowa 5G do pracy poza budynkiem (w wersji z baterią 5200 mAh: TC201G-3S3P6BE00-A6). Jeśli aplikacja nie wymaga odczytu kodów, dostępny jest wariant 5G bez skanera: TC201G-3N306BA00-A6."
+      }
+    ],
+    "intro": "Zebra TC201 to terminal mobilny z systemem Android do obsługi magazynu, handlu, inwentaryzacji i pracy w terenie. Występuje w 13 konfiguracjach PN różniących się łącznością (Wi-Fi 7 lub 5G + Wi-Fi 7), skanerem (SR500, dalekozasięgowy AC670 do 30 m lub brak), pamięcią (6/64 lub 8/128 GB), baterią (3800 lub 5200 mAh) oraz opcją hot swap i Secure Element. Wszystkie parametry i ceny netto/brutto porównasz w tabeli wersji powyżej.",
+    "body": "### SR500 czy AC670 — odległość skanowania\n\n**SR500** wybierz do odczytu z ręki, przyjęć i inwentaryzacji. **AC670** służy do skanowania z większej odległości — producent podaje zasięg do 30 m. Wynik zależy od wielkości kodu, jakości etykiety i oświetlenia. Przygotuj próbkę kodu oraz odległość odczytu przed doborem wersji.\n\nKonfiguracja bez skanera (**TC201G-3N306BA00-A6**) jest osobną wersją. Jeśli odczyt kodów jest podstawą pracy, wybierz PN z modułem SR500 lub AC670.\n\n### Wi-Fi 7 lub 5G — miejsce pracy\n\nW magazynie lub sklepie zacznij od oceny zasięgu Wi-Fi przy regałach, bramach i na trasach między strefami. **Wariant 5G (WWAN)** jest przeznaczony także do pracy poza siecią firmową: na placu, w trasie i u klienta.\n\nTC201 obsługuje Wi-Fi 7 oraz wcześniejsze standardy. Korzyści z nowszych funkcji zależą od punktów dostępowych i konfiguracji sieci. Poza zasięgiem sprawdź sposób pracy offline w aplikacji.\n\n### Pamięć i wymiana baterii (hot swap)\n\nDostępne są konfiguracje **6/64 GB** oraz **8/128 GB**. Dobór oprzyj na wymaganiach aplikacji, liczbie programów i ilości danych zapisywanych lokalnie. Większa baza produktów lub zdjęcia uzasadniają wersję 8/128 GB.\n\nWymienny akumulator nie oznacza hot swap. Wymiana bez wyłączania urządzenia jest funkcją wybranych PN: **TC2010-083P4BA11-A6** (Wi-Fi 7) i **TC201G-383P4BA11-A6** (5G). Sprawdź tę opcję w tabeli, niezależnie od pojemności baterii 3800 lub 5200 mAh.\n\n### WMS, ERP i drukarka etykiet Zebra\n\nZgodność z WMS lub ERP zależy od aplikacji, obsługiwanej wersji Androida i sposobu przekazywania skanu. Wbudowany **Zebra DataWedge** może przekazać odczyt do pola tekstowego (Keystroke Output) albo przez **Android Intent**. Do sprawdzenia przygotuj nazwę aplikacji, przykładowy kod i oczekiwaną czynność po odczycie.\n\nJeśli proces kończy się wydrukiem, podaj model i interfejs drukarki. Sprawdź pełną operację: **skan → zapis w systemie → wydruk → odczyt etykiety**. Sam Bluetooth 6.0 lub Wi-Fi 7 w obu urządzeniach nie potwierdza zgodności całego procesu.",
+    "tc22_comparison": {
+      "heading": "Zebra TC201 a Zebra TC22 / TC27 — różnice i zgodność akcesoriów",
+      "intro": "Zebra TC201 rozwija platformę serii TC2x (po popularnych modelach TC22/TC27): wprowadza procesor Qualcomm Dragonwing Q-6690, łączność Wi-Fi 7 i Bluetooth 6.0, podwyższoną szczelność IP65/IP68, opcję skanera dalekiego zasięgu AC670 (do 30 m) oraz wybrane konfiguracje z funkcją hot swap. Firmy rozbudowujące flotę po TC22/TC27 mogą wykorzystać część posiadanego wyposażenia, ale stacje ładowania i osłony wymagają dopasowania pod TC201.",
+      "rows": [
+        {
+          "area": "Akumulatory 3800 / 5200 mAh",
+          "compatibility": "Współdzielone z TC22 / TC27",
+          "details": "Zgodne ogniwa serii BTRY-TC2L (np. BTRY-TC2L-2XMAXX-01 3800 mAh oraz BTRY-TC2L-3XMAXX-01 5200 mAh)."
+        },
+        {
+          "area": "Uchwyt pistoletowy, pasek, kabura",
+          "compatibility": "Współdzielone z TC22 / TC27",
+          "details": "Pasują m.in. uchwyt pistoletowy TRG-TC2L-SNP1-01, pasek na dłoń SG-TC2L-HSTRP1-01, kabura SG-TC2L-HLSTR1-01 i Workstation Connect CRD-TC2L-1SNWS-01 (łącznie 53 pozycje w naszym katalogu)."
+        },
+        {
+          "area": "Stacje dokujące (1-, 2-, 5-, 10-slotowe)",
+          "compatibility": "Dedykowane dla TC201",
+          "details": "Nowa seria stacji CRD-TCVT* (osobne wersje dla terminala bez osłony oraz z osłoną ochronną CRD-TCVTB*)."
+        },
+        {
+          "area": "Osłona ochronna i szkło ekranu",
+          "compatibility": "Dedykowane dla TC201",
+          "details": "Osłona SG-TCVT-BOOT-01 oraz szkło ochronne SG-TCVT-SCRNPT-01 dopasowane do korpusu TC201."
+        }
+      ]
+    },
+    "verified": "2026-12-05",
+    "verified_label": "5 grudnia 2026",
     "faq": [
       {
+        "question": "Ile kosztuje Zebra TC201 i co znajduje się w pudełku?",
+        "answer": "Cena samego terminala Zebra TC201 zależy od wybranej konfiguracji PN (Wi-Fi 7 vs 5G, skaner SR500 vs AC670, pamięć 6/64 vs 8/128 GB, bateria 3800 vs 5200 mAh, hot swap){PRICE_SNIPPET}. W pudełku znajduje się terminal z akumulatorem odpowiednim dla danego PN; zasilacz USB-C (np. PWR-WUA5V45W1EU), przewód oraz stację dokującą serii CRD-TCVT* dobiera się osobno w sekcji akcesoriów."
+      },
+      {
         "question": "Czy każda Zebra TC201 ma 5G?",
-        "answer": "Nie. TC201 występuje w wersjach WLAN oraz WWAN. Jeśli potrzebujesz sieci komórkowej, wybierz konfigurację z 5G wskazaną przy numerze katalogowym."
+        "answer": "Nie. Zebra TC201 występuje w wersjach WLAN (tylko Wi-Fi 7 — PN zaczynające się od TC2010-) oraz WWAN (5G + Wi-Fi 7 — PN zaczynające się od TC201G-). Jeśli pracownik działa poza siecią firmową, wybierz konfigurację 5G wskazaną w tabeli wersji."
       },
       {
-        "question": "Czy w TC201 można wymienić baterię bez wyłączania urządzenia?",
-        "answer": "Hot swap jest dostępny w wybranych konfiguracjach TC201. Przy zamówieniu sprawdź tę funkcję dla wybranego PN, niezależnie od pojemności baterii."
+        "question": "Czym różni się skaner SR500 od AC670 w Zebra TC201?",
+        "answer": "SR500 to moduł standardowego zasięgu przeznaczony do codziennego skanowania kodów 1D/2D z ręki (przyjęcia, pakowanie, inwentaryzacja). AC670 to moduł dalekiego zasięgu — według specyfikacji producenta umożliwia odczyt z odległości do 30 m, co sprawdza się przy etykietach na wysokich regałach. W ofercie jest też konfiguracja bez skanera (TC201G-3N306BA00-A6)."
       },
       {
-        "question": "Czy do TC201 potrzebuję nowej aplikacji magazynowej?",
-        "answer": "Nie zawsze. Najpierw sprawdź, czy obecna aplikacja obsługuje Androida na wybranym urządzeniu i przewidziany sposób przekazywania skanu. Osobnej weryfikacji wymagają licencja i przeniesienie konfiguracji."
+        "question": "Czy w TC201 można wymienić baterię bez wyłączania urządzenia (hot swap)?",
+        "answer": "Funkcja hot swap jest dostępna wyłącznie w wybranych numerach katalogowych TC201: TC2010-083P4BA11-A6 (Wi-Fi 7) oraz TC201G-383P4BA11-A6 (5G). W pozostałych wersjach bateria również jest wymienna, ale przed jej wyjęciem należy wyłączyć terminal."
       },
       {
-        "question": "Czy TC201 będzie drukować na mojej drukarce Zebra?",
-        "answer": "Trzeba sprawdzić model drukarki, jej interfejs i aplikację zlecającą wydruk. Samo wyposażenie obu urządzeń w łączność bezprzewodową nie potwierdza działania procesu."
+        "question": "Czym różni się Zebra TC201 od Zebra TC22 / TC27?",
+        "answer": "Zebra TC201 to nowsza generacja terminali klasy TC2x z procesorem Qualcomm Dragonwing Q-6690, łącznością Wi-Fi 7 i Bluetooth 6.0, szczelnością IP65/IP68, dostępnością modułu dalekiego zasięgu AC670 (do 30 m) oraz wybranych wersji z hot swap i Secure Element."
+      },
+      {
+        "question": "Czy akcesoria od Zebra TC22 / TC27 pasują do Zebra TC201?",
+        "answer": "Częściowo tak — w naszym katalogu 53 z 95 akcesoriów TC201 jest współdzielonych z TC22/TC27, w tym akumulatory 3800 i 5200 mAh (BTRY-TC2L-*), uchwyt pistoletowy (TRG-TC2L-SNP1-01), pasek na dłoń i kabura. Natomiast stacje dokujące (CRD-TCVT*), osłona ochronna (SG-TCVT-BOOT-01) oraz szkło ekranu są dedykowane do TC201."
+      },
+      {
+        "question": "Czy do TC201 potrzebuję nowej aplikacji magazynowej (WMS / ERP)?",
+        "answer": "Nie zawsze. Najpierw sprawdź, czy obecna aplikacja obsługuje system Android na TC201 i przewidziany sposób przekazywania skanu przez Zebra DataWedge (Keystroke Output lub Android Intent). Osobnej weryfikacji wymagają licencja oprogramowania i przeniesienie profilu konfiguracji."
+      },
+      {
+        "question": "Czy TC201 będzie drukować na mojej drukarce etykiet Zebra?",
+        "answer": "Tak, jeśli używana aplikacja (lub narzędzie Zebra PrintConnect / Link-OS) obsługuje wysyłanie zadań druku po Bluetooth 6.0, Wi-Fi 7 lub przez serwer firmowy. Przed wdrożeniem warto potwierdzić dokładny model drukarki, jej interfejs i przykład etykiety (np. szablon ZPL)."
       },
       {
         "question": "Czy TC201 odczytuje tagi RFID?",
-        "answer": "RFID wymaga odpowiedniej konfiguracji urządzenia. Jeśli jest potrzebne, wskaż to w zapytaniu i potwierdź dostępny PN oraz zgodność z używanymi tagami."
+        "answer": "Odczyt RFID wymaga odpowiedniej konfiguracji lub przystawki czytnika zgodnej z używanymi tagami (HF/NFC lub UHF). Jeśli potrzebujesz RFID, wskaż standard tagów w zapytaniu — potwierdzimy właściwy PN i zgodność akcesoriów."
       },
       {
-        "question": "Ile kosztuje zestaw Zebra TC201 do pracy?",
-        "answer": "Koszt zależy od konfiguracji terminala, ładowania, akcesoriów i oprogramowania. Porównuj wyceny z takim samym wyposażeniem i zakresem usług. Aktualną cenę urządzenia sprawdź przy wybranej wersji."
+        "question": "Jaka jest gwarancja na Zebra TC201 i gdzie serwisować terminal w Polsce?",
+        "answer": "Zebra TC201 w sklepie TAKMA pochodzi z oficjalnej dystrybucji Zebra Technologies i ma 12 miesięcy gwarancji producenta (z możliwością dokupienia kontraktu serwisowego). TAKMA jest autoryzowanym partnerem serwisowym Zebra (Premier Partner, Repair Specialist) i prowadzi wsparcie oraz serwis pogwarancyjny terminali z odbiorem kurierskim w całej Polsce."
       }
+    ],
+    "guides": [
+      "zebra-tc201-premiera-niezawodnosc-serwis",
+      "jak-wybrac-terminal-mobilny-zebra-2026",
+      "datawedge-konfiguracja-terminal-zebra",
+      "najczestsze-awarie-terminali-zebra-top10"
     ],
     "specs": [
       {
-        "name": "System",
+        "name": "System operacyjny",
         "value": "Android; wersje obsługiwane zgodnie z informacją producenta."
       },
       {
@@ -55,20 +139,28 @@
         "value": "6 cali, 2160 × 1080 pikseli."
       },
       {
-        "name": "Pamięć",
-        "value": "6/64 GB lub 8/128 GB, zależnie od wersji."
+        "name": "Moduł skanujący",
+        "value": "SR500 (standardowy zasięg), AC670 (daleki zasięg do 30 m wg producenta) lub brak — zależnie od PN."
       },
       {
-        "name": "Sieć",
-        "value": "Wi-Fi 7; 5G w wersjach WWAN."
+        "name": "Pamięć RAM / Flash",
+        "value": "6/64 GB lub 8/128 GB, zależnie od wersji PN."
+      },
+      {
+        "name": "Łączność bezprzewodowa",
+        "value": "Wi-Fi 7 (WLAN) lub 5G + Wi-Fi 7 (WWAN), zależnie od PN."
       },
       {
         "name": "Bluetooth",
-        "value": "6.0."
+        "value": "Bluetooth 6.0."
       },
       {
         "name": "Bateria",
-        "value": "3800 lub 5200 mAh."
+        "value": "Wymienna 3800 mAh lub 5200 mAh (seria BTRY-TC2L)."
+      },
+      {
+        "name": "Hot swap i bezpieczeństwo",
+        "value": "Hot swap w wybranych PN (TC2010-083P4BA11-A6, TC201G-383P4BA11-A6); Secure Element w wybranych PN."
       },
       {
         "name": "Szczelność",
@@ -77,24 +169,40 @@
       {
         "name": "Temperatura pracy",
         "value": "Od −20°C do +50°C."
+      },
+      {
+        "name": "Oprogramowanie",
+        "value": "Zebra DataWedge (Keystroke Output / Android Intent), ekosystem Zebra Mobility DNA."
+      },
+      {
+        "name": "Ładowanie i akcesoria",
+        "value": "USB-C oraz stacje dokujące serii CRD-TCVT* (zasilacz i stacja kupowane osobno; 95 zgodnych akcesoriów)."
+      },
+      {
+        "name": "Gwarancja",
+        "value": "12 miesięcy gwarancji producenta (oficjalna dystrybucja Zebra Technologies)."
+      },
+      {
+        "name": "Stan i dostępność",
+        "value": "Nowy, oryginalny; 13 konfiguracji PN, wysyłka 24h (PL) lub 2–3 dni robocze (EU)."
       }
     ],
     "description_sections": [
       {
         "title": "SR500 czy AC670 — odległość skanowania",
-        "text": "**SR500** wybierz do odczytu z ręki, przyjęć i inwentaryzacji. **AC670** służy do skanowania z większej odległości — producent podaje zasięg do 30 m. Wynik zależy od wielkości kodu, jakości etykiety i oświetlenia. Przygotuj próbkę kodu oraz odległość odczytu przed doborem wersji.\n\nKonfiguracja bez skanera jest osobną wersją. Jeśli odczyt kodów jest podstawą pracy, wybierz PN z modułem SR500 lub AC670."
+        "text": "**SR500** wybierz do odczytu z ręki, przyjęć i inwentaryzacji. **AC670** służy do skanowania z większej odległości — producent podaje zasięg do 30 m. Wynik zależy od wielkości kodu, jakości etykiety i oświetlenia. Przygotuj próbkę kodu oraz odległość odczytu przed doborem wersji.\n\nKonfiguracja bez skanera (**TC201G-3N306BA00-A6**) jest osobną wersją. Jeśli odczyt kodów jest podstawą pracy, wybierz PN z modułem SR500 lub AC670."
       },
       {
-        "title": "Wi-Fi lub 5G — miejsce pracy",
-        "text": "W magazynie lub sklepie zacznij od oceny zasięgu Wi-Fi przy regałach, bramach i na trasach między strefami. **Wariant 5G** jest przeznaczony także do pracy poza siecią firmową: na placu, w trasie i u klienta.\n\nTC201 obsługuje Wi-Fi 7 oraz wcześniejsze standardy. Korzyści z nowszych funkcji zależą od punktów dostępowych i konfiguracji sieci. Poza zasięgiem sprawdź sposób pracy offline w aplikacji."
+        "title": "Wi-Fi 7 lub 5G — miejsce pracy",
+        "text": "W magazynie lub sklepie zacznij od oceny zasięgu Wi-Fi przy regałach, bramach i na trasach między strefami. **Wariant 5G (WWAN)** jest przeznaczony także do pracy poza siecią firmową: na placu, w trasie i u klienta.\n\nTC201 obsługuje Wi-Fi 7 oraz wcześniejsze standardy. Korzyści z nowszych funkcji zależą od punktów dostępowych i konfiguracji sieci. Poza zasięgiem sprawdź sposób pracy offline w aplikacji."
       },
       {
-        "title": "Pamięć i wymiana baterii",
-        "text": "Dostępne są konfiguracje **6/64 GB** oraz **8/128 GB**. Dobór oprzyj na wymaganiach aplikacji, liczbie programów i ilości danych zapisywanych lokalnie. Większa baza produktów lub zdjęcia mogą uzasadniać pojemniejszą wersję.\n\nWymienny akumulator nie oznacza hot swap. Wymiana bez wyłączania jest funkcją wybranych PN, m.in. **TC2010-083P4BA11-A6** i **TC201G-383P4BA11-A6**. Sprawdź tę opcję w tabeli, niezależnie od pojemności baterii."
+        "title": "Pamięć i wymiana baterii (hot swap)",
+        "text": "Dostępne są konfiguracje **6/64 GB** oraz **8/128 GB**. Dobór oprzyj na wymaganiach aplikacji, liczbie programów i ilości danych zapisywanych lokalnie. Większa baza produktów lub zdjęcia uzasadniają pojemniejszą wersję.\n\nWymienny akumulator nie oznacza hot swap. Wymiana bez wyłączania jest funkcją wybranych PN: **TC2010-083P4BA11-A6** i **TC201G-383P4BA11-A6**. Sprawdź tę opcję w tabeli, niezależnie od pojemności baterii."
       },
       {
-        "title": "WMS, ERP i drukarka Zebra",
-        "text": "Zgodność z WMS lub ERP zależy od aplikacji, obsługiwanej wersji Androida i sposobu przekazywania skanu. DataWedge może przekazać odczyt do pola tekstowego albo przez Android Intent. Do sprawdzenia przygotuj nazwę aplikacji, przykładowy kod i oczekiwaną czynność po odczycie.\n\nJeśli proces kończy się wydrukiem, podaj model i interfejs drukarki. Sprawdź pełną operację: **skan → zapis w systemie → wydruk → odczyt etykiety**. Sam Bluetooth lub Wi-Fi w obu urządzeniach nie potwierdza zgodności całego procesu."
+        "title": "WMS, ERP i drukarka etykiet Zebra",
+        "text": "Zgodność z WMS lub ERP zależy od aplikacji, obsługiwanej wersji Androida i sposobu przekazywania skanu. Wbudowany **Zebra DataWedge** może przekazać odczyt do pola tekstowego (Keystroke Output) albo przez **Android Intent**. Do sprawdzenia przygotuj nazwę aplikacji, przykładowy kod i oczekiwaną czynność po odczycie.\n\nJeśli proces kończy się wydrukiem, podaj model i interfejs drukarki. Sprawdź pełną operację: **skan → zapis w systemie → wydruk → odczyt etykiety**. Sam Bluetooth 6.0 lub Wi-Fi 7 w obu urządzeniach nie potwierdza zgodności całego procesu."
       }
     ]
   },

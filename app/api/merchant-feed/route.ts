@@ -110,6 +110,8 @@ const KATEGORIA_DRUKAREK = '952'
 /** 500106 = Elektronika > Drukowanie, kopiowanie, skanowanie i faksowanie > Drukarki, kopiarki i faksy.
     Drukarki kart nie są drukarkami etykiet, a taksonomia Google nie ma dla nich węższej kategorii */
 const KATEGORIA_DRUKAREK_KART = '500106'
+/** 254 = Elektronika > Komputery > Urządzenia przenośne (Handheld Devices) */
+const KATEGORIA_TERMINALI = '254'
 
 interface DbDrukarka {
   name: string
@@ -191,7 +193,7 @@ async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
         ...gtinyDlaPN(v.pn).filter(isValidGtin).map((g) => `      <g:gtin>${g}</g:gtin>`),
         `      <g:condition>new</g:condition>`,
         `      <g:item_group_id>${escapeXml(d.device_model || d.slug)}</g:item_group_id>`,
-        ...(terminalowa ? [] : [`      <g:google_product_category>${kartowa ? KATEGORIA_DRUKAREK_KART : KATEGORIA_DRUKAREK}</g:google_product_category>`]),
+        `      <g:google_product_category>${terminalowa ? KATEGORIA_TERMINALI : kartowa ? KATEGORIA_DRUKAREK_KART : KATEGORIA_DRUKAREK}</g:google_product_category>`,
       ]
       if (klasa) lines.push(`      <g:product_type>${escapeXml(KLASA_ETYKIETA[klasa])}</g:product_type>`)
       else if (kartowa) lines.push(`      <g:product_type>Drukarki kart Zebra</g:product_type>`)
