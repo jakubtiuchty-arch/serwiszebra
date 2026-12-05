@@ -391,29 +391,31 @@ export default function DevicePurchasePanel({
           )}
         </div>
 
-        {/* Ciemny grafitowy boks kluczowych parametrów — wyraźnie odcina się od jasnych kart wyżej
-            i spina wizualnie prawą kolumnę z ciemnym CTA oraz wyglądem urządzenia */}
+        {/* Jasny, wyraźnie odcięty boks kluczowych parametrów (chłodny slate-100 + mocna typografia,
+            bez ciężkiej czerni konkurującej z przyciskiem CTA) */}
         {kluczoweParametry && (
-          <div className="mt-3.5 overflow-hidden rounded-xl bg-gray-900 text-white shadow-sm">
-            <dl className="grid grid-cols-2 sm:grid-cols-4 sm:divide-x sm:divide-white/10">
+          <div className="mt-3.5 overflow-hidden rounded-xl border border-slate-200 bg-slate-100/80 shadow-sm">
+            <dl className="grid grid-cols-2 sm:grid-cols-4 sm:divide-x sm:divide-slate-200">
               {kluczoweParametry.pozycje.map((item) => (
                 <div
                   key={item.etykieta}
-                  className="border-b border-white/10 px-4 py-3 sm:border-b-0 [&:nth-child(odd)]:border-r sm:[&:nth-child(odd)]:border-r-0 [&:nth-last-child(-n+2)]:border-b-0"
+                  className="border-b border-slate-200 px-4 py-3 sm:border-b-0 [&:nth-child(odd)]:border-r sm:[&:nth-child(odd)]:border-r-0 [&:nth-last-child(-n+2)]:border-b-0"
                 >
-                  <dt className="text-[10px] font-semibold uppercase tracking-wider text-gray-400">
+                  <dt className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">
                     {item.etykieta}
                   </dt>
-                  <dd className="mt-1 text-sm font-bold leading-snug text-white">{item.wartosc}</dd>
+                  <dd className="mt-1 text-sm font-bold leading-snug text-slate-900">{item.wartosc}</dd>
                 </div>
               ))}
             </dl>
             <a
               href="#specyfikacja"
-              className="flex items-center justify-between gap-2 border-t border-white/10 bg-gray-950/60 px-4 py-2.5 text-xs text-gray-300 transition hover:bg-gray-950 hover:text-white"
+              className="flex items-center justify-between gap-2 border-t border-slate-200 bg-white px-4 py-2.5 text-xs text-slate-600 transition hover:bg-slate-50 hover:text-slate-900"
             >
               <span className="truncate">{kluczoweParametry.podsumowanie}</span>
-              <span className="shrink-0 font-semibold text-[#A8F000]">Specyfikacja ↓</span>
+              <span className="shrink-0 font-semibold text-gray-900 underline decoration-[#A8F000] decoration-2 underline-offset-4">
+                Specyfikacja ↓
+              </span>
             </a>
           </div>
         )}
