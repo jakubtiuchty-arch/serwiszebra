@@ -27,22 +27,22 @@
     {
       "tytul": "SE4710 czy SE55 — wybierz skaner do rzeczywistej odległości",
       "opis": "Do etykiet na przesyłce lub produkcie trzymanym w ręku służy SE4710. SE55 Advanced Range z IntelliFocus wybierz, gdy operator odczytuje także większe kody z dalszej odległości, np. na regale. Wynik zależy od wielkości symbolu, jego jakości i światła. Przed doborem przygotuj próbkę kodu oraz typową i największą wymaganą odległość odczytu.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-4.webp",
-      "alt": "Zebra TC27 — górna część obudowy z oknem skanera",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
+      "alt": "Zebra TC27 — widok obudowy i bocznego przycisku skanowania",
       "contain": true
     },
     {
       "tytul": "Ekran 6 cali i pamięć dobrana do aplikacji",
       "opis": "Ekran FHD+ 1080 × 2160 pikseli ułatwia obsługę list zleceń, formularzy i map. TC27 korzysta z sześciordzeniowego procesora Qualcomm 5430 2,1 GHz. Wersje 6/64 GB i 8/128 GB dobierz do wymagań programu oraz ilości danych przechowywanych offline. Przy integracji potwierdź wersję Androida, obsługę skanera i sposób logowania pracownika.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-2.webp",
       "alt": "Zebra TC27 — ekran i boczne przyciski widoczne pod kątem",
       "contain": true
     },
     {
       "tytul": "Bateria 3800 lub 5200 mAh — konfiguracja na zmianę",
       "opis": "Zasięg sieci komórkowej, nawigacja, jasność ekranu i liczba skanów wpływają na zużycie energii. W TC27 do wyboru są baterie 3800 i 5200 mAh; pojemność sprawdź przy konkretnym PN. Wybrane wersje mają akumulator z nadajnikiem BLE do lokalizacji. Wymienna bateria nie jest automatycznie gwarancją hot swap ani zachowania sesji w aplikacji.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-2.webp",
-      "alt": "Zebra TC27 — widok obudowy z przodu i z boku",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-4.webp",
+      "alt": "Zebra TC27 — tylna część obudowy i komora akumulatora",
       "contain": true
     },
     {
