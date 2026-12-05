@@ -19,9 +19,27 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!product) notFound()
   const url = SITE + content.category.path + '/' + product.slug
   const image = SITE + product.images[0]
-  return { title: product.meta_title || content.product.title, description: product.meta_description || content.product.description,
-    alternates: { canonical: url },
-    openGraph: { title: content.product.title, description: content.product.description, url, type: 'website', locale: 'pl_PL', images: [{ url: image, alt: product.name }] },
+  return {
+    title: product.meta_title || content.product.title,
+    description: product.meta_description || content.product.description,
+    keywords: [
+      `zebra ${product.model.toLowerCase()}`,
+      `terminal mobilny zebra ${product.model.toLowerCase()}`,
+      'terminal mobilny zebra',
+      'kolektor danych zebra',
+      'terminal android zebra',
+      'skaner sr500 ac670',
+    ],
+    alternates: { canonical: url, languages: { pl: url, 'x-default': url } },
+    openGraph: {
+      title: content.product.title,
+      description: content.product.description,
+      url,
+      type: 'website',
+      siteName: 'TAKMA — Autoryzowany Serwis Zebra',
+      locale: 'pl_PL',
+      images: [{ url: image, alt: product.name }],
+    },
     twitter: { card: 'summary_large_image', title: content.product.title, description: content.product.description, images: [image] },
   }
 }

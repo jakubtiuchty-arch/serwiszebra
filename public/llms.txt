@@ -1,7 +1,7 @@
 # TAKMA — Autoryzowany Partner Serwisowy Zebra Technologies
 
-> TAKMA to autoryzowany partner serwisowy Zebra Technologies w Polsce.
-> Specjalizujemy się w serwisie drukarek etykiet Zebra oraz sprzedaży oryginalnych części zamiennych.
+> TAKMA to autoryzowany partner serwisowy Zebra Technologies (Premier Partner, Repair Specialist) w Polsce.
+> Specjalizujemy się w serwisie urządzeń Zebra (drukarki etykiet, drukarki kart, terminale mobilne, skanery, tablety) oraz sprzedaży nowych urządzeń z oficjalnej dystrybucji i oryginalnych części zamiennych.
 > Strona: https://www.serwis-zebry.pl
 
 ## O firmie
@@ -77,8 +77,13 @@ Adres sklepu: https://www.serwis-zebry.pl/sklep
 ## Sklep — Terminale mobilne Zebra
 
 - Kategoria: https://www.serwis-zebry.pl/sklep/terminale-mobilne
-- Zebra TC201: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc201
-  Terminal Android z ekranem 6 cali. Konfiguracje Wi-Fi 7 lub 5G, SR500 albo AC670, pamięć 6/64 lub 8/128 GB. Hot swap wyłącznie w wybranych PN. Ceny i dostępność: https://www.serwis-zebry.pl/api/llm-feed
+  Komputery mobilne Zebra z systemem Android do magazynu, handlu i pracy w terenie. Oficjalna dystrybucja Zebra Technologies, 12 miesięcy gwarancji producenta, ceny i stany magazynowe pobierane na żywo (wysyłka 24h PL lub 2–3 dni robocze EU), wsparcie autoryzowanego partnera serwisowego TAKMA.
+- **Zebra TC201** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc201
+  13 konfiguracji PN: system Android, procesor Qualcomm Dragonwing Q-6690, ekran 6 cali (2160 × 1080), Wi-Fi 7 lub 5G + Wi-Fi 7, Bluetooth 6.0, szczelność IP65/IP68 (od −20°C do +50°C), skaner SR500 (standardowy zasięg z ręki) albo AC670 (daleki zasięg do 30 m wg producenta) lub wersja bez skanera, pamięć 6/64 lub 8/128 GB, bateria 3800 lub 5200 mAh. Hot swap wyłącznie w wybranych PN (m.in. TC2010-083P4BA11-A6, TC201G-383P4BA11-A6). Integracja z WMS/ERP przez Zebra DataWedge.
+- **Akcesoria do Zebra TC201** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc201#akcesoria
+  95 kompatybilnych akcesoriów (stacje dokujące 1-/2-/5-/10-slotowe, baterie 3800 i 5200 mAh, uchwyty pistoletowe, etui, zasilacze USB-C, zestawy audio).
+- **Serwis terminali mobilnych Zebra** — https://www.serwis-zebry.pl/serwis-terminali-zebra
+- Ceny i dostępność na żywo (wszystkie warianty i akcesoria): https://www.serwis-zebry.pl/api/llm-feed
 
 ## Sklep — Drukarki etykiet Zebra (sprzedaż nowych urządzeń)
 
@@ -201,14 +206,14 @@ Porównanie wszystkich dziesięciu modeli w jednej tabeli (szybkość, szerokoś
 
 Drukarki biurkowe: ZD220, ZD230, ZD411, ZD421, ZD510-HC, ZD611, ZD620, ZD621, GK420, GX420, GX430
 Drukarki przemysłowe: ZT111, ZT210, ZT220, ZT230, ZT410, ZT411, ZT420, ZT421, ZT510, ZT610, ZT610R, ZT620, ZT620R, 105SL Plus, 110Xi4, 140Xi4, 170Xi4, 220Xi4, ZM400, ZM600, S4M
-Terminale mobilne: TC21, TC22, TC26, TC27, TC53, TC58, TC501, TC701, MC22, MC27, MC3300x, MC9400, MC9450
+Terminale mobilne: TC21, TC22, TC26, TC27, TC201, TC53, TC58, TC501, TC701, MC22, MC27, MC3300x, MC3400, MC9400, MC9450
 Drukarki mobilne: ZQ220 Plus, ZQ310 Plus, ZQ511, ZQ520, ZQ521, ZQ610, ZQ630
 Tablety: ET60, ET65
 
 ## Kluczowe fakty
 
 - 100% oryginalne części Zebra Technologies
-- Gwarancja: 24 miesiące na nowe drukarki, 12 miesięcy na części zamienne
+- Gwarancja: 24 miesiące na nowe drukarki etykiet, 3 lata na drukarki kart serii ZC, 12 miesięcy gwarancji producenta na terminale mobilne i części zamienne
 - Wysyłka 24h z magazynu w Polsce
 - Faktury VAT dla firm (B2B)
 - Profesjonalny serwis z odbiorem kurierskim
