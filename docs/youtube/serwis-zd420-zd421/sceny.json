@@ -4,7 +4,7 @@
   "koniec": 175.16,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0,
+  "glosnoscLektora": -14,
   "muzyka": {
     "plik": "muzyka.mp3",
     "podGlosem": 0.1,
@@ -12,7 +12,7 @@
   },
   "baner": {
     "plansza": "z11.png",
-    "start": 1.0,
+    "start": 1,
     "dlugosc": 4.5,
     "dzwieki": {
       "klik": "dzwieki/klik.mp3",
@@ -21,12 +21,46 @@
   },
   "sceny": [
     {
-      "od": 0.0,
+      "od": 0,
       "do": 7.38,
       "plansza": "z01.png",
       "tekst": "Czy twoja Zebra ZD420 albo ZD421 nie widzi etykiet, drukuje blado albo miga na czerwono?",
-      "tekstOd": 0.0,
-      "tekstDo": 7.23
+      "tekstOd": 0,
+      "tekstDo": 7.23,
+      "elementy": [
+        {
+          "src": "plansze/anim/z01-1.png",
+          "x": 80,
+          "y": 560.67,
+          "w": 463.98,
+          "h": 158,
+          "pojawia": 6.41
+        },
+        {
+          "src": "plansze/anim/z01-2.png",
+          "x": 485.98,
+          "y": 560.67,
+          "w": 463.98,
+          "h": 158,
+          "pojawia": 4.09
+        },
+        {
+          "src": "plansze/anim/z01-3.png",
+          "x": 80,
+          "y": 656.67,
+          "w": 463.98,
+          "h": 158,
+          "pojawia": 5.21
+        },
+        {
+          "src": "plansze/anim/z01-4.png",
+          "x": 485.98,
+          "y": 656.67,
+          "w": 463.98,
+          "h": 158,
+          "pojawia": 6.71
+        }
+      ]
     },
     {
       "od": 7.38,
@@ -34,7 +68,25 @@
       "plansza": "z01b.png",
       "tekst": "Oto pięć najczęstszych awarii, co naprawisz sam i ile kosztuje serwis.",
       "tekstOd": 7.73,
-      "tekstDo": 11.51
+      "tekstDo": 11.51,
+      "elementy": [
+        {
+          "src": "plansze/anim/z01b-1.png",
+          "x": 80,
+          "y": 478.19,
+          "w": 898,
+          "h": 334,
+          "pojawia": 1.93
+        },
+        {
+          "src": "plansze/anim/z01b-2.png",
+          "x": 942,
+          "y": 478.19,
+          "w": 898,
+          "h": 334,
+          "pojawia": 3.07
+        }
+      ]
     },
     {
       "od": 11.66,
@@ -50,7 +102,33 @@
       "plansza": "z05.png",
       "tekst": "Druga: błąd braku taśmy, choć taśma jest założona. Najczęściej taśma jest założona odwrotnie albo w ustawieniach zostało drukowanie termiczne zamiast termotransferowego.",
       "tekstOd": 24.02,
-      "tekstDo": 33.32
+      "tekstDo": 33.32,
+      "elementy": [
+        {
+          "src": "plansze/anim/z05-1.png",
+          "x": 80,
+          "y": 380.81,
+          "w": 383.61,
+          "h": 151,
+          "pojawia": 1
+        },
+        {
+          "src": "plansze/anim/z05-2.png",
+          "x": 80,
+          "y": 477.81,
+          "w": 1140,
+          "h": 259.8,
+          "pojawia": 4.36
+        },
+        {
+          "src": "plansze/anim/z05-3.png",
+          "x": 80,
+          "y": 683.61,
+          "w": 1140,
+          "h": 259.8,
+          "pojawia": 5.99
+        }
+      ]
     },
     {
       "od": 33.47,
@@ -58,7 +136,33 @@
       "plansza": "z06.png",
       "tekst": "Trzecia: blady wydruk. Najpierw wyczyść głowicę alkoholem izopropylowym i sprawdź zaczernienie. Jeśli to nie pomaga, winny bywa zużyty wałek dociskowy.",
       "tekstOd": 33.82,
-      "tekstDo": 42.45
+      "tekstDo": 42.45,
+      "elementy": [
+        {
+          "src": "plansze/anim/z06-1.png",
+          "x": 80,
+          "y": 484.3,
+          "w": 1140,
+          "h": 139.8,
+          "pojawia": 2.53
+        },
+        {
+          "src": "plansze/anim/z06-2.png",
+          "x": 80,
+          "y": 568.09,
+          "w": 1140,
+          "h": 139.8,
+          "pojawia": 4.71
+        },
+        {
+          "src": "plansze/anim/z06-3.png",
+          "x": 80,
+          "y": 651.89,
+          "w": 1140,
+          "h": 139.8,
+          "pojawia": 5.99
+        }
+      ]
     },
     {
       "od": 42.6,
@@ -66,7 +170,25 @@
       "plansza": "z07.png",
       "tekst": "Czwarta: pionowe białe linie na całej długości etykiety. To wypalone punkty grzejne głowicy. Czyszczenie tu nie pomoże, głowica jest do wymiany.",
       "tekstOd": 42.95,
-      "tekstDo": 50.95
+      "tekstDo": 50.95,
+      "elementy": [
+        {
+          "src": "plansze/anim/z07-1.png",
+          "x": 80,
+          "y": 382.8,
+          "w": 1080,
+          "h": 304.59,
+          "pojawia": 3.7
+        },
+        {
+          "src": "plansze/anim/z07-2.png",
+          "x": 80,
+          "y": 633.39,
+          "w": 1080,
+          "h": 259.8,
+          "pojawia": 5.62
+        }
+      ]
     },
     {
       "od": 51.1,
@@ -74,7 +196,33 @@
       "plansza": "z08.png",
       "tekst": "Piąta: czerwona dioda. Na ekranie widzisz trzy najczęstsze układy diod: brak etykiet, brak taśmy i otwartą głowicę.",
       "tekstOd": 51.45,
-      "tekstDo": 58.33
+      "tekstDo": 58.33,
+      "elementy": [
+        {
+          "src": "plansze/anim/z08-1.png",
+          "x": 80,
+          "y": 426,
+          "w": 1580,
+          "h": 166,
+          "pojawia": 4.54
+        },
+        {
+          "src": "plansze/anim/z08-2.png",
+          "x": 80,
+          "y": 530,
+          "w": 1580,
+          "h": 166,
+          "pojawia": 5.38
+        },
+        {
+          "src": "plansze/anim/z08-3.png",
+          "x": 80,
+          "y": 634,
+          "w": 1580,
+          "h": 166,
+          "pojawia": 6.25
+        }
+      ]
     },
     {
       "od": 58.48,
@@ -82,7 +230,25 @@
       "plansza": "z09.png",
       "tekst": "Jeśli drukarka zgłasza otwartą głowicę przy zamkniętej pokrywie, dociśnij pokrywę z obu stron, aż kliknie. Gdy błąd zostaje, potrzebny jest serwis. Wszystkie układy diod pokazujemy w osobnym filmie.",
       "tekstOd": 58.83,
-      "tekstDo": 69.12
+      "tekstDo": 69.12,
+      "elementy": [
+        {
+          "src": "plansze/anim/z09-1.png",
+          "x": 994,
+          "y": 374.67,
+          "w": 846,
+          "h": 259.8,
+          "pojawia": 3.48
+        },
+        {
+          "src": "plansze/anim/z09-2.png",
+          "x": 994,
+          "y": 578.47,
+          "w": 846,
+          "h": 304.59,
+          "pojawia": 5.85
+        }
+      ]
     },
     {
       "od": 69.27,
@@ -90,7 +256,41 @@
       "plansza": "z10.png",
       "tekst": "Gdy ktoś przestawił ustawienia i nic nie pomaga, przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz zasilanie. Puść je, gdy świeci tylko dioda STATUS.",
       "tekstOd": 69.62,
-      "tekstDo": 79.92
+      "tekstDo": 79.92,
+      "elementy": [
+        {
+          "src": "plansze/anim/z10-1.png",
+          "x": 80,
+          "y": 433.28,
+          "w": 997.2,
+          "h": 139.8,
+          "pojawia": 4.4
+        },
+        {
+          "src": "plansze/anim/z10-2.png",
+          "x": 80,
+          "y": 517.08,
+          "w": 997.2,
+          "h": 139.8,
+          "pojawia": 5.34
+        },
+        {
+          "src": "plansze/anim/z10-3.png",
+          "x": 80,
+          "y": 600.88,
+          "w": 997.2,
+          "h": 139.8,
+          "pojawia": 7.41
+        },
+        {
+          "src": "plansze/anim/z10-4.png",
+          "x": 80,
+          "y": 684.67,
+          "w": 997.2,
+          "h": 139.8,
+          "pojawia": 8.51
+        }
+      ]
     },
     {
       "od": 80.07,
@@ -98,7 +298,41 @@
       "plansza": "z11.png",
       "tekst": "Ustawienia sieci zostaną bez zmian. Po resecie skalibruj czujnik i wydrukuj raport. Uwaga: te same przyciski na włączonej drukarce uruchamiają tryb diagnostyczny, a nie reset.",
       "tekstOd": 80.42,
-      "tekstDo": 89.9
+      "tekstDo": 89.9,
+      "elementy": [
+        {
+          "src": "plansze/anim/z11-1.png",
+          "x": 80,
+          "y": 263.75,
+          "w": 1070,
+          "h": 134.59,
+          "pojawia": 0.28
+        },
+        {
+          "src": "plansze/anim/z11-2.png",
+          "x": 80,
+          "y": 340.34,
+          "w": 1070,
+          "h": 134.59,
+          "pojawia": 2.79
+        },
+        {
+          "src": "plansze/anim/z11-3.png",
+          "x": 80,
+          "y": 416.94,
+          "w": 1070,
+          "h": 134.59,
+          "pojawia": 3.89
+        },
+        {
+          "src": "plansze/anim/z11-4.png",
+          "x": 1120,
+          "y": 176,
+          "w": 720,
+          "h": 402.19,
+          "pojawia": 5
+        }
+      ]
     },
     {
       "od": 90.05,
@@ -114,7 +348,65 @@
       "plansza": "z12.png",
       "tekst": "Zamawiasz części? Głowica z ZD420 nie pasuje do ZD421. Różne są też wałki, a nawet głowice wersji termicznej, termotransferowej i z taśmą w kartridżu.",
       "tekstOd": 97.79,
-      "tekstDo": 108.21
+      "tekstDo": 108.21,
+      "elementy": [
+        {
+          "src": "plansze/anim/z12-1.png",
+          "x": 80,
+          "y": 383.98,
+          "w": 864.63,
+          "h": 250.59,
+          "pojawia": 2.02
+        },
+        {
+          "src": "plansze/anim/z12-2.png",
+          "x": 904.63,
+          "y": 435.28,
+          "w": 110.73,
+          "h": 148,
+          "pojawia": 4.15
+        },
+        {
+          "src": "plansze/anim/z12-3.png",
+          "x": 975.36,
+          "y": 383.98,
+          "w": 864.64,
+          "h": 250.59,
+          "pojawia": 4.15
+        },
+        {
+          "src": "plansze/anim/z12-4.png",
+          "x": 80,
+          "y": 598.58,
+          "w": 1580,
+          "h": 133.19,
+          "pojawia": 7.06
+        },
+        {
+          "src": "plansze/anim/z12-5.png",
+          "x": 80,
+          "y": 685.77,
+          "w": 509.45,
+          "h": 150,
+          "pojawia": 8.68
+        },
+        {
+          "src": "plansze/anim/z12-6.png",
+          "x": 525.45,
+          "y": 685.77,
+          "w": 373.08,
+          "h": 150,
+          "pojawia": 8.01
+        },
+        {
+          "src": "plansze/anim/z12-7.png",
+          "x": 834.53,
+          "y": 685.77,
+          "w": 419.22,
+          "h": 150,
+          "pojawia": 9.83
+        }
+      ]
     },
     {
       "od": 108.36,
@@ -122,7 +414,33 @@
       "plansza": "z13.png",
       "tekst": "Dlatego zawsze podawaj pełny symbol drukarki z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji.",
       "tekstOd": 108.71,
-      "tekstDo": 114.81
+      "tekstDo": 114.81,
+      "elementy": [
+        {
+          "src": "plansze/anim/z13-1.png",
+          "x": 80,
+          "y": 459.38,
+          "w": 613.33,
+          "h": 349,
+          "pojawia": 1.45
+        },
+        {
+          "src": "plansze/anim/z13-2.png",
+          "x": 653.33,
+          "y": 459.38,
+          "w": 613.33,
+          "h": 349,
+          "pojawia": 4.64
+        },
+        {
+          "src": "plansze/anim/z13-3.png",
+          "x": 1226.66,
+          "y": 459.38,
+          "w": 613.33,
+          "h": 349,
+          "pojawia": 5.74
+        }
+      ]
     },
     {
       "od": 114.96,
@@ -130,7 +448,33 @@
       "plansza": "z14.png",
       "tekst": "W ZD421 głowicę i wałek wymienisz sam, bez narzędzi. Oryginalne części zamówisz w naszym sklepie na serwis-zebry.pl.",
       "tekstOd": 115.31,
-      "tekstDo": 123.16
+      "tekstDo": 123.16,
+      "elementy": [
+        {
+          "src": "plansze/anim/z14-1.png",
+          "x": 80,
+          "y": 402.75,
+          "w": 905,
+          "h": 364,
+          "pojawia": 1.96
+        },
+        {
+          "src": "plansze/anim/z14-2.png",
+          "x": 935,
+          "y": 402.75,
+          "w": 905,
+          "h": 364,
+          "pojawia": 2.54
+        },
+        {
+          "src": "plansze/anim/z14-3.png",
+          "x": 80,
+          "y": 726.75,
+          "w": 568.41,
+          "h": 165,
+          "pojawia": 6.17
+        }
+      ]
     },
     {
       "od": 123.31,
@@ -145,8 +489,42 @@
       "do": 141.34,
       "plansza": "z16.png",
       "tekst": "Na wymianę głowicy dajemy sześć miesięcy gwarancji. Standardowa naprawa trwa pięć do siedmiu dni roboczych, a po wcześniejszym ustaleniu możliwy jest tryb ekspresowy.",
-      "tekstOd": 133.0,
-      "tekstDo": 141.19
+      "tekstOd": 133,
+      "tekstDo": 141.19,
+      "elementy": [
+        {
+          "src": "plansze/anim/z16-1.png",
+          "x": 80,
+          "y": 317,
+          "w": 1580,
+          "h": 180,
+          "pojawia": 0.37
+        },
+        {
+          "src": "plansze/anim/z16-2.png",
+          "x": 80,
+          "y": 439,
+          "w": 1580,
+          "h": 180,
+          "pojawia": 2.95
+        },
+        {
+          "src": "plansze/anim/z16-3.png",
+          "x": 80,
+          "y": 561,
+          "w": 1580,
+          "h": 180,
+          "pojawia": 5.92
+        },
+        {
+          "src": "plansze/anim/z16-4.png",
+          "x": 80,
+          "y": 683,
+          "w": 1580,
+          "h": 180,
+          "pojawia": 6.52
+        }
+      ]
     },
     {
       "od": 141.34,
@@ -154,7 +532,33 @@
       "plansza": "z17.png",
       "tekst": "Naprawiać czy kupić nową? Wymiana głowicy 203 dpi kosztuje mniej niż połowę ceny nowej ZD421. Jeśli reszta drukarki jest sprawna, naprawa się opłaca.",
       "tekstOd": 141.69,
-      "tekstDo": 151.88
+      "tekstDo": 151.88,
+      "elementy": [
+        {
+          "src": "plansze/anim/z17-1.png",
+          "x": 80,
+          "y": 434.08,
+          "w": 846.72,
+          "h": 334.59,
+          "pojawia": 2.35
+        },
+        {
+          "src": "plansze/anim/z17-2.png",
+          "x": 886.72,
+          "y": 527.38,
+          "w": 146.56,
+          "h": 148,
+          "pojawia": 5.45
+        },
+        {
+          "src": "plansze/anim/z17-3.png",
+          "x": 993.28,
+          "y": 434.08,
+          "w": 846.72,
+          "h": 334.59,
+          "pojawia": 5.45
+        }
+      ]
     },
     {
       "od": 152.03,
@@ -162,7 +566,17 @@
       "plansza": "z18.png",
       "tekst": "Pamiętaj, że Zebra nie wspiera już ZD420. Gdy ta drukarka ma kilka usterek naraz, lepiej przejść na nową ZD421.",
       "tekstOd": 152.38,
-      "tekstDo": 160.27
+      "tekstDo": 160.27,
+      "elementy": [
+        {
+          "src": "plansze/anim/z18-1.png",
+          "x": 80,
+          "y": 636.08,
+          "w": 1580,
+          "h": 304.59,
+          "pojawia": 3.52
+        }
+      ]
     },
     {
       "od": 160.42,
@@ -170,7 +584,49 @@
       "plansza": "z20.png",
       "tekst": "Wolisz oddać drukarkę do serwisu? Zgłoś ją online na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie.",
       "tekstOd": 160.77,
-      "tekstDo": 170.16
+      "tekstDo": 170.16,
+      "elementy": [
+        {
+          "src": "plansze/anim/z20-1.png",
+          "x": 983,
+          "y": 360.31,
+          "w": 814,
+          "h": 129.39,
+          "pojawia": 2.18
+        },
+        {
+          "src": "plansze/anim/z20-2.png",
+          "x": 983,
+          "y": 431.7,
+          "w": 814,
+          "h": 129.39,
+          "pojawia": 4.89
+        },
+        {
+          "src": "plansze/anim/z20-3.png",
+          "x": 983,
+          "y": 503.09,
+          "w": 814,
+          "h": 129.39,
+          "pojawia": 6.84
+        },
+        {
+          "src": "plansze/anim/z20-4.png",
+          "x": 983,
+          "y": 574.48,
+          "w": 814,
+          "h": 129.39,
+          "pojawia": 7.44
+        },
+        {
+          "src": "plansze/anim/z20-5.png",
+          "x": 1326,
+          "y": 697.88,
+          "w": 461.31,
+          "h": 147,
+          "pojawia": 8.68
+        }
+      ]
     }
   ]
 }

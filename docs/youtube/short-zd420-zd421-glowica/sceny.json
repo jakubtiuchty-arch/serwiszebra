@@ -35,7 +35,33 @@
       "plansza": "s02.png",
       "tekst": "ZD420 i ZD421 to różne generacje. Mają inne głowice i inne wałki dociskowe.",
       "tekstOd": 9.05,
-      "tekstDo": 16.17
+      "tekstDo": 16.17,
+      "elementy": [
+        {
+          "src": "plansze/anim/s02-1.png",
+          "x": 30,
+          "y": 853.95,
+          "w": 980,
+          "h": 195,
+          "pojawia": 0.35
+        },
+        {
+          "src": "plansze/anim/s02-2.png",
+          "x": 30,
+          "y": 986.95,
+          "w": 980,
+          "h": 195,
+          "pojawia": 1.95
+        },
+        {
+          "src": "plansze/anim/s02-3.png",
+          "x": 159.69,
+          "y": 1145.95,
+          "w": 720.61,
+          "h": 142.09,
+          "pojawia": 6.56
+        }
+      ]
     },
     {
       "od": 16.32,
@@ -43,7 +69,33 @@
       "plansza": "s03.png",
       "tekst": "Co więcej, nawet w ZD421 wersja termiczna, termotransferowa i z taśmą w kartridżu mają różne głowice.",
       "tekstOd": 16.67,
-      "tekstDo": 23.52
+      "tekstDo": 23.52,
+      "elementy": [
+        {
+          "src": "plansze/anim/s03-1.png",
+          "x": 30,
+          "y": 884.5,
+          "w": 980,
+          "h": 195,
+          "pojawia": 3.19
+        },
+        {
+          "src": "plansze/anim/s03-2.png",
+          "x": 30,
+          "y": 1017.5,
+          "w": 980,
+          "h": 195,
+          "pojawia": 3.93
+        },
+        {
+          "src": "plansze/anim/s03-3.png",
+          "x": 30,
+          "y": 1150.5,
+          "w": 980,
+          "h": 195,
+          "pojawia": 4.98
+        }
+      ]
     },
     {
       "od": 23.67,
@@ -51,7 +103,33 @@
       "plansza": "s04.png",
       "tekst": "Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji.",
       "tekstOd": 24.02,
-      "tekstDo": 30.34
+      "tekstDo": 30.34,
+      "elementy": [
+        {
+          "src": "plansze/anim/s04-1.png",
+          "x": 30,
+          "y": 826,
+          "w": 980,
+          "h": 144,
+          "pojawia": 2.18
+        },
+        {
+          "src": "plansze/anim/s04-2.png",
+          "x": 30,
+          "y": 910,
+          "w": 980,
+          "h": 144,
+          "pojawia": 3.49
+        },
+        {
+          "src": "plansze/anim/s04-3.png",
+          "x": 30,
+          "y": 994,
+          "w": 980,
+          "h": 200,
+          "pojawia": 4.9
+        }
+      ]
     },
     {
       "od": 30.49,
@@ -59,7 +137,33 @@
       "plansza": "s05.png",
       "tekst": "Czy to się opłaca? Wymiana głowicy 203 dpi w serwisie kosztuje mniej niż połowę ceny nowej ZD421. Jeśli reszta drukarki jest sprawna, naprawiaj.",
       "tekstOd": 30.84,
-      "tekstDo": 40.1
+      "tekstDo": 40.1,
+      "elementy": [
+        {
+          "src": "plansze/anim/s05-1.png",
+          "x": 30,
+          "y": 729.91,
+          "w": 980,
+          "h": 260.69,
+          "pojawia": 1.43
+        },
+        {
+          "src": "plansze/anim/s05-2.png",
+          "x": 30,
+          "y": 936.59,
+          "w": 980,
+          "h": 260.69,
+          "pojawia": 5
+        },
+        {
+          "src": "plansze/anim/s05-3.png",
+          "x": 94.08,
+          "y": 1157.28,
+          "w": 851.83,
+          "h": 143.8,
+          "pojawia": 7.43
+        }
+      ]
     },
     {
       "od": 40.25,
@@ -67,7 +171,33 @@
       "plansza": "s06.png",
       "tekst": "Ale ZD420 nie ma już wsparcia Zebry, więc przy kilku usterkach naraz lepiej kupić nową ZD421. Głowice i nowe drukarki znajdziesz w naszym sklepie na serwis-zebry.pl.",
       "tekstOd": 40.6,
-      "tekstDo": 52.21
+      "tekstDo": 52.21,
+      "elementy": [
+        {
+          "src": "plansze/anim/s06-1.png",
+          "x": 30,
+          "y": 776.45,
+          "w": 980,
+          "h": 186,
+          "pojawia": 7.68
+        },
+        {
+          "src": "plansze/anim/s06-2.png",
+          "x": 30,
+          "y": 900.45,
+          "w": 980,
+          "h": 186,
+          "pojawia": 8.3
+        },
+        {
+          "src": "plansze/anim/s06-3.png",
+          "x": 140,
+          "y": 1046.45,
+          "w": 760,
+          "h": 213,
+          "pojawia": 10.27
+        }
+      ]
     }
   ]
 }

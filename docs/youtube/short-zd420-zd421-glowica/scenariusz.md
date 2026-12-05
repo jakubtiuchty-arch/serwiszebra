@@ -9,6 +9,8 @@
 
 **Poprawka 5.12 (Jakub: „NIE ma się pojawić wtedy, kiedy lektor mówi NIE”):** wstęp przestawiony na „Czy głowica z Zebra ZD420 pasuje do ZD421? Nie. A czy jej wymiana w ogóle się opłaca? Odpowiedź na końcu.”, żeby „Nie” padało w środku sceny, a nie w jej ostatniej chwili. Napis NIE ma `data-pojawia="4.85"` (lektor mówi „Nie” 4,89–5,27 s): nie ma go na planszy, wskakuje w 4,85 s i stoi do końca sceny. Napisy SRT wstępu ustawione ręcznie według pauz w `lektor.mp3`.
 
+**Boksy wskakują z lektorem (5.12):** s02 wiersze ZD420t / ZD421t i „Wałki…”, s03 wersje d / t / c, s04 trzy punkty, s05 dwa kafelki cen i „Reszta sprawna? Naprawiaj”, s06 dwa boksy sklepu i adres — `data-pojawia` przy słowach lektora (wyrównanie słów ElevenLabs i Scribe).
+
 Numery części z katalogów Zebra: ZD420t 203 dpi P1080383-226 vs ZD421t P1112640-218; ZD421d P1112640-019, ZD421c P1116110-009. Wałki też różne. Twierdzenie wpisu o wspólnych głowicach P1080383-001/-002 jest błędne (-001 = ZD420c, -002 = pokrywa ZD420c).
 
 ## Scenariusz

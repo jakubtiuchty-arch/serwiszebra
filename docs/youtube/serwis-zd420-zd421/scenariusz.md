@@ -35,6 +35,7 @@ Fakty sprawdzone w instrukcjach Zebra ZD620/ZD420 User Guide P1131665-01EN i ZD4
     - **Zdanie z analizy na start** („…które ogarniesz sam w dwie minuty…”): zasada Jakuba to pierwsze zdanie-pytanie z „Czy”, a „ogarniesz sam” nie jest prawdą dla białych linii i otwartej głowicy, które wymagają serwisu.
     - **5 s po ostatnim zdaniu zostaje:** to czas na ekran końcowy YouTube (zasada Jakuba z kalibracji 1/5). Na YouTube są tam elementy końcowe, a nie pusta plansza.
     - **Przenikanie plansz 0,4 s** (12 klatek) jest takie samo w całej serii. Nie zmieniane, a przejście z03 → z04 z 0:28 i tak wypadło.
+11. **Boksy i listy wskakują razem z lektorem (5.12, zasada Jakuba z Shorta o resecie).** 53 elementy na z01, z01b, z05–z14, z16, z17, z18 i z20 mają `data-pojawia` — pojawiają się przy słowie, które je czyta (objawy, kroki resetu, przyczyny, diody, wersje głowic, kafelki, punkty gwarancji, punkty zgłoszenia). Czasy z transkrypcji Scribe nagrań źródłowych (pierwotne, wersja 2 z17, wersja 3), przeliczone przez tempo 1,25 na czas sceny, 0,1 s przed słowem. Bez ruchu: tabela cen z15 (lektor jej nie czyta) i tabela dat z18. Elementy, których lektor nie wymienia, wchodzą zaraz po poprzednim (z01 „Białe pionowe linie”, z16 „Oryginalne części”, z20 „Oryginalne części”).
 
 ## Scenariusz
 
