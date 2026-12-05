@@ -27,10 +27,10 @@ https://www.serwis-zebry.pl/sklep/drukarki-etykiet
 00:42 2–3. Ribbon Out mimo taśmy i blady wydruk
 01:01 4–5. Białe linie i czerwona dioda (otwarta głowica)
 01:28 Reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu)
-01:49 Części: głowica z ZD420 nie pasuje do ZD421
+01:48 Części: głowica z ZD420 nie pasuje do ZD421
 02:15 Cennik napraw ZD420 / ZD421
-02:34 Naprawiać czy kupić nową? ZD420 bez wsparcia Zebry
-03:04 Zgłoszenie drukarki do serwisu
+02:33 Naprawiać czy kupić nową? ZD420 bez wsparcia Zebry
+03:05 Zgłoszenie drukarki do serwisu
 
 💰 Ceny na planszach są poglądowe, netto, według stanu na grudzień 2026 (usługi według cennika serwisu, części i drukarki według sklepu). Wiążącą wycenę dostajesz przed naprawą.
 
