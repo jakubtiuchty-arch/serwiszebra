@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     'kolektor danych zebra',
     'terminal magazynowy zebra',
     'zebra tc201',
+    'zebra tc22',
     'terminal mobilny android zebra',
     'skaner magazynowy zebra',
     'akcesoria do terminali zebra',
@@ -184,6 +185,8 @@ const odmianaKonfiguracji = (n: number) =>
   n === 1 ? 'konfiguracja' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'konfiguracje' : 'konfiguracji'
 
 const RESOURCES = [
+  ['/sklep/terminale-mobilne/zebra-tc22', 'Zebra TC22 — konfiguracje i ceny', '7 wersji: Wi-Fi 6/6E, SE4710 / SE55, RFID-ready i BLE'],
+  ['/sklep/terminale-mobilne/zebra-tc22#akcesoria', 'Akcesoria do Zebra TC22', '91 pozycji: ładowanie, osłony, baterie, uchwyty i części'],
   ['/sklep/terminale-mobilne/zebra-tc201', 'Zebra TC201 — konfiguracje i ceny', 'Porównaj 13 wersji PN: Wi-Fi 7 / 5G, SR500 / AC670, hot swap'],
   ['/sklep/terminale-mobilne/zebra-tc201#akcesoria', 'Akcesoria do Zebra TC201', 'Stacje dokujące, baterie 3800/5200 mAh, uchwyty pistoletowe, etui'],
   ['/instrukcje/zebra-tc201', 'Instrukcja obsługi Zebra TC201', 'Dokumentacja użytkownika i pierwsza konfiguracja'],

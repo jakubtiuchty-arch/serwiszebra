@@ -156,5 +156,95 @@
         }
       }
     ]
+  },
+  {
+    "slug": "zebra-tc22",
+    "model": "TC22",
+    "name": "Terminal mobilny Zebra TC22",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc22-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "WLMT0-T22B6ABC2-A6",
+        "label": "Wi-Fi 6/6E, SE4710, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B6ABE2-A6",
+        "label": "Wi-Fi 6/6E, SE4710, 6/64 GB, 5200 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE4710",
+          "Bateria": "5200 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B8ABC8-A6",
+        "label": "Wi-Fi 6/6E, SE4710, 8/128 GB, 3800 mAh, RFID-ready",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B6CBC2-A6",
+        "label": "Wi-Fi 6/6E, SE55, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE55",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B8ABD8-A6",
+        "label": "Wi-Fi 6/6E, SE4710, 8/128 GB, 3800 mAh, RFID-ready, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready, Lokalizator BLE"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B6CBE2-A6",
+        "label": "Wi-Fi 6/6E, SE55, 6/64 GB, 5200 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE55",
+          "Bateria": "5200 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WLMT0-T22B8CBD8-A6",
+        "label": "Wi-Fi 6/6E, SE55, 8/128 GB, 3800 mAh, RFID-ready, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE55",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready, Lokalizator BLE"
+        }
+      }
+    ]
   }
 ]

@@ -71,6 +71,7 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
       ['Bluetooth', 'łączy się z telefonem albo terminalem w zasięgu kilku metrów'],
       ['Wi-Fi 5', 'sieć bezprzewodowa; standard spotykany najczęściej'],
       ['Wi-Fi 6', 'nowsza sieć — lepsza tam, gdzie naraz pracuje wiele urządzeń'],
+      ['Wi-Fi 6/6E', 'sieć bezprzewodowa w budynku; pasmo 6 GHz wymaga odpowiednich punktów dostępowych i konfiguracji'],
       ['Wi-Fi 7', 'praca w firmowej sieci; korzyści standardu zależą od punktów dostępowych'],
       ['5G + Wi-Fi 7', 'także sieć komórkowa poza zasięgiem firmowego Wi-Fi'],
     ],
@@ -112,7 +113,7 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
   },
   Skaner: {
     wstep: 'Moduł odczytu kodów w wybranym numerze katalogowym:',
-    pozycje: [['SR500', 'standardowy zasięg do skanowania z ręki'], ['AC670', 'większa odległość odczytu, zależna od etykiety i warunków'], ['Brak', 'konfiguracja bez dedykowanego modułu skanującego']],
+    pozycje: [['SE4710', 'standardowy zasięg do skanowania z ręki'], ['SE55', 'Advanced Range z IntelliFocus; odległość odczytu zależy od wielkości i jakości kodu'], ['SR500', 'standardowy zasięg do skanowania z ręki'], ['AC670', 'większa odległość odczytu, zależna od etykiety i warunków'], ['Brak', 'konfiguracja bez dedykowanego modułu skanującego']],
   },
   Pamięć: {
     wstep: 'Pamięć operacyjna RAM / miejsce na aplikacje i dane:',
@@ -126,6 +127,8 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
     wstep: 'Opcje zależą od wybranego numeru katalogowego. Znak „—” oznacza brak poniższych dodatków:',
     pozycje: [
       ['Hot swap', 'wymiana akumulatora bez wyłączania terminala; dostępna tylko w wersjach z tą opcją'],
+      ['RFID-ready', 'przygotowanie do współpracy z zewnętrznym czytnikiem UHF RFID i odpowiednim adapterem; sam terminal nie odczytuje tagów UHF'],
+      ['Lokalizator BLE', 'bateria z nadajnikiem Bluetooth Low Energy; lokalizacja przez Device Tracker wymaga właściwej konfiguracji i licencji'],
       ['Secure Element', 'dedykowany układ sprzętowy do ochrony kluczy kryptograficznych'],
     ],
   },

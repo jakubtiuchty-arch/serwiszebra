@@ -53,19 +53,25 @@ const ZALETY = [
   },
 ]
 
-export default function TerminalSections() {
-  const { product } = content
+interface TerminalSectionsProps {
+  model?: string
+  product?: Pick<typeof content.product, 'specs' | 'verified' | 'verified_label'> & { intro?: string; spec_source?: string }
+  features?: Array<{ tytul: string; opis: string; obraz: string; alt: string; contain?: boolean }>
+}
+
+export default function TerminalSections({ model = 'TC201', product = content.product, features = ZALETY }: TerminalSectionsProps = {}) {
 
   return (
     <>
       <section id="opis" aria-labelledby="opis-heading" className={box}>
         <h2 id="opis-heading" className="mb-5 text-lg font-bold tracking-tight text-gray-900 sm:text-xl">
-          Najważniejsze funkcje i zalety Zebra TC201
+          Najważniejsze funkcje i zalety Zebra {model}
         </h2>
 
+        {model !== 'TC201' && product.intro && <p className="mb-6 max-w-3xl text-sm leading-relaxed text-gray-700">{product.intro}</p>}
         {/* Naprzemienny układ wizualny (tekst ↔ zdjęcie), spokojny rytm bez ścian tekstu i tabelek */}
         <div className="space-y-4 sm:space-y-5">
-          {ZALETY.map((z, i) => {
+          {features.map((z, i) => {
             const obrazPoLewej = i % 2 === 1
             return (
               <div
@@ -95,7 +101,7 @@ export default function TerminalSections() {
                     alt={z.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, 420px"
-                    className="object-cover"
+                    className={z.contain ? 'object-contain bg-white p-5' : 'object-cover'}
                   />
                 </div>
               </div>
@@ -106,10 +112,10 @@ export default function TerminalSections() {
 
       <section id="specyfikacja" aria-labelledby="specyfikacja-heading" className={box}>
         <h2 id="specyfikacja-heading" className="mb-4 text-lg font-bold text-gray-900 sm:text-xl">
-          Specyfikacja techniczna Zebra TC201
+          Specyfikacja techniczna Zebra {model}
         </h2>
         <table className="w-full table-fixed text-left text-sm">
-          <caption className="sr-only">Specyfikacja techniczna Zebra TC201</caption>
+          <caption className="sr-only">Specyfikacja techniczna Zebra {model}</caption>
           <tbody>
             {product.specs.map((spec) => (
               <tr key={spec.name} className="border-b border-gray-100 last:border-0 even:bg-gray-50">
@@ -131,9 +137,9 @@ export default function TerminalSections() {
           Specialist) na podstawie{' '}
           <a
             className="underline hover:text-gray-800"
-            href="https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc201.html"
+            href={product.spec_source || "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc201.html"}
           >
-            specyfikacji producenta Zebra TC201
+            specyfikacji producenta Zebra {model}
           </a>
           . Funkcje zależą od wybranego PN. Praca w chłodni wymaga dodatkowej oceny zmian
           temperatury, kondensacji i obsługi w rękawicach.
@@ -143,20 +149,20 @@ export default function TerminalSections() {
   )
 }
 
-export function TerminalDocumentation() {
+export function TerminalDocumentation({ model = 'TC201', manufacturerUrl = 'https://www.zebra.com/us/en/products/mobile-computers/handheld/tc2x-series/tc201.html' }: { model?: string; manufacturerUrl?: string } = {}) {
   return (
     <section id="dokumentacja" aria-labelledby="dokumentacja-heading" className={box}>
       <h2 id="dokumentacja-heading" className="mb-3.5 text-lg font-bold text-gray-900 sm:text-xl">
-        Dokumentacja, wsparcie i serwis Zebra TC201
+        Dokumentacja, wsparcie i serwis Zebra {model}
       </h2>
       <ul className="grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
         <li>
           <Link
-            href="/instrukcje/zebra-tc201"
+            href={`/instrukcje/zebra-${model.toLowerCase()}`}
             className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <FileText className="h-4 w-4 shrink-0 text-gray-400" />
-            <span>Instrukcja obsługi Zebra TC201</span>
+            <span>Instrukcja obsługi Zebra {model}</span>
           </Link>
         </li>
         <li>
@@ -188,13 +194,13 @@ export function TerminalDocumentation() {
         </li>
         <li>
           <a
-            href="https://www.zebra.com/us/en/products/mobile-computers/handheld/tc2x-series/tc201.html"
+            href={manufacturerUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <ExternalLink className="h-4 w-4 shrink-0 text-gray-400" />
-            <span>Oficjalna strona Zebra Technologies — TC201</span>
+            <span>Oficjalna strona Zebra Technologies — {model}</span>
           </a>
         </li>
         <li>
@@ -227,13 +233,15 @@ export function TerminalDocumentation() {
 
 export function TerminalFaq({
   items = content.product.faq,
+  model = 'TC201',
 }: {
+  model?: string
   items?: Array<{ question: string; answer: string }>
 }) {
   return (
     <section id="faq" aria-labelledby="faq-heading" className={box}>
       <h2 id="faq-heading" className="mb-3 text-lg font-bold text-gray-900 sm:text-xl">
-        FAQ — najczęstsze pytania o Zebra TC201
+        FAQ — najczęstsze pytania o Zebra {model}
       </h2>
       {/* Natywne <details> = 100% odpowiedzi w SSR HTML dla Google i crawlerów AI,
           a jednocześnie zwarta, czytelna lista pytań bez ściany tekstu */}

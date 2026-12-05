@@ -1,0 +1,172 @@
+{
+  "path": "/sklep/terminale-mobilne/zebra-tc22",
+  "title": "Zebra TC22 — cena, 7 wersji i akcesoria | TAKMA",
+  "description": "Zebra TC22 z Wi-Fi 6/6E, skanerem SE4710 lub SE55 i ekranem 6 cali. Porównaj 7 wersji, aktualne ceny i 91 akcesoriów. Dobierz zestaw z autoryzowanym partnerem Zebra.",
+  "h1": "Terminal mobilny Zebra TC22",
+  "short_description": "Zebra TC22 to terminal mobilny z Androidem i Wi-Fi 6/6E do sklepu i magazynu. Wersje różnią się skanerem SE4710 lub SE55, pamięcią 6/64 lub 8/128 GB, baterią 3800 lub 5200 mAh oraz opcjami RFID-ready i BLE.",
+  "recommended_pn": "WLMT0-T22B6ABC2-A6",
+  "intro": "Zebra TC22 to terminal mobilny z Androidem do przyjęć towaru, kompletacji i inwentaryzacji w zasięgu Wi-Fi. Ekran ma 6 cali i rozdzielczość 1080 × 2160 pikseli. Wybierz skaner SE4710 do odczytu z ręki albo SE55 do większych odległości. TC22 nie ma modemu komórkowego — do pracy przez 5G porównaj TC27 lub wersje WWAN TC201.",
+  "verified": "2026-12-05",
+  "verified_label": "5 grudnia 2026",
+  "spec_source": "https://www.zebra.com/content/dam/zebra_dam/en/spec-sheets/tc22-tc27-spec-sheet-en-us.pdf",
+  "manufacturer_url": "https://www.zebra.com/us/en/products/mobile-computers/handheld/tc22-tc27.html",
+  "guides": [
+    "jak-wybrac-terminal-mobilny-zebra-2026",
+    "datawedge-konfiguracja-terminal-zebra",
+    "bateria-terminal-zebra-problemy-rozwiazania",
+    "najczestsze-awarie-terminali-zebra-top10"
+  ],
+  "features": [
+    {
+      "tytul": "Wi-Fi w sklepie i magazynie — kiedy wybrać TC22?",
+      "opis": "Zebra TC22 pracuje przez Wi-Fi 6/6E; nie obsługuje karty SIM ani sieci 5G. To wybór do przyjęć towaru, sprawdzania cen i kompletacji w zasięgu sieci firmowej. Przed zakupem sprawdź zasięg przy regałach i bramach oraz sposób pracy aplikacji po utracie połączenia. Pasmo 6 GHz wymaga odpowiedniej infrastruktury i konfiguracji.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-1.webp",
+      "alt": "Zebra TC22 — front terminala z ekranem 6 cali",
+      "contain": true
+    },
+    {
+      "tytul": "SE4710 czy SE55 — dobierz skaner do odległości odczytu",
+      "opis": "SE4710 służy do codziennego skanowania kodów 1D/2D z ręki. SE55 Advanced Range z technologią IntelliFocus umożliwia odczyt z większej odległości i ułatwia pracę z etykietami na regałach. Nie traktuj maksymalnego zasięgu jako gwarancji odczytu każdego kodu. Do doboru przygotuj typ kodu, wielkość symbolu i odległość roboczą.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
+      "alt": "Zebra TC22 — obudowa i okno skanera widoczne pod kątem",
+      "contain": true
+    },
+    {
+      "tytul": "6/64 czy 8/128 GB — pamięć według wymagań aplikacji",
+      "opis": "Procesor Qualcomm 5430 ma sześć rdzeni i taktowanie 2,1 GHz. Konfiguracje 6 GB RAM / 64 GB Flash oraz 8 GB RAM / 128 GB Flash pozwalają dobrać urządzenie do wymagań WMS lub ERP. Większą pamięć rozważ przy lokalnej bazie produktów, zdjęciach i kilku aplikacjach. Potwierdź też wymaganą wersję Androida — sam zapas pamięci nie zapewnia zgodności programu.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-4.webp",
+      "alt": "Zebra TC22 — boczny profil terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Wymienna bateria 3800 lub 5200 mAh",
+      "opis": "TC22 występuje z akumulatorem standardowym 3800 mAh albo rozszerzonym 5200 mAh. Wybór oprzyj na długości zmiany, jasności ekranu, liczbie skanów i jakości zasięgu; pojemność nie jest obietnicą konkretnej liczby godzin pracy. Wybrane numery katalogowe mają baterię z nadajnikiem BLE do lokalizacji. Wymienny akumulator nie oznacza automatycznie wymiany bez przerwania sesji.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-2.webp",
+      "alt": "Zebra TC22 — tylna część obudowy i komora akumulatora",
+      "contain": true
+    },
+    {
+      "tytul": "IP65/IP68 i odporność na upadki — z właściwą ochroną",
+      "opis": "Obudowa TC22 spełnia IP65 i IP68 z zamontowanym akumulatorem. Producent podaje temperaturę pracy od −10°C do +50°C i upadki z 1,5 m na beton z osłoną ochronną. Ekran oraz okno skanera chroni szkło Corning Gorilla Glass. Przy pracy na rampie albo w chłodni oceń również kondensację, zmianę temperatur i możliwość obsługi ekranu w rękawicach.",
+      "obraz": "/sklep_photo/terminale/akcesoria/sg-tc2l-boot-01.webp",
+      "alt": "Osłona ochronna SG-TC2L-BOOT-01 do Zebra TC22 i TC27",
+      "contain": true
+    },
+    {
+      "tytul": "DataWedge, RFID-ready i lokalizacja BLE — różne zadania",
+      "opis": "Zebra DataWedge przekazuje odczyt kodu do aktywnego pola albo przez Android Intent. RFID-ready oznacza przygotowanie wybranych wersji do współpracy z zewnętrznym czytnikiem UHF RFID i odpowiednim adapterem; TC22 nie jest samodzielnym czytnikiem UHF. Lokalizator BLE to osobna opcja baterii. Do zarządzania lokalizacją urządzeń dobierz usługę Device Tracker i wymagane licencje.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
+      "alt": "Terminal Zebra TC22 do aplikacji magazynowych i obsługi kodów",
+      "contain": true
+    }
+  ],
+  "specs": [
+    {
+      "name": "System operacyjny",
+      "value": "Android; obsługiwane wersje zgodnie z aktualną listą Zebra. Wersję obrazu systemu potwierdź dla wybranego PN."
+    },
+    {
+      "name": "Procesor",
+      "value": "Qualcomm 5430, 6 rdzeni, 2,1 GHz."
+    },
+    {
+      "name": "Ekran",
+      "value": "6 cali, FHD+ 1080 × 2160 pikseli, 450 nitów; Corning Gorilla Glass."
+    },
+    {
+      "name": "Pamięć RAM / Flash",
+      "value": "6/64 GB lub 8/128 GB, zależnie od PN; karta microSD do 2 TB."
+    },
+    {
+      "name": "Skaner kodów",
+      "value": "SE4710 1D/2D lub SE55 Advanced Range 1D/2D z IntelliFocus, zależnie od PN."
+    },
+    {
+      "name": "Łączność",
+      "value": "Wi-Fi 6/6E (802.11ax), Bluetooth 5.2, NFC. Bez modemu 5G/LTE."
+    },
+    {
+      "name": "Bateria",
+      "value": "Wymienna, 3800 lub 5200 mAh; wybrane wersje z nadajnikiem BLE 3800 mAh."
+    },
+    {
+      "name": "Opcje konfiguracji",
+      "value": "RFID-ready i lokalizator BLE w wybranych PN. Odczyt UHF RFID wymaga zewnętrznego czytnika oraz właściwego połączenia."
+    },
+    {
+      "name": "Kamery",
+      "value": "Tylna 16 MP, przednia 5 MP."
+    },
+    {
+      "name": "Złącze",
+      "value": "USB-C SuperSpeed; stacje dokujące dobierane osobno."
+    },
+    {
+      "name": "Wymiary",
+      "value": "165 × 76,3 × 12,5 mm."
+    },
+    {
+      "name": "Masa TC22",
+      "value": "236 g z baterią 3800 mAh; 262 g z baterią 5200 mAh."
+    },
+    {
+      "name": "Szczelność",
+      "value": "IP65 i IP68 z zamontowaną baterią."
+    },
+    {
+      "name": "Odporność na upadki",
+      "value": "Do 1,5 m na beton z osłoną ochronną, według warunków testowych producenta."
+    },
+    {
+      "name": "Temperatura pracy",
+      "value": "Od −10°C do +50°C."
+    },
+    {
+      "name": "Gwarancja",
+      "value": "12 miesięcy gwarancji producenta, zgodnie z warunkami Zebra."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ile kosztuje Zebra TC22 i co jest w zestawie?",
+      "answer": "Cena Zebra TC22 zależy od skanera, pamięci, baterii i opcji wybranego PN{PRICE_SNIPPET}. Terminal jest dostarczany z akumulatorem odpowiednim dla konfiguracji. Zasilacz i przewód USB są sprzedawane osobno. Stację, osłonę i pozostałe wyposażenie dobierzesz w sekcji akcesoriów; sprawdź zawartość zestawu każdej stacji."
+    },
+    {
+      "question": "Czy Zebra TC22 ma 5G lub obsługuje kartę SIM?",
+      "answer": "Nie. Zebra TC22 to model Wi-Fi 6/6E. Do pracy przez sieć komórkową porównaj Zebra TC27 albo konfiguracje 5G Zebra TC201. Jeżeli aplikacja ma działać poza zasięgiem Wi-Fi, sprawdź jej tryb offline lub wybierz terminal z modemem."
+    },
+    {
+      "question": "Czym różni się SE4710 od SE55 w TC22?",
+      "answer": "SE4710 to skaner standardowego zasięgu do odczytu z ręki. SE55 Advanced Range z IntelliFocus pracuje także na większych odległościach. Zasięg zależy od wielkości i jakości kodu oraz oświetlenia. Przy doborze podaj odległość roboczą i przygotuj próbkę etykiety."
+    },
+    {
+      "question": "Które wersje TC22 mają RFID-ready i lokalizator BLE?",
+      "answer": "RFID-ready mają WLMT0-T22B8ABC8-A6, WLMT0-T22B8ABD8-A6 i WLMT0-T22B8CBD8-A6. Dwa ostatnie numery zawierają także baterię z nadajnikiem BLE. RFID-ready nie oznacza wbudowanego czytnika UHF: potrzebny jest zewnętrzny czytnik, zgodny adapter i oprogramowanie. Device Tracker może wymagać osobnej licencji."
+    },
+    {
+      "question": "Czy w Zebra TC22 można wymieniać baterię bez wyłączania?",
+      "answer": "Akumulator TC22 jest wymienny, ale nie należy utożsamiać tego z gwarantowanym hot swap ani zachowaniem sesji WMS. Procedurę wymiany trzeba ustalić według instrukcji urządzenia i zachowania aplikacji. Jeżeli ciągłość sesji podczas wymiany jest wymagana, porównaj wersje TC201 jawnie oznaczone opcją hot swap."
+    },
+    {
+      "question": "Czy akcesoria TC201 pasują do TC22?",
+      "answer": "Część tak, lecz zgodność trzeba sprawdzić po numerze katalogowym. Wspólne są między innymi wybrane akumulatory, uchwyty i paski. TC22 ma dedykowane stacje oraz osłonę SG-TC2L-BOOT-01. Nie zastępuj ich automatycznie stacjami CRD-TCVT ani osłoną SG-TCVT-BOOT-01 do TC201. Lista na tej karcie obejmuje 91 pozycji przypisanych do TC22."
+    },
+    {
+      "question": "Czy TC22 będzie działać z moim WMS, ERP i drukarką Zebra?",
+      "answer": "Zgodność zależy od aplikacji, wersji Androida i sposobu odbierania skanu. DataWedge może wpisywać odczyt do pola tekstowego albo wysyłać Android Intent. Przy drukowaniu sprawdź również aplikację zlecającą wydruk, model drukarki i jej interfejs. Przed zakupem floty przygotuj te informacje oraz wzór etykiety."
+    },
+    {
+      "question": "Czy Zebra TC22 jest odporny na wodę i upadki?",
+      "answer": "TC22 spełnia IP65/IP68 z zamontowaną baterią. Deklarowane przez producenta upadki z 1,5 m na beton dotyczą urządzenia w osłonie ochronnej i określonych warunków testu. Norma szczelności nie zastępuje oceny kontaktu z chemią, kondensacją lub pracy w chłodni."
+    },
+    {
+      "question": "Czym TC22 różni się od TC201?",
+      "answer": "TC22 korzysta z Wi-Fi 6/6E, Bluetooth 5.2 i skanerów SE4710 albo SE55. TC201 oferuje Wi-Fi 7, Bluetooth 6.0, skanery SR500 albo AC670 oraz wybrane konfiguracje 5G i hot swap. Porównuj konkretny PN oraz koszt całego stanowiska, uwzględniając posiadane stacje i osłony."
+    },
+    {
+      "question": "Gdzie serwisować Zebra TC22 w Polsce?",
+      "answer": "TAKMA prowadzi autoryzowany serwis terminali Zebra z obsługą kurierską. Nowy TC22 ma 12-miesięczną gwarancję producenta zgodnie z warunkami Zebra; kontrakt OneCare jest osobną usługą. Przy zgłoszeniu podaj numer seryjny, PN i opis objawu — ułatwi to ustalenie zakresu obsługi."
+    }
+  ],
+  "body": "## Wi-Fi w sklepie i magazynie — kiedy wybrać TC22?\n\nZebra TC22 pracuje przez Wi-Fi 6/6E; nie obsługuje karty SIM ani sieci 5G. To wybór do przyjęć towaru, sprawdzania cen i kompletacji w zasięgu sieci firmowej. Przed zakupem sprawdź zasięg przy regałach i bramach oraz sposób pracy aplikacji po utracie połączenia. Pasmo 6 GHz wymaga odpowiedniej infrastruktury i konfiguracji.\n\n## SE4710 czy SE55 — dobierz skaner do odległości odczytu\n\nSE4710 służy do codziennego skanowania kodów 1D/2D z ręki. SE55 Advanced Range z technologią IntelliFocus umożliwia odczyt z większej odległości i ułatwia pracę z etykietami na regałach. Nie traktuj maksymalnego zasięgu jako gwarancji odczytu każdego kodu. Do doboru przygotuj typ kodu, wielkość symbolu i odległość roboczą.\n\n## 6/64 czy 8/128 GB — pamięć według wymagań aplikacji\n\nProcesor Qualcomm 5430 ma sześć rdzeni i taktowanie 2,1 GHz. Konfiguracje 6 GB RAM / 64 GB Flash oraz 8 GB RAM / 128 GB Flash pozwalają dobrać urządzenie do wymagań WMS lub ERP. Większą pamięć rozważ przy lokalnej bazie produktów, zdjęciach i kilku aplikacjach. Potwierdź też wymaganą wersję Androida — sam zapas pamięci nie zapewnia zgodności programu.\n\n## Wymienna bateria 3800 lub 5200 mAh\n\nTC22 występuje z akumulatorem standardowym 3800 mAh albo rozszerzonym 5200 mAh. Wybór oprzyj na długości zmiany, jasności ekranu, liczbie skanów i jakości zasięgu; pojemność nie jest obietnicą konkretnej liczby godzin pracy. Wybrane numery katalogowe mają baterię z nadajnikiem BLE do lokalizacji. Wymienny akumulator nie oznacza automatycznie wymiany bez przerwania sesji.\n\n## IP65/IP68 i odporność na upadki — z właściwą ochroną\n\nObudowa TC22 spełnia IP65 i IP68 z zamontowanym akumulatorem. Producent podaje temperaturę pracy od −10°C do +50°C i upadki z 1,5 m na beton z osłoną ochronną. Ekran oraz okno skanera chroni szkło Corning Gorilla Glass. Przy pracy na rampie albo w chłodni oceń również kondensację, zmianę temperatur i możliwość obsługi ekranu w rękawicach.\n\n## DataWedge, RFID-ready i lokalizacja BLE — różne zadania\n\nZebra DataWedge przekazuje odczyt kodu do aktywnego pola albo przez Android Intent. RFID-ready oznacza przygotowanie wybranych wersji do współpracy z zewnętrznym czytnikiem UHF RFID i odpowiednim adapterem; TC22 nie jest samodzielnym czytnikiem UHF. Lokalizator BLE to osobna opcja baterii. Do zarządzania lokalizacją urządzeń dobierz usługę Device Tracker i wymagane licencje."
+}

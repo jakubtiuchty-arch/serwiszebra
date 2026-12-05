@@ -14,6 +14,8 @@ import { getPostBySlug } from '@/lib/blog'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
 import accessoryCatalog from '@/lib/terminal-accessories.json'
 import content from '@/lib/terminal-content.json'
+import { terminalContent } from '@/lib/terminal-content'
+import accessoryModels from '@/lib/terminal-accessory-models.json'
 import catalog from '@/lib/terminals.json'
 import { getTerminal } from '@/lib/terminal-shop'
 import { pobierzStany, stanDlaPN, type StanSerwerowy } from '@/lib/stock-server'
@@ -142,13 +144,15 @@ async function fetchTerminalISR(slug: string) {
   }
 }
 
-async function fetchAccessoriesISR() {
+async function fetchAccessoriesISR(model: string) {
+  const modelSkus = (accessoryModels as Record<string, string[]>)[model] || []
+  const modelCatalog = modelSkus.flatMap(sku => accessoryCatalog.find(item => item.sku === sku) || [])
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
   if (!supabaseUrl || !serviceKey) return []
 
   const headers = { apikey: serviceKey, Authorization: `Bearer ${serviceKey}` }
-  const skus = accessoryCatalog.map((item) => item.sku)
+  const skus = modelCatalog.map((item) => item.sku)
 
   const chunks: string[][] = []
   for (let i = 0; i < skus.length; i += 50) {
@@ -174,7 +178,7 @@ async function fetchAccessoriesISR() {
   ])
 
   const rows = rowChunks.flat()
-  return accessoryCatalog.flatMap((item) => {
+  return modelCatalog.flatMap((item) => {
     const row = rows.find((p) => p.sku === item.sku)
     if (!row) return []
     const current = stanDlaPN(stock, item.sku)
@@ -198,6 +202,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
+  const productContent = terminalContent(slug)
   const product =
     process.env.TERMINAL_PREVIEW === '1'
       ? await getTerminal(slug)
@@ -206,8 +211,8 @@ export async function generateMetadata({
 
   const url = SITE + content.category.path + '/' + product.slug
   const image = SITE + product.images[0]
-  const title = product.meta_title || content.product.title
-  const description = product.meta_description || content.product.description
+  const title = product.meta_title || productContent.title
+  const description = product.meta_description || productContent.description
 
   return {
     title,
@@ -220,7 +225,7 @@ export async function generateMetadata({
       'terminal mobilny zebra',
       'kolektor danych zebra',
       'terminal android zebra',
-      'skaner sr500 ac670',
+      ...product.variants.map(variant => 'skaner ' + variant.cechy.Skaner.toLowerCase()),
     ],
     alternates: { canonical: url, languages: { pl: url, 'x-default': url } },
     openGraph: {
@@ -249,6 +254,7 @@ export default async function TerminalPage({
   searchParams: Promise<{ pn?: string }>
 }) {
   const { slug } = await params
+  const productContent = terminalContent(slug)
   const isPreview = process.env.TERMINAL_PREVIEW === '1'
   const product = isPreview ? await getTerminal(slug) : await fetchTerminalISR(slug)
   if (!product) notFound()
@@ -261,7 +267,7 @@ export default async function TerminalPage({
   const variantPns = product.variants.map((variant) => variant.pn)
   const [stock, accessories] = await Promise.all([
     isPreview ? pobierzStany(variantPns) : fetchStockISR(variantPns),
-    isPreview ? terminalAccessories() : fetchAccessoriesISR(),
+    isPreview ? terminalAccessories(product.model) : fetchAccessoriesISR(product.model),
   ])
 
   const initialStock = Object.fromEntries(
@@ -301,12 +307,12 @@ export default async function TerminalPage({
       ? ` — w sklepie TAKMA aktualnie od ${zl(startNetto)} zł netto (${zl(startBrutto)} zł brutto)`
       : ''
 
-  const faqItems = content.product.faq.map((item) => ({
+  const faqItems = productContent.faq.map((item) => ({
     question: item.question,
     answer: item.answer.replace('{PRICE_SNIPPET}', priceSnippet),
   }))
 
-  const poradniki = content.product.guides
+  const poradniki = productContent.guides
     .map(getPostBySlug)
     .filter((post): post is NonNullable<typeof post> => !!post)
 
@@ -327,9 +333,9 @@ export default async function TerminalPage({
         '@id': url,
         url,
         name: product.name,
-        description: product.meta_description || content.product.description,
+        description: product.meta_description || productContent.description,
         inLanguage: 'pl',
-        dateModified: content.product.verified,
+        dateModified: productContent.verified,
         isPartOf: {
           '@type': 'WebSite',
           name: 'TAKMA — Autoryzowany Serwis Zebra',
@@ -347,13 +353,13 @@ export default async function TerminalPage({
         '@id': url + '#produkt',
         productGroupID: product.model,
         name: product.name,
-        description: product.description || content.product.short_description,
+        description: product.description || productContent.short_description,
         category: 'Terminale mobilne Zebra',
         brand: { '@type': 'Brand', name: 'Zebra' },
         image: images,
         url,
         // Pełna specyfikacja techniczna jako maszynowe pary PropertyValue
-        additionalProperty: content.product.specs.map((spec) => ({
+        additionalProperty: productContent.specs.map((spec) => ({
           '@type': 'PropertyValue',
           name: spec.name,
           value: spec.value,
@@ -371,7 +377,7 @@ export default async function TerminalPage({
             isVariantOf: { '@id': url + '#produkt' },
             image: images,
             description:
-              (product.description || content.product.short_description) +
+              (product.description || productContent.short_description) +
               ' Wersja: ' +
               variant.label +
               ' (' +
@@ -523,7 +529,7 @@ export default async function TerminalPage({
             variants={product.variants}
             stanyPoczatkowe={initialStock}
             wybranyPnStart={selectedPn}
-            rekomendowanyPn={content.product.recommended_pn}
+            rekomendowanyPn={productContent.recommended_pn}
             serwis="terminale"
             model={product.model}
             gwarancja={{
@@ -532,7 +538,7 @@ export default async function TerminalPage({
               wsparcie: 'Sprzęt pochodzi z oficjalnej dystrybucji Zebra.',
             }}
           />
-          <TerminalSections />
+          <TerminalSections model={product.model} product={productContent} features={'features' in productContent ? productContent.features : undefined} />
           <TerminalAccessories
             model={product.model}
             items={accessories.map(
@@ -565,8 +571,8 @@ export default async function TerminalPage({
               })
             )}
           />
-          <TerminalDocumentation />
-          <TerminalFaq items={faqItems} />
+          <TerminalDocumentation model={product.model} manufacturerUrl={'manufacturer_url' in productContent ? productContent.manufacturer_url : undefined} />
+          <TerminalFaq model={product.model} items={faqItems} />
           {poradniki.length > 0 && (
             <section
               id="poradniki"

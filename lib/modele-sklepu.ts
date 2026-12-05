@@ -63,6 +63,7 @@ export const MODELE_KART: ModelSklepu[] = [
 export const URL_KART = '/sklep/drukarki-etykiet'
 
 export const MODELE_TERMINALI: ModelSklepu[] = [
+  { slug: 'zebra-tc22', model: 'TC22', kluczInstrukcji: 'TC22', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
   { slug: 'zebra-tc201', model: 'TC201', kluczInstrukcji: 'TC201', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
 ]
 
