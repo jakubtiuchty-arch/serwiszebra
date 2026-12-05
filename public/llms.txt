@@ -78,6 +78,8 @@ Adres sklepu: https://www.serwis-zebry.pl/sklep
 
 - Kategoria: https://www.serwis-zebry.pl/sklep/terminale-mobilne
   Komputery mobilne Zebra z systemem Android do magazynu, handlu i pracy w terenie. Oficjalna dystrybucja Zebra Technologies, 12 miesięcy gwarancji producenta, ceny i stany magazynowe pobierane na żywo (wysyłka 24h PL lub 2–3 dni robocze EU), wsparcie autoryzowanego partnera serwisowego TAKMA.
+- **Zebra TC27** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc27
+  Terminal Android z 5G/LTE, nano-SIM/eSIM, GNSS i Wi-Fi 6/6E. 7 konfiguracji PN: SE4710 lub SE55, 6/64 lub 8/128 GB, bateria 3800 lub 5200 mAh. RFID-ready i nadajnik BLE w wybranych PN. Korzysta z tych samych 91 kart akcesoriów co TC22: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc27#akcesoria
 - **Zebra TC22** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc22
   Terminal Android z Wi-Fi 6/6E, ekranem 6 cali, procesorem Qualcomm 5430 2,1 GHz i skanerem SE4710 lub SE55. 7 wersji PN: 6/64 lub 8/128 GB, bateria 3800 lub 5200 mAh; RFID-ready i lokalizator BLE w wybranych wersjach. Bez modemu 5G/LTE. 91 akcesoriów na osobnych kartach: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc22#akcesoria
 - **Zebra TC201** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc201

@@ -73,6 +73,7 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
       ['Wi-Fi 6', 'nowsza sieć — lepsza tam, gdzie naraz pracuje wiele urządzeń'],
       ['Wi-Fi 6/6E', 'sieć bezprzewodowa w budynku; pasmo 6 GHz wymaga odpowiednich punktów dostępowych i konfiguracji'],
       ['Wi-Fi 7', 'praca w firmowej sieci; korzyści standardu zależą od punktów dostępowych'],
+      ['5G + Wi-Fi 6/6E', 'sieć komórkowa 5G/LTE i Wi-Fi; transmisja komórkowa wymaga aktywnej usługi operatora i zasięgu'],
       ['5G + Wi-Fi 7', 'także sieć komórkowa poza zasięgiem firmowego Wi-Fi'],
     ],
   },

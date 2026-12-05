@@ -246,5 +246,95 @@
         }
       }
     ]
+  },
+  {
+    "slug": "zebra-tc27",
+    "model": "TC27",
+    "name": "Terminal mobilny Zebra TC27",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc27-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "WCMTB-T27B6ABC2-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4710, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B6ABE2-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4710, 6/64 GB, 5200 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE4710",
+          "Bateria": "5200 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B8ABC8-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4710, 8/128 GB, 3800 mAh, RFID-ready",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B6CBC2-A6",
+        "label": "5G + Wi-Fi 6/6E, SE55, 6/64 GB, 3800 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "6/64 GB",
+          "Skaner": "SE55",
+          "Bateria": "3800 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B8ABD8-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4710, 8/128 GB, 3800 mAh, RFID-ready, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE4710",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready, Lokalizator BLE"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B8ABE8-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4710, 8/128 GB, 5200 mAh, RFID-ready",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE4710",
+          "Bateria": "5200 mAh",
+          "Opcje": "RFID-ready"
+        }
+      },
+      {
+        "pn": "WCMTB-T27B8CBD8-A6",
+        "label": "5G + Wi-Fi 6/6E, SE55, 8/128 GB, 3800 mAh, RFID-ready, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Pamięć": "8/128 GB",
+          "Skaner": "SE55",
+          "Bateria": "3800 mAh",
+          "Opcje": "RFID-ready, Lokalizator BLE"
+        }
+      }
+    ]
   }
 ]
