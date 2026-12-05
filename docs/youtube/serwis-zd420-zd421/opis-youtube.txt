@@ -22,15 +22,15 @@ https://www.serwis-zebry.pl/sklep/drukarki-etykiet
 • Diody w ZD421 – 27 układów świateł: https://youtu.be/Yrt2vvnlT7w
 
 ⏱️ Rozdziały:
-00:00 Serwis Zebra ZD420 / ZD421 – raport konfiguracji (FEED + CANCEL)
-00:30 1. Nie widzi etykiet – kalibracja SmartCal
-00:42 2–3. Ribbon Out mimo taśmy i blady wydruk
-01:01 4–5. Białe linie i czerwona dioda (otwarta głowica)
-01:28 Reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu)
-01:48 Części: głowica z ZD420 nie pasuje do ZD421
-02:15 Cennik napraw ZD420 / ZD421
-02:33 Naprawiać czy kupić nową? ZD420 bez wsparcia Zebry
-03:05 Zgłoszenie drukarki do serwisu
+00:00 Serwis Zebra ZD420 / ZD421 – 5 najczęstszych awarii
+00:12 1. Nie widzi etykiet – kalibracja SmartCal
+00:24 2–3. Ribbon Out mimo taśmy i blady wydruk
+00:43 4–5. Białe linie i czerwona dioda (otwarta głowica)
+01:09 Reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu)
+01:30 Raport konfiguracji (FEED + CANCEL) i części: głowica z ZD420 nie pasuje do ZD421
+02:03 Cennik napraw ZD420 / ZD421
+02:21 Naprawiać czy kupić nową? ZD420 bez wsparcia Zebry
+02:40 Zgłoszenie drukarki do serwisu
 
 💰 Ceny na planszach są poglądowe, netto, według stanu na grudzień 2026 (usługi według cennika serwisu, części i drukarki według sklepu). Wiążącą wycenę dostajesz przed naprawą.
 
