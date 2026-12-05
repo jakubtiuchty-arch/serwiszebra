@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plansze — Short: skaner Zebra pika, ale nie wpisuje</title>
+<style>
+
+  :root { --navy:#0a1228; --navy2:#121f45; --cyan:#22d3ee; --green:#a3e635; --yellow:#facc15; --red:#f87171; --amber:#f59e0b; --text:#fff; --muted:#b8c4dc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; font-family: 'Inter', 'DejaVu Sans', sans-serif; }
+  .slide { width:1080px; height:1920px; position:relative; overflow:hidden; color:var(--text); margin-bottom:40px;
+    background: radial-gradient(700px 700px at 75% 26%, rgba(34,211,238,0.17), transparent 70%),
+                radial-gradient(600px 600px at 10% 80%, rgba(163,230,53,0.10), transparent 70%),
+                linear-gradient(165deg, var(--navy2), var(--navy) 62%); }
+  .slide::before { content:''; position:absolute; inset:0; pointer-events:none;
+    background: linear-gradient(112deg, transparent 0 80%, rgba(34,211,238,0.5) 80.2%, transparent 80.6%),
+                linear-gradient(104deg, transparent 0 88%, rgba(163,230,53,0.42) 88.15%, transparent 88.5%),
+                linear-gradient(118deg, transparent 0 94%, rgba(250,204,21,0.38) 94.1%, transparent 94.4%); }
+  .brand { position:absolute; top:158px; left:50%; transform:translateX(-50%); z-index:1; display:flex; align-items:center; gap:14px; background:#fff; color:#111; border-radius:999px; padding:10px 26px 10px 20px; font-size:24px; font-weight:600; white-space:nowrap; }
+  .brand img.takma { height:40px; } .brand img.zebra { height:34px; padding-left:16px; border-left:2px solid #e5e7eb; }
+  .zone { position:absolute; left:70px; right:110px; top:280px; height:1240px; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+  .zone > * { flex-shrink:0; }
+  .kicker { font-size:34px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--cyan); }
+  h1 { font-size:96px; font-weight:800; line-height:1.07; letter-spacing:-0.02em; }
+  h2 { font-size:80px; font-weight:800; line-height:1.1; letter-spacing:-0.015em; }
+  .sub { font-size:46px; line-height:1.35; color:var(--muted); }
+  .hl { color:var(--cyan); } .hl-g { color:var(--green); } .hl-y { color:var(--yellow); } .hl-r { color:var(--red); } .hl-a { color:var(--amber); }
+  kbd { font-family:'Inter',sans-serif; font-weight:800; font-size:0.82em; background:#fff; color:var(--navy); border-radius:12px; padding:2px 16px; box-shadow:0 5px 0 #94a3b8; }
+  .badge { font-size:40px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--navy); background:var(--cyan); border-radius:16px; padding:12px 30px; }
+  .badge.r { background:#ef4444; color:#fff; } .badge.a { background:var(--amber); } .badge.g { background:var(--green); }
+  .photo { background:#fff; border-radius:30px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .photo img { width:100%; height:100%; object-fit:contain; display:block; }
+  .gkphoto { position:relative; } .gkphoto .photo { width:100%; height:100%; }
+  .gkphoto .ring { position:absolute; border:7px solid var(--cyan); border-radius:18px; box-shadow:0 0 30px rgba(34,211,238,0.8); }
+  .gkphoto .glow { position:absolute; border-radius:50%; }
+  .gkphoto .tag { position:absolute; font-size:32px; font-weight:800; padding:6px 20px; border-radius:12px; color:var(--navy); background:var(--cyan); white-space:nowrap; }
+  .gkphoto .tag.r { background:#ef4444; color:#fff; }
+  .rytm { display:flex; gap:20px; align-items:center; padding:22px 30px; border-radius:24px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.12); }
+  .rytm i { width:var(--d,64px); height:var(--d,64px); border-radius:50%; background:#1f2937; border:3px solid #374151; flex-shrink:0; }
+  .rytm i.on { border:none; }
+  .rytm b.bar { height:var(--d,64px); border-radius:999px; flex-shrink:0; }
+  .rytm .cap { font-size:30px; color:var(--muted); font-weight:600; margin-left:8px; white-space:nowrap; }
+  ul.list { list-style:none; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ul.list li { font-size:48px; font-weight:700; line-height:1.2; display:flex; gap:24px; align-items:baseline; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ul.list li::before { content:''; width:22px; height:22px; border-radius:50%; background:#ef4444; flex-shrink:0; transform:translateY(-8px); box-shadow:0 0 18px #ef4444; }
+  ul.list li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  ol.steps { list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:22px; text-align:left; width:100%; }
+  ol.steps li { counter-increment:s; font-size:50px; font-weight:700; line-height:1.2; display:flex; gap:26px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:22px 30px; }
+  ol.steps li::before { content:counter(s); font-weight:800; color:var(--navy); background:var(--cyan); border-radius:50%; width:76px; height:76px; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:44px; }
+  ol.steps li small { display:block; font-size:32px; font-weight:500; color:var(--muted); margin-top:6px; }
+  .bk { display:flex; gap:30px; align-items:center; text-align:left; width:100%; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:24px 32px; }
+  .bk.go { border-color:var(--green); background:rgba(163,230,53,0.12); box-shadow:0 0 50px rgba(163,230,53,0.25); }
+  .bk .dots { display:flex; gap:14px; width:150px; } .bk .dots i { width:54px; height:54px; border-radius:50%; background:#84cc16; box-shadow:0 0 24px #84cc16; }
+  .bk b { display:block; font-size:50px; } .bk.go b { color:var(--green); } .bk span { font-size:36px; color:var(--muted); }
+  .warn { border:6px solid var(--green); border-radius:30px; padding:30px 40px; background:rgba(163,230,53,0.08); box-shadow:0 0 70px rgba(163,230,53,0.2); width:100%; }
+  .warn b { display:block; font-size:54px; font-weight:800; color:var(--green); } .warn span { font-size:40px; color:var(--muted); }
+  .url { font-family:'JetBrains Mono',monospace; font-size:66px; font-weight:700; color:var(--cyan); background:rgba(34,211,238,0.10); border:3px solid rgba(34,211,238,0.55); border-radius:22px; padding:20px 40px; }
+  .chips { display:flex; flex-wrap:wrap; gap:18px; justify-content:center; }
+  .chips span { font-size:36px; font-weight:700; border:2px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); border-radius:999px; padding:12px 28px; display:flex; align-items:center; gap:14px; }
+  .chips span i { width:28px; height:28px; border-radius:50%; display:inline-block; }
+  .down { width:150px; height:150px; border-radius:50%; background:var(--cyan); display:flex; align-items:center; justify-content:center; box-shadow:0 0 60px rgba(34,211,238,0.5); }
+
+  .labels { display:flex; flex-direction:column; gap:22px; width:640px; }
+  .lab { position:relative; background:#fff; border-radius:22px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
+  .lab img { width:100%; display:block; }
+  .lab .tag { position:absolute; right:16px; top:14px; font-size:30px; font-weight:800; padding:6px 18px; border-radius:12px; color:var(--navy); background:var(--green); }
+  .lab .tag.r { background:#ef4444; color:#fff; }
+  .lab.blada img { filter:contrast(0.92); }
+  .knob { display:flex; align-items:center; gap:26px; font-size:46px; font-weight:700; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:24px; padding:20px 34px; }
+  .knob .arrow { font-size:60px; color:var(--cyan); }
+  .knob .no { color:var(--red); font-weight:800; }
+  .ph { width:380px; height:380px; }
+  .row { display:flex; gap:34px; align-items:center; width:100%; }
+  .spec { width:100%; display:flex; flex-direction:column; gap:16px; }
+  .spec div { display:flex; justify-content:space-between; align-items:center; gap:20px; font-size:34px; font-weight:700; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:18px 28px; text-align:left; }
+  .spec b { color:var(--cyan); white-space:nowrap; }
+  .spec small { display:block; font-size:26px; color:var(--muted); font-weight:500; }
+  .x { font-size:40px; font-weight:800; color:#fff; background:#ef4444; border-radius:16px; padding:10px 26px; }
+  .checks { display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
+  .checks span { font-size:44px; font-weight:800; background:rgba(248,113,113,0.14); border:3px solid var(--red); color:#fff; border-radius:999px; padding:12px 30px; }
+  ol.five { list-style:none; counter-reset:f; display:flex; flex-direction:column; gap:16px; width:100%; text-align:left; }
+  ol.five li { counter-increment:f; font-size:42px; font-weight:700; display:flex; gap:22px; align-items:center; background:rgba(255,255,255,0.06); border:2px solid rgba(255,255,255,0.14); border-radius:20px; padding:16px 26px; }
+  ol.five li::before { content:counter(f); width:62px; height:62px; border-radius:50%; background:var(--cyan); color:var(--navy); font-weight:800; display:inline-flex; align-items:center; justify-content:center; font-size:36px; flex-shrink:0; }
+  ol.five li.on { border-color:var(--green); background:rgba(163,230,53,0.12); }
+  ol.five li.on::before { background:var(--green); }
+
+  .kadr { position:relative; border-radius:28px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.5); background:#fff; }
+  .kadr img { display:block; width:100%; }
+  .kadr .ring { position:absolute; border:6px solid var(--cyan); border-radius:12px; box-shadow:0 0 26px rgba(34,211,238,0.9); }
+  .src { font-size:22px; color:var(--muted); }
+  .blad { font-size:44px; font-weight:800; color:#fff; background:#ef4444; border-radius:16px; padding:12px 32px; letter-spacing:0.04em; text-transform:uppercase; }
+  .vs { display:flex; flex-direction:column; gap:26px; width:100%; }
+  .vs .z { border-radius:30px; padding:30px 40px; border:5px solid; text-align:left; display:flex; align-items:center; gap:30px; }
+  .vs .z i { font-style:normal; font-size:80px; font-weight:800; width:90px; text-align:center; }
+  .vs .z b { display:block; font-size:58px; font-weight:800; line-height:1.15; } .vs .z span { font-size:36px; color:var(--muted); }
+  .vs .z.zle { border-color:#ef4444; background:rgba(239,68,68,0.10); } .vs .z.zle i, .vs .z.zle b { color:#fca5a5; }
+  .vs .z.ok { border-color:var(--green); background:rgba(163,230,53,0.10); box-shadow:0 0 60px rgba(163,230,53,0.25); } .vs .z.ok i, .vs .z.ok b { color:var(--green); }
+  .tarcza { width:440px; height:440px; border-radius:50%; border:16px solid var(--cyan); box-shadow:0 0 60px rgba(34,211,238,0.4), inset 0 0 40px rgba(34,211,238,0.15); display:flex; flex-direction:column; align-items:center; justify-content:center; background:rgba(34,211,238,0.06); }
+  .tarcza b { font-size:160px; font-weight:800; line-height:1; } .tarcza span { font-size:54px; color:var(--muted); font-weight:700; }
+  .lista { list-style:none; display:flex; flex-direction:column; gap:20px; text-align:left; }
+  .lista li { font-size:50px; font-weight:700; display:flex; gap:24px; align-items:center; }
+  .lista li::before { content:'✓'; width:64px; height:64px; border-radius:50%; background:var(--green); color:var(--navy); display:inline-flex; align-items:center; justify-content:center; font-size:38px; font-weight:800; flex-shrink:0; }
+  .trzy { display:flex; flex-direction:column; gap:18px; width:100%; }
+  .trzy div { display:flex; align-items:center; gap:24px; font-size:44px; font-weight:700; text-align:left; background:rgba(239,68,68,0.10); border:3px solid rgba(239,68,68,0.6); border-radius:22px; padding:18px 28px; }
+  .trzy div b { width:64px; height:64px; border-radius:50%; background:#ef4444; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-size:38px; flex-shrink:0; }
+
+  .karta { background:#fff; border-radius:30px; padding:40px 40px 22px; box-shadow:0 30px 80px rgba(0,0,0,0.5); display:flex; flex-direction:column; align-items:center; }
+  .karta img { display:block; }
+  .karta .podp { font-size:26px; color:#334155; margin-top:12px; font-weight:600; }
+  .rzecz { font-size:44px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:16px; padding:12px 32px; letter-spacing:0.04em; text-transform:uppercase; }
+  .trzy.c div { background:rgba(34,211,238,0.10); border-color:rgba(34,211,238,0.6); }
+  .trzy.c div b { background:var(--cyan); color:var(--navy); }
+  .xls { border-radius:20px; overflow:hidden; background:#fff; width:820px; box-shadow:0 30px 80px rgba(0,0,0,0.5); }
+  .xls .pasek { background:#107c41; color:#fff; font-size:34px; font-weight:700; padding:14px 26px; text-align:left; }
+  .xls table { border-collapse:collapse; width:100%; }
+  .xls td, .xls th { border:1px solid #d1d5db; height:80px; font-size:34px; color:#111827; }
+  .xls th { background:#f3f4f6; color:#6b7280; font-weight:600; font-size:28px; height:52px; }
+  .xls th:first-child, .xls td:first-child { width:80px; background:#f3f4f6; color:#6b7280; font-size:28px; }
+  .xls td.akt { outline:5px solid #107c41; outline-offset:-4px; }
+  .dymek { font-size:56px; font-weight:800; color:var(--navy); background:var(--cyan); border-radius:24px; padding:16px 36px; box-shadow:0 0 50px rgba(34,211,238,0.5); }
+  .note { border-radius:20px; overflow:hidden; background:#fff; width:820px; box-shadow:0 30px 80px rgba(0,0,0,0.5); text-align:left; }
+  .note .pasek { background:#e5e7eb; color:#111827; font-size:30px; font-weight:700; padding:12px 24px; }
+  .note pre { font-family:'JetBrains Mono',monospace; font-size:44px; color:#111827; padding:24px 30px; line-height:1.55; margin:0; }
+  .note pre i { font-style:normal; color:#16a34a; font-weight:800; }
+
+  .realpanel { position: relative; width: 900px; height: 350px; flex-shrink: 0; }
+  .realpanel img { width: 900px; height: 350px; border-radius: 24px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); display: block; }
+  .realpanel .ring { position: absolute; border: 7px solid var(--cyan); box-shadow: 0 0 30px rgba(34,211,238,0.8); }
+  .realpanel .tag { position: absolute; font-size: 34px; font-weight: 800; padding: 6px 20px; border-radius: 12px; color: var(--navy); background: var(--cyan); }
+  .realpanel .clock { position: absolute; right: -30px; top: -40px; width: 130px; height: 130px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 48px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(250,204,21,0.6); }
+  .uw { border:6px solid var(--amber); border-radius:30px; padding:30px 40px; background:rgba(245,158,11,0.08); box-shadow:0 0 70px rgba(245,158,11,0.2); width:100%; text-align:left; }
+  .uw b { display:block; font-size:52px; font-weight:800; color:#fcd34d; } .uw span { font-size:40px; color:var(--muted); line-height:1.35; }
+  .pn { display:flex; flex-direction:column; gap:18px; width:100%; }
+  .pn div { display:grid; grid-template-columns:1fr auto; align-items:center; gap:20px; background:rgba(255,255,255,0.06); border:3px solid rgba(255,255,255,0.16); border-radius:24px; padding:22px 30px; text-align:left; }
+  .pn div b { font-size:48px; } .pn div code { font-family:'JetBrains Mono',monospace; font-size:40px; font-weight:700; color:var(--navy); background:var(--yellow); border-radius:12px; padding:6px 16px; }
+  .pn div.x { border-color:rgba(239,68,68,0.6); background:rgba(239,68,68,0.08); }
+  .nie { font-size:150px; font-weight:800; color:#ef4444; line-height:1; text-shadow:0 0 60px rgba(239,68,68,0.5); }
+  .ph2 { width:420px; height:420px; border-radius:30px; background:#fff; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .ph2 img { width:100%; height:100%; object-fit:contain; }
+</style>
+
+</head>
+
+<body>
+<section class="slide" id="s01">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:50px">
+    <div class="kicker">Zebra ZD420 / ZD421</div>
+    <h1>2 skróty<br>z <span class="hl-y">przycisków</span>,<br>które warto znać</h1>
+    <div class="trzy c">
+      <div><b>1</b>Raport konfiguracji</div>
+      <div><b>2</b>Reset do ustawień fabrycznych</div>
+    </div>
+    <div class="realpanel"><img src="panel-zd621.png" alt="Panel Zebra ZD421"></div>
+  </div>
+</section>
+<section class="slide" id="s02">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:50px">
+    <div class="rzecz">Skrót 1 · Raport</div>
+    <h2><kbd>FEED</kbd> + <kbd>CANCEL</kbd><br><span class="hl-y">2 sekundy</span></h2>
+    <p class="sub">Przy włączonej drukarce,<br>gdy STATUS świeci na zielono</p>
+    <div class="realpanel">
+      <img src="panel-zd621.png" alt="Panel Zebra ZD421">
+      <i class="ring" style="left:322px;top:203px;width:234px;height:116px;border-radius:18px"></i>
+      <i class="ring" style="left:604px;top:203px;width:210px;height:116px;border-radius:18px 999px 999px 18px"></i>
+      <b class="tag" style="left:385px;top:338px">FEED</b>
+      <b class="tag" style="left:630px;top:338px">CANCEL</b>
+      <div class="clock">2 s</div>
+    </div>
+  </div>
+</section>
+<section class="slide" id="s03">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:34px">
+    <div class="rzecz">Skrót 2 · Reset</div>
+    <h2><kbd>PAUSE</kbd> + <kbd>FEED</kbd><br><span class="hl-y">przy włączaniu</span></h2>
+    <ol class="steps" style="text-align:left;width:100%">
+      <li><span>Wyłącz drukarkę</span></li>
+      <li><span>Przytrzymaj PAUSE + FEED</span></li>
+      <li><span>Włącz zasilanie</span></li>
+      <li><span>Puść, gdy świeci tylko STATUS</span></li>
+    </ol>
+    <div class="realpanel" style="zoom:0.78">
+      <img src="panel-zd621.png" alt="Panel Zebra ZD421">
+      <i class="ring" style="left:66px;top:203px;width:210px;height:116px;border-radius:999px 18px 18px 999px"></i>
+      <i class="ring" style="left:322px;top:203px;width:234px;height:116px;border-radius:18px"></i>
+      <b class="tag" style="left:100px;top:338px">PAUSE</b>
+      <b class="tag" style="left:385px;top:338px">FEED</b>
+    </div>
+  </div>
+</section>
+<section class="slide" id="s04">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:50px">
+    <div class="uw"><b>Uwaga</b><span>PAUSE + FEED na <b style="display:inline;font-size:40px;color:#fff">włączonej</b> drukarce to tryb diagnostyczny, nie reset. Wyjście: wyłącz i włącz drukarkę.</span></div>
+    <div class="warn" style="text-align:left"><b>Po resecie</b><span>Ustawienia sieci zostają. Skalibruj czujnik: PAUSE + CANCEL przez 2 s.</span></div>
+  </div>
+</section>
+<section class="slide" id="s05">
+  <div class="brand"><img class="takma" src="logo-takma.png" alt="TAKMA"><span>TAKMA Autoryzowany Serwis</span><img class="zebra" src="logo-zebra.png" alt="Zebra"></div>
+  <div class="zone" style="gap:44px">
+    <div class="kicker">Serwis Zebra ZD420 / ZD421</div>
+    <ul class="lista">
+      <li>5 najczęstszych awarii</li>
+      <li>Ceny napraw</li>
+      <li>Naprawiać czy kupić nową?</li>
+    </ul>
+    <h2>w <span class="hl-y">powiązanym filmie</span></h2>
+    <div class="down"><svg viewBox="0 0 60 60" width="84" height="84"><path d="M30 8 V46 M12 30 L30 48 L48 30" stroke="#0a1228" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+</section>
+</body>
+</html>

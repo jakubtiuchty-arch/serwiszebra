@@ -1,0 +1,184 @@
+{
+  "tytul": "Serwis Zebra ZD420 / ZD421 – najczęstsze awarie, ceny napraw i co zrobisz sam",
+  "uwagi": "Film-hub modelowy do wpisu serwis-drukarki-zebra-zd420-zd421-diagnostyka-naprawa (5.12.2026). Fakty z instrukcji Zebra ZD620/ZD420 UG P1131665-01 i ZD421/ZD621 UG P1123730-07, katalogów części Zebra i stron wsparcia ZD420: raport FEED + CANCEL 2 s, reset fabryczny = PAUSE + FEED przy włączaniu (sieć zostaje; na włączonej drukarce to tryb diagnostyczny), SmartCal PAUSE + CANCEL 2 s, diody Media Out / Ribbon Out / Head Open z tabeli Zebry, głowice i wałki ZD420 ≠ ZD421 (osobne d/t/c), ZD420: koniec sprzedaży 30.09.2021, koniec serwisu i wsparcia Zebra EMEA 29.11.2024, następca ZD421. Ceny: cennik /serwis-drukarek-zebra (usługi) i sklep 5.12.2026 (części, drukarka). Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×.",
+  "koniec": 198.77,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "baner": {
+    "plansza": "z11.png",
+    "start": 1.0,
+    "dlugosc": 4.5,
+    "dzwieki": {
+      "klik": "dzwieki/klik.mp3",
+      "dzwonek": "dzwieki/dzwonek.mp3"
+    }
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 13.56,
+      "plansza": "z01.png",
+      "tekst": "Czy twoja drukarka Zebra ZD420 albo ZD421 miga na czerwono, nie widzi etykiet albo drukuje blado? Zobacz najczęstsze awarie, co naprawisz sam, ile kosztuje serwis i kiedy lepiej kupić nową drukarkę.",
+      "tekstOd": 0.0,
+      "tekstDo": 13.41
+    },
+    {
+      "od": 13.56,
+      "do": 22.06,
+      "plansza": "z02.png",
+      "tekst": "Zacznij od raportu konfiguracji. Przy włączonej drukarce, gdy dioda STATUS świeci na zielono, przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.",
+      "tekstOd": 13.91,
+      "tekstDo": 21.91
+    },
+    {
+      "od": 22.06,
+      "do": 29.98,
+      "plansza": "z03.png",
+      "tekst": "Na raporcie sprawdzisz metodę druku, rodzaj etykiet, zaczernienie i wersję oprogramowania. Zrób mu zdjęcie, przyda się przy zgłoszeniu do serwisu.",
+      "tekstOd": 22.41,
+      "tekstDo": 29.83
+    },
+    {
+      "od": 29.98,
+      "do": 42.02,
+      "plansza": "z04.png",
+      "tekst": "Awaria pierwsza i najczęstsza: drukarka nie widzi etykiet albo wysuwa puste. Zwykle wystarczy kalibracja: przytrzymaj przyciski pauzy i anulowania przez dwie sekundy. Całą kalibrację pokazujemy w osobnym filmie.",
+      "tekstOd": 30.33,
+      "tekstDo": 41.87
+    },
+    {
+      "od": 42.02,
+      "do": 51.84,
+      "plansza": "z05.png",
+      "tekst": "Druga: błąd braku taśmy, choć taśma jest założona. Najczęściej taśma jest założona odwrotnie albo w ustawieniach zostało drukowanie termiczne zamiast termotransferowego.",
+      "tekstOd": 42.37,
+      "tekstDo": 51.69
+    },
+    {
+      "od": 51.84,
+      "do": 60.99,
+      "plansza": "z06.png",
+      "tekst": "Trzecia: blady wydruk. Najpierw wyczyść głowicę alkoholem izopropylowym i sprawdź zaczernienie. Jeśli to nie pomaga, winny bywa zużyty wałek dociskowy.",
+      "tekstOd": 52.19,
+      "tekstDo": 60.84
+    },
+    {
+      "od": 60.99,
+      "do": 69.52,
+      "plansza": "z07.png",
+      "tekst": "Czwarta: pionowe białe linie na całej długości etykiety. To wypalone punkty grzejne głowicy. Czyszczenie tu nie pomoże, głowica jest do wymiany.",
+      "tekstOd": 61.34,
+      "tekstDo": 69.37
+    },
+    {
+      "od": 69.52,
+      "do": 76.93,
+      "plansza": "z08.png",
+      "tekst": "Piąta: czerwona dioda. Na ekranie widzisz trzy najczęstsze układy diod: brak etykiet, brak taśmy i otwartą głowicę.",
+      "tekstOd": 69.87,
+      "tekstDo": 76.78
+    },
+    {
+      "od": 76.93,
+      "do": 87.75,
+      "plansza": "z09.png",
+      "tekst": "Jeśli drukarka zgłasza otwartą głowicę przy zamkniętej pokrywie, dociśnij pokrywę z obu stron, aż kliknie. Gdy błąd zostaje, potrzebny jest serwis. Wszystkie układy diod pokazujemy w osobnym filmie.",
+      "tekstOd": 77.28,
+      "tekstDo": 87.6
+    },
+    {
+      "od": 87.75,
+      "do": 98.59,
+      "plansza": "z10.png",
+      "tekst": "Gdy ktoś przestawił ustawienia i nic nie pomaga, przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz zasilanie. Puść je, gdy świeci tylko dioda STATUS.",
+      "tekstOd": 88.1,
+      "tekstDo": 98.44
+    },
+    {
+      "od": 98.59,
+      "do": 108.59,
+      "plansza": "z11.png",
+      "tekst": "Ustawienia sieci zostaną bez zmian. Po resecie skalibruj czujnik i wydrukuj raport. Uwaga: te same przyciski na włączonej drukarce uruchamiają tryb diagnostyczny, a nie reset.",
+      "tekstOd": 98.94,
+      "tekstDo": 108.44
+    },
+    {
+      "od": 108.59,
+      "do": 119.54,
+      "plansza": "z12.png",
+      "tekst": "Zamawiasz części? Głowica z ZD420 nie pasuje do ZD421. Różne są też wałki, a nawet głowice wersji termicznej, termotransferowej i z taśmą w kartridżu.",
+      "tekstOd": 108.94,
+      "tekstDo": 119.39
+    },
+    {
+      "od": 119.54,
+      "do": 126.17,
+      "plansza": "z13.png",
+      "tekst": "Dlatego zawsze podawaj pełny symbol drukarki z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji.",
+      "tekstOd": 119.89,
+      "tekstDo": 126.02
+    },
+    {
+      "od": 126.17,
+      "do": 135.49,
+      "plansza": "z14.png",
+      "tekst": "W ZD421 głowicę i wałek wymienisz sam, bez narzędzi. Oryginalne części zamówisz w naszym sklepie na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 126.52,
+      "tekstDo": 135.34
+    },
+    {
+      "od": 135.49,
+      "do": 144.85,
+      "plansza": "z15.png",
+      "tekst": "Ile kosztuje naprawa w serwisie? Na ekranie widzisz poglądowe ceny netto, według stanu na grudzień 2026 roku. Wiążącą wycenę dostaniesz przed naprawą.",
+      "tekstOd": 135.84,
+      "tekstDo": 144.7
+    },
+    {
+      "od": 144.85,
+      "do": 153.57,
+      "plansza": "z16.png",
+      "tekst": "Na wymianę głowicy dajemy sześć miesięcy gwarancji. Standardowa naprawa trwa pięć do siedmiu dni roboczych, a po wcześniejszym ustaleniu możliwy jest tryb ekspresowy.",
+      "tekstOd": 145.2,
+      "tekstDo": 153.42
+    },
+    {
+      "od": 153.57,
+      "do": 163.04,
+      "plansza": "z17.png",
+      "tekst": "Naprawiać czy kupić nową? Wymiana głowicy to mniej niż jedna trzecia ceny nowej ZD421. Jeśli reszta drukarki jest sprawna, naprawa się opłaca.",
+      "tekstOd": 153.92,
+      "tekstDo": 162.89
+    },
+    {
+      "od": 163.04,
+      "do": 177.22,
+      "plansza": "z18.png",
+      "tekst": "Pamiętaj, że Zebra zakończyła sprzedaż ZD420 w 2021 roku, a w listopadzie 2024 także serwis i wsparcie w Europie. Gdy ZD420 ma kilka usterek naraz, lepiej przejść na nową drukarkę.",
+      "tekstOd": 163.39,
+      "tekstDo": 177.07
+    },
+    {
+      "od": 177.22,
+      "do": 184.0,
+      "plansza": "z19.png",
+      "tekst": "Nowe drukarki ZD421 i ZD621 znajdziesz w naszym sklepie. Link masz w opisie.",
+      "tekstOd": 177.57,
+      "tekstDo": 183.85
+    },
+    {
+      "od": 184.0,
+      "do": 198.77,
+      "plansza": "z20.png",
+      "tekst": "Wolisz oddać drukarkę do serwisu? Zgłoś ją online na serwis-zebry.pl. Odbierzemy ją kurierem z całej Polski, a wycenę dostaniesz przed naprawą. Link masz w opisie.",
+      "tekstOd": 184.35,
+      "tekstDo": 193.77
+    }
+  ]
+}

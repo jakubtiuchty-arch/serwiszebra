@@ -1,0 +1,55 @@
+{
+  "tytul": "Czy głowica z Zebra ZD420 pasuje do ZD421?",
+  "uwagi": "Short do filmu Serwis-ZD420-ZD421 (5.12.2026). Numery części z katalogów Zebra (Spare Parts List) ZD420t/d/c i ZD421t/d/c; status ZD420 ze strony wsparcia Zebry (EMEA: koniec wsparcia 29.11.2024).",
+  "koniec": 37.81,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 8.34,
+      "plansza": "s01.png",
+      "tekst": "Czy głowica z drukarki Zebra ZD420 pasuje do ZD421? Nie, i to nie jedyna pułapka przy zamawianiu części.",
+      "tekstOd": 0.0,
+      "tekstDo": 8.19
+    },
+    {
+      "od": 8.34,
+      "do": 15.98,
+      "plansza": "s02.png",
+      "tekst": "ZD420 i ZD421 to różne generacje. Mają inne głowice i inne wałki dociskowe.",
+      "tekstOd": 8.69,
+      "tekstDo": 15.83
+    },
+    {
+      "od": 15.98,
+      "do": 23.34,
+      "plansza": "s03.png",
+      "tekst": "Co więcej, nawet w ZD421 wersja termiczna, termotransferowa i z taśmą w kartridżu mają różne głowice.",
+      "tekstOd": 16.33,
+      "tekstDo": 23.19
+    },
+    {
+      "od": 23.34,
+      "do": 30.19,
+      "plansza": "s04.png",
+      "tekst": "Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji.",
+      "tekstOd": 23.69,
+      "tekstDo": 30.04
+    },
+    {
+      "od": 30.19,
+      "do": 37.81,
+      "plansza": "s05.png",
+      "tekst": "ZD420 nie ma już wsparcia Zebry. Czy ją naprawiać, czy kupić nową, zobaczysz w powiązanym filmie.",
+      "tekstOd": 30.54,
+      "tekstDo": 36.81
+    }
+  ]
+}

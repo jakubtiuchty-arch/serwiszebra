@@ -28,6 +28,9 @@ import czyszczenieGlowicy from '../../docs/youtube/czyszczenie-glowicy/sceny.jso
 import shortCzyszczenie from '../../docs/youtube/short-czyszczenie-glowicy/sceny.json'
 import skanerNieSkanuje from '../../docs/youtube/skaner-nie-skanuje/sceny.json'
 import shortSkaner from '../../docs/youtube/short-skaner-nie-wpisuje/sceny.json'
+import serwisZd420 from '../../docs/youtube/serwis-zd420-zd421/sceny.json'
+import shortZd421Reset from '../../docs/youtube/short-zd421-reset/sceny.json'
+import shortZd420Glowica from '../../docs/youtube/short-zd420-zd421-glowica/sceny.json'
 
 const FPS = 30
 
@@ -50,6 +53,7 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'RibbonOut', katalog: 'ribbon-out', dane: ribbonOut },
   { id: 'CzyszczenieGlowicy', katalog: 'czyszczenie-glowicy', dane: czyszczenieGlowicy },
   { id: 'SkanerNieSkanuje', katalog: 'skaner-nie-skanuje', dane: skanerNieSkanuje },
+  { id: 'Serwis-ZD420-ZD421', katalog: 'serwis-zd420-zd421', dane: serwisZd420 },
   { id: 'Short-KalibracjaNiePomaga', katalog: 'short-kalibracja-nie-pomaga', dane: shortKalibracja, pionowy: true },
   { id: 'Short-GK420-Dioda', katalog: 'short-gk420-dioda', dane: shortGk420Dioda, pionowy: true },
   { id: 'Short-BladyWydruk', katalog: 'short-blady-wydruk', dane: shortBladyWydruk, pionowy: true },
@@ -57,6 +61,8 @@ const FILMY: { id: string; katalog: string; dane: FilmProps['dane']; pionowy?: b
   { id: 'Short-FirmwareZebra', katalog: 'short-firmware-zebra', dane: shortFirmware, pionowy: true },
   { id: 'Short-CzyszczenieGlowicy', katalog: 'short-czyszczenie-glowicy', dane: shortCzyszczenie, pionowy: true },
   { id: 'Short-SkanerNieWpisuje', katalog: 'short-skaner-nie-wpisuje', dane: shortSkaner, pionowy: true },
+  { id: 'Short-ZD421-Reset', katalog: 'short-zd421-reset', dane: shortZd421Reset, pionowy: true },
+  { id: 'Short-ZD420-ZD421-Glowica', katalog: 'short-zd420-zd421-glowica', dane: shortZd420Glowica, pionowy: true },
 ]
 
 export const Root: React.FC = () => (

@@ -1,0 +1,55 @@
+{
+  "tytul": "Raport konfiguracji i reset Zebra ZD420 / ZD421 – 2 skróty z przycisków",
+  "uwagi": "Short do filmu Serwis-ZD420-ZD421 (5.12.2026). Kombinacje z instrukcji Zebra ZD620/ZD420 UG P1131665-01 (s. 131, 250–253) i ZD421/ZD621 UG P1123730-07 (s. 288, 295–297): raport FEED + CANCEL 2 s, reset fabryczny PAUSE + FEED przy włączaniu (bez sieci), PAUSE + FEED na włączonej = tryb diagnostyczny.",
+  "koniec": 39.52,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": {
+    "plik": "muzyka.mp3",
+    "podGlosem": 0.1,
+    "przerwa": 0.18
+  },
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 8.98,
+      "plansza": "s01.png",
+      "tekst": "Czy znasz dwa skróty z przycisków w drukarce Zebra ZD420 i ZD421? Raport konfiguracji i reset do ustawień fabrycznych.",
+      "tekstOd": 0.0,
+      "tekstDo": 8.83
+    },
+    {
+      "od": 8.98,
+      "do": 16.3,
+      "plansza": "s02.png",
+      "tekst": "Raport: przy włączonej drukarce, gdy dioda STATUS świeci na zielono, przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.",
+      "tekstOd": 9.33,
+      "tekstDo": 16.15
+    },
+    {
+      "od": 16.3,
+      "do": 23.75,
+      "plansza": "s03.png",
+      "tekst": "Reset: wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz zasilanie. Puść je, gdy świeci tylko dioda STATUS.",
+      "tekstOd": 16.65,
+      "tekstDo": 23.6
+    },
+    {
+      "od": 23.75,
+      "do": 31.91,
+      "plansza": "s04.png",
+      "tekst": "Uwaga: te same przyciski na włączonej drukarce uruchamiają tryb diagnostyczny. Po resecie ustawienia sieci zostają, a czujnik trzeba skalibrować.",
+      "tekstOd": 24.1,
+      "tekstDo": 31.76
+    },
+    {
+      "od": 31.91,
+      "do": 39.52,
+      "plansza": "s05.png",
+      "tekst": "Najczęstsze awarie i ceny napraw ZD420 i ZD421 masz w powiązanym filmie.",
+      "tekstOd": 32.26,
+      "tekstDo": 38.52
+    }
+  ]
+}

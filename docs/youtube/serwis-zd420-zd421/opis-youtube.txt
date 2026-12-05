@@ -1,0 +1,39 @@
+Najczęstsze awarie drukarek Zebra ZD420 i ZD421: drukarka nie widzi etykiet (kalibracja PAUSE + CANCEL 2 s), błąd Ribbon Out mimo założonej taśmy, blady wydruk, pionowe białe linie (zużyta głowica) i czerwona dioda przy otwartej głowicy. Raport konfiguracji: FEED + CANCEL 2 s. Reset do ustawień fabrycznych: PAUSE + FEED przytrzymane przy włączaniu zasilania (ustawienia sieci zostają). Głowice i wałki ZD420 i ZD421 nie są wymienne, a wersje d, t i c mają osobne części. Zebra zakończyła wsparcie serwisowe ZD420 w Europie 29.11.2024.
+
+🔧 AUTORYZOWANY SERWIS DRUKAREK ZEBRA ZD420 / ZD421:
+Odbiór kurierem z całej Polski, wycena przed naprawą, oryginalne części Zebra, 6 miesięcy gwarancji na wymianę głowicy:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+📖 Pełny poradnik: diagnostyka i naprawa ZD420 / ZD421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd420-zd421-diagnostyka-naprawa
+
+🛒 Oryginalne głowice do ZD421:
+https://www.serwis-zebry.pl/sklep/glowice/drukarki-biurkowe/zebra-zd421t
+🛒 Wałki dociskowe do drukarek biurkowych:
+https://www.serwis-zebry.pl/sklep/walki-dociskowe/drukarki-biurkowe
+🛒 Nowe drukarki ZD421 i ZD621:
+https://www.serwis-zebry.pl/sklep/drukarki-etykiet
+
+🎬 Filmy szczegółowe:
+• Kalibracja ZD421 / ZD621 / ZD620: https://youtu.be/f2oB_rTq1N8
+• Błąd Ribbon Out mimo taśmy: https://youtu.be/uZ9yX-PrPu0
+• Blady wydruk – 5 przyczyn: https://youtu.be/yZccBbO3CcE
+• Wymiana głowicy – cennik: https://youtu.be/mKDNDY1r8OA
+• Diody w ZD421 – 27 układów świateł: https://youtu.be/Yrt2vvnlT7w
+
+⏱️ Rozdziały:
+00:00 Serwis Zebra ZD420 / ZD421 – raport konfiguracji (FEED + CANCEL)
+00:30 1. Nie widzi etykiet – kalibracja SmartCal
+00:42 2–3. Ribbon Out mimo taśmy i blady wydruk
+01:01 4–5. Białe linie i czerwona dioda (otwarta głowica)
+01:28 Reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu)
+01:49 Części: głowica z ZD420 nie pasuje do ZD421
+02:15 Cennik napraw ZD420 / ZD421
+02:34 Naprawiać czy kupić nową? ZD420 bez wsparcia Zebry
+03:04 Zgłoszenie drukarki do serwisu
+
+💰 Ceny na planszach są poglądowe, netto, według stanu na grudzień 2026 (usługi według cennika serwisu, części i drukarki według sklepu). Wiążącą wycenę dostajesz przed naprawą.
+
+Źródła: Zebra ZD620 and ZD420 User Guide (P1131665-01), ZD421 and ZD621 Series User Guide (P1123730-07), katalogi części Zebra (Spare Parts List) ZD420 i ZD421, strona wsparcia Zebra ZD420. Zdjęcia produktów: Zebra Technologies.
+
+Autoryzowany serwis drukarek etykiet, skanerów i terminali Zebra (Zebra Premier Partner, Printer Repair Specialist) – 25 lat doświadczenia w branży AutoID.
