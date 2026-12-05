@@ -176,7 +176,7 @@ export default function DevicePurchasePanel({
   return (
     <div className="flex flex-col md:flex-row gap-4 sm:gap-6 mb-4 sm:mb-6 md:items-start">
       {/* Zdjęcie */}
-      <figure className="bg-white rounded-xl border border-gray-200 overflow-hidden md:w-80 lg:w-96 flex-shrink-0 m-0">
+      <figure className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden md:w-80 lg:w-96 flex-shrink-0 m-0">
         <div className="relative aspect-square bg-white">
           {images[foto] && (
             <Image
@@ -210,7 +210,7 @@ export default function DevicePurchasePanel({
 
       {/* Szczegóły i zakup */}
       <div className="flex-1">
-        <div className="rounded-xl border border-gray-200 bg-white p-4 sm:p-6">
+        <div className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm sm:p-6">
           <div className="flex flex-wrap items-start justify-between gap-2">
             <div className="min-w-0">
               <h1 className="text-xl font-bold tracking-tight text-gray-900 sm:text-2xl">{name}</h1>
@@ -303,12 +303,11 @@ export default function DevicePurchasePanel({
           </div>
         </div>
 
-        {/* Osobna sekcja logistyki, gwarancji i pochodzenia sprzętu — oddzielona od karty CTA,
-            dzięki czemu oba bloki optycznie wyrównują się z wysokością zdjęcia produktu po lewej. */}
-        <div className="mt-3 overflow-hidden rounded-xl border border-gray-200 bg-white">
-          <ul className="grid grid-cols-3 divide-x divide-gray-100">
-            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+        {/* Osobna sekcja logistyki, gwarancji i pochodzenia sprzętu */}
+        <div className="mt-3.5 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <ul className="grid grid-cols-3 divide-x divide-gray-200/80">
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-3.5 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-100">
                 <Image
                   src="/icons/line/dostawa.png"
                   alt=""
@@ -318,8 +317,8 @@ export default function DevicePurchasePanel({
                 />
               </span>
               <span className="min-w-0">
-                <span className="block text-xs font-semibold leading-tight text-gray-900">Dostawa 25 zł</span>
-                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">
+                <span className="block text-[13px] font-semibold leading-tight text-gray-900">Dostawa 25 zł</span>
+                <span className="mt-0.5 block text-xs leading-tight text-gray-600">
                   {mounted && maDane && termin
                     ? `do ${termin}`
                     : stockEU > 0
@@ -328,8 +327,8 @@ export default function DevicePurchasePanel({
                 </span>
               </span>
             </li>
-            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-3.5 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-100">
                 <Image
                   src="/icons/line/zwrot.png"
                   alt=""
@@ -339,17 +338,17 @@ export default function DevicePurchasePanel({
                 />
               </span>
               <span className="min-w-0">
-                <span className="block text-xs font-semibold leading-tight text-gray-900">Zwrot 14 dni</span>
+                <span className="block text-[13px] font-semibold leading-tight text-gray-900">Zwrot 14 dni</span>
                 <a
                   href="/regulamin#odstapienie"
-                  className="mt-0.5 block text-[11px] leading-tight text-gray-500 underline hover:text-gray-700"
+                  className="mt-0.5 block text-xs leading-tight text-gray-600 underline hover:text-gray-900"
                 >
                   zasady zwrotu
                 </a>
               </span>
             </li>
-            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-3.5 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-100">
                 <Image
                   src="/icons/line/gwarancja.png"
                   alt=""
@@ -361,29 +360,29 @@ export default function DevicePurchasePanel({
               <span className="min-w-0">
                 {/* Drukarki kart Zebra (PN serii ZC: ZC100, ZC300, ZC350) mają 3 lata gwarancji producenta
                     na drukarkę i głowicę; drukarki etykiet 24 miesiące */}
-                <span className="block text-xs font-semibold leading-tight text-gray-900">
+                <span className="block text-[13px] font-semibold leading-tight text-gray-900">
                   Gwarancja {gwarancja?.okres || (variants.length > 0 && variants.every(v => /^ZC\d{2}-/.test(v.pn)) ? '3 lata' : '24 mies.')}
                 </span>
-                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">
+                <span className="mt-0.5 block text-xs leading-tight text-gray-600">
                   {gwarancja?.opis || 'naprawy w naszym serwisie'}
                 </span>
               </span>
             </li>
           </ul>
 
-          {/* Uzasadnienie ceny — oficjalna dystrybucja Zebry w osobnym stonowanym pasku lub baner serwisu */}
+          {/* Uzasadnienie ceny — oficjalna dystrybucja Zebry lub baner serwisu */}
           {serwis ? (
-            <div className="border-t border-gray-100 p-3">
+            <div className="border-t border-gray-200/80 p-3">
               <BanerSerwisu rodzaj={serwis} model={model} className="mt-0" />
             </div>
           ) : (
-            <p className="flex items-center justify-center gap-2 border-t border-gray-100 bg-gray-50/80 px-4 py-2.5 text-center text-xs text-gray-600">
+            <p className="flex items-center justify-center gap-2 border-t border-gray-200/80 bg-gray-100/70 px-4 py-2 text-center text-xs font-medium text-gray-700">
               <Image
                 src="/icons/line/zebra-head.png"
                 alt=""
                 width={20}
                 height={21}
-                className="h-5 w-auto shrink-0 mix-blend-multiply opacity-85"
+                className="h-5 w-auto shrink-0 mix-blend-multiply"
               />
               <span>
                 {gwarancja?.wsparcie || 'Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy prowadzimy w naszym serwisie, na oryginalnych częściach.'}
@@ -392,25 +391,29 @@ export default function DevicePurchasePanel({
           )}
         </div>
 
+        {/* Ciemny grafitowy boks kluczowych parametrów — wyraźnie odcina się od jasnych kart wyżej
+            i spina wizualnie prawą kolumnę z ciemnym CTA oraz wyglądem urządzenia */}
         {kluczoweParametry && (
-          <div className="mt-3 overflow-hidden rounded-xl border border-gray-200 bg-white">
-            <dl className="grid grid-cols-2 divide-gray-100 sm:grid-cols-4 sm:divide-x">
+          <div className="mt-3.5 overflow-hidden rounded-xl bg-gray-900 text-white shadow-sm">
+            <dl className="grid grid-cols-2 sm:grid-cols-4 sm:divide-x sm:divide-white/10">
               {kluczoweParametry.pozycje.map((item) => (
                 <div
                   key={item.etykieta}
-                  className="border-b border-gray-100 px-4 py-3 sm:border-b-0 [&:nth-child(odd)]:border-r sm:[&:nth-child(odd)]:border-r-0 [&:nth-last-child(-n+2)]:border-b-0"
+                  className="border-b border-white/10 px-4 py-3 sm:border-b-0 [&:nth-child(odd)]:border-r sm:[&:nth-child(odd)]:border-r-0 [&:nth-last-child(-n+2)]:border-b-0"
                 >
-                  <dt className="text-[11px] font-medium text-gray-500">{item.etykieta}</dt>
-                  <dd className="mt-0.5 text-xs font-semibold text-gray-900">{item.wartosc}</dd>
+                  <dt className="text-[10px] font-semibold uppercase tracking-wider text-gray-400">
+                    {item.etykieta}
+                  </dt>
+                  <dd className="mt-1 text-sm font-bold leading-snug text-white">{item.wartosc}</dd>
                 </div>
               ))}
             </dl>
             <a
               href="#specyfikacja"
-              className="flex items-center justify-between gap-2 border-t border-gray-100 bg-gray-50/80 px-4 py-2 text-xs text-gray-600 transition hover:bg-gray-100 hover:text-gray-900"
+              className="flex items-center justify-between gap-2 border-t border-white/10 bg-gray-950/60 px-4 py-2.5 text-xs text-gray-300 transition hover:bg-gray-950 hover:text-white"
             >
               <span className="truncate">{kluczoweParametry.podsumowanie}</span>
-              <span className="shrink-0 font-medium text-gray-900">Specyfikacja ↓</span>
+              <span className="shrink-0 font-semibold text-[#A8F000]">Specyfikacja ↓</span>
             </a>
           </div>
         )}
