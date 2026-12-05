@@ -27,22 +27,22 @@
     {
       "tytul": "SE4710 czy SE55 — dobierz skaner do odległości odczytu",
       "opis": "SE4710 służy do codziennego skanowania kodów 1D/2D z ręki. SE55 Advanced Range z technologią IntelliFocus umożliwia odczyt z większej odległości i ułatwia pracę z etykietami na regałach. Nie traktuj maksymalnego zasięgu jako gwarancji odczytu każdego kodu. Do doboru przygotuj typ kodu, wielkość symbolu i odległość roboczą.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
-      "alt": "Zebra TC22 — obudowa i okno skanera widoczne pod kątem",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-4.webp",
+      "alt": "Zebra TC22 — widok górnej części obudowy z oknem skanera",
       "contain": true
     },
     {
       "tytul": "6/64 czy 8/128 GB — pamięć według wymagań aplikacji",
       "opis": "Procesor Qualcomm 5430 ma sześć rdzeni i taktowanie 2,1 GHz. Konfiguracje 6 GB RAM / 64 GB Flash oraz 8 GB RAM / 128 GB Flash pozwalają dobrać urządzenie do wymagań WMS lub ERP. Większą pamięć rozważ przy lokalnej bazie produktów, zdjęciach i kilku aplikacjach. Potwierdź też wymaganą wersję Androida — sam zapas pamięci nie zapewnia zgodności programu.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-4.webp",
-      "alt": "Zebra TC22 — boczny profil terminala",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
+      "alt": "Zebra TC22 — widok pod kątem z przyciskami bocznymi",
       "contain": true
     },
     {
       "tytul": "Wymienna bateria 3800 lub 5200 mAh",
       "opis": "TC22 występuje z akumulatorem standardowym 3800 mAh albo rozszerzonym 5200 mAh. Wybór oprzyj na długości zmiany, jasności ekranu, liczbie skanów i jakości zasięgu; pojemność nie jest obietnicą konkretnej liczby godzin pracy. Wybrane numery katalogowe mają baterię z nadajnikiem BLE do lokalizacji. Wymienny akumulator nie oznacza automatycznie wymiany bez przerwania sesji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc22-2.webp",
-      "alt": "Zebra TC22 — tylna część obudowy i komora akumulatora",
+      "alt": "Zebra TC22 — widok obudowy z przodu i z boku",
       "contain": true
     },
     {
