@@ -136,10 +136,6 @@ export default function DevicePurchasePanel({
     variants[0]?.pn ||
     ''
   const wariant = variants.find((v) => v.pn === pn)
-  /** Czy pokazana cena to naprawdę cena najtańszej wersji modelu */
-  const najtanszaWogole = variants
-    .map((v) => v.pn)
-    .sort((a, b) => (ceny(a) || Infinity) - (ceny(b) || Infinity))[0]
 
   /** Indeks zdjęcia wybranej wersji w galerii; -1, gdy wersja nie ma własnego */
   const zdjecieWersji = (p: string | null) => {
@@ -242,9 +238,9 @@ export default function DevicePurchasePanel({
                 <span>
                   {zl(brutto)} zł brutto
                   {!wybrany &&
-                    (pn === najtanszaWogole
-                      ? ' — cena najtańszej wersji'
-                      : ' — cena najtańszej dostępnej wersji')}
+                    (naStanie(pn)
+                      ? ' — cena najtańszej dostępnej wersji'
+                      : ' — cena najtańszej wersji')}
                 </span>
               </p>
             </>
