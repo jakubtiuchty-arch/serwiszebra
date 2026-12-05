@@ -531,6 +531,15 @@ export default async function TerminalPage({
               opis: 'gwarancja producenta',
               wsparcie: 'Sprzęt pochodzi z oficjalnej dystrybucji Zebra.',
             }}
+            kluczoweParametry={{
+              pozycje: [
+                { etykieta: 'Ekran', wartosc: '6″ Full HD' },
+                { etykieta: 'Łączność', wartosc: 'Wi-Fi 7 / 5G' },
+                { etykieta: 'Skaner', wartosc: 'SR500 / AC670 (30 m)' },
+                { etykieta: 'Odporność', wartosc: 'IP65 / IP68' },
+              ],
+              podsumowanie: `Android · Qualcomm Q-6690 · 6/64 lub 8/128 GB · ${product.variants.length} konfiguracji PN`,
+            }}
           />
           <TerminalSections />
           <TerminalAccessories

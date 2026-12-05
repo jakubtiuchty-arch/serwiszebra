@@ -28,6 +28,10 @@ interface Props {
   zestawStartowy?: TrescZestawu
   gwarancja?: { okres: string; opis: string; wsparcie: string }
   pokazPn?: boolean
+  kluczoweParametry?: {
+    pozycje: Array<{ etykieta: string; wartosc: string }>
+    podsumowanie: string
+  }
 }
 
 /**
@@ -59,6 +63,7 @@ export default function DeviceBuyBlock({
   zestawStartowy,
   gwarancja,
   pokazPn,
+  kluczoweParametry,
 }: Props) {
   const [wybranyPn, setWybranyPn] = useState<string | undefined>(wybranyPnStart)
 
@@ -146,6 +151,7 @@ export default function DeviceBuyBlock({
         model={model}
         gwarancja={gwarancja}
         pokazPn={pokazPn}
+        kluczoweParametry={kluczoweParametry}
       />
 
       <DeviceVariantsTable
