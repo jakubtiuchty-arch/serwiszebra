@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
-import { Loader2, ShoppingCart, Phone } from 'lucide-react'
+import { Loader2, ShoppingCart, Phone, CheckCircle2 } from 'lucide-react'
 import { terminDostawy } from '@/lib/delivery-date'
 import { trackPhoneClick } from '@/lib/analytics'
 import DeviceEnquiryModal from './DeviceEnquiryModal'
@@ -305,91 +305,112 @@ export default function DevicePurchasePanel({
           </p>
         )}
 
-        {/* Cel dotykowy 44 px — WCAG wymaga minimum 24 px, ale kciuk potrzebuje więcej */}
-        <a
-          href="#warianty"
-          className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#A8F000] px-4 font-semibold text-gray-900 transition hover:bg-[#96D800]"
-        >
-          <ShoppingCart className="h-4 w-4" />
-          <span>{wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
-        </a>
+        {/* Dwie główne ścieżki decyzji razem: primary (60%) + secondary kontrastowe grafitowe (40%).
+            Na mobile jedno pod drugim; telefon tylko na mobile jako trzecia szybka droga. */}
+        <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-5">
+          <a
+            href="#warianty"
+            className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#A8F000] px-4 text-sm font-semibold text-gray-950 transition hover:bg-[#96D800] sm:col-span-3"
+          >
+            <ShoppingCart className="h-4 w-4" />
+            <span>{wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
+          </a>
 
-        {/* Te trzy fakty MUSZĄ być przy przycisku (Baymard: 64% szuka kosztu
-            dostawy na karcie, 60% polityki zwrotów, 15% porzuca bez niej) —
-            ale jako skanowalne sygnały, nie zdania. Hasło + drobny dopisek,
-            szczegóły prawne w regulaminie, nie na karcie. */}
-        <ul className="mt-3 grid grid-cols-3 gap-2 border-t border-gray-100 pt-3 text-center">
-          <li>
-            <Image
-              src="/icons/line/dostawa.png"
-              alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
+          <div className="sm:col-span-2">
+            <DeviceEnquiryModal
+              productName={name}
+              variantPn={pn}
+              priceNetto={netto}
+              variant="dark"
             />
-            <span className="mt-1 block text-[11px] font-semibold text-gray-900">Dostawa 25 zł</span>
-            <span className="block text-[10px] text-gray-500">kurierem</span>
-          </li>
-          <li>
-            <Image
-              src="/icons/line/zwrot.png"
-              alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
-            />
-            <span className="mt-1 block text-[11px] font-semibold text-gray-900">Zwrot 14 dni</span>
-            <a
-              href="/regulamin#odstapienie"
-              className="block text-[10px] text-gray-500 underline hover:text-gray-700"
-            >
-              zasady zwrotu
-            </a>
-          </li>
-          <li>
-            <Image
-              src="/icons/line/gwarancja.png"
-              alt=""
-              width={24}
-              height={24}
-              className="mx-auto h-6 w-6"
-            />
-            {/* Drukarki kart Zebra (PN serii ZC: ZC100, ZC300, ZC350) mają 3 lata gwarancji producenta
-                na drukarkę i głowicę; drukarki etykiet 24 miesiące */}
-            <span className="mt-1 block text-[11px] font-semibold text-gray-900">Gwarancja {gwarancja?.okres || (variants.length > 0 && variants.every(v => /^ZC\d{2}-/.test(v.pn)) ? '3 lata' : '24 mies.')}</span>
-            <span className="block text-[10px] text-gray-500">{gwarancja?.opis || 'naprawy w naszym serwisie'}</span>
-          </li>
-        </ul>
-
-        {/* Uzasadnienie ceny. Część sprzedawców sprowadza Zebry od brokerów —
-            sprzęt z projektów wycenionych na inne rynki, tańszy, ale bez
-            wsparcia gwarancyjnego producenta w Polsce. Klient widzi wyłącznie
-            dwie liczby i nie wie, że porównuje różne rzeczy; to zdanie nazywa
-            różnicę, nie atakując nikogo. */}
-        {serwis ? (
-          <BanerSerwisu rodzaj={serwis} model={model} />
-        ) : (
-          <p className={`mt-3 border-t border-gray-100 pt-3 text-[11px] leading-relaxed text-gray-500 ${czyTC201 ? 'text-center' : ''}`}>
-            {gwarancja?.wsparcie || 'Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy prowadzimy w naszym serwisie, na oryginalnych częściach.'}
-          </p>
-        )}
-        </div>
-
-        {/* Pod ramką, nie w niej: zakup to jedna ścieżka, pytanie to druga.
-            Klient, który nie wie, którą wersję wybrać, potrzebuje człowieka —
-            a przy sprzęcie za kilka tysięcy to częsty przypadek. Telefon tylko
-            na telefonie, bo na desktopie `tel:` przeważnie nic nie robi. */}
-        <div className="mt-3 space-y-2">
-          <DeviceEnquiryModal productName={name} variantPn={pn} priceNetto={netto} />
+          </div>
 
           <a
             href={`tel:${TELEFON}`}
             onClick={() => trackPhoneClick('karta_urzadzenia')}
-            className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-gray-900 bg-gray-900 px-4 text-sm font-semibold text-white transition hover:bg-gray-800 sm:hidden"
+            className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:bg-gray-50 sm:hidden"
           >
-            <Phone className="h-4 w-4" />
+            <Phone className="h-4 w-4 text-gray-500" />
             Zadzwoń: 601 619 898
           </a>
+        </div>
+        </div>
+
+        {/* Osobna sekcja logistyki, gwarancji i pochodzenia sprzętu — oddzielona od karty CTA,
+            dzięki czemu oba bloki optycznie wyrównują się z wysokością zdjęcia produktu po lewej. */}
+        <div className="mt-3 overflow-hidden rounded-xl border border-gray-200 bg-white">
+          <ul className="grid grid-cols-3 divide-x divide-gray-100">
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+                <Image
+                  src="/icons/line/dostawa.png"
+                  alt=""
+                  width={24}
+                  height={24}
+                  className="h-6 w-6"
+                />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-xs font-semibold leading-tight text-gray-900">Dostawa 25 zł</span>
+                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">kurierem</span>
+              </span>
+            </li>
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+                <Image
+                  src="/icons/line/zwrot.png"
+                  alt=""
+                  width={24}
+                  height={24}
+                  className="h-6 w-6"
+                />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-xs font-semibold leading-tight text-gray-900">Zwrot 14 dni</span>
+                <a
+                  href="/regulamin#odstapienie"
+                  className="mt-0.5 block text-[11px] leading-tight text-gray-500 underline hover:text-gray-700"
+                >
+                  zasady zwrotu
+                </a>
+              </span>
+            </li>
+            <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gray-50">
+                <Image
+                  src="/icons/line/gwarancja.png"
+                  alt=""
+                  width={24}
+                  height={24}
+                  className="h-6 w-6"
+                />
+              </span>
+              <span className="min-w-0">
+                {/* Drukarki kart Zebra (PN serii ZC: ZC100, ZC300, ZC350) mają 3 lata gwarancji producenta
+                    na drukarkę i głowicę; drukarki etykiet 24 miesiące */}
+                <span className="block text-xs font-semibold leading-tight text-gray-900">
+                  Gwarancja {gwarancja?.okres || (variants.length > 0 && variants.every(v => /^ZC\d{2}-/.test(v.pn)) ? '3 lata' : '24 mies.')}
+                </span>
+                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">
+                  {gwarancja?.opis || 'naprawy w naszym serwisie'}
+                </span>
+              </span>
+            </li>
+          </ul>
+
+          {/* Uzasadnienie ceny — oficjalna dystrybucja Zebry w osobnym stonowanym pasku lub baner serwisu */}
+          {serwis ? (
+            <div className="border-t border-gray-100 p-3">
+              <BanerSerwisu rodzaj={serwis} model={model} className="mt-0" />
+            </div>
+          ) : (
+            <p className="flex items-center justify-center gap-1.5 border-t border-gray-100 bg-gray-50/80 px-4 py-2.5 text-center text-xs text-gray-600">
+              <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-green-600" aria-hidden="true" />
+              <span>
+                {gwarancja?.wsparcie || 'Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy prowadzimy w naszym serwisie, na oryginalnych częściach.'}
+              </span>
+            </p>
+          )}
         </div>
       </div>
     </div>

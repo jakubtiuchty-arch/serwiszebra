@@ -45,12 +45,19 @@ const SERWIS: Record<RodzajSerwisu, {
  * Ten sam język wizualny co baner programu głowic: ciemne tło, limonkowy akcent,
  * oficjalna plakietka Zebry na białym polu.
  */
-export default function BanerSerwisu({ rodzaj }: { rodzaj: RodzajSerwisu; model?: string | null }) {
+export default function BanerSerwisu({
+  rodzaj,
+  className = 'mt-4',
+}: {
+  rodzaj: RodzajSerwisu
+  model?: string | null
+  className?: string
+}) {
   const s = SERWIS[rodzaj]
   return (
     <Link
       href={s.href}
-      className="group relative mt-4 flex items-center gap-2.5 overflow-hidden rounded-lg bg-gray-950 px-3 py-2.5 transition hover:bg-gray-900 sm:gap-3"
+      className={`group relative flex items-center gap-2.5 overflow-hidden rounded-lg bg-gray-950 px-3 py-2.5 transition hover:bg-gray-900 sm:gap-3 ${className}`}
     >
       <span
         aria-hidden

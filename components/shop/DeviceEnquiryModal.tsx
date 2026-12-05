@@ -12,6 +12,8 @@ interface Props {
   /** Wybrany numer katalogowy — trafia do maila, żeby nie dopytywać o wersję */
   variantPn: string
   priceNetto: number
+  /** Styl przycisku otwierającego modal: domyślnie jasny, 'dark' = grafitowy kontrastowy do limonki */
+  variant?: 'light' | 'dark'
 }
 
 /**
@@ -24,7 +26,12 @@ interface Props {
  * kciuk sięga dołu ekranu, a nie środka. Pola mają 16 px czcionki — przy
  * mniejszej iOS sam przybliża stronę przy wejściu w input i układ się rozjeżdża.
  */
-export default function DeviceEnquiryModal({ productName, variantPn, priceNetto }: Props) {
+export default function DeviceEnquiryModal({
+  productName,
+  variantPn,
+  priceNetto,
+  variant = 'light',
+}: Props) {
   const [open, setOpen] = useState(false)
   const [sending, setSending] = useState(false)
   const [done, setDone] = useState(false)
@@ -136,9 +143,13 @@ export default function DeviceEnquiryModal({ productName, variantPn, priceNetto 
         ref={przyciskOtwierajacy}
         type="button"
         onClick={() => setOpen(true)}
-        className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+        className={
+          variant === 'dark'
+            ? 'flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-gray-900 px-4 text-sm font-semibold text-white transition hover:bg-gray-800'
+            : 'flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:border-gray-400 hover:bg-gray-50'
+        }
       >
-        <MessageSquare className="h-4 w-4 text-gray-500" />
+        <MessageSquare className={`h-4 w-4 ${variant === 'dark' ? 'text-[#A8F000]' : 'text-gray-500'}`} />
         Zapytaj o produkt
       </button>
 
