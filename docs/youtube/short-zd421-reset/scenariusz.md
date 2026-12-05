@@ -7,6 +7,8 @@
 
 **Wersja 2 (5.12, koncept Jakuba „Reset fabryczny i raport konfiguracji … w 2 sekundy (FEED + CANCEL oraz PAUSE + FEED)”):** nowy wstęp i plansza s01 pod tytuł. „W 2 sekundy” dotyczy tylko raportu (FEED + CANCEL 2 s) — reset to PAUSE + FEED przy włączaniu i puszczenie przycisków, gdy świeci tylko STATUS, więc trwa dłużej; stąd tytuł „Raport w 2 sekundy i reset fabryczny”. Tytuł z „raport konfiguracji w 2 sekundy” miał 107 znaków (limit YouTube 100).
 
+**Poprawki 5.12 (Jakub: „za blisko są te elementy”, „boxy z punktami mają się pojawiać, jak lektor je czyta, nie wszystkie naraz”, „po resecie też”):** odstęp 30 px pod przyciskami na s02 i s03; boksy wskakują razem z lektorem (`data-pojawia`, czasy z wyrównania słów ElevenLabs przeliczone przez tempo 1,25): s01 „Raport” 5,12 s i „Reset” 7,42 s, s03 kroki 1,02 / 2,08 / 4,1 / 5,18 s, s04 „Uwaga” 0,26 s i „Po resecie” 4,46 s od początku sceny.
+
 Unikalne skróty z filmu głównego. Reset = PAUSE + FEED **przy włączaniu** (nie na włączonej drukarce — tam to tryb diagnostyczny); bez PAUSE + FEED + CANCEL (w ZD420 tryb testowy zużywający materiał).
 
 ## Scenariusz

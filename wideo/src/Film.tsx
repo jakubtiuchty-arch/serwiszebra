@@ -30,9 +30,11 @@ const ELEM_PO_STARCIE = 1.0 // s od początku mowy do szczytu pierwszego element
 const ELEM_SKALA = 0.25 // pełne powiększenie: 1,25×
 const ELEM_CZAS_MAX = 1.3 // s jednego powiększenia (narastanie + powrót), najwyżej
 const ELEM_CZAS_MIN = 0.8
-// Element z „pojawia”: w tej chwili wskakuje (krycie 0 → 1 i skala 1,4 → 1 z lekkim odbiciem)
+// Element z „pojawia”: w tej chwili wskakuje (krycie 0 → 1 i skala → 1 z lekkim odbiciem). Skala startowa
+// zależy od szerokości: krótki napis (NIE, ~330 px) ok. 1,36×, boks na całą szerokość Shorta ok. 1,12×
 const POJAW_KRYCIE = 0.12 // s
 const POJAW_SKALA = 0.3 // s
+const pojawStart = (w: number) => 1 + Math.min(0.4, 120 / w)
 
 const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['elementy']>; mowaOd: number; mowaDo: number }> = ({
   katalog, elementy, mowaOd, mowaDo,
@@ -61,7 +63,7 @@ const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['element
               src={staticFile(`${katalog}/${e.src}`)}
               style={{
                 position: 'absolute', left: e.x, top: e.y, width: e.w, height: e.h,
-                opacity: krycie, transform: `scale(${1.4 - 0.4 * k})`, zIndex: 2,
+                opacity: krycie, transform: `scale(${pojawStart(e.w) - (pojawStart(e.w) - 1) * k})`, zIndex: 2,
               }}
             />
           )
