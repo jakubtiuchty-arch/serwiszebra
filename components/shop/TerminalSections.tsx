@@ -1,9 +1,57 @@
+import Image from 'next/image'
 import Link from 'next/link'
-import { FileText, Wrench, ExternalLink, Layers, Printer, Phone } from 'lucide-react'
-import ShopMarkdown from './ShopMarkdown'
+import {
+  FileText,
+  Wrench,
+  ExternalLink,
+  Layers,
+  Printer,
+  Phone,
+  ChevronDown,
+  ArrowRight,
+} from 'lucide-react'
 import content from '@/lib/terminal-content.json'
 
 const box = 'mb-6 scroll-mt-24 rounded-xl border border-gray-200 bg-white p-5 sm:p-7'
+
+const ZALETY = [
+  {
+    tytul: 'Ekran 6″ Full HD i procesor Qualcomm Dragonwing Q-6690',
+    opis: 'Duży, czytelny ekran 6 cali (2160 × 1080) pozwala wygodnie obsługiwać aplikacje magazynowe WMS, listy kompletacyjne i formularze bez ciągłego przewijania. Za płynną pracę systemu Android odpowiada nowy procesor Qualcomm Dragonwing Q-6690 (do 2,0 GHz), dostępny w konfiguracjach 6/64 GB oraz 8/128 GB pod bardziej rozbudowane systemy i pracę offline.',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-ekran.webp',
+    alt: 'Terminal mobilny Zebra TC201 — ekran 6 cali Full HD i nowoczesna obudowa',
+  },
+  {
+    tytul: 'Skaner dopasowany do hali: SR500 lub daleki zasięg AC670',
+    opis: 'Do codziennego, szybkiego odczytu kodów 1D/2D z ręki podczas przyjęć, pakowania i inwentaryzacji służy standardowy moduł SR500. Gdy operatorzy skanują etykiety na wysokich regałach lub z wózka widłowego, wybierz wariant z modułem dalekiego zasięgu AC670 (do 30 m wg producenta). W ofercie jest też konfiguracja bez skanera (TC201G-3N306BA00-A6).',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-skaner-v2.webp',
+    alt: 'Zbliżenie na wbudowany moduł skanera kodów 1D/2D w terminalu Zebra TC201',
+  },
+  {
+    tytul: 'Wi-Fi 7 w magazynie, 5G w terenie',
+    opis: 'Zebra TC201 występuje w dwóch rodzinach łączności: WLAN (Wi-Fi 7, numery PN TC2010-*) do pracy wewnątrz magazynu i sklepu oraz WWAN (5G + Wi-Fi 7, PN TC201G-*) dla kurierów, serwisantów i pracy na placu składowym. Wszystkie 13 wersji wyposażono w Bluetooth 6.0 do sprawnego parowania z drukarkami mobilnymi i akcesoriami.',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-lacznosc.webp',
+    alt: 'Kurier z terminalem mobilnym Zebra TC201 z łącznością 5G przy rampie załadunkowej',
+  },
+  {
+    tytul: 'Wymienna bateria 3800 lub 5200 mAh i funkcja hot swap',
+    opis: 'Akumulatory serii BTRY-TC2L pozwalają dopasować czas pracy do długości zmiany — 3800 mAh na standardowy dzień lub 5200 mAh przy intensywnym skanowaniu. W konfiguracjach z funkcją hot swap (TC2010-083P4BA11-A6 i TC201G-383P4BA11-A6) wymienisz rozładowaną baterię bez wyłączania terminala i bez przerywania sesji w aplikacji WMS.',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-bateria.webp',
+    alt: 'Zebra TC201 z wymiennym akumulatorem BTRY-TC2L 3800 / 5200 mAh',
+  },
+  {
+    tytul: 'Odporność IP65 / IP68 na kurz, wilgoć i mróz',
+    opis: 'Uszczelniona obudowa spełnia normy IP65 i IP68 oraz pracuje w szerokim zakresie temperatur od −20°C do +50°C. Terminal bez problemu radzi sobie w zapylonych halach, na rampach rozładunkowych i w deszczu na placu — zaprojektowany do wieloletniej pracy zmianowej, a nie delikatnego traktowania jak konsumencki smartfon.',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-odpornosc.webp',
+    alt: 'Wzmocniony terminal Zebra TC201 odporny na wodę i kurz w standardzie IP65/IP68',
+  },
+  {
+    tytul: 'Zgodność z akcesoriami TC22/TC27 i gotowość pod WMS',
+    opis: 'Firmy rozbudowujące flotę po TC22 i TC27 wykorzystają 53 z 95 akcesoriów — w tym akumulatory BTRY-TC2L, uchwyt pistoletowy TRG-TC2L-SNP1-01, pasek na dłoń i kaburę. Dedykowane do TC201 są stacje dokujące serii CRD-TCVT*, osłona SG-TCVT-BOOT-01 oraz szkło ekranu. Wbudowany Zebra DataWedge przekazuje skan prosto do WMS/ERP jako wpis klawiatury lub Android Intent.',
+    obraz: '/sklep_photo/urzadzenia/tc201-opis-akcesoria-v2.webp',
+    alt: 'Oryginalna stacja dokująca CRD-TCVT-1D i osłona ochronna SG-TCVT-BOOT-01 do Zebra TC201',
+  },
+]
 
 export default function TerminalSections() {
   const { product } = content
@@ -11,100 +59,53 @@ export default function TerminalSections() {
   return (
     <>
       <section id="opis" aria-labelledby="opis-heading" className={box}>
-        <h2 id="opis-heading" className="mb-4 text-xl font-bold text-gray-900">
-          Terminal mobilny Zebra TC201 — opis i dobór konfiguracji
+        <h2 id="opis-heading" className="mb-5 text-lg font-bold tracking-tight text-gray-900 sm:text-xl">
+          Najważniejsze funkcje i zalety Zebra TC201
         </h2>
 
-        {/* Atomowe fakty „W skrócie” — każdy punkt broni się samodzielnie przy cytowaniu przez AI */}
-        <div className="mb-5 rounded-xl border border-gray-200 bg-gray-50 p-4 sm:p-5">
-          <h3 className="text-sm font-semibold text-gray-900">W skrócie — kluczowe fakty o Zebra TC201</h3>
-          <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-gray-700">
-            {product.highlights.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="max-w-3xl">
-          <ShopMarkdown text={product.intro} />
-        </div>
-
-        {/* Matryca scenariusz -> konkretny PN */}
-        <div className="mt-6 border-t border-gray-100 pt-5">
-          <h3 className="mb-3 text-base font-semibold text-gray-900">
-            Którą konfigurację Zebra TC201 wybrać?
-          </h3>
-          <div className="grid gap-3 md:grid-cols-2">
-            {product.scenarios.map((sc) => (
+        {/* Naprzemienny układ wizualny (tekst ↔ zdjęcie), spokojny rytm bez ścian tekstu i tabelek */}
+        <div className="space-y-4 sm:space-y-5">
+          {ZALETY.map((z, i) => {
+            const obrazPoLewej = i % 2 === 1
+            return (
               <div
-                key={sc.pn}
-                className="flex flex-col rounded-xl border border-gray-200 p-4"
+                key={z.tytul}
+                className="grid items-stretch gap-4 sm:gap-5 md:grid-cols-12"
               >
-                <p className="text-sm font-semibold text-gray-900">{sc.title}</p>
-                <p className="mt-1 font-mono text-xs font-medium text-blue-700">
-                  <Link
-                    href={`${product.path}?pn=${encodeURIComponent(sc.pn)}#warianty`}
-                    className="underline decoration-blue-200 underline-offset-2 hover:text-blue-900"
-                  >
-                    {sc.pn}
-                  </Link>
-                  <span className="font-sans font-normal text-gray-500"> · {sc.label}</span>
-                </p>
-                <p className="mt-2 text-xs leading-relaxed text-gray-700 sm:text-sm">{sc.text}</p>
+                <div
+                  className={`flex flex-col justify-center rounded-2xl bg-gray-50 p-6 sm:p-8 md:col-span-7 ${
+                    obrazPoLewej ? 'md:order-2' : 'md:order-1'
+                  }`}
+                >
+                  <h3 className="text-base font-bold leading-snug text-gray-900 sm:text-lg">
+                    {z.tytul}
+                  </h3>
+                  <p className="mt-2.5 text-justify text-sm leading-relaxed text-gray-600">
+                    {z.opis}
+                  </p>
+                </div>
+
+                <div
+                  className={`relative aspect-[4/3] overflow-hidden rounded-2xl bg-gray-900 md:col-span-5 md:aspect-auto md:min-h-[240px] ${
+                    obrazPoLewej ? 'md:order-1' : 'md:order-2'
+                  }`}
+                >
+                  <Image
+                    src={z.obraz}
+                    alt={z.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 420px"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="mt-6 grid gap-6 md:grid-cols-2">
-          {product.description_sections.map((section) => (
-            <div key={section.title} className="min-w-0 border-t border-gray-100 pt-5">
-              <h3 className="mb-3 text-base font-semibold text-gray-900">{section.title}</h3>
-              <ShopMarkdown text={section.text} />
-            </div>
-          ))}
-        </div>
-
-        {/* Porównanie z poprzednikiem TC22 / TC27 oraz zgodność akcesoriów */}
-        <div className="mt-6 border-t border-gray-100 pt-5">
-          <h3 className="mb-2 text-base font-semibold text-gray-900">
-            {product.tc22_comparison.heading}
-          </h3>
-          <p className="mb-4 max-w-3xl text-sm leading-relaxed text-gray-700">
-            {product.tc22_comparison.intro}
-          </p>
-          <div className="overflow-x-auto rounded-lg border border-gray-200">
-            <table className="w-full text-left text-xs sm:text-sm">
-              <caption className="sr-only">
-                Zgodność akcesoriów między Zebra TC22 / TC27 a Zebra TC201
-              </caption>
-              <thead>
-                <tr className="bg-gray-50">
-                  <th className="px-3 py-2.5 font-semibold text-gray-900">Grupa akcesoriów</th>
-                  <th className="px-3 py-2.5 font-semibold text-gray-900">Zgodność</th>
-                  <th className="px-3 py-2.5 font-semibold text-gray-900">Konkretne serie i numery PN</th>
-                </tr>
-              </thead>
-              <tbody>
-                {product.tc22_comparison.rows.map((row) => (
-                  <tr key={row.area} className="border-t border-gray-100">
-                    <th scope="row" className="px-3 py-2.5 align-top font-medium text-gray-900">
-                      {row.area}
-                    </th>
-                    <td className="px-3 py-2.5 align-top font-medium text-gray-800">
-                      {row.compatibility}
-                    </td>
-                    <td className="px-3 py-2.5 align-top text-gray-700">{row.details}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+            )
+          })}
         </div>
       </section>
 
       <section id="specyfikacja" aria-labelledby="specyfikacja-heading" className={box}>
-        <h2 id="specyfikacja-heading" className="mb-4 text-xl font-bold text-gray-900">
+        <h2 id="specyfikacja-heading" className="mb-4 text-lg font-bold text-gray-900 sm:text-xl">
           Specyfikacja techniczna Zebra TC201
         </h2>
         <table className="w-full table-fixed text-left text-sm">
@@ -114,11 +115,11 @@ export default function TerminalSections() {
               <tr key={spec.name} className="border-b border-gray-100 last:border-0 even:bg-gray-50">
                 <th
                   scope="row"
-                  className="w-[38%] break-words px-3 py-3 align-top font-medium text-gray-600 sm:w-1/3"
+                  className="w-[38%] break-words px-3 py-2.5 align-top font-medium text-gray-600 sm:w-1/3"
                 >
                   {spec.name}
                 </th>
-                <td className="break-words px-3 py-3 text-gray-900">{spec.value}</td>
+                <td className="break-words px-3 py-2.5 text-gray-900">{spec.value}</td>
               </tr>
             ))}
           </tbody>
@@ -145,18 +146,14 @@ export default function TerminalSections() {
 export function TerminalDocumentation() {
   return (
     <section id="dokumentacja" aria-labelledby="dokumentacja-heading" className={box}>
-      <h2 id="dokumentacja-heading" className="mb-2 text-xl font-bold text-gray-900">
+      <h2 id="dokumentacja-heading" className="mb-3.5 text-lg font-bold text-gray-900 sm:text-xl">
         Dokumentacja, wsparcie i serwis Zebra TC201
       </h2>
-      <p className="mb-4 max-w-3xl text-sm leading-relaxed text-gray-600">
-        Skorzystaj z instrukcji obsługi, dokumentacji DataWedge i wsparcia technicznego
-        autoryzowanego serwisu TAKMA przed wdrożeniem floty lub doborem drukarek.
-      </p>
-      <ul className="grid list-none grid-cols-1 gap-2.5 p-0 sm:grid-cols-2">
+      <ul className="grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
         <li>
           <Link
             href="/instrukcje/zebra-tc201"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <FileText className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Instrukcja obsługi Zebra TC201</span>
@@ -165,7 +162,7 @@ export function TerminalDocumentation() {
         <li>
           <Link
             href="/serwis-terminali-zebra"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <Wrench className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Serwis terminali mobilnych Zebra (kurier 24h)</span>
@@ -174,7 +171,7 @@ export function TerminalDocumentation() {
         <li>
           <Link
             href="/sklep/terminale-mobilne"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <Layers className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Kategoria: Terminale mobilne Zebra</span>
@@ -183,7 +180,7 @@ export function TerminalDocumentation() {
         <li>
           <Link
             href="/sklep/drukarki-etykiet/mobilne"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <Printer className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Mobilne drukarki etykiet Zebra (seria ZQ)</span>
@@ -194,7 +191,7 @@ export function TerminalDocumentation() {
             href="https://www.zebra.com/us/en/products/mobile-computers/handheld/tc2x-series/tc201.html"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <ExternalLink className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Oficjalna strona Zebra Technologies — TC201</span>
@@ -205,7 +202,7 @@ export function TerminalDocumentation() {
             href="https://techdocs.zebra.com/datawedge/latest/guide/programmers-guides/how-do-i/"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[52px] items-center gap-3 rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            className="flex min-h-[44px] items-center gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
           >
             <ExternalLink className="h-4 w-4 shrink-0 text-gray-400" />
             <span>Dokumentacja Zebra DataWedge (WMS / ERP)</span>
@@ -214,15 +211,13 @@ export function TerminalDocumentation() {
         <li className="sm:col-span-2">
           <Link
             href="/kontakt"
-            className="flex min-h-[52px] items-center justify-between gap-3 rounded-lg border border-gray-200 bg-gray-50 px-4 py-2.5 text-sm font-medium text-gray-900 transition hover:border-gray-400"
+            className="flex min-h-[44px] items-center justify-between gap-3 rounded-lg border border-gray-200 bg-gray-50 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400"
           >
-            <span className="flex items-center gap-3">
+            <span className="flex items-center gap-2.5">
               <Phone className="h-4 w-4 shrink-0 text-gray-500" />
               <span>Dobór konfiguracji PN, testy zgodności z WMS i wycena floty — skontaktuj się z TAKMA</span>
             </span>
-            <span aria-hidden="true" className="text-gray-400">
-              →
-            </span>
+            <ArrowRight className="h-4 w-4 shrink-0 text-gray-400" aria-hidden="true" />
           </Link>
         </li>
       </ul>
@@ -237,15 +232,23 @@ export function TerminalFaq({
 }) {
   return (
     <section id="faq" aria-labelledby="faq-heading" className={box}>
-      <h2 id="faq-heading" className="mb-4 text-xl font-bold text-gray-900">
+      <h2 id="faq-heading" className="mb-3 text-lg font-bold text-gray-900 sm:text-xl">
         FAQ — najczęstsze pytania o Zebra TC201
       </h2>
+      {/* Natywne <details> = 100% odpowiedzi w SSR HTML dla Google i crawlerów AI,
+          a jednocześnie zwarta, czytelna lista pytań bez ściany tekstu */}
       <div className="divide-y divide-gray-100">
-        {items.map((item) => (
-          <div key={item.question} className="py-4 first:pt-0 last:pb-0">
-            <h3 className="text-sm font-semibold text-gray-900">{item.question}</h3>
-            <p className="mt-1.5 max-w-3xl text-sm leading-relaxed text-gray-700">{item.answer}</p>
-          </div>
+        {items.map((item, i) => (
+          <details key={item.question} open={i === 0} className="group py-3 first:pt-1 last:pb-0">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-gray-900 [&::-webkit-details-marker]:hidden">
+              <h3 className="text-sm font-semibold text-gray-900">{item.question}</h3>
+              <ChevronDown
+                className="h-4 w-4 shrink-0 text-gray-400 transition-transform group-open:rotate-180"
+                aria-hidden="true"
+              />
+            </summary>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-gray-700">{item.answer}</p>
+          </details>
         ))}
       </div>
     </section>

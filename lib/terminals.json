@@ -4,9 +4,12 @@
     "model": "TC201",
     "name": "Terminal mobilny Zebra TC201",
     "images": [
-      "/sklep_photo/urzadzenia/tc201_1.webp",
-      "/sklep_photo/urzadzenia/tc201_3.webp",
-      "/sklep_photo/urzadzenia/tc201_4.webp"
+      "/sklep_photo/urzadzenia/zebra-tc201-front.webp",
+      "/sklep_photo/urzadzenia/zebra-tc201-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc201-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc201-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc201-4.webp",
+      "/sklep_photo/urzadzenia/zebra-tc201-5.webp"
     ],
     "variants": [
       {

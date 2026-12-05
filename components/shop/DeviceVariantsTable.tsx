@@ -513,29 +513,28 @@ export default function DeviceVariantsTable({
         })}
       </ul>
 
-      {terminal && <div className="hidden xl:block">
-        <table className="w-full table-fixed text-sm">
+      {terminal && <div className="hidden overflow-x-auto xl:block">
+        <table className="w-full text-[13px]">
           <caption className="sr-only">Warianty Zebra {name.replace(/^.*Zebra /, '')} — konfiguracja, cena i dostępność</caption>
-          <colgroup><col className="w-[21%]" /><col className="w-[9%]" /><col className="w-[8%]" /><col className="w-[6.5%]" /><col className="w-[8%]" /><col className="w-[11%]" /><col className="w-[11.5%]" /><col className="w-[12.5%]" /><col className="w-[12.5%]" /></colgroup>
           <thead><tr className="border-b border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600">
-            <th scope="col" className="px-3 py-2.5">Part Number</th>
-            {kolumnyCech.map(nazwa => <th key={nazwa} scope="col" className="px-2 py-2.5"><span className="inline-flex items-center gap-1">{nazwa}{OPISY_CECH[nazwa] && <Podpowiedz label={`Co oznacza: ${nazwa}?`} wyjasnienie={zawezWyjasnienie(OPISY_CECH[nazwa], wartosciCechy(nazwa))} />}</span></th>)}
-            <th scope="col" className="px-2 py-2.5">Cena netto</th>
-            <th scope="col" className="px-2 py-2.5"><span className="inline-flex items-center gap-1">Dostępność<Podpowiedz label="Co oznaczają stany dostępności?" wyjasnienie={WYJASNIENIE_DOSTEPNOSC} /></span></th>
-            <th scope="col" className="px-3 py-2.5 text-center">Akcja</th>
+            <th scope="col" className="whitespace-nowrap px-2.5 py-2.5">Part Number</th>
+            {kolumnyCech.map(nazwa => <th key={nazwa} scope="col" className="whitespace-nowrap px-2 py-2.5"><span className="inline-flex items-center gap-1">{nazwa}{OPISY_CECH[nazwa] && <Podpowiedz label={`Co oznacza: ${nazwa}?`} wyjasnienie={zawezWyjasnienie(OPISY_CECH[nazwa], wartosciCechy(nazwa))} />}</span></th>)}
+            <th scope="col" className="whitespace-nowrap px-2 py-2.5">Cena netto</th>
+            <th scope="col" className="whitespace-nowrap px-2 py-2.5"><span className="inline-flex items-center gap-1">Dostępność<Podpowiedz label="Co oznaczają stany dostępności?" wyjasnienie={WYJASNIENIE_DOSTEPNOSC} /></span></th>
+            <th scope="col" className="whitespace-nowrap px-2.5 py-2.5 text-center">Akcja</th>
           </tr></thead>
           <tbody>{doPokazania.map(v => {
             const s = stany[v.pn]
             const wyrozniony = v.pn === wybranyPn
             return <tr key={v.pn} {...(wyrozniony ? { [ZNACZNIK]: 'true' } : {})} onClick={() => onWybierz?.(v.pn)} className={`cursor-pointer border-b border-gray-100 last:border-0 hover:bg-gray-50 ${wyrozniony ? 'bg-blue-50/70' : ''}`}>
-              <td className="px-3 py-3"><label className="flex cursor-pointer items-center gap-2.5 whitespace-nowrap">
+              <td className="px-2.5 py-3"><label className="flex cursor-pointer items-center gap-2 whitespace-nowrap">
                 <input type="radio" name="wariant-terminal" checked={wyrozniony} onChange={() => onWybierz?.(v.pn)} onClick={e => e.stopPropagation()} aria-label={`Wybierz wersję ${v.pn}`} className="h-4 w-4 shrink-0 accent-blue-600" />
-                <span className="font-mono text-sm font-semibold text-gray-900">{v.pn}</span>
-              </label>{wyrozniony && <span className="ml-[26px] mt-1 inline-block rounded-full bg-blue-600 px-2 py-0.5 text-[10px] font-semibold text-white">wybrana wersja</span>}</td>
-              {kolumnyCech.map(nazwa => <td key={nazwa} className="break-words px-2 py-3 text-gray-700">{v.cechy?.[nazwa] || <span className="text-gray-400">—</span>}</td>)}
-              <td className="px-2 py-3 font-semibold text-gray-900">{!s ? '…' : s.netto > 0 ? <span className="whitespace-nowrap">{zl(s.netto)} zł</span> : 'Wycena indywidualna'}</td>
-              <td className="px-2 py-3 text-gray-600"><Magazyn s={s} /></td>
-              <td className="px-3 py-3 text-center"><PrzyciskWariantu v={v} /></td>
+                <span className="font-mono text-[13px] font-semibold text-gray-900">{v.pn}</span>
+              </label>{wyrozniony && <span className="ml-6 mt-1 inline-block rounded-full bg-blue-600 px-2 py-0.5 text-[10px] font-semibold text-white">wybrana wersja</span>}</td>
+              {kolumnyCech.map(nazwa => <td key={nazwa} className={`px-2 py-3 text-gray-700 ${nazwa === 'Opcje' ? '' : 'whitespace-nowrap'}`}>{v.cechy?.[nazwa] || <span className="text-gray-400">—</span>}</td>)}
+              <td className="whitespace-nowrap px-2 py-3 font-semibold text-gray-900">{!s ? '…' : s.netto > 0 ? `${zl(s.netto)} zł` : 'Wycena indywidualna'}</td>
+              <td className="whitespace-nowrap px-2 py-3 text-gray-600"><Magazyn s={s} /></td>
+              <td className="whitespace-nowrap px-2.5 py-3 text-center"><PrzyciskWariantu v={v} /></td>
             </tr>
           })}</tbody>
         </table>

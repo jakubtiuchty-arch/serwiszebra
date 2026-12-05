@@ -14,7 +14,7 @@ import { pobierzStany, stanDlaPN, type StanSerwerowy } from '@/lib/stock-server'
 
 const SITE = 'https://www.serwis-zebry.pl'
 const URL = SITE + content.category.path
-const OG_IMAGE = SITE + '/sklep_photo/urzadzenia/tc201_1.webp'
+const OG_IMAGE = SITE + '/sklep_photo/urzadzenia/zebra-tc201-front.webp'
 
 /**
  * ISR co 5 min zamiast `force-dynamic`: ogranicza TTFB i ryzyko timeoutów dla

@@ -138,7 +138,7 @@ export const Podpowiedz = ({ label, wyjasnienie }: { label: string; wyjasnienie:
           onMouseLeave={ukryjZwloka}
           onClick={(e) => e.stopPropagation()}
           style={{ top: pozycja.top, left: pozycja.left, width: pozycja.szer }}
-          className="fixed z-50 rounded-lg bg-gray-900 px-3 py-2 text-left text-xs font-normal normal-case leading-relaxed text-white shadow-lg"
+          className="fixed z-50 whitespace-normal break-words rounded-lg bg-gray-900 px-3 py-2 text-left text-xs font-normal normal-case leading-relaxed text-white shadow-lg"
         >
           <TrescPodpowiedzi w={wyjasnienie} />
         </span>

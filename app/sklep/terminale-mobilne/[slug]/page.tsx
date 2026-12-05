@@ -230,7 +230,7 @@ export async function generateMetadata({
       type: 'website',
       siteName: 'TAKMA — Autoryzowany Serwis Zebra',
       locale: 'pl_PL',
-      images: [{ url: image, width: 1200, height: 1200, alt: product.name }],
+      images: [{ url: image, width: 900, height: 900, alt: product.name }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -490,8 +490,8 @@ export default async function TerminalPage({
           { label: product.name, href: content.category.path + '/' + product.slug },
         ]}
       />
-      <nav aria-label="Sekcje strony" className="border-b bg-white">
-        <div className="mx-auto flex max-w-6xl items-center gap-1 overflow-x-auto px-4 py-2.5 text-xs sm:justify-center sm:gap-2">
+      <nav aria-label="Sekcje strony" className="border-b border-gray-200 bg-white">
+        <div className="mx-auto flex max-w-5xl items-center gap-1 overflow-x-auto px-4 py-2 sm:justify-center">
           {[
             ['#warianty', 'Wersje i ceny'],
             ['#opis', 'Opis i dobór'],
@@ -504,7 +504,7 @@ export default async function TerminalPage({
             <a
               key={href}
               href={href}
-              className="whitespace-nowrap rounded-lg px-3 py-1.5 font-medium text-gray-700 hover:bg-gray-100"
+              className="whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-medium text-gray-600 transition hover:bg-gray-100 hover:text-gray-900"
             >
               {label}
             </a>
@@ -512,7 +512,7 @@ export default async function TerminalPage({
         </div>
       </nav>
       <main id="main-content" className="min-h-screen bg-gray-50">
-        <article className="mx-auto max-w-7xl px-4 py-5 sm:py-7">
+        <article className="mx-auto max-w-5xl px-4 py-4 sm:py-6">
           <DeviceBuyBlock
             productId={product.id}
             name={product.name}
@@ -524,21 +524,12 @@ export default async function TerminalPage({
             stanyPoczatkowe={initialStock}
             wybranyPnStart={selectedPn}
             rekomendowanyPn={content.product.recommended_pn}
+            serwis="terminale"
             model={product.model}
-            pokazPn={false}
             gwarancja={{
               okres: '12 mies.',
               opis: 'gwarancja producenta',
               wsparcie: 'Sprzęt pochodzi z oficjalnej dystrybucji Zebra.',
-            }}
-            kluczoweParametry={{
-              pozycje: [
-                { etykieta: 'Ekran', wartosc: '6″ Full HD' },
-                { etykieta: 'Łączność', wartosc: 'Wi-Fi 7 / 5G' },
-                { etykieta: 'Skaner', wartosc: 'SR500 / AC670 (30 m)' },
-                { etykieta: 'Odporność', wartosc: 'IP65 / IP68' },
-              ],
-              podsumowanie: `Android · Qualcomm Q-6690 · 6/64 lub 8/128 GB · ${product.variants.length} konfiguracji PN`,
             }}
           />
           <TerminalSections />
