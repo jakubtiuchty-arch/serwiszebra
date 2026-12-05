@@ -1,35 +1,35 @@
 1
-00:00:00,000 --> 00:00:04,856
-Czy znasz dwa skróty z przycisków w drukarce Zebra ZD420 i ZD421?
+00:00:00,000 --> 00:00:05,781
+Czy wiesz, jak w drukarce Zebra ZD420 i ZD421 wydrukować raport konfiguracji w dwie
 
 2
-00:00:04,906 --> 00:00:08,780
-Raport konfiguracji i reset do ustawień fabrycznych.
+00:00:05,831 --> 00:00:08,100
+sekundy i zrobić reset fabryczny?
 
 3
-00:00:09,330 --> 00:00:12,875
+00:00:08,650 --> 00:00:12,190
 Raport: przy włączonej drukarce, gdy dioda STATUS świeci na zielono,
 
 4
-00:00:12,925 --> 00:00:16,100
+00:00:12,240 --> 00:00:15,410
 przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
 
 5
-00:00:16,650 --> 00:00:21,253
+00:00:15,960 --> 00:00:20,556
 Reset: wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz zasilanie.
 
 6
-00:00:21,303 --> 00:00:23,550
+00:00:20,606 --> 00:00:22,850
 Puść je, gdy świeci tylko dioda STATUS.
 
 7
-00:00:24,100 --> 00:00:28,199
+00:00:23,400 --> 00:00:27,488
 Uwaga: te same przyciski na włączonej drukarce uruchamiają tryb diagnostyczny.
 
 8
-00:00:28,249 --> 00:00:31,710
+00:00:27,538 --> 00:00:30,990
 Po resecie ustawienia sieci zostają, a czujnik trzeba skalibrować.
 
 9
-00:00:32,260 --> 00:00:38,470
+00:00:31,540 --> 00:00:37,720
 Najczęstsze awarie i ceny napraw ZD420 i ZD421 masz w powiązanym filmie.

@@ -1,7 +1,7 @@
 {
   "tytul": "Czy głowica z Zebra ZD420 pasuje do ZD421?",
   "uwagi": "Short do filmu Serwis-ZD420-ZD421 (5.12.2026). Numery części z katalogów Zebra (Spare Parts List) ZD420t/d/c i ZD421t/d/c; status ZD420 ze strony wsparcia Zebry (EMEA: koniec wsparcia 29.11.2024).",
-  "koniec": 37.81,
+  "koniec": 53.25,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
   "glosnoscLektora": -14.0,
@@ -13,43 +13,51 @@
   "sceny": [
     {
       "od": 0.0,
-      "do": 8.34,
+      "do": 8.71,
       "plansza": "s01.png",
-      "tekst": "Czy głowica z drukarki Zebra ZD420 pasuje do ZD421? Nie, i to nie jedyna pułapka przy zamawianiu części.",
+      "tekst": "Czy głowica z Zebra ZD420 pasuje do ZD421 i czy jej wymiana się opłaca? Na pierwsze pytanie odpowiedź brzmi: nie.",
       "tekstOd": 0.0,
-      "tekstDo": 8.19
+      "tekstDo": 8.56
     },
     {
-      "od": 8.34,
-      "do": 15.98,
+      "od": 8.71,
+      "do": 16.34,
       "plansza": "s02.png",
       "tekst": "ZD420 i ZD421 to różne generacje. Mają inne głowice i inne wałki dociskowe.",
-      "tekstOd": 8.69,
-      "tekstDo": 15.83
+      "tekstOd": 9.06,
+      "tekstDo": 16.19
     },
     {
-      "od": 15.98,
-      "do": 23.34,
+      "od": 16.34,
+      "do": 23.7,
       "plansza": "s03.png",
       "tekst": "Co więcej, nawet w ZD421 wersja termiczna, termotransferowa i z taśmą w kartridżu mają różne głowice.",
-      "tekstOd": 16.33,
-      "tekstDo": 23.19
+      "tekstOd": 16.69,
+      "tekstDo": 23.55
     },
     {
-      "od": 23.34,
-      "do": 30.19,
+      "od": 23.7,
+      "do": 30.51,
       "plansza": "s04.png",
       "tekst": "Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji.",
-      "tekstOd": 23.69,
-      "tekstDo": 30.04
+      "tekstOd": 24.05,
+      "tekstDo": 30.36
     },
     {
-      "od": 30.19,
-      "do": 37.81,
+      "od": 30.51,
+      "do": 40.29,
       "plansza": "s05.png",
-      "tekst": "ZD420 nie ma już wsparcia Zebry. Czy ją naprawiać, czy kupić nową, zobaczysz w powiązanym filmie.",
-      "tekstOd": 30.54,
-      "tekstDo": 36.81
+      "tekst": "Czy to się opłaca? Wymiana głowicy 203 dpi w serwisie kosztuje mniej niż połowę ceny nowej ZD421. Jeśli reszta drukarki jest sprawna, naprawiaj.",
+      "tekstOd": 30.86,
+      "tekstDo": 40.14
+    },
+    {
+      "od": 40.29,
+      "do": 53.25,
+      "plansza": "s06.png",
+      "tekst": "Ale ZD420 nie ma już wsparcia Zebry, więc przy kilku usterkach naraz lepiej kupić nową ZD421. Głowice i nowe drukarki znajdziesz w naszym sklepie na serwis-zebry.pl.",
+      "tekstOd": 40.64,
+      "tekstDo": 52.25
     }
   ]
 }
