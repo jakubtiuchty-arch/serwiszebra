@@ -69,14 +69,10 @@ function chipyTerminala(variants: Variant[]): string[] {
       .map((v) => v.cechy['Skaner'] || '')
       .filter((s) => s && !/^brak$/i.test(s))
   )
-  const pamiec = unique(variants.map((v) => v.cechy['Pamięć'] || ''))
-  const bateria = unique(variants.map((v) => v.cechy['Bateria'] || ''))
 
   return [
-    'Android',
     lacznosc,
     skanery.length ? skanery.join(' / ') : '',
-    pamiec.length ? pamiec.join(' · ') : bateria.join(' · '),
   ].filter(Boolean)
 }
 
