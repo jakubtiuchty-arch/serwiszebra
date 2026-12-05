@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
-import { Loader2, ShoppingCart, Phone, CheckCircle2 } from 'lucide-react'
+import { Loader2, ShoppingCart, Phone } from 'lucide-react'
 import { terminDostawy } from '@/lib/delivery-date'
 import { trackPhoneClick } from '@/lib/analytics'
 import DeviceEnquiryModal from './DeviceEnquiryModal'
@@ -404,8 +404,14 @@ export default function DevicePurchasePanel({
               <BanerSerwisu rodzaj={serwis} model={model} className="mt-0" />
             </div>
           ) : (
-            <p className="flex items-center justify-center gap-1.5 border-t border-gray-100 bg-gray-50/80 px-4 py-2.5 text-center text-xs text-gray-600">
-              <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-green-600" aria-hidden="true" />
+            <p className="flex items-center justify-center gap-2 border-t border-gray-100 bg-gray-50/80 px-4 py-2.5 text-center text-xs text-gray-600">
+              <Image
+                src="/icons/line/zebra-head.png"
+                alt=""
+                width={20}
+                height={21}
+                className="h-5 w-auto shrink-0 mix-blend-multiply opacity-85"
+              />
               <span>
                 {gwarancja?.wsparcie || 'Sprzęt pochodzi z oficjalnej dystrybucji Zebry. Gwarancję i późniejsze naprawy prowadzimy w naszym serwisie, na oryginalnych częściach.'}
               </span>
