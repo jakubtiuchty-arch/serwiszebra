@@ -205,131 +205,100 @@ export default function DevicePurchasePanel({
       {/* Szczegóły i zakup */}
       <div className="flex-1">
         <div className="rounded-xl border border-gray-200 bg-white p-4 sm:p-6">
-        <h1 className={`text-lg sm:text-xl font-semibold text-gray-900 ${pokazPn || wybrany ? 'mb-1 sm:mb-1.5' : 'mb-4'}`}>{name}</h1>
-        {pokazPn ? <p className="text-xs text-gray-500 mb-4">
-          PN: <span className="font-mono font-medium text-gray-600">{pn}</span>
-          {wybrany && wariant?.label ? ` — wersja ${wariant.label}` : ''}
-        </p> : wybrany && wariant?.label ? <p className="text-xs text-gray-500 mb-4">PN: <span className="font-mono font-medium text-gray-600">{pn}</span> — {wariant.label}</p> : null}
-
-        {/* Cena */}
-        <div className="mb-1">
-          {loading ? (
-            <div className="flex items-center gap-2 py-1 text-sm text-gray-500">
-              <Loader2 className="h-4 w-4 animate-spin" />
-              Sprawdzam cenę…
+          <div className="flex flex-wrap items-start justify-between gap-2">
+            <div className="min-w-0">
+              <h1 className="text-xl font-bold tracking-tight text-gray-900 sm:text-2xl">{name}</h1>
+              {pokazPn ? (
+                <p className="mt-1 text-xs text-gray-500">
+                  PN: <span className="font-mono font-medium text-gray-600">{pn}</span>
+                  {wybrany && wariant?.label ? ` — wersja ${wariant.label}` : ''}
+                </p>
+              ) : wybrany && wariant?.label ? (
+                <p className="mt-1 text-xs text-gray-500">
+                  PN: <span className="font-mono font-medium text-gray-600">{pn}</span> — {wariant.label}
+                </p>
+              ) : null}
             </div>
-          ) : (
-            <>
-              <div className="flex items-baseline gap-2">
-                {!wybrany && <span className="text-sm text-gray-500">od</span>}
-                <span className={`font-bold text-gray-900 ${czyTC201 ? 'text-[1.8rem] leading-10 sm:text-[2.4rem] sm:leading-none' : 'text-2xl sm:text-3xl'}`}>{zl(netto)} zł</span>
-                <span className="text-sm text-gray-500">netto</span>
+
+            {maDane && (
+              stockPL > 0 ? (
+                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-green-50 px-2.5 py-1 text-xs font-medium text-green-800 ring-1 ring-inset ring-green-600/20">
+                  <span className="h-1.5 w-1.5 rounded-full bg-green-500" />
+                  Na stanie · {stockPL} szt. (PL)
+                </span>
+              ) : stockEU > 0 ? (
+                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-800 ring-1 ring-inset ring-amber-600/20">
+                  <span className="h-1.5 w-1.5 rounded-full bg-amber-500" />
+                  Magazyn EU · {stockEU} szt.
+                </span>
+              ) : wDostawie > 0 ? (
+                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-blue-50 px-2.5 py-1 text-xs font-medium text-blue-800 ring-1 ring-inset ring-blue-600/20">
+                  <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+                  W dostawie · {wDostawie} szt.
+                </span>
+              ) : (
+                <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-600 ring-1 ring-inset ring-gray-500/15">
+                  <span className="h-1.5 w-1.5 rounded-full bg-gray-400" />
+                  Na zamówienie
+                </span>
+              )
+            )}
+          </div>
+
+          {/* Cena */}
+          <div className="mt-4">
+            {loading ? (
+              <div className="flex items-center gap-2 py-1 text-sm text-gray-500">
+                <Loader2 className="h-4 w-4 animate-spin" />
+                Sprawdzam cenę…
               </div>
-              {/* pl-[3px] — wyrównanie optyczne: cyfry w text-3xl mają większe
-                  światło z lewej niż w text-sm, bez korekty brutto wystaje.
-                  Niewidzialny „od" trzyma brutto równo pod KWOTĄ netto, nie pod
-                  przedrostkiem — dokładnie taka sama szerokość i odstęp jak wyżej */}
-              <p className="flex items-baseline gap-2 pl-[3px] text-sm text-gray-500">
-                {!wybrany && (
-                  <span aria-hidden className="invisible">
-                    od
-                  </span>
-                )}
-                <span>
+            ) : (
+              <>
+                <div className="flex items-baseline gap-2">
+                  {!wybrany && <span className="text-sm text-gray-500">od</span>}
+                  <span className={`font-bold text-gray-900 ${czyTC201 ? 'text-[1.8rem] leading-10 sm:text-[2.4rem] sm:leading-none' : 'text-2xl sm:text-3xl'}`}>{zl(netto)} zł</span>
+                  <span className="text-sm text-gray-500">netto</span>
+                </div>
+                <p className="mt-1 text-sm text-gray-500">
                   {zl(brutto)} zł brutto
                   {!wybrany &&
                     (naStanie(pn)
-                      ? ' — cena najtańszej dostępnej wersji'
-                      : ' — cena najtańszej wersji')}
-                </span>
-              </p>
-            </>
-          )}
-        </div>
-
-        {/* Dostępność — ta sama konwencja co na kartach części */}
-        <div className="my-3 space-y-1.5">
-          {!maDane ? null : stockPL > 0 ? (
-            <div className="flex items-center gap-2 text-sm">
-              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-green-500" />
-              <span className="text-gray-600">
-                Magazyn PL: <strong className="text-gray-900">{stockPL} szt.</strong>
-                <span className="ml-1 text-gray-500">— wysyłka 24h</span>
-              </span>
-            </div>
-          ) : stockEU > 0 ? (
-            <div className="flex items-center gap-2 text-sm">
-              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-yellow-500" />
-              <span className="text-gray-600">
-                Magazyn EU: <strong className="text-gray-900">{stockEU} szt.</strong>
-                <span className="ml-1 text-gray-500">— wysyłka 2-3 dni</span>
-              </span>
-            </div>
-          ) : wDostawie > 0 ? (
-            /* Magazyn pusty, ale towar jedzie do dystrybutora — klient czeka
-               tygodnie, nie miesiące, i ma prawo to wiedzieć przed pytaniem
-               o termin. Sztuki z pola `in_delivery` danych dystrybutora. */
-            <div className="flex items-center gap-2 text-sm">
-              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-blue-400" />
-              <span className="text-gray-600">
-                W dostawie: <strong className="text-gray-900">{wDostawie} szt.</strong>
-                <span className="ml-1 text-gray-500">— napisz, potwierdzimy termin</span>
-              </span>
-            </div>
-          ) : (
-            <div className="flex items-center gap-2 text-sm text-gray-500">
-              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-gray-300" />
-              Niedostępny — napisz, sprawdzimy termin
-            </div>
-          )}
-        </div>
-
-        {/* Termin dostawy jako DATA, nie „czas wysyłki" — 41% sklepów podaje
-            szybkość zamiast daty, a klient i tak musi ją sobie przeliczyć */}
-        {mounted && maDane && termin && (
-          <p className="mb-3 flex items-start gap-2 text-sm text-gray-700">
-            <Image
-              src="/icons/line/dostawa.png"
-              alt=""
-              width={20}
-              height={20}
-              className="mt-0.5 h-5 w-5 flex-shrink-0"
-            />
-            <span>
-              Zamawiasz dziś — u Ciebie do <strong className="text-gray-900">{termin}</strong>
-            </span>
-          </p>
-        )}
-
-        {/* Dwie główne ścieżki decyzji razem: primary (60%) + secondary kontrastowe grafitowe (40%).
-            Na mobile jedno pod drugim; telefon tylko na mobile jako trzecia szybka droga. */}
-        <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-5">
-          <a
-            href="#warianty"
-            className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#A8F000] px-4 text-sm font-semibold text-gray-950 transition hover:bg-[#96D800] sm:col-span-3"
-          >
-            <ShoppingCart className="h-4 w-4" />
-            <span>{wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
-          </a>
-
-          <div className="sm:col-span-2">
-            <DeviceEnquiryModal
-              productName={name}
-              variantPn={pn}
-              priceNetto={netto}
-              variant="dark"
-            />
+                      ? ' · najtańsza dostępna wersja'
+                      : ' · najtańsza wersja')}
+                </p>
+              </>
+            )}
           </div>
 
-          <a
-            href={`tel:${TELEFON}`}
-            onClick={() => trackPhoneClick('karta_urzadzenia')}
-            className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:bg-gray-50 sm:hidden"
-          >
-            <Phone className="h-4 w-4 text-gray-500" />
-            Zadzwoń: 601 619 898
-          </a>
-        </div>
+          {/* Dwie główne ścieżki decyzji razem: primary (60%) + secondary kontrastowe grafitowe (40%).
+              Na mobile jedno pod drugim; telefon tylko na mobile jako trzecia szybka droga. */}
+          <div className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-5">
+            <a
+              href="#warianty"
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#A8F000] px-4 text-sm font-semibold text-gray-950 transition hover:bg-[#96D800] sm:col-span-3"
+            >
+              <ShoppingCart className="h-4 w-4" />
+              <span>{wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
+            </a>
+
+            <div className="sm:col-span-2">
+              <DeviceEnquiryModal
+                productName={name}
+                variantPn={pn}
+                priceNetto={netto}
+                variant="dark"
+              />
+            </div>
+
+            <a
+              href={`tel:${TELEFON}`}
+              onClick={() => trackPhoneClick('karta_urzadzenia')}
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:bg-gray-50 sm:hidden"
+            >
+              <Phone className="h-4 w-4 text-gray-500" />
+              Zadzwoń: 601 619 898
+            </a>
+          </div>
         </div>
 
         {/* Osobna sekcja logistyki, gwarancji i pochodzenia sprzętu — oddzielona od karty CTA,
@@ -348,7 +317,13 @@ export default function DevicePurchasePanel({
               </span>
               <span className="min-w-0">
                 <span className="block text-xs font-semibold leading-tight text-gray-900">Dostawa 25 zł</span>
-                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">kurierem</span>
+                <span className="mt-0.5 block text-[11px] leading-tight text-gray-500">
+                  {mounted && maDane && termin
+                    ? `do ${termin}`
+                    : stockEU > 0
+                      ? '2–3 dni robocze'
+                      : 'kurierem'}
+                </span>
               </span>
             </li>
             <li className="flex flex-col items-center gap-1.5 px-2.5 py-3.5 text-center sm:flex-row sm:items-center sm:gap-3 sm:px-4 sm:py-4 sm:text-left">
