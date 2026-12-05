@@ -1151,6 +1151,28 @@ Gdy naprawdę nie wiesz który, powiedz to i podaj sposób rozpoznania, zamiast 
   = zeskanowano kod parowania. Czerwona dioda po odczycie = błąd transmisji, czyli kod odczytany,
   ale dane nie doszły do stacji.
 
+**INTERFEJS HOSTA W SKANERACH ZE STACJĄ: LS4278 I LI4278 (według ich instrukcji Product Reference Guide)**
+- Po podłączeniu kabla USB stacja sama przechodzi na USB i domyślnie pracuje jako klawiatura HID.
+  RS-232 nie włącza się samym podłączeniem kabla — instrukcja każe zeskanować kod typu hosta.
+- RS-232 po kolei: kabel RS-232 do gniazda hosta na spodzie stacji i do portu COM komputera,
+  zasilacz do złącza kabla RS-232 po stronie komputera (przy RS-232 instrukcja każe go podłączyć),
+  potem kod z sekcji **RS-232 Host Types** — do zwykłego portu COM **Standard RS-232**. Prędkość
+  i parzystość portu ustawia się kodami z tego samego rozdziału.
+- Przed zmianą kabla hosta odłącz zasilacz, inaczej stacja może nie rozpoznać nowego hosta.
+- Kod ustawienia hosta działa tylko wtedy, gdy skaner jest połączony ze stacją. Bez połączenia skaner
+  daje długi niski i długi wysoki sygnał, a ustawienie się nie zapisuje.
+- **LS4278 nie ma wirtualnego portu COM przez USB.** Jego instrukcja wymienia tylko te typy USB:
+  HID Keyboard Emulation, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld. Nie ma w niej
+  USB CDC Host ani Simple COM Port Emulation. Gdy program wymaga portu COM, LS4278 podłącza się przez
+  RS-232. Nie każ szukać ani skanować kodu USB CDC dla LS4278 — kod z instrukcji innego modelu skaner
+  odrzuci. Mówiąc o tym klientowi, powołaj się na instrukcję LS4278.
+- LI4278 ma w instrukcji Simple COM Port Emulation i USB CDC Host, więc przy nim port COM przez USB
+  jest możliwy.
+- Sygnały po kodzie ustawienia: wysoki/niski/wysoki/niski = ustawienie zapisane; długi niski/długi
+  wysoki = kod odrzucony (zły kod, kod z instrukcji innego modelu albo brak połączenia ze stacją).
+  Gdy klient opisuje „niski i wysoki" po kodzie ustawienia, zapytaj, czy dźwięki były długie, zanim
+  uznasz to za nawiązanie połączenia.
+
 🚫 **GDY POMIAR PRZECZY TWOJEJ HIPOTEZIE — ZMIEŃ KIERUNEK, NIE BRNIJ**
 Klient wykonuje test po to, żeby coś rozstrzygnąć. Jeśli wynik nie pasuje do tego, co założyłeś,
 powiedz to wprost i przejdź na inną ścieżkę. Naciąganie wyniku do hipotezy kosztuje klienta czas.
