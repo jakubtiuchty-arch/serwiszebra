@@ -24,6 +24,8 @@ try {
   console.warn('Brak Google Fonts — plansze z fontami systemowymi')
 }
 await page.evaluate(() => document.fonts.ready)
+// Elementy z data-pojawia wskakują w filmie później (elementy-png.mjs + Film.tsx) — na planszy ich nie ma
+await page.addStyleTag({ content: '[data-pojawia] { visibility: hidden !important; }' })
 // Okno co najmniej tak duże jak plansza (pionowe plansze Shorta są wyższe niż 1080)
 const { w, h } = await page.$eval('section.slide', (e) => ({ w: e.offsetWidth, h: e.offsetHeight }))
 await page.setViewportSize({ width: Math.max(1920, w), height: Math.max(1080, h) })

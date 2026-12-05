@@ -7,13 +7,15 @@
 
 **Wersja 2 (5.12, koncept Jakuba „czy głowica pasuje i czy opłaca się naprawiać? — prosty lejek na sklep z głowicami i nowymi ZD421”):** nowy wstęp z oboma pytaniami, nowa s05 (wymiana głowicy 203 dpi w serwisie 520–600 zł vs nowa ZD421t 203 dpi od ok. 1490 zł, jak z17 w filmie głównym) i nowa s06 (ZD420 bez wsparcia → przy kilku usterkach nowa ZD421; głowice do ZD421 i nowe ZD421/ZD621 w sklepie, serwis-zebry.pl). Ceny ze sklepu 5.12: głowica ZD421t 203 dpi 509,99 zł (dostępna), głowica ZD420t jako ZD620t P1080383-226 470,66 zł (chwilowo niedostępna) — „mniej niż połowę ceny nowej ZD421” prawdziwe dla obu. W lektorze adres zamiast „Link masz w opisie” (w Shortach linki w opisie nie są klikalne).
 
+**Poprawka 5.12 (Jakub: „NIE ma się pojawić wtedy, kiedy lektor mówi NIE”):** wstęp przestawiony na „Czy głowica z Zebra ZD420 pasuje do ZD421? Nie. A czy jej wymiana w ogóle się opłaca? Odpowiedź na końcu.”, żeby „Nie” padało w środku sceny, a nie w jej ostatniej chwili. Napis NIE ma `data-pojawia="4.85"` (lektor mówi „Nie” 4,89–5,27 s): nie ma go na planszy, wskakuje w 4,85 s i stoi do końca sceny. Napisy SRT wstępu ustawione ręcznie według pauz w `lektor.mp3`.
+
 Numery części z katalogów Zebra: ZD420t 203 dpi P1080383-226 vs ZD421t P1112640-218; ZD421d P1112640-019, ZD421c P1116110-009. Wałki też różne. Twierdzenie wpisu o wspólnych głowicach P1080383-001/-002 jest błędne (-001 = ZD420c, -002 = pokrywa ZD420c).
 
 ## Scenariusz
 
 | Czas | Plansza | Lektor |
 |---|---|---|
-| 0:00–0:08 | **s01** | Czy głowica z Zebra ZD420 pasuje do ZD421 i czy jej wymiana się opłaca? Na pierwsze pytanie odpowiedź brzmi: nie. |
+| 0:00–0:08 | **s01** | Czy głowica z Zebra ZD420 pasuje do ZD421? Nie. A czy jej wymiana w ogóle się opłaca? Odpowiedź na końcu. |
 | 0:08–0:16 | **s02** | ZD420 i ZD421 to różne generacje. Mają inne głowice i inne wałki dociskowe. |
 | 0:16–0:23 | **s03** | Co więcej, nawet w ZD421 wersja termiczna, termotransferowa i z taśmą w kartridżu mają różne głowice. |
 | 0:23–0:30 | **s04** | Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu, i rozdzielczość z raportu konfiguracji. |

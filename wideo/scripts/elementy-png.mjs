@@ -3,6 +3,8 @@
 // z przezroczystym tłem (z marginesem na poświatę) do plansze/anim/<plansza>-<n>.png i dopisuje do sceny
 // w sceny.json pole "elementy": [{ src, x, y, w, h }] — pozycje w układzie 1920×1080.
 // Plansza PNG zostaje bez zmian (element jest też na niej), animowana kopia leży dokładnie na nim.
+// Wyjątek: data-pojawia="8.4" (sekundy od początku sceny) — plansze-png.mjs pomija taki element na planszy,
+// a Film.tsx pokazuje go dopiero w tej chwili (wskoczenie), zamiast pulsowania.
 // Użycie (po plansze-png.mjs): node scripts/elementy-png.mjs kalibracja-4-zt-przyciski
 import { chromium } from 'playwright'
 import { join } from 'node:path'
@@ -32,6 +34,10 @@ await page.evaluate(() => document.fonts.ready)
 // Przezroczyste tło: bez tła strony, slajdów i ich ozdobnych ::before
 await page.addStyleTag({ content: 'html, body, .slide { background: transparent !important; } .slide::before { display: none !important; }' })
 
+// Okno co najmniej tak duże jak plansza (pionowe plansze Shorta są wyższe niż 1080)
+const rozmiar = await page.$eval('section.slide', (e) => ({ w: e.offsetWidth, h: e.offsetHeight }))
+await page.setViewportSize({ width: Math.max(1920, rozmiar.w), height: Math.max(1080, rozmiar.h) })
+
 const wynik = {}
 const ids = await page.$$eval('section.slide', (els) => els.filter((e) => e.querySelector('[data-anim]')).map((e) => e.id))
 for (const id of ids) {
@@ -47,7 +53,8 @@ for (const id of ids) {
       for (const x of el.querySelectorAll('*')) x.style.visibility = 'visible'
       const s = slide.getBoundingClientRect()
       const e = el.getBoundingClientRect()
-      return { sx: s.x, sy: s.y, x: e.x - s.x, y: e.y - s.y, w: e.width, h: e.height }
+      const pojawia = el.dataset.pojawia === undefined ? undefined : parseFloat(el.dataset.pojawia)
+      return { sx: s.x, sy: s.y, x: e.x - s.x, y: e.y - s.y, w: e.width, h: e.height, pojawia }
     }, [id, i])
     const M = MARGINES
     const plik = `anim/${id}-${i + 1}.png`
@@ -56,7 +63,9 @@ for (const id of ids) {
       omitBackground: true,
       clip: { x: r.sx + r.x - M, y: r.sy + r.y - M, width: r.w + 2 * M, height: r.h + 2 * M },
     })
-    wynik[id].push({ src: `plansze/${plik}`, x: +(r.x - M).toFixed(2), y: +(r.y - M).toFixed(2), w: +(r.w + 2 * M).toFixed(2), h: +(r.h + 2 * M).toFixed(2) })
+    const wpis = { src: `plansze/${plik}`, x: +(r.x - M).toFixed(2), y: +(r.y - M).toFixed(2), w: +(r.w + 2 * M).toFixed(2), h: +(r.h + 2 * M).toFixed(2) }
+    if (r.pojawia !== undefined && !Number.isNaN(r.pojawia)) wpis.pojawia = r.pojawia
+    wynik[id].push(wpis)
     await page.evaluate((id) => {
       for (const x of document.getElementById(id).querySelectorAll('*')) x.style.visibility = ''
     }, id)

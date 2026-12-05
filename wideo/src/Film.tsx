@@ -30,19 +30,43 @@ const ELEM_PO_STARCIE = 1.0 // s od początku mowy do szczytu pierwszego element
 const ELEM_SKALA = 0.25 // pełne powiększenie: 1,25×
 const ELEM_CZAS_MAX = 1.3 // s jednego powiększenia (narastanie + powrót), najwyżej
 const ELEM_CZAS_MIN = 0.8
+// Element z „pojawia”: w tej chwili wskakuje (krycie 0 → 1 i skala 1,4 → 1 z lekkim odbiciem)
+const POJAW_KRYCIE = 0.12 // s
+const POJAW_SKALA = 0.3 // s
 
 const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['elementy']>; mowaOd: number; mowaDo: number }> = ({
   katalog, elementy, mowaOd, mowaDo,
 }) => {
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
-  const n = elementy.length
+  const pulsujace = elementy.filter((e) => e.pojawia === undefined)
+  const n = pulsujace.length
   const pierwszy = Math.min(mowaOd + ELEM_PO_STARCIE, mowaDo)
   const odstep = n > 1 ? (mowaDo - pierwszy) / (n - 1) : 0
   const czas = Math.max(ELEM_CZAS_MIN, Math.min(ELEM_CZAS_MAX, odstep * 1.1 || ELEM_CZAS_MAX))
   return (
     <>
-      {elementy.map((e, i) => {
+      {elementy.map((e, j) => {
+        if (e.pojawia !== undefined) {
+          const start = e.pojawia * fps
+          const krycie = interpolate(f, [start, start + POJAW_KRYCIE * fps], [0, 1], {
+            extrapolateLeft: 'clamp', extrapolateRight: 'clamp',
+          })
+          const k = interpolate(f, [start, start + POJAW_SKALA * fps], [0, 1], {
+            extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2)),
+          })
+          return (
+            <Img
+              key={j}
+              src={staticFile(`${katalog}/${e.src}`)}
+              style={{
+                position: 'absolute', left: e.x, top: e.y, width: e.w, height: e.h,
+                opacity: krycie, transform: `scale(${1.4 - 0.4 * k})`, zIndex: 2,
+              }}
+            />
+          )
+        }
+        const i = pulsujace.indexOf(e)
         const szczyt = (pierwszy + i * odstep) * fps
         const pol = (czas / 2) * fps
         const k = interpolate(f, [szczyt - pol, szczyt, szczyt + pol], [0, 1, 0], {
@@ -50,7 +74,7 @@ const Elementy: React.FC<{ katalog: string; elementy: NonNullable<Scena['element
         })
         return (
           <Img
-            key={i}
+            key={j}
             src={staticFile(`${katalog}/${e.src}`)}
             style={{
               position: 'absolute', left: e.x, top: e.y, width: e.w, height: e.h,

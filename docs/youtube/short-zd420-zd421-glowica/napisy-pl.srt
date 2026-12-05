@@ -1,55 +1,63 @@
 1
-00:00:00,000 --> 00:00:05,376
-Czy głowica z Zebra ZD420 pasuje do ZD421 i czy jej wymiana się opłaca?
+00:00:00,000 --> 00:00:04,478
+Czy głowica z Zebra ZD420 pasuje do ZD421?
 
 2
-00:00:05,426 --> 00:00:08,510
-Na pierwsze pytanie odpowiedź brzmi: nie.
+00:00:04,888 --> 00:00:05,535
+Nie.
 
 3
-00:00:09,060 --> 00:00:12,190
-ZD420 i ZD421 to różne generacje.
+00:00:05,585 --> 00:00:07,229
+A czy jej wymiana w ogóle się opłaca?
 
 4
-00:00:12,240 --> 00:00:16,140
-Mają inne głowice i inne wałki dociskowe.
+00:00:07,645 --> 00:00:08,550
+Odpowiedź na końcu.
 
 5
-00:00:16,690 --> 00:00:19,521
-Co więcej, nawet w ZD421 wersja termiczna,
+00:00:09,050 --> 00:00:12,175
+ZD420 i ZD421 to różne generacje.
 
 6
-00:00:19,571 --> 00:00:23,500
-termotransferowa i z taśmą w kartridżu mają różne głowice.
+00:00:12,225 --> 00:00:16,120
+Mają inne głowice i inne wałki dociskowe.
 
 7
-00:00:24,050 --> 00:00:28,293
-Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu,
+00:00:16,670 --> 00:00:19,497
+Co więcej, nawet w ZD421 wersja termiczna,
 
 8
-00:00:28,343 --> 00:00:30,310
-i rozdzielczość z raportu konfiguracji.
+00:00:19,547 --> 00:00:23,470
+termotransferowa i z taśmą w kartridżu mają różne głowice.
 
 9
-00:00:30,860 --> 00:00:31,986
-Czy to się opłaca?
+00:00:24,020 --> 00:00:28,270
+Dlatego zamawiając głowicę, podaj pełny symbol z naklejki, razem z literą na końcu,
 
 10
-00:00:32,036 --> 00:00:37,084
-Wymiana głowicy 203 dpi w serwisie kosztuje mniej niż połowę ceny nowej ZD421.
+00:00:28,320 --> 00:00:30,290
+i rozdzielczość z raportu konfiguracji.
 
 11
-00:00:37,134 --> 00:00:40,090
-Jeśli reszta drukarki jest sprawna, naprawiaj.
+00:00:30,840 --> 00:00:31,964
+Czy to się opłaca?
 
 12
-00:00:40,640 --> 00:00:43,154
-Ale ZD420 nie ma już wsparcia Zebry,
+00:00:32,014 --> 00:00:37,050
+Wymiana głowicy 203 dpi w serwisie kosztuje mniej niż połowę ceny nowej ZD421.
 
 13
-00:00:43,204 --> 00:00:47,143
-więc przy kilku usterkach naraz lepiej kupić nową ZD421.
+00:00:37,100 --> 00:00:40,050
+Jeśli reszta drukarki jest sprawna, naprawiaj.
 
 14
-00:00:47,193 --> 00:00:52,200
+00:00:40,600 --> 00:00:43,114
+Ale ZD420 nie ma już wsparcia Zebry,
+
+15
+00:00:43,164 --> 00:00:47,103
+więc przy kilku usterkach naraz lepiej kupić nową ZD421.
+
+16
+00:00:47,153 --> 00:00:52,160
 Głowice i nowe drukarki znajdziesz w naszym sklepie na serwis-zebry.pl.
