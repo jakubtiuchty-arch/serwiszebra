@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { unstable_cache } from 'next/cache'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ShopSidebar from '@/components/shop/ShopSidebar'
@@ -9,6 +8,7 @@ import ShopMarkdown from '@/components/shop/ShopMarkdown'
 import PoradnikiKaruzela from '@/components/shop/PoradnikiKaruzela'
 import { getPostBySlug } from '@/lib/blog'
 import content from '@/lib/terminal-content.json'
+import catalog from '@/lib/terminals.json'
 import { terminalProducts } from '@/lib/terminal-shop'
 import { pobierzStany, stanDlaPN, type StanSerwerowy } from '@/lib/stock-server'
 
@@ -80,22 +80,106 @@ function chipyTerminala(variants: Variant[]): string[] {
   ].filter(Boolean)
 }
 
-async function fetchCategoryData() {
-  const products = await terminalProducts()
-  const stockMap = await pobierzStany(
-    products.flatMap((product) => product.variants.map((variant) => variant.pn))
-  )
-  return {
-    products,
-    stockEntries: Array.from(stockMap.entries()) as Array<[string, StanSerwerowy]>,
-  }
+const kluczPn = (s: string) => s.toUpperCase().replace(/^ZB/, '').replace(/-/g, '')
+const WAZNOSC_STANY_MS = 24 * 60 * 60 * 1000
+
+interface ProductRow {
+  id: string
+  name: string
+  slug: string
+  sku: string | null
+  price: number | string | null
+  price_brutto: number | string | null
+  description: string | null
+  meta_title: string | null
+  meta_description: string | null
+  image_urls: string[] | null
+  attributes: unknown
 }
 
-const getCachedCategoryData = unstable_cache(
-  fetchCategoryData,
-  ['sklep-terminale-mobilne-category'],
-  { revalidate: 300 }
-)
+interface StockRow {
+  part_number: string
+  price: number | string | null
+  price_brutto: number | string | null
+  stock_pl: number | null
+  stock_eu: number | null
+  in_delivery: number | null
+  total_stock: number | null
+  availability: string | null
+  delivery_text: string | null
+  last_sync: string
+}
+
+/**
+ * Odczyt z Supabase przez natywny `fetch(..., { next: { revalidate: 300 } })`.
+ * `createPureServiceClient()` wymusza `cache: 'no-store'`, co w Next 14 podczas
+ * prerenderowania strony ISR rzuca `Dynamic server usage` i przerywa build.
+ */
+async function fetchCategoryDataISR() {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  const stock = new Map<string, StanSerwerowy>()
+  if (!supabaseUrl || !serviceKey) {
+    return { products: [] as Array<(typeof catalog)[number] & Partial<ProductRow>>, stock }
+  }
+
+  const headers = { apikey: serviceKey, Authorization: `Bearer ${serviceKey}` }
+  const slugs = catalog.map((m) => m.slug).join(',')
+
+  let rows: ProductRow[] = []
+  try {
+    const res = await fetch(
+      `${supabaseUrl}/rest/v1/products?select=id,name,slug,sku,price,price_brutto,description,meta_title,meta_description,image_urls,attributes&slug=in.(${slugs})&is_active=eq.true`,
+      { headers, next: { revalidate: 300 } }
+    )
+    if (res.ok) rows = await res.json()
+  } catch (err) {
+    console.error('[terminale-mobilne] Błąd odczytu products:', err)
+  }
+
+  const products = catalog.flatMap((model) => {
+    const row = rows.find((r) => r.slug === model.slug)
+    return row ? [{ ...model, ...row, images: model.images, variants: model.variants }] : []
+  })
+
+  const allPns = Array.from(
+    new Set(
+      products
+        .flatMap((p) => p.variants.map((v) => v.pn))
+        .flatMap((pn) => [pn, pn.replace(/^ZB/i, '')])
+    )
+  )
+
+  if (allPns.length > 0) {
+    try {
+      const stockRes = await fetch(
+        `${supabaseUrl}/rest/v1/stock_cache?select=part_number,price,price_brutto,stock_pl,stock_eu,in_delivery,total_stock,availability,delivery_text,last_sync&part_number=in.(${allPns.map(encodeURIComponent).join(',')})`,
+        { headers, next: { revalidate: 300 } }
+      )
+      if (stockRes.ok) {
+        const stockRows: StockRow[] = await stockRes.json()
+        for (const row of stockRows) {
+          if (Date.now() - Date.parse(row.last_sync) > WAZNOSC_STANY_MS) continue
+          stock.set(kluczPn(row.part_number), {
+            netto: Number(row.price ?? 0),
+            brutto: Number(row.price_brutto ?? 0),
+            stockPL: row.stock_pl ?? 0,
+            stockEU: row.stock_eu ?? 0,
+            inDelivery: row.in_delivery ?? 0,
+            totalStock: row.total_stock ?? 0,
+            availability: row.availability || 'unavailable',
+            deliveryText: row.delivery_text,
+            lastSync: row.last_sync,
+          })
+        }
+      }
+    } catch (err) {
+      console.error('[terminale-mobilne] Błąd odczytu stock_cache:', err)
+    }
+  }
+
+  return { products, stock }
+}
 
 const odmianaModeli = (n: number) =>
   n === 1 ? 'model' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'modele' : 'modeli'
@@ -113,11 +197,20 @@ const RESOURCES = [
 ] as const
 
 export default async function TerminalCategory() {
-  const { products, stockEntries } =
-    process.env.TERMINAL_PREVIEW === '1'
-      ? await fetchCategoryData()
-      : await getCachedCategoryData()
-  const stock = new Map<string, StanSerwerowy>(stockEntries)
+  let products: Awaited<ReturnType<typeof fetchCategoryDataISR>>['products']
+  let stock: Map<string, StanSerwerowy>
+
+  if (process.env.TERMINAL_PREVIEW === '1') {
+    const previewProducts = await terminalProducts()
+    products = previewProducts
+    stock = await pobierzStany(
+      previewProducts.flatMap((product) => product.variants.map((variant) => variant.pn))
+    )
+  } else {
+    const data = await fetchCategoryDataISR()
+    products = data.products
+    stock = data.stock
+  }
 
   const poradniki = content.category.guides
     .map(getPostBySlug)
@@ -133,9 +226,9 @@ export default async function TerminalCategory() {
     const sortedByNetto = [...pool].sort((a, b) => a.netto - b.netto)
     const cheapest = sortedByNetto[0]
     const mostExpensive = [...offers].sort((a, b) => b.brutto - a.brutto)[0]
-    const lowBrutto = sortedByNetto[0]?.brutto || Number(product.price_brutto)
+    const lowBrutto = sortedByNetto[0]?.brutto || Number(product.price_brutto || 0)
     const highBrutto = mostExpensive?.brutto || lowBrutto
-    const lowNetto = cheapest?.netto || Number(product.price)
+    const lowNetto = cheapest?.netto || Number(product.price || 0)
 
     return {
       product,
