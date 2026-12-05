@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { checkPriceAndAvailability } from '@/lib/ingram-micro'
 import { lookupStock as lookupJarltechStock } from '@/lib/jarltech'
 import { lookupStock as lookupBluestarStock } from '@/lib/bluestar'
-import { createServiceClient } from '@/lib/supabase/server'
+import { createPureServiceClient } from '@/lib/supabase/server'
 import { getEurPlnRate } from '@/lib/nbp'
 import { selectPurchasePrice } from '@/lib/price-selection'
 
@@ -74,11 +74,14 @@ interface WierszCache {
 }
 
 async function odczytajZCache(sku: string, pn: string) {
-  const supabase = await createServiceClient()
+  // Pure service role bez cookies sesji — createServiceClient wysyłał token
+  // zalogowanego użytkownika (np. admina), przez co RLS na stock_cache zwracał
+  // pustkę i każde wejście na kartę uderzało na żywo w 3 dystrybutorów.
+  const supabase = createPureServiceClient()
   const { data, error } = await supabase
     .from('stock_cache')
     .select('*')
-    .in('part_number', Array.from(new Set([sku, pn])))
+    .in('part_number', Array.from(new Set([sku, pn, 'ZB' + pn])))
     .order('last_sync', { ascending: false })
     .limit(1)
 
@@ -182,28 +185,40 @@ async function pobierzOdDystrybutorow(sku: string, pn: string) {
 
   const znaleziony = !!(ingram || bluestar || jarltech)
 
+  const zapisy: Promise<void>[] = []
+
   if (znaleziony) {
-    zapiszDoCache({
-      part_number: pn,
-      found: true,
-      price: cena || null,
-      price_brutto: cenaBrutto || null,
-      purchase_price: wybor.best ?? null,
-      price_source: wybor.source ?? null,
-      stock_pl: stockPL,
-      stock_eu: stockEU,
-      in_delivery: inDelivery,
-      total_stock: stockPL + stockEU,
-      availability,
-      delivery_text: deliveryText,
-      sources: { ingram: !!ingram, bluestar: !!bluestar, jarltech: !!jarltech },
-    })
+    zapisy.push(
+      zapiszDoCache({
+        part_number: pn,
+        found: true,
+        price: cena || null,
+        price_brutto: cenaBrutto || null,
+        purchase_price: wybor.best ?? null,
+        price_source: wybor.source ?? null,
+        stock_pl: stockPL,
+        stock_eu: stockEU,
+        in_delivery: inDelivery,
+        total_stock: stockPL + stockEU,
+        availability,
+        delivery_text: deliveryText,
+        sources: { ingram: !!ingram, bluestar: !!bluestar, jarltech: !!jarltech },
+      })
+    )
   }
 
   // Cena z dystrybutora EU nadpisuje `products` tylko dla towarów, których Ingram
   // nigdy nie wycenił — inaczej jego chwilowa awaria przepisałaby cały cennik
   if (cena > 0) {
-    updatePriceInBackground(sku, cena, cenaBrutto, wybor.source === 'ingram' ? 'ingram' : 'eu')
+    zapisy.push(
+      updatePriceInBackground(sku, cena, cenaBrutto, wybor.source === 'ingram' ? 'ingram' : 'eu')
+    )
+  }
+
+  // Czekamy na zapis przed zwrotem odpowiedzi — na Vercelu fire-and-forget bywa
+  // ubijany zaraz po return i brakujący PN nigdy nie trafiał do stock_cache.
+  if (zapisy.length > 0) {
+    await Promise.all(zapisy)
   }
 
   return {
@@ -229,62 +244,61 @@ async function pobierzOdDystrybutorow(sku: string, pn: string) {
   }
 }
 
-/** Fire-and-forget write-through do cache */
-function zapiszDoCache(wiersz: Record<string, unknown>) {
-  ;(async () => {
-    try {
-      const supabase = await createServiceClient()
-      await supabase
-        .from('stock_cache')
-        .upsert({ ...wiersz, last_sync: new Date().toISOString() }, { onConflict: 'part_number' })
-    } catch (err) {
-      console.error('[Product Stock API] Błąd zapisu do stock_cache:', err)
+/** Write-through do stock_cache z kluczem service role (omija RLS) */
+async function zapiszDoCache(wiersz: Record<string, unknown>) {
+  try {
+    const supabase = createPureServiceClient()
+    const { error } = await supabase
+      .from('stock_cache')
+      .upsert({ ...wiersz, last_sync: new Date().toISOString() }, { onConflict: 'part_number' })
+    if (error) {
+      console.error('[Product Stock API] Błąd upsert do stock_cache:', error.message)
     }
-  })()
+  } catch (err) {
+    console.error('[Product Stock API] Błąd zapisu do stock_cache:', err)
+  }
 }
 
 /**
- * Fire-and-forget: aktualizuj cenę w tabeli `products`.
+ * Aktualizuj cenę w tabeli `products`.
  *
  * `products.price` jest tym, co widać przed dojściem danych live (SSR), więc
  * warto je trzymać aktualne. Cena z magazynu EU nadpisuje bazę tylko dla
  * towarów, których Ingram nigdy nie wycenił — inaczej chwilowa awaria jego API
  * przepisywałaby cały cennik na ceny przeliczone z euro.
  */
-function updatePriceInBackground(
+async function updatePriceInBackground(
   sku: string,
   livePrice: number,
   livePriceBrutto: number,
   zrodlo: 'ingram' | 'eu' = 'ingram'
 ) {
-  ;(async () => {
-    try {
-      const supabase = await createServiceClient()
-      const { data: product } = await supabase
+  try {
+    const supabase = createPureServiceClient()
+    const { data: product } = await supabase
+      .from('products')
+      .select('id, price, price_brutto, attributes')
+      .eq('sku', sku)
+      .single()
+
+    if (!product) return
+    if (zrodlo === 'eu' && product.attributes?.ingram_price_with_margin > 0) return
+
+    if (
+      Math.abs(product.price - livePrice) > 0.01 ||
+      Math.abs(product.price_brutto - livePriceBrutto) > 0.01
+    ) {
+      await supabase
         .from('products')
-        .select('id, price, price_brutto, attributes')
-        .eq('sku', sku)
-        .single()
-
-      if (!product) return
-      if (zrodlo === 'eu' && product.attributes?.ingram_price_with_margin > 0) return
-
-      if (
-        Math.abs(product.price - livePrice) > 0.01 ||
-        Math.abs(product.price_brutto - livePriceBrutto) > 0.01
-      ) {
-        await supabase
-          .from('products')
-          .update({
-            price: livePrice,
-            price_brutto: livePriceBrutto,
-            updated_at: new Date().toISOString(),
-          })
-          .eq('id', product.id)
-        console.log(`[Live Price] ✅ ${sku}: ${product.price} → ${livePrice} PLN netto`)
-      }
-    } catch (err) {
-      console.error(`[Live Price] Błąd update DB dla ${sku}:`, err)
+        .update({
+          price: livePrice,
+          price_brutto: livePriceBrutto,
+          updated_at: new Date().toISOString(),
+        })
+        .eq('id', product.id)
+      console.log(`[Live Price] ✅ ${sku}: ${product.price} → ${livePrice} PLN netto`)
     }
-  })()
+  } catch (err) {
+    console.error(`[Live Price] Błąd update DB dla ${sku}:`, err)
+  }
 }
