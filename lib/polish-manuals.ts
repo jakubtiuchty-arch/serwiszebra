@@ -492,7 +492,7 @@ Wymaga fabrycznie zainstalowanego modułu bezprzewodowego:
 
 ### Jak wykonać reset fabryczny drukarki Zebra ZD421t?
 
-**Odpowiedź:** Przytrzymaj jednocześnie **FEED + CANCEL** podczas włączania drukarki. Trzymaj przyciski aż wskaźnik STATUS zacznie mrugać. Drukarka przywróci ustawienia fabryczne i wydrukuje raport konfiguracji.
+**Odpowiedź:** Wyłącz drukarkę, przytrzymaj jednocześnie **PAUSE + FEED** i włącz zasilanie. Puść przyciski, gdy świeci tylko wskaźnik STATUS. Drukarka przywróci ustawienia fabryczne, a ustawienia sieci zostaną bez zmian. Potem wykonaj kalibrację SmartCal (**PAUSE + CANCEL** przez 2 sekundy). Uwaga: PAUSE + FEED naciśnięte na włączonej drukarce uruchamia tryb diagnostyczny, a nie reset – wyjdziesz z niego, wyłączając i włączając drukarkę.
 `
       }
     ]
@@ -899,7 +899,7 @@ Wymaga fabrycznie zainstalowanego modułu bezprzewodowego:
 
 ### Jak wykonać reset fabryczny drukarki Zebra ZD421d?
 
-**Odpowiedź:** Przytrzymaj jednocześnie **FEED + CANCEL** podczas włączania drukarki. Trzymaj przyciski aż wskaźnik STATUS zacznie mrugać. Drukarka przywróci ustawienia fabryczne i wydrukuje raport konfiguracji.
+**Odpowiedź:** Wyłącz drukarkę, przytrzymaj jednocześnie **PAUSE + FEED** i włącz zasilanie. Puść przyciski, gdy świeci tylko wskaźnik STATUS. Drukarka przywróci ustawienia fabryczne, a ustawienia sieci zostaną bez zmian. Potem wykonaj kalibrację SmartCal (**PAUSE + CANCEL** przez 2 sekundy). Uwaga: PAUSE + FEED naciśnięte na włączonej drukarce uruchamia tryb diagnostyczny, a nie reset – wyjdziesz z niego, wyłączając i włączając drukarkę.
 
 ### Jaka jest różnica między ZD421d a ZD421t?
 
@@ -1161,7 +1161,7 @@ Po załadowaniu nowego typu materiału lub ribbonu **zawsze wykonaj kalibrację*
 1. Przejdź do **Menu > Druk > Czujniki > Kalibracja ręczna** (Print > Sensors > Manual Calibration)
 2. Postępuj zgodnie z poleceniami kreatora kalibracji ręcznej na ekranie
 
-Kalibrację ręczną uruchomisz też przyciskami: przytrzymaj **PAUSE + FEED + CANCEL** przez 2 sekundy.
+Kalibrację ręczną uruchomisz też z ekranu: **Menu > Druk > Czujniki > Kalibracja ręczna**.
 
 ### Druk testowy (raport konfiguracji)
 
@@ -1426,7 +1426,7 @@ Wymaga fabrycznie zainstalowanego modułu bezprzewodowego:
 
 ### Jak wykonać reset fabryczny drukarki Zebra ZD621t?
 
-**Odpowiedź:** Przez LCD: **MENU > System > Reset fabryczny > Tak**. Lub przytrzymaj **FEED + CANCEL** podczas włączania drukarki.
+**Odpowiedź:** Na ekranie: **Menu > System > Settings > Restore Defaults > PRINTER** – przywraca wszystkie ustawienia drukarki poza ustawieniami sieci. Albo przyciskami: wyłącz drukarkę, przytrzymaj **PAUSE + FEED** i włącz zasilanie; puść, gdy świeci tylko wskaźnik STATUS. Potem wykonaj kalibrację.
 
 ### Dlaczego drukarka Zebra ZD621t nie drukuje?
 
@@ -1637,7 +1637,7 @@ Po załadowaniu nowego typu materiału **zawsze wykonaj kalibrację**:
 1. Przejdź do **Menu > Druk > Czujniki > Kalibracja ręczna** (Print > Sensors > Manual Calibration)
 2. Postępuj zgodnie z poleceniami kreatora kalibracji ręcznej na ekranie
 
-Kalibrację ręczną uruchomisz też przyciskami: przytrzymaj **PAUSE + FEED + CANCEL** przez 2 sekundy.
+Kalibrację ręczną uruchomisz też z ekranu: **Menu > Druk > Czujniki > Kalibracja ręczna**.
 
 ### Druk testowy (raport konfiguracji)
 
@@ -1888,7 +1888,7 @@ Wymaga fabrycznie zainstalowanego modułu bezprzewodowego:
 
 ### Jak wykonać reset fabryczny drukarki Zebra ZD621d?
 
-**Odpowiedź:** Przez LCD: **MENU > System > Reset fabryczny > Tak**. Lub przytrzymaj **FEED + CANCEL** podczas włączania drukarki.
+**Odpowiedź:** Na ekranie: **Menu > System > Settings > Restore Defaults > PRINTER** – przywraca wszystkie ustawienia drukarki poza ustawieniami sieci. Albo przyciskami: wyłącz drukarkę, przytrzymaj **PAUSE + FEED** i włącz zasilanie; puść, gdy świeci tylko wskaźnik STATUS. Potem wykonaj kalibrację.
 
 ### Dlaczego drukarka Zebra ZD621d drukuje blado?
 

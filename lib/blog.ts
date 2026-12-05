@@ -7242,6 +7242,7 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-01-28',
+    updatedAt: '2026-12-05', // diody, reset i głowice według instrukcji i katalogów Zebry, ceny według cennika
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -7349,15 +7350,15 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD420?',
-          answer: 'Koszt naprawy Zebra ZD420 zależy od usterki: wymiana głowicy 203dpi: 520-560 zł netto, głowicy 300dpi: 1010-1040 zł netto, naprawa mechanizmu: 180-350 zł, czyszczenie i kalibracja: 80-120 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD420 i ZD421 zależy od usterki (ceny netto): konserwacja z czyszczeniem i kalibracją 149 zł, wymiana wałka dociskowego od 150 zł, naprawa mechanizmu 150-280 zł, wymiana głowicy 203 dpi 520-600 zł, głowicy 300 dpi 1010-1140 zł, naprawa płyty głównej od 350 zł. Diagnostyka jest wliczona w cenę naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiążącą wycenę podajemy przed naprawą.'
         },
         {
           question: 'Co oznacza czerwona dioda w drukarce Zebra ZD420?',
-          answer: 'Czerwona dioda w ZD420 oznacza błąd: pojedyncze miganie = brak etykiet (Media Out), podwójne miganie = brak ribbona (Ribbon Out), ciągłe świecenie = otwarta pokrywa (Head Open), szybkie miganie = błąd kalibracji.'
+          answer: 'W ZD420 i ZD421 liczy się to, które diody świecą razem: czerwona STATUS i czerwona SUPPLIES oznaczają brak etykiet (Media Out), czerwona STATUS i migająca na czerwono SUPPLIES – brak taśmy (Ribbon Out), a czerwona STATUS i pomarańczowa PAUSE – otwartą głowicę (pokrywę). Sama pomarańczowa STATUS oznacza przegrzaną głowicę: drukarka wznowi druk, gdy głowica ostygnie.'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZD420 do ustawień fabrycznych?',
-          answer: 'Reset ZD420: 1) Wyłącz drukarkę, 2) Przytrzymaj przycisk PAUSE + FEED, 3) Włącz drukarkę trzymając przyciski, 4) Puść gdy dioda zacznie migać.'
+          answer: 'Reset ZD420 i ZD421: 1) wyłącz drukarkę, 2) przytrzymaj PAUSE + FEED, 3) włącz zasilanie, trzymając przyciski, 4) puść je, gdy świeci tylko dioda STATUS. Drukarka wróci do ustawień fabrycznych, a ustawienia sieci zostaną bez zmian. Potem skalibruj czujnik (PAUSE + CANCEL przez 2 s). Uwaga: PAUSE + FEED naciśnięte na włączonej drukarce uruchamia tryb diagnostyczny, a nie reset – wyjdziesz z niego, wyłączając i włączając drukarkę.'
         },
         {
           question: 'Dlaczego Zebra ZD421 drukuje puste etykiety?',
@@ -7369,7 +7370,7 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
         },
         {
           question: 'Czy ZD420 i ZD421 mają tę samą głowicę drukującą?',
-          answer: 'Tak, modele ZD420 i ZD421 używają tych samych głowic drukujących. Głowica 203dpi (P1080383-001) i 300dpi (P1080383-002) pasują do obu serii.'
+          answer: 'Nie. Według katalogów części Zebry ZD420 i ZD421 mają różne głowice, a osobne głowice mają też wersje d (termiczna), t (termotransferowa) i c (z taśmą w kartridżu). Przykładowo głowica 203 dpi do ZD420t to P1080383-226, a do ZD421t – P1112640-218. Wałki dociskowe też są różne. Zamawiając część, podaj pełny symbol drukarki z naklejki i rozdzielczość z raportu konfiguracji.'
         },
         {
           question: 'Jak długo trwa naprawa drukarki ZD420/ZD421?',
@@ -7390,19 +7391,19 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZD420** i **ZD421** to najpopularniejsze modele biurkowe - naprawiamy ich setki rocznie. Najczęstsze problemy: **błąd Media Out** (kalibracja), **Ribbon Out** (złe ładowanie), **blady wydruk** (głowica). Większość zgłoszeń to kalibracja, ładowanie taśmy i czyszczenie, czyli rzeczy, które robisz sam w kilka minut. Koszt naprawy: od **80 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZD420** i **ZD421** to najpopularniejsze modele biurkowe - naprawiamy ich setki rocznie. Najczęstsze problemy: **błąd Media Out** (kalibracja), **Ribbon Out** (złe ładowanie), **blady wydruk** (głowica). Większość zgłoszeń to kalibracja, ładowanie taśmy i czyszczenie, czyli rzeczy, które robisz sam w kilka minut. Koszt naprawy: od **149 zł** (konserwacja) do **1140 zł** netto (głowica 300 dpi). **Diagnostyka jest wliczona w cenę naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR - Diagnostyka ZD420/ZD421 w pigułce
 
 | Problem | Objaw | Sam naprawisz? | Koszt serwisu |
 |---------|-------|----------------|---------------|
-| Media Out | Czerwona dioda, brak wykrywania etykiet | ✅ Tak | Bezpłatnie |
-| Ribbon Out | Błąd mimo załadowanego ribbona | ✅ Tak | Bezpłatnie |
-| Blady wydruk | Nieczytelne etykiety, kody nie skanują | ✅/❌ | 0-480 zł |
-| Białe linie | Pionowe pasy na całej etykiecie | ❌ Serwis | 430-850 zł |
-| Head Open | Błąd mimo zamkniętej pokrywy | ✅/❌ | 0-200 zł |
-| Zacięcia | Etykiety zacinają się w środku | ✅/❌ | 0-350 zł |
-| Nie włącza się | Brak reakcji na zasilanie | ❌ Serwis | 150-600 zł |
+| Media Out | Czerwone STATUS i SUPPLIES, drukarka nie widzi etykiet | ✅ Tak | zwykle niepotrzebny |
+| Ribbon Out | Czerwona STATUS, migająca SUPPLIES, mimo założonej taśmy | ✅ Tak | zwykle niepotrzebny |
+| Blady wydruk | Nieczytelne etykiety, kody nie skanują | ✅/❌ | 149 zł (konserwacja) lub wymiana głowicy |
+| Białe linie | Pionowe pasy na całej etykiecie | ✅/❌ Wymiana głowicy | 520-1140 zł |
+| Head Open | Czerwona STATUS i pomarańczowa PAUSE mimo zamkniętej pokrywy | ✅/❌ | wycena po diagnostyce |
+| Zacięcia | Etykiety zacinają się w środku | ✅/❌ | naprawa mechanizmu 150-280 zł |
+| Nie włącza się | Brak reakcji na zasilanie | ❌ Serwis | wycena po diagnostyce (płyta główna od 350 zł) |
 
 ---
 
@@ -7414,18 +7415,21 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
 | Cecha | ZD420 | ZD421 |
 |-------|-------|-------|
-| Rok wprowadzenia | 2017 | 2020 |
+| Rok wprowadzenia | 2016 | 2020 |
+| Status u Zebry | wycofana, koniec wsparcia w Europie 29.11.2024 | aktualna |
 | Łączność WiFi | Opcjonalnie | Wbudowane (modele -W) |
 | Bluetooth | Classic | Classic + BLE |
-| Wyświetlacz | Opcjonalnie | Opcjonalnie: podstawowe ZD421t i ZD421d mają 5 diod LED, kolorowy LCD tylko w wybranych wersjach |
+| Panel | 5 diod i 3 przyciski | 5 diod i 3 przyciski (kolorowy ekran dotykowy ma tylko ZD621) |
 | Głowice | 203/300 dpi | 203/300 dpi |
-| Kompatybilność głowic | ✅ Te same | ✅ Te same |
+| Głowice i wałki | ❌ inne niż w ZD421 | ❌ inne niż w ZD420 |
 | Prędkość druku 203dpi | do 152 mm/s | do 152 mm/s |
 | Prędkość druku 300dpi | do 102 mm/s | do 102 mm/s |
 | Szerokość druku | do 104 mm | do 104 mm |
 | Maks. średnica rolki | 127 mm | 127 mm |
 
-> **💡 Ważne:** Głowice ZD420 i ZD421 w wersjach d i t są **wymienne w obrębie tej samej rozdzielczości** (ten sam numer części dla 203 dpi i osobny dla 300 dpi). ZD421c z kartridżem ma inną konstrukcję mechanizmu, dlatego numer części sprawdź osobno.
+> **💡 Ważne:** głowice **nie są wymienne** między ZD420 a ZD421. W obrębie modelu osobne głowice mają też wersje d (termiczna), t (termotransferowa) i c (z taśmą w kartridżu) oraz rozdzielczości 203 i 300 dpi. Przykłady z katalogów części Zebry (203 dpi): ZD420t – P1080383-226, ZD420d – P1080383-415, ZD421t – P1112640-218, ZD421d – P1112640-019, ZD421c – P1116110-009. Wałki dociskowe również są różne. Zamawiając część, podaj pełny symbol drukarki z naklejki i rozdzielczość z raportu konfiguracji.
+
+> **ℹ️ ZD420 jest wycofana:** Zebra zakończyła jej sprzedaż 30.09.2021, a serwis i wsparcie w Europie 29.11.2024. Następcą według Zebry jest ZD421 (ZD421t zastępuje ZD420t, ZD421d – ZD420d, ZD421c – ZD420c).
 
 ### Wydruk testowy (raport konfiguracji)
 
@@ -7435,38 +7439,26 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 3. Drukarka wydrukuje raport konfiguracji
 4. Sprawdź czy PRINT METHOD = THERMAL-TRANS (dla trybu z ribbonem)
 
+Na raporcie znajdziesz też model i rozdzielczość drukarki (203 albo 300 dpi) – przydadzą się przy zamawianiu części.
+
 ---
 
 ## Diagnostyka LED - co oznaczają diody?
 
-### 🟢 Zielona dioda
+ZD420 i ZD421 mają pięć diod: STATUS, PAUSE, DATA, SUPPLIES i NETWORK. Znaczenie zależy od tego, **które diody świecą razem** (według tabeli stanów z instrukcji Zebra ZD421 i ZD420):
 
-| Wzór | Znaczenie | Co robić? |
-|------|-----------|-----------|
-| Ciągłe świecenie | Drukarka gotowa | Wszystko OK ✅ |
-| Wolne miganie | Wstrzymana (PAUSE) | Naciśnij PAUSE |
-| Szybkie miganie | Pobieranie danych | Poczekaj |
+| Diody | Znaczenie | Co robić? |
+|-------|-----------|-----------|
+| STATUS zielona | Drukarka gotowa | Wszystko OK ✅ |
+| PAUSE pomarańczowa | Drukarka wstrzymana | Naciśnij PAUSE |
+| STATUS czerwona + SUPPLIES czerwona | **Brak etykiet (Media Out)** | Załaduj etykiety; jeśli są założone – kalibracja SmartCal (PAUSE + CANCEL 2 s) |
+| STATUS czerwona + SUPPLIES **miga** na czerwono | **Brak taśmy (Ribbon Out)** | Sprawdź taśmę: strona matowa (barwiąca) ma dotykać etykiety, błyszcząca jest od strony głowicy; nawój OUT. Jeśli taśma jest prawidłowo założona, wymień ją |
+| STATUS czerwona + PAUSE pomarańczowa | **Otwarta głowica (pokrywa)** | Zamknij pokrywę – dociśnij z obu stron, aż zatrzaśnie |
+| STATUS pomarańczowa | **Przegrzana głowica** | Drukarka wstrzymała druk – wznowi go sama, gdy głowica ostygnie |
+| DATA miga na zielono | Przesyłanie danych | Poczekaj |
+| STATUS pomarańczowa + DATA miga na pomarańczowo | Brak pamięci | Usuń z drukarki niepotrzebne szablony, grafiki i czcionki |
 
-### 🔴 Czerwona dioda (STATUS)
-
-| Wzór | Błąd | Rozwiązanie |
-|------|------|-------------|
-| Ciągłe świecenie | **Otwarta pokrywa lub błąd** | Zamknij pokrywę – dociśnij aż zatrzaśnie |
-| Mruganie | **Brak materiału / błąd czujnika** | Załaduj etykiety lub wykonaj SmartCal (PAUSE+CANCEL 2 sek.) |
-
-### 🔴 Czerwona dioda (SUPPLIES)
-
-| Wzór | Błąd | Rozwiązanie |
-|------|------|-------------|
-| Ciągłe świecenie | **Brak materiału** | Załaduj nową rolkę etykiet |
-| Mruganie | **Ribbon Out** | Sprawdź ribbon: strona matowa (barwiąca) ma dotykać etykiety, błyszcząca jest od strony głowicy; nawój OUT. Jeśli taśma jest prawidłowo założona, wymień ją |
-
-### 🟠 Pomarańczowa dioda
-
-| Wzór | Znaczenie | Co robić? |
-|------|-----------|-----------|
-| Ciągłe świecenie | Przegrzanie | Poczekaj 5-10 minut |
-| Miganie | Błąd komunikacji | Sprawdź kabel USB/sieć |
+W drukarkach z taśmą w kartridżu (ZD420c, ZD421c) pomarańczowa STATUS z migającą na czerwono i pomarańczowo SUPPLIES oznacza kończącą się taśmę (ok. 10%).
 
 📖 **Szczegółowy poradnik:** [Kody błędów ZD420/ZD421 - kompletna diagnostyka LED](/blog/kody-bledow-zebra-zd420-zd421-diody-led)
 
@@ -7499,7 +7491,7 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 **Rozwiązanie:**
 1. **Sprawdź orientację:** strona **matowa (barwiąca) do etykiety**, błyszcząca (nośnik) do głowicy. Barwnik ma przejść na etykietę, nie na głowicę. Taśmy Zebra do ZD mają nawój OUT (barwnik na zewnątrz rolki)
 2. **Wyczyść sensor:** Sprężone powietrze w obszarze szpuli
-3. **Sprawdź tryb:** w wersji z LCD Menu → Print → Print Method → **Thermal Transfer**; w wersji z diodami LED ustaw **Thermal Transfer** w sterowniku ZDesigner (Opcje → Metoda druku) albo w Zebra Setup Utilities
+3. **Sprawdź tryb:** ustaw **Thermal Transfer** w sterowniku ZDesigner (Opcje → Metoda druku) albo w Zebra Setup Utilities; na raporcie konfiguracji PRINT METHOD ma pokazywać THERMAL-TRANS
 
 📖 [Błąd Ribbon Out - rozwiązanie](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
 
@@ -7512,7 +7504,7 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 | Krok | Czynność | Sam zrobisz? |
 |------|----------|--------------|
 | 1 | [Wyczyść głowicę IPA 99%](/blog/jak-wyczyscic-glowice-drukarki-zebra) | ✅ Tak |
-| 2 | Zwiększ Darkness (LCD: Menu → Print → Darkness; wersja LED: w sterowniku ZDesigner, zakładka Opcje → Ciemność) | ✅ Tak |
+| 2 | Zwiększ zaczernienie (Darkness) w sterowniku ZDesigner (zakładka Opcje → Ciemność) albo w Zebra Setup Utilities | ✅ Tak |
 | 3 | Sprawdź typ ribbona (wax/wax-resin/resin) | ✅ Tak |
 | 4 | Zmniejsz prędkość druku | ✅ Tak |
 | 5 | Wymień głowicę | ❌ Serwis |
@@ -7538,7 +7530,7 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 - 203 dpi: **520-600 zł netto**
 - 300 dpi: **1010-1140 zł netto**
 
-> **🛒 Kup głowicę online:** [Głowice do ZD420/ZD421](/sklep/glowice/drukarki-biurkowe/zebra-zd421t) - oryginalne części Zebra z gwarancją
+> **🛒 Kup głowicę online:** [Głowice do ZD421](/sklep/glowice/drukarki-biurkowe/zebra-zd421t) - oryginalne części Zebra z gwarancją. Do ZD420t pasuje głowica P1080383-226 (203 dpi) lub P1080383-227 (300 dpi), a do ZD420d P1080383-415 lub P1080383-416 – w sklepie znajdziesz je przy drukarkach ZD620t i ZD620d.
 
 📖 [Wymiana głowicy - kiedy konieczna, ile kosztuje](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)
 
@@ -7555,16 +7547,22 @@ Aby wydrukować raport konfiguracji i sprawdzić ustawienia:
 
 ## Reset do ustawień fabrycznych
 
-### Metoda 1: Z menu (tylko ZD421 w wersji z wyświetlaczem LCD; podstawowe ZD421t/ZD421d mają diody i używają metody 2)
-\`\`\`
-Menu → Settings → Reset Printer → Factory Defaults → Yes
-\`\`\`
-
-### Metoda 2: Kombinacja przycisków (ZD420/ZD421)
+### Metoda 1: Przyciski przy włączaniu (ZD420 i ZD421)
 1. **Wyłącz** drukarkę
 2. **Przytrzymaj** PAUSE + FEED
-3. **Włącz** drukarkę (trzymaj przyciski)
-4. **Puść** gdy dioda zacznie migać
+3. **Włącz** zasilanie, trzymając przyciski
+4. **Puść** je, gdy świeci tylko dioda STATUS
+
+Drukarka wraca do ustawień fabrycznych, a **ustawienia sieci zostają bez zmian**. Po resecie skalibruj czujnik (PAUSE + CANCEL przez 2 s) i wydrukuj raport konfiguracji (FEED + CANCEL przez 2 s).
+
+### Metoda 2: Przycisk RESET na spodzie drukarki
+- przytrzymany 1–5 s – reset ustawień drukarki i wydruk raportu konfiguracji,
+- 6–10 s – reset ustawień sieci i wydruk obu raportów,
+- ponad 10 s – wyjście bez zmian.
+
+**Reset samych ustawień sieci:** przytrzymaj PAUSE + CANCEL przy włączaniu zasilania i puść, gdy świeci tylko STATUS.
+
+> **⚠️ Uwaga:** PAUSE + FEED naciśnięte na **włączonej** drukarce nie resetuje jej, tylko uruchamia tryb diagnostyczny (drukarka drukuje odebrane dane zamiast etykiet). Wyjdziesz z niego, naciskając PAUSE + FEED jeszcze raz przez 2 s albo wyłączając i włączając drukarkę. Nie używaj też PAUSE + FEED + CANCEL – w ZD420 to fabryczny tryb testowy, który zużywa dużo etykiet.
 
 ---
 
@@ -7572,17 +7570,17 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 
 | Usługa | Cena netto | Gwarancja |
 |--------|------------|-----------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* | - |
-| Czyszczenie + kalibracja | 80-120 zł | 1 miesiąc |
-| **Wymiana głowicy 203dpi** | 520-560 zł | 6 miesięcy |
-| **Wymiana głowicy 300dpi** | 1010-1040 zł | 6 miesięcy |
-| [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-biurkowe) | 180-250 zł | 12 miesięcy |
-| Naprawa mechanizmu | 250-350 zł | 12 miesięcy |
-| Naprawa płyty głównej | 350-600 zł | 12 miesięcy |
+| **Diagnostyka** | w cenie naprawy* | - |
+| Konserwacja (czyszczenie i kalibracja) | 149 zł | 1 miesiąc |
+| **Wymiana głowicy 203 dpi** | 520-600 zł | 6 miesięcy |
+| **Wymiana głowicy 300 dpi** | 1010-1140 zł | 6 miesięcy |
+| [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-biurkowe) | od 150 zł | 12 miesięcy |
+| Naprawa mechanizmu | 150-280 zł | 12 miesięcy |
+| Naprawa płyty głównej | od 350 zł | 12 miesięcy |
 
-*Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
+*Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Ceny netto, stan na grudzień 2026 – wiążącą wycenę podajemy przed naprawą.
 
-> **🛒 Potrzebujesz głowicę?** [Kup głowicę do ZD420/ZD421 online →](/sklep/glowice/drukarki-biurkowe/zebra-zd421t) | **Wałek?** [Wałki do drukarek biurkowych →](/sklep/walki-dociskowe/drukarki-biurkowe)
+> **🛒 Potrzebujesz głowicę?** [Kup głowicę do ZD421 online →](/sklep/glowice/drukarki-biurkowe/zebra-zd421t) | **Wałek?** [Wałki do drukarek biurkowych →](/sklep/walki-dociskowe/drukarki-biurkowe)
 
 📖 [Pełny cennik napraw drukarek Zebra](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
 
@@ -7594,14 +7592,15 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 - Kalibracja etykiet (PAUSE + CANCEL przez 2 s)
 - Prawidłowe załadowanie ribbona
 - Czyszczenie głowicy alkoholem IPA 99%
-- Reset do ustawień fabrycznych
+- Reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu)
 - Aktualizacja sterowników
+- Wymiana głowicy i wałka dociskowego – w ZD420 i ZD421 bez narzędzi (oryginalne części do ZD421 w [sklepie](/sklep/glowice/drukarki-biurkowe/zebra-zd421t))
 
 ### ❌ Wymaga serwisu:
-- Wymiana głowicy drukującej
-- Wymiana wałka dociskowego
 - Naprawa mechanizmu podawania
 - Naprawa płyty głównej
+- Błąd otwartej głowicy przy zamkniętej pokrywie (czujnik, zatrzask)
+- Wymiana głowicy, jeśli wolisz montaż z kalibracją i 6-miesięczną gwarancją
 
 ---
 
@@ -7609,7 +7608,7 @@ Menu → Settings → Reset Printer → Factory Defaults → Yes
 
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja 6-12 miesięcy** na naprawę
 - ✅ **Oryginalne części** Zebra
@@ -28883,10 +28882,10 @@ Na panelu ZD420 i ZD421 jest przycisk zasilania, **pięć ikon stanu** (STATUS, 
 | 1 | Wyłącz drukarkę przyciskiem POWER (przytrzymaj 5 sek.) |
 | 2 | Przytrzymaj jednocześnie PAUSE + FEED |
 | 3 | Włącz drukarkę trzymając oba przyciski |
-| 4 | Puść przyciski gdy dioda STATUS zacznie migać |
-| 5 | Drukarka zresetuje wszystkie ustawienia do fabrycznych |
+| 4 | Puść przyciski, gdy świeci tylko dioda STATUS |
+| 5 | Drukarka przywróci ustawienia fabryczne – ustawienia sieci zostają bez zmian |
 
-> **⚠️ UWAGA:** Reset kasuje WSZYSTKIE ustawienia! Po resecie musisz ponownie skonfigurować drukarkę i wykonać kalibrację.
+> **⚠️ UWAGA:** Reset kasuje wszystkie ustawienia drukarki poza siecią. Po resecie ustaw ponownie zmienione parametry i wykonaj kalibrację. PAUSE + FEED naciśnięte na **włączonej** drukarce nie resetuje jej, tylko uruchamia tryb diagnostyczny – wyjdziesz z niego, wyłączając i włączając drukarkę.
 
 ---
 
