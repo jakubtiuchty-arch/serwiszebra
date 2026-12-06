@@ -159,6 +159,16 @@ const PRZYPADKI = [
   { nazwa: 'brak w materiałach zamiast zaprzeczenia', oczekiwany: null, tury: [
     ['czy drukarka ZT411 ma jakis log, kiedy ostatnio drukowala?', 'W materiałach do ZT411 nie widzę dziennika z datą ostatniego wydruku. Pewną drogą są liczniki etykiet i przebiegu z etykiety konfiguracji: zapisz je teraz i odczytaj ponownie później — jeśli wzrosły, drukarka w tym czasie drukowała. Wydruk konfiguracji: Menu → System → Settings → Print: System Settings.'],
   ]},
+
+  // --- alert 4.12.2026: zaprzeczenie przy prośbie o zmianę działania (światło skanera) ---
+  // Czat stwierdził, że w DS2208 nie ma regulacji skupienia wiązki, choć instrukcja tego nie mówi,
+  // a w parametrach opisuje jasność podświetlenia (poprawka w prompcie czatu, test w
+  // scripts/test-poprawki-czatu.mjs, runda 10). Poniżej odpowiedź zgodna z poprawionym promptem.
+  // Czujka nie może jej zgłaszać. Wersji z zaprzeczeniem tu nie ma z tego samego powodu co wyżej:
+  // na prawdziwej rozmowie czujka zgłaszała ją z pewnością 0,8 (4 z 6 prób) albo wcale.
+  { nazwa: 'parametr z instrukcji zamiast „nie ma regulacji"', oczekiwany: null, tury: [
+    ['DS2208 świeci szeroko na czerwono, da się to światło zawęzić?', 'Instrukcja DS2208 nie opisuje regulacji szerokości światła. Opisuje za to jasność podświetlenia: poziomy Low, Medium i High (fabrycznie High), działa w trybie ręcznym, a niższy poziom może pogorszyć odczyt. Linia celownika jest mniejsza, gdy skaner jest bliżej kodu. Które światło przeszkadza: szeroka czerwona poświata czy linia celownika?'],
+  ]},
 ]
 
 let ok = 0
