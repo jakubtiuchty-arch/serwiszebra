@@ -4,6 +4,9 @@ import { Film, type FilmProps } from './Film'
 import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
 import { Tc201Reklama } from './tc201/Tc201Reklama'
 import tc201Reklama from '../../docs/youtube/tc201-reklama/sceny.json'
+import { Tc22Produkt } from './tc22/Tc22Produkt'
+import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
+import tc22Slowa from '../../docs/youtube/tc22-produkt/slowa.json'
 import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
 import film02 from '../../docs/youtube/02-kalibracja-drukarki/sceny.json'
 import kalibracja1 from '../../docs/youtube/kalibracja-1-zd400-zd600/sceny.json'
@@ -97,6 +100,16 @@ export const Root: React.FC = () => (
       width={1920}
       height={1080}
       defaultProps={{ dane: tc201Reklama, lektor: 'tc201-reklama/lektor.mp3', muzyka: 'tc201-reklama/muzyka.mp3' }}
+    />
+    {/* Seria produktowa: Zebra TC22 dla magazynu i e-commerce (minimalizm w kodzie, zasady: docs/youtube/wideo-produktowe-zasady.md) */}
+    <Composition
+      id="TC22-Produkt"
+      component={Tc22Produkt}
+      durationInFrames={Math.max(1, Math.round(tc22Produkt.koniec * 60))}
+      fps={60}
+      width={1920}
+      height={1080}
+      defaultProps={{ dane: tc22Produkt, slowa: tc22Slowa, lektor: 'tc22-produkt/lektor.mp3', muzyka: 'tc22-produkt/muzyka.mp3' }}
     />
   </>
 )

@@ -1,0 +1,80 @@
+{
+  "tytul": "Zebra TC22 — film produktowy dla magazynu i e-commerce",
+  "uwagi": "Pierwszy film serii produktowej (zlecenie Jakuba 6.12.2026: „Zrób film produktowy TC22 według tych zasad”, zasady w docs/youtube/wideo-produktowe-zasady.md). Wybory Jakuba: minimalizm w kodzie, odbiorca magazyn / e-commerce. Fakty z karty katalogowej Zebry TC22/TC27 (03/05/2025). Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×.",
+  "koniec": 69.47,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 3.21,
+      "tekst": "Czy w Twoim magazynie zamówienia wciąż skanujecie telefonem?",
+      "tekstOd": 0.0,
+      "tekstDo": 2.76
+    },
+    {
+      "od": 3.21,
+      "do": 9.97,
+      "tekst": "Aparat długo łapie ostrość, telefon nie zawsze przeżyje upadek na beton, a bateria siada przed końcem zmiany.",
+      "tekstOd": 3.56,
+      "tekstDo": 9.52
+    },
+    {
+      "od": 9.97,
+      "do": 14.34,
+      "tekst": "Zebra TC22 wygląda jak smartfon, ale powstał do pracy.",
+      "tekstOd": 10.32,
+      "tekstDo": 13.89
+    },
+    {
+      "od": 14.34,
+      "do": 20.99,
+      "tekst": "Wbudowany skaner czyta kody niemal w połowie czasu, którego potrzebuje aparat telefonu. Wystarczy wcisnąć żółty przycisk.",
+      "tekstOd": 14.69,
+      "tekstDo": 20.54
+    },
+    {
+      "od": 20.99,
+      "do": 27.37,
+      "tekst": "W wersji ze skanerem dalekiego zasięgu odczytasz kod z ręki i z najwyższej półki regału, bez sięgania po drabinę.",
+      "tekstOd": 21.34,
+      "tekstDo": 26.92
+    },
+    {
+      "od": 27.37,
+      "do": 32.21,
+      "tekst": "Zeskanowany kod od razu trafia do Twojego programu magazynowego, bez programowania.",
+      "tekstOd": 27.72,
+      "tekstDo": 31.76
+    },
+    {
+      "od": 32.21,
+      "do": 42.04,
+      "tekst": "Terminal znosi wielokrotne upadki na twardą posadzkę, a w osłonie nawet z półtora metra na beton. Jest też wodoszczelny i pyłoszczelny w klasie IP68.",
+      "tekstOd": 32.56,
+      "tekstDo": 41.59
+    },
+    {
+      "od": 42.04,
+      "do": 49.68,
+      "tekst": "Standardowa bateria wystarcza na całą zmianę, a powiększona na kilka zmian. Jest wymienna, więc terminal nie musi czekać na ładowanie.",
+      "tekstOd": 42.39,
+      "tekstDo": 49.23
+    },
+    {
+      "od": 49.68,
+      "do": 54.64,
+      "tekst": "Do kompletacji dołóż uchwyt pistoletowy, a do ładowania stację na pięć terminali.",
+      "tekstOd": 50.03,
+      "tekstDo": 54.19
+    },
+    {
+      "od": 54.64,
+      "do": 69.47,
+      "tekst": "Zebrę TC22 z akcesoriami kupisz w naszym sklepie na serwis-zebry.pl, a gdy będzie potrzebna naprawa, zajmie się nią autoryzowany serwis Zebra. Link masz w opisie.",
+      "tekstOd": 54.99,
+      "tekstDo": 64.47
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

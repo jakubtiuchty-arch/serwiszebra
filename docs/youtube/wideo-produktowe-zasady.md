@@ -61,3 +61,17 @@ Artykuł opiera się na trzech zasadach z notatki Mike'a Markkuli, pierwszego in
 - ten sam lektor (ElevenLabs Piotr, eleven_v4).
 
 Moodboard: filmy produktowe Zebry i konkurencji (Honeywell, Datalogic), żeby znaleźć wzorzec i zarazem się wyróżnić.
+
+## Reguły zastosowane w pierwszym filmie (TC22, 6.12.2026, do akceptacji Jakuba)
+
+Jakub wybrał „minimalizm w kodzie” i jedną grupę odbiorców na film (TC22: magazyn / e-commerce). Film: `docs/youtube/tc22-produkt/`, kompozycja `TC22-Produkt`.
+
+- **Tło:** jedno, płaskie `#0C0D0F`, bez gradientów, poświat i świata 3D.
+- **Kolory:** biały `#F5F5F7`, szary `#8D9199` i jeden akcent: żółty jak przyciski skanowania TC22 (`#F2B231`). W filmach innych urządzeń akcentem może być ich charakterystyczny kolor.
+- **Font:** Inter (`tc22-produkt/fonty/`, Google Fonts).
+- **Kadr:** urządzenie na środku albo od dołu kadru (okno skanera u góry), tekst z boku; jedna funkcja na scenę.
+- **Zdjęcia:** prawdziwe zdjęcia producenta z `public/sklep_photo/`, wycięte z białego tła (rembg `birefnet-general` + dekontaminacja krawędzi). Punkty na zdjęciu (okno skanera, przyciski, ekran, bateria) mierzone w pikselach, żeby animacja trafiała w prawdziwe miejsce.
+- **Początek:** 10 s problemu widza bez urządzenia, pierwsze zdanie lektora z „Czy”.
+- **Koniec:** lewa połowa pusta na elementy końcowe YouTube, po prawej urządzenie, serwis-zebry.pl, „Autoryzowany serwis Zebra”, logo TAKMA i Zebra, „Link masz w opisie ↓”.
+- **Dźwięk:** lektor eleven_v4 1,25× z przerwami 0,8 s (więcej miejsca na animacje niż w poradnikach), podkład ElevenLabs Music v2.5 z cichym wejściem, efekty tylko przy prawdziwych zdarzeniach (piknięcie skanu, upadek, kliknięcie baterii).
+- **Synchronizacja:** animacje wchodzą przy słowach lektora: `wideo/scripts/slowa-sceny.py` przelicza transkrypcję Scribe na czas filmu (`slowa.json`).

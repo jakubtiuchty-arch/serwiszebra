@@ -1,0 +1,26 @@
+Zebra TC22 to terminal mobilny z Androidem do magazynu i sklepu internetowego. Wbudowany skaner czyta kody niemal w połowie czasu, którego potrzebuje aparat telefonu (badanie Zebry, 2022), a zeskanowany kod trafia prosto do Twojego programu magazynowego przez DataWedge – bez programowania.
+
+Co pokazujemy w filmie:
+• skaner SE4710 albo SE55 dalekiego zasięgu z IntelliFocus – kody z ręki i z najwyższej półki regału,
+• dwa żółte przyciski skanowania po bokach,
+• DataWedge w standardzie: kod wpisuje się w pole aplikacji jak z klawiatury,
+• wytrzymałość: wielokrotne upadki z 1,3 m na płytki na betonie, z 1,5 m na beton w osłonie SG-TC2L-BOOT-01, szczelność IP68 i IP65,
+• wymienna bateria: 3800 mAh na całą zmianę, 5200 mAh na kilka zmian,
+• akcesoria: uchwyt pistoletowy TRG-TC2L-SNP1-01 i stacja ładująca na 5 terminali CRD-TC2L-BS5CO-01.
+
+Parametry: ekran 6" FHD+ (1080 × 2160, 450 nitów, Corning Gorilla Glass), Qualcomm 5430 (2,1 GHz), 6/64 lub 8/128 GB, Wi-Fi 6 (6E z licencją Mobility DNA Enterprise), Bluetooth 5.2, NFC, praca od −10 do +50°C. Dane według karty katalogowej Zebry TC22/TC27.
+
+🛒 Zebra TC22 – 7 wersji i akcesoria: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc22
+🛒 Uchwyt pistoletowy TC22: https://www.serwis-zebry.pl/sklep/akcesoria-terminali/zebra-uchwyt-pistoletowy-tc22-tc27
+🛒 Stacja ładująca na 5 terminali: https://www.serwis-zebry.pl/sklep/akcesoria-terminali/zebra-stacja-ladowania-5slot-tc22-tc27
+🛒 Osłona ochronna TC22: https://www.serwis-zebry.pl/sklep/akcesoria-terminali/zebra-etui-gumowe-tc22-tc27
+🔧 Autoryzowany serwis terminali Zebra: https://www.serwis-zebry.pl/serwis-terminali-zebra
+
+Rozdziały:
+0:00 Skanowanie telefonem – problem
+0:10 Zebra TC22 i wbudowany skaner
+0:27 Kod prosto do programu i wytrzymałość
+0:42 Bateria i akcesoria
+0:54 Sklep i serwis
+
+#Zebra #TC22 #terminalmobilny
