@@ -1,5 +1,7 @@
 'use client'
 
+import terminalCatalog from '@/lib/terminals.json'
+
 import { useState } from 'react'
 import Link from 'next/link'
 import { Search, ChevronDown, X } from 'lucide-react'
@@ -160,7 +162,7 @@ export default function ShopSidebar({
 
           <div className="py-1">
             <Link href="/sklep/terminale-mobilne" onClick={handleLinkClick} className={`block rounded-lg px-2 py-2 text-sm font-medium hover:bg-gray-50 ${currentProductType === 'terminal' ? 'bg-blue-50 text-blue-700' : 'text-gray-800'}`}>Terminale mobilne</Link>
-            {currentProductType === 'terminal' && <><Link href="/sklep/terminale-mobilne/zebra-tc201" onClick={handleLinkClick} className="ml-3 block border-l-2 border-gray-100 px-3 py-2 text-sm text-gray-600 hover:text-blue-700">Zebra TC201</Link><Link href="/sklep/terminale-mobilne/zebra-tc22" onClick={handleLinkClick} className="ml-3 block border-l-2 border-gray-100 px-3 py-2 text-sm text-gray-600 hover:text-blue-700">Zebra TC22</Link><Link href="/sklep/terminale-mobilne/zebra-tc27" onClick={handleLinkClick} className="ml-3 block border-l-2 border-gray-100 px-3 py-2 text-sm text-gray-600 hover:text-blue-700">Zebra TC27</Link></>}
+            {currentProductType === 'terminal' && terminalCatalog.map(m => <Link key={m.slug} href={'/sklep/terminale-mobilne/' + m.slug} onClick={handleLinkClick} className="ml-3 block border-l-2 border-gray-100 px-3 py-2 text-sm text-gray-600 hover:text-blue-700">Zebra {m.model}</Link>)}
           </div>
 
           {getEnabledCategories().map((productType) => {

@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { isTerminalSlug } from '@/lib/device-url'
 import Image from 'next/image'
 import { Loader2, ShoppingCart, Phone, Check, Clock } from 'lucide-react'
 import { trackPhoneClick } from '@/lib/analytics'
@@ -158,10 +159,11 @@ export default function DevicePurchasePanel({
   const stockEU = s?.stockEU ?? 0
   const wDostawie = s?.wDostawie ?? 0
   const maDane = !!s
-  const loading = !maDane && !zaladowane
+  const terminal = isTerminalSlug(slug)
+  const loading = !maDane && !zaladowane && (!terminal || fallbackNetto > 0) && !wybrany
 
-  const netto = s?.netto && s.netto > 0 ? s.netto : fallbackNetto
-  const brutto = s?.brutto && s.brutto > 0 ? s.brutto : fallbackBrutto
+  const netto = terminal ? (s?.netto ?? (wybrany ? 0 : fallbackNetto)) : (s?.netto && s.netto > 0 ? s.netto : fallbackNetto)
+  const brutto = terminal ? (s?.brutto ?? (wybrany ? 0 : fallbackBrutto)) : (s?.brutto && s.brutto > 0 ? s.brutto : fallbackBrutto)
 
   return (
     <div className="flex flex-col md:flex-row gap-4 sm:gap-6 mb-4 sm:mb-6 md:items-start">
@@ -250,6 +252,8 @@ export default function DevicePurchasePanel({
                 <Loader2 className="h-4 w-4 animate-spin" />
                 Sprawdzam cenę…
               </div>
+            ) : terminal && netto <= 0 ? (
+              <p className="text-xl font-semibold text-gray-900">Wycena indywidualna</p>
             ) : (
               <>
                 <div className="flex items-baseline gap-2">
@@ -276,7 +280,7 @@ export default function DevicePurchasePanel({
               className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#A8F000] px-4 text-sm font-semibold text-gray-950 transition hover:bg-[#96D800] sm:col-span-3"
             >
               <ShoppingCart className="h-4 w-4" />
-              <span>{wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
+              <span>{terminal && netto <= 0 ? 'Porównaj wersje' : wybrany ? 'Przejdź do zakupu' : 'Wybierz wersję'}</span>
             </a>
 
             <div className="sm:col-span-2">

@@ -1,0 +1,172 @@
+{
+  "path": "/sklep/terminale-mobilne/zebra-tc701",
+  "title": "Zebra TC701 — terminal mobilny | Wersje i cena | TAKMA",
+  "description": "Zebra TC701: 12 konfiguracji Wi-Fi 7 / 5G, skanery SR560 i AC670, UHF RFID oraz hot swap. Sprawdź ceny, opcje kamer i komplet 70 akcesoriów do osobnego zakupu.",
+  "h1": "Zebra TC701 — terminal mobilny",
+  "short_description": "Zebra TC701 to wzmocniony terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i zintegrowanym UHF RFID. Oferta obejmuje 12 konfiguracji ze skanerem SR560 lub AC670 oraz pamięcią 8/128 albo 12/256 GB. Wersje WWAN dodają 5G; odporność na upadki zależy od temperatury testu.",
+  "recommended_pn": "",
+  "intro": "Zebra TC701 to wzmocniony terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i zintegrowanym UHF RFID. Oferta obejmuje 12 konfiguracji ze skanerem SR560 lub AC670 oraz pamięcią 8/128 albo 12/256 GB. Wersje WWAN dodają 5G; odporność na upadki zależy od temperatury testu.",
+  "verified": "2026-12-06",
+  "verified_label": "6 grudnia 2026",
+  "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc701.html",
+  "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc701.html",
+  "guides": [
+    "jak-wybrac-terminal-mobilny-zebra-2026",
+    "datawedge-konfiguracja-terminal-zebra",
+    "bateria-terminal-zebra-problemy-rozwiazania",
+    "najczestsze-awarie-terminali-zebra-top10"
+  ],
+  "features": [
+    {
+      "tytul": "TC701 do intensywnej pracy i częstych upadków",
+      "opis": "Zebra TC701 jest platformą dotykową do zadań, w których terminal regularnie trafia na halę, rampę i do pracy terenowej. IP65/IP68 oraz konstrukcja badana na upadki uzupełniają 6-calowy ekran AMOLED. Producent podaje 3,66 m na beton w temperaturze pokojowej i 2,44 m w zakresie od −20°C do +50°C. Te dwa wyniki opisują różne warunki, dlatego nie należy traktować 3,66 m jako limitu dla każdej temperatury.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-1.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "SR560 i AC670 — dwa sposoby odczytu etykiet",
+      "opis": "W 12 oferowanych konfiguracjach TC701 dostępne są SR560 oraz AC670. SR560 wybierz do częstego skanowania produktów i przesyłek z ręki. AC670 Advanced Range Color pozwala objąć także dalsze etykiety, zależnie od ich rozmiaru i jakości. Gdy operator pracuje z wózka lub odczytuje kody pod kątem, test powinien odtworzyć właśnie tę pozycję pracy.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-2.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Wbudowany UHF RFID do zadań krótkiego zasięgu",
+      "opis": "TC701 zawiera czytnik UHF RFID bez konieczności dołączania zewnętrznego uchwytu. Zasięg do 2 m i ponad 200 odczytów tagów na sekundę dotyczą warunków producenta. To rozwiązanie do lokalnego wyszukiwania i identyfikacji, a nie automatycznie bramka do całej strefy. Przy metalach, cieczach i gęsto ułożonych produktach sprawdź tagi oraz sposób filtrowania wyników w aplikacji.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-3.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Wi-Fi 7 lub 5G, pamięć do 12/256 GB",
+      "opis": "Warianty WLAN i WWAN odpowiadają różnym miejscom pracy: sieci firmowej oraz działaniu również poza budynkiem. TC701G ma modem 5G/LTE i GNSS; pozostałych PN nie należy zamawiać z założeniem późniejszego dołożenia modemu. Qualcomm Dragonwing Q-6690 oraz pamięć 8/128 lub 12/256 GB dobiera się do aplikacji, ilości danych offline i sposobu zarządzania flotą.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-4.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Dokumentacja zdjęciowa i opcje ultrawide lub ToF",
+      "opis": "TC701 ma tylny aparat 50 MP i przedni 8 MP. Wybrane wersje dodają aparat ultrawide albo czujnik ToF. Szeroki kąt pomaga objąć większy fragment sceny, a dane głębi mogą być wykorzystane przez zgodne oprogramowanie. Jeśli potrzebujesz dokumentowania uszkodzeń lub pomiarów, określ wymaganą dokładność, format danych i aplikację; sam czujnik nie stanowi kompletnego rozwiązania.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-5.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Bateria hot swap i wyposażenie całej zmiany",
+      "opis": "TC701 obsługuje hot swap i akumulatory 5000 lub 7240 mAh. W tabeli podano baterię przypisaną do konkretnego PN. Planując stanowisko, policz równocześnie pracujące urządzenia, zapas baterii i dostępne punkty ładowania. Stacje do TC701, przewody, osłony i elementy montażowe są zebrane w osobnej sekcji. Nie zakładaj zgodności stacji TC501 i TC701 na podstawie podobnego wyglądu terminali.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc701-1.webp",
+      "alt": "Zebra TC701 — widok terminala",
+      "contain": true
+    }
+  ],
+  "specs": [
+    {
+      "name": "System",
+      "value": "Android; wersję i obsługę aplikacji potwierdź przed zakupem"
+    },
+    {
+      "name": "Procesor",
+      "value": "Qualcomm Dragonwing Q-6690, do 2,9 GHz zależnie od SKU"
+    },
+    {
+      "name": "Ekran",
+      "value": "6 cali AMOLED, 2160 × 1080; 600 nitów typowo, 1000 HBM, do 1500 szczytowo"
+    },
+    {
+      "name": "RAM / Flash",
+      "value": "8/128 GB lub 12/256 GB; microSD do 2 TB"
+    },
+    {
+      "name": "Skaner w oferowanych PN",
+      "value": "SR560 lub AC670 Advanced Range Color, 1D/2D"
+    },
+    {
+      "name": "UHF RFID",
+      "value": "Zintegrowany, do 2 m; ponad 200 tagów/s w warunkach producenta"
+    },
+    {
+      "name": "Łączność",
+      "value": "Wi-Fi 7, Bluetooth 6.0, NFC; 5G/LTE i GNSS w WWAN"
+    },
+    {
+      "name": "Kamery",
+      "value": "Tył 50 MP i przód 8 MP; ultrawide 13 MP / ToF według PN"
+    },
+    {
+      "name": "Bateria",
+      "value": "5000 lub 7240 mAh, PowerPrecision+, hot swap"
+    },
+    {
+      "name": "Szczelność",
+      "value": "IP65 / IP68"
+    },
+    {
+      "name": "Temperatura pracy",
+      "value": "−20°C do +50°C"
+    },
+    {
+      "name": "Upadki",
+      "value": "3,66 m na beton w temperaturze pokojowej; 2,44 m przy −20°C do +50°C"
+    },
+    {
+      "name": "Test obrotowy",
+      "value": "3500 upadków z 1 m według warunków producenta"
+    },
+    {
+      "name": "Wymiary",
+      "value": "165 × 77,9 × 15,5 mm"
+    },
+    {
+      "name": "Masa",
+      "value": "284 g z baterią 5000 mAh; 314 g z baterią 7240 mAh"
+    },
+    {
+      "name": "USB",
+      "value": "USB-C 3.1; tylne złącze USB 2.0"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kiedy wybrać TC701 zamiast TC501?",
+      "answer": "TC701 warto porównać, gdy proces wymaga wyższej odporności mechanicznej. Ma test 3,66 m na beton w temperaturze pokojowej i 2,44 m w pełnym zakresie pracy. TC501 ma inne wyniki testów i inną masę. O wyborze powinny decydować warunki stanowiska, skaner i ergonomia."
+    },
+    {
+      "question": "Czy TC701 ma 5G w każdej wersji?",
+      "answer": "Nie. W tej ofercie są osobne PN WLAN i WWAN. Oznaczenie TC701G dotyczy wersji z modemem komórkowym. Sprawdź kolumnę Łączność; plan transmisji i profil operatora dobiera się osobno."
+    },
+    {
+      "question": "Czy TC701 odczytuje UHF RFID bez dodatkowego czytnika?",
+      "answer": "Tak. TC701 ma wbudowany czytnik UHF RFID krótkiego zasięgu, do 2 m w warunkach producenta. Do pracy potrzebne są odpowiednie tagi i aplikacja. Zasięg oraz skuteczność odczytu trzeba sprawdzić na docelowych produktach."
+    },
+    {
+      "question": "Czy TC701 skanuje kody na wysokich regałach?",
+      "answer": "Wersja z AC670 jest przeznaczona również do odczytu z większej odległości. SR560 służy do standardowego zasięgu. Deklarowany maksymalny dystans nie jest gwarancją dla każdego symbolu; przed wdrożeniem porównaj rzeczywiste etykiety, odległość i światło."
+    },
+    {
+      "question": "Czy TC701 wytrzymuje upadek z 3,66 m w chłodni?",
+      "answer": "Nie należy tak interpretować specyfikacji. Wynik 3,66 m dotyczy temperatury pokojowej. Dla zakresu od −20°C do +50°C producent podaje 2,44 m na beton. Praca w chłodni wymaga również oceny kondensacji i obsługi ekranu w rękawicach."
+    },
+    {
+      "question": "Czy można wymienić baterię TC701 bez wyłączania?",
+      "answer": "Tak. TC701 obsługuje hot swap. Procedurę wymiany i zachowanie programu sprawdź przy wdrożeniu. Akumulator 7240 mAh zwiększa pojemność względem 5000 mAh, ale czas pracy zależy także od jasności ekranu, sieci i aplikacji."
+    },
+    {
+      "question": "Czy każdy TC701 ma kamerę ToF?",
+      "answer": "Nie. ToF jest opcją określonych numerów katalogowych, podobnie jak aparat ultrawide 13 MP. W tabeli Opcje wskazują wyposażenie danego PN. Aplikację korzystającą z głębi i ewentualne licencje trzeba dobrać niezależnie."
+    },
+    {
+      "question": "Ile kosztuje Zebra TC701?",
+      "answer": "Cena TC701 zależy od skanera, pamięci, modemu i opcji kamer{PRICE_SNIPPET}. Aktualne oferty są przypisane do konkretnych PN. W koszt floty wlicz także ładowanie, zapas baterii i wymagane oprogramowanie."
+    },
+    {
+      "question": "Czy do TC701 pasują akcesoria starszych TC7?",
+      "answer": "Nie można potwierdzić całej rodziny jednym stwierdzeniem. Porównaj dokładny PN stacji, baterii i uchwytu. Na tej karcie znajduje się pełna lista 70 akcesoriów przypisanych do TC701; opis każdej pozycji określa wymagane elementy i zastosowanie."
+    },
+    {
+      "question": "Jak przygotować dobór TC701 do WMS?",
+      "answer": "Podaj nazwę i wersję aplikacji, sposób logowania, wymagany Android, przykładowy kod oraz minimalną i maksymalną odległość skanu. Dodaj informację o sieci, liczbie zmian i drukarce etykiet. Dzięki temu dobór obejmie terminal, konfigurację odczytu i stanowisko ładowania."
+    }
+  ],
+  "body": "## TC701 do intensywnej pracy i częstych upadków\n\nZebra TC701 jest platformą dotykową do zadań, w których terminal regularnie trafia na halę, rampę i do pracy terenowej. IP65/IP68 oraz konstrukcja badana na upadki uzupełniają 6-calowy ekran AMOLED. Producent podaje 3,66 m na beton w temperaturze pokojowej i 2,44 m w zakresie od −20°C do +50°C. Te dwa wyniki opisują różne warunki, dlatego nie należy traktować 3,66 m jako limitu dla każdej temperatury.\n\n## SR560 i AC670 — dwa sposoby odczytu etykiet\n\nW 12 oferowanych konfiguracjach TC701 dostępne są SR560 oraz AC670. SR560 wybierz do częstego skanowania produktów i przesyłek z ręki. AC670 Advanced Range Color pozwala objąć także dalsze etykiety, zależnie od ich rozmiaru i jakości. Gdy operator pracuje z wózka lub odczytuje kody pod kątem, test powinien odtworzyć właśnie tę pozycję pracy.\n\n## Wbudowany UHF RFID do zadań krótkiego zasięgu\n\nTC701 zawiera czytnik UHF RFID bez konieczności dołączania zewnętrznego uchwytu. Zasięg do 2 m i ponad 200 odczytów tagów na sekundę dotyczą warunków producenta. To rozwiązanie do lokalnego wyszukiwania i identyfikacji, a nie automatycznie bramka do całej strefy. Przy metalach, cieczach i gęsto ułożonych produktach sprawdź tagi oraz sposób filtrowania wyników w aplikacji.\n\n## Wi-Fi 7 lub 5G, pamięć do 12/256 GB\n\nWarianty WLAN i WWAN odpowiadają różnym miejscom pracy: sieci firmowej oraz działaniu również poza budynkiem. TC701G ma modem 5G/LTE i GNSS; pozostałych PN nie należy zamawiać z założeniem późniejszego dołożenia modemu. Qualcomm Dragonwing Q-6690 oraz pamięć 8/128 lub 12/256 GB dobiera się do aplikacji, ilości danych offline i sposobu zarządzania flotą.\n\n## Dokumentacja zdjęciowa i opcje ultrawide lub ToF\n\nTC701 ma tylny aparat 50 MP i przedni 8 MP. Wybrane wersje dodają aparat ultrawide albo czujnik ToF. Szeroki kąt pomaga objąć większy fragment sceny, a dane głębi mogą być wykorzystane przez zgodne oprogramowanie. Jeśli potrzebujesz dokumentowania uszkodzeń lub pomiarów, określ wymaganą dokładność, format danych i aplikację; sam czujnik nie stanowi kompletnego rozwiązania.\n\n## Bateria hot swap i wyposażenie całej zmiany\n\nTC701 obsługuje hot swap i akumulatory 5000 lub 7240 mAh. W tabeli podano baterię przypisaną do konkretnego PN. Planując stanowisko, policz równocześnie pracujące urządzenia, zapas baterii i dostępne punkty ładowania. Stacje do TC701, przewody, osłony i elementy montażowe są zebrane w osobnej sekcji. Nie zakładaj zgodności stacji TC501 i TC701 na podstawie podobnego wyglądu terminali."
+}

@@ -86,9 +86,9 @@ export default function KafelekProduktu({ p }: { p: KafelekProduktuDane }) {
       <span className="flex flex-wrap items-end justify-between gap-x-2 gap-y-1 self-start px-4 pb-3 pt-3">
         <span>
           <span className="block whitespace-nowrap text-lg font-bold leading-tight text-gray-900">
-            od {zl(p.netto)} zł
+            {p.netto > 0 ? `od ${zl(p.netto)} zł` : 'Wycena indywidualna'}
           </span>
-          <span className="block text-xs text-gray-500">{zl(p.brutto)} zł brutto</span>
+          {p.brutto > 0 && <span className="block text-xs text-gray-500">{zl(p.brutto)} zł brutto</span>}
         </span>
         {p.dostepny && (
           <span className="flex items-center gap-1.5 whitespace-nowrap pb-0.5 text-xs text-gray-600">

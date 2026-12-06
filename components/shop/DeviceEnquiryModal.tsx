@@ -14,6 +14,7 @@ interface Props {
   priceNetto: number
   /** Styl przycisku otwierającego modal: domyślnie jasny, 'dark' = grafitowy kontrastowy do limonki */
   variant?: 'light' | 'dark'
+  label?: string
 }
 
 /**
@@ -31,6 +32,7 @@ export default function DeviceEnquiryModal({
   variantPn,
   priceNetto,
   variant = 'light',
+  label = 'Zapytaj o produkt',
 }: Props) {
   const [open, setOpen] = useState(false)
   const [sending, setSending] = useState(false)
@@ -150,7 +152,7 @@ export default function DeviceEnquiryModal({
         }
       >
         <MessageSquare className={`h-4 w-4 ${variant === 'dark' ? 'text-[#A8F000]' : 'text-gray-500'}`} />
-        Zapytaj o produkt
+        {label}
       </button>
 
       <AnimatePresence>

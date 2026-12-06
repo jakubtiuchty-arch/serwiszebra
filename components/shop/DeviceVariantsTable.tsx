@@ -4,6 +4,7 @@ import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { useEffect, useMemo, useState } from 'react'
 import { ShoppingCart, Check } from 'lucide-react'
 import PowiadomODostepnosci from './PowiadomODostepnosci'
+import DeviceEnquiryModal from './DeviceEnquiryModal'
 import { useCartStore } from '@/lib/cart-store'
 import type { DeviceVariant } from './DevicePurchasePanel'
 import type { StanWariantu } from './DevicePurchasePanel'
@@ -115,25 +116,31 @@ const OPISY_CECH: Record<string, Wyjasnienie> = {
   },
   Skaner: {
     wstep: 'Moduł odczytu kodów w wybranym numerze katalogowym:',
-    pozycje: [['SE4710', 'standardowy zasięg do skanowania z ręki'], ['SE55', 'Advanced Range z IntelliFocus; odległość odczytu zależy od wielkości i jakości kodu'], ['SR500', 'standardowy zasięg do skanowania z ręki'], ['AC670', 'większa odległość odczytu, zależna od etykiety i warunków'], ['Brak', 'konfiguracja bez dedykowanego modułu skanującego']],
+    pozycje: [['SR560', 'skaner 1D/2D standardowego zasięgu z laserowym celownikiem'], ['SE4720', 'skaner 1D/2D standardowego zasięgu'], ['SE4770', 'skaner 1D/2D standardowego zasięgu'], ['SE58', 'Extended Range z IntelliFocus do szerszego zakresu odległości; zasięg zależy od symbolu'], ['SE4710', 'standardowy zasięg do skanowania z ręki'], ['SE55', 'Advanced Range z IntelliFocus; odległość odczytu zależy od wielkości i jakości kodu'], ['SR500', 'standardowy zasięg do skanowania z ręki'], ['AC670', 'większa odległość odczytu, zależna od etykiety i warunków'], ['Brak', 'konfiguracja bez dedykowanego modułu skanującego']],
   },
   Pamięć: {
     wstep: 'Pamięć operacyjna RAM / miejsce na aplikacje i dane:',
-    pozycje: [['6/64 GB', '6 GB RAM i 64 GB pamięci Flash'], ['8/128 GB', '8 GB RAM i 128 GB pamięci Flash']],
+    pozycje: [['4/64 GB', '4 GB RAM i 64 GB Flash'], ['6/128 GB', '6 GB RAM i 128 GB Flash'], ['8/64 GB', '8 GB RAM i 64 GB Flash'], ['12/256 GB', '12 GB RAM i 256 GB Flash'], ['6/64 GB', '6 GB RAM i 64 GB pamięci Flash'], ['8/128 GB', '8 GB RAM i 128 GB pamięci Flash']],
   },
   Bateria: {
     wstep: 'Pojemność akumulatora dołączonego do tej konfiguracji:',
-    pozycje: [['3800 mAh', 'akumulator standardowy'], ['5200 mAh', 'akumulator rozszerzony; hot swap to osobna opcja']],
+    pozycje: [['4680 mAh', 'bateria standardowa platformy TC53e/TC58e; tryb Warm Swap'], ['5000 mAh', 'bateria standardowa TC501/TC701'], ['7000 mAh', 'pojemność baterii; sposób wymiany i zgodność określa model terminala'], ['7240 mAh', 'akumulator rozszerzony TC501/TC701'], ['3800 mAh', 'akumulator standardowy'], ['5200 mAh', 'akumulator rozszerzony; hot swap to osobna opcja']],
   },
   Opcje: {
     wstep: 'Opcje zależą od wybranego numeru katalogowego. Znak „—” oznacza brak poniższych dodatków:',
     pozycje: [
+      ['Kamera ultrawide', 'dodatkowy aparat szerokokątny 13 MP; wymaga aplikacji obsługującej tę funkcję'],
+      ['Czujnik ToF', 'czujnik głębi; zastosowanie pomiarowe wymaga zgodnego oprogramowania i ewentualnej licencji'],
+      ['UHF RFID', 'wbudowany czytnik tagów UHF krótkiego zasięgu; nie jest to samo co NFC'],
+      ['Kamery 13+5 MP', 'aparat tylny 13 MP i przedni 5 MP w tej konfiguracji'],
       ['Hot swap', 'wymiana akumulatora bez wyłączania terminala; dostępna tylko w wersjach z tą opcją'],
       ['RFID-ready', 'przygotowanie do współpracy z zewnętrznym czytnikiem UHF RFID i odpowiednim adapterem; sam terminal nie odczytuje tagów UHF'],
       ['Lokalizator BLE', 'bateria z nadajnikiem Bluetooth Low Energy; lokalizacja przez Device Tracker wymaga właściwej konfiguracji i licencji'],
       ['Secure Element', 'dedykowany układ sprzętowy do ochrony kluczy kryptograficznych'],
     ],
   },
+  Obudowa: { wstep: 'Konstrukcja terminala:', pozycje: [['Prosta', 'Straight Shooter — obudowa bez uchwytu pistoletowego'], ['Pistoletowa', 'Gun — zintegrowany uchwyt i spust skanera; inne gabaryty i masa']] },
+  Klawiatura: { wstep: 'Fizyczny układ klawiszy:', pozycje: [['29 klawiszy', 'klawiatura numeryczna do ilości i numerów'], ['38 klawiszy', 'klawiatura funkcyjno-numeryczna'], ['47 klawiszy', 'klawiatura alfanumeryczna do liter i cyfr']] },
   // Drukarki kart — zestaw startowy QuikCard według Zebry: ta sama drukarka plus materiały i program
   Zestaw: {
     wstep: 'Co jest w pudełku:',
@@ -294,6 +301,7 @@ export default function DeviceVariantsTable({
 
   const dodaj = (v: DeviceVariant) => {
     const s = stany[v.pn]
+    if (isTerminalSlug(slug) && (!s || s.netto <= 0 || !naStanie(s))) return
     addItem({
       id: `${productId}:${v.pn}`,
       productId,
@@ -374,8 +382,11 @@ export default function DeviceVariantsTable({
   /** Cel dotykowy 44 px — minimum WCAG to 24 px, ale to za mało na wygodę kciuka.
    *  Wariant bez stanu NIE dostaje wyłączonego koszyka (ślepy zaułek), tylko
    *  zapis na powiadomienie — to samo rozwiązanie co przy akcesoriach. */
-  const PrzyciskWariantu = ({ v, pelny }: { v: DeviceVariant; pelny?: boolean }) => {
+  const przyciskWariantu = (v: DeviceVariant, pelny = false) => {
     const s = stany[v.pn]
+    if (terminal && (!s || s.netto <= 0)) {
+      return <div onClick={e => e.stopPropagation()}><DeviceEnquiryModal productName={name} variantPn={v.pn} priceNetto={0} label="Zapytaj" /></div>
+    }
     if (s && !naStanie(s)) {
       return (
         <PowiadomODostepnosci
@@ -497,7 +508,7 @@ export default function DeviceVariantsTable({
               <div className="mt-3 flex items-baseline justify-between border-t border-gray-100 pt-3">
                 <span className="text-lg font-bold text-gray-900">
                   {!s ? (
-                    '…'
+                    terminal ? 'Wycena indywidualna' : '…'
                   ) : s.netto > 0 ? (
                     <>
                       {zl(s.netto)} zł
@@ -511,22 +522,23 @@ export default function DeviceVariantsTable({
               </div>
 
               <div className="mt-3">
-                <PrzyciskWariantu v={v} pelny />
+                {przyciskWariantu(v, true)}
               </div>
             </li>
           )
         })}
       </ul>
 
-      {terminal && <div className="hidden overflow-x-auto xl:block">
-        <table className="w-full text-[13px]">
+      {terminal && <div className="hidden xl:block">
+        <table className="w-full table-fixed text-[13px]">
           <caption className="sr-only">Warianty Zebra {name.replace(/^.*Zebra /, '')} — konfiguracja, cena i dostępność</caption>
+          <colgroup><col style={{ width: '22%' }} />{kolumnyCech.map(n => <col key={n} style={{ width: `${41 * (n === 'Obudowa' ? 1.3 : 1) / (kolumnyCech.length + (kolumnyCech.includes('Obudowa') ? 0.3 : 0))}%` }} />)}<col style={{ width: '11%' }} /><col style={{ width: '13%' }} /><col style={{ width: '13%' }} /></colgroup>
           <thead><tr className="border-b border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600">
             <th scope="col" className="whitespace-nowrap px-2.5 py-2.5">Part Number</th>
-            {kolumnyCech.map(nazwa => <th key={nazwa} scope="col" className="whitespace-nowrap px-2 py-2.5"><span className="inline-flex items-center gap-1">{nazwa}{OPISY_CECH[nazwa] && <Podpowiedz label={`Co oznacza: ${nazwa}?`} wyjasnienie={zawezWyjasnienie(OPISY_CECH[nazwa], wartosciCechy(nazwa))} />}</span></th>)}
-            <th scope="col" className="whitespace-nowrap px-2 py-2.5">Cena netto</th>
-            <th scope="col" className="whitespace-nowrap px-2 py-2.5"><span className="inline-flex items-center gap-1">Dostępność<Podpowiedz label="Co oznaczają stany dostępności?" wyjasnienie={WYJASNIENIE_DOSTEPNOSC} /></span></th>
-            <th scope="col" className="whitespace-nowrap px-2.5 py-2.5 text-center">Akcja</th>
+            {kolumnyCech.map(nazwa => <th key={nazwa} scope="col" className="px-2 py-2.5"><span className="inline-flex flex-wrap items-center gap-1">{nazwa}{OPISY_CECH[nazwa] && <Podpowiedz label={`Co oznacza: ${nazwa}?`} wyjasnienie={zawezWyjasnienie(OPISY_CECH[nazwa], wartosciCechy(nazwa))} />}</span></th>)}
+            <th scope="col" className="px-2 py-2.5">Cena netto</th>
+            <th scope="col" className="px-2 py-2.5"><span className="inline-flex flex-wrap items-center gap-1">Dostępność<Podpowiedz label="Co oznaczają stany dostępności?" wyjasnienie={WYJASNIENIE_DOSTEPNOSC} /></span></th>
+            <th scope="col" className="px-2.5 py-2.5 text-center">Akcja</th>
           </tr></thead>
           <tbody>{doPokazania.map(v => {
             const s = stany[v.pn]
@@ -534,12 +546,12 @@ export default function DeviceVariantsTable({
             return <tr key={v.pn} {...(wyrozniony ? { [ZNACZNIK]: 'true' } : {})} onClick={() => onWybierz?.(v.pn)} className={`cursor-pointer border-b border-gray-100 last:border-0 hover:bg-gray-50 ${wyrozniony ? 'bg-blue-50/70' : ''}`}>
               <td className="px-2.5 py-3"><label className="flex cursor-pointer items-center gap-2 whitespace-nowrap">
                 <input type="radio" name="wariant-terminal" checked={wyrozniony} onChange={() => onWybierz?.(v.pn)} onClick={e => e.stopPropagation()} aria-label={`Wybierz wersję ${v.pn}`} className="h-4 w-4 shrink-0 accent-blue-600" />
-                <span className="font-mono text-[13px] font-semibold text-gray-900">{v.pn}</span>
+                <span className="font-mono text-xs font-semibold text-gray-900">{v.pn}</span>
               </label>{wyrozniony && <span className="ml-6 mt-1 inline-block rounded-full bg-blue-600 px-2 py-0.5 text-[10px] font-semibold text-white">wybrana wersja</span>}</td>
-              {kolumnyCech.map(nazwa => <td key={nazwa} className={`px-2 py-3 text-gray-700 ${nazwa === 'Opcje' ? '' : 'whitespace-nowrap'}`}>{v.cechy?.[nazwa] || <span className="text-gray-400">—</span>}</td>)}
-              <td className="whitespace-nowrap px-2 py-3 font-semibold text-gray-900">{!s ? '…' : s.netto > 0 ? `${zl(s.netto)} zł` : 'Wycena indywidualna'}</td>
-              <td className="whitespace-nowrap px-2 py-3 text-gray-600"><Magazyn s={s} /></td>
-              <td className="whitespace-nowrap px-2.5 py-3 text-center"><PrzyciskWariantu v={v} /></td>
+              {kolumnyCech.map(nazwa => <td key={nazwa} className="break-words px-2 py-3 text-gray-700">{v.cechy?.[nazwa] || <span className="text-gray-400">—</span>}</td>)}
+              <td className="px-2 py-3 font-semibold text-gray-900">{!s ? 'Wycena indywidualna' : s.netto > 0 ? `${zl(s.netto)} zł` : 'Wycena indywidualna'}</td>
+              <td className="px-2 py-3 text-gray-600"><Magazyn s={s} /></td>
+              <td className="whitespace-nowrap px-2.5 py-3 text-center">{przyciskWariantu(v)}</td>
             </tr>
           })}</tbody>
         </table>
@@ -668,7 +680,7 @@ export default function DeviceVariantsTable({
                     <Magazyn s={s} />
                   </td>
                   <td className="whitespace-nowrap px-3 py-3 text-center">
-                    <PrzyciskWariantu v={v} />
+                    {przyciskWariantu(v)}
                   </td>
                 </tr>
               )

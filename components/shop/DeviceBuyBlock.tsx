@@ -1,6 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
+import { isTerminalSlug } from '@/lib/device-url'
 import DevicePurchasePanel, {
   type DeviceVariant,
   type StanWariantu,
@@ -87,8 +88,8 @@ export default function DeviceBuyBlock({
           .then((d) => ({
             pn: v.pn,
             stan: {
-              netto: d.live_price > 0 ? d.live_price : fallbackNetto,
-              brutto: d.live_price_brutto > 0 ? d.live_price_brutto : fallbackBrutto,
+              netto: d.live_price > 0 ? d.live_price : (isTerminalSlug(slug) ? 0 : fallbackNetto),
+              brutto: d.live_price_brutto > 0 ? d.live_price_brutto : (isTerminalSlug(slug) ? 0 : fallbackBrutto),
               stockPL: d.stock_pl ?? 0,
               stockEU: d.stock_de ?? 0,
               wDostawie: d.in_delivery ?? 0,

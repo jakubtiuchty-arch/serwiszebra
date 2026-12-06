@@ -1,0 +1,172 @@
+{
+  "path": "/sklep/terminale-mobilne/zebra-tc58e",
+  "title": "Zebra TC58e — terminal mobilny | Wersje i cena | TAKMA",
+  "description": "Zebra TC58e — terminal 5G/LTE z GNSS i Wi-Fi 6E. 8 konfiguracji SE4720, SE4770 i SE55. Porównaj pamięć, baterie oraz 91 akcesoriów. Cena i wycena według PN.",
+  "h1": "Zebra TC58e — terminal mobilny 5G",
+  "short_description": "Zebra TC58e to terminal Android z 5G/LTE, GNSS i Wi-Fi 6E do pracy między magazynem a terenem. Osiem konfiguracji obejmuje skanery SE4720, SE4770 lub SE55, pamięć do 8/128 GB i różne baterie. TC58e ma ekran 6 cali oraz tryb warm swap; nie ma standardowo zintegrowanego czytnika UHF RFID.",
+  "recommended_pn": "",
+  "intro": "Zebra TC58e to terminal Android z 5G/LTE, GNSS i Wi-Fi 6E do pracy między magazynem a terenem. Osiem konfiguracji obejmuje skanery SE4720, SE4770 lub SE55, pamięć do 8/128 GB i różne baterie. TC58e ma ekran 6 cali oraz tryb warm swap; nie ma standardowo zintegrowanego czytnika UHF RFID.",
+  "verified": "2026-12-06",
+  "verified_label": "6 grudnia 2026",
+  "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
+  "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
+  "guides": [
+    "jak-wybrac-terminal-mobilny-zebra-2026",
+    "datawedge-konfiguracja-terminal-zebra",
+    "bateria-terminal-zebra-problemy-rozwiazania",
+    "najczestsze-awarie-terminali-zebra-top10"
+  ],
+  "features": [
+    {
+      "tytul": "TC58e łączy magazyn, plac i pracę w trasie",
+      "opis": "Zebra TC58e dodaje do obsługi Wi-Fi 6E modem 5G/LTE oraz pozycjonowanie GNSS. Jest rozwiązaniem do procesu, który nie kończy się przy bramie magazynu: dostaw, pracy na placu i zleceń terenowych. Obsługuje nano-SIM i eSIM. Dostęp do aplikacji zależy także od operatora, zasięgu, VPN i jej trybu offline; modem nie zapewnia łączności w miejscu bez sygnału.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-1.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Trzy skanery, jeden wybór po rzeczywistej etykiecie",
+      "opis": "Oferta TC58e obejmuje SE4720, SE4770 i SE55. Moduły standardowego zasięgu służą do pracy z ręki; SE55 Advanced Range z IntelliFocus umożliwia również odczyt dalszych etykiet. Przy pracy poza halą przetestuj kod w słońcu, pod folią i na zabrudzonym opakowaniu. Wybór powinien uwzględniać wymagane odległości, a nie tylko nazwę rodziny terminala.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-2.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "6-calowy ekran, pamięć i aparaty do dokumentacji",
+      "opis": "Ekran FHD+ 1080 × 2160 wyświetla formularze, listy zleceń i mapy. Procesor Qualcomm 4490 2,4 GHz pracuje z pamięcią określoną przy PN: 6/64, 8/64 lub 8/128 GB. Tylny aparat 16 MP i przedni 8 MP umożliwiają dokumentację zdjęciową w zgodnej aplikacji. Jeśli zdjęcia są przechowywane offline, policz ich wolumen oraz sposób synchronizacji.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-3.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "Bateria 4680 lub 7000 mAh i tryb warm swap",
+      "opis": "TC58e obsługuje PowerPrecision+ oraz Warm Swap. Wybrane konfiguracje mają akumulator rozszerzony 7000 mAh, pozostałe trzeba porównać według dokładnego wyposażenia. Czas pracy zależy od GNSS, sieci komórkowej, skanowania i jasności ekranu. Nie utożsamiaj warm swap z gwarancją ciągłego działania aplikacji podczas wymiany. Ładowanie Qi wymaga dedykowanego akumulatora i zgodnej ładowarki.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-4.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "IP65/IP68 z uwzględnieniem osłony i temperatury",
+      "opis": "TC58e spełnia IP65/IP68 z baterią i pracuje od −20°C do +50°C. Producent podaje różne warunki testu upadków dla samego terminala oraz terminala w osłonie. Jeśli urządzenie będzie odkładane na rampie lub mocowane w pojeździe, dobierz ochronę razem ze stacją. Sprawdź również kondensację i obsługę w rękawicach, których sam symbol IP nie rozstrzyga.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-1.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    },
+    {
+      "tytul": "DataWedge, NFC i pełny zestaw stanowiska",
+      "opis": "Skaner przekazuje kody przez DataWedge do aplikacji magazynowej lub transportowej. NFC oraz Secure Element w wybranych PN nie oznaczają wbudowanego czytnika UHF RFID. Stacje, baterie, uchwyty, przewody i elementy montażowe są dostępne jako 91 osobnych pozycji w sekcji Akcesoria. Zgodność stanowiska sprawdź z osłoną i wymaganym interfejsem transmisji, nie tylko z nazwą TC58e.",
+      "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-2.webp",
+      "alt": "Zebra TC58e — widok terminala",
+      "contain": true
+    }
+  ],
+  "specs": [
+    {
+      "name": "System",
+      "value": "Android; wersję potwierdź z dostawcą aplikacji"
+    },
+    {
+      "name": "Procesor",
+      "value": "Qualcomm 4490, 8 rdzeni, 2,4 GHz"
+    },
+    {
+      "name": "Ekran",
+      "value": "6 cali FHD+ 1080 × 2160, LED, 600 nitów"
+    },
+    {
+      "name": "RAM / Flash",
+      "value": "6/64, 8/64 lub 8/128 GB według PN; microSD do 2 TB"
+    },
+    {
+      "name": "Skaner w ofercie",
+      "value": "SE4720, SE4770 lub SE55 Advanced Range"
+    },
+    {
+      "name": "Łączność komórkowa",
+      "value": "5G / 4G LTE; nano-SIM + eSIM"
+    },
+    {
+      "name": "Lokalizacja",
+      "value": "Dwupasmowy GNSS; zgodność i zasięg według warunków producenta"
+    },
+    {
+      "name": "Sieć lokalna",
+      "value": "Wi-Fi 6E, Bluetooth 5.3, NFC"
+    },
+    {
+      "name": "Aparaty",
+      "value": "16 MP tył z autofokusem, 8 MP przód"
+    },
+    {
+      "name": "Bateria",
+      "value": "Standard 4680 mAh / rozszerzona 7000 mAh; zestaw według PN"
+    },
+    {
+      "name": "Wymiana baterii",
+      "value": "Warm Swap"
+    },
+    {
+      "name": "UHF RFID",
+      "value": "Bez zintegrowanego czytnika UHF; NFC jest osobną funkcją"
+    },
+    {
+      "name": "Szczelność",
+      "value": "IP65 / IP68 z baterią"
+    },
+    {
+      "name": "Temperatura pracy",
+      "value": "−20°C do +50°C"
+    },
+    {
+      "name": "Test upadku",
+      "value": "1,8 m na płytki na betonie bez osłony; 2,4 m na beton z osłoną, według warunków Zebra"
+    },
+    {
+      "name": "Wymiary / masa",
+      "value": "164,8 × 77,35 × 16,75 mm; 282 g z baterią standardową"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy TC58e ma modem 5G?",
+      "answer": "Tak. TC58e obsługuje 5G/LTE oraz Wi-Fi 6E. Do transmisji komórkowej potrzebne są aktywna usługa operatora i zasięg. Jeżeli urządzenia pracują wyłącznie w firmowym Wi-Fi, porównaj TC58e z TC53e."
+    },
+    {
+      "question": "Czy TC58e obsługuje eSIM i GPS?",
+      "answer": "Tak. Platforma ma nano-SIM, eSIM i dwupasmowy GNSS. Obsługę profilu operatora oraz lokalizacji trzeba potwierdzić w docelowej konfiguracji i aplikacji. Sam odbiornik pozycji nie oznacza dołączonej licencji map ani programu do zarządzania flotą."
+    },
+    {
+      "question": "Czym TC58e różni się od TC27?",
+      "answer": "TC58e ma procesor Qualcomm 4490, baterie 4680/7000 mAh i inny system akcesoriów. Oba modele mogą pracować z 5G, ale mają różne konfiguracje skanera i pamięci. Porównaj PN oraz wymagania programu; akcesoria TC27 nie są automatycznie zgodne z TC58e."
+    },
+    {
+      "question": "Który TC58e wybrać do odczytu z dalszej odległości?",
+      "answer": "Porównaj konfiguracje z SE55 Advanced Range. SE4720 i SE4770 służą do standardowego zakresu odczytu. Wymagany dystans należy sprawdzić na właściwej etykiecie, przy docelowym świetle i sposobie trzymania terminala."
+    },
+    {
+      "question": "Czy TC58e ma hot swap?",
+      "answer": "Producent określa tryb TC58e jako Warm Swap. Przed wdrożeniem sprawdź procedurę wymiany oraz zachowanie aplikacji, zamiast zakładać brak przerwy w sesji. Pojemność baterii nie zmienia automatycznie typu tej funkcji."
+    },
+    {
+      "question": "Czy TC58e odczytuje tagi UHF RFID?",
+      "answer": "Nie ma standardowo zintegrowanego czytnika UHF RFID. NFC dotyczy innej komunikacji. Jeżeli potrzebujesz wbudowanego UHF, porównaj TC53e-RFID, TC501 albo TC701 i sprawdź ich zasięg oraz zgodność z aplikacją."
+    },
+    {
+      "question": "Ile kosztuje Zebra TC58e?",
+      "answer": "Cena zależy od konkretnego PN{PRICE_SNIPPET}. Nie wszystkie konfiguracje mają aktualną ofertę dystrybutora; takie pozycje są oznaczone do wyceny. Zapytanie powinno dotyczyć dokładnego PN, ponieważ skaner i bateria zmieniają konfigurację."
+    },
+    {
+      "question": "Czy TC58e ma baterię 7000 mAh w każdej wersji?",
+      "answer": "Nie. Pojemność 7000 mAh dotyczy wskazanych konfiguracji rozszerzonych. Standard platformy to 4680 mAh. Przy doborze stacji i osłony sprawdź dokładny PN baterii oraz wymagane wkładki."
+    },
+    {
+      "question": "Czy akcesoria TC53e i TC58e są takie same?",
+      "answer": "Listy części w dużej mierze się pokrywają, ale nie są identyczne. TC58e ma na tej karcie 91 przypisanych pozycji. Zgodność konkretnego zasilacza, stacji lub uchwytu sprawdzaj po jego PN i opisie zestawu."
+    },
+    {
+      "question": "Jak połączyć TC58e z drukarką mobilną Zebra?",
+      "answer": "Wybór połączenia zależy od aplikacji i interfejsu drukarki. Podaj model drukarki, Bluetooth lub Wi-Fi, wzór etykiety oraz nazwę programu zlecającego wydruk. Potrzebny jest test całej ścieżki, łącznie z ponownym połączeniem po utracie zasięgu."
+    }
+  ],
+  "body": "## TC58e łączy magazyn, plac i pracę w trasie\n\nZebra TC58e dodaje do obsługi Wi-Fi 6E modem 5G/LTE oraz pozycjonowanie GNSS. Jest rozwiązaniem do procesu, który nie kończy się przy bramie magazynu: dostaw, pracy na placu i zleceń terenowych. Obsługuje nano-SIM i eSIM. Dostęp do aplikacji zależy także od operatora, zasięgu, VPN i jej trybu offline; modem nie zapewnia łączności w miejscu bez sygnału.\n\n## Trzy skanery, jeden wybór po rzeczywistej etykiecie\n\nOferta TC58e obejmuje SE4720, SE4770 i SE55. Moduły standardowego zasięgu służą do pracy z ręki; SE55 Advanced Range z IntelliFocus umożliwia również odczyt dalszych etykiet. Przy pracy poza halą przetestuj kod w słońcu, pod folią i na zabrudzonym opakowaniu. Wybór powinien uwzględniać wymagane odległości, a nie tylko nazwę rodziny terminala.\n\n## 6-calowy ekran, pamięć i aparaty do dokumentacji\n\nEkran FHD+ 1080 × 2160 wyświetla formularze, listy zleceń i mapy. Procesor Qualcomm 4490 2,4 GHz pracuje z pamięcią określoną przy PN: 6/64, 8/64 lub 8/128 GB. Tylny aparat 16 MP i przedni 8 MP umożliwiają dokumentację zdjęciową w zgodnej aplikacji. Jeśli zdjęcia są przechowywane offline, policz ich wolumen oraz sposób synchronizacji.\n\n## Bateria 4680 lub 7000 mAh i tryb warm swap\n\nTC58e obsługuje PowerPrecision+ oraz Warm Swap. Wybrane konfiguracje mają akumulator rozszerzony 7000 mAh, pozostałe trzeba porównać według dokładnego wyposażenia. Czas pracy zależy od GNSS, sieci komórkowej, skanowania i jasności ekranu. Nie utożsamiaj warm swap z gwarancją ciągłego działania aplikacji podczas wymiany. Ładowanie Qi wymaga dedykowanego akumulatora i zgodnej ładowarki.\n\n## IP65/IP68 z uwzględnieniem osłony i temperatury\n\nTC58e spełnia IP65/IP68 z baterią i pracuje od −20°C do +50°C. Producent podaje różne warunki testu upadków dla samego terminala oraz terminala w osłonie. Jeśli urządzenie będzie odkładane na rampie lub mocowane w pojeździe, dobierz ochronę razem ze stacją. Sprawdź również kondensację i obsługę w rękawicach, których sam symbol IP nie rozstrzyga.\n\n## DataWedge, NFC i pełny zestaw stanowiska\n\nSkaner przekazuje kody przez DataWedge do aplikacji magazynowej lub transportowej. NFC oraz Secure Element w wybranych PN nie oznaczają wbudowanego czytnika UHF RFID. Stacje, baterie, uchwyty, przewody i elementy montażowe są dostępne jako 91 osobnych pozycji w sekcji Akcesoria. Zgodność stanowiska sprawdź z osłoną i wymaganym interfejsem transmisji, nie tylko z nazwą TC58e."
+}

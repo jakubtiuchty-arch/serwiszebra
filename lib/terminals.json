@@ -338,5 +338,1186 @@
         }
       }
     ]
+  },
+  {
+    "slug": "zebra-tc501",
+    "model": "TC501",
+    "name": "Terminal mobilny Zebra TC501",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc501-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc501-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc501-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc501-4.webp",
+      "/sklep_photo/urzadzenia/zebra-tc501-5.webp"
+    ],
+    "variants": [
+      {
+        "pn": "TC5010-021A1A0001-A6",
+        "label": "Wi-Fi 7, SR500, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC501G-321A1A1A01-A6",
+        "label": "5G + Wi-Fi 7, SR500, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC5010-021B1A0001-A6",
+        "label": "Wi-Fi 7, SR560, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC501G-321B1A1A01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC501G-321B1A1E01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 8/128 GB, 7240 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "8/128 GB",
+          "Bateria": "7240 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC5010-021E1A0001-A6",
+        "label": "Wi-Fi 7, AC670, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC501G-321E1A1A01-A6",
+        "label": "5G + Wi-Fi 7, AC670, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC5010-041A2B0001-A6",
+        "label": "Wi-Fi 7, SR500, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC501G-341A2A1A01-A6",
+        "label": "5G + Wi-Fi 7, SR500, 12/256 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR500",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC5010-041B2B0001-A6",
+        "label": "Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC501G-341B2B1A01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC5010-041B2C00A1-A6",
+        "label": "Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Czujnik ToF",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Czujnik ToF"
+        }
+      },
+      {
+        "pn": "TC501G-341B2C1AA1-A6",
+        "label": "5G + Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Czujnik ToF",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Czujnik ToF"
+        }
+      },
+      {
+        "pn": "TC5010-041E2B0001-A6",
+        "label": "Wi-Fi 7, AC670, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC501G-341E2B1A01-A6",
+        "label": "5G + Wi-Fi 7, AC670, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "zebra-tc701",
+    "model": "TC701",
+    "name": "Terminal mobilny Zebra TC701",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc701-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc701-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc701-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc701-4.webp",
+      "/sklep_photo/urzadzenia/zebra-tc701-5.webp"
+    ],
+    "variants": [
+      {
+        "pn": "TC7010-021B1A0001-A6",
+        "label": "Wi-Fi 7, SR560, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC7010-041B2B0001-A6",
+        "label": "Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC7010-041B2C00A1-A6",
+        "label": "Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Czujnik ToF",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Czujnik ToF"
+        }
+      },
+      {
+        "pn": "TC7010-021E1A0001-A6",
+        "label": "Wi-Fi 7, AC670, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC7010-041E2B0001-A6",
+        "label": "Wi-Fi 7, AC670, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC701G-321B1A1A01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC701G-341B2A1E01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 12/256 GB, 7240 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "7240 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC701G-341B2B1A01-A6",
+        "label": "5G + Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC701G-341B2C1AA1-A6",
+        "label": "5G + Wi-Fi 7, SR560, 12/256 GB, 5000 mAh, Czujnik ToF",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "SR560",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Czujnik ToF"
+        }
+      },
+      {
+        "pn": "TC701G-321E1A1A01-A6",
+        "label": "5G + Wi-Fi 7, AC670, 8/128 GB, 5000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "8/128 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC701G-341E2B1A01-A6",
+        "label": "5G + Wi-Fi 7, AC670, 12/256 GB, 5000 mAh, Kamera ultrawide",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "12/256 GB",
+          "Bateria": "5000 mAh",
+          "Opcje": "Kamera ultrawide"
+        }
+      },
+      {
+        "pn": "TC701G-341E2C1EA1-A6",
+        "label": "5G + Wi-Fi 7, AC670, 12/256 GB, 7240 mAh, Czujnik ToF",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 7",
+          "Skaner": "AC670",
+          "Pamięć": "12/256 GB",
+          "Bateria": "7240 mAh",
+          "Opcje": "Czujnik ToF"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "zebra-tc53e",
+    "model": "TC53e",
+    "name": "Terminal mobilny Zebra TC53e",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc53e-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc53e-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc53e-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc53e-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "TC530E-0T1E1B1000-A6",
+        "label": "Wi-Fi 6/6E, SE4720, 6/64 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4720",
+          "Pamięć": "6/64 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC530E-0T1E6B1000-A6",
+        "label": "Wi-Fi 6/6E, SE4720, 8/128 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4720",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC530E-0T1E6B1B00-A6",
+        "label": "Wi-Fi 6/6E, SE4720, 8/128 GB, 4680 mAh, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4720",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "Lokalizator BLE"
+        }
+      },
+      {
+        "pn": "TC530E-0T1K1B1000-A6",
+        "label": "Wi-Fi 6/6E, SE55, 6/64 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "6/64 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC530E-0T1K6B1000-A6",
+        "label": "Wi-Fi 6/6E, SE55, 8/128 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC530E-0T1K7B1B00-A6",
+        "label": "Wi-Fi 6/6E, SE55, 8/64 GB, 4680 mAh, Lokalizator BLE",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "8/64 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "Lokalizator BLE"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "zebra-tc58e",
+    "model": "TC58e",
+    "name": "Terminal mobilny Zebra TC58e",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-tc58e-1.webp",
+      "/sklep_photo/urzadzenia/zebra-tc58e-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc58e-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc58e-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "TC58BE-3T1E1B1A80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4720, 6/64 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4720",
+          "Pamięć": "6/64 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1E6B1A80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4720, 8/128 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4720",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1J1B1A81-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 4680 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1J6B1E80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 8/128 GB, 7000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "8/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1J6B1W80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 8/128 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1K6B1A80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE55, 8/128 GB, 4680 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "—"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1K6B1W81-A6",
+        "label": "5G + Wi-Fi 6/6E, SE55, 8/128 GB, 4680 mAh, Secure Element",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "8/128 GB",
+          "Bateria": "4680 mAh",
+          "Opcje": "Secure Element"
+        }
+      },
+      {
+        "pn": "TC58BE-3T1K7B1E80-A6",
+        "label": "5G + Wi-Fi 6/6E, SE55, 8/64 GB, 7000 mAh",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "8/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "zebra-mc3400",
+    "model": "MC3400",
+    "name": "Terminal mobilny Zebra MC3400",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-mc3400-1.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3400-2.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3400-3.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3400-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "MC3401-0G1K42SS-A6",
+        "label": "Wi-Fi 6/6E, SE55, 4/64 GB, 7000 mAh, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "4/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1K43SS-A6",
+        "label": "Wi-Fi 6/6E, SE55, 4/64 GB, 7000 mAh, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "4/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1J52SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1J53SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1J54SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1M52SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1M53SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1M54SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1P62SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1P63SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1P64SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1R62SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1R63SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0G1R64SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1K42SS-A6",
+        "label": "Wi-Fi 6/6E, SE55, 4/64 GB, 7000 mAh, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "4/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1K43SS-A6",
+        "label": "Wi-Fi 6/6E, SE55, 4/64 GB, 7000 mAh, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE55",
+          "Pamięć": "4/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1J52SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1J53SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1J54SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1M52SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1M53SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1M54SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1P62SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1P63SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1P64SS-A6",
+        "label": "Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1R62SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1R63SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC3401-0S1R64SS-A6",
+        "label": "Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "zebra-mc3450",
+    "model": "MC3450",
+    "name": "Terminal mobilny Zebra MC3450",
+    "images": [
+      "/sklep_photo/urzadzenia/zebra-mc3450-1.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3450-2.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3450-3.webp",
+      "/sklep_photo/urzadzenia/zebra-mc3450-4.webp"
+    ],
+    "variants": [
+      {
+        "pn": "MC345B-3S1J52SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1J53SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1J54SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1M52SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1M53SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1M54SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1P62SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1P63SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1P64SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1R62SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3S1R63SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Prosta, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Prosta",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1J52SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1J53SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1J54SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/64 GB, 7000 mAh, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1M52SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1M53SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1M54SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/64 GB, 7000 mAh, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/64 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "—",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1P62SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1P63SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 38 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "38 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1P64SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE4770, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE4770",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1R62SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 29 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "29 klawiszy"
+        }
+      },
+      {
+        "pn": "MC345B-3G1R64SS-A6",
+        "label": "5G + Wi-Fi 6/6E, SE58, 6/128 GB, 7000 mAh, Kamery 13+5 MP, Pistoletowa, 47 klawiszy",
+        "cechy": {
+          "Łączność": "5G + Wi-Fi 6/6E",
+          "Skaner": "SE58",
+          "Pamięć": "6/128 GB",
+          "Bateria": "7000 mAh",
+          "Opcje": "Kamery 13+5 MP",
+          "Obudowa": "Pistoletowa",
+          "Klawiatura": "47 klawiszy"
+        }
+      }
+    ]
   }
 ]

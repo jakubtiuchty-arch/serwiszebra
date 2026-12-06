@@ -63,6 +63,13 @@ export const MODELE_KART: ModelSklepu[] = [
 export const URL_KART = '/sklep/drukarki-etykiet'
 
 export const MODELE_TERMINALI: ModelSklepu[] = [
+  { slug: 'zebra-tc501', model: 'TC501', kluczInstrukcji: 'TC501', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+  { slug: 'zebra-tc701', model: 'TC701', kluczInstrukcji: 'TC701', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+  { slug: 'zebra-tc53e', model: 'TC53e', kluczInstrukcji: 'TC53E', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+  { slug: 'zebra-tc58e', model: 'TC58e', kluczInstrukcji: 'TC58E', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+  { slug: 'zebra-mc3400', model: 'MC3400', kluczInstrukcji: 'MC3400', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+  { slug: 'zebra-mc3450', model: 'MC3450', kluczInstrukcji: 'MC3450', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
+
   { slug: 'zebra-tc27', model: 'TC27', kluczInstrukcji: 'TC27', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
   { slug: 'zebra-tc22', model: 'TC22', kluczInstrukcji: 'TC22', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },
   { slug: 'zebra-tc201', model: 'TC201', kluczInstrukcji: 'TC201', klasa: 'mobilne', sciezka: '/sklep/terminale-mobilne' },

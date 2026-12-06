@@ -79,7 +79,7 @@ export default function TerminalAccessories({
           type="search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder={`Np. stacja, bateria, ${model === 'TC22' || model === 'TC27' ? 'CRD-TC2L-BS1CO-01' : 'CRD-TCVTB-1D'}`}
+          placeholder="Np. stacja, bateria lub numer PN"
           className="mt-1.5 w-full rounded-lg border border-gray-300 px-3 py-2.5 text-sm font-normal text-gray-900"
         />
       </label>

@@ -33,6 +33,13 @@ export const metadata: Metadata = {
     'zebra tc201',
     'zebra tc22',
     'zebra tc27',
+    'zebra tc501',
+    'zebra tc701',
+    'zebra tc53e',
+    'zebra tc58e',
+    'zebra mc3400',
+    'zebra mc3450',
+
     'terminal mobilny android zebra',
     'skaner magazynowy zebra',
     'akcesoria do terminali zebra',
@@ -186,6 +193,13 @@ const odmianaKonfiguracji = (n: number) =>
   n === 1 ? 'konfiguracja' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'konfiguracje' : 'konfiguracji'
 
 const RESOURCES = [
+  ['/sklep/terminale-mobilne/zebra-tc501', 'Zebra TC501 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-tc701', 'Zebra TC701 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-tc53e', 'Zebra TC53e — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-tc58e', 'Zebra TC58e — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-mc3400', 'Zebra MC3400 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-mc3450', 'Zebra MC3450 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+
   ['/sklep/terminale-mobilne/zebra-tc27', 'Zebra TC27 — konfiguracje 5G i ceny', '7 wersji: 5G/LTE, GNSS, SE4710 / SE55, RFID-ready i BLE'],
   ['/sklep/terminale-mobilne/zebra-tc27#akcesoria', 'Akcesoria do Zebra TC27', '91 pozycji zgodnych z TC22: stacje, baterie, osłony i przewody'],
   ['/sklep/terminale-mobilne/zebra-tc22', 'Zebra TC22 — konfiguracje i ceny', '7 wersji: Wi-Fi 6/6E, SE4710 / SE55, RFID-ready i BLE'],

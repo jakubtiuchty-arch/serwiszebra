@@ -78,6 +78,18 @@ Adres sklepu: https://www.serwis-zebry.pl/sklep
 
 - Kategoria: https://www.serwis-zebry.pl/sklep/terminale-mobilne
   Komputery mobilne Zebra z systemem Android do magazynu, handlu i pracy w terenie. Oficjalna dystrybucja Zebra Technologies, 12 miesięcy gwarancji producenta, ceny i stany magazynowe pobierane na żywo (wysyłka 24h PL lub 2–3 dni robocze EU), wsparcie autoryzowanego partnera serwisowego TAKMA.
+- **Zebra TC501** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc501
+  Zebra TC501 to terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i wbudowanym czytnikiem UHF RFID krótkiego zasięgu. W 15 konfiguracjach dostępne są skanery SR500, SR560 lub AC670, pamięć 8/128 albo 12/256 GB oraz opcjonalne 5G. Dobór wersji zaczyna się od odległości skanowania i sposobu pracy aplikacji. 101 akcesoriów na osobnych kartach.
+- **Zebra TC701** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc701
+  Zebra TC701 to wzmocniony terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i zintegrowanym UHF RFID. Oferta obejmuje 12 konfiguracji ze skanerem SR560 lub AC670 oraz pamięcią 8/128 albo 12/256 GB. Wersje WWAN dodają 5G; odporność na upadki zależy od temperatury testu. 70 akcesoriów na osobnych kartach.
+- **Zebra TC53e** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc53e
+  Zebra TC53e to terminal Android z Wi-Fi 6E, ekranem 6 cali i skanerem SE4720 lub SE55. Sześć konfiguracji różni się pamięcią oraz opcją baterii BLE. Standardowy TC53e nie ma modemu komórkowego ani wbudowanego UHF RFID; czytnik UHF ma osobny wariant TC530R. 88 akcesoriów na osobnych kartach.
+- **Zebra TC58e** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc58e
+  Zebra TC58e to terminal Android z 5G/LTE, GNSS i Wi-Fi 6E do pracy między magazynem a terenem. Osiem konfiguracji obejmuje skanery SE4720, SE4770 lub SE55, pamięć do 8/128 GB i różne baterie. TC58e ma ekran 6 cali oraz tryb warm swap; nie ma standardowo zintegrowanego czytnika UHF RFID. 91 akcesoriów na osobnych kartach.
+- **Zebra MC3400** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-mc3400
+  Zebra MC3400 to terminal magazynowy Android z fizyczną klawiaturą, ekranem 4 cale i Wi-Fi 6E. Dostępnych jest 28 konfiguracji w obudowie prostej lub pistoletowej, z klawiaturą 29, 38 albo 47 klawiszy i skanerem SE4770, SE55 lub SE58. MC3400 nie ma modemu komórkowego; wariantem z 5G jest MC3450. 48 akcesoriów na osobnych kartach.
+- **Zebra MC3450** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-mc3450
+  Zebra MC3450 to terminal magazynowy Android z fizyczną klawiaturą, 5G/LTE do transmisji danych i GNSS. Oferta obejmuje 22 konfiguracje obudowy prostej lub pistoletowej, klawiatury 29/38/47 klawiszy oraz skanera SE4770 lub SE58. Numer katalogowy określa pamięć, skaner i wyposażenie w aparaty. 48 akcesoriów na osobnych kartach.
 - **Zebra TC27** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc27
   Terminal Android z 5G/LTE, nano-SIM/eSIM, GNSS i Wi-Fi 6/6E. 7 konfiguracji PN: SE4710 lub SE55, 6/64 lub 8/128 GB, bateria 3800 lub 5200 mAh. RFID-ready i nadajnik BLE w wybranych PN. Korzysta z tych samych 91 kart akcesoriów co TC22: https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc27#akcesoria
 - **Zebra TC22** — https://www.serwis-zebry.pl/sklep/terminale-mobilne/zebra-tc22
