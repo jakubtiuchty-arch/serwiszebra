@@ -211,11 +211,11 @@ export async function generateMetadata({
 
   const url = SITE + content.category.path + '/' + product.slug
   const image = SITE + product.images[0]
-  const title = product.meta_title || productContent.title
-  const description = product.meta_description || productContent.description
+  const title = productContent.title || product.meta_title
+  const description = productContent.description || product.meta_description
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       `zebra ${product.model.toLowerCase()}`,
@@ -339,8 +339,8 @@ export default async function TerminalPage({
         '@type': 'WebPage',
         '@id': url,
         url,
-        name: product.name,
-        description: product.meta_description || productContent.description,
+        name: productContent.h1 || product.name,
+        description: productContent.description || product.meta_description,
         inLanguage: 'pl',
         dateModified: productContent.verified,
         isPartOf: {
@@ -359,8 +359,8 @@ export default async function TerminalPage({
         '@type': 'ProductGroup',
         '@id': url + '#produkt',
         productGroupID: product.model,
-        name: product.name,
-        description: product.description || productContent.short_description,
+        name: productContent.h1 || product.name,
+        description: productContent.short_description || product.description,
         category: 'Terminale mobilne Zebra',
         brand: { '@type': 'Brand', name: 'Zebra' },
         image: images,
@@ -474,7 +474,7 @@ export default async function TerminalPage({
             name: content.category.h1,
             item: SITE + content.category.path,
           },
-          { '@type': 'ListItem', position: 3, name: product.name, item: url },
+          { '@type': 'ListItem', position: 3, name: `Zebra ${product.model}`, item: url },
         ],
       },
       {
@@ -500,7 +500,7 @@ export default async function TerminalPage({
         breadcrumbs={[
           { label: 'Sklep', href: '/sklep' },
           { label: content.category.h1, href: content.category.path },
-          { label: product.name, href: content.category.path + '/' + product.slug },
+          { label: `Zebra ${product.model}`, href: content.category.path + '/' + product.slug },
         ]}
       />
       <nav aria-label="Sekcje strony" className="border-b border-gray-200 bg-white">
@@ -528,7 +528,7 @@ export default async function TerminalPage({
         <article className="mx-auto max-w-5xl px-4 py-4 sm:py-6">
           <DeviceBuyBlock
             productId={product.id}
-            name={product.name}
+            name={productContent.h1 || product.name}
             slug={product.slug}
             images={product.images}
             fallbackNetto={Number(product.price || 0)}

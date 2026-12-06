@@ -1,34 +1,31 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { TAKMA_PRODUCT_BY_MODEL } from '@/lib/takma-product-links'
 
 /**
- * Most lejka (TOFU → MOFU) wstawiany w treść instrukcji (po sekcji „Rozwiązywanie problemów").
- * Baner zakupu na takma.com.pl (UTM, dofollow). Aurora 2026 + animacja CSS, własna ikona 3D.
- *
- * Renderuje się dla KAŻDEGO modelu. Cel linku (zawsze 200, zero 404):
- *   1. MODELS[model] z jawnym slugiem → deep-link do karty produktu (np. TC22),
- *   2. TAKMA_PRODUCT_BY_MODEL → karta produktu dla modelu, jeśli takma ją ma,
- *   3. inaczej typ urządzenia po prefiksie modelu → strona kategorii Zebra,
- *   4. inaczej → landing marki /zebra.
- *
- * Punkt 2 dodany 20.08.2026: wcześniej 42 modele z instrukcją miały kartę produktu
- * w katalogu, a mimo to baner prowadził do kategorii — moc linku szła w rozsypkę
- * zamiast wzmacniać stronę, która walczy o pozycję na nazwę modelu.
+ * Most lejka (TOFU → MOFU) wstawiany w treść instrukcji (po sekcji „Rozwiązywanie problemów")
+ * oraz na końcu wybranych wpisów blogowych.
+ * Modele dostępne w naszym sklepie (TC201, TC22, TC27 i ich poprzednicy EOL TC21/TC26)
+ * linkują wewnętrznie do kart na serwis-zebry.pl; pozostałe modele do takma.com.pl.
  */
 
 interface ModelFunnel {
+  internalHref?: string
   takmaSlug?: string
   inProduction?: boolean
   successorName?: string
   successorTakmaSlug?: string
 }
 
-// Jawne nadpisania — deep-link do konkretnej karty produktu lub obsługa EOL → następca.
+// Jawne nadpisania — modele z naszego sklepu linkują wewnętrznie, pozostałe do takma.com.pl.
 const MODELS: Record<string, ModelFunnel> = {
-  TC22: { takmaSlug: 'zebra-tc22', inProduction: true },
+  TC201: { internalHref: '/sklep/terminale-mobilne/zebra-tc201', inProduction: true },
+  TC22: { internalHref: '/sklep/terminale-mobilne/zebra-tc22', inProduction: true },
+  TC27: { internalHref: '/sklep/terminale-mobilne/zebra-tc27', inProduction: true },
+  TC21: { inProduction: false, successorName: 'Zebra TC22', internalHref: '/sklep/terminale-mobilne/zebra-tc22' },
+  TC26: { inProduction: false, successorName: 'Zebra TC27', internalHref: '/sklep/terminale-mobilne/zebra-tc27' },
   ET401: { takmaSlug: 'zebra-et401', inProduction: true },
-  TC201: { takmaSlug: 'zebra-tc201', inProduction: true },
 }
 
 // Typ urządzenia po prefiksie modelu → kategoria Zebra na takma.com.pl (każda istnieje).
@@ -70,11 +67,14 @@ export default function FunnelBanners({
   const cfg: ModelFunnel = MODELS[model.toUpperCase()] || {}
   const inProd = cfg.inProduction !== false
 
-  // Wybór celu linku: jawne href → jawny produkt → następca (EOL) → kategoria/marka.
+  // Wybór celu linku: jawne href → link wewnętrzny sklepu → jawny produkt takma → następca (EOL) → kategoria/marka.
   let buyHref: string
   let isProductLink = false
   if (href) {
     buyHref = href
+    isProductLink = true
+  } else if (cfg.internalHref) {
+    buyHref = cfg.internalHref
     isProductLink = true
   } else if (inProd && cfg.takmaSlug) {
     buyHref = withUtm(`/produkt/${cfg.takmaSlug}`, model)
@@ -88,6 +88,16 @@ export default function FunnelBanners({
   } else {
     buyHref = withUtm(categoryPath(model), model)
   }
+  const isInternal = buyHref.startsWith('/')
+  const ctaClassName =
+    'inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#A8F000] text-slate-950 text-sm font-bold hover:bg-[#bcff33] transition-colors shadow-lg shadow-[#A8F000]/30'
+  const ctaText =
+    ctaLabel ??
+    (!inProd
+      ? `Dobierz następcę${cfg.successorName ? ` — ${cfg.successorName}` : ''}`
+      : isProductLink
+        ? `Sprawdź cenę i dostępność Zebra ${model}`
+        : `Zobacz ${model} w ofercie TAKMA`)
 
   return (
     <div className="relative overflow-hidden rounded-2xl shadow-xl ring-1 ring-white/10 min-h-[200px]">
@@ -124,19 +134,22 @@ export default function FunnelBanners({
               : `Dobierzemy model o równoważnych funkcjach${cfg.successorName ? ` — zwykle ${cfg.successorName}` : ''} i sprawdzimy, które akcesoria i materiały zostają w użyciu.`)}
           </p>
           <div className="flex flex-wrap gap-2.5 mt-4">
-            <a
-              href={buyHref}
-              target="_blank"
-              rel="noopener"
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#A8F000] text-slate-950 text-sm font-bold hover:bg-[#bcff33] transition-colors shadow-lg shadow-[#A8F000]/30"
-            >
-              {ctaLabel ?? (!inProd
-                ? `Dobierz następcę${cfg.successorName ? ` — ${cfg.successorName}` : ''}`
-                : isProductLink
-                  ? `Sprawdź cenę i dostępność ${model}`
-                  : `Zobacz ${model} w ofercie TAKMA`)}
-              <ArrowRight className="w-4 h-4" />
-            </a>
+            {isInternal ? (
+              <Link href={buyHref} className={ctaClassName}>
+                {ctaText}
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            ) : (
+              <a
+                href={buyHref}
+                target="_blank"
+                rel="noopener"
+                className={ctaClassName}
+              >
+                {ctaText}
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            )}
           </div>
         </div>
       </div>

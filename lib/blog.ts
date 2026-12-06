@@ -572,6 +572,13 @@ Każda seria ma dziesiątki kombinacji, których nie sposób wyczerpać w jednym
     readingTime: 12,
     deviceType: 'terminale',
     category: 'nowosci-produktowe',
+    funnel: {
+      model: 'TC201',
+      headline: 'Zebra TC201 — sprawdź 13 konfiguracji PN i ceny na żywo',
+      sub: 'Wszystkie warianty Wi-Fi 7 i 5G, skanery SR500 oraz AC670 (do 30 m) i 95 kompatybilnych akcesoriów w naszym sklepie — z pełnym wsparciem autoryzowanego serwisu Zebra.',
+      ctaLabel: 'Zobacz Zebra TC201 w sklepie',
+      href: '/sklep/terminale-mobilne/zebra-tc201',
+    },
     tags: [
       'Zebra TC201',
       'Zebra TC22',
@@ -586,17 +593,14 @@ Każda seria ma dziesiątki kombinacji, których nie sposób wyczerpać w jednym
       'następca TC22'
     ],
     seo: {
-      metaTitle: 'Zebra TC201 — premiera, niezawodność i serwis terminala [2026]',
-      metaDescription: 'Zebra TC201 — nowy terminal mobilny Zebra (premiera 21 lipca 2026, następca TC22). Okiem serwisu: co psuje się w terminalach mobilnych Zebra, dlaczego TC22 był bezawaryjny i jak TC201 wzmacnia te słabe punkty. Autoryzowany serwis Zebra — TAKMA Wrocław.',
+      metaTitle: 'Premiera Zebra TC201 — niezawodność, awarie i serwis [2026]',
+      metaDescription: 'Premiera Zebra TC201 okiem serwisu: co psuje się w terminalach mobilnych Zebra, dlaczego TC22 był bezawaryjny i jak TC201 wzmacnia te słabe punkty. Autoryzowany serwis Zebra — TAKMA.',
       keywords: [
-        'zebra tc201',
-        'tc201',
         'zebra tc201 premiera',
         'zebra tc201 kiedy premiera',
         'tc201 data premiery',
-        'zebra tc201 specyfikacja',
-        'zebra tc201 cena',
-        'terminal zebra tc201',
+        'zebra tc201 niezawodność',
+        'zebra tc201 serwis',
         'nowy terminal zebra 2026',
         'terminal mobilny zebra',
         'następca tc22',
@@ -646,7 +650,9 @@ Każda seria ma dziesiątki kombinacji, których nie sposób wyczerpać w jednym
       ]
     },
     content: `
-> **W skrócie:** **Zebra TC201** to nowy terminal mobilny Zebra — premiera **21 lipca 2026**, następca bestsellerowego **TC22**. Patrzymy na niego okiem serwisu: **TC22 jest u nas jednym z najrzadziej naprawianych terminali**, a TC201 wzmacnia dokładnie te elementy, które najczęściej ulegają uszkodzeniu — **ekran i okno skanera ze szkła Gorilla Glass**, klasa **IP68**, wyższa odporność na upadki i o **50% więcej obrotów**, **wymienna bateria z hot swap** oraz **wsteczna zgodność akcesoriów** TC22/TC27. Mniej awarii, krótsze przestoje, niższy koszt utrzymania floty.
+> **W skrócie:** **[Zebra TC201](/sklep/terminale-mobilne/zebra-tc201)** to nowy terminal mobilny Zebra — premiera **21 lipca 2026**, następca bestsellerowego **[Zebra TC22](/sklep/terminale-mobilne/zebra-tc22)**. Patrzymy na niego okiem serwisu: **TC22 jest u nas jednym z najrzadziej naprawianych terminali**, a TC201 wzmacnia dokładnie te elementy, które najczęściej ulegają uszkodzeniu — **ekran i okno skanera ze szkła Gorilla Glass**, klasa **IP68**, wyższa odporność na upadki i o **50% więcej obrotów**, **wymienna bateria z hot swap** oraz **wsteczna zgodność akcesoriów** TC22/TC27. Mniej awarii, krótsze przestoje, niższy koszt utrzymania floty.
+
+Sprawdź aktualne ceny, 13 konfiguracji PN i 95 akcesoriów w sklepie TAKMA: **[Zebra TC201 — konfiguracje i ceny](/sklep/terminale-mobilne/zebra-tc201)** · **[Zebra TC22](/sklep/terminale-mobilne/zebra-tc22)** · **[Zebra TC27 (5G)](/sklep/terminale-mobilne/zebra-tc27)**.
 
 ---
 
@@ -709,9 +715,9 @@ Praktyczne wnioski z perspektywy serwisu:
 
 Jako **autoryzowany serwis Zebra z Wrocławia** obsługujemy w całej Polsce zarówno TC22/TC27, jak i nową generację TC201 — diagnostyka, wymiana ekranów, okna skanera, baterii i złączy ładowania. [Skontaktuj się z nami](/kontakt) albo sprawdź [serwis terminali Zebra](/serwis-terminali-zebra).
 
-## TC201 vs TC22 — gdzie pełne porównanie parametrów
+## TC201 vs TC22 — konfiguracje, ceny i pełna specyfikacja
 
-Tu skupiliśmy się na niezawodności i serwisie. Jeśli szukasz **szczegółowego porównania parametr po parametrze** (procesor, ekran, skanery SR500/AC670/SR560, RFID, łączność, bateria, akcesoria) oraz scenariuszy „kupić teraz czy poczekać", zajrzyj do pełnego przewodnika po TC201 na takma.com.pl: [Zebra TC201 — nowy terminal mobilny](https://www.takma.com.pl/poradnik/zebra-tc201).
+Tu skupiliśmy się na niezawodności i serwisie. Pełną specyfikację techniczną, porównanie wszystkich 13 konfiguracji PN (Wi-Fi 7, 5G, skanery SR500 i AC670 do 30 m) oraz 95 kompatybilnych akcesoriów z cenami na żywo znajdziesz w karcie produktu: **[Zebra TC201 — konfiguracje, ceny i specyfikacja](/sklep/terminale-mobilne/zebra-tc201)** (porównaj także z **[Zebra TC22](/sklep/terminale-mobilne/zebra-tc22)** i **[Zebra TC27](/sklep/terminale-mobilne/zebra-tc27)**).
 
 > **Uwaga:** Część funkcji (RFID UHF, wybrane certyfikaty bezpieczeństwa, hot swap, skaner SR560) jest opcjonalna lub zależna od wersji i regionu, a dostępność bywa rozłożona w czasie. Parametry mogą ulec zmianie — przy konkretnej konfiguracji potwierdzaj dostępność.
 `,
@@ -1168,14 +1174,14 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 ### Koszt naprawy:
 | Model | Koszt wymiany ekranu |
 |-------|---------------------|
-| [TC22](https://www.takma.com.pl/produkt/zebra-tc22)/[TC27](https://www.takma.com.pl/produkt/zebra-tc27) | 600-900 zł netto |
+| [TC22](/sklep/terminale-mobilne/zebra-tc22)/[TC27](/sklep/terminale-mobilne/zebra-tc27) | 600-900 zł netto |
 | [TC53](https://www.takma.com.pl/produkt/zebra-tc53)/[TC58](https://www.takma.com.pl/produkt/zebra-tc58) | 700-1000 zł netto |
 | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) | 800-1000 zł netto |
 | [MC9400](https://www.takma.com.pl/produkt/zebra-mc9400) | 900-1200 zł netto |
 
 > **Profilaktyka:** Stosuj **obudowy Rugged Boot** — zwiększają odporność na upadki z 1,2m do 1,8m na beton. Inwestycja 100-200 zł chroni przed naprawą za 800+ zł.
 
-> 🛒 **Ekran pęknięty na starszym modelu?** Rozważ wymianę na następcę: TC21 → [TC22](https://www.takma.com.pl/produkt/zebra-tc22), TC52 → [TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC3300 → [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
+> 🛒 **Ekran pęknięty na starszym modelu?** Rozważ wymianę na następcę: TC21 → [TC22](/sklep/terminale-mobilne/zebra-tc22), TC52 → [TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC3300 → [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
 
 ---
 
@@ -1245,8 +1251,8 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 ### Koszt naprawy:
 | Element | Koszt |
 |---------|-------|
-| Bateria standardowa [TC22](https://www.takma.com.pl/produkt/zebra-tc22) (3800 mAh) | 150-250 zł |
-| Bateria extended [TC22](https://www.takma.com.pl/produkt/zebra-tc22) (5200 mAh) | 200-350 zł |
+| Bateria standardowa [TC22](/sklep/terminale-mobilne/zebra-tc22) (3800 mAh) | 150-250 zł |
+| Bateria extended [TC22](/sklep/terminale-mobilne/zebra-tc22) (5200 mAh) | 200-350 zł |
 | Bateria [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) (7000 mAh) | 250-450 zł |
 
 📖 **Szczegółowy poradnik:** [Bateria Zebra TC58 — jak przedłużyć czas pracy](/blog/zebra-tc58-bateria-nie-wytrzymuje-trasy-kurierskiej) | 🛒 [Kup oryginalną baterię →](/sklep/akumulatory/terminale)
@@ -1477,7 +1483,7 @@ Uszkodzenia mechaniczne **zawsze wymagają serwisu**. Nie próbuj klejić obudow
 
 Naprawa nieopłacalna lub potrzebujesz dodatkowe urządzenie? W sklepie **TAKMA** — autoryzowanym partnerze Zebra — kupisz oryginalne terminale z pełną gwarancją producenta:
 
-- Kompaktowe: [TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC27](https://www.takma.com.pl/produkt/zebra-tc27)
+- Kompaktowe: [TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC27](/sklep/terminale-mobilne/zebra-tc27)
 - Korporacyjne: [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [TC53e](https://www.takma.com.pl/produkt/zebra-tc53e) | [TC501](https://www.takma.com.pl/produkt/zebra-tc501)
 - Kurierskie (5G): [TC58](https://www.takma.com.pl/produkt/zebra-tc58) | [TC58e](https://www.takma.com.pl/produkt/zebra-tc58e)
 - Magazynowe MC: [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) | [MC3450](https://www.takma.com.pl/produkt/zebra-mc3450) | [MC9400](https://www.takma.com.pl/produkt/zebra-mc9400)
@@ -2407,7 +2413,7 @@ Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Speciali
 - [Akumulatory do terminali Zebra — sklep online](/sklep/akumulatory/terminale)
 - Reset fabryczny terminala Zebra — instrukcja
 
-> **Częste problemy z ekranem?** Rozważ wymianę na nowy model z lepszą ochroną: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź dostępność i ceny w [sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Częste problemy z ekranem?** Rozważ wymianę na nowy model z lepszą ochroną: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź dostępność i ceny w [sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 
 [Serwis terminali Zebra — wszystkie usługi →](/serwis-terminali-zebra)
 
@@ -2761,7 +2767,7 @@ Jako **Autoryzowany Serwis Zebra** oferujemy:
 - PowerPrecision+ — zarządzanie bateriami Zebra
 - [Akumulatory do terminali Zebra — sklep online](/sklep/akumulatory/terminale)
 
-> **Bateria nie trzyma mimo wymiany?** Jeśli terminal jest starszej generacji (TC21, TC52, MC3300x), rozważ przejście na nowszy model z lepszą baterią: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — zobacz [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Bateria nie trzyma mimo wymiany?** Jeśli terminal jest starszej generacji (TC21, TC52, MC3300x), rozważ przejście na nowszy model z lepszą baterią: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — zobacz [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 
 [Serwis terminali Zebra — wszystkie usługi →](/serwis-terminali-zebra)
 
@@ -11164,7 +11170,7 @@ Po factory reset terminal wyświetla:
 
 *Diagnostyka bezpłatna przy akceptacji naprawy. W przypadku rezygnacji: 99 zł netto.*
 
-> **Uwaga:** Jeśli koszt naprawy starszego modelu (TC21, TC52, MC33) zbliża się do ceny nowego terminala, warto rozważyć wymianę na następcę: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22), [TC53](https://www.takma.com.pl/produkt/zebra-tc53) lub [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
+> **Uwaga:** Jeśli koszt naprawy starszego modelu (TC21, TC52, MC33) zbliża się do ceny nowego terminala, warto rozważyć wymianę na następcę: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22), [TC53](https://www.takma.com.pl/produkt/zebra-tc53) lub [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
 
 ---
 
@@ -11205,9 +11211,9 @@ Pierwsze uruchomienie po dużej aktualizacji (np. Android 10 → 11) może trwa�
 Nie. Tryb Fastboot sam w sobie nie usuwa danych. Dopiero jeśli wykonasz flash firmware lub factory reset.
 
 ### Ile kosztuje naprawa boot loop?
-Zależy od przyczyny: softwareowy (flash firmware): 150-250 zł, sprzętowy (pamięć eMMC): 500-1100 zł. Jeśli koszt naprawy przewyższa wartość terminala, rozważ wymianę na następcę: TC21 -> [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22), TC52 -> [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC33 -> [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
+Zależy od przyczyny: softwareowy (flash firmware): 150-250 zł, sprzętowy (pamięć eMMC): 500-1100 zł. Jeśli koszt naprawy przewyższa wartość terminala, rozważ wymianę na następcę: TC21 -> [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22), TC52 -> [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC33 -> [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400).
 
-> **Powtarzające się awarie starszego terminala?** Rozważ wymianę na nowy model: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Powtarzające się awarie starszego terminala?** Rozważ wymianę na nowy model: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
   {
@@ -11521,7 +11527,7 @@ DataWedge → Menu → Ustawienia → **Import** → wybierz plik .db
 
 ## 6. Silniki skanerów w terminalach Zebra
 
-### SE4710 (TC21, [TC22](https://www.takma.com.pl/produkt/zebra-tc22), TC26, [TC27](https://www.takma.com.pl/produkt/zebra-tc27))
+### SE4710 (TC21, [TC22](/sklep/terminale-mobilne/zebra-tc22), TC26, [TC27](/sklep/terminale-mobilne/zebra-tc27))
 - **Typ:** Imager standardowego zasięgu
 - **Kody:** 1D i 2D
 - **Zasięg:** ~5-30 cm
@@ -11603,9 +11609,9 @@ W środowisku magazynowym/produkcyjnym - **codziennie**. W biurze/handlu - **raz
 Tak. Nowsze modele (MC94, niektóre TC) mają **zielony laser** - jest 7x bardziej widoczny niż czerwony, szczególnie w jasnym otoczeniu.
 
 ### Ile żyje moduł skanera?
-Przy normalnym użytkowaniu **5-7 lat**. Żywotność zależy od liczby skanowań i warunków pracy. Jeśli moduł skanera w TC21 lub MC33 wymaga wymiany, rozważ przejście na następcę — [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) lub [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) z nowszym imagerem.
+Przy normalnym użytkowaniu **5-7 lat**. Żywotność zależy od liczby skanowań i warunków pracy. Jeśli moduł skanera w TC21 lub MC33 wymaga wymiany, rozważ przejście na następcę — [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) lub [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) z nowszym imagerem.
 
-> **Skaner terminala wymaga kosztownej naprawy?** Rozważ wymianę na nowy model: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Skaner terminala wymaga kosztownej naprawy?** Rozważ wymianę na nowy model: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
   // ========== ARTYKUŁ 8: WiFi i Bluetooth ==========
@@ -12027,12 +12033,12 @@ Wyższe częstotliwości są bardziej tłumione przez przeszkody (ściany, rega�
 **Ustawienia → System → Informacje o telefonie → Informacje o sprzęcie** lub w **Device Diagnostic Tool**.
 
 ### Czy terminal Zebra wspiera WiFi 6?
-Nowsze modele ([TC22](https://www.takma.com.pl/produkt/zebra-tc22), [TC27](https://www.takma.com.pl/produkt/zebra-tc27), MC94) wspierają **WiFi 6 (802.11ax)** i **WiFi 6E (6 GHz)**. Starsze modele (TC21, MC33) wspierają do WiFi 5 (802.11ac). Jeśli potrzebujesz WiFi 6, rozważ przejście na nowszy model.
+Nowsze modele ([TC22](/sklep/terminale-mobilne/zebra-tc22), [TC27](/sklep/terminale-mobilne/zebra-tc27), MC94) wspierają **WiFi 6 (802.11ax)** i **WiFi 6E (6 GHz)**. Starsze modele (TC21, MC33) wspierają do WiFi 5 (802.11ac). Jeśli potrzebujesz WiFi 6, rozważ przejście na nowszy model.
 
 ### Ile urządzeń Bluetooth można sparować jednocześnie?
 Można mieć **7 aktywnych połączeń** Bluetooth jednocześnie (ograniczenie protokołu). W praktyce zwykle używa się 2-3: słuchawka + drukarka + skaner.
 
-> **Problemy z WiFi na starszym terminalu?** Nowsze modele mają WiFi 6/6E i lepszą łączność: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC58](https://www.takma.com.pl/produkt/zebra-tc58) | [MC9400](https://www.takma.com.pl/produkt/zebra-mc9400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Problemy z WiFi na starszym terminalu?** Nowsze modele mają WiFi 6/6E i lepszą łączność: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC58](https://www.takma.com.pl/produkt/zebra-tc58) | [MC9400](https://www.takma.com.pl/produkt/zebra-mc9400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
   // ========== ARTYKUŁ 9: Reset do ustawień fabrycznych ==========
@@ -12446,7 +12452,7 @@ Wybierz **Restart** z menu Power, a podczas restartu przytrzymaj **przycisk skan
 ### Czy reset terminala usunie hasło ekranu blokady?
 **Tak.** Zarówno Enterprise Reset jak i Factory Reset usuwają hasło/PIN/wzór blokady ekranu. Jednak FRP (konto Google) pozostaje aktywne po Factory Reset, jeśli nie zostało wcześniej usunięte.
 
-> **Resetujesz terminal przed wymianą na nowy model?** Następcy popularnych terminali: TC21 -> [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22), TC52 -> [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC33 -> [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Resetujesz terminal przed wymianą na nowy model?** Następcy popularnych terminali: TC21 -> [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22), TC52 -> [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53), MC33 -> [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
   // ========== ARTYKUŁ 10: Kody błędów ==========
@@ -12748,7 +12754,7 @@ DDT jest preinstalowany na każdym terminalu Zebra. Znajdziesz go na liście wsz
 ### Skaner świeci na zielono zamiast czerwono - to błąd?
 Nie, to normalne. Nowsze modele (MC94) mają zielony laser - jest 7x bardziej widoczny niż czerwony.
 
-> **Częste błędy na starszym terminalu (TC21, TC26, TC52)?** Następcy mają lepszy sprzęt i dłuższe wsparcie: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC27](https://www.takma.com.pl/produkt/zebra-tc27) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Częste błędy na starszym terminalu (TC21, TC26, TC52)?** Następcy mają lepszy sprzęt i dłuższe wsparcie: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC27](/sklep/terminale-mobilne/zebra-tc27) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
   {
@@ -13014,7 +13020,7 @@ Minimalnie. DataWedge działa pasywnie i aktywuje się tylko podczas skanowania.
 2. Wyłącz tryb Picklist jeśli niepotrzebny
 3. Sprawdź czy aplikacja nie ma własnego przetwarzania spowalniającego
 
-> **Konfigurujesz DataWedge na nowym terminalu?** Aktualne modele z pełnym wsparciem: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
+> **Konfigurujesz DataWedge na nowym terminalu?** Aktualne modele z pełnym wsparciem: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [TC53](https://www.takma.com.pl/produkt/zebra-tc53) | [MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) — sprawdź [terminale mobilne w sklepie TAKMA](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/).
 `
   },
 
@@ -19534,7 +19540,7 @@ Tablety L10 z opcjonalnym **aktywnym digitizerem Wacom** wymagają:
 
 > **⚠️ Przycisk Power lub Scan przestał działać?** Terminal TC21/TC26 to podstawowe narzędzie w magazynach, logistyce i handlu detalicznym. Awaria przycisków oznacza przestój w pracy – ale nie zawsze wymaga serwisu.
 
-> **TC21/TC26 to modele EOL (End of Life).** Następcy: [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) i [Zebra TC27](https://www.takma.com.pl/produkt/zebra-tc27) — lepszy procesor, Wi-Fi 6E, upadki 1.5m. [Zobacz wszystkie terminale mobilne →](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/)
+> **TC21/TC26 to modele EOL (End of Life).** Następcy: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) i [Zebra TC27](/sklep/terminale-mobilne/zebra-tc27) — lepszy procesor, Wi-Fi 6E, upadki 1.5m. [Zobacz wszystkie terminale mobilne →](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/)
 
 Ten poradnik pomoże Ci **zdiagnozować problem i naprawić go samodzielnie**, jeśli to możliwe. Jeśli nie – dowiesz się, ile kosztuje profesjonalna naprawa w autoryzowanym serwisie Zebra w Polsce.
 
@@ -19760,7 +19766,7 @@ Tak, to początek awarii. Przyczyny: zużyta sprężyna, zanieczyszczenia pod pr
 Orientacyjnie **250-450 zł** w zależności od stanu urządzenia i dostępności części. Naprawa obejmuje wymianę flex cable z przyciskami i test szczelności.
 
 ### Czy warto naprawiać stary TC21, czy lepiej kupić nowy?
-Zależy od stanu urządzenia. **Warto naprawić:** terminal <3 lata, tylko problem z przyciskami, reszta sprawna. **Rozważ wymianę:** terminal >4 lata, wiele problemów (ekran, bateria, przyciski), brak wsparcia Android. Następca TC21 to [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22), a TC26 — [Zebra TC27](https://www.takma.com.pl/produkt/zebra-tc27).
+Zależy od stanu urządzenia. **Warto naprawić:** terminal <3 lata, tylko problem z przyciskami, reszta sprawna. **Rozważ wymianę:** terminal >4 lata, wiele problemów (ekran, bateria, przyciski), brak wsparcia Android. Następca TC21 to [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22), a TC26 — [Zebra TC27](/sklep/terminale-mobilne/zebra-tc27).
 
 ---
 
@@ -25289,8 +25295,8 @@ Zanim zaczniesz aktualizację, upewnij się, że Twój terminal znajduje się na
 
 | Model | Android 14 | Uwagi |
 |-------|------------|-------|
-| **[TC22](https://www.takma.com.pl/produkt/zebra-tc22)** | ✅ Tak | Następca TC21 – najpopularniejszy model entry-level |
-| **[TC27](https://www.takma.com.pl/produkt/zebra-tc27)** | ✅ Tak | Następca TC26 – wersja z WWAN (LTE) |
+| **[TC22](/sklep/terminale-mobilne/zebra-tc22)** | ✅ Tak | Następca TC21 – najpopularniejszy model entry-level |
+| **[TC27](/sklep/terminale-mobilne/zebra-tc27)** | ✅ Tak | Następca TC26 – wersja z WWAN (LTE) |
 | **[TC53e](https://www.takma.com.pl/produkt/zebra-tc53e)** | ✅ Tak | Następca TC52/TC53 – model mid-range |
 | **[TC58e](https://www.takma.com.pl/produkt/zebra-tc58e)** | ✅ Tak | Wersja z WWAN |
 | **TC53ES** | ✅ Tak | Wersja Special Edition |
@@ -25849,7 +25855,7 @@ Jako **autoryzowany serwis Zebra** pomożemy Ci:
 
 Wszystkie modele wymienione w tym artykule są dostępne w sprzedaży:
 
-- [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) | [Zebra TC27](https://www.takma.com.pl/produkt/zebra-tc27) — następcy TC21/TC26
+- [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) | [Zebra TC27](/sklep/terminale-mobilne/zebra-tc27) — następcy TC21/TC26
 - [Zebra MC3400](https://www.takma.com.pl/produkt/zebra-mc3400) | [Zebra MC9400](https://www.takma.com.pl/produkt/zebra-mc9400) — terminale przemysłowe
 - [Zebra TC53e](https://www.takma.com.pl/produkt/zebra-tc53e) | [Zebra TC58e](https://www.takma.com.pl/produkt/zebra-tc58e) — klasa enterprise
 
@@ -35479,7 +35485,7 @@ Zanim przejdziemy do diagnostyki — kluczowe różnice między modelami, bo wp�
 | Waga | 236 g (std bat) | nieco więcej (antena WWAN) |
 | Premiera | Czerwiec 2020 | Czerwiec 2020 |
 | System | Android 10 → 14 | Android 10 → 14 |
-| Następca | **[TC22](https://www.takma.com.pl/produkt/zebra-tc22)** | **[TC27](https://www.takma.com.pl/produkt/zebra-tc27)** |
+| Następca | **[TC22](/sklep/terminale-mobilne/zebra-tc22)** | **[TC27](/sklep/terminale-mobilne/zebra-tc27)** |
 
 > **TC21 vs TC26 — jednym zdaniem:** Hardware identyczny. Jedyna różnica: TC26 ma modem LTE Cat 6, pełny GPS i eSIM. TC21 jest **wyłącznie WiFi** — do pracy „w 4 ścianach". TC26 jest dla pracowników terenowych (kurierzy, serwisanci, inspektorzy).
 
@@ -35496,7 +35502,7 @@ Zebra TC21 i TC26 osiągnęły **End of Sale (EOS) 28 lutego 2025**. Nie da się
 | Wsparcie serwisowe Zebra | **Do 31 marca 2028** |
 | Aktualizacje LifeGuard | Do marca 2028 (security patches) |
 | Ostatni wspierany Android | **Android 14** |
-| Następca | **[TC22](https://www.takma.com.pl/produkt/zebra-tc22)** (WiFi) / **[TC27](https://www.takma.com.pl/produkt/zebra-tc27)** (WiFi + 5G/LTE) |
+| Następca | **[TC22](/sklep/terminale-mobilne/zebra-tc22)** (WiFi) / **[TC27](/sklep/terminale-mobilne/zebra-tc27)** (WiFi + 5G/LTE) |
 
 > **Co to znaczy dla Ciebie?** Masz jeszcze **2 lata** wsparcia serwisowego i dostępności części. Naprawa TC21/TC26 jest opłacalna — nowy TC22 kosztuje 3500-4500 zł netto. Wymiana ekranu za 600-800 zł to ułamek tej kwoty.
 
@@ -35779,7 +35785,7 @@ TC22 to następca TC21 z istotnymi ulepszeniami. Porównanie:
 - Planujesz flotę na 3+ lata
 - Potrzebujesz 8 GB RAM (ciężkie aplikacje WMS)
 
-> **Szukasz następcy TC21/TC26?** [Zebra TC22](https://www.takma.com.pl/produkt/zebra-tc22) (WiFi) | [Zebra TC27](https://www.takma.com.pl/produkt/zebra-tc27) (WiFi + LTE) | Lub rozważ upgrade na [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53) (klasa wyżej). [Wszystkie terminale mobilne →](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/)
+> **Szukasz następcy TC21/TC26?** [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22) (WiFi) | [Zebra TC27](/sklep/terminale-mobilne/zebra-tc27) (WiFi + LTE) | Lub rozważ upgrade na [Zebra TC53](https://www.takma.com.pl/produkt/zebra-tc53) (klasa wyżej). [Wszystkie terminale mobilne →](https://www.takma.com.pl/kategoria-produktu/terminale-mobilne/)
 
 ---
 
@@ -40254,7 +40260,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **Szybka odpowiedź:** W 2026 Zebra ma **18 modeli** terminali — od <a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a> (2 417 zł) po <a href="https://www.takma.com.pl/produkt/zebra-mc9450">MC9450</a> (8 594 zł). Dla sklepu/apteki → TC22. Dla magazynu z klawiaturą → <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a>. Dla chłodni/outdoor → <a href="https://www.takma.com.pl/produkt/zebra-tc701">TC701</a>. Dla floty 2026+ → <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a> (AI, RFID, Wi-Fi 7).
+> **Szybka odpowiedź:** W 2026 Zebra ma **18 modeli** terminali — od <a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a> (2 417 zł) po <a href="https://www.takma.com.pl/produkt/zebra-mc9450">MC9450</a> (8 594 zł). Dla sklepu/apteki → TC22. Dla magazynu z klawiaturą → <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a>. Dla chłodni/outdoor → <a href="https://www.takma.com.pl/produkt/zebra-tc701">TC701</a>. Dla floty 2026+ → <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a> (AI, RFID, Wi-Fi 7).
 
 ---
 
@@ -40279,8 +40285,8 @@ Większość problemów wdrożeniowych to **niedopasowanie modelu do środowiska
 
 Wpływa na cenę o 200-1 000 zł + karta SIM 30-50 zł/mies.
 
-- **Wi-Fi** — terminal nie opuszcza budynku: magazyn, sklep, szpital. Modele: <a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc53">TC53</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc9400">MC9400</a>
-- **5G/LTE** — pracownik w terenie: kurier, serwisant, yard management. Modele: <a href="https://www.takma.com.pl/produkt/zebra-tc27">TC27</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc58">TC58</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc78">TC78</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc9450">MC9450</a>
+- **Wi-Fi** — terminal nie opuszcza budynku: magazyn, sklep, szpital. Modele: <a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc53">TC53</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc9400">MC9400</a>
+- **5G/LTE** — pracownik w terenie: kurier, serwisant, yard management. Modele: <a href="/sklep/terminale-mobilne/zebra-tc27">TC27</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc58">TC58</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc78">TC78</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc9450">MC9450</a>
 
 ---
 
@@ -40288,7 +40294,7 @@ Wpływa na cenę o 200-1 000 zł + karta SIM 30-50 zł/mies.
 
 Klawiatura fizyczna jest **3-5× szybsza** przy wpisywaniu danych liczbowych.
 
-- **Dotykowy** — skanuj i potwierdzaj: retail, inwentaryzacja, healthcare → <a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc53">TC53</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a>
+- **Dotykowy** — skanuj i potwierdzaj: retail, inwentaryzacja, healthcare → <a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc53">TC53</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a>
 - **Klawiatura** — intensywne wpisywanie, długie kody, produkcja → <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc9400">MC9400</a>
 
 ---
@@ -40299,7 +40305,7 @@ Klawiatura fizyczna jest **3-5× szybsza** przy wpisywaniu danych liczbowych.
 
 | Odporność | Środowisko | Modele |
 |---|---|---|
-| **1.5 m** | Sklep, biuro, apteka | <a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc27">TC27</a> |
+| **1.5 m** | Sklep, biuro, apteka | <a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a>, <a href="/sklep/terminale-mobilne/zebra-tc27">TC27</a> |
 | **1.8 m** | Średni magazyn, healthcare | <a href="https://www.takma.com.pl/produkt/zebra-tc53">TC53</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc58">TC58</a> |
 | **2.4 m** | Duży magazyn, produkcja | <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a>, <a href="https://www.takma.com.pl/produkt/zebra-mc3400">MC3400</a> |
 | **3.05-3.66 m** | Chłodnia, dok, outdoor | <a href="https://www.takma.com.pl/produkt/zebra-tc73">TC73</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc78">TC78</a>, <a href="https://www.takma.com.pl/produkt/zebra-tc701">TC701</a> |
@@ -40328,8 +40334,8 @@ Comiesięczne łatki bezpieczeństwa przez **5-10 lat**. Najdłuższe w branży.
 | Model | Segment | Cena od | Łączność | Klawiatura | Upadek |
 |---|---|---|---|---|---|
 | <a href="https://www.takma.com.pl/produkt/zebra-mc2200">MC2200</a> | Entry klawiatura | 2 260 zł | Wi-Fi | tak | 1.5 m |
-| <a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a> | Entry dotykowy | **2 417 zł** | Wi-Fi 6E | brak | 1.5 m |
-| <a href="https://www.takma.com.pl/produkt/zebra-tc27">TC27</a> | Entry 5G | 2 690 zł | 5G | brak | 1.5 m |
+| <a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a> | Entry dotykowy | **2 417 zł** | Wi-Fi 6E | brak | 1.5 m |
+| <a href="/sklep/terminale-mobilne/zebra-tc27">TC27</a> | Entry 5G | 2 690 zł | 5G | brak | 1.5 m |
 | <a href="https://www.takma.com.pl/produkt/zebra-em45">EM45</a> | Smartfon biznesowy | 2 951 zł | 5G | brak | 1.5 m |
 | <a href="https://www.takma.com.pl/produkt/zebra-tc501">TC501</a> | Flagowiec AI | **3 730 zł** | Wi-Fi 7/5G | brak | 2.4 m |
 | <a href="https://www.takma.com.pl/produkt/zebra-tc701">TC701</a> | Ultra-rugged AI | 4 017 zł | Wi-Fi 7/5G | brak | 3.66 m |
@@ -40365,7 +40371,7 @@ Cena zakupu to tylko **38% TCO**. Reszta to baterie, etui, stacje, MDM, OneCare.
 
 | Pozycja | Koszt | % TCO |
 |---|---|---|
-| Terminale (<a href="https://www.takma.com.pl/produkt/zebra-tc22">TC22</a> × 20) | 48 340 zł | 38% |
+| Terminale (<a href="/sklep/terminale-mobilne/zebra-tc22">TC22</a> × 20) | 48 340 zł | 38% |
 | OneCare Essential 3 lata | 20 500 zł | 16% |
 | Baterie zapasowe (40 szt.) | 8 000 zł | 6% |
 | Stacje 5-gniazdowe (4 szt.) | 10 000 zł | 8% |

@@ -87,7 +87,20 @@ export default function SklepPage() {
               Ceny i stany magazynowe pobieramy na żywo od dystrybutorów, a naprawy
               gwarancyjne prowadzimy we własnym autoryzowanym serwisie Zebry.
             </p>
-            <Link href="/sklep/terminale-mobilne" className="w-fit text-sm font-semibold text-[#A8F000] underline underline-offset-4">Terminale mobilne Zebra — konfiguracje TC201 →</Link>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+              <Link href="/sklep/terminale-mobilne" className="font-semibold text-[#A8F000] underline underline-offset-4">
+                Terminale mobilne Zebra →
+              </Link>
+              <Link href="/sklep/terminale-mobilne/zebra-tc201" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
+                Zebra TC201
+              </Link>
+              <Link href="/sklep/terminale-mobilne/zebra-tc22" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
+                Zebra TC22
+              </Link>
+              <Link href="/sklep/terminale-mobilne/zebra-tc27" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
+                Zebra TC27
+              </Link>
+            </div>
           </div>
         </section>
 

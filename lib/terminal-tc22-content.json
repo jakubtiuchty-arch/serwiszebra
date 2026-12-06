@@ -1,8 +1,8 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-tc22",
-  "title": "Zebra TC22 — cena, 7 wersji i akcesoria | TAKMA",
-  "description": "Zebra TC22 z Wi-Fi 6/6E, skanerem SE4710 lub SE55 i ekranem 6 cali. Porównaj 7 wersji, aktualne ceny i 91 akcesoriów. Dobierz zestaw z autoryzowanym partnerem Zebra.",
-  "h1": "Terminal mobilny Zebra TC22",
+  "title": "Zebra TC22 — terminal mobilny Wi-Fi | Cena, 7 wersji | TAKMA",
+  "description": "Zebra TC22 — terminal mobilny Android z Wi-Fi 6/6E, skanerem SE4710 lub SE55 i ekranem 6″. Sprawdź ceny na żywo dla 7 wersji PN i 91 akcesoriów. Autoryzowany partner TAKMA.",
+  "h1": "Zebra TC22 — terminal mobilny",
   "short_description": "Zebra TC22 to terminal mobilny z Androidem i Wi-Fi 6/6E do sklepu i magazynu. Wersje różnią się skanerem SE4710 lub SE55, pamięcią 6/64 lub 8/128 GB, baterią 3800 lub 5200 mAh oraz opcjami RFID-ready i BLE.",
   "recommended_pn": "WLMT0-T22B6ABC2-A6",
   "intro": "Zebra TC22 to terminal mobilny z Androidem do przyjęć towaru, kompletacji i inwentaryzacji w zasięgu Wi-Fi. Ekran ma 6 cali i rozdzielczość 1080 × 2160 pikseli. Wybierz skaner SE4710 do odczytu z ręki albo SE55 do większych odległości. TC22 nie ma modemu komórkowego — do pracy przez 5G porównaj TC27 lub wersje WWAN TC201.",
@@ -26,8 +26,8 @@
     {
       "tytul": "SE4710 czy SE55 — skaner dopasowany do odległości odczytu",
       "opis": "Standardowy moduł SE4710 zapewnia szybki, celny odczyt kodów 1D/2D z ręki przy pakowaniu, przyjęciach i na sali sprzedaży. W wariantach z modułem dalekiego zasięgu SE55 Advanced Range (z technologią IntelliFocus) zeskanujesz zarówno etykiety z bliska, jak i kody umieszczone wyżej na regałach — bez schodzenia z wózka czy sięgania po drabinę.",
-      "obraz": "/sklep_photo/urzadzenia/tc22-opis-skaner-v2.webp",
-      "alt": "Pracownik magazynu skanujący etykietę na wysokim regale terminalem Zebra TC22"
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-skaner-v4.webp",
+      "alt": "Porównanie skanerów Zebra TC22: SE4710 skanowanie paczki z bliska oraz SE55 daleki zasięg na wysokim regale"
     },
     {
       "tytul": "Ekran 6″ FHD+, Qualcomm 5430 i pamięć 6/64 lub 8/128 GB",

@@ -772,6 +772,42 @@ export default function TerminalePage() {
                 <p className="text-xs text-gray-500 mt-1">Rozwiązywanie problemów</p>
               </Link>
             </div>
+            <div className="mt-6 rounded-xl border border-gray-200 bg-white p-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-sm font-semibold text-gray-900">
+                  Nowe terminale mobilne Zebra w sklepie TAKMA
+                </h3>
+                <Link
+                  href="/sklep/terminale-mobilne"
+                  className="text-xs font-medium text-blue-600 hover:underline"
+                >
+                  Wszystkie terminale mobilne →
+                </Link>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-3">
+                <Link
+                  href="/sklep/terminale-mobilne/zebra-tc201"
+                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
+                >
+                  <span className="block text-sm font-semibold text-gray-900">Zebra TC201</span>
+                  <span className="mt-0.5 block text-xs text-gray-500">Wi-Fi 7 / 5G · SR500 / AC670 · 13 wersji</span>
+                </Link>
+                <Link
+                  href="/sklep/terminale-mobilne/zebra-tc22"
+                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
+                >
+                  <span className="block text-sm font-semibold text-gray-900">Zebra TC22</span>
+                  <span className="mt-0.5 block text-xs text-gray-500">Wi-Fi 6/6E · SE4710 / SE55 · 7 wersji</span>
+                </Link>
+                <Link
+                  href="/sklep/terminale-mobilne/zebra-tc27"
+                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
+                >
+                  <span className="block text-sm font-semibold text-gray-900">Zebra TC27</span>
+                  <span className="mt-0.5 block text-xs text-gray-500">5G / LTE · eSIM · GNSS · 7 wersji</span>
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
 
