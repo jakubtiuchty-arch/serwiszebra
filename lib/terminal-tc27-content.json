@@ -18,46 +18,40 @@
   ],
   "features": [
     {
-      "tytul": "5G/LTE i GNSS — praca poza firmowym Wi-Fi",
-      "opis": "TC27 łączy skanowanie kodów z dostępem do danych przez sieć komórkową. Przydaje się podczas doręczeń, obsługi transportu i pracy serwisanta w terenie. Obsługuje nano-SIM i eSIM oraz dwupasmowy GNSS do aplikacji korzystających z pozycji. Kartę lub profil operatora, plan transmisji i dostęp do aplikacji dobiera się osobno. Sprawdź również działanie programu przy zaniku zasięgu.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-1.webp",
-      "alt": "Zebra TC27 — widok z przodu z ekranem 6 cali",
-      "contain": true
+      "tytul": "5G/LTE, eSIM i dwupasmowy GNSS — praca poza firmowym Wi-Fi",
+      "opis": "Zebra TC27 łączy profesjonalny skaner kodów 1D/2D z łącznością komórkową 5G/LTE, Wi-Fi 6/6E oraz Bluetooth 5.2. Obsługa nano-SIM i eSIM oraz dwupasmowego GNSS (GPS, GLONASS, Galileo, BeiDou) sprawia, że terminal sprawdza się w kurierce, transporcie, logistyce placowej i serwisie w terenie. Do pracy wyłącznie wewnątrz budynku porównaj wersję Wi-Fi — Zebra TC22.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-wifi-v2.webp",
+      "alt": "Skanowanie etykiety z kodem kreskowym terminalem mobilnym Zebra TC27 z 5G i Wi-Fi 6/6E"
     },
     {
-      "tytul": "SE4710 czy SE55 — wybierz skaner do rzeczywistej odległości",
-      "opis": "Do etykiet na przesyłce lub produkcie trzymanym w ręku służy SE4710. SE55 Advanced Range z IntelliFocus wybierz, gdy operator odczytuje także większe kody z dalszej odległości, np. na regale. Wynik zależy od wielkości symbolu, jego jakości i światła. Przed doborem przygotuj próbkę kodu oraz typową i największą wymaganą odległość odczytu.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
-      "alt": "Zebra TC27 — widok obudowy i bocznego przycisku skanowania",
-      "contain": true
+      "tytul": "SE4710 czy SE55 — skaner dopasowany do odległości odczytu",
+      "opis": "Standardowy moduł SE4710 zapewnia szybki odczyt etykiet z paczek i towarów trzymanych w ręku podczas doręczeń, przyjęć i wydań. W wariantach z modułem SE55 Advanced Range (IntelliFocus) zeskanujesz zarówno kody z bliska, jak i etykiety umieszczone wyżej na regałach lub paletach — bez podchodzenia i sięgania po drabinę.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-skaner-v2.webp",
+      "alt": "Pracownik magazynu skanujący etykietę na wysokim regale terminalem Zebra TC27"
     },
     {
-      "tytul": "Ekran 6 cali i pamięć dobrana do aplikacji",
-      "opis": "Ekran FHD+ 1080 × 2160 pikseli ułatwia obsługę list zleceń, formularzy i map. TC27 korzysta z sześciordzeniowego procesora Qualcomm 5430 2,1 GHz. Wersje 6/64 GB i 8/128 GB dobierz do wymagań programu oraz ilości danych przechowywanych offline. Przy integracji potwierdź wersję Androida, obsługę skanera i sposób logowania pracownika.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-2.webp",
-      "alt": "Zebra TC27 — ekran i boczne przyciski widoczne pod kątem",
-      "contain": true
+      "tytul": "Ekran 6″ FHD+, Qualcomm 5430 i pamięć 6/64 lub 8/128 GB",
+      "opis": "Duży, czytelny ekran 6 cali (1080 × 2160 px, 450 nitów) chroniony szkłem Corning Gorilla Glass ułatwia obsługę map dostaw, list zleceń i formularzy w terenie. Sześciordzeniowy procesor Qualcomm 5430 (2,1 GHz) współpracuje z pamięcią 6/64 GB lub 8/128 GB — większy wariant wybierz pod rozbudowane aplikacje mobilne, zdjęcia i pracę offline.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-pamiec-v2.webp",
+      "alt": "Skanowanie towaru terminalem Zebra TC27 z czytelnym ekranem 6 cali FHD+ i pamięcią 6/64 lub 8/128 GB"
     },
     {
-      "tytul": "Bateria 3800 lub 5200 mAh — konfiguracja na zmianę",
-      "opis": "Zasięg sieci komórkowej, nawigacja, jasność ekranu i liczba skanów wpływają na zużycie energii. W TC27 do wyboru są baterie 3800 i 5200 mAh; pojemność sprawdź przy konkretnym PN. Wybrane wersje mają akumulator z nadajnikiem BLE do lokalizacji. Wymienna bateria nie jest automatycznie gwarancją hot swap ani zachowania sesji w aplikacji.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-4.webp",
-      "alt": "Zebra TC27 — tylna część obudowy i komora akumulatora",
-      "contain": true
+      "tytul": "Wymienna bateria 3800 lub 5200 mAh i opcja lokalizatora BLE",
+      "opis": "Wymienne akumulatory serii BTRY-TC2L pozwalają dopasować zapas energii do intensywnej pracy z 5G i nawigacją — 3800 mAh lub rozszerzone 5200 mAh na długie trasy. Konfiguracje WCMTB-T27B8ABD8-A6 i WCMTB-T27B8CBD8-A6 wyposażono w baterię z nadajnikiem BLE do namierzania urządzeń w usłudze Zebra Device Tracker.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-bateria.webp",
+      "alt": "Zebra TC27 z wymiennym akumulatorem BTRY-TC2L 3800 / 5200 mAh i modułem BLE"
     },
     {
-      "tytul": "IP65/IP68 i osłona do pracy na rampie lub w trasie",
-      "opis": "TC27 spełnia IP65 i IP68 z zamontowanym akumulatorem. Producent podaje temperaturę pracy od −10°C do +50°C oraz upadki z 1,5 m na beton z osłoną ochronną. Ekran i okno skanera osłania Corning Gorilla Glass. Szczelność nie zastępuje oceny kondensacji, kontaktu z chemią i obsługi w rękawicach.",
-      "obraz": "/sklep_photo/terminale/akcesoria/sg-tc2l-boot-01.webp",
-      "alt": "Osłona SG-TC2L-BOOT-01 do terminali Zebra TC22 i TC27",
-      "contain": true
+      "tytul": "Szczelność IP65 / IP68 i ochrona do pracy na rampie i w trasie",
+      "opis": "Uszczelniona obudowa Zebra TC27 spełnia normy IP65 i IP68 (z zamontowaną baterią) oraz pracuje w temperaturach od −10°C do +50°C. W dedykowanej osłonie ochronnej SG-TC2L-BOOT-01 terminal wytrzymuje upadki z 1,5 m na beton, a ekran i okno skanera chroni szkło Corning Gorilla Glass — gotowe na deszcz, kurz i codzienną pracę w terenie.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-odpornosc-v2.webp",
+      "alt": "Wzmocniony terminal Zebra TC27 odporny na wodę, kurz i pracę w terenie w standardzie IP65/IP68"
     },
     {
-      "tytul": "WMS, RFID-ready i BLE — sprawdź cały proces",
-      "opis": "DataWedge może przekazać skan do aktywnego pola aplikacji albo przez Android Intent. RFID-ready w wybranych PN oznacza przygotowanie do połączenia z zewnętrznym czytnikiem UHF RFID i odpowiednim adapterem, a nie wbudowany czytnik UHF. Nadajnik BLE w baterii to osobna opcja; do lokalizacji przez Device Tracker potrzebne są właściwa konfiguracja i licencja.",
-      "obraz": "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
-      "alt": "Terminal Zebra TC27 do obsługi aplikacji firmowych i skanowania kodów",
-      "contain": true
+      "tytul": "DataWedge, RFID-ready i 91 wspólnych akcesoriów z TC22",
+      "opis": "Wbudowane narzędzie Zebra DataWedge przekazuje skan prosto do aplikacji WMS/ERP jako wpis klawiatury lub Android Intent. Wybrane PN z opcją RFID-ready (m.in. WCMTB-T27B8ABC8-A6, WCMTB-T27B8ABE8-A6) są przygotowane pod zewnętrzny czytnik UHF RFID z adapterem. TC27 współdzieli wszystkie 91 akcesoriów z TC22 — w tym stacje CRD-TC2L i uchwyt pistoletowy TRG-TC2L-SNP1-01.",
+      "obraz": "/sklep_photo/urzadzenia/tc22-opis-akcesoria.webp",
+      "alt": "Stacja dokująca CRD-TC2L i uchwyt pistoletowy TRG-TC2L-SNP1-01 do Zebra TC27"
     }
   ],
   "specs": [

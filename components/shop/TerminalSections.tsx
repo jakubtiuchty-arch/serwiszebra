@@ -68,7 +68,6 @@ export default function TerminalSections({ model = 'TC201', product = content.pr
           Najważniejsze funkcje i zalety Zebra {model}
         </h2>
 
-        {model !== 'TC201' && product.intro && <p className="mb-6 max-w-3xl text-sm leading-relaxed text-gray-700">{product.intro}</p>}
         {/* Naprzemienny układ wizualny (tekst ↔ zdjęcie), spokojny rytm bez ścian tekstu i tabelek */}
         <div className="space-y-4 sm:space-y-5">
           {features.map((z, i) => {
@@ -150,12 +149,32 @@ export default function TerminalSections({ model = 'TC201', product = content.pr
 }
 
 export function TerminalDocumentation({ model = 'TC201', manufacturerUrl = 'https://www.zebra.com/us/en/products/mobile-computers/handheld/tc2x-series/tc201.html' }: { model?: string; manufacturerUrl?: string } = {}) {
+  const pokrewne = [
+    { kod: 'TC201', href: '/sklep/terminale-mobilne/zebra-tc201', label: 'Porównaj: Zebra TC201 (Wi-Fi 7 / 5G, hot swap)' },
+    { kod: 'TC22', href: '/sklep/terminale-mobilne/zebra-tc22', label: 'Porównaj: Zebra TC22 (wersja Wi-Fi 6/6E)' },
+    { kod: 'TC27', href: '/sklep/terminale-mobilne/zebra-tc27', label: 'Porównaj: Zebra TC27 (wersja 5G / LTE + GNSS)' },
+  ].filter((m) => m.kod !== model)
+
   return (
     <section id="dokumentacja" aria-labelledby="dokumentacja-heading" className={box}>
       <h2 id="dokumentacja-heading" className="mb-3.5 text-lg font-bold text-gray-900 sm:text-xl">
         Dokumentacja, wsparcie i serwis Zebra {model}
       </h2>
       <ul className="grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
+        {pokrewne.map((m) => (
+          <li key={m.kod}>
+            <Link
+              href={m.href}
+              className="flex min-h-[44px] items-center justify-between gap-2.5 rounded-lg border border-gray-200 px-3.5 py-2 text-sm font-medium text-gray-900 transition hover:border-gray-400 hover:bg-gray-50"
+            >
+              <span className="flex items-center gap-2.5">
+                <Layers className="h-4 w-4 shrink-0 text-gray-400" />
+                <span>{m.label}</span>
+              </span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 text-gray-400" aria-hidden="true" />
+            </Link>
+          </li>
+        ))}
         <li>
           <Link
             href={`/instrukcje/zebra-${model.toLowerCase()}`}

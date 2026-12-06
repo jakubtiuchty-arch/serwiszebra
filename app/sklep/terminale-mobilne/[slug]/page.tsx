@@ -225,7 +225,14 @@ export async function generateMetadata({
       'terminal mobilny zebra',
       'kolektor danych zebra',
       'terminal android zebra',
-      ...product.variants.map(variant => 'skaner ' + variant.cechy.Skaner.toLowerCase()),
+      ...Array.from(
+        new Set(
+          product.variants
+            .map((variant) => variant.cechy.Skaner?.toLowerCase())
+            .filter((skaner): skaner is string => !!skaner && skaner !== 'brak')
+            .map((skaner) => 'skaner ' + skaner)
+        )
+      ),
     ],
     alternates: { canonical: url, languages: { pl: url, 'x-default': url } },
     openGraph: {

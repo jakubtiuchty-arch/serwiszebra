@@ -162,10 +162,11 @@
     "model": "TC22",
     "name": "Terminal mobilny Zebra TC22",
     "images": [
-      "/sklep_photo/urzadzenia/zebra-tc22-1.webp",
-      "/sklep_photo/urzadzenia/zebra-tc22-2.webp",
-      "/sklep_photo/urzadzenia/zebra-tc22-3.webp",
-      "/sklep_photo/urzadzenia/zebra-tc22-4.webp"
+      "/sklep_photo/urzadzenia/zebra-tc22-front.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-v2-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-v2-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-v2-4.webp",
+      "/sklep_photo/urzadzenia/zebra-tc22-v2-5.webp"
     ],
     "variants": [
       {
@@ -252,10 +253,11 @@
     "model": "TC27",
     "name": "Terminal mobilny Zebra TC27",
     "images": [
-      "/sklep_photo/urzadzenia/zebra-tc27-1.webp",
-      "/sklep_photo/urzadzenia/zebra-tc27-2.webp",
-      "/sklep_photo/urzadzenia/zebra-tc27-3.webp",
-      "/sklep_photo/urzadzenia/zebra-tc27-4.webp"
+      "/sklep_photo/urzadzenia/zebra-tc27-front.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-v2-2.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-v2-3.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-v2-4.webp",
+      "/sklep_photo/urzadzenia/zebra-tc27-v2-5.webp"
     ],
     "variants": [
       {

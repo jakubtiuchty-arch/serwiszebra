@@ -3,7 +3,8 @@ import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { pobierzStany, stanDlaPN } from '@/lib/stock-server'
 import { trescKarty } from '@/lib/device-content'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
-import terminalContent from '@/lib/terminal-content.json'
+import { terminalContent } from '@/lib/terminal-content'
+import terminalsCatalog from '@/lib/terminals.json'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -67,7 +68,8 @@ export async function GET() {
     if (warianty.length === 0) return []
 
     const tresc = trescKarty(d.slug)
-    const zdjecie = tresc?.zdjecieGlowne || d.image_urls?.[0]
+    const terminalModel = terminalsCatalog.find((t) => t.slug === d.slug)
+    const zdjecie = terminalModel?.images[0] || tresc?.zdjecieGlowne || d.image_urls?.[0]
     // deviceUrl: drukarki kart mają własną ścieżkę /sklep/drukarki-kart-zebra/
     const kartaUrl = `${SITE}${deviceUrl(d.slug)}`
 
@@ -83,7 +85,7 @@ export async function GET() {
       const isTerminal = isTerminalSlug(d.slug)
       const isCardPrinter = warianty.length > 0 && warianty.every((w) => /^ZC\d{2}-/.test(w.pn))
       const description = isTerminal
-        ? `${terminalContent.product.short_description} Konfiguracja ${v.pn}: ${v.label}. Integracja z WMS/ERP przez Zebra DataWedge, 12 mies. gwarancji producenta (oficjalna dystrybucja Zebra Technologies).`
+        ? `${terminalContent(d.slug).short_description} Konfiguracja ${v.pn}: ${v.label}. Integracja z WMS/ERP przez Zebra DataWedge, 12 mies. gwarancji producenta (oficjalna dystrybucja Zebra Technologies).`
         : d.description || ''
 
       return {

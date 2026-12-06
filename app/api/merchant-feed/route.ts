@@ -8,6 +8,7 @@ import type { DeviceVariant } from '@/components/shop/DevicePurchasePanel'
 import { gtinyDlaPN } from '@/lib/gtin-drukarek'
 import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
+import terminalsCatalog from '@/lib/terminals.json'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -142,7 +143,12 @@ async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
     // Zdjęcie przypisane do wersji (zestaw startowy: drukarka, taśma, karty) nie trafia do
     // ofert samej drukarki — pokazywałoby rzeczy, których w jej pudełku nie ma
     const zdjeciaWersji = new Set((d.attributes?.variants || []).map((v) => v.zdjecie).filter(Boolean))
-    const zdjecia = [trescKarty(d.slug)?.zdjecieGlowne, ...(d.image_urls || [])]
+    const terminalModel = terminalsCatalog.find((t) => t.slug === d.slug)
+    const zdjecia = [
+      ...(terminalModel?.images || []),
+      trescKarty(d.slug)?.zdjecieGlowne,
+      ...(d.image_urls || []),
+    ]
       .filter((s): s is string => !!s)
       .filter((s, i, a) => a.indexOf(s) === i)
       .filter((s) => !zdjeciaWersji.has(s))
