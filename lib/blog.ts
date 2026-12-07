@@ -7233,12 +7233,21 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
     title: 'Serwis drukarki Zebra ZD420/ZD421 - diagnostyka i naprawa',
     excerpt: 'Kompletny przewodnik po problemach drukarek Zebra ZD420 i ZD421. Diagnostyka LED, najczęstsze usterki, samodzielna naprawa vs serwis profesjonalny. Cennik napraw ZD420/ZD421.',
     coverImage: '/blog/serwis-drukarki-zebra-zd420-zd421.jpeg',
+    filmy: [{
+      youtubeId: 'p-O_T7nq0hs',
+      tytul: 'Serwis Zebra ZD420 / ZD421 – najczęstsze awarie, ceny napraw i co zrobisz sam',
+      opis: 'Animowany poradnik serwis-zebry.pl: pięć najczęstszych awarii Zebra ZD420 i ZD421 (drukarka nie widzi etykiet, błąd Ribbon Out mimo założonej taśmy, blady wydruk, pionowe białe linie, czerwona dioda i otwarta głowica), reset do ustawień fabrycznych (PAUSE + FEED przy włączaniu), raport konfiguracji (FEED + CANCEL), różnice w głowicach i wałkach obu modeli, ceny napraw w serwisie oraz kiedy naprawiać, a kiedy przejść na nową ZD421.',
+      kadr: '/wideo/serwis-zebra-zd420-zd421.jpg',
+      czas: 'PT2M55S',
+      dodano: '2026-12-07T09:00:00+01:00',
+      podpis: 'Film: najczęstsze awarie Zebra ZD420 / ZD421, reset, części i ceny napraw (2:55).',
+    }],
     author: {
       name: 'Zespół TAKMA',
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-01-28',
-    updatedAt: '2026-12-05', // diody, reset i głowice według instrukcji i katalogów Zebry, ceny według cennika
+    updatedAt: '2026-12-07', // diody, reset i głowice według instrukcji i katalogów Zebry, ceny według cennika, film p-O_T7nq0hs
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -7400,6 +7409,10 @@ Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 | Head Open | Czerwona STATUS i pomarańczowa PAUSE mimo zamkniętej pokrywy | ✅/❌ | wycena po diagnostyce |
 | Zacięcia | Etykiety zacinają się w środku | ✅/❌ | naprawa mechanizmu 150-280 zł |
 | Nie włącza się | Brak reakcji na zasilanie | ❌ Serwis | wycena po diagnostyce (płyta główna od 350 zł) |
+
+Wolisz instrukcję na wideo (2:55)? W filmie pokazujemy pięć najczęstszych awarii ZD420 i ZD421, reset do ustawień fabrycznych, raport konfiguracji, różnice w głowicach i wałkach obu modeli oraz ceny napraw.
+
+{{film:p-O_T7nq0hs}}
 
 ---
 
