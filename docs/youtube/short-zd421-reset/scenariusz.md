@@ -41,4 +41,4 @@ Raport konfiguracji w 2 sekundy i reset fabryczny w drukarce Zebra ZD420 i ZD421
 
 **Tagi:** reset zebra zd421, reset fabryczny zebra zd420, zebra zd421 raport konfiguracji, zebra zd421 przyciski, zebra zd420 reset, zebra zd421 factory reset, serwis zebra zd421
 
-**Powiązany film:** film główny (pole „Podobny film” pokazuje tylko opublikowane filmy — podpiąć po publikacji filmu głównego).
+**Powiązany film:** film główny p-O_T7nq0hs — podpięty jako „Podobny film” 7.12.2026 (po publikacji filmu głównego).

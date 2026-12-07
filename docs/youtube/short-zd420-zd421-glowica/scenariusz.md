@@ -46,4 +46,4 @@ Czy naprawa się opłaca? Wymiana głowicy 203 dpi w serwisie to 520–600 zł n
 
 **Tagi:** zebra zd420 vs zd421, czy opłaca się naprawiać drukarkę zebra, głowica zebra zd421, głowica zebra zd420, zebra zd420 zd421 różnice, głowica zd421t, głowica zd421d, wymiana głowicy zd421, zebra zd420 następca, serwis zebra zd421
 
-**Powiązany film:** film główny (pole „Podobny film” pokazuje tylko opublikowane filmy — podpiąć po publikacji filmu głównego).
+**Powiązany film:** film główny p-O_T7nq0hs — podpięty jako „Podobny film” 7.12.2026 (po publikacji filmu głównego).
