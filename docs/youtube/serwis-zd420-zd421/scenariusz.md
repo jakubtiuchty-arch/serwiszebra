@@ -70,5 +70,6 @@ Opis z rozdziałami: `opis-youtube.txt`.
 **Karty (5):** z04 → kalibracja f2oB_rTq1N8, z05 → Ribbon Out uZ9yX-PrPu0, z06 → blady wydruk yZccBbO3CcE, z07 → wymiana głowicy mKDNDY1r8OA, z08 → diody ZD421 Yrt2vvnlT7w.
 **Ekran końcowy:** lewa połowa z20: subskrypcja + konkretny film 8sGEOWW19oI (serwis online) + playlista „Zebra ZD421 i ZD621: poradniki po polsku”.
 **Playlisty:** Zebra ZD421 i ZD621 (PLP55VnAcNXek), Drukarka Zebra drukuje źle? (PLBfeXkZJ6KdE).
+**Na blogu:** osadzony 7.12.2026 we wpisie serwis-drukarki-zebra-zd420-zd421-diagnostyka-naprawa pod tabelą TL;DR (commit 980ccc0).
 
 **Tagi:** serwis zebra zd420, serwis zebra zd421, naprawa zebra zd421, naprawa zebra zd420, zebra zd421 problem, zebra zd421 czerwona dioda, reset zebra zd421, reset fabryczny zd420, zebra zd421 raport konfiguracji, głowica zd421, głowica zd420, cennik napraw zebra, zebra zd420 następca, zebra zd421 nie drukuje
