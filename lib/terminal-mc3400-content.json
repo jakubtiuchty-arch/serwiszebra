@@ -1,62 +1,62 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-mc3400",
-  "title": "Zebra MC3400 — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra MC3400 — terminal z klawiaturą | 28 wersji | TAKMA",
   "description": "Zebra MC3400 — terminal magazynowy Wi-Fi 6E z klawiaturą. 28 konfiguracji obudowy, klawiszy, pamięci i skanera. Porównaj ceny i komplet 48 osobnych akcesoriów.",
   "h1": "Zebra MC3400 — terminal mobilny",
   "short_description": "Zebra MC3400 to terminal magazynowy Android z fizyczną klawiaturą, ekranem 4 cale i Wi-Fi 6E. Dostępnych jest 28 konfiguracji w obudowie prostej lub pistoletowej, z klawiaturą 29, 38 albo 47 klawiszy i skanerem SE4770, SE55 lub SE58. MC3400 nie ma modemu komórkowego; wariantem z 5G jest MC3450.",
-  "recommended_pn": "",
-  "intro": "Zebra MC3400 to terminal magazynowy Android z fizyczną klawiaturą, ekranem 4 cale i Wi-Fi 6E. Dostępnych jest 28 konfiguracji w obudowie prostej lub pistoletowej, z klawiaturą 29, 38 albo 47 klawiszy i skanerem SE4770, SE55 lub SE58. MC3400 nie ma modemu komórkowego; wariantem z 5G jest MC3450.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "MC3401-0G1K42SS-A6",
+  "intro": "Zebra MC3400 to magazynowy komputer mobilny Android z fizyczną klawiaturą (29, 38 lub 47 klawiszy), łącznością Wi-Fi 6E i baterią 7000 mAh z hot swap — bezpośredni następca serii MC3300/MC3300x. W tabeli powyżej porównasz wszystkie 28 konfiguracji PN w obudowie prostej lub pistoletowej (Gun) ze skanerem SE4770, SE55 lub dalekozasięgowym SE58.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/mc3400-mc3450.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/mc3400-mc3450.html",
   "guides": [
-    "jak-wybrac-terminal-mobilny-zebra-2026",
-    "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
-    "najczestsze-awarie-terminali-zebra-top10"
+    "serwis-terminala-zebra-mc3400-diagnostyka-naprawa",
+    "klawiatura-terminal-zebra-mc3300-mc3400-problemy-naprawa",
+    "aktualizacja-zebra-android-14-mc3400-mc9400-tc53e-wt5400",
+    "jak-wybrac-terminal-mobilny-zebra-2026"
   ],
   "features": [
     {
       "tytul": "MC3400 do ilości, lokalizacji i częstego wpisywania danych",
       "opis": "Zebra MC3400 łączy fizyczną klawiaturę z dotykowym ekranem 4 cale 800 × 480. Jest przeznaczony do procesów, w których operator często wpisuje ilości, oznaczenia lokalizacji i polecenia. W porównaniu z 6-calowymi modelami TC zapewnia inny sposób obsługi aplikacji. Przed zakupem sprawdź układ formularzy na ekranie WVGA: program zaprojektowany pod większy wyświetlacz może wymagać dostosowania.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-1.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — magazynowy terminal mobilny z fizyczną klawiaturą i ekranem 4 cale",
       "contain": true
     },
     {
       "tytul": "Obudowa prosta lub pistoletowa — dopasuj chwyt",
       "opis": "MC3400 występuje jako Straight Shooter, czyli wersja prosta, oraz Gun z uchwytem pistoletowym. Obudowa pistoletowa ułatwia powtarzalne używanie spustu przy intensywnym skanowaniu, ale ma inną masę i gabaryty. Wersję wybierz po próbie całego zadania, łącznie z wpisywaniem ilości i odkładaniem urządzenia. Stacja oraz sposób noszenia także muszą odpowiadać konkretnej obudowie.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-2.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — porównanie chwytu w obudowie prostej oraz pistoletowej Gun",
       "contain": true
     },
     {
       "tytul": "29, 38 czy 47 klawiszy — wybór według danych",
       "opis": "Klawiatura 29-klawiszowa jest numeryczna, 38-klawiszowa numeryczna z klawiszami funkcyjnymi, a 47-klawiszowa alfanumeryczna. Przy samych ilościach i kodach lokalizacji wymagania mogą być inne niż przy częstym wpisywaniu nazw i znaków. W tabeli każda konfiguracja ma własny układ klawiszy; jego wybór jest decyzją sprzętową. Sprawdź również mapowanie skrótów i obsługę rękawic.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-3.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — fizyczna klawiatura 29, 38 lub 47 klawiszy do pracy w rękawicach",
       "contain": true
     },
     {
       "tytul": "SE4770, SE55 i SE58 do różnych odległości",
       "opis": "Skaner SE4770 służy do odczytu kodów 1D/2D ze standardowej odległości. SE55 Advanced Range oraz SE58 Extended Range z IntelliFocus obejmują szerszy zakres odległości, zależny od kodu i warunków. Do pracy z wysokimi regałami potrzebny jest test właściwej etykiety, a nie porównanie samych maksymalnych liczb zasięgu. Sprawdź też odczyt pod kątem i przez folię.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-4.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — okno skanera 1D/2D SE4770, SE55 lub SE58 Extended Range",
       "contain": true
     },
     {
       "tytul": "Wi-Fi 6E, pamięć i aparaty według PN",
       "opis": "MC3400 korzysta z Wi-Fi 6E i Bluetooth 5.3. Qualcomm 4490 2,4 GHz występuje w konfiguracjach pamięci 4/64, 6/64 i 6/128 GB. Aparaty 13 MP z tyłu i 5 MP z przodu są wyposażeniem wskazanych PN, a nie każdego terminala. Jeżeli proces obejmuje wyjazd poza Wi-Fi, porównaj MC3400 z MC3450; dołożenia modemu po zakupie nie należy zakładać.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-1.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — konfiguracja Wi-Fi 6E z pamięcią i aparatem tylnym w wybranych PN",
       "contain": true
     },
     {
       "tytul": "7000 mAh, hot swap i IP65/IP67",
       "opis": "Akumulator 7000 mAh oraz hot swap wspierają organizację pracy zmianowej. Funkcja wymiany wymaga zachowania procedury producenta i testu sesji aplikacji. MC3400 ma IP65/IP67 i zakres pracy od −20°C do +50°C. Starsze stacje MC33 mogą wymagać adapterów lub innych elementów: 48 akcesoriów znajduje się w osobnej sekcji, z opisem zawartości każdej pozycji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3400-2.webp",
-      "alt": "Zebra MC3400 — widok terminala",
+      "alt": "Zebra MC3400 — wzmocniona obudowa IP65/IP67 i bateria 7000 mAh z hot swap",
       "contain": true
     }
   ],

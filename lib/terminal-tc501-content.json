@@ -1,62 +1,62 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-tc501",
-  "title": "Zebra TC501 — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra TC501 — terminal mobilny AI | Cena, 15 wersji | TAKMA",
   "description": "Zebra TC501: 15 konfiguracji Wi-Fi 7 lub 5G, SR500/SR560/AC670 i wbudowany UHF RFID. Porównaj ceny, pamięć i wyposażenie. 101 akcesoriów na osobnych kartach.",
   "h1": "Zebra TC501 — terminal mobilny",
   "short_description": "Zebra TC501 to terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i wbudowanym czytnikiem UHF RFID krótkiego zasięgu. W 15 konfiguracjach dostępne są skanery SR500, SR560 lub AC670, pamięć 8/128 albo 12/256 GB oraz opcjonalne 5G. Dobór wersji zaczyna się od odległości skanowania i sposobu pracy aplikacji.",
-  "recommended_pn": "",
-  "intro": "Zebra TC501 to terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i wbudowanym czytnikiem UHF RFID krótkiego zasięgu. W 15 konfiguracjach dostępne są skanery SR500, SR560 lub AC670, pamięć 8/128 albo 12/256 GB oraz opcjonalne 5G. Dobór wersji zaczyna się od odległości skanowania i sposobu pracy aplikacji.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "TC5010-021A1A0001-A6",
+  "intro": "Zebra TC501 to flagowy komputer mobilny Android z ekranem AMOLED 6 cali, procesorem AI Qualcomm Dragonwing Q-6690, łącznością Wi-Fi 7 lub 5G oraz wbudowanym czytnikiem UHF RFID krótkiego zasięgu. Wszystkie 15 konfiguracji PN (skanery SR500, SR560 lub dalekozasięgowy AC670, pamięć 8/128 lub 12/256 GB, opcjonalna kamera ultrawide i czujnik ToF) oraz ceny netto/brutto na żywo porównasz w tabeli powyżej.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc501.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc501.html",
   "guides": [
-    "jak-wybrac-terminal-mobilny-zebra-2026",
-    "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
-    "najczestsze-awarie-terminali-zebra-top10"
+    "zebra-tc501-tc701-specyfikacja-cena-premiera",
+    "serwis-terminala-zebra-tc501-problemy-diagnostyka-naprawa",
+    "zebra-tc52-vs-tc53-vs-tc501-porownanie-terminali",
+    "jak-wybrac-terminal-mobilny-zebra-2026"
   ],
   "features": [
     {
       "tytul": "TC501 do zadań ekranowych, skanowania i RFID",
       "opis": "Zebra TC501 łączy 6-calowy ekran AMOLED 2160 × 1080 z fizycznymi przyciskami odczytu kodów. Sprawdza się tam, gdzie pracownik obsługuje formularze, listy produktów i zdjęcia, a jednocześnie często skanuje etykiety. Wbudowany czytnik UHF RFID jest częścią tej platformy; jego zastosowanie wymaga zgodnych tagów i aplikacji. Jeśli proces opiera się głównie na wpisywaniu ilości z klawiatury, porównaj TC501 z MC3400.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-1.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — terminal mobilny Android z ekranem 6 cali AMOLED i wbudowanym UHF RFID",
       "contain": true
     },
     {
       "tytul": "SR500, SR560 czy AC670 — odległość ma znaczenie",
       "opis": "SR500 i SR560 służą do odczytu kodów 1D/2D ze standardowej odległości. AC670 Advanced Range Color wybierz do procesu, w którym operator musi sięgać skanerem także do odległych etykiet. Maksymalny zasięg producenta nie oznacza odczytu każdego kodu z tej samej odległości. Do doboru potrzebne są rozmiar symbolu, jakość druku, oświetlenie i informacja, czy kod znajduje się pod folią.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-2.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — zbliżenie na moduł skanera kodów 1D/2D SR500, SR560 lub AC670",
       "contain": true
     },
     {
       "tytul": "Wi-Fi 7 w hali, 5G w wersji do pracy poza siecią",
       "opis": "Wariant WLAN korzysta z firmowej sieci Wi-Fi; wariant TC501G dodaje transmisję komórkową 5G/LTE i GNSS. Modem nie jest elementem każdej konfiguracji TC501. Przed zakupem floty sprawdź roaming między punktami dostępowymi oraz pracę aplikacji przy utracie zasięgu. Wi-Fi 7 przynosi korzyści po dopasowaniu infrastruktury; sama wymiana terminala nie poprawi pokrycia magazynu.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-3.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — bok obudowy z przyciskami skanowania i łącznością Wi-Fi 7 / 5G",
       "contain": true
     },
     {
       "tytul": "8/128 lub 12/256 GB oraz aparat dobrany do procesu",
       "opis": "Procesor Qualcomm Dragonwing Q-6690 osiąga do 2,9 GHz zależnie od SKU i ma układ do obliczeń AI. Pamięć 12/256 GB warto rozważyć przy większych bazach offline, zdjęciach i bardziej wymagających programach. Aparat tylny 50 MP oraz przedni 8 MP uzupełniają skaner. Kamera ultrawide i czujnik ToF występują w wybranych PN; obecność jednej opcji nie oznacza drugiej ani gotowej aplikacji pomiarowej.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-4.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — tylny panel z aparatem 50 MP, złączem akcesoriów i czytnikiem RFID",
       "contain": true
     },
     {
       "tytul": "Hot swap i bateria 5000 lub 7240 mAh",
       "opis": "TC501 obsługuje wymianę akumulatora w trybie hot swap. Standardowa pojemność wynosi 5000 mAh, a rozszerzona 7240 mAh; wyposażenie sprawdź przy wybranym numerze katalogowym. Czas pracy zależy m.in. od skanowania, 5G, ekranu i programu. Ładowanie bezprzewodowe wymaga zgodnej wersji terminala, właściwej baterii i ładowarki — nie wynika z samej obecności wymiennego akumulatora.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-5.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — wymienna bateria 5000 / 7240 mAh z obsługą hot swap",
       "contain": true
     },
     {
       "tytul": "Odporność oraz integracja z WMS i drukarką",
       "opis": "TC501 spełnia IP65/IP68 i pracuje od −20°C do +50°C. Producent rozróżnia upadki w temperaturze pokojowej i w całym zakresie temperatur oraz wersję z osłoną. DataWedge może przekazywać kody do pola formularza lub przez Intent; integrację RFID trzeba sprawdzić osobno. Przy połączeniu z drukarką Zebra podaj model, interfejs i aplikację zlecającą wydruk. Nie zakładaj zgodności stanowiska wyłącznie na podstawie Bluetooth.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc501-1.webp",
-      "alt": "Zebra TC501 — widok terminala",
+      "alt": "Zebra TC501 — wzmocniona konstrukcja IP65/IP68 do pracy z WMS i drukarką Zebra",
       "contain": true
     }
   ],

@@ -23,29 +23,52 @@ const MODELS: Record<string, ModelFunnel> = {
   TC201: { internalHref: '/sklep/terminale-mobilne/zebra-tc201', inProduction: true },
   TC22: { internalHref: '/sklep/terminale-mobilne/zebra-tc22', inProduction: true },
   TC27: { internalHref: '/sklep/terminale-mobilne/zebra-tc27', inProduction: true },
+  TC501: { internalHref: '/sklep/terminale-mobilne/zebra-tc501', inProduction: true },
+  TC701: { internalHref: '/sklep/terminale-mobilne/zebra-tc701', inProduction: true },
+  TC53E: { internalHref: '/sklep/terminale-mobilne/zebra-tc53e', inProduction: true },
+  'TC53E-RFID': { internalHref: '/sklep/terminale-mobilne/zebra-tc53e', inProduction: true },
+  TC58E: { internalHref: '/sklep/terminale-mobilne/zebra-tc58e', inProduction: true },
+  MC3400: { internalHref: '/sklep/terminale-mobilne/zebra-mc3400', inProduction: true },
+  MC3450: { internalHref: '/sklep/terminale-mobilne/zebra-mc3450', inProduction: true },
+  // Poprzednicy EOL i modele z bezpośrednim następcą w naszym sklepie
   TC21: { inProduction: false, successorName: 'Zebra TC22', internalHref: '/sklep/terminale-mobilne/zebra-tc22' },
   TC26: { inProduction: false, successorName: 'Zebra TC27', internalHref: '/sklep/terminale-mobilne/zebra-tc27' },
+  TC52: { inProduction: false, successorName: 'Zebra TC53e / TC501', internalHref: '/sklep/terminale-mobilne/zebra-tc53e' },
+  TC52X: { inProduction: false, successorName: 'Zebra TC53e / TC501', internalHref: '/sklep/terminale-mobilne/zebra-tc53e' },
+  TC53: { internalHref: '/sklep/terminale-mobilne/zebra-tc53e', inProduction: true },
+  TC57: { inProduction: false, successorName: 'Zebra TC58e / TC501', internalHref: '/sklep/terminale-mobilne/zebra-tc58e' },
+  TC57X: { inProduction: false, successorName: 'Zebra TC58e / TC501', internalHref: '/sklep/terminale-mobilne/zebra-tc58e' },
+  TC58: { internalHref: '/sklep/terminale-mobilne/zebra-tc58e', inProduction: true },
+  TC72: { inProduction: false, successorName: 'Zebra TC701', internalHref: '/sklep/terminale-mobilne/zebra-tc701' },
+  TC73: { internalHref: '/sklep/terminale-mobilne/zebra-tc701', inProduction: true },
+  TC77: { inProduction: false, successorName: 'Zebra TC701', internalHref: '/sklep/terminale-mobilne/zebra-tc701' },
+  TC78: { internalHref: '/sklep/terminale-mobilne/zebra-tc701', inProduction: true },
+  MC3300: { inProduction: false, successorName: 'Zebra MC3400', internalHref: '/sklep/terminale-mobilne/zebra-mc3400' },
+  MC3300X: { inProduction: false, successorName: 'Zebra MC3400', internalHref: '/sklep/terminale-mobilne/zebra-mc3400' },
+  MC3300AX: { inProduction: false, successorName: 'Zebra MC3400', internalHref: '/sklep/terminale-mobilne/zebra-mc3400' },
   ET401: { takmaSlug: 'zebra-et401', inProduction: true },
 }
 
-// Typ urządzenia po prefiksie modelu → kategoria Zebra na takma.com.pl (każda istnieje).
+// Typ urządzenia po prefiksie modelu — terminale linkują do naszego sklepu, pozostałe do takma.com.pl.
 const CATEGORY_BY_PREFIX: Array<[RegExp, string]> = [
   [/^(zc|zxp)/i, 'drukarki-kart'],
   [/^(zd|zt|zq|zsb|ze|zr|zm|gk|gx|gc|gt|105|110|140|170|220)/i, 'drukarki-etykiet-zebra'],
   [/^(ds|li|ls|cs|rfd|dx|sp27)/i, 'skanery-kodow-kreskowych-zebra'],
   [/^(et|l10|xslate|xpad|xbook)/i, 'tablety-przemyslowe-zebra'],
-  [/^(tc|mc|wt|ec|ps2|vc|hc|cc|pl|wap|mt20)/i, 'terminale-mobilne-zebra'],
+  [/^(tc|mc|wt|ec|ps2|vc|hc|cc|pl|wap|mt20)/i, '/sklep/terminale-mobilne'],
 ]
 
 const BASE = 'https://www.takma.com.pl'
 
 function withUtm(path: string, campaign: string): string {
+  if (path.startsWith('/sklep/')) return path
   return `${BASE}${path}?utm_source=serwis-zebry&utm_medium=instrukcja&utm_campaign=${campaign.toLowerCase()}`
 }
 
 function categoryPath(model: string): string {
   const hit = CATEGORY_BY_PREFIX.find(([re]) => re.test(model))
-  return hit ? `/${hit[1]}` : '/zebra'
+  if (!hit) return '/zebra'
+  return hit[1].startsWith('/') ? hit[1] : `/${hit[1]}`
 }
 
 export default function FunnelBanners({

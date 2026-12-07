@@ -8,6 +8,7 @@ import type { DeviceVariant } from '@/components/shop/DevicePurchasePanel'
 import { gtinyDlaPN } from '@/lib/gtin-drukarek'
 import { deviceUrl, isTerminalSlug } from '@/lib/device-url'
 import { terminalAccessories } from '@/lib/terminal-accessory-shop'
+import { terminalContent } from '@/lib/terminal-content'
 import terminalsCatalog from '@/lib/terminals.json'
 
 export const runtime = 'nodejs'
@@ -159,7 +160,9 @@ async function ofertyDrukarek(supabaseUrl: string, supabaseKey: string) {
     const klasa = klasy.get(d.slug)
     const kartowa = deviceUrl(d.slug).startsWith('/sklep/drukarki-kart-zebra/')
     const terminalowa = isTerminalSlug(d.slug)
-    const opisModelu = stripHtml(d.description || d.name)
+    const opisModelu = terminalowa
+      ? terminalContent(d.slug).short_description
+      : stripHtml(d.description || d.name)
 
     for (const v of d.attributes?.variants || []) {
       const stan = stanDlaPN(stany, v.pn)
@@ -304,9 +307,9 @@ export async function GET() {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">',
     '  <channel>',
-    '    <title>serwis-zebry.pl — drukarki etykiet i części Zebra</title>',
+    '    <title>serwis-zebry.pl — terminale mobilne, drukarki etykiet i części Zebra</title>',
     `    <link>${SITE_URL}/sklep</link>`,
-    '    <description>Drukarki etykiet Zebra oraz oryginalne głowice, wałki dociskowe i akumulatory</description>',
+    '    <description>Terminale mobilne, drukarki etykiet i kart Zebra oraz oryginalne części zamienne i akcesoria</description>',
     items.join('\n'),
     '  </channel>',
     '</rss>',

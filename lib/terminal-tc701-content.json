@@ -1,19 +1,19 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-tc701",
-  "title": "Zebra TC701 — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra TC701 — terminal ultra-rugged | 12 wersji | TAKMA",
   "description": "Zebra TC701: 12 konfiguracji Wi-Fi 7 / 5G, skanery SR560 i AC670, UHF RFID oraz hot swap. Sprawdź ceny, opcje kamer i komplet 70 akcesoriów do osobnego zakupu.",
   "h1": "Zebra TC701 — terminal mobilny",
   "short_description": "Zebra TC701 to wzmocniony terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i zintegrowanym UHF RFID. Oferta obejmuje 12 konfiguracji ze skanerem SR560 lub AC670 oraz pamięcią 8/128 albo 12/256 GB. Wersje WWAN dodają 5G; odporność na upadki zależy od temperatury testu.",
-  "recommended_pn": "",
-  "intro": "Zebra TC701 to wzmocniony terminal Android z ekranem AMOLED 6 cali, Wi-Fi 7 i zintegrowanym UHF RFID. Oferta obejmuje 12 konfiguracji ze skanerem SR560 lub AC670 oraz pamięcią 8/128 albo 12/256 GB. Wersje WWAN dodają 5G; odporność na upadki zależy od temperatury testu.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "TC7010-021B1A0001-A6",
+  "intro": "Zebra TC701 to wzmocniony terminal ultra-rugged z ekranem AMOLED 6 cali, procesorem Qualcomm Dragonwing Q-6690, Wi-Fi 7 / 5G, wbudowanym UHF RFID oraz odpornością na upadki i pracę od −20°C do +50°C. W tabeli powyżej porównasz wszystkie 12 konfiguracji PN (skanery SR560 i AC670, pamięć 8/128 lub 12/256 GB, opcje ultrawide i ToF) wraz z cenami na żywo i 70 akcesoriami.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc701.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc701.html",
   "guides": [
+    "zebra-tc501-tc701-specyfikacja-cena-premiera",
     "jak-wybrac-terminal-mobilny-zebra-2026",
     "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
     "najczestsze-awarie-terminali-zebra-top10"
   ],
   "features": [
@@ -21,42 +21,42 @@
       "tytul": "TC701 do intensywnej pracy i częstych upadków",
       "opis": "Zebra TC701 jest platformą dotykową do zadań, w których terminal regularnie trafia na halę, rampę i do pracy terenowej. IP65/IP68 oraz konstrukcja badana na upadki uzupełniają 6-calowy ekran AMOLED. Producent podaje 3,66 m na beton w temperaturze pokojowej i 2,44 m w zakresie od −20°C do +50°C. Te dwa wyniki opisują różne warunki, dlatego nie należy traktować 3,66 m jako limitu dla każdej temperatury.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-1.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — terminal mobilny ultra-rugged z ekranem 6 cali AMOLED",
       "contain": true
     },
     {
       "tytul": "SR560 i AC670 — dwa sposoby odczytu etykiet",
       "opis": "W 12 oferowanych konfiguracjach TC701 dostępne są SR560 oraz AC670. SR560 wybierz do częstego skanowania produktów i przesyłek z ręki. AC670 Advanced Range Color pozwala objąć także dalsze etykiety, zależnie od ich rozmiaru i jakości. Gdy operator pracuje z wózka lub odczytuje kody pod kątem, test powinien odtworzyć właśnie tę pozycję pracy.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-2.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — głowica skanująca 1D/2D SR560 i dalekiego zasięgu AC670",
       "contain": true
     },
     {
       "tytul": "Wbudowany UHF RFID do zadań krótkiego zasięgu",
       "opis": "TC701 zawiera czytnik UHF RFID bez konieczności dołączania zewnętrznego uchwytu. Zasięg do 2 m i ponad 200 odczytów tagów na sekundę dotyczą warunków producenta. To rozwiązanie do lokalnego wyszukiwania i identyfikacji, a nie automatycznie bramka do całej strefy. Przy metalach, cieczach i gęsto ułożonych produktach sprawdź tagi oraz sposób filtrowania wyników w aplikacji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-3.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — widok boczny wzmocnionej obudowy z wbudowanym UHF RFID",
       "contain": true
     },
     {
       "tytul": "Wi-Fi 7 lub 5G, pamięć do 12/256 GB",
       "opis": "Warianty WLAN i WWAN odpowiadają różnym miejscom pracy: sieci firmowej oraz działaniu również poza budynkiem. TC701G ma modem 5G/LTE i GNSS; pozostałych PN nie należy zamawiać z założeniem późniejszego dołożenia modemu. Qualcomm Dragonwing Q-6690 oraz pamięć 8/128 lub 12/256 GB dobiera się do aplikacji, ilości danych offline i sposobu zarządzania flotą.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-4.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — tylny panel z aparatem 50 MP i opcjonalną kamerą ultrawide / ToF",
       "contain": true
     },
     {
       "tytul": "Dokumentacja zdjęciowa i opcje ultrawide lub ToF",
       "opis": "TC701 ma tylny aparat 50 MP i przedni 8 MP. Wybrane wersje dodają aparat ultrawide albo czujnik ToF. Szeroki kąt pomaga objąć większy fragment sceny, a dane głębi mogą być wykorzystane przez zgodne oprogramowanie. Jeśli potrzebujesz dokumentowania uszkodzeń lub pomiarów, określ wymaganą dokładność, format danych i aplikację; sam czujnik nie stanowi kompletnego rozwiązania.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-5.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — konstrukcja IP65/IP68 z baterią 5000 / 7240 mAh i hot swap",
       "contain": true
     },
     {
       "tytul": "Bateria hot swap i wyposażenie całej zmiany",
       "opis": "TC701 obsługuje hot swap i akumulatory 5000 lub 7240 mAh. W tabeli podano baterię przypisaną do konkretnego PN. Planując stanowisko, policz równocześnie pracujące urządzenia, zapas baterii i dostępne punkty ładowania. Stacje do TC701, przewody, osłony i elementy montażowe są zebrane w osobnej sekcji. Nie zakładaj zgodności stacji TC501 i TC701 na podstawie podobnego wyglądu terminali.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc701-1.webp",
-      "alt": "Zebra TC701 — widok terminala",
+      "alt": "Zebra TC701 — zestaw terminala ultra-rugged do magazynu, chłodni i pracy w terenie",
       "contain": true
     }
   ],

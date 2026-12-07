@@ -156,7 +156,7 @@ const faq: { question: string; answer: string; link: string | null; linkText: st
   },
   {
     question: 'Ile kosztuje wymiana ekranu w Zebra TC27?',
-    answer: 'Wymiana wyświetlacza w terminalu Zebra TC27 kosztuje 700-900 zł. Cena obejmuje oryginalny wyświetlacz i robociznę. Czas naprawy: 2-5 dni roboczych. TC27 ma większy ekran 6" (vs 5" w TC22), dlatego cena jest nieco wyższa. Oferujemy też naprawy ekspresowe w 24-48h.',
+    answer: 'Wymiana wyświetlacza w terminalu Zebra TC27 kosztuje 700-900 zł. Cena obejmuje oryginalny wyświetlacz 6" FHD+ i robociznę. Czas naprawy: 2-5 dni roboczych (ekran jest większy niż w starszym TC21/TC26 5", identyczny jak w TC22). Oferujemy też naprawy ekspresowe w 24-48h.',
     link: null,
     linkText: null
   },
@@ -598,42 +598,42 @@ export default function TerminalePage() {
             <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
               {/* TC501 */}
               <Link
-                href="/blog/zebra-tc501-specyfikacja-cena-gdzie-kupic"
+                href="/sklep/terminale-mobilne/zebra-tc501"
                 className="bg-white rounded-xl p-5 sm:p-6 shadow-md border border-blue-100 hover:shadow-xl hover:border-blue-300 transition-all group"
               >
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded">PREMIERA 2026</span>
+                  <span className="bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded">NOWOŚĆ 2026</span>
                   <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors mb-2">
-                  Zebra TC501 – Terminal AI dla handlu
+                  Zebra TC501 – Terminal AI dla handlu i magazynu
                 </h3>
                 <p className="text-sm text-gray-600 mb-3">
-                  Wi-Fi 7, 5G, RFID UHF, skaner 30m, procesor Dragonwing. Następca TC52/TC53.
+                  AMOLED 6″, Wi-Fi 7 / 5G, wbudowany UHF RFID, SR500/SR560/AC670. 15 wersji PN i 101 akcesoriów.
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-lg font-semibold text-blue-600">od 5000 zł netto</span>
+                  <span className="text-sm font-semibold text-blue-600">Zobacz wersje i ceny na żywo</span>
                   <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition-colors" />
                 </div>
               </Link>
               
               {/* TC701 */}
               <Link
-                href="/blog/zebra-tc701-specyfikacja-cena-gdzie-kupic"
+                href="/sklep/terminale-mobilne/zebra-tc701"
                 className="bg-white rounded-xl p-5 sm:p-6 shadow-md border border-blue-100 hover:shadow-xl hover:border-blue-300 transition-all group"
               >
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded">PREMIERA 2026</span>
+                  <span className="bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded">NOWOŚĆ 2026</span>
                   <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors mb-2">
                   Zebra TC701 – Terminal ultra-rugged
                 </h3>
                 <p className="text-sm text-gray-600 mb-3">
-                  IP68, upadki 3m, -30°C, Wi-Fi 7, 5G, RFID UHF. Następca TC72/TC73.
+                  IP65/IP68, −20°C do +50°C, Wi-Fi 7 / 5G, wbudowany UHF RFID, hot swap. 12 wersji PN i 70 akcesoriów.
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-lg font-semibold text-blue-600">od 8000 zł netto</span>
+                  <span className="text-sm font-semibold text-blue-600">Zobacz wersje i ceny na żywo</span>
                   <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition-colors" />
                 </div>
               </Link>
@@ -785,27 +785,26 @@ export default function TerminalePage() {
                 </Link>
               </div>
               <div className="grid gap-3 sm:grid-cols-3">
-                <Link
-                  href="/sklep/terminale-mobilne/zebra-tc201"
-                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
-                >
-                  <span className="block text-sm font-semibold text-gray-900">Zebra TC201</span>
-                  <span className="mt-0.5 block text-xs text-gray-500">Wi-Fi 7 / 5G · SR500 / AC670 · 13 wersji</span>
-                </Link>
-                <Link
-                  href="/sklep/terminale-mobilne/zebra-tc22"
-                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
-                >
-                  <span className="block text-sm font-semibold text-gray-900">Zebra TC22</span>
-                  <span className="mt-0.5 block text-xs text-gray-500">Wi-Fi 6/6E · SE4710 / SE55 · 7 wersji</span>
-                </Link>
-                <Link
-                  href="/sklep/terminale-mobilne/zebra-tc27"
-                  className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
-                >
-                  <span className="block text-sm font-semibold text-gray-900">Zebra TC27</span>
-                  <span className="mt-0.5 block text-xs text-gray-500">5G / LTE · eSIM · GNSS · 7 wersji</span>
-                </Link>
+                {[
+                  ['zebra-tc201', 'Zebra TC201', 'Wi-Fi 7 / 5G · SR500 / AC670 · 13 wersji'],
+                  ['zebra-tc22', 'Zebra TC22', 'Wi-Fi 6/6E · SE4710 / SE55 · 7 wersji'],
+                  ['zebra-tc27', 'Zebra TC27', '5G / LTE · eSIM · GNSS · 7 wersji'],
+                  ['zebra-tc501', 'Zebra TC501', 'AMOLED · Wi-Fi 7 / 5G · UHF RFID · 15 wersji'],
+                  ['zebra-tc701', 'Zebra TC701', 'Ultra-rugged · Wi-Fi 7 / 5G · UHF RFID · 12 wersji'],
+                  ['zebra-tc53e', 'Zebra TC53e', 'Wi-Fi 6E · SE4720 / SE55 · 6 wersji'],
+                  ['zebra-tc58e', 'Zebra TC58e', '5G / LTE · GNSS · SE4720/4770/55 · 8 wersji'],
+                  ['zebra-mc3400', 'Zebra MC3400', 'Klawiatura 29/38/47 · Wi-Fi 6E · 28 wersji'],
+                  ['zebra-mc3450', 'Zebra MC3450', 'Klawiatura · 5G / LTE · GNSS · 22 wersje'],
+                ].map(([slug, title, meta]) => (
+                  <Link
+                    key={slug}
+                    href={`/sklep/terminale-mobilne/${slug}`}
+                    className="rounded-lg border border-gray-200 px-3.5 py-2.5 transition hover:border-gray-400 hover:bg-gray-50"
+                  >
+                    <span className="block text-sm font-semibold text-gray-900">{title}</span>
+                    <span className="mt-0.5 block text-xs text-gray-500">{meta}</span>
+                  </Link>
+                ))}
               </div>
             </div>
           </div>

@@ -8,6 +8,7 @@ import ShopMarkdown from '@/components/shop/ShopMarkdown'
 import PoradnikiKaruzela from '@/components/shop/PoradnikiKaruzela'
 import { getPostBySlug } from '@/lib/blog'
 import content from '@/lib/terminal-content.json'
+import { terminalContent } from '@/lib/terminal-content'
 import catalog from '@/lib/terminals.json'
 import { terminalProducts } from '@/lib/terminal-shop'
 import { pobierzStany, stanDlaPN, type StanSerwerowy } from '@/lib/stock-server'
@@ -23,7 +24,7 @@ const OG_IMAGE = SITE + '/sklep_photo/urzadzenia/zebra-tc201-front.webp'
 export const revalidate = 300
 
 export const metadata: Metadata = {
-  title: content.category.title,
+  title: { absolute: content.category.title },
   description: content.category.description,
   // Nadpisuje keywords od głowic z app/sklep/layout.tsx
   keywords: [
@@ -156,31 +157,39 @@ async function fetchCategoryDataISR() {
   )
 
   if (allPns.length > 0) {
-    try {
-      const stockRes = await fetch(
-        `${supabaseUrl}/rest/v1/stock_cache?select=part_number,price,price_brutto,stock_pl,stock_eu,in_delivery,total_stock,availability,delivery_text,last_sync&part_number=in.(${allPns.map(encodeURIComponent).join(',')})`,
-        { headers, next: { revalidate: 300 } }
-      )
-      if (stockRes.ok) {
-        const stockRows: StockRow[] = await stockRes.json()
-        for (const row of stockRows) {
-          if (Date.now() - Date.parse(row.last_sync) > WAZNOSC_STANY_MS) continue
-          stock.set(kluczPn(row.part_number), {
-            netto: Number(row.price ?? 0),
-            brutto: Number(row.price_brutto ?? 0),
-            stockPL: row.stock_pl ?? 0,
-            stockEU: row.stock_eu ?? 0,
-            inDelivery: row.in_delivery ?? 0,
-            totalStock: row.total_stock ?? 0,
-            availability: row.availability || 'unavailable',
-            deliveryText: row.delivery_text,
-            lastSync: row.last_sync,
-          })
-        }
-      }
-    } catch (err) {
-      console.error('[terminale-mobilne] Błąd odczytu stock_cache:', err)
+    // Dzielimy listę PN na porcje po 60, żeby nie przekroczyć limitu długości URL przy 118+ wariantach
+    const chunks: string[][] = []
+    for (let i = 0; i < allPns.length; i += 60) {
+      chunks.push(allPns.slice(i, i + 60))
     }
+    await Promise.all(
+      chunks.map(async (chunk) => {
+        try {
+          const stockRes = await fetch(
+            `${supabaseUrl}/rest/v1/stock_cache?select=part_number,price,price_brutto,stock_pl,stock_eu,in_delivery,total_stock,availability,delivery_text,last_sync&part_number=in.(${chunk.map(encodeURIComponent).join(',')})`,
+            { headers, next: { revalidate: 300 } }
+          )
+          if (!stockRes.ok) return
+          const stockRows: StockRow[] = await stockRes.json()
+          for (const row of stockRows) {
+            if (Date.now() - Date.parse(row.last_sync) > WAZNOSC_STANY_MS) continue
+            stock.set(kluczPn(row.part_number), {
+              netto: Number(row.price ?? 0),
+              brutto: Number(row.price_brutto ?? 0),
+              stockPL: row.stock_pl ?? 0,
+              stockEU: row.stock_eu ?? 0,
+              inDelivery: row.in_delivery ?? 0,
+              totalStock: row.total_stock ?? 0,
+              availability: row.availability || 'unavailable',
+              deliveryText: row.delivery_text,
+              lastSync: row.last_sync,
+            })
+          }
+        } catch (err) {
+          console.error('[terminale-mobilne] Błąd odczytu stock_cache:', err)
+        }
+      })
+    )
   }
 
   return { products, stock }
@@ -193,12 +202,12 @@ const odmianaKonfiguracji = (n: number) =>
   n === 1 ? 'konfiguracja' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'konfiguracje' : 'konfiguracji'
 
 const RESOURCES = [
-  ['/sklep/terminale-mobilne/zebra-tc501', 'Zebra TC501 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
-  ['/sklep/terminale-mobilne/zebra-tc701', 'Zebra TC701 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
-  ['/sklep/terminale-mobilne/zebra-tc53e', 'Zebra TC53e — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
-  ['/sklep/terminale-mobilne/zebra-tc58e', 'Zebra TC58e — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
-  ['/sklep/terminale-mobilne/zebra-mc3400', 'Zebra MC3400 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
-  ['/sklep/terminale-mobilne/zebra-mc3450', 'Zebra MC3450 — konfiguracje i akcesoria', 'Porównaj numery katalogowe, wyposażenie i pełną listę akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-tc501', 'Zebra TC501 — konfiguracje AI i ceny', '15 wersji: AMOLED 6″, Wi-Fi 7 / 5G, wbudowany UHF RFID, SR500/SR560/AC670'],
+  ['/sklep/terminale-mobilne/zebra-tc701', 'Zebra TC701 — konfiguracje ultra-rugged', '12 wersji: IP65/IP68, Wi-Fi 7 / 5G, UHF RFID, hot swap, SR560/AC670'],
+  ['/sklep/terminale-mobilne/zebra-tc53e', 'Zebra TC53e — konfiguracje Wi-Fi 6E', '6 wersji: ekran 6″, SE4720 / SE55, warm swap, 88 akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-tc58e', 'Zebra TC58e — konfiguracje 5G / LTE', '8 wersji: 5G, GNSS, Wi-Fi 6E, SE4720 / SE4770 / SE55, 91 akcesoriów'],
+  ['/sklep/terminale-mobilne/zebra-mc3400', 'Zebra MC3400 — terminal z klawiaturą', '28 wersji: obudowa prosta lub Gun, 29/38/47 klawiszy, Wi-Fi 6E, SE4770/55/58'],
+  ['/sklep/terminale-mobilne/zebra-mc3450', 'Zebra MC3450 — klawiatura i 5G / GNSS', '22 wersje: 5G do danych, obudowa prosta lub Gun, SE4770 / SE58, 7000 mAh'],
 
   ['/sklep/terminale-mobilne/zebra-tc27', 'Zebra TC27 — konfiguracje 5G i ceny', '7 wersji: 5G/LTE, GNSS, SE4710 / SE55, RFID-ready i BLE'],
   ['/sklep/terminale-mobilne/zebra-tc27#akcesoria', 'Akcesoria do Zebra TC27', '91 pozycji zgodnych z TC22: stacje, baterie, osłony i przewody'],
@@ -345,7 +354,7 @@ export default async function TerminalCategory() {
               name: entry.product.name,
               url: itemUrl,
               image: entry.product.images[0] ? SITE + entry.product.images[0] : undefined,
-              description: entry.product.description || content.product.short_description,
+              description: terminalContent(entry.product.slug).short_description || entry.product.description || content.product.short_description,
               brand: { '@type': 'Brand', name: 'Zebra' },
               category: 'Terminale mobilne Zebra',
               ...(offers ? { offers } : {}),

@@ -1,62 +1,62 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-tc53e",
-  "title": "Zebra TC53e — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra TC53e — terminal Wi-Fi 6E | Cena, 6 wersji | TAKMA",
   "description": "Zebra TC53e — terminal Wi-Fi 6E, SE4720 lub SE55. Porównaj 6 konfiguracji PN, pamięć, BLE i wariant RFID. Pełne 88 akcesoriów, specyfikacja i pomoc w doborze.",
   "h1": "Zebra TC53e — terminal mobilny",
   "short_description": "Zebra TC53e to terminal Android z Wi-Fi 6E, ekranem 6 cali i skanerem SE4720 lub SE55. Sześć konfiguracji różni się pamięcią oraz opcją baterii BLE. Standardowy TC53e nie ma modemu komórkowego ani wbudowanego UHF RFID; czytnik UHF ma osobny wariant TC530R.",
-  "recommended_pn": "",
-  "intro": "Zebra TC53e to terminal Android z Wi-Fi 6E, ekranem 6 cali i skanerem SE4720 lub SE55. Sześć konfiguracji różni się pamięcią oraz opcją baterii BLE. Standardowy TC53e nie ma modemu komórkowego ani wbudowanego UHF RFID; czytnik UHF ma osobny wariant TC530R.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "TC530E-0T1E1B1000-A6",
+  "intro": "Zebra TC53e to korporacyjny terminal mobilny Android klasy enterprise z łącznością Wi-Fi 6E, 6-calowym ekranem Full HD+ oraz trybem warm swap do pracy wewnątrz magazynu i sklepu. W tabeli powyżej porównasz 6 konfiguracji PN różniących się skanerem (SE4720 lub dalekozasięgowy SE55), pamięcią (6/64 lub 8/128 GB) i baterią BLE, a poniżej dobierzesz 88 kompatybilnych akcesoriów.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
   "guides": [
+    "aktualizacja-zebra-android-14-mc3400-mc9400-tc53e-wt5400",
+    "serwis-terminala-zebra-tc52-tc53-diagnostyka-naprawa",
     "jak-wybrac-terminal-mobilny-zebra-2026",
-    "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
-    "najczestsze-awarie-terminali-zebra-top10"
+    "datawedge-konfiguracja-terminal-zebra"
   ],
   "features": [
     {
       "tytul": "TC53e do pracy w sieci magazynu i sklepu",
       "opis": "Zebra TC53e jest terminalem dotykowym z Wi-Fi 6E, przeznaczonym do obsługi aplikacji firmowych w zasięgu sieci bezprzewodowej. Ekran 6 cali 1080 × 2160 ułatwia czytanie list kompletacyjnych i wypełnianie formularzy. TC53e nie ma modemu 5G/LTE. Jeśli pracownik przechodzi między magazynem a miejscami bez Wi-Fi, porównaj go z TC58e i sprawdź tryb offline aplikacji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-1.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — terminal mobilny Android Wi-Fi 6E z ekranem 6 cali Full HD+",
       "contain": true
     },
     {
       "tytul": "SE4720 do bliskich kodów, SE55 do szerszego zakresu",
       "opis": "Wybór skanera wpływa na sposób pracy bardziej niż sama pojemność pamięci. SE4720 jest modułem standardowego zasięgu do etykiet na produktach i przesyłkach. SE55 Advanced Range z IntelliFocus wybierz do procesu, w którym odczyt obejmuje także dalsze kody. Skuteczność zależy od wielkości symbolu i jego jakości; próbka etykiety jest potrzebna do oceny realnego zasięgu.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-2.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — widok boczny z przyciskiem skanera SE4720 lub SE55 Advanced Range",
       "contain": true
     },
     {
       "tytul": "RFID jest osobną wersją rodziny TC53e",
       "opis": "TC53e-RFID jest osobną wersją rodziny, ze zintegrowanym czytnikiem UHF krótkiego zasięgu. Sześć oferowanych tutaj PN TC530E nie ma tej funkcji i nie otrzyma jej przez aktualizację programu. NFC, obecne na platformie, służy do innej komunikacji niż UHF. Przed zakupem wersji RFID określ typ tagu, materiał produktu i oczekiwany sposób prezentowania wyników w aplikacji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-3.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — profil obudowy IP65/IP68 klasy enterprise bez modemu WWAN",
       "contain": true
     },
     {
       "tytul": "Pamięć 6/64, 8/64 lub 8/128 GB bez uproszczeń",
       "opis": "TC53e wykorzystuje procesor Qualcomm 4490 2,4 GHz. Dostępne PN obejmują trzy układy pamięci: 6/64, 8/64 oraz 8/128 GB. Sama informacja o 8 GB RAM nie przesądza więc o ilości miejsca na dane. Przy pracy offline, bazach zdjęć i rozbudowanych aplikacjach sprawdź obie wartości oraz wymaganą wersję Androida. Odczyty kodów można przekazywać przez DataWedge.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-4.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — tylna obudowa z wymienną baterią 4680 mAh (opcja BLE) i aparatem",
       "contain": true
     },
     {
       "tytul": "Warm swap i bateria BLE to różne funkcje",
       "opis": "Platforma TC53e obsługuje tryb warm swap. Wymiana wymaga zachowania procedury producenta; zachowanie sesji trzeba potwierdzić w aplikacji. Bateria BLE w wybranych PN umożliwia sygnalizację potrzebną do lokalizacji urządzenia. Funkcja lokalizowania wymaga odpowiedniej konfiguracji i usługi; nie wynika z samej obecności Bluetooth.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-1.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — obsługa trybu warm swap przy wymianie akumulatora na zmianie",
       "contain": true
     },
     {
       "tytul": "IP65/IP68 oraz stanowisko dopasowane do osłony",
       "opis": "TC53e pracuje od −20°C do +50°C i spełnia IP65/IP68 z zamontowanym akumulatorem. Wyniki testów upadków różnią się dla urządzenia z osłoną i bez niej. Przy stacjach sprawdź wymagane wkładki, wersję baterii i używanie osłony. W osobnej sekcji znajduje się 88 akcesoriów; wspólne części TC53/TC58 mają pojedyncze karty z własnymi PN, opisem i zawartością zestawu.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc53e-2.webp",
-      "alt": "Zebra TC53e — widok terminala",
+      "alt": "Zebra TC53e — terminal Wi-Fi 6E gotowy do integracji z WMS i stacjami ShareCradle",
       "contain": true
     }
   ],

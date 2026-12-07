@@ -39,19 +39,19 @@ type Czestosc = MetadataRoute.Sitemap[number]['changeFrequency']
 const STRONY_STATYCZNE: Array<[string, string, Czestosc, number]> = [
   ['', '2026-09-04', 'weekly', 1.0],
   ['/blog', '2026-08-26', 'daily', 0.9],
-  ['/sklep', '2026-10-08', 'weekly', 0.8],
+  ['/sklep', '2026-12-07', 'weekly', 0.8],
   ['/sklep/materialy-do-drukarek-kart', '2026-10-08', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra', '2026-10-10', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc501', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc701', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc53e', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc58e', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-mc3400', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-mc3450', '2026-12-06', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc27', '2026-12-05', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc22', '2026-12-05', 'weekly', 0.9],
-  ['/sklep/terminale-mobilne/zebra-tc201', '2026-12-05', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc501', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc701', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc53e', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc58e', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-mc3400', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-mc3450', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc27', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc22', '2026-12-07', 'weekly', 0.9],
+  ['/sklep/terminale-mobilne/zebra-tc201', '2026-12-07', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc100', '2026-10-10', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc300', '2026-10-10', 'weekly', 0.9],
   ['/sklep/drukarki-kart-zebra/zebra-zc350', '2026-10-09', 'weekly', 0.9],
@@ -64,7 +64,7 @@ const STRONY_STATYCZNE: Array<[string, string, Czestosc, number]> = [
   ['/polityka-prywatnosci', '2026-06-15', 'yearly', 0.3],
   ['/serwis-drukarek-zebra', '2026-05-10', 'monthly', 0.9],
   ['/serwis-drukarek-kart-zebra', '2026-10-03', 'monthly', 0.9],
-  ['/serwis-terminali-zebra', '2026-04-04', 'monthly', 0.9],
+  ['/serwis-terminali-zebra', '2026-12-07', 'monthly', 0.9],
   ['/serwis-skanerow-zebra', '2026-04-04', 'monthly', 0.9],
   ['/serwis-tabletow-zebra', '2026-04-04', 'monthly', 0.9],
   ['/faq', '2026-02-08', 'monthly', 0.7],
@@ -211,7 +211,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const product of products) {
         const accessoryUrl = (terminalAccessoryUrls as Record<string, string>)[product.slug]
         if (accessoryUrl) {
-          shopPages.push({ url: `${baseUrl}${accessoryUrl}`, lastModified: new Date('2026-12-04'), changeFrequency: 'weekly', priority: 0.8 })
+          shopPages.push({ url: `${baseUrl}${accessoryUrl}`, lastModified: new Date('2026-12-07'), changeFrequency: 'weekly', priority: 0.8 })
           continue
         }
         if (product.product_type === 'material_kart') {

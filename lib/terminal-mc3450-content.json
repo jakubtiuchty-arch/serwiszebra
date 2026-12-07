@@ -1,62 +1,62 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-mc3450",
-  "title": "Zebra MC3450 — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra MC3450 — terminal 5G z klawiaturą | 22 wersje | TAKMA",
   "description": "Zebra MC3450 — terminal z klawiaturą, 5G do danych i GNSS. Porównaj 22 konfiguracje obudowy, skanera i pamięci. Pełne 48 akcesoriów i wycena konkretnego PN.",
   "h1": "Zebra MC3450 — terminal mobilny 5G",
   "short_description": "Zebra MC3450 to terminal magazynowy Android z fizyczną klawiaturą, 5G/LTE do transmisji danych i GNSS. Oferta obejmuje 22 konfiguracje obudowy prostej lub pistoletowej, klawiatury 29/38/47 klawiszy oraz skanera SE4770 lub SE58. Numer katalogowy określa pamięć, skaner i wyposażenie w aparaty.",
-  "recommended_pn": "",
-  "intro": "Zebra MC3450 to terminal magazynowy Android z fizyczną klawiaturą, 5G/LTE do transmisji danych i GNSS. Oferta obejmuje 22 konfiguracje obudowy prostej lub pistoletowej, klawiatury 29/38/47 klawiszy oraz skanera SE4770 lub SE58. Numer katalogowy określa pamięć, skaner i wyposażenie w aparaty.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "MC345B-3S1J52SS-A6",
+  "intro": "Zebra MC3450 to wzmocniony terminal z fizyczną klawiaturą (29, 38 lub 47 klawiszy), łącznością komórkową 5G/LTE do transmisji danych, nawigacją GNSS oraz baterią 7000 mAh z hot swap — przeznaczony na place składowe, do terminali kontenerowych i magazynów poza zasięgiem Wi-Fi. W tabeli powyżej porównasz 22 konfiguracje obudowy prostej i pistoletowej ze skanerami SE4770 oraz SE58.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/mc3400-mc3450.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/mc3400-mc3450.html",
   "guides": [
+    "serwis-terminala-zebra-mc3400-diagnostyka-naprawa",
+    "klawiatura-terminal-zebra-mc3300-mc3400-problemy-naprawa",
     "jak-wybrac-terminal-mobilny-zebra-2026",
-    "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
-    "najczestsze-awarie-terminali-zebra-top10"
+    "datawedge-konfiguracja-terminal-zebra"
   ],
   "features": [
     {
       "tytul": "MC3450 do magazynu i placu poza Wi-Fi",
       "opis": "Zebra MC3450 obsługuje firmowe Wi-Fi 6E oraz transmisję danych 5G/LTE. Jest rozwiązaniem do zadań klawiaturowych, które obejmują również plac składowy lub przejazdy poza siecią hali. Platforma ma nano-SIM, eSIM i GNSS. Modem jest przeznaczony do transmisji danych. Komunikację głosową przez aplikację PTT ocenia się osobno.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-1.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — terminal mobilny 5G/LTE z fizyczną klawiaturą do magazynu i placu",
       "contain": true
     },
     {
       "tytul": "Prosta lub pistoletowa obudowa, klawiatura pod zadanie",
       "opis": "MC3450 występuje w dwóch obudowach i z klawiaturą 29, 38 albo 47 klawiszy. Wersja pistoletowa ma spust do powtarzalnego skanowania, a prosta inne gabaryty i masę. Układ numeryczny, funkcyjno-numeryczny lub alfanumeryczny dobierz według rodzaju wprowadzanych danych. Próba powinna obejmować także rękawice, odkładanie terminala i obsługę aplikacji przy ekranie 4 cale.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-2.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — obudowa prosta lub pistoletowa Gun z klawiaturą 29/38/47 klawiszy",
       "contain": true
     },
     {
       "tytul": "SE4770 lub SE58 — etykieta decyduje o zasięgu",
       "opis": "SE4770 jest modułem standardowego zasięgu do skanowania z ręki. SE58 Extended Range z IntelliFocus służy również do dalszych kodów, co warto sprawdzić przy wysokim składowaniu i pracy z wózka. Wymagana odległość musi być oceniona na docelowej etykiecie. Wielkość kodu, folia, uszkodzenia i słońce na placu mogą zmienić skuteczność odczytu.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-3.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — moduł skanujący SE4770 oraz dalekiego zasięgu SE58 do wysokich regałów",
       "contain": true
     },
     {
       "tytul": "6/64 lub 6/128 GB i aparaty w wybranych wersjach",
       "opis": "MC3450 wykorzystuje procesor Qualcomm 4490 2,4 GHz. W tej ofercie konfiguracje mają 6 GB RAM oraz 64 lub 128 GB Flash. Wersje z aparatami 13 MP z tyłu i 5 MP z przodu są oznaczone w Opcjach. Jeśli proces obejmuje zdjęcia, dane offline i późniejszą synchronizację, sprawdź miejsce na pliki, uprawnienia aplikacji i zachowanie programu po powrocie do zasięgu.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-4.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — pamięć 6/64 lub 6/128 GB oraz warianty z aparatem do dokumentacji",
       "contain": true
     },
     {
       "tytul": "Hot swap, 7000 mAh i warunki pracy na zewnątrz",
       "opis": "Akumulator 7000 mAh oraz hot swap z podtrzymaniem sesji pomagają zorganizować dłuższe zmiany. Zakres pracy wynosi od −20°C do +50°C, a szczelność to IP65/IP67 z baterią. Specyfikacja upadku rozróżnia 2,4 m przy +23°C i 1,8 m w zakresie temperatur pracy. Szczelność nie rozstrzyga kondensacji ani zachowania mokrych rękawic na ekranie.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-1.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — bateria 7000 mAh z hot swap i obudowa IP65/IP67 do pracy na zewnątrz",
       "contain": true
     },
     {
       "tytul": "Dobór aplikacji i pełnych 48 akcesoriów",
       "opis": "Przed zakupem MC3450 trzeba sprawdzić aplikację WMS lub transportową: obsługę klawiatury, format skanu, przełączanie sieci i pracę offline. Wszystkie 48 przypisanych akcesoriów jest dostępnych w osobnej sekcji, z własnymi kartami i PN. Stacje, baterie, przewody oraz elementy montażowe dobiera się jako komplet. Przy zapytaniu o ofertę podaj dokładny numer katalogowy i liczbę urządzeń.",
       "obraz": "/sklep_photo/urzadzenia/zebra-mc3450-2.webp",
-      "alt": "Zebra MC3450 — widok terminala",
+      "alt": "Zebra MC3450 — zestaw terminala 5G z klawiaturą i 48 oryginalnych akcesoriów",
       "contain": true
     }
   ],

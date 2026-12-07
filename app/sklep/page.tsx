@@ -87,19 +87,29 @@ export default function SklepPage() {
               Ceny i stany magazynowe pobieramy na żywo od dystrybutorów, a naprawy
               gwarancyjne prowadzimy we własnym autoryzowanym serwisie Zebry.
             </p>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+            <div className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-sm">
               <Link href="/sklep/terminale-mobilne" className="font-semibold text-[#A8F000] underline underline-offset-4">
                 Terminale mobilne Zebra →
               </Link>
-              <Link href="/sklep/terminale-mobilne/zebra-tc201" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
-                Zebra TC201
-              </Link>
-              <Link href="/sklep/terminale-mobilne/zebra-tc22" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
-                Zebra TC22
-              </Link>
-              <Link href="/sklep/terminale-mobilne/zebra-tc27" className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]">
-                Zebra TC27
-              </Link>
+              {[
+                ['zebra-tc201', 'Zebra TC201'],
+                ['zebra-tc22', 'Zebra TC22'],
+                ['zebra-tc27', 'Zebra TC27'],
+                ['zebra-tc501', 'Zebra TC501'],
+                ['zebra-tc701', 'Zebra TC701'],
+                ['zebra-tc53e', 'Zebra TC53e'],
+                ['zebra-tc58e', 'Zebra TC58e'],
+                ['zebra-mc3400', 'Zebra MC3400'],
+                ['zebra-mc3450', 'Zebra MC3450'],
+              ].map(([slug, label]) => (
+                <Link
+                  key={slug}
+                  href={`/sklep/terminale-mobilne/${slug}`}
+                  className="font-medium text-white/90 underline decoration-white/30 underline-offset-4 hover:text-[#A8F000]"
+                >
+                  {label}
+                </Link>
+              ))}
             </div>
           </div>
         </section>

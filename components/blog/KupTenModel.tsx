@@ -14,8 +14,82 @@ import terminals from '@/lib/terminals.json'
  * etykiet dostaje link do huba kategorii. Wpisy o drukarkach kart i opasek — nic.
  */
 export default function KupTenModel({ post }: { post: BlogPost }) {
-  const terminal = terminals.find(model => new RegExp(`\\b${model.model}\\b`, 'i').test(post.title))
-  if (terminal) return <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-4 sm:p-5" aria-label="Ten terminal w sklepie"><p className="text-sm font-semibold text-gray-900">Zebra {terminal.model} w sklepie TAKMA</p><p className="mt-2 text-sm text-gray-700">Porównaj konfiguracje skanera, łączności i baterii. Sprawdź aktualne ceny oraz wyposażenie do ładowania.</p><Link href={`/sklep/terminale-mobilne/${terminal.slug}`} className="mt-3 inline-block text-sm font-semibold text-blue-700 hover:underline">Zobacz wersje i ceny Zebra {terminal.model} →</Link></aside>
+  const terminaleZTytulu = terminals.filter((m) => new RegExp(`\\b${m.model}\\b`, 'i').test(post.title))
+  const terminaleZTagow = terminals.filter((m) =>
+    new RegExp(`\\b${m.model}\\b`, 'i').test(post.tags.join(' '))
+  )
+  const dopasowaneTerminale =
+    terminaleZTytulu.length > 0
+      ? terminaleZTytulu
+      : terminaleZTagow.length > 0 && terminaleZTagow.length <= 3
+        ? terminaleZTagow
+        : []
+
+  if (dopasowaneTerminale.length > 0) {
+    return (
+      <aside
+        className="mb-8 rounded-xl border border-slate-200 bg-white p-4 sm:p-5"
+        aria-label="Te terminale mobilne w sklepie"
+      >
+        <p className="text-sm font-semibold text-gray-900">
+          {dopasowaneTerminale.length === 1
+            ? `Zebra ${dopasowaneTerminale[0].model} w sklepie TAKMA`
+            : 'Te terminale mobilne Zebra w sklepie TAKMA'}
+        </p>
+        <ul className="mt-2 divide-y divide-gray-100">
+          {dopasowaneTerminale.map((t) => (
+            <li key={t.slug} className="flex items-center gap-4 py-3 last:pb-0">
+              {t.images[0] && (
+                <Image
+                  src={t.images[0]}
+                  alt={`Terminal mobilny Zebra ${t.model}`}
+                  width={56}
+                  height={56}
+                  className="h-14 w-14 flex-shrink-0 object-contain"
+                />
+              )}
+              <div className="min-w-0 flex-1">
+                <Link
+                  href={`/sklep/terminale-mobilne/${t.slug}`}
+                  className="font-semibold text-gray-900 hover:underline"
+                >
+                  Zebra {t.model}
+                </Link>
+                <p className="text-xs text-gray-600">
+                  {t.variants.length} konfiguracji PN — ceny i stany magazynowe na żywo, oficjalna dystrybucja
+                </p>
+              </div>
+              <Link
+                href={`/sklep/terminale-mobilne/${t.slug}`}
+                className="hidden whitespace-nowrap text-sm font-medium text-blue-600 hover:text-blue-800 sm:inline"
+                aria-label={`Wersje i ceny Zebra ${t.model}`}
+              >
+                Wersje i ceny &rarr;
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )
+  }
+
+  if (post.deviceType === 'terminale') {
+    return (
+      <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+        <p className="text-sm text-gray-700">
+          Szukasz nowego terminala mobilnego? Porównaj 9 modeli i 118 konfiguracji PN z cenami na żywo:{' '}
+          <Link
+            href="/sklep/terminale-mobilne"
+            className="font-semibold text-gray-900 underline underline-offset-2"
+          >
+            terminale mobilne Zebra w sklepie TAKMA
+          </Link>
+          .
+        </p>
+      </aside>
+    )
+  }
+
   if (post.deviceType !== 'drukarki') return null
   if (post.subDeviceType && !['etykiet', 'mobilne'].includes(post.subDeviceType)) return null
 

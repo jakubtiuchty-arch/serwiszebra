@@ -148,12 +148,35 @@ export default function TerminalSections({ model = 'TC201', product = content.pr
   )
 }
 
+const CROSS_LINK_CATALOG: Record<string, { href: string; label: string }> = {
+  TC201: { href: '/sklep/terminale-mobilne/zebra-tc201', label: 'Porównaj: Zebra TC201 (Wi-Fi 7 / 5G, hot swap)' },
+  TC22: { href: '/sklep/terminale-mobilne/zebra-tc22', label: 'Porównaj: Zebra TC22 (wersja Wi-Fi 6/6E)' },
+  TC27: { href: '/sklep/terminale-mobilne/zebra-tc27', label: 'Porównaj: Zebra TC27 (wersja 5G / LTE + GNSS)' },
+  TC501: { href: '/sklep/terminale-mobilne/zebra-tc501', label: 'Porównaj: Zebra TC501 (AMOLED, AI, wbudowany UHF RFID)' },
+  TC701: { href: '/sklep/terminale-mobilne/zebra-tc701', label: 'Porównaj: Zebra TC701 (ultra-rugged, UHF RFID, 5G)' },
+  TC53e: { href: '/sklep/terminale-mobilne/zebra-tc53e', label: 'Porównaj: Zebra TC53e (klasa enterprise Wi-Fi 6E)' },
+  TC58e: { href: '/sklep/terminale-mobilne/zebra-tc58e', label: 'Porównaj: Zebra TC58e (klasa enterprise 5G / LTE + GNSS)' },
+  MC3400: { href: '/sklep/terminale-mobilne/zebra-mc3400', label: 'Porównaj: Zebra MC3400 (magazynowy z klawiaturą Wi-Fi 6E)' },
+  MC3450: { href: '/sklep/terminale-mobilne/zebra-mc3450', label: 'Porównaj: Zebra MC3450 (klawiatura + 5G / LTE + GNSS)' },
+}
+
+const RELATED_BY_MODEL: Record<string, string[]> = {
+  TC201: ['TC22', 'TC27', 'TC501'],
+  TC22: ['TC27', 'TC201', 'TC53e'],
+  TC27: ['TC22', 'TC201', 'TC58e'],
+  TC501: ['TC701', 'TC53e', 'TC201'],
+  TC701: ['TC501', 'TC58e', 'MC3450'],
+  TC53e: ['TC58e', 'TC501', 'TC22'],
+  TC58e: ['TC53e', 'TC701', 'TC27'],
+  MC3400: ['MC3450', 'TC53e', 'TC501'],
+  MC3450: ['MC3400', 'TC58e', 'TC701'],
+}
+
 export function TerminalDocumentation({ model = 'TC201', manufacturerUrl = 'https://www.zebra.com/us/en/products/mobile-computers/handheld/tc2x-series/tc201.html' }: { model?: string; manufacturerUrl?: string } = {}) {
-  const pokrewne = [
-    { kod: 'TC201', href: '/sklep/terminale-mobilne/zebra-tc201', label: 'Porównaj: Zebra TC201 (Wi-Fi 7 / 5G, hot swap)' },
-    { kod: 'TC22', href: '/sklep/terminale-mobilne/zebra-tc22', label: 'Porównaj: Zebra TC22 (wersja Wi-Fi 6/6E)' },
-    { kod: 'TC27', href: '/sklep/terminale-mobilne/zebra-tc27', label: 'Porównaj: Zebra TC27 (wersja 5G / LTE + GNSS)' },
-  ].filter((m) => m.kod !== model)
+  const relatedCodes = RELATED_BY_MODEL[model] || ['TC201', 'TC22', 'TC501']
+  const pokrewne = relatedCodes
+    .filter((kod) => kod !== model && CROSS_LINK_CATALOG[kod])
+    .map((kod) => ({ kod, ...CROSS_LINK_CATALOG[kod] }))
 
   return (
     <section id="dokumentacja" aria-labelledby="dokumentacja-heading" className={box}>

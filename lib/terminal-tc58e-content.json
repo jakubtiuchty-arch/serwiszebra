@@ -1,62 +1,62 @@
 {
   "path": "/sklep/terminale-mobilne/zebra-tc58e",
-  "title": "Zebra TC58e — terminal mobilny | Wersje i cena | TAKMA",
+  "title": "Zebra TC58e — terminal mobilny 5G | Cena, 8 wersji | TAKMA",
   "description": "Zebra TC58e — terminal 5G/LTE z GNSS i Wi-Fi 6E. 8 konfiguracji SE4720, SE4770 i SE55. Porównaj pamięć, baterie oraz 91 akcesoriów. Cena i wycena według PN.",
   "h1": "Zebra TC58e — terminal mobilny 5G",
   "short_description": "Zebra TC58e to terminal Android z 5G/LTE, GNSS i Wi-Fi 6E do pracy między magazynem a terenem. Osiem konfiguracji obejmuje skanery SE4720, SE4770 lub SE55, pamięć do 8/128 GB i różne baterie. TC58e ma ekran 6 cali oraz tryb warm swap; nie ma standardowo zintegrowanego czytnika UHF RFID.",
-  "recommended_pn": "",
-  "intro": "Zebra TC58e to terminal Android z 5G/LTE, GNSS i Wi-Fi 6E do pracy między magazynem a terenem. Osiem konfiguracji obejmuje skanery SE4720, SE4770 lub SE55, pamięć do 8/128 GB i różne baterie. TC58e ma ekran 6 cali oraz tryb warm swap; nie ma standardowo zintegrowanego czytnika UHF RFID.",
-  "verified": "2026-12-06",
-  "verified_label": "6 grudnia 2026",
+  "recommended_pn": "TC58BE-3T1E1B1A80-A6",
+  "intro": "Zebra TC58e to wzmocniony terminal mobilny Android z modemem 5G/LTE, nawigacją GNSS i Wi-Fi 6E, stworzony do pracy kurierskiej, serwisowej i magazynowo-terenowej. W tabeli powyżej zestawisz 8 konfiguracji PN ze skanerem SE4720, SE4770 lub SE55, pamięcią do 8/128 GB oraz baterią 4680 lub 7000 mAh z trybem warm swap.",
+  "verified": "2026-12-07",
+  "verified_label": "7 grudnia 2026",
   "spec_source": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
   "manufacturer_url": "https://www.zebra.com/us/en/products/spec-sheets/mobile-computers/handheld/tc53e-tc53e-rfid-tc58e.html",
   "guides": [
+    "serwis-terminala-zebra-tc58-diagnostyka-naprawa",
+    "zebra-tc58-bateria-nie-wytrzymuje-trasy-kurierskiej",
     "jak-wybrac-terminal-mobilny-zebra-2026",
-    "datawedge-konfiguracja-terminal-zebra",
-    "bateria-terminal-zebra-problemy-rozwiazania",
-    "najczestsze-awarie-terminali-zebra-top10"
+    "datawedge-konfiguracja-terminal-zebra"
   ],
   "features": [
     {
       "tytul": "TC58e łączy magazyn, plac i pracę w trasie",
       "opis": "Zebra TC58e dodaje do obsługi Wi-Fi 6E modem 5G/LTE oraz pozycjonowanie GNSS. Jest rozwiązaniem do procesu, który nie kończy się przy bramie magazynu: dostaw, pracy na placu i zleceń terenowych. Obsługuje nano-SIM i eSIM. Dostęp do aplikacji zależy także od operatora, zasięgu, VPN i jej trybu offline; modem nie zapewnia łączności w miejscu bez sygnału.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-1.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — terminal mobilny 5G/LTE z GNSS i ekranem 6 cali do pracy w terenie",
       "contain": true
     },
     {
       "tytul": "Trzy skanery, jeden wybór po rzeczywistej etykiecie",
       "opis": "Oferta TC58e obejmuje SE4720, SE4770 i SE55. Moduły standardowego zasięgu służą do pracy z ręki; SE55 Advanced Range z IntelliFocus umożliwia również odczyt dalszych etykiet. Przy pracy poza halą przetestuj kod w słońcu, pod folią i na zabrudzonym opakowaniu. Wybór powinien uwzględniać wymagane odległości, a nie tylko nazwę rodziny terminala.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-2.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — moduł skanujący 1D/2D SE4720, SE4770 lub SE55 Advanced Range",
       "contain": true
     },
     {
       "tytul": "6-calowy ekran, pamięć i aparaty do dokumentacji",
       "opis": "Ekran FHD+ 1080 × 2160 wyświetla formularze, listy zleceń i mapy. Procesor Qualcomm 4490 2,4 GHz pracuje z pamięcią określoną przy PN: 6/64, 8/64 lub 8/128 GB. Tylny aparat 16 MP i przedni 8 MP umożliwiają dokumentację zdjęciową w zgodnej aplikacji. Jeśli zdjęcia są przechowywane offline, policz ich wolumen oraz sposób synchronizacji.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-3.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — profil wzmocnionej obudowy z ekranem Full HD+ do pracy kurierskiej",
       "contain": true
     },
     {
       "tytul": "Bateria 4680 lub 7000 mAh i tryb warm swap",
       "opis": "TC58e obsługuje PowerPrecision+ oraz Warm Swap. Wybrane konfiguracje mają akumulator rozszerzony 7000 mAh, pozostałe trzeba porównać według dokładnego wyposażenia. Czas pracy zależy od GNSS, sieci komórkowej, skanowania i jasności ekranu. Nie utożsamiaj warm swap z gwarancją ciągłego działania aplikacji podczas wymiany. Ładowanie Qi wymaga dedykowanego akumulatora i zgodnej ładowarki.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-4.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — tył terminala z baterią 4680 / 7000 mAh i trybem warm swap",
       "contain": true
     },
     {
       "tytul": "IP65/IP68 z uwzględnieniem osłony i temperatury",
       "opis": "TC58e spełnia IP65/IP68 z baterią i pracuje od −20°C do +50°C. Producent podaje różne warunki testu upadków dla samego terminala oraz terminala w osłonie. Jeśli urządzenie będzie odkładane na rampie lub mocowane w pojeździe, dobierz ochronę razem ze stacją. Sprawdź również kondensację i obsługę w rękawicach, których sam symbol IP nie rozstrzyga.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-1.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — odporność IP65/IP68 do pracy na rampie, placu i w transporcie",
       "contain": true
     },
     {
       "tytul": "DataWedge, NFC i pełny zestaw stanowiska",
       "opis": "Skaner przekazuje kody przez DataWedge do aplikacji magazynowej lub transportowej. NFC oraz Secure Element w wybranych PN nie oznaczają wbudowanego czytnika UHF RFID. Stacje, baterie, uchwyty, przewody i elementy montażowe są dostępne jako 91 osobnych pozycji w sekcji Akcesoria. Zgodność stanowiska sprawdź z osłoną i wymaganym interfejsem transmisji, nie tylko z nazwą TC58e.",
       "obraz": "/sklep_photo/urzadzenia/zebra-tc58e-2.webp",
-      "alt": "Zebra TC58e — widok terminala",
+      "alt": "Zebra TC58e — konfiguracja DataWedge, NFC i 91 akcesoriów stanowiskowych",
       "contain": true
     }
   ],

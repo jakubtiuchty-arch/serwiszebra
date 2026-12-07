@@ -208,16 +208,23 @@ export default function BlogPostPage({
     mainEntity: extractFAQFromContent(post.content)
   } : null
 
-  // Product Schema for product pages (nowosci-produktowe category with price mentions)
-  const isProductPage = post.category === 'nowosci-produktowe' && 
+  // Product Schema ONLY for news posts about models that do NOT have a dedicated shop page yet
+  // (models in /sklep/terminale-mobilne/* emit live ProductGroup + Offer schema there — emitting
+  // Product schema on /blog/* would directly cannibalize commercial product cards in Google SERP).
+  const SLUGS_WITH_SHOP_CARD = new Set([
+    'zebra-tc201-premiera-niezawodnosc-serwis',
+    'zebra-tc501-specyfikacja-cena-gdzie-kupic',
+    'zebra-tc701-specyfikacja-cena-gdzie-kupic',
+    'zebra-tc501-tc701-specyfikacja-cena-premiera',
+  ])
+  const isProductPage = post.category === 'nowosci-produktowe' &&
+    !SLUGS_WITH_SHOP_CARD.has(post.slug) &&
     (post.content.includes('Cena') || post.content.includes('cena') || post.content.includes('zł'))
   
   // Get explicit price range from post SEO if available, otherwise extract from content
   const getPriceRange = () => {
     // Hard-coded price ranges for specific products to avoid TCO table pollution
     const priceOverrides: Record<string, { low: string; high: string; count: number }> = {
-      'zebra-tc501-specyfikacja-cena-gdzie-kupic': { low: '5000', high: '10500', count: 5 },
-      'zebra-tc701-specyfikacja-cena-gdzie-kupic': { low: '8000', high: '15000', count: 5 },
       'zebra-et401-nowy-tablet-przemyslowy': { low: '2500', high: '5500', count: 6 },
     }
     
