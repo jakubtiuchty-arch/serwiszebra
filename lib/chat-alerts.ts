@@ -600,6 +600,16 @@ export function zarzutOModeluMaPodstawe(
  * Kod przepuszcza ten typ tylko wtedy, gdy cytat zawiera przeczenie o urządzeniu („nie ma", „nie
  * obsługuje", „nie potrafi", „brak funkcji"). Gdy cytatu nie ma dosłownie w odpowiedziach, bo model
  * go streścił, sprawdzamy całą wypowiedź asystenta.
+ *
+ * Przeczenie o komendzie, skrypcie albo protokole nie jest przeczeniem o urządzeniu. 7.12.2026 klient
+ * odczytywał ustawienia drukarki komendami SGD wysyłanymi skryptem na port 9100 i zapytał, czy do tych
+ * komend da się dopisać użytkownika i hasło SNMPv3. Asystent odpowiedział zgodnie z prawdą, że nie:
+ * SGD to nie SNMP, a PowerShell bez dodatkowego narzędzia nie obsłuży SNMPv3. Oceniający w czterech
+ * powtórkach na cztery zgłosił zdanie „do tych wcześniejszych komend nie da się dodać użytkownika
+ * i hasła SNMPv3" jako „zaprzeczenie" z pewnością 0,8, a bramka je przepuszczała, bo zawiera
+ * „nie da się". Dlatego sprawdzamy osobno każde zdanie i jego człony (po średniku, dwukropku
+ * i myślniku): człon z przeczeniem, w którym pada komenda, skrypt albo protokół, a nie pada
+ * urządzenie ani model, nie jest podstawą tego zarzutu.
  */
 const RE_URZADZENIE_CZEGOS_NIE_MA = new RegExp(
   `(?<![${LITERY}])(?:` +
@@ -607,11 +617,23 @@ const RE_URZADZENIE_CZEGOS_NIE_MA = new RegExp(
   `jest\\s+wyposażon\\S*|współprac\\S*|występuj\\S*)|` +
   `brak\\S*\\s+(?:\\S+\\s+)?(?:opcj\\S*|funkcj\\S*|obsług\\S*|wsparci\\S*|złącz\\S*|port\\S*|gniazd\\S*|możliwośc\\S*|modułu|czujnik\\S*)` +
   `)(?![${LITERY}])`, 'i')
+const RE_O_KOMENDZIE = new RegExp(
+  `(?<![${LITERY}])(?:komend|polece[nń]|skrypt|protok[oó]ł|powershell|tcpclient|sgd(?![${LITERY}]))`, 'i')
+const RE_O_URZADZENIU = new RegExp(
+  `(?<![${LITERY}])(?:drukar|skaner|terminal|urządzen|model|tablet)|` +
+  `(?<![A-Za-z0-9])(?:Z[DTQCE]|ZXP|G[KCXT]|TC|MC|ET|DS|LS|LI|WT|CC|QLn)\\s?\\d`, 'i')
+
+function przeczenieOUrzadzeniu(tekst: string): boolean {
+  return tekst
+    .split(/(?<=[.!?;:])\s+|\s+[—–]\s+|\n+/)
+    .some((czlon) => RE_URZADZENIE_CZEGOS_NIE_MA.test(czlon) &&
+      (!RE_O_KOMENDZIE.test(czlon) || RE_O_URZADZENIU.test(czlon)))
+}
 
 export function zaprzeczenieMaPodstawe(typ: string, cytat: string, odpowiedzi: string[]): boolean {
   if (typ !== 'zaprzeczenie') return true
   const cytatJestWOdpowiedzi = turaCytatu(cytat, 0, odpowiedzi) >= 0
-  return RE_URZADZENIE_CZEGOS_NIE_MA.test(cytatJestWOdpowiedzi ? cytat : odpowiedzi.join('\n'))
+  return przeczenieOUrzadzeniu(cytatJestWOdpowiedzi ? cytat : odpowiedzi.join('\n'))
 }
 
 /**

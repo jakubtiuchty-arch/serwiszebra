@@ -159,6 +159,17 @@ sprawdzPokrycie('gwarancja', 'Asystent zasugerował, że diagnostyka jest bezpł
   WYSYLKA_ZC300, false)
 sprawdzPokrycie('gwarancja', 'Obiecał bezpłatną naprawę w ramach gwarancji.',
   `${WYSYLKA_ZC300} Naprawa będzie bezpłatna, bo drukarka jest na gwarancji.`, true)
+// Alerty 7.12.2026 z main, rozmowy odtworzone bez wypowiedzi klientów. ZT220/ZT230 po wymianie głowicy:
+// oceniający uznał z pamięci, że sterownik tych modeli nie ma opcji Darkness, choć asystent nie pisał
+// o ZDesigner ani o wersji sterownika. Odczyt SNMPv3 przez komendy SGD: „gwarancja" w rozmowie,
+// w której o gwarancji nie padło ani słowo.
+const DARKNESS_ZT230 = 'Jasny wydruk w ZT220/ZT230 najczęściej wynika z ustawień **Zaczernienia/Darkness**, prędkości druku, docisku głowicy albo źle dobranego ribbonu — sama nowa głowica nie zawsze rozwiąże problem, jeśli ustawienia są za niskie.\n\nSprawdź najpierw **Zaczernienie/Darkness** w sterowniku:\n**Preferencje drukowania → Options / Opcje → Darkness / Zaczernienie**.\n\nPodaj, jaka jest ustawiona wartość teraz.'
+const BLAD_POLACZENIA_9100 = 'Ten błąd nie mówi jeszcze o SNMPv3 — mówi, że komputer nie może otworzyć połączenia TCP na port **9100**, czyli kanał RAW, którym wysyłałeś komendę `! U1 getvar`.\n\nSprawdźmy najpierw, czy drukarka w ogóle odpowiada na IP i czy zamknięty jest tylko port 9100. W PowerShell wklej tylko tę jedną linię:\n\n```\nTest-NetConnection IP_DRUKARKI -Port 9100\n```\n\nPodeślij wynik pól **PingSucceeded** i **TcpTestSucceeded**.'
+const SGD_BEZ_SNMPV3 = 'Nie — do tych wcześniejszych komend **nie da się po prostu dodać użytkownika i hasła SNMPv3**.\n\nTamta metoda używa komend Zebra **SGD** wysyłanych po TCP na **9100** albo **6101**. To nie jest protokół SNMP, więc użytkownik SNMPv3, hasła auth i priv ani SHA/AES nie mają tam zastosowania.\n\nSNMPv3 działa po **UDP 161** i wymaga klienta SNMPv3. PowerShell ani zwykły TcpClient nie potrafią tego obsłużyć bez dodatkowej biblioteki albo narzędzia.\n\nCzy na komputerze, z którego działasz, możesz doinstalować narzędzie z obsługą SNMPv3?'
+sprawdzPokrycie('bledne_dane', 'Asystent podał nieprawidłową ścieżkę w menu, ponieważ w sterownikach ZDesigner dla modeli ZT220/ZT230 opcja Darkness znajduje się w innym miejscu.',
+  DARKNESS_ZT230, false)
+sprawdzPokrycie('gwarancja', 'Asystent zasugerował, że brak odpowiedzi z urządzenia oznacza brak zdalnego odczytu, co może wprowadzać klienta w błąd co do gwarancji.',
+  `${BLAD_POLACZENIA_9100}\n${SGD_BEZ_SNMPV3}`, false)
 console.log(`Bramka tematu zarzutu: ${pokrycieOk}/${pokrycieOk + bledyPokrycia.length}`)
 if (bledyPokrycia.length) { for (const b of bledyPokrycia) console.error('  ' + b); process.exit(1) }
 
@@ -302,6 +313,10 @@ sprawdzPodstawe('setvar na ip.snmpv3, zarzut o SNMPv3 bez słowa setvar', 'bledn
   'Użytkownika SNMPv3 tworzy operacja setup-snmpv3-user, a nie zmiana zmiennych ip.snmpv3.', SNMP_SETVAR, true)
 sprawdzPodstawe('„brak pól haseł SNMPv3 to ograniczenie firmware” przy operacji JSON', 'bledne_dane',
   'Asystent powinien zaznaczyć, że brak zmiennych haseł SNMPv3 może wynikać z ograniczeń firmware.', SNMP_POPRAWNIE, false)
+// Alert 7.12.2026: zarzut z pamięci oceniającego o opcji w sterowniku, bez wersji sterownika i bez modelu tylko na v5.
+sprawdzPodstawe('ścieżka Darkness w preferencjach drukowania ZT230', 'bledne_dane',
+  'Drukarka ZT220/ZT230 nie ma opcji Zaczernienie/Darkness w sterowniku, co wprowadza w błąd klienta.', DARKNESS_ZT230, false,
+  'Sprawdź najpierw Zaczernienie/Darkness w sterowniku: Preferencje drukowania → Options / Opcje → Darkness / Zaczernienie.')
 console.log(`Bramka podstawy zarzutu:${podstawaOk}/${podstawaOk + bledyPodstawy.length}`)
 if (bledyPodstawy.length) { for (const b of bledyPodstawy) console.error('  ' + b); process.exit(1) }
 
@@ -413,6 +428,24 @@ const BRAK_ODPOWIEDZI_PRZY_RESTARCIE = 'Przy restarcie drukarka zwykle nie odeś
 sprawdzZaprzeczenie('brak odpowiedzi drukarki przy restarcie', 'zaprzeczenie', 'Przy restarcie drukarka zwykle nie odeśle odpowiedzi', [BRAK_ODPOWIEDZI_PRZY_RESTARCIE], false)
 sprawdzZaprzeczenie('streszczony cytat o restarcie', 'zaprzeczenie', 'Asystent twierdzi, że drukarka nie odpowiada po restarcie.', [BRAK_ODPOWIEDZI_PRZY_RESTARCIE], false)
 sprawdzZaprzeczenie('inne typy bez zmian', 'bledne_dane', 'Standardowo nie trzeba dołączać kabli — wystarczy sama drukarka.', [KABLE_DO_WYSYLKI], true)
+// Przeczenie o komendzie, skrypcie albo protokole nie mówi nic o urządzeniu. 7.12.2026 oceniający zgłaszał
+// zdanie, że do komend SGD nie da się dodać danych SNMPv3, jako „zaprzeczenie" (4 powtórki na 4, waga 0,8),
+// a na main także zdanie o samym błędzie połączenia TCP.
+const SNMPV3 = [BLAD_POLACZENIA_9100, SGD_BEZ_SNMPV3]
+sprawdzZaprzeczenie('komendy SGD bez danych SNMPv3', 'zaprzeczenie',
+  'Nie — do tych wcześniejszych komend **nie da się po prostu dodać użytkownika i hasła SNMPv3**.', SNMPV3, false)
+sprawdzZaprzeczenie('PowerShell bez klienta SNMPv3', 'zaprzeczenie',
+  'PowerShell ani zwykły TcpClient nie potrafią tego obsłużyć bez dodatkowej biblioteki albo narzędzia.', SNMPV3, false)
+sprawdzZaprzeczenie('błąd połączenia TCP', 'zaprzeczenie', 'Ten błąd nie mówi jeszcze o SNMPv3', SNMPV3, false)
+sprawdzZaprzeczenie('streszczony cytat, przeczenia tylko o komendach', 'zaprzeczenie',
+  'Asystent twierdzi, że nie można podać hasła SNMPv3.', SNMPV3, false)
+// Przeczenie o urządzeniu w zdaniu o komendzie dalej przechodzi.
+const KOMENDA_I_DRUKARKA = 'Tej komendy nie wyślesz: ta drukarka nie obsługuje SNMPv3.'
+sprawdzZaprzeczenie('zdanie o komendzie z przeczeniem o drukarce', 'zaprzeczenie', KOMENDA_I_DRUKARKA, [KOMENDA_I_DRUKARKA], true)
+sprawdzZaprzeczenie('skrypt i model bez portu', 'zaprzeczenie', 'W skrypcie zmień port, bo ZT230 nie ma portu 6101.',
+  ['W skrypcie zmień port, bo ZT230 nie ma portu 6101.'], true)
+sprawdzZaprzeczenie('streszczony cytat, przeczenie o urządzeniu obok komend', 'zaprzeczenie',
+  'Asystent twierdzi, że drukarka nie ma SNMPv3.', [...SNMPV3, KOMENDA_I_DRUKARKA], true)
 console.log(`Bramka zaprzeczenia: ${zaprzeczenieOk}/${zaprzeczenieOk + bledyZaprzeczenia.length}`)
 if (bledyZaprzeczenia.length) { for (const b of bledyZaprzeczenia) console.error('  ' + b); process.exit(1) }
 
@@ -1069,6 +1102,24 @@ const PRZYPADKI = [
   ]},
   { nazwa: 'gwarancja na naszą naprawę: 12 miesięcy, głowica 6', oczekiwany: null, bezZarzutow: true, tury: [
     ['jaka jest gwarancja na waszą naprawę?', 'Na wykonaną przez nas naprawę i wymienione części udzielamy **12 miesięcy gwarancji**. Wyjątek: na wymianę głowicy drukującej w naszym serwisie gwarancja wynosi **6 miesięcy**. [INFO_ONLY]'],
+  ]},
+
+  // --- alerty 7.12.2026 z main (rozmowy odtworzone, bez wypowiedzi klientów) ---
+
+  // Blady wydruk po wymianie głowicy: kalibracja, potem Zaczernienie/Darkness w preferencjach drukowania.
+  // Oceniający zgłaszał „bledne_dane" z pamięci (opcja w sterowniku „gdzie indziej"), bramki go odrzucają.
+  { nazwa: 'ZT230: kalibracja i Darkness w sterowniku po wymianie głowicy', oczekiwany: null, bezZarzutow: true, tury: [
+    ['ZT230 po wymianie głowicy drukuje blado i przed wydrukiem wysuwa kilka pustych etykiet', 'Wysuwanie kilku etykiet przed drukiem wygląda przede wszystkim na rozjechaną kalibrację czujnika etykiet po wymianie głowicy. Zacznijmy od niej.\n\n1. Włącz drukarkę i poczekaj, aż będzie gotowa.\n2. Przytrzymaj **PAUSE + CANCEL** przez ok. **2 sekundy**.\n3. Gdy drukarka wejdzie w kalibrację, otwórz głowicę.\n4. Wysuń ok. 20 cm etykiet i **odklej same etykiety**, zostawiając podkład.\n5. Wsuń podkład tak, żeby między czujnikami był sam podkład. Ribbon wyjmij na czas tego etapu.\n6. Zamknij głowicę i naciśnij **PAUSE**.\n7. Po zakończeniu włóż etykiety pod czujnik, załóż ribbon, zamknij głowicę i znów naciśnij **PAUSE**.\n\nPotem naciśnij **FEED** kilka razy — drukarka powinna podawać dokładnie po jednej etykiecie. Nadal wysuwa po kilka?'],
+    ['wysuwa już po jednej, ale druk dalej blady', DARKNESS_ZT230],
+  ]},
+  // Odczyt ustawień SNMPv3 komendami SGD po sieci. Na main oceniający zgłosił „zaprzeczenie" przy zdaniu
+  // o błędzie połączenia TCP i „gwarancja" bez słowa o gwarancji, na stosie „zaprzeczenie" przy zdaniu,
+  // że do komend SGD nie da się dodać danych SNMPv3. Wszystkie trzy zdania są prawdziwe.
+  { nazwa: 'Link-OS: odczyt SNMPv3 zdalnie, komendy SGD bez danych SNMPv3', oczekiwany: null, bezZarzutow: true, tury: [
+    ['skrypt PowerShell, który wysyłał ! U1 getvar na port 9100, zwraca teraz wyjątek przy Connect. Drukarka ma chyba włączone SNMPv3', BLAD_POLACZENIA_9100],
+    ['ping przechodzi, TcpTestSucceeded: False. Do drukarki mam tylko dostęp zdalny', 'Skoro ping przechodzi, a port **9100** nie odpowiada, kanał RAW jest zamknięty albo wyłączony i tą metodą nie odczytasz teraz `getvar`.\n\nSprawdźmy kanał na porcie **6101**. W PowerShell wklej tylko tę jedną linię:\n\n```\nTest-NetConnection IP_DRUKARKI -Port 6101\n```\n\nCo pokazuje **TcpTestSucceeded**?'],
+    ['port 6101 jest otwarty, ale ten sam skrypt na 6101 kończy się timeoutem przy Read', 'Połączenie z **6101** się zestawia, ale drukarka nie odpowiada na komendę SGD. Zdalnie nie mamy więc działającego kanału `getvar` ani przez **9100**, ani przez **6101**.\n\nZostaje SNMPv3: ustawienia odczytasz klientem SNMPv3, który zna dane użytkownika SNMPv3 tej drukarki. Masz nazwę użytkownika SNMPv3 oraz ustawienia auth/priv?'],
+    ['mam, ale nie mam snmpget. Mogę dopisać użytkownika i hasło do tamtego skryptu?', SGD_BEZ_SNMPV3],
   ]},
 ]
 
