@@ -1047,6 +1047,65 @@ sprawdz('załączniki: długi plik ucięty z informacją', dlugi[0].text.length 
 const limitOdpowiedzi = Number((src.match(/stream: true,[\s\S]{0,400}?max_completion_tokens: (\d+)/) || [])[1])
 sprawdz('trasa: limit odpowiedzi czatu co najmniej 4000 tokenów', limitOdpowiedzi >= 4000, true, String(limitOdpowiedzi))
 
+// --- runda 9: zaprzeczenie przy pytaniu otwartym (alert 30.11.2026) ---------
+// Na pytanie, czy drukarka ma dziennik wydruków, czat odpisał „w ZT411 nie ma dziennika z datą
+// ostatniego wydruku", choć instrukcja nic takiego nie mówi. Reguła zakazu zaprzeczeń miała
+// przykłady wyłącznie ze sporu z klientem (forum, kolega, „ktoś pomylił model"), więc przy
+// pytaniu otwartym model jej nie stosował. Odtworzenie na samym prompcie: przed poprawką
+// zaprzeczenie w 2 z 3 prób, po poprawce w 0 z 4.
+const blokZaprzeczen = (() => {
+  const a = src.indexOf('NIGDY NIE TWIERDŹ, ŻE URZĄDZENIE CZEGOŚ NIE MA')
+  const b = src.indexOf('NIE PRZYPISUJ KLIENTOWI ODPOWIEDZI', a)
+  if (a < 0 || b < 0) throw new Error('Nie znaleziono bloku o zaprzeczeniach w prompcie')
+  return src.slice(a, b)
+})()
+for (const [nazwa, wzor] of [
+  ['zaprzeczenia: reguła obejmuje pytanie otwarte', /PYTANIU OTWARTYM/],
+  ['zaprzeczenia: przykład z dziennikiem wydruków', /dziennik \/ log \/ historię wydruków/],
+  ['zaprzeczenia: brak w materiałach, nie w urządzeniu', /brak w materiałach, nie jako brak w urządzeniu/],
+  ['zaprzeczenia: łagodzące słowa nic nie zmieniają', /„typowego", „standardowo", „raczej"/],
+  ['zaprzeczenia: bez domysłu w drugą stronę', /Nie zastępuj zaprzeczenia domysłem w drugą stronę/],
+  ['zaprzeczenia: odczyt klienta to fakt z pomiaru', /W TYM ODCZYCIE/],
+]) sprawdz('prompt: ' + nazwa, wzor.test(blokZaprzeczen), true, nazwa)
+
+// Dobre przykłady w tej regule nie mogą same zawierać zaprzeczenia, którego reguła zakazuje.
+const dobrePrzyklady = blokZaprzeczen.split('\n').filter((l) => l.includes('✅ DOBRZE'))
+sprawdz('prompt: zaprzeczenia mają dobre przykłady', dobrePrzyklady.length >= 2, true, 'blok o zaprzeczeniach')
+for (const l of dobrePrzyklady) {
+  sprawdz('prompt: dobry przykład bez zaprzeczenia',
+    /\bnie\s+(ma|posiada|trzyma|zapisuje|obsługuje)\s/i.test(l), false, l.slice(0, 70))
+}
+
+// --- runda 10: zaprzeczenie przy prośbie o zmianę działania (alert 4.12.2026) -
+// Klient chciał zawęzić czerwone światło skanera DS2208. Czat odpisał, że w DS2208 nie ma regulacji
+// skupienia wiązki, bo to imager z optyką stałą. Instrukcja tego nie mówi, za to w parametrach
+// opisuje jasność podświetlenia (Low / Medium / High) oraz osobne włączanie celownika i podświetlenia.
+// Czat miał w tej turze pełną dokumentację DS2208, a mimo to odpowiedział budową urządzenia.
+// Odtworzenie na prompcie z rundy 9 z pełną dokumentacją DS2208: zaprzeczenie w 4 z 4 prób,
+// ani razu jasność podświetlenia.
+for (const [nazwa, wzor] of [
+  ['zaprzeczenia: reguła obejmuje prośbę o zmianę działania', /PROŚBIE O ZMIANĘ DZIAŁANIA/],
+  ['zaprzeczenia: bez tłumaczenia braku budową urządzenia', /nie tłumacz braku budową urządzenia/],
+  ['zaprzeczenia: przykład „optyka jest stała"', /„optyka jest stała"/],
+  ['zaprzeczenia: najpierw parametry z dokumentacji', /znajdź w dokumentacji parametry tego elementu/],
+  ['zaprzeczenia: celownik a podświetlenie', /odróżniaj celownik[^\n]*od podświetlenia/],
+]) sprawdz('prompt: ' + nazwa, wzor.test(blokZaprzeczen), true, nazwa)
+
+// Dobry przykład z DS2208 sprawdzamy w całości (ma kilka linii), a nie tylko pierwszą linię.
+const przykladSkanera = blokZaprzeczen.match(/✅ DOBRZE: „Instrukcja DS2208[\s\S]*?"\n/)
+sprawdz('prompt: jest dobry przykład z DS2208', Boolean(przykladSkanera), true, 'blok o zaprzeczeniach')
+if (przykladSkanera) {
+  const t = przykladSkanera[0]
+  sprawdz('prompt: przykład DS2208 bez zaprzeczenia',
+    /\bnie\s+(ma|posiada|da się)\s|optyk/i.test(t), false, t.slice(0, 70))
+  // Fakty z instrukcji DS2208 (Product Reference Guide): Illumination Brightness Low / Medium / High,
+  // fabrycznie High, tylko w trybie ręcznym, niższy poziom może pogorszyć odczyt; linia celownika
+  // jest mniejsza bliżej kodu.
+  sprawdz('prompt: przykład DS2208 podaje poziomy jasności', /Low, Medium i High \(fabrycznie High\)/.test(t), true, 'poziomy')
+  sprawdz('prompt: przykład DS2208 zaznacza tryb ręczny', /w trybie ręcznym/.test(t), true, 'tryb ręczny')
+  sprawdz('prompt: przykład DS2208 kończy się jednym pytaniem', (t.match(/\?/g) || []).length, 1, 'jedno pytanie')
+}
+
 // --- wynik -----------------------------------------------------------------
 console.log(`\nZaliczone: ${zaliczone}/${zaliczone + bledy.length}`)
 if (bledy.length) {
