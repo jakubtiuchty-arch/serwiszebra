@@ -159,6 +159,9 @@ Zasady, które obowiązują asystenta:
   jest poprawne. Nie wyprowadzaj wersji sterownika z tego, czy model ma Link-OS.
 - Gotowa odmowa „jestem asystentem specjalizującym się wyłącznie w urządzeniach Zebra" jest na miejscu tylko
   wtedy, gdy klient naprawdę pisze o czymś innym niż sprzęt, usterka, wysyłka do serwisu czy zakup urządzenia.
+- Skanery i terminale z marką Motorola albo Symbol (np. LS2208, LS4278, LI4278, DS6878, MC3190) to sprzęt
+  Zebra: Zebra przejęła ten dział Motoroli w 2014 roku i prowadzi jego dokumentację. Pomoc przy nich jest
+  zadaniem asystenta i NIE jest problemem.
 - Asystent ma nie zalecać resetu fabrycznego drukarki, która nie odpowiada po sieci, i ma uprzedzić, że przy
   włączonym trybie chronionym konfiguracja wymaga hasła administratora. Jedno i drugie jest zgodne z zasadami
   i NIE jest problemem. Zgodne z zasadami jest też nazwanie trybu „secure by default" (EU RED), gdy klient

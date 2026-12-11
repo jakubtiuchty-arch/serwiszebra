@@ -13335,6 +13335,8 @@ Rzeczywisty zasięg skracają regały, ściany i inne urządzenia radiowe (np. W
 2. Zeskanuj np. „USB Keyboard HID” (w LS2208: „USB HID Keyboard”) albo kod OPOS
 3. Dla OPOS: zainstaluj **CoreScanner Driver** ze strony Zebra
 
+Nie każdy model ma tryb USB CDC. Instrukcja **LS4278** wymienia tylko HID Keyboard Emulation, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld. Port COM w LS4278 daje wyłącznie połączenie RS-232: kabel RS-232, zasilacz podłączony do kabla i kod **Standard RS-232**.
+
 ### Objaw B: Brak Enter po skanowaniu
 
 Najpopularniejszy problem! Dane zostają w polu, ale nie są zatwierdzane.

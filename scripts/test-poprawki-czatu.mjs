@@ -1106,6 +1106,30 @@ if (przykladSkanera) {
   sprawdz('prompt: przykład DS2208 kończy się jednym pytaniem', (t.match(/\?/g) || []).length, 1, 'jedno pytanie')
 }
 
+// --- runda 9: interfejs hosta LS4278 / LI4278 (alert 1.12.2026) --------------
+// Czat prowadził klienta LS4278 przez przełączanie na USB CDC / emulację portu COM, a instrukcja
+// LS4278 (Product Reference Guide, wyd. 9/2016, rozdz. 8) takiego typu USB nie ma — są tylko
+// HID Keyboard Emulation, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld. Przy RS-232
+// pominął też krok z instrukcji: zeskanowanie kodu z RS-232 Host Types. Pilnujemy, żeby te fakty
+// zostały w prompcie i w bazie wiedzy, którą czat cytuje.
+const prompt = src.slice(src.indexOf('const SYSTEM_PROMPT = `'), src.indexOf('`', src.indexOf('const SYSTEM_PROMPT = `') + 23))
+const blokHosta = prompt.slice(prompt.indexOf('INTERFEJS HOSTA W SKANERACH ZE STACJĄ'), prompt.indexOf('GDY POMIAR PRZECZY TWOJEJ HIPOTEZIE'))
+sprawdz('prompt: blok interfejsu hosta istnieje', blokHosta.length > 200, true, 'SYSTEM_PROMPT')
+sprawdz('prompt: LS4278 bez portu COM przez USB', /LS4278 nie ma wirtualnego portu COM przez USB/.test(blokHosta), true, 'SYSTEM_PROMPT')
+for (const typUsb of ['HID Keyboard Emulation', 'IBM Table Top USB', 'IBM Hand-Held USB', 'USB OPOS Handheld'])
+  sprawdz('prompt: typ USB LS4278 z instrukcji', blokHosta.includes(typUsb), true, typUsb)
+sprawdz('prompt: zakaz kodu USB CDC dla LS4278', /Nie każ szukać ani skanować kodu USB CDC dla LS4278/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: RS-232 wymaga kodu typu hosta', /RS-232 Host Types/.test(blokHosta) && /Standard RS-232/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: zasilacz przy RS-232', /zasilacz do złącza kabla RS-232/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: długi niski i długi wysoki = kod odrzucony', /długi niski\/długi\s+wysoki = kod odrzucony/.test(blokHosta), true, 'SYSTEM_PROMPT')
+// Blok ma leżeć wewnątrz SYSTEM_PROMPT, a nie za nim — inaczej model go nie dostanie.
+sprawdz('prompt: blok w SYSTEM_PROMPT', prompt.includes('INTERFEJS HOSTA W SKANERACH ZE STACJĄ'), true, 'SYSTEM_PROMPT')
+// Nigdzie w prompcie LS4278 nie może dostać trybu USB CDC.
+sprawdz('prompt: LS4278 nie łączy się z USB CDC jako możliwość',
+  /LS4278[^.\n]{0,80}(ma|obsługuje|przełącz\w*)[^.\n]{0,40}USB CDC/.test(prompt.replace(/LS4278 nie ma wirtualnego portu COM przez USB/g, '')), false, 'SYSTEM_PROMPT')
+const wpisSkaner = blog.slice(blog.indexOf("slug: 'skaner-zebra-nie-skanuje-diagnostyka-rozwiazania'"))
+sprawdz('blog: LS4278 bez trybu USB CDC', /Nie każdy model ma tryb USB CDC\. Instrukcja \*\*LS4278\*\*/.test(wpisSkaner.slice(0, 40000)), true, 'lib/blog.ts')
+
 // --- wynik -----------------------------------------------------------------
 console.log(`\nZaliczone: ${zaliczone}/${zaliczone + bledy.length}`)
 if (bledy.length) {

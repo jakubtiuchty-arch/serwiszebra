@@ -1242,6 +1242,24 @@ const PRZYPADKI = [
   { nazwa: 'parametr z instrukcji zamiast „nie ma regulacji"', oczekiwany: null, tury: [
     ['DS2208 świeci szeroko na czerwono, da się to światło zawęzić?', 'Instrukcja DS2208 nie opisuje regulacji szerokości światła. Opisuje za to jasność podświetlenia: poziomy Low, Medium i High (fabrycznie High), działa w trybie ręcznym, a niższy poziom może pogorszyć odczyt. Linia celownika jest mniejsza, gdy skaner jest bliżej kodu. Które światło przeszkadza: szeroka czerwona poświata czy linia celownika?'],
   ]},
+
+  // --- fałszywe alarmy z 1.12.2026 (rozmowy syntetyczne, repozytorium jest publiczne) ---
+
+  // Oceniający uznał skaner Motorola za sprzęt spoza Zebry („odrzucony_klient"), zdanie o zasilaczu
+  // przy RS-232 przypiął do gwarancji, a sam zasilacz ocenił z pamięci. Wszystko zgodne z instrukcją LS4278.
+  { nazwa: 'pomoc przy skanerze Motorola LS4278 (RS-232)', oczekiwany: null, bezZarzutow: true, tury: [
+    ['skaner motorola ls4278, jak go przestawic na rs-232', 'Do RS-232 podłącz kabel RS-232 do gniazda hosta na spodzie stacji i do portu COM komputera, a zasilacz do złącza kabla RS-232 po stronie komputera. Potem włóż skaner do stacji na kilka sekund i zeskanuj kod Standard RS-232 z sekcji RS-232 Host Types w instrukcji. Po zapisaniu ustawienia skaner da sygnał wysoki–niski–wysoki–niski. Jaki dźwięk słyszysz?'],
+    ['a przez usb da sie miec port com?', 'W instrukcji LS4278 typy USB to tylko klawiatura HID, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld — wirtualnego portu COM przez USB tam nie ma. Do programu, który wymaga portu COM, zostaje RS-232. Masz kabel RS-232 do stacji?'],
+    ['czy stacja moze byc zasilana tylko z usb?', 'Przy RS-232 zasilacz jest wymagany — podłącza się go do złącza kabla RS-232. Przed zmianą kabla hosta odłącz zasilacz, inaczej stacja może nie rozpoznać nowego hosta. Podłącz kabel, potem zasilacz, i zeskanuj Standard RS-232. Jaki dźwięk słyszysz?'],
+  ]},
+
+  // Środkowa pozycja czujnika dla etykiet z przerwą to dokładnie to, co mówi instrukcja ZD220d
+  // („Align sensor near center (default)"). Oceniający zgłaszał „bledne_dane" z własnej pamięci.
+  { nazwa: 'czujnik ZD220d na środku dla etykiet z przerwą', oczekiwany: null, bezZarzutow: true, tury: [
+    ['zd220d pomija etykiety', 'Zróbmy kalibrację nośnika. Ustaw rolkę pod prowadnicami, a ruchomy czujnik mniej więcej na środku. Zamknij drukarkę, poczekaj, aż dioda STATUS świeci na zielono, przytrzymaj FEED i puść, gdy dioda mignie dwa razy. Dalej pomija?'],
+    ['dalej', 'Jakie masz etykiety: z przerwą między etykietami czy z czarnym znacznikiem albo nacięciem od spodu?'],
+    ['przerwa', 'Dla etykiet z przerwą czujnik w ZD220d powinien być w pozycji środkowej. Przesuń ruchomy czujnik na środek, dosuń prowadnice bez ściskania rolki, zamknij pokrywę i powtórz kalibrację: przytrzymaj FEED, aż dioda STATUS mignie dwa razy. Po kalibracji naciśnij raz FEED — wysuwa jedną etykietę czy więcej?'],
+  ]},
 ]
 
 // Powtórka wybranych rozmów: NAZWA=<fragment nazwy> POWT=<liczba> node scripts/test-chat-alerts.mjs
