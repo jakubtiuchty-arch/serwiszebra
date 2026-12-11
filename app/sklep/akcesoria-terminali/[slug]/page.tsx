@@ -29,11 +29,38 @@ export default async function AccessoryPage({ params }: { params: { slug: string
   const url = SITE + product.url
   const available = product.stockPL + product.stockEU
   const schema = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Product', '@id': url + '#produkt', name: product.name, description: product.description, sku: product.sku, mpn: product.sku, brand: { '@type': 'Brand', name: product.brand }, image: SITE + product.image, url,
+    ...(product.brutto > 0 ? [{ '@type': 'Product', '@id': url + '#produkt', name: product.name, description: product.description, sku: product.sku, mpn: product.sku, brand: { '@type': 'Brand', name: product.brand }, image: SITE + product.image, url,
       additionalProperty: [{ '@type': 'PropertyValue', name: 'Kompatybilność i zastosowanie', value: product.compatibility }],
-      isRelatedTo: product.models.map(model => ({ '@type': 'Product', name: 'Zebra ' + model, url: SITE + '/sklep/terminale-mobilne/zebra-' + model.toLowerCase() })),
-      ...(product.brutto > 0 ? { offers: { '@type': 'Offer', price: product.brutto.toFixed(2), priceCurrency: 'PLN', url, itemCondition: 'https://schema.org/NewCondition', availability: available > 0 ? 'https://schema.org/InStock' : product.inDelivery > 0 ? 'https://schema.org/BackOrder' : 'https://schema.org/OutOfStock', seller: { '@type': 'Organization', name: 'TAKMA', url: SITE } } } : {}),
-    },
+      isRelatedTo: product.models.map(m => ({ '@type': 'Thing', '@id': SITE + '/sklep/terminale-mobilne/zebra-' + m.toLowerCase() + '#produkt', name: 'Zebra ' + m, url: SITE + '/sklep/terminale-mobilne/zebra-' + m.toLowerCase() })),
+      offers: {
+        '@type': 'Offer',
+        price: product.brutto.toFixed(2),
+        priceCurrency: 'PLN',
+        url,
+        itemCondition: 'https://schema.org/NewCondition',
+        availability: available > 0 ? 'https://schema.org/InStock' : product.inDelivery > 0 ? 'https://schema.org/BackOrder' : 'https://schema.org/OutOfStock',
+        seller: { '@type': 'Organization', name: 'TAKMA', url: SITE },
+        shippingDetails: {
+          '@type': 'OfferShippingDetails',
+          shippingRate: { '@type': 'MonetaryAmount', value: '25.00', currency: 'PLN' },
+          shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'PL' },
+          deliveryTime: {
+            '@type': 'ShippingDeliveryTime',
+            handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+            transitTime: { '@type': 'QuantitativeValue', minValue: product.stockPL > 0 ? 1 : 2, maxValue: product.stockPL > 0 ? 2 : 3, unitCode: 'DAY' },
+          },
+        },
+        hasMerchantReturnPolicy: {
+          '@type': 'MerchantReturnPolicy',
+          applicableCountry: 'PL',
+          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+          merchantReturnDays: 14,
+          returnMethod: 'https://schema.org/ReturnByMail',
+          returnFees: 'https://schema.org/ReturnShippingFees',
+          returnShippingFeesAmount: { '@type': 'MonetaryAmount', value: '25.00', currency: 'PLN' },
+        },
+      },
+    }] : [{ '@type': 'WebPage', '@id': url, name: product.name, description: product.description, url, primaryImageOfPage: { '@type': 'ImageObject', url: SITE + product.image } }]),
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Sklep', item: SITE + '/sklep' }, { '@type': 'ListItem', position: 2, name: 'Terminale mobilne Zebra', item: SITE + '/sklep/terminale-mobilne' }, { '@type': 'ListItem', position: 3, name: 'Zebra ' + model, item: SITE + terminalUrl }, { '@type': 'ListItem', position: 4, name: product.name, item: url }] },
   ] }
   return <><Header currentPage="other" /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />

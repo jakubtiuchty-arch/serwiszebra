@@ -349,16 +349,20 @@ export default async function TerminalCategory() {
             position: index + 1,
             name: entry.product.name,
             url: itemUrl,
-            item: {
-              '@type': 'Product',
-              name: entry.product.name,
-              url: itemUrl,
-              image: entry.product.images[0] ? SITE + entry.product.images[0] : undefined,
-              description: terminalContent(entry.product.slug).short_description || entry.product.description || content.product.short_description,
-              brand: { '@type': 'Brand', name: 'Zebra' },
-              category: 'Terminale mobilne Zebra',
-              ...(offers ? { offers } : {}),
-            },
+            ...(offers
+              ? {
+                  item: {
+                    '@type': 'Product',
+                    name: entry.product.name,
+                    url: itemUrl,
+                    image: entry.product.images[0] ? SITE + entry.product.images[0] : undefined,
+                    description: terminalContent(entry.product.slug).short_description || entry.product.description || content.product.short_description,
+                    brand: { '@type': 'Brand', name: 'Zebra' },
+                    category: 'Terminale mobilne Zebra',
+                    offers,
+                  },
+                }
+              : {}),
           }
         }),
       },

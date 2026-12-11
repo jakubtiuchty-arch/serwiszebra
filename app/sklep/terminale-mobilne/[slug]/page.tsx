@@ -332,6 +332,100 @@ export default async function TerminalPage({
     url: SITE,
   }
 
+  // W ProductGroup.hasVariant emitujemy wyłącznie warianty z potwierdzoną ceną brutto > 0 —
+  // Google Search Console traktuje każdy węzeł @type: Product bez `offers` jako błąd krytyczny.
+  const pricedSchemaVariants = product.variants.flatMap((variant) => {
+    const offer = stanDlaPN(stock, variant.pn)
+    if (!offer || !(offer.brutto > 0)) return []
+    const variantUrl = url + '?pn=' + encodeURIComponent(variant.pn)
+    return [
+      {
+        '@type': 'Product',
+        name: product.name + ' — ' + variant.label,
+        sku: variant.pn,
+        mpn: variant.pn,
+        brand: { '@type': 'Brand', name: 'Zebra' },
+        category: 'Terminale mobilne Zebra',
+        isVariantOf: { '@id': url + '#produkt' },
+        image: images,
+        description:
+          (product.description || productContent.short_description) +
+          ' Wersja: ' +
+          variant.label +
+          ' (' +
+          variant.pn +
+          ').',
+        url: variantUrl,
+        additionalProperty: Object.entries(variant.cechy).map(([name, value]) => ({
+          '@type': 'PropertyValue',
+          name,
+          value,
+        })),
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'PLN',
+          price: offer.brutto.toFixed(2),
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            price: offer.netto.toFixed(2),
+            priceCurrency: 'PLN',
+            valueAddedTaxIncluded: false,
+          },
+          availability:
+            offer.stockPL + offer.stockEU > 0
+              ? 'https://schema.org/InStock'
+              : offer.inDelivery > 0
+                ? 'https://schema.org/BackOrder'
+                : 'https://schema.org/OutOfStock',
+          itemCondition: 'https://schema.org/NewCondition',
+          url: variantUrl,
+          seller: sellerRef,
+          shippingDetails: {
+            '@type': 'OfferShippingDetails',
+            shippingRate: {
+              '@type': 'MonetaryAmount',
+              value: '25.00',
+              currency: 'PLN',
+            },
+            shippingDestination: {
+              '@type': 'DefinedRegion',
+              addressCountry: 'PL',
+            },
+            deliveryTime: {
+              '@type': 'ShippingDeliveryTime',
+              handlingTime: {
+                '@type': 'QuantitativeValue',
+                minValue: 0,
+                maxValue: 1,
+                unitCode: 'DAY',
+              },
+              transitTime: {
+                '@type': 'QuantitativeValue',
+                minValue: offer.stockPL > 0 ? 1 : 2,
+                maxValue: offer.stockPL > 0 ? 2 : 3,
+                unitCode: 'DAY',
+              },
+            },
+          },
+          hasMerchantReturnPolicy: {
+            '@type': 'MerchantReturnPolicy',
+            applicableCountry: 'PL',
+            returnPolicyCategory:
+              'https://schema.org/MerchantReturnFiniteReturnWindow',
+            merchantReturnDays: 14,
+            returnMethod: 'https://schema.org/ReturnByMail',
+            returnFees: 'https://schema.org/ReturnShippingFees',
+            returnShippingFeesAmount: {
+              '@type': 'MonetaryAmount',
+              value: '25.00',
+              currency: 'PLN',
+            },
+          },
+        },
+      },
+    ]
+  })
+
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -355,115 +449,28 @@ export default async function TerminalPage({
           contentUrl: images[0],
         },
       },
-      {
-        '@type': 'ProductGroup',
-        '@id': url + '#produkt',
-        productGroupID: product.model,
-        name: productContent.h1 || product.name,
-        description: productContent.short_description || product.description,
-        category: 'Terminale mobilne Zebra',
-        brand: { '@type': 'Brand', name: 'Zebra' },
-        image: images,
-        url,
-        // Pełna specyfikacja techniczna jako maszynowe pary PropertyValue
-        additionalProperty: productContent.specs.map((spec) => ({
-          '@type': 'PropertyValue',
-          name: spec.name,
-          value: spec.value,
-        })),
-        hasVariant: product.variants.map((variant) => {
-          const offer = stanDlaPN(stock, variant.pn)
-          const variantUrl = url + '?pn=' + encodeURIComponent(variant.pn)
-          return {
-            '@type': 'Product',
-            name: product.name + ' — ' + variant.label,
-            sku: variant.pn,
-            mpn: variant.pn,
-            brand: { '@type': 'Brand', name: 'Zebra' },
-            category: 'Terminale mobilne Zebra',
-            isVariantOf: { '@id': url + '#produkt' },
-            image: images,
-            description:
-              (product.description || productContent.short_description) +
-              ' Wersja: ' +
-              variant.label +
-              ' (' +
-              variant.pn +
-              ').',
-            url: variantUrl,
-            additionalProperty: Object.entries(variant.cechy).map(([name, value]) => ({
-              '@type': 'PropertyValue',
-              name,
-              value,
-            })),
-            ...(offer && offer.brutto > 0
-              ? {
-                  offers: {
-                    '@type': 'Offer',
-                    priceCurrency: 'PLN',
-                    price: offer.brutto.toFixed(2),
-                    priceSpecification: {
-                      '@type': 'UnitPriceSpecification',
-                      price: offer.netto.toFixed(2),
-                      priceCurrency: 'PLN',
-                      valueAddedTaxIncluded: false,
-                    },
-                    availability:
-                      offer.stockPL + offer.stockEU > 0
-                        ? 'https://schema.org/InStock'
-                        : offer.inDelivery > 0
-                          ? 'https://schema.org/BackOrder'
-                          : 'https://schema.org/OutOfStock',
-                    itemCondition: 'https://schema.org/NewCondition',
-                    url: variantUrl,
-                    seller: sellerRef,
-                    shippingDetails: {
-                      '@type': 'OfferShippingDetails',
-                      shippingRate: {
-                        '@type': 'MonetaryAmount',
-                        value: '25.00',
-                        currency: 'PLN',
-                      },
-                      shippingDestination: {
-                        '@type': 'DefinedRegion',
-                        addressCountry: 'PL',
-                      },
-                      deliveryTime: {
-                        '@type': 'ShippingDeliveryTime',
-                        handlingTime: {
-                          '@type': 'QuantitativeValue',
-                          minValue: 0,
-                          maxValue: 1,
-                          unitCode: 'DAY',
-                        },
-                        transitTime: {
-                          '@type': 'QuantitativeValue',
-                          minValue: offer.stockPL > 0 ? 1 : 2,
-                          maxValue: offer.stockPL > 0 ? 2 : 3,
-                          unitCode: 'DAY',
-                        },
-                      },
-                    },
-                    hasMerchantReturnPolicy: {
-                      '@type': 'MerchantReturnPolicy',
-                      applicableCountry: 'PL',
-                      returnPolicyCategory:
-                        'https://schema.org/MerchantReturnFiniteReturnWindow',
-                      merchantReturnDays: 14,
-                      returnMethod: 'https://schema.org/ReturnByMail',
-                      returnFees: 'https://schema.org/ReturnShippingFees',
-                      returnShippingFeesAmount: {
-                        '@type': 'MonetaryAmount',
-                        value: '25.00',
-                        currency: 'PLN',
-                      },
-                    },
-                  },
-                }
-              : {}),
-          }
-        }),
-      },
+      ...(pricedSchemaVariants.length > 0
+        ? [
+            {
+              '@type': 'ProductGroup',
+              '@id': url + '#produkt',
+              productGroupID: product.model,
+              name: productContent.h1 || product.name,
+              description: productContent.short_description || product.description,
+              category: 'Terminale mobilne Zebra',
+              brand: { '@type': 'Brand', name: 'Zebra' },
+              image: images,
+              url,
+              // Pełna specyfikacja techniczna jako maszynowe pary PropertyValue
+              additionalProperty: productContent.specs.map((spec) => ({
+                '@type': 'PropertyValue',
+                name: spec.name,
+                value: spec.value,
+              })),
+              hasVariant: pricedSchemaVariants,
+            },
+          ]
+        : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [

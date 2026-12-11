@@ -55,3 +55,15 @@ Kontrola: cron `/api/cron/kontrola-platnosci` (codziennie 7:30) i przegląd AI n
 Budowa karty urządzenia: `.claude/skills/karta-produktu/SKILL.md` — pełna checklista
 (dane w Supabase, treść w `lib/device-content.tsx`, schema, sitemapy, most z instrukcji,
 zasilenie cache po deployu).
+
+### Dane strukturalne JSON-LD (`@type: "Product"`) — zasada bezwzględna
+Google Search Console odrzuca jako błąd krytyczny **każdy** obiekt `@type: "Product"` bez
+`offers`, `review` lub `aggregateRating` — także obiekty zagnieżdżone.
+- **Nigdy** nie używaj `@type: "Product"` w `isRelatedTo` (używaj `@type: "Thing"` z `@id`, `name`, `url`).
+- W `ProductGroup.hasVariant` oraz w `ItemList` na stronach kategorii emituj węzeł `@type: "Product"`
+  **wyłącznie** dla wariantów/modeli z potwierdzoną ceną (`brutto > 0`) i pełnym obiektem `offers`
+  (wraz z `shippingDetails` i `hasMerchantReturnPolicy`).
+- Na kartach akcesoriów/produktów z ceną „na zapytanie” (`brutto <= 0`) nie emituj `@type: "Product"`
+  bez `offers` — użyj `@type: "WebPage"` + `BreadcrumbList`.
+- Na wpisach blogowych dotyczących modeli obecnych w naszym sklepie **nie** emituj `@type: "Product"`
+  (kanibalizuje karty sklepowe w wynikach Google).

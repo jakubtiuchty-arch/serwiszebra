@@ -249,9 +249,11 @@ export default async function DevicePage({
             .map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
         }
       : {}),
-    hasVariant: variants.map((v) => {
+    hasVariant: variants.flatMap((v) => {
       const stan = stanDlaPN(stany, v.pn)
-      return {
+      // Google wymaga `offers` przy każdym @type: Product — pomijamy warianty bez potwierdzonej ceny
+      if (!stan || !(stan.netto > 0) || !(stan.brutto > 0)) return []
+      return [{
         '@type': 'Product',
         name: `${product.name} — ${v.label}`,
         sku: v.pn,
@@ -266,67 +268,60 @@ export default async function DevicePage({
           name,
           value,
         })),
-        // Ofertę podajemy tylko z prawdziwą ceną. Pusta `Offer` albo `InStock`
-        // przyklejone do niedostępnego wariantu to rozjazd z tym, co widzi
-        // klient — a takiego Merchant Center i Search nie wybaczają.
-        ...(stan && stan.netto > 0
-          ? {
-              offers: {
-                '@type': 'Offer',
-                priceCurrency: 'PLN',
-                price: stan.brutto.toFixed(2),
-                availability: dostepnoscSchema(stan),
-                itemCondition: 'https://schema.org/NewCondition',
-                url: urlWariantu(v.pn),
-                seller: { '@type': 'Organization', name: 'TAKMA' },
-                shippingDetails: {
-                  '@type': 'OfferShippingDetails',
-                  shippingRate: {
-                    '@type': 'MonetaryAmount',
-                    value: '25.00',
-                    currency: 'PLN',
-                  },
-                  shippingDestination: {
-                    '@type': 'DefinedRegion',
-                    addressCountry: 'PL',
-                  },
-                  // Termin spójny z tym, co widzi klient: magazyn PL = wysyłka
-                  // 24 h, magazyn europejski = 2-3 dni robocze w drodze
-                  deliveryTime: {
-                    '@type': 'ShippingDeliveryTime',
-                    handlingTime: {
-                      '@type': 'QuantitativeValue',
-                      minValue: 0,
-                      maxValue: 1,
-                      unitCode: 'DAY',
-                    },
-                    transitTime: {
-                      '@type': 'QuantitativeValue',
-                      minValue: stan.stockPL > 0 ? 1 : 2,
-                      maxValue: stan.stockPL > 0 ? 2 : 3,
-                      unitCode: 'DAY',
-                    },
-                  },
-                },
-                hasMerchantReturnPolicy: {
-                  '@type': 'MerchantReturnPolicy',
-                  applicableCountry: 'PL',
-                  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-                  merchantReturnDays: 14,
-                  returnMethod: 'https://schema.org/ReturnByMail',
-                  returnFees: 'https://schema.org/ReturnShippingFees',
-                  // Zwrot odsyła klient na własny koszt — deklarujemy stawkę
-                  // kurierską jak przy dostawie
-                  returnShippingFeesAmount: {
-                    '@type': 'MonetaryAmount',
-                    value: '25.00',
-                    currency: 'PLN',
-                  },
-                },
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'PLN',
+          price: stan.brutto.toFixed(2),
+          availability: dostepnoscSchema(stan),
+          itemCondition: 'https://schema.org/NewCondition',
+          url: urlWariantu(v.pn),
+          seller: { '@type': 'Organization', name: 'TAKMA' },
+          shippingDetails: {
+            '@type': 'OfferShippingDetails',
+            shippingRate: {
+              '@type': 'MonetaryAmount',
+              value: '25.00',
+              currency: 'PLN',
+            },
+            shippingDestination: {
+              '@type': 'DefinedRegion',
+              addressCountry: 'PL',
+            },
+            // Termin spójny z tym, co widzi klient: magazyn PL = wysyłka
+            // 24 h, magazyn europejski = 2-3 dni robocze w drodze
+            deliveryTime: {
+              '@type': 'ShippingDeliveryTime',
+              handlingTime: {
+                '@type': 'QuantitativeValue',
+                minValue: 0,
+                maxValue: 1,
+                unitCode: 'DAY',
               },
-            }
-          : {}),
-      }
+              transitTime: {
+                '@type': 'QuantitativeValue',
+                minValue: stan.stockPL > 0 ? 1 : 2,
+                maxValue: stan.stockPL > 0 ? 2 : 3,
+                unitCode: 'DAY',
+              },
+            },
+          },
+          hasMerchantReturnPolicy: {
+            '@type': 'MerchantReturnPolicy',
+            applicableCountry: 'PL',
+            returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+            merchantReturnDays: 14,
+            returnMethod: 'https://schema.org/ReturnByMail',
+            returnFees: 'https://schema.org/ReturnShippingFees',
+            // Zwrot odsyła klient na własny koszt — deklarujemy stawkę
+            // kurierską jak przy dostawie
+            returnShippingFeesAmount: {
+              '@type': 'MonetaryAmount',
+              value: '25.00',
+              currency: 'PLN',
+            },
+          },
+        },
+      }]
     }),
   }
 
