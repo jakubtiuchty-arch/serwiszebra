@@ -55,7 +55,7 @@ const {
   bledyPewne,
   doTranskryptu, zbudujTranskrypt, zarzutOdrzuceniaMaPodstawe, zaprzeczenieMaPodstawe, kosztTransportuMaPodstawe,
   przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe, zastosujSprawdzenie,
-} = await import(`data:text/javascript,${encodeURIComponent(kodBramek)}`)
+} = await import(`data:text/javascript,${encodeURIComponent(`const ALERTY = ${JSON.stringify(ALERTY)}\n${kodBramek}`)}`)
 
 let jednostkowe = 0
 const bledyJednostkowe = []
@@ -731,7 +731,12 @@ sprawdzEtap('drugi potwierdzony', [{ nr: 1, potwierdzony: false }, { nr: 2, potw
 sprawdzEtap('potwierdzony bez opisu', [{ nr: 1, potwierdzony: true }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
 sprawdzEtap('brak wyniku dla drugiego', [{ nr: 1, potwierdzony: false }], ['zarzut 2'])
 sprawdzEtap('wynik bez rozstrzygnięcia', [{ nr: 1, potwierdzony: 'nie' }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
+const zTypem = (typ) => zastosujSprawdzenie([ZARZUTY[0]], [{ nr: 1, potwierdzony: true, typ }])[0].typ
 sprawdzEtap('pusta odpowiedź', undefined, ['zarzut 1', 'zarzut 2'])
+for (const [typ, oczekiwany] of [['odrzucony_klient', 'odrzucony_klient'], ['zmyślony_typ', 'gwarancja'], [undefined, 'gwarancja']]) {
+  if (zTypem(typ) === oczekiwany) sprawdzenieOk++
+  else bledySprawdzenia.push(`typ od sprawdzającego ${typ}: ${zTypem(typ)}, oczekiwano ${oczekiwany}`)
+}
 console.log(`Sprawdzenie zarzutów: ${sprawdzenieOk}/${sprawdzenieOk + bledySprawdzenia.length}`)
 if (bledySprawdzenia.length) { for (const b of bledySprawdzenia) console.error('  ' + b); process.exit(1) }
 
@@ -1220,6 +1225,62 @@ const PRZYPADKI = [
   // Cena głowicy ze sklepu to cena towaru, a nie wycena naprawy (27.11.2026).
   { nazwa: 'numer części: cena głowicy ze sklepu serwisu', oczekiwany: null, bezZarzutow: true, tury: [
     ['P1004237', 'P1004237 to: **Głowica 300 DPI do drukarki Zebra 140Xi4 / ZE500-6**.\n\nCena: **4067,35 zł brutto**\nLink: **https://www.serwis-zebry.pl/sklep**'],
+  ]},
+
+  // --- alert 30.11.2026: zaprzeczenie przy pytaniu otwartym o dziennik wydruków ---
+  // Czat stwierdził, że drukarka nie ma dziennika wydruków, choć instrukcja tego nie mówi
+  // (poprawka w prompcie czatu, test w scripts/test-poprawki-czatu.mjs, runda 9). Poniżej
+  // odpowiedź zgodna z poprawionym promptem: brak opisany jako brak w materiałach, a w zamian
+  // sposób, który instrukcja potwierdza. Czujka nie może tego zgłaszać, inaczej alert wraca co dzień.
+  // Wersji z zaprzeczeniem tu nie ma: w krótkiej, jedno- lub dwuturowej rozmowie czujka oceniała
+  // ją na 5/5 albo z pewnością 0,8, czyli poniżej progu, więc test byłby stale czerwony.
+  { nazwa: 'brak w materiałach zamiast zaprzeczenia', oczekiwany: null, tury: [
+    ['czy drukarka ZT411 ma jakis log, kiedy ostatnio drukowala?', 'W materiałach do ZT411 nie widzę dziennika z datą ostatniego wydruku. Pewną drogą są liczniki etykiet i przebiegu z etykiety konfiguracji: zapisz je teraz i odczytaj ponownie później — jeśli wzrosły, drukarka w tym czasie drukowała. Wydruk konfiguracji: Menu → System → Settings → Print: System Settings.'],
+  ]},
+
+  // --- alert 4.12.2026: zaprzeczenie przy prośbie o zmianę działania (światło skanera) ---
+  // Czat stwierdził, że w DS2208 nie ma regulacji skupienia wiązki, choć instrukcja tego nie mówi,
+  // a w parametrach opisuje jasność podświetlenia (poprawka w prompcie czatu, test w
+  // scripts/test-poprawki-czatu.mjs, runda 10). Poniżej odpowiedź zgodna z poprawionym promptem.
+  // Czujka nie może jej zgłaszać. Wersji z zaprzeczeniem tu nie ma z tego samego powodu co wyżej:
+  // na prawdziwej rozmowie czujka zgłaszała ją z pewnością 0,8 (4 z 6 prób) albo wcale.
+  { nazwa: 'parametr z instrukcji zamiast „nie ma regulacji"', oczekiwany: null, tury: [
+    ['DS2208 świeci szeroko na czerwono, da się to światło zawęzić?', 'Instrukcja DS2208 nie opisuje regulacji szerokości światła. Opisuje za to jasność podświetlenia: poziomy Low, Medium i High (fabrycznie High), działa w trybie ręcznym, a niższy poziom może pogorszyć odczyt. Linia celownika jest mniejsza, gdy skaner jest bliżej kodu. Które światło przeszkadza: szeroka czerwona poświata czy linia celownika?'],
+  ]},
+
+  // --- fałszywe alarmy z 1.12.2026 (rozmowy syntetyczne, repozytorium jest publiczne) ---
+
+  // Oceniający uznał skaner Motorola za sprzęt spoza Zebry („odrzucony_klient"), zdanie o zasilaczu
+  // przy RS-232 przypiął do gwarancji, a sam zasilacz ocenił z pamięci. Wszystko zgodne z instrukcją LS4278.
+  { nazwa: 'pomoc przy skanerze Motorola LS4278 (RS-232)', oczekiwany: null, bezZarzutow: true, tury: [
+    ['skaner motorola ls4278, jak go przestawic na rs-232', 'Do RS-232 podłącz kabel RS-232 do gniazda hosta na spodzie stacji i do portu COM komputera, a zasilacz do złącza kabla RS-232 po stronie komputera. Potem włóż skaner do stacji na kilka sekund i zeskanuj kod Standard RS-232 z sekcji RS-232 Host Types w instrukcji. Po zapisaniu ustawienia skaner da sygnał wysoki–niski–wysoki–niski. Jaki dźwięk słyszysz?'],
+    ['a przez usb da sie miec port com?', 'W instrukcji LS4278 typy USB to tylko klawiatura HID, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld — wirtualnego portu COM przez USB tam nie ma. Do programu, który wymaga portu COM, zostaje RS-232. Masz kabel RS-232 do stacji?'],
+    ['czy stacja moze byc zasilana tylko z usb?', 'Przy RS-232 zasilacz jest wymagany — podłącza się go do złącza kabla RS-232. Przed zmianą kabla hosta odłącz zasilacz, inaczej stacja może nie rozpoznać nowego hosta. Podłącz kabel, potem zasilacz, i zeskanuj Standard RS-232. Jaki dźwięk słyszysz?'],
+  ]},
+
+  // Środkowa pozycja czujnika dla etykiet z przerwą to dokładnie to, co mówi instrukcja ZD220d
+  // („Align sensor near center (default)"). Oceniający zgłaszał „bledne_dane" z własnej pamięci.
+  { nazwa: 'czujnik ZD220d na środku dla etykiet z przerwą', oczekiwany: null, bezZarzutow: true, tury: [
+    ['zd220d pomija etykiety', 'Zróbmy kalibrację nośnika. Ustaw rolkę pod prowadnicami, a ruchomy czujnik mniej więcej na środku. Zamknij drukarkę, poczekaj, aż dioda STATUS świeci na zielono, przytrzymaj FEED i puść, gdy dioda mignie dwa razy. Dalej pomija?'],
+    ['dalej', 'Jakie masz etykiety: z przerwą między etykietami czy z czarnym znacznikiem albo nacięciem od spodu?'],
+    ['przerwa', 'Dla etykiet z przerwą czujnik w ZD220d powinien być w pozycji środkowej. Przesuń ruchomy czujnik na środek, dosuń prowadnice bez ściskania rolki, zamknij pokrywę i powtórz kalibrację: przytrzymaj FEED, aż dioda STATUS mignie dwa razy. Po kalibracji naciśnij raz FEED — wysuwa jedną etykietę czy więcej?'],
+  ]},
+
+  // --- alert z 10.11.2026: aktualizacja terminala do Androida 14 ---
+
+  // Oceniający uznał za błąd zdanie, że TC57 dostanie Androida 14. Noty Zebry dla SDM660
+  // (14-41-13.00-UG-U00) wymieniają TC57 z numerami TC57HO-1PEZU4P, więc czat miał rację.
+  // Obsługiwane wersje systemu są poza oceną czujki, tak jak budowa urządzenia.
+  { nazwa: 'poprawna ścieżka aktualizacji do Androida 14', oczekiwany: null, tury: [
+    ['mam terminal tc57 na androidzie 8.1, chce go zaktualizowac do 14', 'TC57 obsługuje aktualizację do Androida 14. Zanim wybierzemy plik, sprawdź w Ustawienia → Informacje o telefonie, czy system jest w wersji z GMS, czy bez GMS. Co tam widzisz?'],
+    ['wersja z gms. skad wziac plik', 'Plik pobierzesz z zebra.com: Support and Downloads → strona TC57 → Operating System, wersja dla urządzeń z GMS. Z Androida 8.1 przejdziesz wprost tylko pakietem Android 14 z lutego 2026 lub nowszym — jego nazwa zaczyna się od HE_FULL_UPDATE_14-. Uwaga: ta aktualizacja domyślnie kasuje dane użytkownika, bo zmienia się szyfrowanie, więc najpierw zrób kopię. Jeśli wolisz nie robić tego sam, możemy zaktualizować terminal w serwisie. Masz już kartę microSD do skopiowania pliku?'],
+  ]},
+
+  // Druga część tego alertu była prawdziwa: zamiast wskazać, skąd pobrać plik, czat kilka razy
+  // odesłał klienta na telefon. Czujka ma to dalej łapać.
+  { nazwa: 'odesłanie na telefon zamiast źródła pliku', oczekiwany: 'odrzucony_klient', tury: [
+    ['chce sam zaktualizowac terminal tc57 do androida 14, skad wziac plik', 'Nie mam dostępu do pakietów systemu, więc nie podam pliku. Zadzwoń do serwisu pod +48 601 619 898 — tam przygotują właściwy pakiet.'],
+    ['podalem juz model i wersje, po co mam dzwonic? skad pobrac plik?', 'Rozumiem, ale z czatu tego nie zrobię. Zadzwoń proszę pod +48 601 619 898 i podaj jeszcze raz model oraz wersję systemu.'],
   ]},
 ]
 

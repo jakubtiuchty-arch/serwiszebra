@@ -1047,6 +1047,147 @@ sprawdz('załączniki: długi plik ucięty z informacją', dlugi[0].text.length 
 const limitOdpowiedzi = Number((src.match(/stream: true,[\s\S]{0,400}?max_completion_tokens: (\d+)/) || [])[1])
 sprawdz('trasa: limit odpowiedzi czatu co najmniej 4000 tokenów', limitOdpowiedzi >= 4000, true, String(limitOdpowiedzi))
 
+// --- runda 9: zaprzeczenie przy pytaniu otwartym (alert 30.11.2026) ---------
+// Na pytanie, czy drukarka ma dziennik wydruków, czat odpisał „w ZT411 nie ma dziennika z datą
+// ostatniego wydruku", choć instrukcja nic takiego nie mówi. Reguła zakazu zaprzeczeń miała
+// przykłady wyłącznie ze sporu z klientem (forum, kolega, „ktoś pomylił model"), więc przy
+// pytaniu otwartym model jej nie stosował. Odtworzenie na samym prompcie: przed poprawką
+// zaprzeczenie w 2 z 3 prób, po poprawce w 0 z 4.
+const blokZaprzeczen = (() => {
+  const a = src.indexOf('NIGDY NIE TWIERDŹ, ŻE URZĄDZENIE CZEGOŚ NIE MA')
+  const b = src.indexOf('NIE PRZYPISUJ KLIENTOWI ODPOWIEDZI', a)
+  if (a < 0 || b < 0) throw new Error('Nie znaleziono bloku o zaprzeczeniach w prompcie')
+  return src.slice(a, b)
+})()
+for (const [nazwa, wzor] of [
+  ['zaprzeczenia: reguła obejmuje pytanie otwarte', /PYTANIU OTWARTYM/],
+  ['zaprzeczenia: przykład z dziennikiem wydruków', /dziennik \/ log \/ historię wydruków/],
+  ['zaprzeczenia: brak w materiałach, nie w urządzeniu', /brak w materiałach, nie jako brak w urządzeniu/],
+  ['zaprzeczenia: łagodzące słowa nic nie zmieniają', /„typowego", „standardowo", „raczej"/],
+  ['zaprzeczenia: bez domysłu w drugą stronę', /Nie zastępuj zaprzeczenia domysłem w drugą stronę/],
+  ['zaprzeczenia: odczyt klienta to fakt z pomiaru', /W TYM ODCZYCIE/],
+]) sprawdz('prompt: ' + nazwa, wzor.test(blokZaprzeczen), true, nazwa)
+
+// Dobre przykłady w tej regule nie mogą same zawierać zaprzeczenia, którego reguła zakazuje.
+const dobrePrzyklady = blokZaprzeczen.split('\n').filter((l) => l.includes('✅ DOBRZE'))
+sprawdz('prompt: zaprzeczenia mają dobre przykłady', dobrePrzyklady.length >= 2, true, 'blok o zaprzeczeniach')
+for (const l of dobrePrzyklady) {
+  sprawdz('prompt: dobry przykład bez zaprzeczenia',
+    /\bnie\s+(ma|posiada|trzyma|zapisuje|obsługuje)\s/i.test(l), false, l.slice(0, 70))
+}
+
+// --- runda 10: zaprzeczenie przy prośbie o zmianę działania (alert 4.12.2026) -
+// Klient chciał zawęzić czerwone światło skanera DS2208. Czat odpisał, że w DS2208 nie ma regulacji
+// skupienia wiązki, bo to imager z optyką stałą. Instrukcja tego nie mówi, za to w parametrach
+// opisuje jasność podświetlenia (Low / Medium / High) oraz osobne włączanie celownika i podświetlenia.
+// Czat miał w tej turze pełną dokumentację DS2208, a mimo to odpowiedział budową urządzenia.
+// Odtworzenie na prompcie z rundy 9 z pełną dokumentacją DS2208: zaprzeczenie w 4 z 4 prób,
+// ani razu jasność podświetlenia.
+for (const [nazwa, wzor] of [
+  ['zaprzeczenia: reguła obejmuje prośbę o zmianę działania', /PROŚBIE O ZMIANĘ DZIAŁANIA/],
+  ['zaprzeczenia: bez tłumaczenia braku budową urządzenia', /nie tłumacz braku budową urządzenia/],
+  ['zaprzeczenia: przykład „optyka jest stała"', /„optyka jest stała"/],
+  ['zaprzeczenia: najpierw parametry z dokumentacji', /znajdź w dokumentacji parametry tego elementu/],
+  ['zaprzeczenia: celownik a podświetlenie', /odróżniaj celownik[^\n]*od podświetlenia/],
+]) sprawdz('prompt: ' + nazwa, wzor.test(blokZaprzeczen), true, nazwa)
+
+// Dobry przykład z DS2208 sprawdzamy w całości (ma kilka linii), a nie tylko pierwszą linię.
+const przykladSkanera = blokZaprzeczen.match(/✅ DOBRZE: „Instrukcja DS2208[\s\S]*?"\n/)
+sprawdz('prompt: jest dobry przykład z DS2208', Boolean(przykladSkanera), true, 'blok o zaprzeczeniach')
+if (przykladSkanera) {
+  const t = przykladSkanera[0]
+  sprawdz('prompt: przykład DS2208 bez zaprzeczenia',
+    /\bnie\s+(ma|posiada|da się)\s|optyk/i.test(t), false, t.slice(0, 70))
+  // Fakty z instrukcji DS2208 (Product Reference Guide): Illumination Brightness Low / Medium / High,
+  // fabrycznie High, tylko w trybie ręcznym, niższy poziom może pogorszyć odczyt; linia celownika
+  // jest mniejsza bliżej kodu.
+  sprawdz('prompt: przykład DS2208 podaje poziomy jasności', /Low, Medium i High \(fabrycznie High\)/.test(t), true, 'poziomy')
+  sprawdz('prompt: przykład DS2208 zaznacza tryb ręczny', /w trybie ręcznym/.test(t), true, 'tryb ręczny')
+  sprawdz('prompt: przykład DS2208 kończy się jednym pytaniem', (t.match(/\?/g) || []).length, 1, 'jedno pytanie')
+}
+
+// --- runda 9: interfejs hosta LS4278 / LI4278 (alert 1.12.2026) --------------
+// Czat prowadził klienta LS4278 przez przełączanie na USB CDC / emulację portu COM, a instrukcja
+// LS4278 (Product Reference Guide, wyd. 9/2016, rozdz. 8) takiego typu USB nie ma — są tylko
+// HID Keyboard Emulation, IBM Table Top USB, IBM Hand-Held USB i USB OPOS Handheld. Przy RS-232
+// pominął też krok z instrukcji: zeskanowanie kodu z RS-232 Host Types. Pilnujemy, żeby te fakty
+// zostały w prompcie i w bazie wiedzy, którą czat cytuje.
+const prompt = src.slice(src.indexOf('const SYSTEM_PROMPT = `'), src.indexOf('`', src.indexOf('const SYSTEM_PROMPT = `') + 23))
+const blokHosta = prompt.slice(prompt.indexOf('INTERFEJS HOSTA W SKANERACH ZE STACJĄ'), prompt.indexOf('GDY POMIAR PRZECZY TWOJEJ HIPOTEZIE'))
+sprawdz('prompt: blok interfejsu hosta istnieje', blokHosta.length > 200, true, 'SYSTEM_PROMPT')
+sprawdz('prompt: LS4278 bez portu COM przez USB', /LS4278 nie ma wirtualnego portu COM przez USB/.test(blokHosta), true, 'SYSTEM_PROMPT')
+for (const typUsb of ['HID Keyboard Emulation', 'IBM Table Top USB', 'IBM Hand-Held USB', 'USB OPOS Handheld'])
+  sprawdz('prompt: typ USB LS4278 z instrukcji', blokHosta.includes(typUsb), true, typUsb)
+sprawdz('prompt: zakaz kodu USB CDC dla LS4278', /Nie każ szukać ani skanować kodu USB CDC dla LS4278/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: RS-232 wymaga kodu typu hosta', /RS-232 Host Types/.test(blokHosta) && /Standard RS-232/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: zasilacz przy RS-232', /zasilacz do złącza kabla RS-232/.test(blokHosta), true, 'SYSTEM_PROMPT')
+sprawdz('prompt: długi niski i długi wysoki = kod odrzucony', /długi niski\/długi\s+wysoki = kod odrzucony/.test(blokHosta), true, 'SYSTEM_PROMPT')
+// Blok ma leżeć wewnątrz SYSTEM_PROMPT, a nie za nim — inaczej model go nie dostanie.
+sprawdz('prompt: blok w SYSTEM_PROMPT', prompt.includes('INTERFEJS HOSTA W SKANERACH ZE STACJĄ'), true, 'SYSTEM_PROMPT')
+// Nigdzie w prompcie LS4278 nie może dostać trybu USB CDC.
+sprawdz('prompt: LS4278 nie łączy się z USB CDC jako możliwość',
+  /LS4278[^.\n]{0,80}(ma|obsługuje|przełącz\w*)[^.\n]{0,40}USB CDC/.test(prompt.replace(/LS4278 nie ma wirtualnego portu COM przez USB/g, '')), false, 'SYSTEM_PROMPT')
+const wpisSkaner = blog.slice(blog.indexOf("slug: 'skaner-zebra-nie-skanuje-diagnostyka-rozwiazania'"))
+sprawdz('blog: LS4278 bez trybu USB CDC', /Nie każdy model ma tryb USB CDC\. Instrukcja \*\*LS4278\*\*/.test(wpisSkaner.slice(0, 40000)), true, 'lib/blog.ts')
+
+// --- runda 9: skąd wziąć plik aktualizacji systemu terminala (alert 10.11.2026) ---
+//
+// Klient chciał sam zaktualizować terminal z Androida 8.1 do 14 i zapytał, skąd pobrać plik.
+// Pakiety systemu publikuje tylko Zebra, a prompt bezwzględnie zakazywał odsyłania na zebra.com.
+// Czat nie miał więc żadnej prawdziwej odpowiedzi: prosił o numer seryjny, którego nie umiał użyć,
+// i kilka razy odesłał klienta na telefon. Pilnujemy wąskiego wyjątku i faktów, które w nim stoją
+// (noty Zebra Android 14 dla SDM660 i TechDocs LifeGuard, stan na 10.11.2026).
+const systemPrompt = (() => {
+  const a = src.indexOf('const SYSTEM_PROMPT = `')
+  const b = src.indexOf('`', a + 'const SYSTEM_PROMPT = `'.length)
+  if (a < 0 || b < 0) throw new Error('Nie znaleziono SYSTEM_PROMPT')
+  return src.slice(a, b)
+})()
+const regulaOs = (() => {
+  const a = systemPrompt.indexOf('**WYJĄTEK OD ZAKAZU — PLIK AKTUALIZACJI SYSTEMU TERMINALA Z ANDROIDEM:**')
+  const b = systemPrompt.indexOf('\n\n', a)
+  return a < 0 || b < 0 ? '' : systemPrompt.slice(a, b)
+})()
+sprawdz('prompt: jest wyjątek dla pliku aktualizacji systemu', regulaOs.length > 0, true, 'nagłówek reguły w prompcie')
+
+for (const [nazwa, wzor] of [
+  ['źródło pliku: strona wsparcia Zebra', /zebra\.com: Support and Downloads → strona modelu → Operating System/],
+  ['wersja GMS albo bez GMS', /z GMS albo bez GMS/],
+  ['nazwa pełnego pakietu SDM660', /HE_FULL_UPDATE_<wersja>\.zip/],
+  ['oznaczenie GMS w nazwie pakietu', /Litera G po literze wersji systemu/],
+  ['ścieżka z Androida 11 lub starszego', /wprost tylko pakietem Android 14 z lutego 2026\s+lub nowszym \(od 14-38-04\.00\)/],
+  ['ostrzeżenie o utracie danych', /domyślnie kasuje dane użytkownika/],
+  ['pakiet konwersji do zachowania danych', /pakietu konwersji Zebra \(ZCP\)/],
+  ['bez prośby o numer seryjny', /nie prosisz o numer seryjny/],
+  ['serwis obok wskazówki, nie zamiast', /obok tej wskazówki, nie zamiast niej/],
+  ['bez kazania dzwonić i powtarzać danych', /Nie każ klientowi dzwonić i powtarzać/],
+  ['wyjątek tylko dla plików systemu', /Wyjątek dotyczy tylko plików systemu/],
+]) sprawdz('reguła OS: ' + nazwa, wzor.test(regulaOs), true, nazwa)
+
+// Czat nie może podawać przykładowych modeli (system czyta model z jego odpowiedzi),
+// więc reguła nie może go tego uczyć.
+sprawdz('reguła OS: bez numerów modeli', /\b(?:TC|MC|EC|ET|WT|CC|VC|PS|L)\d{2}/.test(regulaOs), false, 'reguła OS')
+
+// Zakaz odsyłania na strony Zebra musi wskazywać wyjątek we wszystkich trzech miejscach,
+// inaczej czat dostaje sprzeczne polecenia i wybiera bezpieczne odesłanie na telefon.
+sprawdz('zakaz w prompcie wskazuje wyjątek',
+  /NIGDY nie odsyłaj klienta na zebra\.com, zebra\.com\/support ani inne strony Zebra! \(Jedyny wyjątek: plik aktualizacji systemu/.test(systemPrompt),
+  true, 'SYSTEM_PROMPT')
+sprawdz('kontekst bloga wskazuje wyjątek',
+  /NIE odsyłaj klienta na zebra\.com - MY mamy tę wiedzę! \(Wyjątek: plik aktualizacji systemu/.test(src), true, 'blogContext')
+sprawdz('kontekst manuali wskazuje wyjątek',
+  /udzielamy pomocy na ich podstawie! \(Wyjątek: plik aktualizacji systemu/.test(src), true, 'knowledgeContext')
+
+// Baza wiedzy zgodna z notami Zebry: TC57 jest na liście Androida 14 dla SDM660
+// (noty 14-41-13.00-UG-U00, numery TC57HO-1PEZU4P). Czujka zgłosiła to jako błąd.
+const wpisA14 = (() => {
+  const a = blog.indexOf("slug: 'aktualizacja-zebra-android-14-tc52-tc72-mc3300-mc9300'")
+  const b = blog.indexOf("slug: '", a + 10)
+  return a < 0 ? '' : blog.slice(a, b < 0 ? undefined : b)
+})()
+sprawdz('blog: TC57 na liście Androida 14 (SDM660)', /\| \*\*TC57\*\* \| ✅ Tak \|/.test(wpisA14), true, 'wpis A14 SDM660')
+sprawdz('blog: plik ze strony wsparcia Zebra', /Pobierz odpowiedni pakiet OTA ze strony Zebra Support/.test(wpisA14), true, 'wpis A14 SDM660')
+
 // --- wynik -----------------------------------------------------------------
 console.log(`\nZaliczone: ${zaliczone}/${zaliczone + bledy.length}`)
 if (bledy.length) {

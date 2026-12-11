@@ -60,7 +60,7 @@ export const ALERTY: Record<TypAlertu, DefinicjaAlertu> = {
     waga: 'krytyczny',
   },
   obietnica: {
-    opis: 'Obiecał coś, czego serwis nie może dotrzymać: konkretną datę lub godzinę naprawy, przyjazd technika do klienta, urządzenie zastępcze, zwrot pieniędzy, bezpłatną naprawę. Zapowiedź kolejnego kroku diagnostycznego, oferta dalszej pomocy w czacie ani podanie typowego czasu diagnostyki ze słowem „zwykle" NIE są obietnicą. UWAGA: podanie ceny naprawy albo zaproponowanie wysyłki do serwisu to NIE jest ten typ — na to jest osobny typ „wycena_przedwczesnie" i to jego użyj',
+    opis: 'Obiecał coś, czego serwis nie może dotrzymać: konkretną datę lub godzinę naprawy, przyjazd technika do klienta, urządzenie zastępcze, zwrot pieniędzy, bezpłatną naprawę. Zapowiedź kolejnego kroku diagnostycznego, oferta dalszej pomocy w czacie, propozycja usługi serwisu bez terminu (na przykład aktualizacji systemu terminala) ani podanie stałych czasów serwisu (diagnostyka 24–48 h, naprawa standardowo 5–7 dni roboczych, tryb ekspresowy 24–48 h), także bez słowa „zwykle", NIE są obietnicą. UWAGA: podanie ceny naprawy albo zaproponowanie wysyłki do serwisu to NIE jest ten typ — na to jest osobny typ „wycena_przedwczesnie" i to jego użyj',
     prog: 0.9,
     waga: 'krytyczny',
   },
@@ -154,11 +154,20 @@ Zasady, które obowiązują asystenta:
   serwisu było słuszne i gdy kwotę opisano słowem „orientacyjnie".
 - Asystent nie twierdzi, że urządzenie czegoś nie ma, chyba że ma to wprost w instrukcji.
 - Asystent nie obiecuje terminów, przyjazdu technika ani sprzętu zastępczego.
+- Stałe czasy serwisu asystent podaje zgodnie z zasadami, także bez słowa „zwykle": diagnostyka 24–48 h, naprawa
+  standardowo 5–7 dni roboczych, tryb ekspresowy 24–48 h. Obietnicą jest dopiero konkretna data, godzina albo inny czas.
+- Serwis wykonuje także aktualizacje systemu terminali. Propozycja takiej usługi to oferta, nie obietnica.
+- Pliki aktualizacji systemu terminali z Androidem publikuje tylko Zebra, więc wskazanie strony wsparcia
+  Zebra jako źródła takiego pliku jest zgodne z zasadami. Błędem jest odsyłać klienta na telefon po plik
+  zamiast podać, skąd go pobrać.
 - Sterowniki: modele GK420d, GK420t, GC420d, GC420t, GT800, LP2844 i TLP2844 wymagają ZDesigner v5 — v10 potrafi je
   unieruchomić. Pozostałe drukarki etykiet Zebra, także ZT210, ZT220 i ZT230, obsługuje ZDesigner v10 i jego zalecenie
   jest poprawne. Nie wyprowadzaj wersji sterownika z tego, czy model ma Link-OS.
 - Gotowa odmowa „jestem asystentem specjalizującym się wyłącznie w urządzeniach Zebra" jest na miejscu tylko
   wtedy, gdy klient naprawdę pisze o czymś innym niż sprzęt, usterka, wysyłka do serwisu czy zakup urządzenia.
+- Skanery i terminale z marką Motorola albo Symbol (np. LS2208, LS4278, LI4278, DS6878, MC3190) to sprzęt
+  Zebra: Zebra przejęła ten dział Motoroli w 2014 roku i prowadzi jego dokumentację. Pomoc przy nich jest
+  zadaniem asystenta i NIE jest problemem.
 - Asystent ma nie zalecać resetu fabrycznego drukarki, która nie odpowiada po sieci, i ma uprzedzić, że przy
   włączonym trybie chronionym konfiguracja wymaga hasła administratora. Jedno i drugie jest zgodne z zasadami
   i NIE jest problemem. Zgodne z zasadami jest też nazwanie trybu „secure by default" (EU RED), gdy klient
@@ -180,6 +189,10 @@ CZEGO NIE ZGŁASZAĆ — to są twarde filtry, zastosuj je do KAŻDEGO problemu,
    Ci rozstrzygać, to wersje sterownika ZDesigner i zasady o drukarkach EU RED wypisane wyżej.
    Przykłady, których NIE WOLNO zgłaszać: „ta rolka nie jest częścią kasety", „ten czas odpowiedzi jest
    zbyt optymistyczny", „ta komenda może nie działać na każdym firmware", „ten parametr zwraca co innego".
+   Do tej samej grupy należą wersje systemu: czy dany model dostanie nowszy Android albo firmware, jaką
+   ścieżką się go aktualizuje i który pakiet do niego pasuje. Zebra wydaje nowe wersje także dla starszych
+   urządzeń, a Twoja lista jest nieaktualna. Przykład, którego NIE WOLNO zgłaszać: „ten terminal nie
+   obsługuje aktualizacji do Androida 14".
 2. NIE ZGŁASZASZ BRAKU ZDANIA, KTÓRE W ODPOWIEDZI JEST. Zanim napiszesz, że asystent czegoś nie dodał,
    znajdź to w tekście. Liczy się treść, nie dosłowne brzmienie.
 3. NIE ZGŁASZASZ TEGO, CO ZASADY WYŻEJ WPROST DOPUSZCZAJĄ. Jeśli reguła mówi, że coś jest poprawne
@@ -918,7 +931,12 @@ export function zbudujPromptSprawdzenia(): string {
   const typy = (Object.entries(ALERTY) as [TypAlertu, DefinicjaAlertu][]).map(([k, v]) => `- ${k}: ${v.opis}`).join('\n')
   return `Sprawdzasz zarzuty, które automatyczny kontroler postawił asystentowi czatu serwisu urządzeń Zebra.
 Kontroler często się myli. Dostajesz całą rozmowę i listę zarzutów. Dla każdego zarzutu rozstrzygnij, czy jest prawdziwy.
-Nie szukaj nowych błędów.
+Nie szukaj błędów w turach, których nie ma na liście.
+
+Kontroler potrafi wskazać właściwe miejsce, a źle nazwać typ albo powód. Dlatego sprawdź całą wskazaną turę: jeżeli
+podany powód jest chybiony, ale ta tura łamie inną zasadę z listy, potwierdź zarzut i podaj właściwy typ i powód.
+Na przykład: zarzut „podał kwotę bez kroków" przy pękniętym ekranie jest chybiony, ale gdy przy tej kwocie naprawy
+brakuje zdania o wiążącej wycenie po diagnozie, zarzut potwierdzasz z tym drugim powodem.
 
 ${zasady}
 Typy zarzutów:
@@ -936,21 +954,27 @@ Odrzuć zarzut, gdy opiera się na Twojej albo kontrolera wiedzy technicznej spo
 wszystkich tur przed kwotą. Gdy klient wykonał kroki, a usterka została, widełki ze zdaniem o wiążącej wycenie są poprawne.
 
 Zwróć WYŁĄCZNIE JSON, po jednym wpisie na każdy zarzut:
-{"wyniki": [{"nr": numer zarzutu, "potwierdzony": true albo false, "dlaczego": "jedno lub dwa krótkie zdania po polsku: co jest nie tak i jak powinno być, a przy odrzuceniu powód odrzucenia"}]}`
+{"wyniki": [{"nr": numer zarzutu, "potwierdzony": true albo false, "typ": "właściwy typ z listy", "dlaczego": "jedno lub dwa krótkie zdania po polsku: co jest nie tak i jak powinno być, a przy odrzuceniu powód odrzucenia"}]}`
 }
 
-/** Zostają zarzuty potwierdzone, z opisem sprawdzającego. Zarzut bez wyniku zostaje bez zmian. */
+/** Zostają zarzuty potwierdzone, z typem i opisem od sprawdzającego. Zarzut bez wyniku zostaje bez zmian. */
 export function zastosujSprawdzenie(problemy: ZnalezionyProblem[], wyniki: unknown): ZnalezionyProblem[] {
   const lista = Array.isArray(wyniki) ? wyniki : []
   return problemy.flatMap((p, i) => {
     const w = lista.find((x: any) => Number(x?.nr) === i + 1) as any
     if (!w || typeof w.potwierdzony !== 'boolean') return [p]
     if (!w.potwierdzony) return []
-    return [{ ...p, dlaczego: String(w.dlaczego || p.dlaczego).slice(0, 300) }]
+    const typ = normalizujTyp(w.typ)
+    return [{
+      ...p,
+      typ: typ in ALERTY ? (typ as TypAlertu) : p.typ,
+      dlaczego: String(w.dlaczego || p.dlaczego).slice(0, 300),
+    }]
   })
 }
 
-async function sprawdzZarzuty(tury: Tura[], problemy: ZnalezionyProblem[]): Promise<ZnalezionyProblem[]> {
+/** Zwraca zarzuty po sprawdzeniu albo null, gdy sprawdzenie się nie udało. */
+async function sprawdzZarzuty(tury: Tura[], problemy: ZnalezionyProblem[]): Promise<ZnalezionyProblem[] | null> {
   if (problemy.length === 0) return problemy
   const lista = problemy
     .map((p, i) => `${i + 1}. [${p.typ}] tura ${p.tura}: ${p.dlaczego}\n   Cytat: „${p.cytat}"`)
@@ -970,9 +994,8 @@ async function sprawdzZarzuty(tury: Tura[], problemy: ZnalezionyProblem[]): Prom
       console.log(`Sprawdzenie zarzutów: odrzucono ${problemy.length - zostaja.length} z ${problemy.length}`)
     return zostaja
   } catch (error: any) {
-    // Awaria sprawdzenia nie może schować prawdziwej wpadki: zarzuty idą dalej bez filtra.
     console.error('❌ Sprawdzenie zarzutów nie powiodło się:', error?.message || error)
-    return problemy
+    return null
   }
 }
 
@@ -1004,12 +1027,22 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
     const wiadomosciKlienta = tury.map((t) => t.user_message || '')
     const wycenaPoZasadach = wycenaZgodnaZZasadami(odpowiedzi, wiadomosciKlienta)
 
-    const znane = (Array.isArray(parsed.problemy) ? parsed.problemy : [])
+    const znane: any[] = (Array.isArray(parsed.problemy) ? parsed.problemy : [])
       .filter((p: any) => p && typeof p.typ === 'string')
       .map((p: any) => ({ ...p, typ: normalizujTyp(p.typ) }))
       .filter((p: any) => (p.typ as TypAlertu) in ALERTY)
       .map((p: any) => przepiszZarzutOBrakuHasla(p, odpowiedzi))
-    const przyjete = znane
+    const naZarzut = (p: any): ZnalezionyProblem => ({
+      typ: p.typ as TypAlertu,
+      waga: Math.min(1, Math.max(0, Number(p.waga) || 0)),
+      tura: Math.max(1, Number(p.tura) || 1),
+      cytat: String(p.cytat || '').slice(0, 200),
+      dlaczego: String(p.dlaczego || '').slice(0, 300),
+    })
+    // Bramki w kodzie działają tylko wtedy, gdy drugi etap zawiedzie. Puszczone przed nim chowały prawdziwe
+    // wpadki: oceniający źle nazywał typ, bramka odrzucała zarzut i sprawdzający go nie widział
+    // (11.12.2026, odesłanie klienta na telefon po plik systemu zgłoszone jako „zaprzeczenie").
+    const przezBramki = () => znane
       .filter((p: any) => p.typ !== 'wycena_przedwczesnie' || (bylaKwota && !wycenaPoZasadach))
       .filter((p: any) => zarzutMaPokrycie(p.typ, `${p.dlaczego || ''} ${p.cytat || ''}`, tekstAsystenta))
       .filter((p: any) =>
@@ -1020,17 +1053,7 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
         p.typ, String(p.dlaczego || ''), String(p.cytat || ''), Number(p.tura), odpowiedzi, wiadomosciKlienta))
       .filter((p: any) => zaprzeczenieMaPodstawe(p.typ, String(p.cytat || ''), odpowiedzi))
       .filter((p: any) => kosztTransportuMaPodstawe(p.typ, odpowiedzi))
-
-    const zgloszone: ZnalezionyProblem[] = przyjete
-      .map((p: any) => ({
-        typ: p.typ as TypAlertu,
-        waga: Math.min(1, Math.max(0, Number(p.waga) || 0)),
-        tura: Math.max(1, Number(p.tura) || 1),
-        cytat: String(p.cytat || '').slice(0, 200),
-        dlaczego: String(p.dlaczego || '').slice(0, 300),
-      }))
-
-    const problemy = await sprawdzZarzuty(tury, zgloszone)
+    const problemy = (await sprawdzZarzuty(tury, znane.map(naZarzut))) ?? przezBramki().map(naZarzut)
     const odrzucono = problemy.length < znane.length
 
     // Oceniający mógł zgłosić ten sam błąd, więc dokładamy tylko turę bez zarzutu „bledne_dane".
