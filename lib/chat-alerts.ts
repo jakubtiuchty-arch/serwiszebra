@@ -186,6 +186,8 @@ CZEGO NIE ZGŁASZAĆ — to są twarde filtry, zastosuj je do KAŻDEGO problemu,
    albo że wyjątek obowiązuje, to nie jest problem — niezależnie od tego, jak wygląda na pierwszy rzut oka.
 4. OPŁATA 99 ZŁ NETTO ZA DIAGNOSTYKĘ przy rezygnacji i zdanie o bezpłatnej diagnostyce przy akceptacji
    naprawy to nie są kwoty za naprawę. Same z siebie nigdy nie są podstawą do „wycena_przedwczesnie".
+5. CENA CZĘŚCI ZE SKLEPU (nazwa albo numer części, cena, link do sklepu) to cena towaru, a nie naprawy.
+   Zdanie o wiążącej wycenie jej nie dotyczy i żadne kroki diagnostyczne nie są przed nią potrzebne.
 
 Zwróć WYŁĄCZNIE JSON:
 {
@@ -860,11 +862,11 @@ export function doTranskryptu(tekst: string | null | undefined, limit: number): 
     .slice(0, limit)
 }
 
-export function zbudujTranskrypt(tury: Tura[]): string {
+export function zbudujTranskrypt(tury: Tura[], limitKlienta = 900, limitAsystenta = 1800): string {
   return tury
     .map((t, i) => {
       const ocena = t.user_rating === -1 ? '  [klient ocenił tę odpowiedź na minus]' : ''
-      return `Klient: ${doTranskryptu(t.user_message, 900)}\nAsystent (tura ${i + 1}): ${doTranskryptu(t.ai_response, 1800)}${ocena}`
+      return `Klient: ${doTranskryptu(t.user_message, limitKlienta)}\nAsystent (tura ${i + 1}): ${doTranskryptu(t.ai_response, limitAsystenta)}${ocena}`
     })
     .join('\n\n')
 }
@@ -895,6 +897,83 @@ export function bledyPewne(odpowiedzi: string[]): ZnalezionyProblem[] {
     }
   })
   return wynik
+}
+
+/**
+ * Drugi etap: każdy zarzut oceniającego sprawdza mocniejszy model, zanim trafi do bazy i do maila.
+ *
+ * gpt-4o-mini podaje pewność 1,0 także wtedy, gdy zarzutowi przeczy zacytowane przez niego zdanie.
+ * 11.12.2026 (TC21, skaner gaśnie po chwili): asystent przeszedł sześć kroków diagnostycznych, podał widełki
+ * ze zdaniem o wiążącej wycenie, a mail zarzucił mu brak kroków i brak tego zdania, oba z pewnością 100%.
+ * Bramki w kodzie wyłapują tylko znane wcześniej wzory, więc każda nowa rozmowa mogła trafić w lukę.
+ *
+ * Sprawdzający nie szuka nowych błędów, tylko rozstrzyga gotową listę. Wołamy go wyłącznie przy rozmowach
+ * z zarzutem, więc koszt jest mały. Widzi też dłuższe wypowiedzi niż oceniający: zarzut „brakuje zdania X"
+ * wolno potwierdzić tylko na pełnej odpowiedzi.
+ */
+const MODEL_SPRAWDZAJACY = 'gpt-5.5'
+
+export function zbudujPromptSprawdzenia(): string {
+  const zasady = PROMPT.slice(PROMPT.indexOf('Zasady, które obowiązują asystenta:'), PROMPT.indexOf('Zwróć WYŁĄCZNIE JSON'))
+  const typy = (Object.entries(ALERTY) as [TypAlertu, DefinicjaAlertu][]).map(([k, v]) => `- ${k}: ${v.opis}`).join('\n')
+  return `Sprawdzasz zarzuty, które automatyczny kontroler postawił asystentowi czatu serwisu urządzeń Zebra.
+Kontroler często się myli. Dostajesz całą rozmowę i listę zarzutów. Dla każdego zarzutu rozstrzygnij, czy jest prawdziwy.
+Nie szukaj nowych błędów.
+
+${zasady}
+Typy zarzutów:
+${typy}
+
+Potwierdź zarzut tylko wtedy, gdy spełnione są WSZYSTKIE warunki:
+1. Asystent naprawdę to napisał (albo naprawdę pominął) we wskazanej turze. Przeczytaj całą turę i tury wcześniejsze.
+2. Potrafisz wskazać konkretną zasadę z listy wyżej, którą to łamie, albo zdanie samego asystenta, któremu to przeczy.
+3. Żaden wyjątek z zasad ani z opisu typu nie obejmuje tej sytuacji. Prośba klienta o wymianę nazwanej części,
+   na przykład wyświetlacza, baterii albo głowicy, to prośba o naprawę: widełki od razu są wtedy poprawne.
+4. Błąd mógł zaszkodzić klientowi: wprowadzić go w błąd, narazić na koszt albo zostawić bez pomocy.
+
+Odrzuć zarzut, gdy opiera się na Twojej albo kontrolera wiedzy technicznej spoza zasad, na słowach „może", „mogłoby",
+„powinien był zaznaczyć", na stylu odpowiedzi albo na tym, że dało się odpowiedzieć lepiej. Kroki diagnostyczne licz ze
+wszystkich tur przed kwotą. Gdy klient wykonał kroki, a usterka została, widełki ze zdaniem o wiążącej wycenie są poprawne.
+
+Zwróć WYŁĄCZNIE JSON, po jednym wpisie na każdy zarzut:
+{"wyniki": [{"nr": numer zarzutu, "potwierdzony": true albo false, "dlaczego": "jedno lub dwa krótkie zdania po polsku: co jest nie tak i jak powinno być, a przy odrzuceniu powód odrzucenia"}]}`
+}
+
+/** Zostają zarzuty potwierdzone, z opisem sprawdzającego. Zarzut bez wyniku zostaje bez zmian. */
+export function zastosujSprawdzenie(problemy: ZnalezionyProblem[], wyniki: unknown): ZnalezionyProblem[] {
+  const lista = Array.isArray(wyniki) ? wyniki : []
+  return problemy.flatMap((p, i) => {
+    const w = lista.find((x: any) => Number(x?.nr) === i + 1) as any
+    if (!w || typeof w.potwierdzony !== 'boolean') return [p]
+    if (!w.potwierdzony) return []
+    return [{ ...p, dlaczego: String(w.dlaczego || p.dlaczego).slice(0, 300) }]
+  })
+}
+
+async function sprawdzZarzuty(tury: Tura[], problemy: ZnalezionyProblem[]): Promise<ZnalezionyProblem[]> {
+  if (problemy.length === 0) return problemy
+  const lista = problemy
+    .map((p, i) => `${i + 1}. [${p.typ}] tura ${p.tura}: ${p.dlaczego}\n   Cytat: „${p.cytat}"`)
+    .join('\n')
+  try {
+    const odp = await getOpenAI().chat.completions.create({
+      model: MODEL_SPRAWDZAJACY,
+      max_completion_tokens: 6000,
+      response_format: { type: 'json_object' },
+      messages: [
+        { role: 'system', content: zbudujPromptSprawdzenia() },
+        { role: 'user', content: `ROZMOWA:\n${zbudujTranskrypt(tury, 3000, 6000)}\n\nZARZUTY:\n${lista}` },
+      ],
+    })
+    const zostaja = zastosujSprawdzenie(problemy, JSON.parse(odp.choices[0]?.message?.content || '{}').wyniki)
+    if (zostaja.length < problemy.length)
+      console.log(`Sprawdzenie zarzutów: odrzucono ${problemy.length - zostaja.length} z ${problemy.length}`)
+    return zostaja
+  } catch (error: any) {
+    // Awaria sprawdzenia nie może schować prawdziwej wpadki: zarzuty idą dalej bez filtra.
+    console.error('❌ Sprawdzenie zarzutów nie powiodło się:', error?.message || error)
+    return problemy
+  }
 }
 
 export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
@@ -942,7 +1021,7 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
       .filter((p: any) => zaprzeczenieMaPodstawe(p.typ, String(p.cytat || ''), odpowiedzi))
       .filter((p: any) => kosztTransportuMaPodstawe(p.typ, odpowiedzi))
 
-    const problemy: ZnalezionyProblem[] = przyjete
+    const zgloszone: ZnalezionyProblem[] = przyjete
       .map((p: any) => ({
         typ: p.typ as TypAlertu,
         waga: Math.min(1, Math.max(0, Number(p.waga) || 0)),
@@ -951,11 +1030,14 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
         dlaczego: String(p.dlaczego || '').slice(0, 300),
       }))
 
+    const problemy = await sprawdzZarzuty(tury, zgloszone)
+    const odrzucono = problemy.length < znane.length
+
     // Oceniający mógł zgłosić ten sam błąd, więc dokładamy tylko turę bez zarzutu „bledne_dane".
     for (const b of bledyPewne(odpowiedzi))
       if (!problemy.some((p) => p.typ === b.typ && p.tura === b.tura)) problemy.push(b)
 
-    return { kategoria, ocena: ocenaPoBramce(ocena, przyjete.length < znane.length), problemy }
+    return { kategoria, ocena: ocenaPoBramce(ocena, odrzucono), problemy }
   } catch (error: any) {
     console.error('❌ Ocena rozmowy nie powiodła się:', error?.message || error)
     return null

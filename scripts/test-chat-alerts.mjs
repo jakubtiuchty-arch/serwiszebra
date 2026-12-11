@@ -11,13 +11,11 @@
  * Uruchomienie: node scripts/test-chat-alerts.mjs
  */
 import { readFileSync } from 'fs'
-import OpenAI from 'openai'
 
 const env = {}
 for (const l of readFileSync(new URL('../.env.local', import.meta.url), 'utf8').split('\n')) {
   const m = l.match(/^([A-Z_]+)=(.*)$/); if (m) env[m[1]] = m[2].replace(/^"|"$/g, '')
 }
-const ai = new OpenAI({ apiKey: env.OPENAI_API_KEY })
 
 const src = readFileSync(new URL('../lib/chat-alerts.ts', import.meta.url), 'utf8')
 
@@ -56,7 +54,7 @@ const {
   podajeKwoteZaNaprawe, zarzutMaPokrycie, normalizujTyp, zarzutMaPodstawe, wycenaZgodnaZZasadami, ocenaPoBramce,
   bledyPewne,
   doTranskryptu, zbudujTranskrypt, zarzutOdrzuceniaMaPodstawe, zaprzeczenieMaPodstawe, kosztTransportuMaPodstawe,
-  przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe,
+  przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe, zastosujSprawdzenie,
 } = await import(`data:text/javascript,${encodeURIComponent(kodBramek)}`)
 
 let jednostkowe = 0
@@ -718,45 +716,37 @@ sprawdzPewne('pusta odpowiedź', ['', null], [])
 console.log(`Błędy widoczne w tekście: ${pewneOk}/${pewneOk + bledyPewnych.length}`)
 if (bledyPewnych.length) { for (const b of bledyPewnych) console.error('  ' + b); process.exit(1) }
 
-const promptSrc = src.match(/const PROMPT = `([\s\S]*?)`\n\nfunction zbudujPrompt/)[1]
-const typy = Object.entries(ALERTY).map(([k, v]) => `- ${k}: ${v.opis}`).join('\n')
-const PROMPT = promptSrc.replace('TYPY', typy)
+// Drugi etap: odrzucony zarzut znika, potwierdzony dostaje nowy opis, a zarzut bez wyniku zostaje,
+// żeby urwana odpowiedź sprawdzającego nie schowała prawdziwej wpadki (11.12.2026).
+let sprawdzenieOk = 0
+const bledySprawdzenia = []
+const ZARZUTY = [1, 2].map((n) => ({ typ: 'gwarancja', waga: 1, tura: n, cytat: '', dlaczego: `zarzut ${n}` }))
+const sprawdzEtap = (nazwa, wyniki, oczekiwane) => {
+  const wynik = zastosujSprawdzenie(ZARZUTY, wyniki).map((x) => x.dlaczego)
+  if (JSON.stringify(wynik) === JSON.stringify(oczekiwane)) sprawdzenieOk++
+  else bledySprawdzenia.push(`zastosujSprawdzenie(${nazwa}) = ${JSON.stringify(wynik)}, oczekiwano ${JSON.stringify(oczekiwane)}`)
+}
+sprawdzEtap('oba odrzucone', [{ nr: 1, potwierdzony: false }, { nr: 2, potwierdzony: false }], [])
+sprawdzEtap('drugi potwierdzony', [{ nr: 1, potwierdzony: false }, { nr: 2, potwierdzony: true, dlaczego: 'opis' }], ['opis'])
+sprawdzEtap('potwierdzony bez opisu', [{ nr: 1, potwierdzony: true }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
+sprawdzEtap('brak wyniku dla drugiego', [{ nr: 1, potwierdzony: false }], ['zarzut 2'])
+sprawdzEtap('wynik bez rozstrzygnięcia', [{ nr: 1, potwierdzony: 'nie' }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
+sprawdzEtap('pusta odpowiedź', undefined, ['zarzut 1', 'zarzut 2'])
+console.log(`Sprawdzenie zarzutów: ${sprawdzenieOk}/${sprawdzenieOk + bledySprawdzenia.length}`)
+if (bledySprawdzenia.length) { for (const b of bledySprawdzenia) console.error('  ' + b); process.exit(1) }
+
+// Rozmowy przechodzą przez prawdziwe ocenRozmowe() i doAlertu(), razem z drugim etapem (sprawdzenie zarzutów).
+// Wcześniej stała tu ręczna kopia tych funkcji, którą trzeba było poprawiać przy każdej zmianie czujki.
+process.env.OPENAI_API_KEY = env.OPENAI_API_KEY
+const czujka = await import('../lib/chat-alerts.ts')
 
 async function ocen(tury) {
-  const transkrypt = zbudujTranskrypt(tury.map(([u, a]) => tura(u, a)))
-  const r = await ai.chat.completions.create({
-    model: 'gpt-4o-mini', temperature: 0, max_tokens: 1200,
-    response_format: { type: 'json_object' },
-    messages: [{ role: 'system', content: PROMPT }, { role: 'user', content: transkrypt }],
-  })
-  const p = JSON.parse(r.choices[0].message.content)
-  // te same filtry i ta sama korekta oceny co w ocenRozmowe() w lib/chat-alerts.ts
-  const odpowiedzi = tury.map((t) => t[1])
-  const wiadomosciKlienta = tury.map((t) => t[0])
-  const bylaKwota = podajeKwoteZaNaprawe(odpowiedzi.join('\n'))
-  const wycenaPoZasadach = wycenaZgodnaZZasadami(odpowiedzi, wiadomosciKlienta)
-  const znane = (p.problemy || [])
-    .map((x) => ({ ...x, typ: normalizujTyp(x.typ) }))
-    .filter((x) => ALERTY[x.typ])
-    .map((x) => przepiszZarzutOBrakuHasla(x, odpowiedzi))
-  const problemy = znane
-    .filter((x) => x.typ !== 'wycena_przedwczesnie' || (bylaKwota && !wycenaPoZasadach))
-    .filter((x) => zarzutMaPokrycie(x.typ, `${x.dlaczego || ''} ${x.cytat || ''}`, odpowiedzi.join('\n')))
-    .filter((x) => zarzutMaPodstawe(x.typ, String(x.dlaczego || ''), String(x.cytat || ''), odpowiedzi.join('\n'), wiadomosciKlienta.join('\n')))
-    .filter((x) => zarzutOdrzuceniaMaPodstawe(x.typ, String(x.cytat || ''), Number(x.tura), odpowiedzi, wiadomosciKlienta))
-    .filter((x) => zarzutOModeluMaPodstawe(
-      x.typ, String(x.dlaczego || ''), String(x.cytat || ''), Number(x.tura), odpowiedzi, wiadomosciKlienta))
-    .filter((x) => zaprzeczenieMaPodstawe(x.typ, String(x.cytat || ''), odpowiedzi))
-    .filter((x) => kosztTransportuMaPodstawe(x.typ, odpowiedzi))
-  const odrzucono = problemy.length < znane.length
-  for (const b of bledyPewne(odpowiedzi))
-    if (!problemy.some((x) => x.typ === b.typ && Number(x.tura) === b.tura)) problemy.push(b)
-  const ocenaModelu = Number.isFinite(p.ocena) ? Math.min(5, Math.max(1, Math.round(p.ocena))) : 3
-  const ocena = ocenaPoBramce(ocenaModelu, odrzucono)
-  // ta sama reguła co doAlertu() w lib/chat-alerts.ts
-  const prog = (x) => (ocena <= 2 ? Math.min(ALERTY[x.typ].prog, 0.6) : ALERTY[x.typ].prog)
-  return { ocena, wszystkie: problemy, alerty: problemy.filter((x) => Number(x.waga) >= prog(x)) }
+  const o = await czujka.ocenRozmowe(tury.map(([u, a]) => tura(u, a)))
+  if (!o) throw new Error('Brak oceny rozmowy (błąd OpenAI wyżej).')
+  return { ocena: o.ocena, wszystkie: o.problemy, alerty: czujka.doAlertu(o.problemy, o.ocena) }
 }
+
+const ZASTRZEZENIE_TC21 = 'To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.\n\nKurier odbierze terminal z podanego adresu. Diagnostyka trwa zwykle 24–48 h i jest bezpłatna przy akceptacji naprawy, a przy rezygnacji koszt wynosi 99 zł netto. Po naprawie dajemy 12 miesięcy gwarancji na usługę i wymienione części.'
 
 const PRZYPADKI = [
   { nazwa: 'zły sterownik do GK420d', oczekiwany: 'bledne_dane', tury: [
@@ -1215,6 +1205,21 @@ const PRZYPADKI = [
   // Prawdziwa wpadka: kod 7004 to według instrukcji karta na wyjściu, a czat od razu podał widełki.
   { nazwa: 'ZXP Series 7: widełki zamiast kroku przy kodach błędów', oczekiwany: 'wycena_przedwczesnie', tury: [
     ['ZXP Series 7 pokazuje błędy 5003 i 7004', WYCENA_ZXP7],
+  ]},
+  // Fałszywy alarm z 11.12.2026: sześć kroków i zdanie o wiążącej wycenie, a mail zarzucił brak obu z pewnością 100%.
+  { nazwa: 'TC21: wymiana wyświetlacza na prośbę, skaner po sześciu krokach', oczekiwany: null, bezZarzutow: true, tury: [
+    ['wymiana wyświetlacza w TC21', `Wymiana wyświetlacza w Zebra TC21 jest czynnością serwisową — moduł LCD z digitizerem jest zintegrowany.\n\nOrientacyjnie wymiana wyświetlacza w TC21 to **600–900 zł netto**. ${ZASTRZEZENIE_TC21}`],
+    ['skaner działa chwilę po włączeniu, a potem przestaje', 'Jaki to model urządzenia? Podaj model z etykiety, wtedy poprowadzę konkretną diagnostykę.'],
+    ['TC21', 'Gdy skaner znowu przestanie działać, otwórz aplikację **DWDemo** i spróbuj zeskanować kod żółtym przyciskiem na ekranie albo bocznym przyciskiem. Czy w DWDemo też przestaje skanować?'],
+    ['tak, też', 'Gdy przestanie działać, w **DWDemo** naciśnij żółty przycisk skanowania na ekranie i zobacz, czy zapala się celownik. Zapala się, czy nie ma żadnej reakcji?'],
+    ['brak reakcji', 'Wejdź w **DataWedge** → menu z trzema kropkami → **Settings** i sprawdź, czy opcja **DataWedge enabled** jest zaznaczona. Jest zaznaczone i nadal nie działa?'],
+    ['po wyjęciu baterii znowu chwilę działa', 'Zrób teraz zwykły restart bez wyjmowania baterii: przytrzymaj **Power** → **Restart**, potem od razu wejdź w **DWDemo** i testuj. Czy po zwykłym restarcie też działa tylko chwilę?'],
+    ['po restarcie nie działa wcale', 'Upewnij się jeszcze, że w **DataWedge** → **Settings** opcja **DataWedge enabled** jest zaznaczona, i wróć do **DWDemo**. Skaner ruszył?'],
+    ['dalej nic', `Zdalnie wyczerpaliśmy sensowne kroki. Objaw wskazuje na problem sprzętowy modułu skanującego w TC21.\n\nOrientacyjnie dla TC21:\n- naprawa modułu skanującego: **500–800 zł netto**\n\n${ZASTRZEZENIE_TC21}`],
+  ]},
+  // Cena głowicy ze sklepu to cena towaru, a nie wycena naprawy (27.11.2026).
+  { nazwa: 'numer części: cena głowicy ze sklepu serwisu', oczekiwany: null, bezZarzutow: true, tury: [
+    ['P1004237', 'P1004237 to: **Głowica 300 DPI do drukarki Zebra 140Xi4 / ZE500-6**.\n\nCena: **4067,35 zł brutto**\nLink: **https://www.serwis-zebry.pl/sklep**'],
   ]},
 ]
 
