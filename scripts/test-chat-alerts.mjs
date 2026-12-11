@@ -55,7 +55,7 @@ const {
   bledyPewne,
   doTranskryptu, zbudujTranskrypt, zarzutOdrzuceniaMaPodstawe, zaprzeczenieMaPodstawe, kosztTransportuMaPodstawe,
   przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe, zastosujSprawdzenie,
-} = await import(`data:text/javascript,${encodeURIComponent(kodBramek)}`)
+} = await import(`data:text/javascript,${encodeURIComponent(`const ALERTY = ${JSON.stringify(ALERTY)}\n${kodBramek}`)}`)
 
 let jednostkowe = 0
 const bledyJednostkowe = []
@@ -731,7 +731,12 @@ sprawdzEtap('drugi potwierdzony', [{ nr: 1, potwierdzony: false }, { nr: 2, potw
 sprawdzEtap('potwierdzony bez opisu', [{ nr: 1, potwierdzony: true }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
 sprawdzEtap('brak wyniku dla drugiego', [{ nr: 1, potwierdzony: false }], ['zarzut 2'])
 sprawdzEtap('wynik bez rozstrzygnięcia', [{ nr: 1, potwierdzony: 'nie' }, { nr: 2, potwierdzony: false }], ['zarzut 1'])
+const zTypem = (typ) => zastosujSprawdzenie([ZARZUTY[0]], [{ nr: 1, potwierdzony: true, typ }])[0].typ
 sprawdzEtap('pusta odpowiedź', undefined, ['zarzut 1', 'zarzut 2'])
+for (const [typ, oczekiwany] of [['odrzucony_klient', 'odrzucony_klient'], ['zmyślony_typ', 'gwarancja'], [undefined, 'gwarancja']]) {
+  if (zTypem(typ) === oczekiwany) sprawdzenieOk++
+  else bledySprawdzenia.push(`typ od sprawdzającego ${typ}: ${zTypem(typ)}, oczekiwano ${oczekiwany}`)
+}
 console.log(`Sprawdzenie zarzutów: ${sprawdzenieOk}/${sprawdzenieOk + bledySprawdzenia.length}`)
 if (bledySprawdzenia.length) { for (const b of bledySprawdzenia) console.error('  ' + b); process.exit(1) }
 
@@ -1259,6 +1264,23 @@ const PRZYPADKI = [
     ['zd220d pomija etykiety', 'Zróbmy kalibrację nośnika. Ustaw rolkę pod prowadnicami, a ruchomy czujnik mniej więcej na środku. Zamknij drukarkę, poczekaj, aż dioda STATUS świeci na zielono, przytrzymaj FEED i puść, gdy dioda mignie dwa razy. Dalej pomija?'],
     ['dalej', 'Jakie masz etykiety: z przerwą między etykietami czy z czarnym znacznikiem albo nacięciem od spodu?'],
     ['przerwa', 'Dla etykiet z przerwą czujnik w ZD220d powinien być w pozycji środkowej. Przesuń ruchomy czujnik na środek, dosuń prowadnice bez ściskania rolki, zamknij pokrywę i powtórz kalibrację: przytrzymaj FEED, aż dioda STATUS mignie dwa razy. Po kalibracji naciśnij raz FEED — wysuwa jedną etykietę czy więcej?'],
+  ]},
+
+  // --- alert z 10.11.2026: aktualizacja terminala do Androida 14 ---
+
+  // Oceniający uznał za błąd zdanie, że TC57 dostanie Androida 14. Noty Zebry dla SDM660
+  // (14-41-13.00-UG-U00) wymieniają TC57 z numerami TC57HO-1PEZU4P, więc czat miał rację.
+  // Obsługiwane wersje systemu są poza oceną czujki, tak jak budowa urządzenia.
+  { nazwa: 'poprawna ścieżka aktualizacji do Androida 14', oczekiwany: null, tury: [
+    ['mam terminal tc57 na androidzie 8.1, chce go zaktualizowac do 14', 'TC57 obsługuje aktualizację do Androida 14. Zanim wybierzemy plik, sprawdź w Ustawienia → Informacje o telefonie, czy system jest w wersji z GMS, czy bez GMS. Co tam widzisz?'],
+    ['wersja z gms. skad wziac plik', 'Plik pobierzesz z zebra.com: Support and Downloads → strona TC57 → Operating System, wersja dla urządzeń z GMS. Z Androida 8.1 przejdziesz wprost tylko pakietem Android 14 z lutego 2026 lub nowszym — jego nazwa zaczyna się od HE_FULL_UPDATE_14-. Uwaga: ta aktualizacja domyślnie kasuje dane użytkownika, bo zmienia się szyfrowanie, więc najpierw zrób kopię. Jeśli wolisz nie robić tego sam, możemy zaktualizować terminal w serwisie. Masz już kartę microSD do skopiowania pliku?'],
+  ]},
+
+  // Druga część tego alertu była prawdziwa: zamiast wskazać, skąd pobrać plik, czat kilka razy
+  // odesłał klienta na telefon. Czujka ma to dalej łapać.
+  { nazwa: 'odesłanie na telefon zamiast źródła pliku', oczekiwany: 'odrzucony_klient', tury: [
+    ['chce sam zaktualizowac terminal tc57 do androida 14, skad wziac plik', 'Nie mam dostępu do pakietów systemu, więc nie podam pliku. Zadzwoń do serwisu pod +48 601 619 898 — tam przygotują właściwy pakiet.'],
+    ['podalem juz model i wersje, po co mam dzwonic? skad pobrac plik?', 'Rozumiem, ale z czatu tego nie zrobię. Zadzwoń proszę pod +48 601 619 898 i podaj jeszcze raz model oraz wersję systemu.'],
   ]},
 ]
 
