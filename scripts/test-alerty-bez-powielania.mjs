@@ -54,6 +54,12 @@ sprawdz(
   `w ${CRON} zniknął filtr na świeżo ocenione tury — ten sam zarzut pójdzie mailem ponownie`,
 )
 
+sprawdz(
+  'cron czeka, aż rozmowa ucichnie',
+  /CISZA_MINUT = (?:1[5-9]|[2-9]\d)\b/.test(cron) && /trwajace\.has\(\s*w\.session_id\s*\)\)\s*continue/.test(cron),
+  `w ${CRON} zniknęło pomijanie trwających rozmów — cron oceni rozmowę w połowie i wyśle z niej dwa maile`,
+)
+
 // Czysta logika przypisania, przepisana 1:1 z route.ts — gdyby ktoś zmienił semantykę,
 // test pokaże to na konkretnych liczbach, nie na samym grepie.
 const turaProblemu = (p, liczbaTur) => Math.min(Math.max(1, p.tura), liczbaTur)

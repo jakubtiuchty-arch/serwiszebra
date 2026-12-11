@@ -19851,7 +19851,7 @@ Zależy od stanu urządzenia. **Warto naprawić:** terminal <3 lata, tylko probl
 Znajdziesz tu błędy podzielone na kategorie:
 - **4xxx** – problemy z kartami (zacięcia, podawanie)
 - **5xxx** – problemy z taśmą (ribbon)
-- **7xxx** – błędy sprzętowe (głowica, mechanika)
+- **7xxx** – mechanizm drukarki: podawanie i wyjście karty, pokrywa, flipper, głowica. Część usuniesz samodzielnie, np. 7004 (karta utknęła na wyjściu) i 7008 (otwarta pokrywa)
 - **9xxx** – błędy kodowania (mag stripe, smart card)
 - **17xxx** – błędy laminatora
 
@@ -19863,7 +19863,7 @@ Znajdziesz tu błędy podzielone na kategorie:
 |-----------|---------|------------------------|
 | **5001** | Brak taśmy (Out of Ribbon) | [→ Sekcja taśmy](#bledy-5xxx-problemy-z-tasma-ribbon) |
 | **4003** | Zacięcie karty (Card Jam) | [→ Sekcja kart](#bledy-4xxx-problemy-z-kartami) |
-| **7003** | Błąd kabla głowicy | [→ Sekcja sprzętu](#bledy-7xxx-bledy-sprzetowe) |
+| **7003** | Błąd kabla głowicy | [→ Sekcja mechanizmu](#bledy-7xxx-mechanizm-drukarki-i-glowica) |
 | **9001** | Błąd odczytu mag stripe | [→ Sekcja kodowania](#bledy-9xxx-bledy-kodowania-magnetycznego) |
 
 ---
@@ -20002,7 +20002,7 @@ Znajdziesz tu błędy podzielone na kategorie:
 
 ---
 
-## Błędy 7xxx – Błędy sprzętowe
+## Błędy 7xxx – Mechanizm drukarki i głowica
 
 ### ⚠️ Error 7003: PRINTHEAD CABLE ERROR
 
@@ -26273,9 +26273,9 @@ Wolisz instrukcję na wideo (3:01)? Pokazujemy po kolei: który sterownik wybra�
 
 ## Najważniejsze fakty (statystyki)
 
-- Najczęstszy błąd to zły sterownik: drukarki sprzed Link-OS (GK420, GC420, GT800, LP/TLP 2844) potrzebują **ZDesigner v5**, a nie v10
+- Najczęstszy błąd to zły sterownik: drukarki GK420, GC420, GT800 i LP/TLP 2844 potrzebują **ZDesigner v5**, a nie v10
 - Microsoft w opisie aktualizacji **KB5055528** nie podaje problemów z drukarkami — jeśli drukarka przestała działać po aktualizacji, zrób czystą reinstalację sterownika (punkt 6)
-- **ZDesigner v10** to zalecany sterownik dla Windows 11 (w tym 24H2) dla drukarek Link-OS; modele sprzed Link-OS obsługuje **ZDesigner v5**
+- **ZDesigner v10** to zalecany sterownik dla Windows 11 (w tym 24H2) dla drukarek serii ZD, ZT, ZQ i ZC, także dla ZT210, ZT220 i ZT230; starsze modele GK, GC, GT800 i LP/TLP 28xx obsługuje **ZDesigner v5**
 - Instalacja trwa **2-5 minut** przy połączeniu USB
 
 ---
@@ -26341,10 +26341,10 @@ Zebra oferuje **dwa główne typy sterowników**:
 | Seria | Modele |
 |-------|--------|
 | **Desktop** | ZD220, ZD230, ZD420, ZD421, ZD620, ZD621 |
-| **Industrial** | ZT230, ZT410, ZT411, ZT420, ZT421, ZT510, ZT610, ZT620 |
+| **Industrial** | ZT210, ZT220, ZT230, ZT231, ZT410, ZT411, ZT420, ZT421, ZT510, ZT610, ZT620 |
 | **Mobile** | ZQ310, ZQ320, ZQ510, ZQ520, ZQ610, ZQ620, ZQ630 |
 
-**ZDesigner v10 NIE obsługuje** modeli sprzed Link-OS — dla nich pobierz [ZDesigner v5](/api/downloads/zdesigner-v5):
+**ZDesigner v10 NIE obsługuje** tylko tych starszych modeli — dla nich pobierz [ZDesigner v5](/api/downloads/zdesigner-v5):
 
 | Seria | Modele |
 |-------|--------|

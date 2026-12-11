@@ -26,6 +26,12 @@ const ALERT_EMAIL = 'jakub.tiuchty@takma.com.pl'
 const ADMIN_URL = 'https://www.serwis-zebry.pl/admin/zle-odpowiedzi'
 const OKNO_GODZIN = 48
 const MAX_ROZMOW = 12
+/**
+ * Oceniamy dopiero rozmowę, w której od tylu minut nikt nic nie napisał. Wcześniej cron trafiał w środek
+ * rozmowy: oceniał ją bez zakończenia, a potem jeszcze raz w całości, więc z jednej rozmowy szły dwa maile
+ * (11.12.2026, TC21).
+ */
+const CISZA_MINUT = 20
 
 /**
  * Ruch testowy pomijamy, żeby czujka nie alarmowała o rozmowach, które sami wygenerowaliśmy.
@@ -65,9 +71,15 @@ export async function GET(req: NextRequest) {
     }
 
     const sesje: string[] = []
+    const trwajace = new Set<string>()
+    const granicaCiszy = Date.now() - CISZA_MINUT * 60 * 1000
     let pominietych = 0
     for (const w of nieocenione || []) {
       if (!w.session_id) continue
+      // Wiersze idą od najnowszego, a najnowsza tura nigdy nie ma jeszcze oceny, więc pierwszy
+      // wiersz sesji pokazuje, kiedy klient odezwał się ostatnio.
+      if (new Date(w.created_at).getTime() > granicaCiszy) trwajace.add(w.session_id)
+      if (trwajace.has(w.session_id)) continue
       if (POMIN_SESJE.test(w.session_id)) { pominietych++; continue }
       if (!sesje.includes(w.session_id)) sesje.push(w.session_id)
       if (sesje.length >= MAX_ROZMOW) break
