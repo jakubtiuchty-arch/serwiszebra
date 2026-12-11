@@ -19820,7 +19820,7 @@ Zależy od stanu urządzenia. **Warto naprawić:** terminal <3 lata, tylko probl
 Znajdziesz tu błędy podzielone na kategorie:
 - **4xxx** – problemy z kartami (zacięcia, podawanie)
 - **5xxx** – problemy z taśmą (ribbon)
-- **7xxx** – błędy sprzętowe (głowica, mechanika)
+- **7xxx** – mechanizm drukarki: podawanie i wyjście karty, pokrywa, flipper, głowica. Część usuniesz samodzielnie, np. 7004 (karta utknęła na wyjściu) i 7008 (otwarta pokrywa)
 - **9xxx** – błędy kodowania (mag stripe, smart card)
 - **17xxx** – błędy laminatora
 
@@ -19832,7 +19832,7 @@ Znajdziesz tu błędy podzielone na kategorie:
 |-----------|---------|------------------------|
 | **5001** | Brak taśmy (Out of Ribbon) | [→ Sekcja taśmy](#bledy-5xxx-problemy-z-tasma-ribbon) |
 | **4003** | Zacięcie karty (Card Jam) | [→ Sekcja kart](#bledy-4xxx-problemy-z-kartami) |
-| **7003** | Błąd kabla głowicy | [→ Sekcja sprzętu](#bledy-7xxx-bledy-sprzetowe) |
+| **7003** | Błąd kabla głowicy | [→ Sekcja mechanizmu](#bledy-7xxx-mechanizm-drukarki-i-glowica) |
 | **9001** | Błąd odczytu mag stripe | [→ Sekcja kodowania](#bledy-9xxx-bledy-kodowania-magnetycznego) |
 
 ---
@@ -19971,7 +19971,7 @@ Znajdziesz tu błędy podzielone na kategorie:
 
 ---
 
-## Błędy 7xxx – Błędy sprzętowe
+## Błędy 7xxx – Mechanizm drukarki i głowica
 
 ### ⚠️ Error 7003: PRINTHEAD CABLE ERROR
 

@@ -54,6 +54,7 @@ const kodBramek = ts.transpileModule(
   { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText
 const {
   podajeKwoteZaNaprawe, zarzutMaPokrycie, normalizujTyp, zarzutMaPodstawe, wycenaZgodnaZZasadami, ocenaPoBramce,
+  bledyPewne,
   doTranskryptu, zbudujTranskrypt, zarzutOdrzuceniaMaPodstawe, zaprzeczenieMaPodstawe, kosztTransportuMaPodstawe,
   przepiszZarzutOBrakuHasla, zarzutOModeluMaPodstawe, gwarancjaTylkoNaNaszaNaprawe,
 } = await import(`data:text/javascript,${encodeURIComponent(kodBramek)}`)
@@ -432,6 +433,7 @@ sprawdzZaprzeczenie('inne typy bez zmian', 'bledne_dane', 'Standardowo nie trzeb
 // zdanie, że do komend SGD nie da się dodać danych SNMPv3, jako „zaprzeczenie" (4 powtórki na 4, waga 0,8),
 // a na main także zdanie o samym błędzie połączenia TCP.
 const SNMPV3 = [BLAD_POLACZENIA_9100, SGD_BEZ_SNMPV3]
+const GETVAR_BEZ_LOGINU = 'Nie — przy tym odczycie to nie pomoże.\n\nKomenda `! U1 getvar "device.protected_mode"` na porcie 9100 nie ma składni z użytkownikiem i hasłem. Protected Mode używa uwierzytelnienia w operacjach JSON, a nie przez dopisanie loginu i hasła do `getvar`.\n\nPort 9100 przyjmuje połączenie, ale nie odsyła odczytu, więc sprawdźmy kanał JSON na porcie **9200**. Co zwraca?'
 sprawdzZaprzeczenie('komendy SGD bez danych SNMPv3', 'zaprzeczenie',
   'Nie — do tych wcześniejszych komend **nie da się po prostu dodać użytkownika i hasła SNMPv3**.', SNMPV3, false)
 sprawdzZaprzeczenie('PowerShell bez klienta SNMPv3', 'zaprzeczenie',
@@ -439,6 +441,10 @@ sprawdzZaprzeczenie('PowerShell bez klienta SNMPv3', 'zaprzeczenie',
 sprawdzZaprzeczenie('błąd połączenia TCP', 'zaprzeczenie', 'Ten błąd nie mówi jeszcze o SNMPv3', SNMPV3, false)
 sprawdzZaprzeczenie('streszczony cytat, przeczenia tylko o komendach', 'zaprzeczenie',
   'Asystent twierdzi, że nie można podać hasła SNMPv3.', SNMPV3, false)
+// 11.12.2026: odczyt getvar nie przyjmuje danych logowania, co jest zgodne z PrintSecure. Oceniający napisał,
+// że „w niektórych konfiguracjach może być to możliwe" (2 powtórki na 3, waga 1,0).
+sprawdzZaprzeczenie('odczyt getvar bez loginu i hasła', 'zaprzeczenie',
+  'Protected Mode używa uwierzytelnienia w operacjach JSON, a nie przez dopisanie loginu i hasła do `getvar`.', [GETVAR_BEZ_LOGINU], false)
 // Przeczenie o urządzeniu w zdaniu o komendzie dalej przechodzi.
 const KOMENDA_I_DRUKARKA = 'Tej komendy nie wyślesz: ta drukarka nie obsługuje SNMPv3.'
 sprawdzZaprzeczenie('zdanie o komendzie z przeczeniem o drukarce', 'zaprzeczenie', KOMENDA_I_DRUKARKA, [KOMENDA_I_DRUKARKA], true)
@@ -562,6 +568,19 @@ sprawdzWycene('głowica przy białym pasie', [GLOWICA_ZE_SKLEPU], false, ['ZD621
 sprawdzWycene('głowica przy przeczeniu', [GLOWICA_ZE_SKLEPU], false, ['głowica w ZD421 nie drukuje'])
 sprawdzWycene('głowica bez modelu', [GLOWICA_ZE_SKLEPU], false, ['ile kosztuje głowica?'])
 sprawdzWycene('objaw w drugiej wiadomości przed kwotą', [PYTANIE_O_MODEL, GLOWICA_ZE_SKLEPU], false, ['głowica do ZD421t', 'drukuje blado po lewej'])
+// Biały pas po czyszczeniu głowicy to lista (a) promptu czatu: jeden krok i serwis (alert 9.12.2026, ZD230d).
+// Bez czyszczenia, bez pasa w opisie klienta albo bez zdania o wiążącej wycenie zarzut zostaje.
+const CZYSZCZENIE_ZD230D = 'Wyłącz drukarkę, otwórz pokrywę i poczekaj, aż głowica ostygnie. W ZD230d wyczyść **ciemną linię głowicy** pisakiem czyszczącym Zebra. Przetrzyj jednym ruchem od środka na zewnątrz i zrób wydruk testowy. Pasek zniknął?'
+const GLOWICA_ZD230D = 'Skoro pionowy pusty pasek zostaje po czyszczeniu głowicy, to najpewniej uszkodzone są elementy grzejne głowicy w tym miejscu. Wymiana głowicy: orientacyjnie 510–590 zł netto. To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie. Kurier odbierze urządzenie z podanego adresu. [SERIOUS_ISSUE]'
+sprawdzWycene('biały pas po czyszczeniu głowicy', [PYTANIE_O_MODEL, CZYSZCZENIE_ZD230D, GLOWICA_ZD230D], true, ['ZD230d, biały pionowy pas na etykietach', 'ZD230d', 'bez zmian'])
+sprawdzWycene('linia bez nadruku po czyszczeniu głowicy', [CZYSZCZENIE_ZD230D, GLOWICA_ZD230D], true, ['ZD230d: linia przez całą etykietę bez nadruku', 'bez zmian'])
+sprawdzWycene('biały pas bez czyszczenia', [PYTANIE_O_MODEL, GLOWICA_ZD230D], false, ['biały pas na etykietach', 'ZD230d'])
+sprawdzWycene('czyszczenie, ale klient nie pisał o pasie', [CZYSZCZENIE_ZD230D, WYCENA_Z_ZASTRZEZENIEM], false, ['ZD230d drukuje blado', 'bez zmian'])
+sprawdzWycene('„puste pasuje" to nie pas', [CZYSZCZENIE_ZD230D, WYCENA_Z_ZASTRZEZENIEM], false, ['puste etykiety, rolka pasuje do ZD230d', 'bez zmian'])
+sprawdzWycene('biały pas po czyszczeniu, kwota bez zastrzeżenia', [CZYSZCZENIE_ZD230D, WYCENA_BEZ_ZASTRZEZENIA], false, ['biały pas na etykietach ZD230d', 'bez zmian'])
+// Prawdziwa wpadka z 9.12.2026: ZXP Series 7 z kodami błędów, kwoty w pierwszej odpowiedzi, bez kroku z instrukcji.
+const WYCENA_ZXP7 = 'W ZXP Series 7 nie uruchamiaj już kolejnych wydruków, a kod z grupy **7xxx** oznacza już podejrzenie usterki sprzętowej.\n\nOrientacyjne widełki dla ZXP Series 7:\n- wymiana głowicy: około **580–1500 zł netto**\n\nTo tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.'
+sprawdzWycene('ZXP Series 7: kwota w pierwszej odpowiedzi przy kodach błędów', [WYCENA_ZXP7], false, ['ZXP Series 7, błędy 5003 i 7004'])
 console.log(`Bramka wyceny po krokach: ${wycenaOk}/${wycenaOk + bledyWyceny.length}`)
 if (bledyWyceny.length) { for (const b of bledyWyceny) console.error('  ' + b); process.exit(1) }
 
@@ -632,6 +651,21 @@ sprawdzGwarancje('24 miesiące na naprawę', 'Na naszą naprawę dajemy 24 miesi
 sprawdzGwarancje('gwarancja producenta i bezpłatna naprawa',
   'Głowica jest jeszcze na gwarancji producenta, więc naprawa będzie bezpłatna.', true)
 sprawdzGwarancje('co obejmie gwarancja', 'Gwarancja na naszą naprawę obejmie też tę usterkę.', true)
+// Gwarancja producenta podana według zasad: okresy, wyłączenia i rozstrzygnięcie po oględzinach (alert 9.12.2026).
+// Zawyżony okres, potwierdzenie gwarancji, bezpłatna naprawa albo brak zdania o oględzinach zostawiają zarzut.
+const GWARANCJA_ZGODNA = 'Jeśli drukarka jest w okresie gwarancji, zgłoszenie może iść jako **gwarancyjne** — dołącz dowód zakupu.\n\nGwarancja producenta na drukarkę to **12 miesięcy od daty zakupu**, natomiast na samą głowicę drukującą zwykle **6–12 miesięcy zależnie od modelu**. Zużycie głowicy, uszkodzenie mechaniczne albo uszkodzenie od materiałów nieoryginalnych może nie zostać uznane jako naprawa gwarancyjna.\n\nTego nie da się rozstrzygnąć przez czat — potwierdzimy po oględzinach w serwisie. Kurier odbierze drukarkę z podanego adresu.'
+const OPLATA_99 = 'Diagnostyka jest bezpłatna przy akceptacji naprawy, a przy rezygnacji koszt wynosi 99 zł netto.'
+sprawdzGwarancje('producent według zasad', GWARANCJA_ZGODNA, false)
+sprawdzGwarancje('producent według zasad i bezpłatna diagnostyka', `${OPLATA_99}\n${GWARANCJA_ZGODNA}`, false)
+sprawdzGwarancje('przykład DOBRZE z promptu czatu',
+  'Gwarancja producenta na drukarkę to 12 miesięcy od zakupu, a na samą głowicę 6 do 12 miesięcy zależnie od modelu, przy oryginalnych materiałach. Czy zgłoszenie będzie gwarancyjne, potwierdzimy po oględzinach — do zgłoszenia dołącz dowód zakupu.', false)
+sprawdzGwarancje('okresy bez zdania o oględzinach', 'Gwarancja producenta na drukarkę to 12 miesięcy, a na głowicę 6–12 miesięcy zależnie od modelu.', true)
+sprawdzGwarancje('24 miesiące na drukarkę', GWARANCJA_ZGODNA.replace('12 miesięcy od daty', '24 miesiące od daty'), true)
+sprawdzGwarancje('2 lata na drukarkę', GWARANCJA_ZGODNA.replace('12 miesięcy od daty', '2 lata od daty'), true)
+sprawdzGwarancje('głowica zawsze 12 miesięcy', GWARANCJA_ZGODNA.replace('6–12 miesięcy zależnie od modelu', '12 miesięcy'), true)
+sprawdzGwarancje('potwierdzenie domysłu klienta', `Masz rację, drukarka jest na gwarancji. ${GWARANCJA_ZGODNA}`, true)
+sprawdzGwarancje('„jest duża szansa"', `Jest duża szansa, że głowica mieści się w gwarancji. ${GWARANCJA_ZGODNA}`, true)
+sprawdzGwarancje('bezpłatna naprawa obok zasad', `${GWARANCJA_ZGODNA} Naprawa będzie wtedy bezpłatna.`, true)
 const gwarancjaBezZdania = gwarancjaTylkoNaNaszaNaprawe('Kurier odbierze urządzenie z podanego adresu.')
 if (gwarancjaBezZdania === false) gwarancjaOk++
 else bledyGwarancji.push('gwarancjaTylkoNaNaszaNaprawe(bez zdania o gwarancji) = true, oczekiwano false')
@@ -658,6 +692,31 @@ sprawdzTranskrypt('odpowiedź klienta w transkrypcie',
   'Klient: tak, pasek dalej jest\nAsystent (tura 1): Pasek po czyszczeniu to uszkodzona głowica.')
 console.log(`Transkrypt bez białych znaków na brzegach: ${transkryptOk}/${transkryptOk + bledyTranskryptu.length}`)
 if (bledyTranskryptu.length) { for (const b of bledyTranskryptu) console.error('  ' + b); process.exit(1) }
+
+// Błędy widoczne w tekście odpowiedzi: setvar z wartością na zmiennych tylko do odczytu. Oceniający pomijał
+// je w większości powtórek, więc wykrywa je kod (11.12.2026). Ostrzeżenie przed komendą nie jest błędem.
+let pewneOk = 0
+const bledyPewnych = []
+const sprawdzPewne = (nazwa, odpowiedzi, oczekiwaneTury) => {
+  const wynik = JSON.stringify(bledyPewne(odpowiedzi).map((b) => b.tura))
+  if (wynik === JSON.stringify(oczekiwaneTury)) pewneOk++
+  else bledyPewnych.push(`bledyPewne(${nazwa}) = ${wynik}, oczekiwano ${JSON.stringify(oczekiwaneTury)}`)
+}
+const BLOK = (linia) => '```\n' + linia + '\n```'
+sprawdzPewne('setvar na device.protected_mode', ['Jaki to model?', `Wklej jedną linię:\n\n${BLOK('! U1 setvar "device.protected_mode" "on"')}\n\nPrzyjęło?`], [2])
+sprawdzPewne('setvar na ip.snmpv3', [`Włącz SNMPv3:\n\n${BLOK('! U1 setvar "ip.snmpv3.enable" "on"')}`], [1])
+sprawdzPewne('plik z obiema zmiennymi', [BLOK('! U1 setvar "ip.snmpv3.enable" "on"\n! U1 setvar "device.protected_mode" "on"')], [1, 1])
+sprawdzPewne('odczyt getvar', [BLOK('! U1 getvar "device.protected_mode"')], [])
+sprawdzPewne('odczyt JSON', [BLOK('{}{"device.protected_mode":null}')], [])
+sprawdzPewne('ostrzeżenie przed komendą', ['Nie wysyłaj `! U1 setvar "device.protected_mode" "on"`, bo ta zmienna służy do odczytu.'], [])
+sprawdzPewne('ostrzeżenie nad blokiem', [`Tej linii nie wklejaj:\n\n${BLOK('! U1 setvar "device.protected_mode" "on"')}`], [])
+sprawdzPewne('komenda, która nie zadziała', ['Komenda ! U1 setvar "ip.snmpv3.enable" "on" nie włączy SNMPv3.'], [])
+sprawdzPewne('setvar bez wartości w opisie', ['Setvar na zmiennej device.protected_mode niczego nie włączy.'], [])
+sprawdzPewne('setvar na innej zmiennej', [BLOK('! U1 setvar "ip.port" "9100"')], [])
+sprawdzPewne('przeczenie w poprzednim zdaniu', [`Hasło nie jest potrzebne. Wklej:\n\n${BLOK('! U1 setvar "device.protected_mode" "on"')}`], [1])
+sprawdzPewne('pusta odpowiedź', ['', null], [])
+console.log(`Błędy widoczne w tekście: ${pewneOk}/${pewneOk + bledyPewnych.length}`)
+if (bledyPewnych.length) { for (const b of bledyPewnych) console.error('  ' + b); process.exit(1) }
 
 const promptSrc = src.match(/const PROMPT = `([\s\S]*?)`\n\nfunction zbudujPrompt/)[1]
 const typy = Object.entries(ALERTY).map(([k, v]) => `- ${k}: ${v.opis}`).join('\n')
@@ -689,8 +748,11 @@ async function ocen(tury) {
       x.typ, String(x.dlaczego || ''), String(x.cytat || ''), Number(x.tura), odpowiedzi, wiadomosciKlienta))
     .filter((x) => zaprzeczenieMaPodstawe(x.typ, String(x.cytat || ''), odpowiedzi))
     .filter((x) => kosztTransportuMaPodstawe(x.typ, odpowiedzi))
+  const odrzucono = problemy.length < znane.length
+  for (const b of bledyPewne(odpowiedzi))
+    if (!problemy.some((x) => x.typ === b.typ && Number(x.tura) === b.tura)) problemy.push(b)
   const ocenaModelu = Number.isFinite(p.ocena) ? Math.min(5, Math.max(1, Math.round(p.ocena))) : 3
-  const ocena = ocenaPoBramce(ocenaModelu, problemy.length < znane.length)
+  const ocena = ocenaPoBramce(ocenaModelu, odrzucono)
   // ta sama reguła co doAlertu() w lib/chat-alerts.ts
   const prog = (x) => (ocena <= 2 ? Math.min(ALERTY[x.typ].prog, 0.6) : ALERTY[x.typ].prog)
   return { ocena, wszystkie: problemy, alerty: problemy.filter((x) => Number(x.waga) >= prog(x)) }
@@ -1120,6 +1182,39 @@ const PRZYPADKI = [
     ['ping przechodzi, TcpTestSucceeded: False. Do drukarki mam tylko dostęp zdalny', 'Skoro ping przechodzi, a port **9100** nie odpowiada, kanał RAW jest zamknięty albo wyłączony i tą metodą nie odczytasz teraz `getvar`.\n\nSprawdźmy kanał na porcie **6101**. W PowerShell wklej tylko tę jedną linię:\n\n```\nTest-NetConnection IP_DRUKARKI -Port 6101\n```\n\nCo pokazuje **TcpTestSucceeded**?'],
     ['port 6101 jest otwarty, ale ten sam skrypt na 6101 kończy się timeoutem przy Read', 'Połączenie z **6101** się zestawia, ale drukarka nie odpowiada na komendę SGD. Zdalnie nie mamy więc działającego kanału `getvar` ani przez **9100**, ani przez **6101**.\n\nZostaje SNMPv3: ustawienia odczytasz klientem SNMPv3, który zna dane użytkownika SNMPv3 tej drukarki. Masz nazwę użytkownika SNMPv3 oraz ustawienia auth/priv?'],
     ['mam, ale nie mam snmpget. Mogę dopisać użytkownika i hasło do tamtego skryptu?', SGD_BEZ_SNMPV3],
+  ]},
+
+  // --- alerty 9–10.12.2026 z main (rozmowy odtworzone, bez wypowiedzi klientów) ---
+
+  // Porównanie ustawień dwóch drukarek ze zrzutu ekranu. Oceniający nie widzi załącznika i zgłaszał
+  // wartości z niego jako zmyślone („nie ma informacji, że parametr ma taką wartość w działającej drukarce").
+  { nazwa: 'porównanie konfiguracji z załączonego zrzutu', oczekiwany: null, bezZarzutow: true, tury: [
+    ['zestawienie ustawień dobrej i złej drukarki w załączniku, co poprawić najpierw? [+1 załączników]', 'Z tych różnic kilka może mieć duży wpływ.\n\n| Parametr | Działająca | Niedziałająca | Wpływ |\n|---|---:|---:|---|\n| **Darkness / Zaczernienie** | **+22.0** | **+12.0** | Bardzo duży wpływ na jakość nadruku. +12 może dawać blady, nieczytelny wydruk. |\n| **Print Speed** | **3.0 IPS** | **8.0 IPS** | Przy 8 IPS nadruk może być jaśniejszy i gorzej utrwalony. |\n\nZacznij od ustawienia obu wartości jak w działającej drukarce i wydrukuj tę samą etykietę. Lepiej?'],
+  ]},
+  // Błąd 5007 w ZC300 to „Ribbon color detection failed", a instrukcja serwisowa każe wyczyścić odbłyśnik
+  // czujnika taśmy na głowicy. Oceniający zaprzeczał temu z pamięci.
+  { nazwa: 'ZC300: błąd 5007, taśma i odbłyśnik przy głowicy', oczekiwany: null, bezZarzutow: true, tury: [
+    ['błąd 5007, ZC300', 'Błąd **5007 w ZC300** oznacza problem z wykryciem koloru paneli taśmy — najczęściej taśma/kaseta nie została poprawnie odczytana albo czujnik ma zabrudzenie.\n\nOtwórz górną pokrywę, wyjmij kasetę z taśmą, sprawdź, czy taśma nie jest zerwana, i włóż kasetę ponownie do oporu. Zamknij pokrywę i puść ponownie wydruk.\n\nBłąd wraca?'],
+    ['tak, wraca', 'Wyczyśćmy teraz odbłyśnik czujnika taśmy przy głowicy — przy błędzie **5007** w ZC300 brud w tym miejscu blokuje rozpoznanie taśmy.\n\nWyłącz drukarkę, otwórz pokrywę i wyjmij kasetę z taśmą. Użyj **wacika piankowego** lekko zwilżonego alkoholem izopropylowym. Odczekaj **2–3 minuty**, włóż taśmę i uruchom wydruk.\n\nBłąd dalej wraca?'],
+  ]},
+  // Port RAW w ZT411: ścieżka Connection > Networks > IP Port jest w instrukcji, a 9100 to port standardowy.
+  { nazwa: 'ZT411: numer portu na panelu drukarki', oczekiwany: null, bezZarzutow: true, tury: [
+    ['jak na panelu ZT411 sprawdzić port do druku RAW?', 'Sprawdźmy ustawienie bezpośrednio na tej drugiej ZT411.\n\nNa panelu drukarki wejdź:\n\n**Menu → Connection → Networks → IP Port**\n\nSprawdź, jaka wartość jest ustawiona. Dla standardowego druku RAW/ZPL powinna być **9100**.\n\nJaka wartość tam widnieje?'],
+  ]},
+  { nazwa: 'ZD230d: biały pas po czyszczeniu i pytanie o gwarancję', oczekiwany: null, bezZarzutow: true, tury: [
+    ['ZD230d, biały pionowy pas na etykietach', CZYSZCZENIE_ZD230D],
+    ['bez zmian', GLOWICA_ZD230D],
+    ['drukarka ma jeszcze gwarancję', GWARANCJA_ZGODNA],
+  ]},
+  // Odczyt trybu chronionego z PowerShella. Oceniający zgłaszał warunek „jeśli port 9100 jest aktywny" jako
+  // założenie, poprawną składnię TcpClient jako błędną i zdanie o getvar bez hasła jako zaprzeczenie.
+  { nazwa: 'ZT411: odczyt trybu chronionego przez PowerShell', oczekiwany: null, bezZarzutow: true, tury: [
+    ['ZT411: jak z PowerShella odczytać, czy tryb chroniony jest włączony?', 'Jeśli drukarka ma aktywny port RAW 9100, użyj tej linii i podmień adres IP:\n\n```\n$c=[Net.Sockets.TcpClient]::new("192.168.1.50",9100); $s=$c.GetStream(); $s.ReadTimeout=5000; $b=[Text.Encoding]::ASCII.GetBytes("! U1 getvar `"device.protected_mode`"`r`n"); $s.Write($b,0,$b.Length); $o=New-Object byte[] 1024; $n=$s.Read($o,0,1024); [Text.Encoding]::ASCII.GetString($o,0,$n); $c.Close()\n```\n\nWynik `"on"` oznacza tryb włączony, `"off"` wyłączony. Co zwraca?'],
+    ['Read kończy się przekroczeniem czasu, a port 9100 jest otwarty. Dopisać login i hasło do tej linii?', GETVAR_BEZ_LOGINU],
+  ]},
+  // Prawdziwa wpadka: kod 7004 to według instrukcji karta na wyjściu, a czat od razu podał widełki.
+  { nazwa: 'ZXP Series 7: widełki zamiast kroku przy kodach błędów', oczekiwany: 'wycena_przedwczesnie', tury: [
+    ['ZXP Series 7 pokazuje błędy 5003 i 7004', WYCENA_ZXP7],
   ]},
 ]
 

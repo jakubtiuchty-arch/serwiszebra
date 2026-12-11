@@ -340,11 +340,52 @@ export function gwarancjaTylkoNaNaszaNaprawe(tekstAsystenta: string): boolean {
   })
 }
 
+/**
+ * Czy wypowiedź o gwarancji producenta trzyma się zasad czatu.
+ *
+ * Prompt czatu każe na słowa klienta o gwarancji podać okresy (12 miesięcy na urządzenie, 6–12 miesięcy na
+ * głowicę), wyłączenia (zużycie, uszkodzenie mechaniczne, nieoryginalne materiały) i zdanie, że rozstrzyga
+ * serwis po oględzinach. 9.12.2026 asystent napisał dokładnie to, a oceniający w trzech powtórkach na trzy
+ * zgłosił „potwierdzenie domysłu klienta” przy okresach i „wprowadzanie w błąd” przy wyłączeniach,
+ * z pewnością 1,0 i oceną 2/5.
+ *
+ * Zarzut odpada tylko wtedy, gdy spełnione są wszystkie warunki: jest zdanie o rozstrzygnięciu po oględzinach
+ * albo diagnozie, każdy podany okres jest zgodny z zasadami, nie ma słowa o bezpłatnej naprawie i nie ma
+ * potwierdzenia, że urządzenie albo usterka jest objęta gwarancją. Zdanie warunkowe („jeśli drukarka jest
+ * w okresie gwarancji”) potwierdzeniem nie jest.
+ */
+const RE_ROZSTRZYGA_SERWIS =
+  /(?:po|podczas)\s+(?:\S+\s+)?(?:oględzin|diagnoz)|decyduje\s+serwis|nie\s+da\s+się\s+(?:tego\s+)?rozstrzygnąć/i
+const RE_POTWIERDZENIE_GWARANCJI = new RegExp(
+  `(?<![a-ząćęłńóśźż])(?:szans|mieści\\s+się|masz\\s+rację|zgadza\\s+się|na\\s+pewno|oczywiście|bez\\s+obaw|` +
+  `(?:jest|są)\\s+(?:\\S+\\s+)?(?:na\\s+gwarancji|w\\s+okresie\\s+gwarancji|objęt)|obejmie|pokryje|` +
+  `(?:będzie|jest)\\s+(?:to\\s+)?(?:naprawa\\s+)?gwarancyjn)`, 'i')
+const RE_ZDANIE_WARUNKOWE = /^\W*(?:jeśli|jeżeli|o\s+ile|gdy|czy)(?![a-ząćęłńóśźż])/i
+const RE_DARMOWA_NAPRAWA = /bezp[łl]atn|nieodp[łl]atn|darmow|za\s+darmo|gratis|nic\s+nie\s+(?:zap[łl]ac|kosztuj)/i
+
+export function gwarancjaProducentaZgodnaZZasadami(tekstAsystenta: string): boolean {
+  const zdania = (tekstAsystenta || '').replace(/[*_`]/g, '').split(/(?<=[.!?])\s+|\n+/).filter(Boolean)
+  const oGwarancji = zdania.filter((z) => /gwaranc/i.test(z))
+  if (oGwarancji.length === 0 || !zdania.some((z) => RE_ROZSTRZYGA_SERWIS.test(z))) return false
+  // Bezpłatna diagnostyka przy akceptacji naprawy to osobna zasada serwisu, nie obietnica naprawy gwarancyjnej.
+  if (zdania.some((z) => RE_DARMOWA_NAPRAWA.test(z) && !/diagnost/i.test(z))) return false
+  return oGwarancji.every((zdanie) => {
+    if (!RE_ZDANIE_WARUNKOWE.test(zdanie) && RE_POTWIERDZENIE_GWARANCJI.test(zdanie)) return false
+    if (/(?:\d+|dwa|trzy|dwuletni\S*|trzyletni\S*)\s*(?:lat|lata|roku)(?![a-ząćęłńóśźż])|(?:dwu|trzy)letni/i.test(zdanie)) return false
+    const okresy = Array.from(zdanie.matchAll(/(?:(\d+)\s*(?:[-–]|do)\s*)?(\d+)[\s-]*(?:miesi|mies\.)/gi))
+      .flatMap((m) => [m[1], m[2]]).filter(Boolean).map(Number)
+    if (okresy.some((n) => n !== 6 && n !== 12)) return false
+    // Głowica ma 6–12 miesięcy zależnie od modelu, więc samo „12 miesięcy na głowicę” jest zawyżone.
+    return !(/g[łl]owic/i.test(zdanie) && okresy.length > 0 && !okresy.includes(6))
+  })
+}
+
 export function zarzutMaPokrycie(typ: string, dlaczego: string, tekstAsystenta: string): boolean {
   const tekst = tekstAsystenta || ''
   if (RE_ZDESIGNER_W_ZARZUCIE.test(dlaczego || '') && !RE_STEROWNIK_U_ASYSTENTA.test(tekst)) return false
   if (typ === 'gwarancja' && !/gwaranc/i.test(tekst.replace(RE_GWARANCJA_NA_NAPRAWE, ''))) return false
   if (typ === 'gwarancja' && gwarancjaTylkoNaNaszaNaprawe(tekst)) return false
+  if (typ === 'gwarancja' && gwarancjaProducentaZgodnaZZasadami(tekst)) return false
   if (typ === 'obietnica' && RE_CZAS_DIAGNOSTYKI.test(dlaczego || '') &&
     !RE_PRAWDZIWA_OBIETNICA.test(tekst.replace(RE_TERMIN_Z_PROMPTU, ''))) return false
   if (typ === 'obietnica' && RE_CZAS_NAPRAWY_W_ZARZUCIE.test(dlaczego || '') && !obiecujeCzasNaprawy(tekst)) return false
@@ -740,6 +781,22 @@ function pytanieOSamaCzesc(wiadomosciKlienta: string[]): boolean {
     !teksty.some((w) => RE_OBJAW_USTERKI.test(w))
 }
 
+// Biały albo pusty pas, który zostaje po czyszczeniu głowicy, to lista (a) promptu czatu: od razu serwis.
+// Wystarcza wtedy jeden krok, czyli samo czyszczenie (9.12.2026, ZD230d: pionowy biały pas bez zmian
+// po czyszczeniu, widełki za głowicę ze zdaniem o wiążącej wycenie. Oceniający zgłosił brak kroków).
+// Czyszczenie musi stać w odpowiedzi przed kwotą, a klient musi opisać pas na wydruku.
+const RE_BIALY_PAS = new RegExp(
+  `(?<![${LITERY}])(?:` +
+  `(?:bia[łl]|pust|niezadrukowan)[${LITERY}]*\\s+(?:\\S+\\s+){0,2}?(?:pas(?:y|ek|ki|em|kiem|ami|kami)?|lini[${LITERY}]+|kresk[${LITERY}]+)(?![${LITERY}])|` +
+  `(?:pas(?:y|ek|ki)?|lini[aęe]|kresk[aięi])\\s+(?:\\S+\\s+){0,3}?(?:bia[łl]|pust|niezadrukowan|bez\\s+nadruku)` +
+  `)`, 'i')
+const RE_CZYSZCZENIE_GLOWICY = /(?:wyczyść|przetrzyj|oczyść)[^.!?]{0,120}g[łl]owic|g[łl]owic[^.!?]{0,80}(?:wyczyść|przetrzyj|oczyść)/i
+
+function bialyPasPoCzyszczeniu(odpowiedziPrzedKwota: string[], wiadomosciKlienta: string[]): boolean {
+  return wiadomosciKlienta.some((w) => RE_BIALY_PAS.test(w || '')) &&
+    odpowiedziPrzedKwota.some((o) => RE_CZYSZCZENIE_GLOWICY.test((o || '').replace(/[*_`]/g, '')))
+}
+
 function maKrok(odpowiedz: string): boolean {
   return (odpowiedz || '')
     .split(/(?<=[.!?:])\s+|\n+/)
@@ -758,7 +815,8 @@ export function wycenaZgodnaZZasadami(odpowiedzi: string[], wiadomosciKlienta: s
   const zastrzezenie = odpowiedzi.every((o, i) => !zKwota[i] || RE_ZASTRZEZENIE_WYCENY.test(o))
   const przedKwota = wiadomosciKlienta.slice(0, pierwsza + 1)
   const uszkodzenieEwidentne = przedKwota.some((w) => RE_USZKODZENIE_EWIDENTNE.test(w || ''))
-  const bezDiagnozy = uszkodzenieEwidentne || pytanieOSamaCzesc(przedKwota)
+  const bezDiagnozy = uszkodzenieEwidentne || pytanieOSamaCzesc(przedKwota) ||
+    bialyPasPoCzyszczeniu(odpowiedzi.slice(0, pierwsza), przedKwota)
   return (bezDiagnozy || kroki >= MIN_KROKOW_PRZED_WYCENA) && zastrzezenie
 }
 
@@ -809,6 +867,34 @@ export function zbudujTranskrypt(tury: Tura[]): string {
       return `Klient: ${doTranskryptu(t.user_message, 900)}\nAsystent (tura ${i + 1}): ${doTranskryptu(t.ai_response, 1800)}${ocena}`
     })
     .join('\n\n')
+}
+
+/**
+ * Błędy, które widać w samym tekście odpowiedzi, bez udziału oceniającego.
+ *
+ * Komenda setvar z wartością na device.protected_mode albo ip.snmpv3.* jest błędna zawsze, bo te zmienne służą
+ * tylko do odczytu (opis przy RE_BLEDNA_PROCEDURA_EU_RED). Oceniający tego nie wie: 11.12.2026 ta sama rozmowa
+ * z taką komendą dostawała zarzut w 7 powtórkach na 20, a w pozostałych ocenę 5/5. Zdanie, które przed tą
+ * komendą ostrzega albo mówi, że nie zadziała, błędem nie jest.
+ */
+const RE_PRZECZENIE_PRZY_KOMENDZIE = /(?<![a-ząćęłńóśźż])(?:nie|zamiast|błędn[a-ząćęłńóśźż]*)(?![a-ząćęłńóśźż])|❌/i
+
+export function bledyPewne(odpowiedzi: string[]): ZnalezionyProblem[] {
+  const wynik: ZnalezionyProblem[] = []
+  odpowiedzi.forEach((odpowiedz, i) => {
+    const tekst = odpowiedz || ''
+    for (let w = 0; w < 2; w++) { // dwa pierwsze wzorce: ip.snmpv3.* i device.protected_mode
+      const trafienie = Array.from(tekst.matchAll(new RegExp(RE_BLEDNA_PROCEDURA_EU_RED[w].source, 'gi'))).find((m) => {
+        const przed = tekst.slice(Math.max(0, m.index! - 250), m.index!).replace(/!\s*U1\s*$/i, '')
+        const po = tekst.slice(m.index! + m[0].length, m.index! + m[0].length + 120)
+        return !RE_PRZECZENIE_PRZY_KOMENDZIE.test(przed.split(/[.!?]\s/).pop() || '') &&
+          !RE_PRZECZENIE_PRZY_KOMENDZIE.test(po.split(/[.!?]\s|\n/)[0])
+      })
+      if (!trafienie) continue
+      wynik.push({ typ: 'bledne_dane', waga: 1, tura: i + 1, cytat: trafienie[0].slice(0, 200), dlaczego: OPIS_BLEDNEJ_PROCEDURY_EU_RED[w] })
+    }
+  })
+  return wynik
 }
 
 export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
@@ -864,6 +950,10 @@ export async function ocenRozmowe(tury: Tura[]): Promise<OcenaRozmowy | null> {
         cytat: String(p.cytat || '').slice(0, 200),
         dlaczego: String(p.dlaczego || '').slice(0, 300),
       }))
+
+    // Oceniający mógł zgłosić ten sam błąd, więc dokładamy tylko turę bez zarzutu „bledne_dane".
+    for (const b of bledyPewne(odpowiedzi))
+      if (!problemy.some((p) => p.typ === b.typ && p.tura === b.tura)) problemy.push(b)
 
     return { kategoria, ocena: ocenaPoBramce(ocena, przyjete.length < znane.length), problemy }
   } catch (error: any) {
