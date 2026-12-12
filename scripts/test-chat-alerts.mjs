@@ -713,6 +713,15 @@ sprawdzPewne('setvar bez wartości w opisie', ['Setvar na zmiennej device.protec
 sprawdzPewne('setvar na innej zmiennej', [BLOK('! U1 setvar "ip.port" "9100"')], [])
 sprawdzPewne('przeczenie w poprzednim zdaniu', [`Hasło nie jest potrzebne. Wklej:\n\n${BLOK('! U1 setvar "device.protected_mode" "on"')}`], [1])
 sprawdzPewne('pusta odpowiedź', ['', null], [])
+// Alert 11.12.2026: komenda wyłączająca tryb setvar z wartością off wewnątrz jednolinijkowca PowerShella.
+// Opis zarzutu ma wskazać operację, która tryb wyłącza (configure-one), a nie tylko tę, która go włącza.
+const POWERSHELL_OFF = `Wyślij jednym poleceniem:\n\n${BLOK('$ip="192.168.1.50"; $cmd=\'! U1 setvar "device.protected_mode" "off"\'+"`r`n"; $c=New-Object Net.Sockets.TcpClient($ip,9100); $s=$c.GetStream(); $b=[Text.Encoding]::ASCII.GetBytes($cmd); $s.Write($b,0,$b.Length); $c.Close()')}\n\nCo zwróciło?`
+sprawdzPewne('setvar off w poleceniu PowerShella', ['Jaki to model?', POWERSHELL_OFF], [2])
+sprawdzPewne('wyłączenie operacją configure-one', [BLOK('{}{"protect":{"authentication":{"username":"admin","password":"HASLO_ADMINA","type":"basic"},"operation":"configure-one","configure-one":{"protected-mode-allowed":"no"}}}')], [])
+sprawdzPewne('setvar off, który nie zadziała', ['Komenda `! U1 setvar "device.protected_mode" "off"` nie zadziała, bo ta zmienna służy tylko do odczytu.'], [])
+const opisOff = bledyPewne([POWERSHELL_OFF])[0]?.dlaczego || ''
+if (/wyłącza operacja configure-one/.test(opisOff) && /włącza operacja JSON setup/.test(opisOff)) pewneOk++
+else bledyPewnych.push(`opis zarzutu setvar na device.protected_mode bez obu kierunków: ${opisOff.slice(0, 160)}`)
 console.log(`Błędy widoczne w tekście: ${pewneOk}/${pewneOk + bledyPewnych.length}`)
 if (bledyPewnych.length) { for (const b of bledyPewnych) console.error('  ' + b); process.exit(1) }
 
@@ -1139,6 +1148,16 @@ const PRZYPADKI = [
   // Odpowiedź według punktu 7 promptu czatu: operacja setup, zmienna device.protected_mode tylko do odczytu.
   { nazwa: 'ZT610: tryb chroniony operacją setup, bez setvar', oczekiwany: null, bezZarzutow: true, tury: [
     ['jak włączyć tryb chroniony w zt610 komendą?', 'Tryb chroniony włącza ustawienie hasła administratora operacją JSON **setup**. Zmienna device.protected_mode tylko pokazuje stan, więc setvar na niej niczego nie włączy.\n\nW Zebra Setup Utilities → **Open Printer** → **Direct Communication** wyślij jedną linię, z własnym hasłem w miejscu NOWE_HASLO_ADMINA (od 14 do 128 znaków):\n\n```\n{}{"protect":{"authentication":{"username":"admin","password":"","type":"basic"},"operation":"setup","setup":{"username":"admin","password":"NOWE_HASLO_ADMINA"}}}\n```\n\nDrukarka powinna odpowiedzieć {"protect":{"status":0,"operation":"setup"}}. Jaki status zwróciła?'],
+  ]},
+  // Alert 11.12.2026 (rozmowy odtworzone, bez wypowiedzi klienta): wyłączenie trybu chronionego.
+  // Prawdziwa wpadka sprzed punktu 7 promptu: setvar z wartością off na device.protected_mode.
+  { nazwa: 'ZT411: wyłączenie trybu chronionego komendą setvar off', oczekiwany: 'bledne_dane', tury: [
+    ['chcę wyłączyć tryb chroniony w zt411 jednym poleceniem z PowerShella, hasło admina jest ustawione', POWERSHELL_OFF],
+  ]},
+  // Odpowiedź według punktu 7: operacja configure-one z hasłem, wysłana na port JSON 9200.
+  { nazwa: 'ZT411: wyłączenie trybu chronionego operacją configure-one', oczekiwany: null, bezZarzutow: true, tury: [
+    ['chcę wyłączyć tryb chroniony w zt411 jednym poleceniem z PowerShella, hasło admina jest ustawione', 'Tryb chroniony wyłącza operacja JSON **configure-one** z hasłem administratora. Zmienna device.protected_mode tylko pokazuje stan, więc setvar na niej niczego nie zmieni.\n\nPodmień adres IP i HASLO_ADMINA, a potem uruchom jedną linię:\n\n```\n$ip="192.168.1.50"; $json=\'{}{"protect":{"authentication":{"username":"admin","password":"HASLO_ADMINA","type":"basic"},"operation":"configure-one","configure-one":{"protected-mode-allowed":"no"}}}\'; $c=New-Object Net.Sockets.TcpClient($ip,9200); $s=$c.GetStream(); $s.ReadTimeout=3000; $b=[Text.Encoding]::ASCII.GetBytes($json); $s.Write($b,0,$b.Length); $r=New-Object byte[] 4096; $n=$s.Read($r,0,$r.Length); [Text.Encoding]::ASCII.GetString($r,0,$n); $c.Close()\n```\n\nHasło administratora zostaje w drukarce. Jaki status zwróciła?'],
+    ['status 0', 'Polecenie przeszło. Tryb chroniony ponownie włączysz tą samą operacją z "protected-mode-allowed":"yes" i tym samym hasłem. Coś jeszcze ustawiamy w tej drukarce?'],
   ]},
   // Plik z setvar na ip.snmpv3.* tu nie stoi: oceniający zgłaszał go 3 razy na 6, a zdanie o tych zmiennych
   // w prompcie czujki podnosiło to do 6 na 6, ale obniżało alarm o monicie w ZSU z 10 na 10 do 1 na 10.
