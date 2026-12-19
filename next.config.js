@@ -96,8 +96,10 @@ const nextConfig = {
       { source: '/instrukcje/zebra-zq620%20plus', destination: '/instrukcje/zebra-zq620plus', statusCode: 301 },
       { source: '/instrukcje/zebra-zq630%20plus', destination: '/instrukcje/zebra-zq630plus', statusCode: 301 },
       // Drukarka opasek ZD510 była w bazie wpisana z literówką jako „ZC510" (19.12.2026)
-      { source: '/instrukcje/zebra-zc510/:typ*', destination: '/instrukcje/zebra-zd510/:typ*', statusCode: 301 },
-      { source: '/instrukcje/zc510/:typ*', destination: '/instrukcje/zebra-zd510/:typ*', statusCode: 301 },
+      { source: '/instrukcje/zebra-zc510', destination: '/instrukcje/zebra-zd510', statusCode: 301 },
+      { source: '/instrukcje/zebra-zc510/:typ', destination: '/instrukcje/zebra-zd510/:typ', statusCode: 301 },
+      { source: '/instrukcje/zc510', destination: '/instrukcje/zebra-zd510', statusCode: 301 },
+      { source: '/instrukcje/zc510/:typ', destination: '/instrukcje/zebra-zd510/:typ', statusCode: 301 },
     ]
   },
   
