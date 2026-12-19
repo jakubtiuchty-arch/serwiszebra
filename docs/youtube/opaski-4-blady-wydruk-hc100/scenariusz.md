@@ -27,4 +27,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra hc100, zebra hc100 blady wydruk, blady wydruk opaski, czyszczenie głowicy zebra hc100, karta czyszcząca zebra, 61332m, białe paski na wydruku, drukarka opasek zebra, drukarka opasek szpital, wymiana głowicy hc100, opaski identyfikacyjne pacjenta, serwis drukarki opasek, naprawa zebra hc100
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce.
+**YouTube (wgrany 19.12.2026):** https://youtu.be/4_ihxgRLu0I, publikacja 12.1.2027 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?” i „Czyszczenie i konserwacja”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.

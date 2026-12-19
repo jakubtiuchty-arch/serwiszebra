@@ -25,4 +25,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra hc100, opaska wystaje z kasety, zacięta opaska zebra, kaseta opasek zebra, zebra hc100 kaseta, opaska się zacina, drukarka opasek zebra, drukarka opasek szpital, z-band, opaski identyfikacyjne pacjenta, serwis drukarki opasek, naprawa zebra hc100
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce.
+**YouTube (wgrany 19.12.2026):** https://youtu.be/hc5xzoVWAd4, publikacja 5.1.2027 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.

@@ -1,4 +1,4 @@
-# Zebra ZD510-HC: kaseta z opaskami nie wychodzi? 4 sposoby po kolei
+# Zebra ZD510-HC: kaseta z opaskami nie wychodzi? Co zrobić krok po kroku
 
 **Zlecenie:** Jakub, 19.12.2026 – „każda usterka w tym filmie powinna mieć osobny film”, potem „Zrób wszystkie naraz + wszystkie o ZD510”. Siedem usterek, każda osobno dla HC100 i dla ZD510-HC.
 **Format:** 53 s, 1920×1080, 60 kl./s, kompozycja z `wideo/src/opaski/lista.ts` (sceny: `filmy.tsx`, wspólne ruchy: `ruchy.ts`, model 3D: `wideo/src/hc100/`).
@@ -20,10 +20,10 @@
 
 ## Tytuł
 
-Zebra ZD510-HC: kaseta z opaskami nie wychodzi? 4 sposoby po kolei
+Zebra ZD510-HC: kaseta z opaskami nie wychodzi? Co zrobić krok po kroku
 
 Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zd510-hc, zebra zd510-hc kaseta, kaseta nie wychodzi zebra, zacięta kaseta drukarka opasek, zd510-hc eject, jak wyjąć kasetę z drukarki opasek, zacięta opaska zebra, drukarka opasek zebra, drukarka opasek szpital, serwis drukarki opasek, naprawa zebra zd510-hc
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce.
+**YouTube (wgrany 19.12.2026):** https://youtu.be/ZmyvfW9D2oc, publikacja 31.12.2026 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.

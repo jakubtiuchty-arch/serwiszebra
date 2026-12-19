@@ -24,4 +24,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zd510-hc, ucięty tekst na opasce, ucięty wydruk zebra, projekt opaski zebra, margines opaski, obszar druku opaski, zebra zd510-hc ustawienia, drukarka opasek zebra, drukarka opasek szpital, opaski identyfikacyjne pacjenta, z-band direct, serwis drukarki opasek
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce.
+**YouTube (wgrany 19.12.2026):** https://youtu.be/uT-Fo9Bp1ME, publikacja 21.1.2027 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.

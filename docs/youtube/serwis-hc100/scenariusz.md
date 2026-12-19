@@ -79,13 +79,15 @@ Ceny we wpisie zostały bez zmian (czyszczenie od 200 zł, cennik serwisu: 149 z
 
 Na wersję ZD510 trzeba: nowych zdań 1, 10 i 13, napisu „ZD510-HC” na modelu, znaku Print Touch tylko jeśli ma go wersja europejska (karta: NFC i BLE niedostępne w EMEA), alkoholu 99% zamiast „min. 90%” na planszy oraz czyszczenia ścieżki co 5 kaset (nie po każdej) w opisie.
 
-## YouTube (wgrywanie po decyzji Jakuba o miniaturze i terminie)
+## YouTube
+
+**Wgrany 19.12.2026:** https://youtu.be/sr-lzUn_16o, publikacja 21.12.2026 9:00 (GMT+1). Ustawione: opis z rozdziałami, tagi, język polski, napisy PL, miniatura `miniatura.jpg`, obie playlisty, ekran końcowy. Karty do filmów serii dopiero po ich publikacji.
 
 **Rola (od 19.12.2026):** film przeglądowy. Jakub: „każda usterka w tym filmie powinna mieć osobny film”, więc każda z siedmiu usterek ma własny film `docs/youtube/(short-)opaski-*-hc100` (i bliźniaczy `-zd510`). Tytuł zmieniony, żeby nie konkurował z `opaski-1-miga-hc100`.
 
 **Tytuł:** Zebra HC100: 7 najczęstszych usterek drukarki opasek – co zrobisz sam
 
-**Przy publikacji:** pod listą świateł w opisie dopisać linki do opublikowanych filmów serii.
+**Po publikacji filmów serii:** pod listą świateł w opisie dopisać linki do opublikowanych filmów serii.
 
 **Opis z rozdziałami:** `opis-youtube.txt`. **Napisy:** `napisy-pl.srt`.
 

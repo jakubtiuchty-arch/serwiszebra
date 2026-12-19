@@ -9,7 +9,20 @@ YT = REPO / 'docs/youtube'
 BLOG = 'https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa'
 SERWIS = 'https://www.serwis-zebry.pl/serwis-drukarek-zebra'
 INSTR = 'https://www.serwis-zebry.pl/instrukcje/zd510'
+# Linki i terminy z YouTube Studio (film wgrany = wpis w tym pliku)
+PUB = json.loads((YT / 'opaski-youtube.json').read_text())
 MODEL3D = 'Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.'
+
+def youtube(nazwa, short):
+    p = PUB.get(nazwa)
+    if not p:
+        return '**Do zrobienia przy publikacji:** miniatura i termin od Jakuba.'
+    r, mi, dz = p['publikacja'][:10].split('-')
+    glowny = PUB['serwis-hc100' if nazwa.endswith('hc100') else 'opaski-1-miga-zd510']['link']
+    return (f"**YouTube (wgrany 19.12.2026):** {p['link']}, publikacja {int(dz)}.{int(mi)}.{r} {p['publikacja'][11:]} (GMT+1). Opis, tagi, język polski i napisy PL ustawione"
+            + (f"; playlista Shortów. **Po publikacji filmu głównego:** podpiąć „Podobny film” {glowny} (YouTube pokazuje na liście tylko filmy już opublikowane)." if short else
+               "; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”" + (" i „Czyszczenie i konserwacja”" if 'blady' in nazwa else '')
+               + ", ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce."))
 
 def m(zd, a, b):
     return b if zd else a
@@ -39,8 +52,8 @@ Jeśli drukarka nie widzi żadnej kasety, mógł się zepsuć czytnik. To już n
             tagi=f'{N.lower()}, {N.lower()} miga, {N.lower()} nie drukuje, drukarka opasek miga na pomarańczowo, drukarka opasek nie drukuje, drukarka opasek zebra, kaseta opasek zebra, czyszczenie styków kasety zebra, drukarka opasek szpital, opaski identyfikacyjne pacjenta, serwis drukarki opasek, naprawa {N.lower()}',
             zrodla=f'{ug}: {m(zd, "znaczenie świateł s. 20–25, czyszczenie styków kasety i pinów s. 38–39", "alerty świetlne, czyszczenie styków kasety i pinów (alkohol 99%), zamykanie pokrywy i przycisk pauzy")}.'),
         'opaski-2-kaseta-nie-wychodzi': dict(
-            tytul=f'{N}: kaseta z opaskami nie wychodzi? 4 sposoby po kolei',
-            opis=f"""Kaseta nie chce wyjść z drukarki opasek {N}? Nie wyrywaj jej. Oto cztery sposoby, od najprostszego.
+            tytul=f'{N}: kaseta z opaskami nie wychodzi? Co zrobić krok po kroku',
+            opis=f"""Kaseta nie chce wyjść z drukarki opasek {N}? Nie wyrywaj jej. Oto co zrobić krok po kroku, od najprostszego.
 
 1. Wyłącz drukarkę i włącz ją z powrotem. Gdy zaświeci na zielono, naciśnij przycisk wysuwania (EJECT).
 2. Przytrzymaj EJECT przez 6 sekund i puść. {m(zd, 'Po dwóch sekundach pierścień zrobi się żółty, a po sześciu zacznie migać: to znak, że można puścić.', 'Drukarka wypchnie kasetę na siłę.')}
@@ -213,7 +226,7 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** {o['tagi']}
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; {'powiązany film = film główny o tej samej drukarce' if short else 'ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce'}.
+{youtube(kat.name, short)}
 """
         (kat / 'scenariusz.md').write_text(sc)
         (kat / 'napisy-pl.srt').write_text(srt(d['sceny'], json.loads((kat / 'slowa.json').read_text())['sceny']))

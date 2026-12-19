@@ -27,4 +27,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zd510-hc, zebra zd510-hc blady wydruk, blady wydruk opaski, czyszczenie głowicy zebra zd510-hc, karta czyszcząca zebra, białe paski na wydruku, drukarka opasek zebra, drukarka opasek szpital, wymiana głowicy zd510-hc, opaski identyfikacyjne pacjenta, serwis drukarki opasek, naprawa zebra zd510-hc
 
-**Do zrobienia przy publikacji:** miniatura i termin od Jakuba; ekran końcowy na pustej lewej połowie ostatnich sekund, karty do pozostałych filmów o tej samej drukarce.
+**YouTube (wgrany 19.12.2026):** https://youtu.be/3UTeZ4RwCts, publikacja 14.1.2027 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?” i „Czyszczenie i konserwacja”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.
