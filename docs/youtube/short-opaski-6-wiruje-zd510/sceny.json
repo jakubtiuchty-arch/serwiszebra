@@ -1,0 +1,44 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce opasek Zebra ZD510 wiruje pomarańczowe światło?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.34,
+      "od": 0.0,
+      "do": 5.0
+    },
+    {
+      "tekst": "Z przodu wisi jeszcze poprzednia opaska, więc drukarka nie zacznie następnej.",
+      "tekstOd": 5.3,
+      "tekstDo": 8.84,
+      "od": 5.0,
+      "do": 9.5
+    },
+    {
+      "tekst": "Oderwij ją, poczekaj na zielone światło i wydrukuj jeszcze raz.",
+      "tekstOd": 9.8,
+      "tekstDo": 12.88,
+      "od": 9.5,
+      "do": 13.5
+    },
+    {
+      "tekst": "Na przyszłość odrywaj każdą opaskę od razu po wydruku. Ale nie wcześniej, niż drukarka skończy.",
+      "tekstOd": 13.8,
+      "tekstDo": 18.55,
+      "od": 13.5,
+      "do": 19.0
+    },
+    {
+      "tekst": "Dalej wiruje? Zgłoś drukarkę na serwis-zebry.pl.",
+      "tekstOd": 19.3,
+      "tekstDo": 22.73,
+      "od": 19.0,
+      "do": 26.0
+    }
+  ],
+  "koniec": 26.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

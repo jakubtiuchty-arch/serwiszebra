@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:03,480
+Czy na opasce z drukarki Zebra HC100 brakuje początku tekstu?
+
+2
+00:00:03,800 --> 00:00:04,704
+To nie usterka.
+
+3
+00:00:04,754 --> 00:00:07,860
+Pierwsze dwa i pół centymetra opaski zawsze zostaje puste.
+
+4
+00:00:08,300 --> 00:00:11,760
+Ten odcinek jest już przed głowicą, a drukarka nie cofa opaski.
+
+5
+00:00:12,300 --> 00:00:15,490
+Przesuń więc projekt co najmniej dwa i pół centymetra od krawędzi.
+
+6
+00:00:15,800 --> 00:00:17,064
+Najlepiej jeszcze dalej.
+
+7
+00:00:17,114 --> 00:00:19,272
+Na długiej opasce zapinanej na klej zacznij
+
+8
+00:00:19,322 --> 00:00:21,576
+około jedenastu i pół centymetra od brzegu.
+
+9
+00:00:21,626 --> 00:00:23,390
+Wtedy wydruk widać po założeniu.
+
+10
+00:00:23,800 --> 00:00:25,241
+Drukarka ma inny kłopot?
+
+11
+00:00:25,291 --> 00:00:27,545
+Zgłoś ją na serwis-zebry.pl.
+
+12
+00:00:27,595 --> 00:00:28,690
+Link masz w opisie.

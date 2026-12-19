@@ -305,6 +305,7 @@ export const zwis = (z0: number, y0: number, kat0: number, k1 = 0.055, k2 = 0.00
 // ───────────────────────── model ─────────────────────────
 
 export type Obrazy = { zebra: HTMLImageElement }
+export type Model = 'HC100' | 'ZD510-HC' // ta sama obudowa i mechanizm, inny napis na przodzie
 export type StanLampy = { kolor: string; moc: number; wir?: number; wypel?: number }
 
 export class Drukarka {
@@ -339,8 +340,19 @@ export class Drukarka {
   zawias: THREE.Vector3
   kontakt!: THREE.Mesh
   wlacznik!: THREE.Mesh
+  pauza!: THREE.Mesh
+  // rzeczy potrzebne tylko w niektórych filmach serii (domyślnie schowane)
+  spod = new THREE.Group() // szczeliny i nóżki na spodzie
+  srubokret = new THREE.Group()
+  podkladka = new THREE.Group() // złożony ręcznik pod drukarką
+  karton = new THREE.Group() // pudło za drukarką
+  okiennica = new THREE.Group() // rama okna: tylko rzuca cień
+  kasety: THREE.Group[] = [] // kopie kasety do ustawienia w rzędzie
+  czujnik = new THREE.Group()
+  silnik = new THREE.Group()
+  private grzane!: { glowica: THREE.MeshStandardMaterial; silnik: THREE.MeshStandardMaterial }
 
-  constructor(obrazy: Obrazy) {
+  constructor(obrazy: Obrazy, model: Model = 'HC100') {
     const plast = (kolor: string, r = 0.46, cc = 0.18) => new THREE.MeshPhysicalMaterial({ color: kolor, roughness: r, clearcoat: cc, clearcoatRoughness: 0.45 })
     this.biale = plast('#F1F1EC', 0.42, 0.25)
     this.szare = plast('#59626C', 0.5, 0.15)
@@ -538,7 +550,9 @@ export class Drukarka {
       }
       this.wysuwPrzycisk = naklad(tnij(true), bialy, 0.16, 0.16, 0.04, 0.35)
       dod(this.wysuwPrzycisk, wPok)
-      dod(naklad(tnij(false), ciem, 0.16, 0.13, 0.04, 0.35), wPok)
+      this.pauza = naklad(tnij(false), ciem, 0.16, 0.13, 0.04, 0.35)
+      this.pauza.userData.ikony = []
+      dod(this.pauza, wPok)
       const ikona = (kom: [string, ...number[]][], kol: string, h: number) => {
         const g = wygnij(new THREE.ShapeGeometry(ksztalt(kom, pS)), 0.3)
         const p = g.attributes.position as THREE.BufferAttribute
@@ -564,7 +578,11 @@ export class Drukarka {
         [['M', 46, 39], ['L', 65, 49.5], ['L', 46, 60], ['Z']],
         [['M', 72, 39], ['L', 91, 49.5], ['L', 72, 60], ['Z']],
       ] as [string, ...number[]][][])
-        dod(podnies(ikona(k, '#F4F5F4', 0), 0.305), wPok, false)
+      {
+        const ik = podnies(ikona(k, '#F4F5F4', 0), 0.305)
+        this.pauza.userData.ikony.push(ik)
+        dod(ik, wPok, false)
+      }
       // pierścień
       const pier = ksztalt(obrysPanelu(0), pS)
       pier.holes.push(ksztalt(obrysPanelu(13), pS, THREE.Path) as unknown as THREE.Path)
@@ -688,33 +706,55 @@ export class Drukarka {
         m.receiveShadow = true
         this.g.add(m)
       }
-      znak(
-        (c) => {
-          c.beginPath()
-          c.roundRect(0, 0, 300, 300, 46)
-          c.fillStyle = '#16181B'
-          c.fill()
-          const t = document.createElement('canvas')
-          t.width = 191
-          t.height = 216
-          const q = t.getContext('2d')!
-          q.drawImage(obrazy.zebra, 72, 44, 191, 216, 0, 0, 191, 216)
-          q.globalCompositeOperation = 'source-in'
-          q.fillStyle = '#F4F4F0'
-          q.fillRect(0, 0, 191, 216)
-          c.drawImage(t, 48, 34, 204, 232)
-        },
-        1.0, 1.0, -4.35, 1.75
-      )
-      znak(
-        (c) => {
-          c.drawImage(obrazy.zebra, 283, 90, 446, 112, 0, 0, 446 * 1.12, 112 * 1.12)
-          c.fillStyle = '#30353B'
-          c.font = '500 62px InterHC, Inter, Arial, sans-serif'
-          c.fillText('HC100', 520, 60)
-        },
-        2.6, 0.5, 3.6, 1.6
-      )
+      if (model === 'HC100') {
+        znak(
+          (c) => {
+            c.beginPath()
+            c.roundRect(0, 0, 300, 300, 46)
+            c.fillStyle = '#16181B'
+            c.fill()
+            const t = document.createElement('canvas')
+            t.width = 191
+            t.height = 216
+            const q = t.getContext('2d')!
+            q.drawImage(obrazy.zebra, 72, 44, 191, 216, 0, 0, 191, 216)
+            q.globalCompositeOperation = 'source-in'
+            q.fillStyle = '#F4F4F0'
+            q.fillRect(0, 0, 191, 216)
+            c.drawImage(t, 48, 34, 204, 232)
+          },
+          1.0, 1.0, -4.35, 1.75
+        )
+        znak(
+          (c) => {
+            c.drawImage(obrazy.zebra, 283, 90, 446, 112, 0, 0, 446 * 1.12, 112 * 1.12)
+            c.fillStyle = '#30353B'
+            c.font = '500 62px InterHC, Inter, Arial, sans-serif'
+            c.fillText('HC100', 520, 60)
+          },
+          2.6, 0.5, 3.6, 1.6
+        )
+      } else {
+        // ZD510-HC: głowa zebry, ZEBRA i pod spodem nazwa modelu, w lewym dolnym rogu przodu
+        znak(
+          (c) => {
+            const t = document.createElement('canvas')
+            t.width = 700
+            t.height = 216
+            const q = t.getContext('2d')!
+            q.drawImage(obrazy.zebra, 72, 44, 191, 216, 0, 0, 191, 216)
+            q.drawImage(obrazy.zebra, 283, 90, 446, 112, 220, 14, 446, 112)
+            q.globalCompositeOperation = 'source-in'
+            q.fillStyle = '#2B3036'
+            q.fillRect(0, 0, 700, 216)
+            c.drawImage(t, 0, 0, 1050, 324)
+            c.fillStyle = '#2B3036'
+            c.font = '500 112px InterHC, Inter, Arial, sans-serif'
+            c.fillText('ZD510-HC', 334, 300)
+          },
+          3.5, 1.1, -3.1, 1.95
+        )
+      }
     }
 
     // ── mechanizm pod pokrywą: wałek z turkusowymi zaczepami i głowica
@@ -737,7 +777,10 @@ export class Drukarka {
     }
     const glowica = new THREE.Group()
     {
-      const pl = new THREE.Mesh(new RoundedBoxGeometry(6.2, 0.14, 2.7, 3, 0.05), new THREE.MeshStandardMaterial({ color: '#D4D7D8', metalness: 0.85, roughness: 0.32 }))
+      const gMat = new THREE.MeshStandardMaterial({ color: '#D4D7D8', metalness: 0.85, roughness: 0.32 })
+      const sMat = new THREE.MeshStandardMaterial({ color: '#2A2E33', roughness: 0.5, metalness: 0.2 })
+      this.grzane = { glowica: gMat, silnik: sMat }
+      const pl = new THREE.Mesh(new RoundedBoxGeometry(6.2, 0.14, 2.7, 3, 0.05), gMat)
       const ram = new THREE.Mesh(new RoundedBoxGeometry(7.0, 0.5, 1.5, 3, 0.12), ciemne)
       ram.position.set(0, -0.2, -1.6)
       const pas = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.05, 0.5), plast('#8A5A33', 0.4, 0.5))
@@ -995,6 +1038,121 @@ export class Drukarka {
       this.wtyk.position.set(-3.4, 3.2, -12.2)
       dod(this.wtyk)
     }
+    // ── czujnik opasek (pod pokrywą i głowicą) i silnik napędu: widoczne tylko w prześwietleniu
+    {
+      const pcb = new THREE.Mesh(new RoundedBoxGeometry(3.4, 0.16, 1.5, 3, 0.05), plast('#14603F', 0.45, 0.5))
+      this.czujnik.add(pcb)
+      for (const x of [-0.75, 0.75]) {
+        const o = new THREE.Mesh(new RoundedBoxGeometry(0.8, 0.5, 0.75, 4, 0.1), czarne)
+        o.position.set(x, 0.3, 0)
+        const l = new THREE.Mesh(new THREE.SphereGeometry(0.19, 28, 18), new THREE.MeshPhysicalMaterial({ color: '#7A1F1B', roughness: 0.15, clearcoat: 1, emissive: '#C2281C', emissiveIntensity: 0.5 }))
+        l.position.set(x, 0.52, 0)
+        this.czujnik.add(o, l)
+      }
+      const zl = new THREE.Mesh(new RoundedBoxGeometry(0.5, 0.34, 0.9, 2, 0.04), plast('#EFEDE4', 0.5, 0.2))
+      zl.position.set(-1.35, 0.22, 0)
+      this.czujnik.add(zl)
+      dod(this.czujnik)
+      const kor = new THREE.Mesh(new RoundedBoxGeometry(2.4, 3.6, 3.6, 5, 0.35), this.grzane.silnik)
+      const met = new THREE.MeshStandardMaterial({ color: '#C3C8CC', metalness: 0.9, roughness: 0.3 })
+      const bla = new THREE.Mesh(new RoundedBoxGeometry(0.4, 3.7, 3.7, 4, 0.12), met)
+      bla.position.x = -1.2
+      const os = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 1.3, 24), met)
+      os.rotation.z = Math.PI / 2
+      os.position.x = -1.95
+      const kolo = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.5, 28), plast('#EFEDE4', 0.5, 0.2))
+      kolo.rotation.z = Math.PI / 2
+      kolo.position.x = -2.2
+      this.silnik.add(kor, bla, os, kolo)
+      dod(this.silnik)
+    }
+    // ── spód: siedem szczelin z przodu (środkowa z otworem), wywietrznik i cztery nóżki; wymiary z rys. 4 instrukcji ZD510
+    {
+      const szcz = new THREE.MeshStandardMaterial({ color: '#08090A', roughness: 0.95 })
+      const kladz = (sh: THREE.Shape, gr: number, m: THREE.Material) => {
+        const g = new THREE.ExtrudeGeometry(sh, { depth: gr, bevelEnabled: false, curveSegments: 24 })
+        g.rotateX(Math.PI / 2)
+        const o = new THREE.Mesh(g, m)
+        o.position.y = 0.004
+        this.spod.add(o)
+        return o
+      }
+      for (let i = -3; i <= 3; i++) {
+        const x = i * 1.08
+        kladz(prost(x - 0.13, 5.6, x + 0.13, 7.6, [0.12, 0.12, 0.12, 0.12]), 0.016, szcz)
+      }
+      const kr = new THREE.Shape()
+      kr.absarc(0, 6.6, 0.25, 0, Math.PI * 2, false)
+      kladz(kr, 0.016, szcz)
+      for (const [x, z0] of [[1.7, 10], [-1.7, 10], [2.4, -9.4], [-2.4, -9.4]]) kladz(prost(x - 0.14, z0 - 0.55, x + 0.14, z0 + 0.55, [0.05, 0.05, 0.05, 0.05]), 0.016, szcz)
+      for (let i = 0; i < 3; i++) {
+        const a = (i * 2 * Math.PI) / 3
+        const l = new THREE.Shape()
+        l.absarc(0, -3.1, 1.45, a, a + 1.25, false)
+        l.absarc(0, -3.1, 1.15, a + 1.25, a, true)
+        kladz(l, 0.016, szcz)
+      }
+      const guma = plast('#AEB6C2', 0.75, 0)
+      for (const [x, z0] of [[3.9, 9.6], [-3.9, 9.6], [4.1, -9.6], [-4.1, -9.6]]) {
+        const n = new THREE.Shape()
+        n.absarc(x, z0, 0.68, 0, Math.PI * 2, false)
+        kladz(n, 0.16, guma).castShadow = true
+      }
+      this.spod.position.y = 0.378
+      this.spod.rotation.x = 0.0301
+      this.g.add(this.spod)
+    }
+    // ── płaski śrubokręt: ostrze w dół, koniec w (0,0,0), szerokość ostrza wzdłuż osi z
+    {
+      const stal = new THREE.MeshStandardMaterial({ color: '#C4CACF', metalness: 0.95, roughness: 0.24 })
+      const o = new THREE.Shape()
+      o.moveTo(-0.3, 0)
+      o.lineTo(0.3, 0)
+      o.lineTo(0.34, 0.9)
+      o.lineTo(0.22, 1.7)
+      o.lineTo(-0.22, 1.7)
+      o.lineTo(-0.34, 0.9)
+      const gb = new THREE.ExtrudeGeometry(o, { depth: 0.1, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 })
+      gb.translate(0, 0, -0.05)
+      gb.rotateY(Math.PI / 2)
+      const pr = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 9, 32), stal)
+      pr.position.y = 6
+      const pkt = [[0.0, 10.2], [0.62, 10.2], [0.78, 10.6], [0.62, 11.3], [0.98, 12.4], [1.08, 15.2], [1.0, 17.6], [0.7, 18.3], [0, 18.4]].map(([x, y]) => new THREE.Vector2(x, y))
+      const ucho = new THREE.Mesh(new THREE.LatheGeometry(pkt, 10), plast('#2E6FB0', 0.4, 0.5))
+      this.srubokret.add(new THREE.Mesh(toCreasedNormals(gb, 0.4), stal), pr, ucho)
+      dod(this.srubokret)
+    }
+    // ── rzeczy wokół drukarki (Short o temperaturze)
+    {
+      const mat = new THREE.MeshStandardMaterial({ color: '#8FB9CE', roughness: 0.98 })
+      const mat2 = new THREE.MeshStandardMaterial({ color: '#7FACC3', roughness: 0.98 })
+      ;[0.3, 0.88].forEach((y, i) => {
+        const w = new THREE.Mesh(new RoundedBoxGeometry(17.5 - i * 0.4, 0.56, 27 - i * 0.6, 6, 0.27), i ? mat : mat2)
+        w.position.set(i * 0.15, y, i * -0.1)
+        this.podkladka.add(w)
+      })
+      dod(this.podkladka)
+      const kr = plast('#C79F6C', 0.85, 0)
+      const b = new THREE.Mesh(new RoundedBoxGeometry(20, 15, 11, 2, 0.12), kr)
+      b.position.y = 7.5
+      const ta = new THREE.Mesh(new THREE.BoxGeometry(20.06, 15.06, 2.2), plast('#DCC29A', 0.5, 0.2))
+      ta.position.y = 7.5
+      this.karton.add(b, ta)
+      dod(this.karton)
+      const cienM = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false })
+      for (const [w, h, x, y] of [[2, 44, 0, 0], [44, 2, 0, 3], [6, 44, -15, 0], [6, 44, 15, 0], [44, 8, 0, 19], [44, 8, 0, -19]]) {
+        const l = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.5), cienM)
+        l.position.set(x, y, 0)
+        l.castShadow = true
+        this.okiennica.add(l)
+      }
+      this.g.add(this.okiennica)
+      for (let i = 0; i < 4; i++) {
+        const kp = this.kaseta.clone(true)
+        this.kasety.push(kp)
+        this.g.add(kp)
+      }
+    }
     {
       const k = document.createElement('canvas')
       k.width = k.height = 512
@@ -1088,6 +1246,17 @@ export class Drukarka {
     this.patyczek.visible = false
     this.nozyczki.visible = false
     this.wtyk.visible = false
+    for (const o of [this.spod, this.srubokret, this.podkladka, this.karton, this.okiennica, this.czujnik, this.silnik, ...this.kasety]) o.visible = false
+    this.czujnik.position.set(0, 12.0, 6.4)
+    this.czujnik.rotation.set(0, 0, 0)
+    this.czujnik.scale.setScalar(1)
+    this.silnik.position.set(3.6, 8.4, 7.6)
+    this.silnik.rotation.set(0, 0, 0)
+    this.srubokret.rotation.set(0, 0, 0)
+    this.wcisnijPauze(0)
+    this.grzej('glowica', 0)
+    this.grzej('silnik', 0)
+    this.kontakt.visible = true
     this.wlacznik.position.z = -12.2
     this.wcisnij(0)
     for (const [i, p] of this.przyciskiBok.entries()) p.position.x = (i ? -1 : 1) * (W / 2)
@@ -1106,6 +1275,35 @@ export class Drukarka {
     const n = naProfilu(S_PANEL)
     this.wysuwPrzycisk.position.set(0, -n.ny * 0.11 * x, -n.nz * 0.11 * x)
     for (const i of this.wysuwPrzycisk.userData.ikony as THREE.Mesh[]) i.position.set(0, n.ny * (0.335 - 0.11 * x), n.nz * (0.335 - 0.11 * x))
+  }
+  wcisnijPauze(x: number) {
+    const n = naProfilu(S_PANEL)
+    this.pauza.position.set(0, -n.ny * 0.09 * x, -n.nz * 0.09 * x)
+    for (const i of this.pauza.userData.ikony as THREE.Mesh[]) i.position.set(0, n.ny * (0.305 - 0.09 * x), n.nz * (0.305 - 0.09 * x))
+  }
+  /** x > 0 = część rozżarzona, x < 0 = zimna (niebieska) */
+  grzej(co: 'glowica' | 'silnik', x: number) {
+    const m = this.grzane[co]
+    m.emissive.set(x >= 0 ? '#FF3B14' : '#2C8CFF')
+    m.emissiveIntensity = Math.abs(x) * (co === 'glowica' ? 1.1 : 0.9)
+  }
+  /** Drukarka odwrócona do góry nogami (p = 1), zawsze oparta o blat. */
+  odwroc(p: number) {
+    const q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), 0.1017 * p).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), Math.PI * p))
+    this.g.quaternion.copy(q)
+    let min = 99
+    const v = new THREE.Vector3()
+    for (const r of PROFIL.p) for (const x of [-W / 2, W / 2]) min = Math.min(min, v.set(x, r.y, r.z).applyQuaternion(q).y)
+    this.g.position.y = -min * Math.min(1, p * 8)
+    this.spod.visible = p > 0.02
+    this.kontakt.visible = p < 0.02
+    this.g.updateMatrixWorld(true)
+  }
+  /** Punkt z układu drukarki w układzie sceny (po odwróceniu). */
+  wSwiecie(x: number, y: number, z: number): [number, number, number] {
+    const v = new THREE.Vector3(x, y, z)
+    this.g.localToWorld(v)
+    return [v.x, v.y, v.z]
   }
   przezrocz(o: number) {
     for (const m of [this.biale, this.wnetrze]) {

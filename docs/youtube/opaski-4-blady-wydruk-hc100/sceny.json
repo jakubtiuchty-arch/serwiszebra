@@ -1,0 +1,72 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy opaski z drukarki Zebra HC100 wychodzą blade albo z białymi paskami?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.01,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Najpierw wyczyść głowicę. Potrzebujesz tylko karty czyszczącej.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.07,
+      "od": 4.5,
+      "do": 8.5
+    },
+    {
+      "tekst": "Wyjmij kasetę i wyłącz drukarkę. Naciśnij przyciski po obu stronach, a pokrywa odskoczy.",
+      "tekstOd": 8.8,
+      "tekstDo": 13.83,
+      "od": 8.5,
+      "do": 14.5
+    },
+    {
+      "tekst": "Od tyłu wsuń kartę pod głowicę, aż jej brzeg pokaże się z przodu, i zamknij pokrywę.",
+      "tekstOd": 14.8,
+      "tekstDo": 19.33,
+      "od": 14.5,
+      "do": 20.0
+    },
+    {
+      "tekst": "Trzymaj przycisk wysuwania i włącz drukarkę. Puść dopiero po około piętnastu sekundach, gdy karta ruszy.",
+      "tekstOd": 20.3,
+      "tekstDo": 25.73,
+      "od": 20.0,
+      "do": 26.0
+    },
+    {
+      "tekst": "Karta sama wyczyści głowicę i wałek. Gdy stanie, wyjmij ją i włóż kasetę z powrotem.",
+      "tekstOd": 26.3,
+      "tekstDo": 31.04,
+      "od": 26.0,
+      "do": 31.5
+    },
+    {
+      "tekst": "Rób tak po każdej kasecie.",
+      "tekstOd": 31.8,
+      "tekstDo": 33.16,
+      "od": 31.5,
+      "do": 33.5
+    },
+    {
+      "tekst": "Dalej blado? Włóż inną kasetę, bo opaski też się starzeją.",
+      "tekstOd": 33.8,
+      "tekstDo": 37.28,
+      "od": 33.5,
+      "do": 37.5
+    },
+    {
+      "tekst": "Nic to nie zmienia? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 37.8,
+      "tekstDo": 43.99,
+      "od": 37.5,
+      "do": 49.0
+    }
+  ],
+  "koniec": 49.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,890
+Czy twoja drukarka opasek Zebra ZD510 miga na pomarańczowo i nie drukuje?
+
+2
+00:00:05,300 --> 00:00:09,000
+Gdy miga i pierścień, i dioda nad nim, kłopot jest z kasetą.
+
+3
+00:00:09,300 --> 00:00:13,249
+Naciśnij przycisk wysuwania, wyjmij kasetę i zajrzyj do okienka z boku.
+
+4
+00:00:13,299 --> 00:00:15,340
+Jest puste? Włóż nową kasetę.
+
+5
+00:00:15,800 --> 00:00:17,062
+Widzisz w nim opaski?
+
+6
+00:00:17,112 --> 00:00:18,950
+Włóż tę samą kasetę jeszcze raz.
+
+7
+00:00:19,300 --> 00:00:23,240
+Dalej miga? Wyjmij kasetę, wyłącz drukarkę i odłącz zasilacz.
+
+8
+00:00:23,800 --> 00:00:27,460
+Patyczkiem z alkoholem izopropylowym przetrzyj złoty chip z tyłu kasety.
+
+9
+00:00:27,800 --> 00:00:29,400
+Potem złote piny w gnieździe.
+
+10
+00:00:29,450 --> 00:00:32,340
+Tylko ruchem góra-dół, bo na boki łatwo je uszkodzić.
+
+11
+00:00:32,800 --> 00:00:36,410
+Gdy alkohol wyschnie, podłącz drukarkę, włącz ją i włóż kasetę.
+
+12
+00:00:36,800 --> 00:00:39,175
+A jeśli miga sam pierścień, sprawdź pokrywę.
+
+13
+00:00:39,225 --> 00:00:41,810
+Dociśnij ją, aż kliknie, i naciśnij pauzę.
+
+14
+00:00:42,300 --> 00:00:44,031
+Drukarka nie widzi żadnej kasety?
+
+15
+00:00:44,081 --> 00:00:45,439
+Mógł się zepsuć czytnik.
+
+16
+00:00:45,489 --> 00:00:47,999
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:48,049 --> 00:00:49,200
+Link masz w opisie.

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,100
+Czy twoja drukarka opasek Zebra HC100 miga na pomarańczowo i nie drukuje?
+
+2
+00:00:04,800 --> 00:00:08,510
+Gdy miga i pierścień, i dioda nad nim, kłopot jest z kasetą.
+
+3
+00:00:08,800 --> 00:00:12,843
+Naciśnij przycisk wysuwania, wyjmij kasetę i zajrzyj do okienka z boku.
+
+4
+00:00:12,893 --> 00:00:14,930
+Jest puste? Włóż nową kasetę.
+
+5
+00:00:15,300 --> 00:00:16,520
+Widzisz w nim opaski?
+
+6
+00:00:16,570 --> 00:00:18,380
+Włóż tę samą kasetę jeszcze raz.
+
+7
+00:00:18,800 --> 00:00:22,780
+Dalej miga? Wyjmij kasetę, wyłącz drukarkę i odłącz zasilacz.
+
+8
+00:00:23,300 --> 00:00:27,000
+Patyczkiem z alkoholem izopropylowym przetrzyj złoty chip z tyłu kasety.
+
+9
+00:00:27,300 --> 00:00:29,030
+Potem złote piny w gnieździe.
+
+10
+00:00:29,080 --> 00:00:31,970
+Tylko ruchem góra-dół, bo na boki łatwo je uszkodzić.
+
+11
+00:00:32,300 --> 00:00:36,080
+Gdy alkohol wyschnie, podłącz drukarkę, włącz ją i włóż kasetę.
+
+12
+00:00:36,800 --> 00:00:39,206
+A jeśli miga sam pierścień, sprawdź pokrywę.
+
+13
+00:00:39,256 --> 00:00:40,800
+Dociśnij ją, aż kliknie.
+
+14
+00:00:41,300 --> 00:00:43,073
+Drukarka nie widzi żadnej kasety?
+
+15
+00:00:43,123 --> 00:00:44,481
+Mógł się zepsuć czytnik.
+
+16
+00:00:44,531 --> 00:00:46,849
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:46,899 --> 00:00:48,120
+Link masz w opisie.

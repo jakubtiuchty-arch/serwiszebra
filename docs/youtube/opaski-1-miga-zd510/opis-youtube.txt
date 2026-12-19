@@ -1,0 +1,28 @@
+Drukarka opasek Zebra ZD510-HC miga na pomarańczowo i nie drukuje? Gdy miga i pierścień wokół przycisków, i mała dioda nad nim, kłopot jest z kasetą. Najpierw sprawdź, czy są w niej opaski, potem wyczyść złote styki.
+
+Co zrobić po kolei:
+1. Naciśnij przycisk wysuwania, wyjmij kasetę i zajrzyj do okienka z boku. Puste? Włóż nową kasetę.
+2. Są w nim opaski? Włóż tę samą kasetę jeszcze raz.
+3. Dalej miga? Wyjmij kasetę, wyłącz drukarkę i odłącz zasilacz. Przetrzyj złoty chip z tyłu kasety i złote piny w gnieździe patyczkiem z alkoholem izopropylowym (99%).
+4. Gdy alkohol wyschnie, podłącz drukarkę, włącz ją i włóż kasetę.
+5. Miga tylko pierścień? Dociśnij górną pokrywę, aż kliknie, i naciśnij pauzę.
+
+⚠️ Piny w gnieździe przecieraj tylko ruchem góra–dół. Ruch na boki może je uszkodzić.
+
+Jeśli drukarka nie widzi żadnej kasety, mógł się zepsuć czytnik. To już naprawa w serwisie.
+
+📖 Instrukcja Zebra ZD510-HC po polsku:
+https://www.serwis-zebry.pl/instrukcje/zd510
+📖 Poradnik o drukarkach opasek HC100 i ZD510-HC:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Miga pierścień i dioda: sprawdź kasetę
+0:19 Dalej miga: wyczyść styki
+0:36 Miga sam pierścień i kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.
+
+#Zebra #ZD510 #drukarkaopasek

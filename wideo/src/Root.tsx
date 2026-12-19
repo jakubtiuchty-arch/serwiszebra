@@ -6,6 +6,8 @@ import { Tc201Reklama } from './tc201/Tc201Reklama'
 import tc201Reklama from '../../docs/youtube/tc201-reklama/sceny.json'
 import { Tc22Produkt } from './tc22/Tc22Produkt'
 import { Hc100Film } from './hc100/Film'
+import { OpaskiFilm } from './opaski/Film'
+import { OPASKI } from './opaski/lista'
 import hc100 from '../../docs/youtube/serwis-hc100/sceny.json'
 import hc100Slowa from '../../docs/youtube/serwis-hc100/slowa.json'
 import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
@@ -124,5 +126,18 @@ export const Root: React.FC = () => (
       height={1080}
       defaultProps={{ dane: hc100, slowa: hc100Slowa, lektor: 'serwis-hc100/lektor.mp3', muzyka: 'serwis-hc100/muzyka.mp3', probki: 20, skala: 1 }}
     />
+    {/* Jedna usterka = jeden film: drukarki opasek HC100 i ZD510-HC. Render z --gl=angle */}
+    {OPASKI.map(({ id, ...p }) => (
+      <Composition
+        key={id}
+        id={id}
+        component={OpaskiFilm}
+        durationInFrames={Math.round(p.dane.koniec * 60)}
+        fps={60}
+        width={p.film.startsWith('short-') ? 1080 : 1920}
+        height={p.film.startsWith('short-') ? 1920 : 1080}
+        defaultProps={{ ...p, probki: 20, skala: 1 }}
+      />
+    ))}
   </>
 )

@@ -1,0 +1,28 @@
+Kaseta nie chce wyjść z drukarki opasek Zebra HC100? Nie wyrywaj jej. Oto cztery sposoby, od najprostszego.
+
+1. Wyłącz drukarkę i włącz ją z powrotem. Gdy zaświeci na zielono, naciśnij przycisk wysuwania (EJECT).
+2. Przytrzymaj EJECT przez 6 sekund i puść. Po dwóch sekundach pierścień zrobi się żółty, a po sześciu zacznie migać: to znak, że można puścić.
+3. Opaska została w środku? Naciśnij przyciski po obu stronach, otwórz pokrywę i uwolnij opaskę. Wystający kawałek obetnij równo z kasetą.
+4. Kaseta dalej siedzi? Wyłącz drukarkę, odłącz zasilacz i odwróć ją do góry nogami. W środkowej szczelinie jest zatrzask kasety. Popchnij go płaskim śrubokrętem w stronę tyłu drukarki.
+
+⚠️ Opaski nigdy nie wyciągaj z kasety na siłę, bo uszkodzisz kasetę.
+⚠️ Śrubokręta używaj tylko przy odłączonym zasilaczu. Ten krok podaje instrukcja Zebry (HC100 User Guide).
+
+Kaseta zacina się znowu, nawet nowa? Wtedy potrzebny jest serwis.
+
+Zebra zakończyła wsparcie HC100 w Europie 28.02.2022, ale my nadal ją naprawiamy.
+
+📖 Wszystkie usterki HC100 i różnice między HC100 a ZD510-HC:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Wyłącz i włącz drukarkę
+0:10 EJECT przez 6 sekund
+0:26 Zatrzask od spodu drukarki
+0:38 Kiedy potrzebny jest serwis
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.
+
+#Zebra #HC100 #drukarkaopasek

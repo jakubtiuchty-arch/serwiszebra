@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,260
+Czy opaski z drukarki Zebra HC100 wychodzą blade albo z białymi paskami?
+
+2
+00:00:04,800 --> 00:00:06,439
+Najpierw wyczyść głowicę.
+
+3
+00:00:06,489 --> 00:00:08,320
+Potrzebujesz tylko karty czyszczącej.
+
+4
+00:00:08,800 --> 00:00:10,951
+Wyjmij kasetę i wyłącz drukarkę.
+
+5
+00:00:11,001 --> 00:00:14,080
+Naciśnij przyciski po obu stronach, a pokrywa odskoczy.
+
+6
+00:00:14,800 --> 00:00:16,598
+Od tyłu wsuń kartę pod głowicę,
+
+7
+00:00:16,648 --> 00:00:19,580
+aż jej brzeg pokaże się z przodu, i zamknij pokrywę.
+
+8
+00:00:20,300 --> 00:00:22,802
+Trzymaj przycisk wysuwania i włącz drukarkę.
+
+9
+00:00:22,852 --> 00:00:25,980
+Puść dopiero po około piętnastu sekundach, gdy karta ruszy.
+
+10
+00:00:26,300 --> 00:00:28,437
+Karta sama wyczyści głowicę i wałek.
+
+11
+00:00:28,487 --> 00:00:31,290
+Gdy stanie, wyjmij ją i włóż kasetę z powrotem.
+
+12
+00:00:31,800 --> 00:00:33,410
+Rób tak po każdej kasecie.
+
+13
+00:00:33,800 --> 00:00:37,530
+Dalej blado? Włóż inną kasetę, bo opaski też się starzeją.
+
+14
+00:00:37,800 --> 00:00:38,882
+Nic to nie zmienia?
+
+15
+00:00:38,932 --> 00:00:40,482
+Głowica może być zużyta.
+
+16
+00:00:40,532 --> 00:00:43,106
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:43,156 --> 00:00:44,240
+Link masz w opisie.

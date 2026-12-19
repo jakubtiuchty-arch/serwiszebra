@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:03,630
+Czy z kasety do drukarki Zebra HC100 wystaje kawałek opaski?
+
+2
+00:00:04,300 --> 00:00:06,021
+Nie ciągnij za niego.
+
+3
+00:00:06,071 --> 00:00:08,440
+W ten sposób łatwo uszkodzić kasetę na dobre.
+
+4
+00:00:08,800 --> 00:00:10,922
+Nie wkładaj jej też w takim stanie do drukarki.
+
+5
+00:00:10,972 --> 00:00:14,320
+Weź nożyczki i obetnij opaskę równo z krawędzią kasety.
+
+6
+00:00:14,800 --> 00:00:16,051
+Teraz włóż kasetę.
+
+7
+00:00:16,101 --> 00:00:18,099
+Drukarka sama wysunie uciętą resztkę.
+
+8
+00:00:18,149 --> 00:00:19,800
+Oderwij ją i drukuj dalej.
+
+9
+00:00:20,300 --> 00:00:21,676
+Skąd taki kawałek?
+
+10
+00:00:21,726 --> 00:00:24,876
+Zostaje, gdy przytrzymasz przycisk wysuwania przez sześć sekund.
+
+11
+00:00:24,926 --> 00:00:28,330
+Naciśnij go krótko, a drukarka sama cofnie opaskę do kasety.
+
+12
+00:00:28,800 --> 00:00:30,225
+Opaska dalej się zacina?
+
+13
+00:00:30,275 --> 00:00:31,530
+Włóż inną kasetę.
+
+14
+00:00:31,800 --> 00:00:33,002
+Zacina się każda?
+
+15
+00:00:33,052 --> 00:00:35,178
+Wtedy do sprawdzenia jest czujnik opasek.
+
+16
+00:00:35,228 --> 00:00:37,738
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:37,788 --> 00:00:38,950
+Link masz w opisie.

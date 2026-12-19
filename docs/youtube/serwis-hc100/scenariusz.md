@@ -81,7 +81,11 @@ Na wersję ZD510 trzeba: nowych zdań 1, 10 i 13, napisu „ZD510-HC” na model
 
 ## YouTube (wgrywanie po decyzji Jakuba o miniaturze i terminie)
 
-**Tytuł:** Zebra HC100 miga na pomarańczowo i nie drukuje – co zrobisz sam, a kiedy serwis
+**Rola (od 19.12.2026):** film przeglądowy. Jakub: „każda usterka w tym filmie powinna mieć osobny film”, więc każda z siedmiu usterek ma własny film `docs/youtube/(short-)opaski-*-hc100` (i bliźniaczy `-zd510`). Tytuł zmieniony, żeby nie konkurował z `opaski-1-miga-hc100`.
+
+**Tytuł:** Zebra HC100: 7 najczęstszych usterek drukarki opasek – co zrobisz sam
+
+**Przy publikacji:** pod listą świateł w opisie dopisać linki do opublikowanych filmów serii.
 
 **Opis z rozdziałami:** `opis-youtube.txt`. **Napisy:** `napisy-pl.srt`.
 

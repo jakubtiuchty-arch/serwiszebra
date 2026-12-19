@@ -1,0 +1,26 @@
+Z kasety do drukarki Zebra HC100 wystaje kawałek opaski? Nie ciągnij za niego i nie wkładaj tak kasety do drukarki. Obetnij opaskę nożyczkami równo z krawędzią kasety.
+
+Co dalej:
+• Włóż kasetę. Drukarka sama wysunie uciętą resztkę. Oderwij ją i drukuj dalej.
+• Skąd taki kawałek? Zostaje po przytrzymaniu przycisku wysuwania przez 6 sekund. Gdy naciśniesz go krótko, drukarka sama cofnie opaskę do kasety.
+• Opaska dalej się zacina? Włóż inną kasetę.
+
+⚠️ Pociągnięcie za opaskę może trwale uszkodzić kasetę.
+
+Zacina się każda kaseta? Do sprawdzenia jest czujnik opasek w środku drukarki. Tym zajmie się serwis.
+
+Zebra zakończyła wsparcie HC100 w Europie 28.02.2022, ale my nadal ją naprawiamy.
+
+📖 Wszystkie usterki HC100 i różnice między HC100 a ZD510-HC:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Nie ciągnij, obetnij opaskę
+0:20 Skąd bierze się taki kawałek
+0:31 Zacina się każda kaseta
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.
+
+#Zebra #HC100 #drukarkaopasek

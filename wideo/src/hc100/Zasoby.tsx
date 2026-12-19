@@ -1,15 +1,15 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { continueRender, delayRender, staticFile } from 'remotion'
-import { Drukarka } from './model'
+import { Drukarka, type Model } from './model'
 import { nowySwiat, rysuj, type Kadr, type Swiat, type Ustawienia } from './silnik'
 
 const KAT = 'serwis-hc100/'
 export type Plan = { sw: Swiat; d: Drukarka }
-let plan: Plan | null = null
+const plany: Partial<Record<Model, Plan>> = {}
 
 /** Wczytuje font i logo, potem buduje jeden wspólny świat 3D. */
-export const useZasoby = (): Plan | null => {
-  const [gotowe, ustaw] = useState(plan)
+export const useZasoby = (model: Model = 'HC100'): Plan | null => {
+  const [gotowe, ustaw] = useState<Plan | null>(plany[model] ?? null)
   const [uchwyt] = useState(() => delayRender('HC100: zasoby', { timeoutInMilliseconds: 120000 }))
   useEffect(() => {
     const font = (plik: string, zakres: string) =>
@@ -27,16 +27,17 @@ export const useZasoby = (): Plan | null => {
       })
     Promise.all([...fonty.map((f) => f.load()), obraz('logo-zebra.png')]).then((w) => {
       fonty.forEach((f) => document.fonts.add(f))
+      let plan = plany[model]
       if (!plan) {
         const sw = nowySwiat()
-        const d = new Drukarka({ zebra: w[2] as HTMLImageElement })
+        const d = new Drukarka({ zebra: w[2] as HTMLImageElement }, model)
         sw.scena.add(d.g)
-        plan = { sw, d }
+        plan = plany[model] = { sw, d }
       }
       ustaw(plan)
       continueRender(uchwyt)
     })
-  }, [uchwyt])
+  }, [uchwyt, model])
   return gotowe
 }
 
@@ -47,15 +48,17 @@ export const Plotno: React.FC<{
   probki?: number
   migawka?: number
   skala?: number
+  w?: number
+  h?: number
   style?: React.CSSProperties
-}> = ({ plan: p, t, poza, probki = 16, migawka = 0.55 / 60, skala = 1, style }) => {
+}> = ({ plan: p, t, poza, probki = 16, migawka = 0.55 / 60, skala = 1, w = 1920, h = 1080, style }) => {
   const ref = useRef<HTMLCanvasElement>(null)
   useLayoutEffect(() => {
     if (!ref.current) return
     rysuj(ref.current, p.sw, t, (tt) => {
       p.d.zeruj()
       return poza(p.d, tt)
-    }, { w: Math.round(1920 * skala), h: Math.round(1080 * skala), probki, migawka })
+    }, { w: Math.round(w * skala), h: Math.round(h * skala), probki, migawka })
   })
-  return <canvas ref={ref} style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, ...style }} />
+  return <canvas ref={ref} style={{ position: 'absolute', left: 0, top: 0, width: w, height: h, ...style }} />
 }

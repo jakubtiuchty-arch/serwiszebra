@@ -1,0 +1,79 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja drukarka opasek Zebra ZD510 miga na pomarańczowo i nie drukuje?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.64,
+      "od": 0.0,
+      "do": 5.0
+    },
+    {
+      "tekst": "Gdy miga i pierścień, i dioda nad nim, kłopot jest z kasetą.",
+      "tekstOd": 5.3,
+      "tekstDo": 8.75,
+      "od": 5.0,
+      "do": 9.0
+    },
+    {
+      "tekst": "Naciśnij przycisk wysuwania, wyjmij kasetę i zajrzyj do okienka z boku. Jest puste? Włóż nową kasetę.",
+      "tekstOd": 9.3,
+      "tekstDo": 15.09,
+      "od": 9.0,
+      "do": 15.5
+    },
+    {
+      "tekst": "Widzisz w nim opaski? Włóż tę samą kasetę jeszcze raz.",
+      "tekstOd": 15.8,
+      "tekstDo": 18.7,
+      "od": 15.5,
+      "do": 19.0
+    },
+    {
+      "tekst": "Dalej miga? Wyjmij kasetę, wyłącz drukarkę i odłącz zasilacz.",
+      "tekstOd": 19.3,
+      "tekstDo": 22.99,
+      "od": 19.0,
+      "do": 23.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj złoty chip z tyłu kasety.",
+      "tekstOd": 23.8,
+      "tekstDo": 27.21,
+      "od": 23.5,
+      "do": 27.5
+    },
+    {
+      "tekst": "Potem złote piny w gnieździe. Tylko ruchem góra-dół, bo na boki łatwo je uszkodzić.",
+      "tekstOd": 27.8,
+      "tekstDo": 32.09,
+      "od": 27.5,
+      "do": 32.5
+    },
+    {
+      "tekst": "Gdy alkohol wyschnie, podłącz drukarkę, włącz ją i włóż kasetę.",
+      "tekstOd": 32.8,
+      "tekstDo": 36.16,
+      "od": 32.5,
+      "do": 36.5
+    },
+    {
+      "tekst": "A jeśli miga sam pierścień, sprawdź pokrywę. Dociśnij ją, aż kliknie, i naciśnij pauzę.",
+      "tekstOd": 36.8,
+      "tekstDo": 41.56,
+      "od": 36.5,
+      "do": 42.0
+    },
+    {
+      "tekst": "Drukarka nie widzi żadnej kasety? Mógł się zepsuć czytnik. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 42.3,
+      "tekstDo": 48.95,
+      "od": 42.0,
+      "do": 55.0
+    }
+  ],
+  "koniec": 55.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

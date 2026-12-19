@@ -1,0 +1,51 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy na opasce z drukarki Zebra HC100 brakuje początku tekstu?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.23,
+      "od": 0.0,
+      "do": 3.5
+    },
+    {
+      "tekst": "To nie usterka. Pierwsze dwa i pół centymetra opaski zawsze zostaje puste.",
+      "tekstOd": 3.8,
+      "tekstDo": 7.61,
+      "od": 3.5,
+      "do": 8.0
+    },
+    {
+      "tekst": "Ten odcinek jest już przed głowicą, a drukarka nie cofa opaski.",
+      "tekstOd": 8.3,
+      "tekstDo": 11.51,
+      "od": 8.0,
+      "do": 12.0
+    },
+    {
+      "tekst": "Przesuń więc projekt co najmniej dwa i pół centymetra od krawędzi.",
+      "tekstOd": 12.3,
+      "tekstDo": 15.24,
+      "od": 12.0,
+      "do": 15.5
+    },
+    {
+      "tekst": "Najlepiej jeszcze dalej. Na długiej opasce zapinanej na klej zacznij około jedenastu i pół centymetra od brzegu. Wtedy wydruk widać po założeniu.",
+      "tekstOd": 15.8,
+      "tekstDo": 23.14,
+      "od": 15.5,
+      "do": 23.5
+    },
+    {
+      "tekst": "Drukarka ma inny kłopot? Zgłoś ją na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 23.8,
+      "tekstDo": 28.44,
+      "od": 23.5,
+      "do": 35.0
+    }
+  ],
+  "koniec": 35.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

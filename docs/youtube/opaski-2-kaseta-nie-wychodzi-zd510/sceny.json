@@ -1,0 +1,65 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy kaseta nie chce wyjść z twojej drukarki opasek Zebra ZD510?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.89,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Najpierw wyłącz drukarkę i włącz ją z powrotem. Gdy zaświeci na zielono, naciśnij przycisk wysuwania jeszcze raz.",
+      "tekstOd": 4.8,
+      "tekstDo": 10.55,
+      "od": 4.5,
+      "do": 11.0
+    },
+    {
+      "tekst": "Nadal siedzi? Przytrzymaj ten przycisk przez sześć sekund i puść. Drukarka wypchnie kasetę na siłę.",
+      "tekstOd": 11.3,
+      "tekstDo": 16.31,
+      "od": 11.0,
+      "do": 17.0
+    },
+    {
+      "tekst": "Opaska została w środku? Naciśnij przyciski po obu stronach, otwórz pokrywę i ją uwolnij.",
+      "tekstOd": 17.3,
+      "tekstDo": 22.12,
+      "od": 17.0,
+      "do": 22.5
+    },
+    {
+      "tekst": "Wystający kawałek obetnij równo z kasetą. Nigdy go nie wyciągaj.",
+      "tekstOd": 22.8,
+      "tekstDo": 26.26,
+      "od": 22.5,
+      "do": 26.5
+    },
+    {
+      "tekst": "Kaseta dalej nie wychodzi? Wyłącz drukarkę, odłącz zasilacz i odwróć ją do góry nogami.",
+      "tekstOd": 26.8,
+      "tekstDo": 31.39,
+      "od": 26.5,
+      "do": 32.0
+    },
+    {
+      "tekst": "W środkowej szczelinie jest zatrzask. Popchnij go płaskim śrubokrętem w stronę tyłu drukarki, a kaseta się zwolni.",
+      "tekstOd": 32.3,
+      "tekstDo": 37.93,
+      "od": 32.0,
+      "do": 38.5
+    },
+    {
+      "tekst": "Zacina się znowu, nawet z nową kasetą? Wtedy potrzebny jest serwis. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 38.8,
+      "tekstDo": 46.32,
+      "od": 38.5,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

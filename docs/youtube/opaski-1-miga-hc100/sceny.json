@@ -1,0 +1,79 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja drukarka opasek Zebra HC100 miga na pomarańczowo i nie drukuje?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.85,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Gdy miga i pierścień, i dioda nad nim, kłopot jest z kasetą.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.26,
+      "od": 4.5,
+      "do": 8.5
+    },
+    {
+      "tekst": "Naciśnij przycisk wysuwania, wyjmij kasetę i zajrzyj do okienka z boku. Jest puste? Włóż nową kasetę.",
+      "tekstOd": 8.8,
+      "tekstDo": 14.68,
+      "od": 8.5,
+      "do": 15.0
+    },
+    {
+      "tekst": "Widzisz w nim opaski? Włóż tę samą kasetę jeszcze raz.",
+      "tekstOd": 15.3,
+      "tekstDo": 18.13,
+      "od": 15.0,
+      "do": 18.5
+    },
+    {
+      "tekst": "Dalej miga? Wyjmij kasetę, wyłącz drukarkę i odłącz zasilacz.",
+      "tekstOd": 18.8,
+      "tekstDo": 22.53,
+      "od": 18.5,
+      "do": 23.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj złoty chip z tyłu kasety.",
+      "tekstOd": 23.3,
+      "tekstDo": 26.75,
+      "od": 23.0,
+      "do": 27.0
+    },
+    {
+      "tekst": "Potem złote piny w gnieździe. Tylko ruchem góra-dół, bo na boki łatwo je uszkodzić.",
+      "tekstOd": 27.3,
+      "tekstDo": 31.72,
+      "od": 27.0,
+      "do": 32.0
+    },
+    {
+      "tekst": "Gdy alkohol wyschnie, podłącz drukarkę, włącz ją i włóż kasetę.",
+      "tekstOd": 32.3,
+      "tekstDo": 35.83,
+      "od": 32.0,
+      "do": 36.5
+    },
+    {
+      "tekst": "A jeśli miga sam pierścień, sprawdź pokrywę. Dociśnij ją, aż kliknie.",
+      "tekstOd": 36.8,
+      "tekstDo": 40.55,
+      "od": 36.5,
+      "do": 41.0
+    },
+    {
+      "tekst": "Drukarka nie widzi żadnej kasety? Mógł się zepsuć czytnik. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 41.3,
+      "tekstDo": 47.87,
+      "od": 41.0,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

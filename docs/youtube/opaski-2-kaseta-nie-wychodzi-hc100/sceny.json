@@ -1,0 +1,65 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy kaseta nie chce wyjść z twojej drukarki opasek Zebra HC100?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.15,
+      "od": 0.0,
+      "do": 3.5
+    },
+    {
+      "tekst": "Najpierw wyłącz drukarkę i włącz ją z powrotem. Gdy zaświeci na zielono, naciśnij przycisk wysuwania jeszcze raz.",
+      "tekstOd": 3.8,
+      "tekstDo": 9.64,
+      "od": 3.5,
+      "do": 10.0
+    },
+    {
+      "tekst": "Nadal siedzi? Przytrzymaj ten przycisk przez sześć sekund. Pierścień zrobi się żółty, a gdy zacznie migać, puść.",
+      "tekstOd": 10.3,
+      "tekstDo": 16.03,
+      "od": 10.0,
+      "do": 16.5
+    },
+    {
+      "tekst": "Opaska została w środku? Naciśnij przyciski po obu stronach, otwórz pokrywę i ją uwolnij.",
+      "tekstOd": 16.8,
+      "tekstDo": 21.66,
+      "od": 16.5,
+      "do": 22.0
+    },
+    {
+      "tekst": "Wystający kawałek obetnij równo z kasetą. Nigdy go nie wyciągaj.",
+      "tekstOd": 22.3,
+      "tekstDo": 25.67,
+      "od": 22.0,
+      "do": 26.0
+    },
+    {
+      "tekst": "Kaseta dalej nie wychodzi? Wyłącz drukarkę, odłącz zasilacz i odwróć ją do góry nogami.",
+      "tekstOd": 26.3,
+      "tekstDo": 30.98,
+      "od": 26.0,
+      "do": 31.5
+    },
+    {
+      "tekst": "W środkowej szczelinie jest zatrzask. Popchnij go płaskim śrubokrętem w stronę tyłu drukarki, a kaseta się zwolni.",
+      "tekstOd": 31.8,
+      "tekstDo": 37.35,
+      "od": 31.5,
+      "do": 38.0
+    },
+    {
+      "tekst": "Zacina się znowu, nawet z nową kasetą? Wtedy potrzebny jest serwis. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 38.3,
+      "tekstDo": 45.96,
+      "od": 38.0,
+      "do": 51.0
+    }
+  ],
+  "koniec": 51.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

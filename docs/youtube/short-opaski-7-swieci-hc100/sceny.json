@@ -1,0 +1,44 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy pierścień w drukarce opasek Zebra HC100 świeci na pomarańczowo bez przerwy?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.1,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "To ostrzeżenie o temperaturze. Głowica jest za gorąca albo za zimna, albo przegrzał się silnik.",
+      "tekstOd": 4.8,
+      "tekstDo": 9.83,
+      "od": 4.5,
+      "do": 10.5
+    },
+    {
+      "tekst": "Poczekaj kilka minut. Sprawdź, czy nic nie leży pod drukarką ani za nią, bo wtedy się przegrzewa.",
+      "tekstOd": 10.8,
+      "tekstDo": 15.41,
+      "od": 10.5,
+      "do": 16.0
+    },
+    {
+      "tekst": "Dalej świeci? Wyłącz ją, poczekaj, aż głowica ostygnie, i włącz z powrotem.",
+      "tekstOd": 16.3,
+      "tekstDo": 20.35,
+      "od": 16.0,
+      "do": 21.0
+    },
+    {
+      "tekst": "Nie pomogło? Zgłoś drukarkę na serwis-zebry.pl.",
+      "tekstOd": 21.3,
+      "tekstDo": 24.54,
+      "od": 21.0,
+      "do": 28.0
+    }
+  ],
+  "koniec": 28.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

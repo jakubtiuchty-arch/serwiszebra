@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,150
+Czy pierścień w drukarce opasek Zebra ZD510
+
+2
+00:00:03,200 --> 00:00:05,000
+świeci na pomarańczowo bez przerwy?
+
+3
+00:00:05,300 --> 00:00:06,820
+To ostrzeżenie o temperaturze.
+
+4
+00:00:06,870 --> 00:00:09,100
+Drukarce jest za gorąco albo za zimno.
+
+5
+00:00:09,800 --> 00:00:10,748
+Daj jej chwilę.
+
+6
+00:00:10,798 --> 00:00:13,692
+Sprawdź, czy nie stoi w słońcu i czy nic pod nią nie leży.
+
+7
+00:00:13,742 --> 00:00:15,520
+Gdy ostygnie, druk ruszy sam.
+
+8
+00:00:15,800 --> 00:00:16,752
+Dalej świeci?
+
+9
+00:00:16,802 --> 00:00:20,290
+Wyłącz ją, trzymając wyłącznik przez pięć sekund, i włącz z powrotem.
+
+10
+00:00:20,800 --> 00:00:24,290
+Nie pomogło? Zgłoś drukarkę na serwis-zebry.pl.

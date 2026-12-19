@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,210
+Czy z kasety do drukarki Zebra ZD510 wystaje kawałek opaski?
+
+2
+00:00:04,800 --> 00:00:06,271
+Nie ciągnij za niego.
+
+3
+00:00:06,321 --> 00:00:08,550
+W ten sposób łatwo uszkodzić kasetę na dobre.
+
+4
+00:00:08,800 --> 00:00:11,036
+Nie wkładaj jej też w takim stanie do drukarki.
+
+5
+00:00:11,086 --> 00:00:14,290
+Weź nożyczki i obetnij opaskę równo z krawędzią kasety.
+
+6
+00:00:14,800 --> 00:00:16,062
+Teraz włóż kasetę.
+
+7
+00:00:16,112 --> 00:00:17,278
+Świeci zielone światło?
+
+8
+00:00:17,328 --> 00:00:18,550
+Możesz drukować dalej.
+
+9
+00:00:18,800 --> 00:00:20,136
+Skąd taki kawałek?
+
+10
+00:00:20,186 --> 00:00:23,336
+Zostaje, gdy przytrzymasz przycisk wysuwania przez sześć sekund.
+
+11
+00:00:23,386 --> 00:00:26,540
+Naciśnij go krótko, a drukarka sama cofnie opaskę do kasety.
+
+12
+00:00:26,800 --> 00:00:28,244
+Opaska dalej się zacina?
+
+13
+00:00:28,294 --> 00:00:29,510
+Włóż inną kasetę.
+
+14
+00:00:29,800 --> 00:00:31,008
+Zacina się każda?
+
+15
+00:00:31,058 --> 00:00:33,184
+Wtedy do sprawdzenia jest czujnik opasek.
+
+16
+00:00:33,234 --> 00:00:35,680
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:35,730 --> 00:00:36,890
+Link masz w opisie.

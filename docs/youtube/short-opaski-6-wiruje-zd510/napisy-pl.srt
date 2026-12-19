@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,590
+Czy w twojej drukarce opasek Zebra ZD510 wiruje pomarańczowe światło?
+
+2
+00:00:05,300 --> 00:00:07,236
+Z przodu wisi jeszcze poprzednia opaska,
+
+3
+00:00:07,286 --> 00:00:09,090
+więc drukarka nie zacznie następnej.
+
+4
+00:00:09,800 --> 00:00:13,130
+Oderwij ją, poczekaj na zielone światło i wydrukuj jeszcze raz.
+
+5
+00:00:13,800 --> 00:00:16,779
+Na przyszłość odrywaj każdą opaskę od razu po wydruku.
+
+6
+00:00:16,829 --> 00:00:18,800
+Ale nie wcześniej, niż drukarka skończy.
+
+7
+00:00:19,300 --> 00:00:22,980
+Dalej wiruje? Zgłoś drukarkę na serwis-zebry.pl.

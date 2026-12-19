@@ -1,0 +1,29 @@
+Opaski z drukarki Zebra ZD510-HC wychodzą blade albo z białymi paskami? Najpierw wyczyść głowicę kartą czyszczącą. Film pokazuje cały zabieg krok po kroku.
+
+1. Wyjmij kasetę i wyłącz drukarkę. Naciśnij przyciski po obu stronach, a pokrywa odskoczy.
+2. Od tyłu wsuń kartę pod głowicę, aż z przodu będzie wystawać ok. 1 cm. Zamknij pokrywę.
+3. Trzymaj przycisk wysuwania (EJECT) i włącz drukarkę. Puść po ok. 15 sekundach, gdy karta ruszy.
+4. Gdy karta stanie, wyjmij ją, odczekaj 2 minuty i włóż kasetę z powrotem.
+
+Jak często? Zebra zaleca czyszczenie co pięć kaset.
+
+Dalej blado? Włóż inną kasetę, bo opaski też się starzeją. Jeśli to nic nie zmienia, głowica może być zużyta i trzeba ją wymienić.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+📖 Instrukcja Zebra ZD510-HC po polsku:
+https://www.serwis-zebry.pl/instrukcje/zd510
+📖 Poradnik o drukarkach opasek HC100 i ZD510-HC:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Blady wydruk: czego potrzebujesz
+0:15 Jak włożyć kartę i włączyć drukarkę
+0:26 Czyszczenie głowicy i wałka
+0:38 Kiedy głowica jest zużyta
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.
+
+#Zebra #ZD510 #drukarkaopasek

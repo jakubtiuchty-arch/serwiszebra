@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:04,290
+Czy na opasce z drukarki Zebra ZD510 brakuje początku tekstu?
+
+2
+00:00:04,800 --> 00:00:05,753
+To nie usterka.
+
+3
+00:00:05,803 --> 00:00:08,850
+Pierwsze dwa i pół centymetra opaski zawsze zostaje puste.
+
+4
+00:00:09,300 --> 00:00:12,790
+Ten odcinek jest już przed głowicą, a drukarka nie cofa opaski.
+
+5
+00:00:13,300 --> 00:00:16,450
+Przesuń więc projekt co najmniej dwa i pół centymetra od krawędzi.
+
+6
+00:00:16,800 --> 00:00:18,123
+Najlepiej jeszcze dalej.
+
+7
+00:00:18,173 --> 00:00:20,235
+Na długiej opasce zapinanej na klej zacznij
+
+8
+00:00:20,285 --> 00:00:22,539
+około jedenastu i pół centymetra od brzegu.
+
+9
+00:00:22,589 --> 00:00:24,360
+Wtedy wydruk widać po założeniu.
+
+10
+00:00:24,800 --> 00:00:26,200
+Drukarka ma inny kłopot?
+
+11
+00:00:26,250 --> 00:00:28,376
+Zgłoś ją na serwis-zebry.pl.
+
+12
+00:00:28,426 --> 00:00:29,580
+Link masz w opisie.

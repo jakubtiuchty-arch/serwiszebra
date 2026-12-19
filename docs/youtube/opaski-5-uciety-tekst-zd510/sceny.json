@@ -1,0 +1,51 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy na opasce z drukarki Zebra ZD510 brakuje początku tekstu?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.04,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "To nie usterka. Pierwsze dwa i pół centymetra opaski zawsze zostaje puste.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.6,
+      "od": 4.5,
+      "do": 9.0
+    },
+    {
+      "tekst": "Ten odcinek jest już przed głowicą, a drukarka nie cofa opaski.",
+      "tekstOd": 9.3,
+      "tekstDo": 12.54,
+      "od": 9.0,
+      "do": 13.0
+    },
+    {
+      "tekst": "Przesuń więc projekt co najmniej dwa i pół centymetra od krawędzi.",
+      "tekstOd": 13.3,
+      "tekstDo": 16.2,
+      "od": 13.0,
+      "do": 16.5
+    },
+    {
+      "tekst": "Najlepiej jeszcze dalej. Na długiej opasce zapinanej na klej zacznij około jedenastu i pół centymetra od brzegu. Wtedy wydruk widać po założeniu.",
+      "tekstOd": 16.8,
+      "tekstDo": 24.11,
+      "od": 16.5,
+      "do": 24.5
+    },
+    {
+      "tekst": "Drukarka ma inny kłopot? Zgłoś ją na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 24.8,
+      "tekstDo": 29.33,
+      "od": 24.5,
+      "do": 35.0
+    }
+  ],
+  "koniec": 35.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

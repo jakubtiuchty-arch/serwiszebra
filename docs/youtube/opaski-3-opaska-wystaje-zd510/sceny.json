@@ -1,0 +1,58 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy z kasety do drukarki Zebra ZD510 wystaje kawałek opaski?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.96,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Nie ciągnij za niego. W ten sposób łatwo uszkodzić kasetę na dobre.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.3,
+      "od": 4.5,
+      "do": 8.5
+    },
+    {
+      "tekst": "Nie wkładaj jej też w takim stanie do drukarki. Weź nożyczki i obetnij opaskę równo z krawędzią kasety.",
+      "tekstOd": 8.8,
+      "tekstDo": 14.04,
+      "od": 8.5,
+      "do": 14.5
+    },
+    {
+      "tekst": "Teraz włóż kasetę. Świeci zielone światło? Możesz drukować dalej.",
+      "tekstOd": 14.8,
+      "tekstDo": 18.3,
+      "od": 14.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Skąd taki kawałek? Zostaje, gdy przytrzymasz przycisk wysuwania przez sześć sekund. Naciśnij go krótko, a drukarka sama cofnie opaskę do kasety.",
+      "tekstOd": 18.8,
+      "tekstDo": 26.29,
+      "od": 18.5,
+      "do": 26.5
+    },
+    {
+      "tekst": "Opaska dalej się zacina? Włóż inną kasetę.",
+      "tekstOd": 26.8,
+      "tekstDo": 29.26,
+      "od": 26.5,
+      "do": 29.5
+    },
+    {
+      "tekst": "Zacina się każda? Wtedy do sprawdzenia jest czujnik opasek. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 29.8,
+      "tekstDo": 36.64,
+      "od": 29.5,
+      "do": 43.0
+    }
+  ],
+  "koniec": 43.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

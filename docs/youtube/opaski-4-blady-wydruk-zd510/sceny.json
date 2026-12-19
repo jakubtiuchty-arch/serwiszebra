@@ -1,0 +1,72 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy opaski z drukarki Zebra ZD510 wychodzą blade albo z białymi paskami?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.84,
+      "od": 0.0,
+      "do": 5.5
+    },
+    {
+      "tekst": "Najpierw wyczyść głowicę. Potrzebujesz tylko karty czyszczącej.",
+      "tekstOd": 5.8,
+      "tekstDo": 9.06,
+      "od": 5.5,
+      "do": 9.5
+    },
+    {
+      "tekst": "Wyjmij kasetę i wyłącz drukarkę. Naciśnij przyciski po obu stronach, a pokrywa odskoczy.",
+      "tekstOd": 9.8,
+      "tekstDo": 14.8,
+      "od": 9.5,
+      "do": 15.0
+    },
+    {
+      "tekst": "Od tyłu wsuń kartę pod głowicę, aż jej brzeg pokaże się z przodu, i zamknij pokrywę.",
+      "tekstOd": 15.3,
+      "tekstDo": 19.77,
+      "od": 15.0,
+      "do": 20.0
+    },
+    {
+      "tekst": "Trzymaj przycisk wysuwania i włącz drukarkę. Puść dopiero po około piętnastu sekundach, gdy karta ruszy.",
+      "tekstOd": 20.3,
+      "tekstDo": 25.74,
+      "od": 20.0,
+      "do": 26.0
+    },
+    {
+      "tekst": "Karta sama wyczyści głowicę i wałek. Gdy stanie, wyjmij ją i odczekaj dwie minuty, zanim włożysz kasetę.",
+      "tekstOd": 26.3,
+      "tekstDo": 32.02,
+      "od": 26.0,
+      "do": 32.5
+    },
+    {
+      "tekst": "Rób tak co pięć kaset.",
+      "tekstOd": 32.8,
+      "tekstDo": 34.06,
+      "od": 32.5,
+      "do": 34.5
+    },
+    {
+      "tekst": "Dalej blado? Włóż inną kasetę, bo opaski też się starzeją.",
+      "tekstOd": 34.8,
+      "tekstDo": 38.25,
+      "od": 34.5,
+      "do": 38.5
+    },
+    {
+      "tekst": "Nic to nie zmienia? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 38.8,
+      "tekstDo": 44.93,
+      "od": 38.5,
+      "do": 51.0
+    }
+  ],
+  "koniec": 51.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

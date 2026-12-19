@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,090
+Czy opaski z drukarki Zebra ZD510 wychodzą blade albo z białymi paskami?
+
+2
+00:00:05,800 --> 00:00:07,408
+Najpierw wyczyść głowicę.
+
+3
+00:00:07,458 --> 00:00:09,310
+Potrzebujesz tylko karty czyszczącej.
+
+4
+00:00:09,800 --> 00:00:11,994
+Wyjmij kasetę i wyłącz drukarkę.
+
+5
+00:00:12,044 --> 00:00:15,050
+Naciśnij przyciski po obu stronach, a pokrywa odskoczy.
+
+6
+00:00:15,300 --> 00:00:17,024
+Od tyłu wsuń kartę pod głowicę,
+
+7
+00:00:17,074 --> 00:00:20,020
+aż jej brzeg pokaże się z przodu, i zamknij pokrywę.
+
+8
+00:00:20,300 --> 00:00:22,805
+Trzymaj przycisk wysuwania i włącz drukarkę.
+
+9
+00:00:22,855 --> 00:00:25,990
+Puść dopiero po około piętnastu sekundach, gdy karta ruszy.
+
+10
+00:00:26,300 --> 00:00:28,420
+Karta sama wyczyści głowicę i wałek.
+
+11
+00:00:28,470 --> 00:00:32,270
+Gdy stanie, wyjmij ją i odczekaj dwie minuty, zanim włożysz kasetę.
+
+12
+00:00:32,800 --> 00:00:34,310
+Rób tak co pięć kaset.
+
+13
+00:00:34,800 --> 00:00:38,500
+Dalej blado? Włóż inną kasetę, bo opaski też się starzeją.
+
+14
+00:00:38,800 --> 00:00:39,886
+Nic to nie zmienia?
+
+15
+00:00:39,936 --> 00:00:41,422
+Głowica może być zużyta.
+
+16
+00:00:41,472 --> 00:00:43,918
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:43,968 --> 00:00:45,180
+Link masz w opisie.

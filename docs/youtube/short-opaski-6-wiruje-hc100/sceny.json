@@ -1,0 +1,44 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce opasek Zebra HC100 wiruje pomarańczowe światło?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.55,
+      "od": 0.0,
+      "do": 4.0
+    },
+    {
+      "tekst": "Z przodu wisi gotowa opaska i drukarka nie może przez nią wysunąć kasety.",
+      "tekstOd": 4.3,
+      "tekstDo": 7.94,
+      "od": 4.0,
+      "do": 8.5
+    },
+    {
+      "tekst": "Oderwij ją i naciśnij przycisk wysuwania jeszcze raz.",
+      "tekstOd": 8.8,
+      "tekstDo": 11.39,
+      "od": 8.5,
+      "do": 12.0
+    },
+    {
+      "tekst": "Na przyszłość odrywaj każdą opaskę od razu po wydruku. Ale nie wcześniej, niż drukarka skończy.",
+      "tekstOd": 12.3,
+      "tekstDo": 17.16,
+      "od": 12.0,
+      "do": 17.5
+    },
+    {
+      "tekst": "Dalej wiruje? Zgłoś drukarkę na serwis-zebry.pl.",
+      "tekstOd": 17.8,
+      "tekstDo": 21.23,
+      "od": 17.5,
+      "do": 24.0
+    }
+  ],
+  "koniec": 24.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0,
+  "muzyka": "muzyka.mp3"
+}

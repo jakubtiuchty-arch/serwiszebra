@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,800
+Czy w twojej drukarce opasek Zebra HC100 wiruje pomarańczowe światło?
+
+2
+00:00:04,300 --> 00:00:08,190
+Z przodu wisi gotowa opaska i drukarka nie może przez nią wysunąć kasety.
+
+3
+00:00:08,800 --> 00:00:11,640
+Oderwij ją i naciśnij przycisk wysuwania jeszcze raz.
+
+4
+00:00:12,300 --> 00:00:15,355
+Na przyszłość odrywaj każdą opaskę od razu po wydruku.
+
+5
+00:00:15,405 --> 00:00:17,410
+Ale nie wcześniej, niż drukarka skończy.
+
+6
+00:00:17,800 --> 00:00:21,480
+Dalej wiruje? Zgłoś drukarkę na serwis-zebry.pl.

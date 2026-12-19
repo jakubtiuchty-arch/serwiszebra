@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,510
+Czy pierścień w drukarce opasek Zebra HC100
+
+2
+00:00:02,560 --> 00:00:04,350
+świeci na pomarańczowo bez przerwy?
+
+3
+00:00:04,800 --> 00:00:06,369
+To ostrzeżenie o temperaturze.
+
+4
+00:00:06,419 --> 00:00:10,080
+Głowica jest za gorąca albo za zimna, albo przegrzał się silnik.
+
+5
+00:00:10,800 --> 00:00:11,882
+Poczekaj kilka minut.
+
+6
+00:00:11,932 --> 00:00:14,378
+Sprawdź, czy nic nie leży pod drukarką ani za nią,
+
+7
+00:00:14,428 --> 00:00:15,660
+bo wtedy się przegrzewa.
+
+8
+00:00:16,300 --> 00:00:17,247
+Dalej świeci?
+
+9
+00:00:17,297 --> 00:00:20,600
+Wyłącz ją, poczekaj, aż głowica ostygnie, i włącz z powrotem.
+
+10
+00:00:21,300 --> 00:00:24,790
+Nie pomogło? Zgłoś drukarkę na serwis-zebry.pl.

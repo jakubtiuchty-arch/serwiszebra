@@ -1,20 +1,9 @@
 import React from 'react'
-import { AbsoluteFill, Audio, Easing, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
+import { AbsoluteFill, Audio, Easing, Img, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
 import { Plotno, useZasoby } from './Zasoby'
-import {
-  OPASKA_DL,
-  POMARANCZ,
-  S_PANEL,
-  W,
-  WYLOT,
-  ZIELEN,
-  ZOLTY,
-  naProfilu,
-  obrysSvg,
-  zwis,
-  type Drukarka,
-} from './model'
-import { naEkran, type Kadr, type Ustawienia, type V3 } from './silnik'
+import { OPASKA_DL, POMARANCZ, W, WYLOT, ZIELEN, ZOLTY, naProfilu, obrysSvg, zwis, type Drukarka } from './model'
+import { naEkran, type V3 } from './silnik'
+import { Dz, FONT, IN, IO, KAT, type Klucz, LEWE, type Linia, Napis, OUT, PAN, P_CEL, P_EL, STOL, SZARY, TLO, TUSZ, type Tf, type Ujecie, clamp01, drga, impuls, k, kamera, lerp, miga, ust, zgas } from './wspolne'
 
 // Film o naprawie drukarki opasek Zebra HC100. Motyw: świecący pierścień wokół przycisków (jego kolor otwiera każdy
 // problem i rośnie w przejście do następnej sceny) oraz biała opaska, która zacina się, jest obcinana, blednie
@@ -23,62 +12,6 @@ import { naEkran, type Kadr, type Ustawienia, type V3 } from './silnik'
 export type Hc100Dane = { koniec: number; sceny: { od: number; do: number; tekst: string; tekstOd?: number; tekstDo?: number }[] }
 export type Hc100Slowa = { sceny: { s: string; t: number }[][] }
 export type Hc100Props = { dane: Hc100Dane; slowa: Hc100Slowa; lektor: string | null; muzyka: string | null; probki?: number; skala?: number }
-
-const KAT = 'serwis-hc100/'
-const TLO = '#E4E9EC'
-const STOL = '#55616D' // ciemny blat: biała opaska musi się odcinać
-const TUSZ = '#13202B'
-const SZARY = '#5B6873'
-const FONT = 'InterHC, Inter, Helvetica, Arial, sans-serif'
-
-// ───────────────────────── czas i krzywe ─────────────────────────
-
-const clamp01 = (x: number) => Math.max(0, Math.min(1, x))
-const lerp = (a: number, b: number, x: number) => a + (b - a) * x
-type E = (x: number) => number
-const IO = Easing.inOut(Easing.cubic)
-const OUT = Easing.out(Easing.poly(4))
-const IN = Easing.in(Easing.poly(3))
-const k = (t: number, a: number, b: number, e: E = IO) => e(clamp01((t - a) / (b - a)))
-const impuls = (t: number, a: number, d = 0.3) => (t < a || t > a + d ? 0 : Math.sin((Math.PI * (t - a)) / d))
-const drga = (t: number, a: number, f = 9, tl = 7) => (t < a ? 0 : Math.sin((t - a) * 2 * Math.PI * f) * Math.exp(-(t - a) * tl))
-/** miganie ok. 1,4 razy na sekundę, od chwili t0, z miękkimi zboczami */
-const miga = (t: number, t0: number, okres = 0.72) => {
-  const f = (((t - t0) % okres) + okres) % okres
-  return Math.min(k(f, 0, 0.05), 1 - k(f, okres * 0.55, okres * 0.55 + 0.08))
-}
-
-// kamera na orbicie: az = kąt od przodu w stronę +x, el = wysokość, d = odległość od celu
-type Klucz = { t: number; az: number; el: number; d: number; cel: V3; fov?: number; so?: number; dy?: number; e?: E }
-const PAN = naProfilu(S_PANEL)
-const P_EL = (Math.atan2(PAN.ny, PAN.nz) * 180) / Math.PI
-const P_CEL: V3 = [0, PAN.y, PAN.z]
-const kamera = (t: number, kl: Klucz[], dryf = 1): Kadr => {
-  let i = 0
-  while (i < kl.length - 1 && t >= kl[i + 1].t) i++
-  const a = kl[i]
-  const b = kl[Math.min(i + 1, kl.length - 1)]
-  const x = a === b ? 0 : k(t, a.t, b.t, b.e ?? IO)
-  const az = ((lerp(a.az, b.az, x) + 0.55 * dryf * Math.sin(t * 0.55)) * Math.PI) / 180
-  const el = ((lerp(a.el, b.el, x) + 0.35 * dryf * Math.sin(t * 0.43 + 1)) * Math.PI) / 180
-  const d = Math.exp(lerp(Math.log(a.d), Math.log(b.d), x)) * (1 - 0.006 * dryf * Math.sin(t * 0.37))
-  const cel = [0, 1, 2].map((j) => lerp(a.cel[j], b.cel[j], x)) as V3
-  return {
-    poz: [cel[0] + d * Math.sin(az) * Math.cos(el), cel[1] + d * Math.sin(el), cel[2] + d * Math.cos(az) * Math.cos(el)],
-    cel,
-    fov: lerp(a.fov ?? 26, b.fov ?? 26, x),
-    soczewka: lerp(a.so ?? 0, b.so ?? 0, x),
-    dy: lerp(a.dy ?? 0.11, b.dy ?? 0.11, x),
-  }
-}
-
-type Tf = (scena: number, slowo: string, n?: number) => number
-type Ujecie = { od: number; poza: (d: Drukarka, t: number) => { kadr: Kadr; ust: Ustawienia }; wejscie?: { kolor: string; z?: [number, number, number] } }
-
-const LEWE: V3 = [-20, 46, 36]
-const PRAWE: V3 = [18, 46, 38]
-const ust = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: TLO, klucz: PRAWE, ...p })
-const zgas = { kolor: POMARANCZ, moc: 0 }
 
 // ───────────────────────── ujęcia ─────────────────────────
 
@@ -669,55 +602,6 @@ const ujecia = (T: Tf, S: (n: number) => number): Ujecie[] => {
   return [u1, u2, u2b, u3, u4, u4b, u4c, u4d, u5, u6, u7, u8, u8b, u9, u9b, u10, u11, u12, u13]
 }
 
-// ───────────────────────── napisy ─────────────────────────
-
-type Grupa = { tx: string; od: number }
-type Linia = { od: number; doo: number; y?: number; x?: number; rozm?: number; grupy: Grupa[]; b?: 1 }
-
-/** Jedna linia: wszystkie słowa mają od razu ostateczne miejsce, kolejne grupy wyostrzają się na swoim słowie. */
-const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
-  if (t < l.od - 0.02 || t > l.doo + 0.2) return null
-  const wy = k(t, l.doo - 0.02, l.doo + 0.14, IN)
-  return (
-    <div
-      style={{
-        position: 'absolute',
-        left: (l.x ?? 960) - 900,
-        width: 1800,
-        top: l.y ?? 78,
-        textAlign: 'center',
-        fontFamily: FONT,
-        fontSize: l.rozm ?? 72,
-        fontWeight: 600,
-        letterSpacing: '-0.022em',
-        lineHeight: 1.2,
-        color: l.b ? '#FFFFFF' : TUSZ,
-        whiteSpace: 'pre',
-        opacity: 1 - wy,
-        transform: `translateY(${-14 * wy}px)`,
-      }}
-    >
-      {l.grupy.map((g, i) => {
-        const x = k(t, g.od - 0.04, g.od + 0.2, OUT)
-        return (
-          <span
-            key={i}
-            style={{
-              display: 'inline-block',
-              opacity: t < g.od - 0.04 ? 0 : lerp(0.35, 1, x),
-              transform: `translateY(${(1 - x) * 16}px)`,
-              filter: x < 1 ? `blur(${(1 - x) * 5}px)` : undefined,
-              color: undefined,
-            }}
-          >
-            {g.tx}
-          </span>
-        )
-      })}
-    </div>
-  )
-}
-
 // ───────────────────────── dźwięk ─────────────────────────
 
 const glosnoscMuzyki = (t: number, dane: Hc100Dane) => {
@@ -730,17 +614,6 @@ const glosnoscMuzyki = (t: number, dane: Hc100Dane) => {
   }
   return g * (1 - k(t, dane.koniec - 1.2, dane.koniec))
 }
-/** atak = gdzie w pliku jest uderzenie; ma trafić dokładnie w chwilę t */
-const Dz: React.FC<{ plik: string; t: number; atak: number; g: number; fps: number; dl?: number; od?: number; tempo?: number }> = ({ plik, t, atak, g, fps, dl, od = 0, tempo = 1 }) => {
-  const start = t - (atak - od) / tempo
-  const przyciecie = Math.max(0, -start) + 0
-  return (
-    <Sequence from={Math.round(Math.max(0, start) * fps)} durationInFrames={dl ? Math.round(dl * fps) : undefined} layout="none">
-      <Audio src={staticFile(KAT + 'dzwieki/' + plik)} startFrom={Math.round((od + przyciecie) * fps)} volume={g} playbackRate={tempo} />
-    </Sequence>
-  )
-}
-
 // ───────────────────────── całość ─────────────────────────
 
 const IRIS = 0.5

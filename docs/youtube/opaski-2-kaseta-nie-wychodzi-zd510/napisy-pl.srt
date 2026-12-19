@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,140
+Czy kaseta nie chce wyjść z twojej drukarki opasek Zebra ZD510?
+
+2
+00:00:04,800 --> 00:00:07,450
+Najpierw wyłącz drukarkę i włącz ją z powrotem.
+
+3
+00:00:07,500 --> 00:00:10,800
+Gdy zaświeci na zielono, naciśnij przycisk wysuwania jeszcze raz.
+
+4
+00:00:11,300 --> 00:00:14,771
+Nadal siedzi? Przytrzymaj ten przycisk przez sześć sekund i puść.
+
+5
+00:00:14,821 --> 00:00:16,560
+Drukarka wypchnie kasetę na siłę.
+
+6
+00:00:17,300 --> 00:00:18,672
+Opaska została w środku?
+
+7
+00:00:18,722 --> 00:00:22,370
+Naciśnij przyciski po obu stronach, otwórz pokrywę i ją uwolnij.
+
+8
+00:00:22,800 --> 00:00:25,276
+Wystający kawałek obetnij równo z kasetą.
+
+9
+00:00:25,326 --> 00:00:26,510
+Nigdy go nie wyciągaj.
+
+10
+00:00:26,800 --> 00:00:28,152
+Kaseta dalej nie wychodzi?
+
+11
+00:00:28,202 --> 00:00:31,640
+Wyłącz drukarkę, odłącz zasilacz i odwróć ją do góry nogami.
+
+12
+00:00:32,300 --> 00:00:34,184
+W środkowej szczelinie jest zatrzask.
+
+13
+00:00:34,234 --> 00:00:36,040
+Popchnij go płaskim śrubokrętem w stronę
+
+14
+00:00:36,090 --> 00:00:38,180
+tyłu drukarki, a kaseta się zwolni.
+
+15
+00:00:38,800 --> 00:00:41,152
+Zacina się znowu, nawet z nową kasetą?
+
+16
+00:00:41,202 --> 00:00:42,816
+Wtedy potrzebny jest serwis.
+
+17
+00:00:42,866 --> 00:00:45,440
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:45,490 --> 00:00:46,570
+Link masz w opisie.
