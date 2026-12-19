@@ -40,7 +40,7 @@ export const useZasoby = (): Plan | null => {
   return gotowe
 }
 
-export const Plotno: React.FC<{ plan: Plan; t: number; poza: Poza; probki?: number; migawka?: number; skala?: number; w?: number; h?: number; style?: React.CSSProperties }> = ({
+export const Plotno: React.FC<{ plan: Plan; t: number; poza: Poza; probki?: number; migawka?: number; skala?: number; w?: number; h?: number; style?: React.CSSProperties; po?: (c: HTMLCanvasElement) => void }> = ({
   plan: p,
   t,
   poza,
@@ -50,6 +50,7 @@ export const Plotno: React.FC<{ plan: Plan; t: number; poza: Poza; probki?: numb
   w = 1920,
   h = 1080,
   style,
+  po,
 }) => {
   const ref = useRef<HTMLCanvasElement>(null)
   useLayoutEffect(() => {
@@ -64,6 +65,7 @@ export const Plotno: React.FC<{ plan: Plan; t: number; poza: Poza; probki?: numb
       },
       { w: Math.round(w * skala), h: Math.round(h * skala), probki, migawka }
     )
+    po?.(ref.current)
   })
   return <canvas ref={ref} style={{ position: 'absolute', left: 0, top: 0, width: w, height: h, ...style }} />
 }

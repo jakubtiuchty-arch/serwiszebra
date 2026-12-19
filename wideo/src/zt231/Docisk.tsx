@@ -36,14 +36,14 @@ const PELNE = { od: -1e6, l: 1, p: 1 }
 const zlote = (p: Parameters<typeof jasno>[0] = {}) => jasno({ tlo: ZLOTO, cien: 0.34, ...p })
 
 /** wysunięcie etykiet o zadaną liczbę centymetrów między a i b */
-const wysun = (t: number, a: number, b: number, cm: number) => (cm * bieg(t, a, b, 1)) / bieg(b + 2, a, b, 1)
+export const wysun = (t: number, a: number, b: number, cm: number) => (cm * bieg(t, a, b, 1)) / bieg(b + 2, a, b, 1)
 const SKOK = 5.4
 /** punkt na wystającej etykiecie: s = cm od głowicy, x = cm od ścianki */
 const naEt = (s: number, x: number, ugiecie = 1): V3 => {
   const [z, y] = tor(s, ugiecie)
   return [ET_X + x, y, z]
 }
-const azDo = (kadr: Kadr, i: number) => (Math.atan2(kadr.poz[0] - POKR[i].x, kadr.poz[2] - POKR[i].z) * 180) / Math.PI
+export const azDo = (kadr: Kadr, i: number) => (Math.atan2(kadr.poz[0] - POKR[i].x, kadr.poz[2] - POKR[i].z) * 180) / Math.PI
 /** słupki nacisku na etykiecie tuż za głowicą: wysokości po lewej i prawej w cm */
 const slupki = (d: Drukarka, l: number, p: number, fala = 1, s = 2.3, ug = 0.75) => {
   const [z, y] = tor(s, ug)

@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,580
+Czy twoja Zebra ZT231 zostawia na etykietach cienkie, ukośne kreski?
+
+2
+00:00:05,250 --> 00:00:06,806
+To marszczy się taśma barwiąca.
+
+3
+00:00:06,856 --> 00:00:08,930
+Każda zmarszczka odbija się na etykiecie.
+
+4
+00:00:09,750 --> 00:00:11,818
+Otwórz pokrywę i załóż taśmę od nowa.
+
+5
+00:00:11,868 --> 00:00:14,910
+Rolkę i pustą gilzę wsuń na trzpienie do samego końca.
+
+6
+00:00:15,750 --> 00:00:18,545
+Przeciągnij taśmę pod głowicą i nawiń ją na gilzę.
+
+7
+00:00:18,595 --> 00:00:21,220
+Zrób kilka obrotów, aż będzie gładka i napięta.
+
+8
+00:00:21,750 --> 00:00:24,413
+Wyciągnij końcówki obu trzpieni, aż klikną.
+
+9
+00:00:24,463 --> 00:00:25,170
+Wąska taśma?
+
+10
+00:00:25,220 --> 00:00:25,990
+Wciśnij obie.
+
+11
+00:00:26,040 --> 00:00:27,000
+Zawsze tak samo.
+
+12
+00:00:27,750 --> 00:00:29,015
+Teraz temperatura druku.
+
+13
+00:00:29,065 --> 00:00:31,590
+Ustaw najniższą, przy której druk jest wyraźny.
+
+14
+00:00:32,250 --> 00:00:34,061
+Etykiety nie mogą jeździć na boki.
+
+15
+00:00:34,111 --> 00:00:37,290
+Dosuń prowadnicę do ich krawędzi i wyrównaj docisk głowicy.
+
+16
+00:00:38,250 --> 00:00:40,395
+Taśma jest gładka, a etykieta czysta?
+
+17
+00:00:40,445 --> 00:00:40,810
+Gotowe.
+
+18
+00:00:41,750 --> 00:00:42,890
+Dalej się marszczy?
+
+19
+00:00:42,940 --> 00:00:46,271
+Głowica albo wałek dociskowy mogą być źle zamontowane.
+
+20
+00:00:46,321 --> 00:00:48,400
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,450 --> 00:00:49,590
+Link masz w opisie.

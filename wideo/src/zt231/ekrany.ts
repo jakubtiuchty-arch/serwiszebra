@@ -17,6 +17,7 @@ export type StanEkranu =
   | { e: 'kal'; traf?: boolean }
   | { e: 'krok'; n: number }
   | { e: 'koniec' }
+  | { e: 'temp'; v: number; traf?: -1 | 1 }
 export const klucz = (s: StanEkranu) => JSON.stringify(s)
 
 type C = CanvasRenderingContext2D
@@ -365,6 +366,25 @@ export const rysujEkran = (c: C, s: StanEkranu) => {
   prost(c, 0, 0, EK_W, EK_H, NIEB)
   naglowek(c, 'Print', '11:38')
   karty(c)
+  if (s.e === 'temp') {
+    // Print > Print Quality > Darkness: temperatura druku 0,0–30,0
+    tekst(c, 'Darkness', EK_W / 2, 214, 34, 650)
+    pytajnik(c, 434, 203)
+    for (const [x, zn] of [[84, -1], [EK_W - 84, 1]] as const) {
+      c.fillStyle = s.traf === zn ? ZOLTY_UI : '#FFFFFF'
+      c.beginPath()
+      c.arc(x, 400, 46, 0, 7)
+      c.fill()
+      prost(c, x - 22, 395, 44, 10, CIEMNY, 3)
+      if (zn > 0) prost(c, x - 5, 378, 10, 44, CIEMNY, 3)
+    }
+    tekst(c, s.v.toFixed(1), EK_W / 2, 432, 92, 650)
+    tekst(c, '0.0', 52, 548, 25, 550, '#FFFFFF', 'left')
+    tekst(c, '30.0', EK_W - 52, 548, 25, 550, '#FFFFFF', 'right')
+    prost(c, 48, 566, EK_W - 96, 30, '#FFFFFF', 6)
+    prost(c, 48 + (EK_W - 96 - 30) * (s.v / 30), 552, 30, 58, CIEMNY, 7)
+    for (let i = 0; i < 3; i++) prost(c, EK_W / 2 - 24, 728 + i * 14, 48, 7, '#FFFFFF', 3)
+  }
   if (s.e === 'typ') {
     tekst(c, 'Label Type', EK_W / 2, 206, 31, 650)
     pytajnik(c, 434, 195)

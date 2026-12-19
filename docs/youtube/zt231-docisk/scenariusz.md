@@ -15,7 +15,7 @@
 - jedno ujęcie bez cięcia przez szerokość etykiet, pokrętła i tabelę ustawień,
 - czerwień zalewa kadr przy zbyt mocnym docisku, złoto przy „RÓWNO”.
 
-Zespół docisku w modelu 3D (pokrętła, blok, listwa, dźwignia) zrobiony na nowo według rysunku z instrukcji. Film o „Media Out” wyrenderowano jeszcze z prostszą wersją; ponowny render pokaże nową.
+Zespół docisku w modelu 3D (pokrętła, blok, listwa, dźwignia) zrobiony na nowo według rysunku z instrukcji. Film o „Media Out” też ma już te pokrętła (ponowny render 19.12.2026).
 
 ## Sceny
 

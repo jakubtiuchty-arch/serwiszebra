@@ -45,4 +45,5 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 **Tagi:** zebra zt231, zebra zt231 media out, zebra media out, zebra brak etykiet, zt231 nie drukuje, drukarka etykiet nie widzi etykiet, czujnik etykiet zebra, kalibracja zebra zt231, zebra zt231 kalibracja ręczna, zt231r, serwis drukarek zebra, naprawa zebra zt231
 
 **Ocena:** 19.12.2026 Jakub: „No jest mega!!! Dawaj następny.” Styl przyjęty dla kolejnych filmów.
+**Ponowny render:** 19.12.2026 na prośbę Jakuba, z dokładnymi pokrętłami docisku z filmu `zt231-docisk`; reszta bez zmian.
 **YouTube:** nieopublikowany, miniatury jeszcze nie ma.

@@ -15,6 +15,9 @@ import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
 import { Zt231Docisk } from './zt231/Docisk'
 import zt231Docisk from '../../docs/youtube/zt231-docisk/sceny.json'
 import zt231DociskSlowa from '../../docs/youtube/zt231-docisk/slowa.json'
+import { Zt231Kreski } from './zt231/Kreski'
+import zt231Kreski from '../../docs/youtube/zt231-kreski/sceny.json'
+import zt231KreskiSlowa from '../../docs/youtube/zt231-kreski/slowa.json'
 import hc100 from '../../docs/youtube/serwis-hc100/sceny.json'
 import hc100Slowa from '../../docs/youtube/serwis-hc100/slowa.json'
 import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
@@ -150,6 +153,8 @@ export const Root: React.FC = () => (
     <Composition id="ZT231-Media-Out" component={Zt231Film} durationInFrames={Math.round(zt231.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231, slowa: zt231Slowa, katalog: 'zt231-media-out', probki: 20, skala: 1 }} />
     {/* Zebra ZT231, blady druk z jednej strony: docisk głowicy. Render z --gl=angle */}
     <Composition id="ZT231-Docisk" component={Zt231Docisk} durationInFrames={Math.round(zt231Docisk.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231Docisk, slowa: zt231DociskSlowa, katalog: 'zt231-docisk', probki: 20, skala: 1 }} />
+    {/* Zebra ZT231, ukośne kreski na etykietach: marszczy się taśma barwiąca. Render z --gl=angle */}
+    <Composition id="ZT231-Kreski" component={Zt231Kreski} durationInFrames={Math.round(zt231Kreski.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231Kreski, slowa: zt231KreskiSlowa, katalog: 'zt231-kreski', probki: 20, skala: 1 }} />
     {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
     <Composition id="ZT231-Model" component={Zt231Proba} durationInFrames={KADRY.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>

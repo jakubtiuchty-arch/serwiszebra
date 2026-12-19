@@ -306,12 +306,161 @@ const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj) => {
   }
 }
 
+// ───────────────────────── taśma barwiąca ─────────────────────────
+
+/** zmarszczki biegną skosem: x − ZM_SKOS·q = stała (q = centymetr taśmy); powtarzają się co ZM_P */
+export const ZM_SKOS = 0.5
+export const ZM_P = 7.3
+/** [położenie, szerokość fałdy, wysokość fałdy, pół grubości kreski na etykiecie] w cm */
+export const ZM: [number, number, number, number][] = [
+  [0.9, 0.27, 0.27, 0.03],
+  [2.7, 0.19, 0.15, 0.018],
+  [5.3, 0.33, 0.33, 0.036],
+]
+export const zmarszczka = (x: number, q: number) => {
+  const u = x - ZM_SKOS * q
+  let h = 0.09 * Math.sin(u * 1.9 + 0.6) + 0.05 * Math.sin(u * 3.1 - q * 0.35)
+  for (const [c, w, a] of ZM) {
+    const e = ((((u - c + ZM_P / 2) % ZM_P) + ZM_P) % ZM_P) - ZM_P / 2
+    h += a * (Math.exp(-((e / w) ** 2)) - 0.42 * Math.exp(-(((e - 2.1 * w) / (1.5 * w)) ** 2)))
+  }
+  return h
+}
+export const WALEK: [number, number, number] = [2.7, 11.53, 17.1]
+export const KAL_X = -3.3 // brzeg taśmy barwiącej przy kołnierzu trzpienia
+export const KAL_SZER = 10.9 // szersza od etykiet
+export const TRZ_T: [number, number] = [4.24, 21.1] // trzpień tylny: pełna rolka, [z, y]
+export const TRZ_P: [number, number] = [11.1, 20.7] // trzpień przedni: nawijanie
+const GILZA = 1.5
+const GL_OS: [number, number] = [8.6, 12.75]
+export type TorK = { L: number; druk: number; p: (s: number) => [number, number] }
+const TORY = new Map<string, TorK>()
+/** tor taśmy barwiącej: rz = promień rolki, rn = promień nawiniętej, kat = uniesienie głowicy (rad). s = 0 zejście z rolki, L = wejście na gilzę */
+export const torKalki = (rz: number, rn: number, kat = 0): TorK => {
+  const kl = `${rz.toFixed(3)}|${rn.toFixed(3)}|${kat.toFixed(4)}`
+  const w0 = TORY.get(kl)
+  if (w0) return w0
+  const obr = ([z, y]: [number, number]): [number, number] => {
+    const a = z - GL_OS[0]
+    const b = y - GL_OS[1]
+    return [GL_OS[0] + a * Math.cos(kat) - b * Math.sin(kat), GL_OS[1] + b * Math.cos(kat) + a * Math.sin(kat)]
+  }
+  const styczna = (c: [number, number], r: number, p: [number, number], zn: number) => {
+    const d = Math.hypot(p[0] - c[0], p[1] - c[1])
+    return Math.atan2(p[1] - c[1], p[0] - c[0]) + zn * Math.acos(r / d)
+  }
+  const p1: [number, number] = [7.2, 12.62]
+  const rg = obr([19.0, 21.85])
+  const li = obr([19.62, 14.5]) // przed błyszczącą listwą głowicy
+  const aZ = styczna(TRZ_T, rz, p1, -1)
+  const aN = styczna(TRZ_P, rn, rg, 1)
+  const naK = (c: [number, number], r: number, a: number): [number, number] => [c[0] + r * Math.cos(a), c[1] + r * Math.sin(a)]
+  const P = zaokr([naK(TRZ_T, rz, aZ), [...p1, 0.8], [9.5, 12.14, 0.8], [17.0, 12.39, 0.6], [19.5, 12.8 + 2 * kat, 0.55], [...li, 0.7], [...rg, 1.7], naK(TRZ_P, rn, aN)], 12)
+  const S = [0]
+  for (let i = 1; i < P.length; i++) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]))
+  const L = S[S.length - 1]
+  let druk = 0
+  P.forEach((q, i) => Math.abs(q[0] - 17) + (q[1] > 14 ? 99 : 0) < Math.abs(P[druk][0] - 17) + (P[druk][1] > 14 ? 99 : 0) && (druk = i))
+  const t: TorK = {
+    L,
+    druk: S[druk],
+    p: (s) => {
+      if (s <= 0) return naK(TRZ_T, rz, aZ + s / rz)
+      if (s >= L) return naK(TRZ_P, rn + 0.012 * ((s - L) / (2 * Math.PI * rn)), aN + (s - L) / rn)
+      let a = 0
+      let b = S.length - 1
+      while (b - a > 1) {
+        const m = (a + b) >> 1
+        if (S[m] <= s) a = m
+        else b = m
+      }
+      const f = (s - S[a]) / (S[b] - S[a] || 1)
+      return [P[a][0] + (P[b][0] - P[a][0]) * f, P[a][1] + (P[b][1] - P[a][1]) * f]
+    },
+  }
+  if (TORY.size > 400) TORY.clear()
+  TORY.set(kl, t)
+  return t
+}
+/** czarna, błyszcząca folia taśmy barwiącej; h = odkształcenie w górę (cm) dla x w cm od brzegu i s wzdłuż toru */
+export class Blona {
+  g: THREE.Mesh
+  mat = new THREE.MeshPhysicalMaterial({ color: '#0B0C0E', roughness: 0.36, metalness: 0, clearcoat: 0.7, clearcoatRoughness: 0.14, side: THREE.DoubleSide, envMapIntensity: 1.5 })
+  private geo = new THREE.BufferGeometry()
+  private H: Float32Array
+  constructor(private NS = 300, private NX = 72) {
+    const n = (NS + 1) * (NX + 1)
+    this.H = new Float32Array(n)
+    this.geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3))
+    this.geo.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(n * 3), 3))
+    const I: number[] = []
+    for (let i = 0; i < NS; i++)
+      for (let j = 0; j < NX; j++) {
+        const a = i * (NX + 1) + j
+        I.push(a, a + NX + 1, a + 1, a + 1, a + NX + 1, a + NX + 2)
+      }
+    this.geo.setIndex(I)
+    this.g = new THREE.Mesh(this.geo, this.mat)
+    this.g.castShadow = true // własny cień na fałdach dawał ząbki; na czerni i tak go nie widać
+    this.g.frustumCulled = false
+    this.g.visible = false
+  }
+  ustaw(s0: number, s1: number, pkt: (s: number) => [number, number], x0: number, szer: number, h?: (x: number, s: number) => number, bok?: (s: number) => number) {
+    this.g.visible = s1 - s0 > 0.02
+    if (!this.g.visible) return
+    const P = this.geo.attributes.position as THREE.BufferAttribute
+    const N = this.geo.attributes.normal as THREE.BufferAttribute
+    const { NS, NX, H } = this
+    const M = NX + 1
+    const dx = szer / NX
+    // przekątne trójkątów biegną dokładnie wzdłuż fałd (skos ZM_SKOS), dzięki temu grzbiety są gładkie
+    const ds = Math.max(dx / ZM_SKOS, (s1 - s0) / NS)
+    const W = Math.min(NS, Math.ceil((s1 - s0) / ds - 1e-6))
+    const gdzie = (i: number) => Math.min(s1, s0 + ds * i)
+    this.geo.setDrawRange(0, W * NX * 6)
+    if (h) for (let i = 0; i <= W; i++) for (let j = 0; j <= NX; j++) H[i * M + j] = h(j * dx, gdzie(i))
+    for (let i = 0; i <= W; i++) {
+      const s = gdzie(i)
+      const [z, y] = pkt(s)
+      const [za, ya] = pkt(s - 0.03)
+      const [zb, yb] = pkt(s + 0.03)
+      const d = Math.hypot(zb - za, yb - ya) || 1
+      const nz = -(yb - ya) / d
+      const ny = (zb - za) / d
+      const b = bok ? bok(s) : 0
+      const ia = Math.max(0, i - 1) * M
+      const ib = Math.min(W, i + 1) * M
+      const di = gdzie(Math.min(W, i + 1)) - gdzie(Math.max(0, i - 1)) || 1
+      for (let j = 0; j <= NX; j++) {
+        const k = i * M + j
+        if (!h) {
+          P.setXYZ(k, x0 + b + j * dx, y, z)
+          N.setXYZ(k, 0, ny, nz)
+          continue
+        }
+        const u = H[k]
+        P.setXYZ(k, x0 + b + j * dx, y + ny * u, z + nz * u)
+        // normalna wprost z nachylenia fałdy (gładkie odbicia niezależnie od siatki)
+        const ja = Math.max(0, j - 1)
+        const jb = Math.min(NX, j + 1)
+        const hx = (H[i * M + jb] - H[i * M + ja]) / ((jb - ja) * dx)
+        const hs = (H[ib + j] - H[ia + j]) / di
+        const l = 1 / Math.sqrt(1 + hx * hx + hs * hs)
+        N.setXYZ(k, -hx * l, (ny + hs * nz) * l, (nz - hs * ny) * l)
+      }
+    }
+    P.needsUpdate = N.needsUpdate = true
+  }
+}
+
 /** odcinek druku: od którego centymetra taśmy obowiązuje i jak mocny jest druk po lewej i prawej (0..1) */
 export type Gestosc = { od: number; l: number; p: number }
-const ODC = 4
+const ODC = 5
 export class Tasma {
   g = new THREE.Group()
   private gest = { value: Array.from({ length: ODC }, () => new THREE.Vector3(-1e6, 1, 1)) }
+  private kr = { value: new THREE.Vector4(0, 0, 0, 1) } // moc trzech kresek, mnożnik grubości
+  private krZ = { value: new THREE.Vector2(-1e6, 1e6) } // na jakim odcinku taśmy widać kreski
   private geo = new THREE.BufferGeometry()
   private matG: THREE.MeshStandardMaterial
   private matD: THREE.MeshStandardMaterial
@@ -330,8 +479,10 @@ export class Tasma {
     this.matG = new THREE.MeshStandardMaterial({ map: teks.puste, roughness: 0.62, side: THREE.FrontSide })
     this.matG.onBeforeCompile = (sh) => {
       sh.uniforms.uGest = this.gest
+      sh.uniforms.uKr = this.kr
+      sh.uniforms.uKrZ = this.krZ
       sh.fragmentShader = sh.fragmentShader
-        .replace('void main() {', `uniform vec3 uGest[${ODC}];
+        .replace('void main() {', `uniform vec3 uGest[${ODC}]; uniform vec4 uKr; uniform vec2 uKrZ;
           float szum(vec2 p){ return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }
           void main() {`)
         .replace('#include <map_fragment>', `#include <map_fragment>
@@ -345,6 +496,20 @@ export class Tasma {
               float zr = szum(vec2(vMapUv.x * ${(SZER * 60).toFixed(1)}, q * 60.));
               float m = clamp(d + (zr - .5) * .5 * d * (1. - d) * 2., 0., 1.);
               diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.96, .96, .93), tusz * (1. - m));
+            }
+            // ślad po zmarszczkach taśmy barwiącej: na czerni jasna kreska, na bieli szara
+            if (uKr.x + uKr.y + uKr.z > .003) {
+              float lum = dot(diffuseColor.rgb, vec3(.2126, .7152, .0722));
+              float u = vMapUv.x * ${SZER.toFixed(2)} - ${ZM_SKOS.toFixed(3)} * q;
+              float kre = 0.;
+              ${ZM.map(([c, , , g], i) => `{ float e = abs(mod(u - ${c.toFixed(3)} + ${(ZM_P / 2).toFixed(3)}, ${ZM_P.toFixed(3)}) - ${(ZM_P / 2).toFixed(3)});
+                float gr = ${g.toFixed(4)} * uKr.w * (.7 + .5 * sin(q * 1.7 + ${i}.)); float pf = fwidth(u) * .7;
+                kre = max(kre, uKr.${'xyz'[i]} * min(1., gr / pf) * (1. - smoothstep(gr, gr + pf, e))); }`).join('\n              ')}
+              kre *= smoothstep(uKrZ.x - .02, uKrZ.x + .02, q) * (1. - smoothstep(uKrZ.y - .02, uKrZ.y + .02, q));
+              float tusz = 1. - smoothstep(.05, .5, lum);
+              float bialy = smoothstep(.78, .9, lum);
+              diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.93, .93, .91), kre * tusz);
+              diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.2, .21, .23), .8 * kre * bialy);
             } }`)
     }
     this.matD = new THREE.MeshStandardMaterial({ map: teks.spod, roughness: 0.6, side: THREE.BackSide })
@@ -363,6 +528,12 @@ export class Tasma {
       if (g) this.gest.value[i].set(g.od, g.l, g.p)
       else this.gest.value[i].set(i ? 1e6 : -1e6, 1, 1)
     }
+  }
+  /** kreski po zmarszczkach: moc każdej z trzech 0..1, mnożnik grubości, odcinek taśmy (cm) */
+  kreski(moc: number | [number, number, number] = 0, grub = 1, od = -1e6, doo = 1e6) {
+    const m = typeof moc === 'number' ? [moc, moc, moc] : moc
+    this.kr.value.set(m[0], m[1], m[2], grub)
+    this.krZ.value.set(od, doo)
   }
   barwa(k: number, e = 0) {
     for (const m of [this.matG, this.matD]) {
@@ -429,8 +600,15 @@ export class Drukarka {
   rolka = new THREE.Group()
   wieszak = new THREE.Group()
   kalka = new THREE.Group()
+  blona: Blona // taśma barwiąca na torze
+  arkusz: Blona // luźny odcinek taśmy do zbliżeń
+  rolkaK = new THREE.Group() // pełna rolka taśmy barwiącej
+  gilza = new THREE.Group() // pusta gilza i to, co się na nią nawinęło
+  private zwoje: THREE.Group[] = []
+  koncowki: THREE.Group[] = [] // wysuwane końcówki trzpieni: tylny, przedni
   mech = new THREE.Group() // rama, wałek, listwa, napinacz
   napinacz = new THREE.Group()
+  walek = new THREE.Group() // gumowy wałek dociskowy, początek układu w połowie jego długości
   przyciski: THREE.Mesh[] = []
   tasma: Tasma // pusta, do głowicy
   wydruk: Tasma // za głowicą
@@ -856,10 +1034,17 @@ export class Drukarka {
     // ── mechanizm
     this.g.add(this.mech)
     const M = this.mech
-    siatka(walec(0.75, -3.7, 9.1, 11.53, 17.1), guma, M)
-    siatka(walec(0.28, -4.5, 10.0, 11.53, 17.1, 24), stal, M)
-    siatka(walec(0.95, 9.45, 10.05, 11.53, 17.1, 6, 0.08), ramaM, M)
-    siatka(walec(0.55, 9.95, 10.2, 11.53, 17.1, 32), stal, M)
+    M.add(this.walek)
+    this.walek.position.set(...WALEK)
+    {
+      const W = new THREE.Group()
+      W.position.set(...WALEK).multiplyScalar(-1)
+      this.walek.add(W)
+      siatka(walec(0.75, -3.7, 9.1, 11.53, 17.1), guma, W)
+      siatka(walec(0.28, -4.5, 10.0, 11.53, 17.1, 24), stal, W)
+      siatka(walec(0.95, 9.45, 10.05, 11.53, 17.1, 6, 0.08), ramaM, W)
+      siatka(walec(0.55, 9.95, 10.2, 11.53, 17.1, 32), stal, W)
+    }
     // listwa odrywania: błyszczący profil przed wałkiem
     siatka(boczna(zaokr([[18.05, 11.55], [19.0, 11.45, 0.1], [19.08, 12.2, 0.12], [18.5, 12.3, 0.1]]), -3.75, 9.2, 0.05), metal, M)
     siatka(walec(0.16, -3.75, 9.2, 11.85, 19.04, 16, 0.02), metal, M)
@@ -1197,20 +1382,80 @@ export class Drukarka {
       this.rolkaMat = [m, mb, rd]
     }
 
-    // ── wałki kalki (puste: w filmie drukujemy na etykietach termicznych)
+    // ── trzpienie taśmy barwiącej: kołnierz przy ściance, żeberka, wysuwana końcówka
     this.g.add(this.kalka)
     siatka(boczna(zaokr([[13.2, 23.4, 0.8], [11.5, 23.6, 0.9], [9.4, 22.1, 0.9], [6.5, 23.2, 0.9], [2.6, 23.0, 0.9], [2.4, 19.4, 0.9], [6.8, 19.2, 0.9], [9.6, 19.0, 0.9], [12.0, 17.8, 0.8], [13.4, 18.4, 0.8]]), SCIANA, SCIANA + 0.35, 0.08), szaryM, this.kalka)
-    for (const [z, y] of [
-      [4.24, 21.1],
-      [11.1, 20.7],
-    ]) {
+    const koncM = plast('#3A3E43', 0.5, 0.12)
+    for (const [z, y] of [TRZ_T, TRZ_P]) {
       siatka(walec(1.62, SCIANA + 0.3, SCIANA + 1.3, y, z), ramaM, this.kalka)
-      siatka(walec(1.22, SCIANA + 1.2, 6.4, y, z, 40, 0.12), ramaM, this.kalka)
+      siatka(walec(1.1, SCIANA + 1.2, 7.1, y, z, 40, 0.12), ramaM, this.kalka)
       for (let i = 0; i < 4; i++) {
         const a = (i / 4) * Math.PI * 2 + 0.4
-        siatka(new RoundedBoxGeometry(6.6, 0.28, 0.5, 2, 0.08), szaryM, this.kalka).position.set(1.4, y + 1.22 * Math.sin(a), z + 1.22 * Math.cos(a))
+        siatka(new RoundedBoxGeometry(7.4, 0.28, 0.5, 2, 0.08), szaryM, this.kalka).position.set(1.0, y + 1.1 * Math.sin(a), z + 1.1 * Math.cos(a))
       }
-      siatka(walec(0.72, 6.35, 6.5, y, z, 32, 0.04), new THREE.MeshStandardMaterial({ color: '#B07F57', metalness: 0.6, roughness: 0.4 }), this.kalka)
+      const kon = new THREE.Group()
+      kon.position.set(0, y, z)
+      this.kalka.add(kon)
+      this.koncowki.push(kon)
+      {
+        const zar = new THREE.Shape()
+        const n = 22
+        for (let i = 0; i < n * 4; i++) {
+          const a = (i / (n * 4)) * Math.PI * 2
+          const r = i % 4 < 2 ? 1.25 : 1.15
+          i ? zar.lineTo(r * Math.cos(a), r * Math.sin(a)) : zar.moveTo(r * Math.cos(a), r * Math.sin(a))
+        }
+        zar.closePath()
+        const ot = new THREE.Path()
+        ot.absarc(0, 0, 0.92, 0, Math.PI * 2, true)
+        zar.holes.push(ot)
+        const g = new THREE.ExtrudeGeometry(zar, { depth: 2.5, bevelEnabled: true, bevelThickness: 0.06, bevelSize: 0.05, bevelOffset: -0.05, bevelSegments: 2, curveSegments: 40 })
+        g.rotateY(Math.PI / 2)
+        g.translate(4.85, 0, 0)
+        siatka(wygladz(g, 0.5), koncM, kon)
+      }
+      siatka(walec(0.9, 7.1, 7.3, y, z, 40, 0.05), new THREE.MeshStandardMaterial({ color: '#B07F57', metalness: 0.6, roughness: 0.4 }), this.kalka)
+    }
+
+    // ── taśma barwiąca: rolka, gilza, folia
+    {
+      const tekt = new THREE.MeshStandardMaterial({ color: '#B58A5A', roughness: 0.86, side: THREE.DoubleSide })
+      const kr = plotno(1024, 1024)
+      const c = kr.getContext('2d')!
+      c.fillStyle = '#1B1C1F'
+      c.fillRect(0, 0, 1024, 1024)
+      let l = 5
+      const los = () => (l = (l * 16807) % 2147483647) / 2147483647
+      for (let r = 180; r < 512; r += 1.6) {
+        c.strokeStyle = `rgba(${los() > 0.5 ? '255,255,255' : '0,0,0'},${0.03 + 0.1 * los()})`
+        c.lineWidth = 1 + los()
+        c.beginPath()
+        c.arc(512, 512, r, 0, Math.PI * 2)
+        c.stroke()
+      }
+      const bokM = new THREE.MeshPhysicalMaterial({ map: tekstura(kr), roughness: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.3, side: THREE.DoubleSide })
+      const zwM = new THREE.MeshPhysicalMaterial({ color: '#0C0D0F', roughness: 0.3, clearcoat: 0.75, clearcoatRoughness: 0.14, envMapIntensity: 1.5 })
+      for (const g of [this.rolkaK, this.gilza]) {
+        this.g.add(g)
+        const tuba = new THREE.LatheGeometry([[1.27, 0], [GILZA, 0], [GILZA, KAL_SZER], [1.27, KAL_SZER], [1.27, 0]].map(([a, b]) => new THREE.Vector2(a, b)), 72)
+        tuba.rotateZ(-Math.PI / 2)
+        siatka(wygladz(tuba, 0.5), tekt, g)
+        const zw = new THREE.Group()
+        g.add(zw)
+        this.zwoje.push(zw)
+        const cyl = new THREE.CylinderGeometry(1, 1, KAL_SZER - 0.08, 128, 1, true)
+        cyl.rotateZ(-Math.PI / 2)
+        siatka(cyl, zwM, zw).position.x = KAL_SZER / 2
+        for (const x of [0.04, KAL_SZER - 0.04]) {
+          const p = new THREE.RingGeometry(g === this.gilza ? 0.77 : 0.36, 1, 128, 1)
+          const m = siatka(p, bokM, zw)
+          m.rotation.y = Math.PI / 2
+          m.position.x = x
+        }
+      }
+      this.blona = new Blona(260, 110)
+      this.arkusz = new Blona(200, 130)
+      this.g.add(this.blona.g, this.arkusz.g)
     }
 
     // ── taśma etykiet
@@ -1244,13 +1489,13 @@ export class Drukarka {
     this.g.add(this.slupki)
 
     // ── wielkie słowa i ekrany w przestrzeni
-    for (const s of ['ZT231', 'MEDIA OUT', 'BLADO', 'RÓWNO']) {
+    for (const s of ['ZT231', 'MEDIA OUT', 'BLADO', 'RÓWNO', 'KRESKI', 'GŁADKO']) {
       const k = plotno(s.length > 6 ? 4096 : s === 'ZT231' ? 2400 : 3300, 900)
       const c = k.getContext('2d')!
       c.fillStyle = '#FFFFFF'
       c.textAlign = 'center'
       c.textBaseline = 'alphabetic'
-      c.font = `800 ${s.length > 6 || s === 'RÓWNO' ? 800 : 900}px InterHC, Inter, Arial, sans-serif`
+      c.font = `800 ${s.length > 6 || s === 'RÓWNO' ? 800 : s === 'GŁADKO' ? 740 : 900}px InterHC, Inter, Arial, sans-serif`
       c.letterSpacing = '-28px'
       if (s === 'BLADO') {
         // słowo samo jest wydrukowane blado z lewej strony
@@ -1259,6 +1504,19 @@ export class Drukarka {
         c.fillStyle = g
       }
       c.fillText(s, k.width / 2, 780)
+      if (s === 'KRESKI') {
+        // słowo jest pocięte takimi samymi kreskami jak etykieta
+        c.globalCompositeOperation = 'destination-out'
+        c.strokeStyle = '#000'
+        for (const [x, w] of [[130, 15], [330, 8], [760, 18], [1010, 9], [1420, 14], [1600, 7], [1960, 18], [2320, 9], [2560, 15], [2900, 8], [3130, 16]]) {
+          c.lineWidth = w
+          c.beginPath()
+          c.moveTo(x - 60, 900)
+          c.lineTo(x + 390, 0)
+          c.stroke()
+        }
+        c.globalCompositeOperation = 'source-over'
+      }
       const m = new THREE.Mesh(new THREE.PlaneGeometry(1, k.height / k.width), new THREE.MeshBasicMaterial({ map: tekstura(k), transparent: true, toneMapped: false, depthWrite: false }))
       m.renderOrder = -2
       this.napis.push(m)
@@ -1469,6 +1727,37 @@ export class Drukarka {
     if (szer !== SZER) this.prowadnica.position.x = ET_X + szer
     this.rolka.rotation.x = posuw / ROLKA.r
   }
+  /** końcówka trzpienia: 0 = wciśnięta (wąska taśma), 1 = wysunięta (zwykłe napięcie); i: 0 tylny, 1 przedni */
+  koncowka(i: number, x: number) {
+    this.koncowki[i].position.x = 1.35 * x
+  }
+  /**
+   * taśma barwiąca: rz/rn = promień rolki i nawiniętej taśmy, do = jak daleko przeciągnięta (cm toru, domyślnie cała),
+   * posuw = ile cm już przeszło, zm(s) = siła marszczenia, kat = uniesienie głowicy, xz/xn = wysunięcie rolki i gilzy z trzpieni
+   */
+  barwiaca(o: { rz?: number; rn?: number; od?: number; do?: number; posuw?: number; zm?: number | ((s: number, t: TorK) => number); kat?: number; xz?: number; xn?: number; szer?: number; rolka?: boolean; gilza?: boolean; folia?: boolean; zwis?: (x: number, s: number) => number } | null) {
+    this.rolkaK.visible = this.gilza.visible = this.blona.g.visible = false
+    if (!o) return
+    const { rz = 3.5, rn = GILZA + 0.12, posuw = 0, zm = 0, kat = 0, xz = 0, xn = 0, szer = KAL_SZER, rolka = true, gilza = true, folia = true, zwis } = o
+    const T = torKalki(rz, rn, kat)
+    const kon = o.do ?? T.L + 2
+    const sk = szer / KAL_SZER
+    this.rolkaK.visible = rolka
+    this.gilza.visible = gilza
+    this.rolkaK.position.set(KAL_X + xz, TRZ_T[1], TRZ_T[0])
+    this.gilza.position.set(KAL_X + xn, TRZ_P[1], TRZ_P[0])
+    this.rolkaK.scale.x = this.gilza.scale.x = sk
+    this.rolkaK.rotation.x = -posuw / rz
+    this.gilza.rotation.x = -posuw / rn
+    this.zwoje[0].scale.set(1, rz, rz)
+    this.zwoje[1].scale.set(1, rn, rn)
+    this.zwoje[1].visible = rn > GILZA + 0.02 && kon > T.L
+    if (!folia) return
+    const f = typeof zm === 'function' ? (s: number) => zm(s, T) : () => zm
+    const ile = (s: number) => f(s) * (0.12 + 0.88 * gladko(0, 2.5, s) * (1 - gladko(T.L - 3, T.L - 0.3, s))) * (1 - 0.9 * Math.exp(-(((s - T.druk) / 0.9) ** 2)))
+    const jest = zwis || typeof zm === 'function' || zm > 0.002
+    this.blona.ustaw(o.od ?? -1, Math.min(kon, T.L + 2), T.p, KAL_X + (xz && !gilza ? xz : 0), szer, jest ? (x, s) => -ile(s) * zmarszczka(x, posuw - s + T.druk) + (zwis ? zwis(x, s) : 0) : undefined)
+  }
   otworz(x: number) {
     this.czesci.drzwi.rotation.z = Math.PI * 0.985 * x
     this.drzwiDol.rotation.z = (-Math.PI / 2) * gladko(0.25, 0.95, x)
@@ -1543,6 +1832,15 @@ export class Drukarka {
     this.glina(0)
     this.pokretla.forEach((x) => x.scale.setScalar(1))
     this.wydruk.gestosc()
+    for (const t of [this.wydruk, ...this.tasmy]) t.kreski(0)
+    this.walek.position.set(...WALEK)
+    this.walek.rotation.set(0, 0, 0)
+    this.arkusz.g.visible = false
+    this.arkusz.g.position.set(0, 0, 0)
+    this.arkusz.g.rotation.set(0, 0, 0)
+    this.barwiaca(null)
+    this.koncowka(0, 0)
+    this.koncowka(1, 0)
     this.glowica.scale.setScalar(1)
     this.napis.forEach((n) => (n.visible = false))
     this.planszeEk.forEach((n) => (n.visible = false))

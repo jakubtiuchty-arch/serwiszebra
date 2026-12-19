@@ -30,8 +30,7 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Blady druk z jednej strony
-0:10 Dwa pokrętła docisku
-0:17 Ustawienia według szerokości etykiet
+0:10 Dwa pokrętła i ustawienia według szerokości
 0:29 Blado po lewej albo po prawej
 0:43 Czyszczenie głowicy i serwis
 

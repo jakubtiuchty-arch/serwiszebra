@@ -1,6 +1,7 @@
 import React from 'react'
 import { AbsoluteFill, useCurrentFrame } from 'remotion'
 import type { V3 } from '../hc100/silnik'
+import { zmarszczka } from './model'
 import { Plotno, useZasoby, type Poza } from './Zasoby'
 
 // Stanowisko do oglądania modelu: numer klatki = numer kadru (porównanie ze zdjęciami producenta).
@@ -26,6 +27,22 @@ export const KADRY: Poza[] = [
   (d) => (d.otworz(1), d.obudowa(false), d.etykiety({ wystaje: 2 }), d.docisk(2.5, 1.5), d.skala(0, 1, 12), d.skala(1, 1, 12), { kadr: orb([2, 16.6, 17], 34, 12, 9), ust: { ...L, cienR: 12, cienCel: [2, 15, 15] as V3 } }),
   (d) => (d.etykiety({ wystaje: 9, druk: 'kod' }), d.wydruk.gestosc({ od: -1e6, l: 0.12, p: 1 }), { kadr: orb([2, 10, 22], 36, 8, 30), ust: { ...L, cienR: 16, cienCel: [2, 12, 18] as V3 } }),
   (d) => ((d.glowica.rotation.x = -0.5), d.otworz(1), d.zuzycie(1), d.patyczek.position.set(3, 14.2, 18.4), (d.patyczek.rotation.x = -0.5), (d.patyczek.visible = true), { kadr: orb([2.5, 14.5, 17], 26, 14, -24), ust: { ...L, cienR: 12, cienCel: [2, 14, 15] as V3 } }),
+  // taśma barwiąca: cała droga od boku, marszczenie pod głowicą, końcówki trzpieni, arkusz nad etykietą, ekran Darkness, słowa
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 3 }), d.barwiaca({}), d.koncowka(0, 1), d.koncowka(1, 1), { kadr: orb([2, 17, 9], 62, 84, 6), ust: { ...L, cienR: 18, cienCel: [2, 16, 8] as V3 } }),
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 6, druk: 'kod' }), d.wydruk.kreski(1), d.barwiaca({ zm: 1 }), d.koncowka(0, 1), d.koncowka(1, 1), { kadr: orb([2, 17, 12], 52, 46, 16), ust: { ...L, cienR: 18, cienCel: [2, 16, 10] as V3 } }),
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 2 }), d.koncowka(0, 1), { kadr: orb([6.5, 20.9, 7.7], 30, 62, 10), ust: { ...L, cienR: 10, cienCel: [5, 20, 8] as V3 } }),
+  (d) => {
+    d.obudowa(false)
+    for (const g of [d.mech, d.glowica, d.czujnik, d.prowadnica, d.rolka, d.wieszak, d.kalka]) g.visible = false
+    d.etykiety({ wystaje: -99 })
+    d.tasmy[0].ustaw(-9, 9, (s) => [s, 10], -5.2, 3, 'kod')
+    d.tasmy[0].kreski(1)
+    d.arkusz.ustaw(-9, 2, (s) => [s, 10.06 + 0.06 * Math.max(0, -s) ** 1.7], -5.45, 10.9, (x, s) => 0.05 + zmarszczka(x - 0.25, 3 - s) * Math.min(1, Math.max(0, 0.25 - s * 0.16)))
+    return { kadr: orb([0, 10, 0], 26, 18, 46), ust: { ...L, cienR: 14, cienCel: [0, 10, 0] as V3, podloga: false } }
+  },
+  (d) => (d.pokaz({ e: 'temp', v: 23 }), { kadr: orb([-8.1, 18.5, 21], 30, 8, 6), ust: { ...L, cienR: 16, cienCel: [-6, 18, 18] as V3 } }),
+  (d) => (d.etykiety({ wystaje: 9, druk: 'kod' }), d.wydruk.kreski(1), d.slowo(4, [8, 18, -34], 24, 0, '#13202B'), { kadr: orb([1, 14, 18], 70, 8, 10, 30), ust: { ...L, cienR: 16, cienCel: [2, 12, 18] as V3 } }),
+  (d) => ((d.glowica.rotation.x = -0.5), d.otworz(1), d.etykiety({ wystaje: 2 }), d.barwiaca({ kat: 0.5, do: 30 }), { kadr: orb([2, 17, 12], 58, 70, 8), ust: { ...L, cienR: 18, cienCel: [2, 16, 10] as V3 } }),
 ]
 export const Zt231Proba: React.FC<{ probki: number; skala: number }> = ({ probki, skala }) => {
   const f = useCurrentFrame()
