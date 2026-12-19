@@ -23,4 +23,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra hc100, zebra hc100 pomarańczowe światło, drukarka opasek zebra, drukarka opasek nie drukuje, opaski identyfikacyjne, serwis zebra
 
-**YouTube (wgrany 19.12.2026):** https://youtube.com/shorts/iG-zJV5-23U, publikacja 30.12.2026 8:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; playlista Shortów. **Po publikacji filmu głównego:** podpiąć „Podobny film” https://youtu.be/sr-lzUn_16o (YouTube pokazuje na liście tylko filmy już opublikowane).
+**YouTube (opublikowany 19.12.2026):** https://youtube.com/shorts/iG-zJV5-23U. Opis, tagi, język polski i napisy PL ustawione; playlista modelowa PLEIz95PYI7EA i playlista Shortów; „Podobny film” https://youtu.be/sr-lzUn_16o.

@@ -26,4 +26,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra hc100, zebra hc100 kaseta, kaseta nie wychodzi zebra, zacięta kaseta drukarka opasek, hc100 eject, jak wyjąć kasetę z drukarki opasek, zacięta opaska zebra, drukarka opasek zebra, drukarka opasek szpital, serwis drukarki opasek, naprawa zebra hc100
 
-**YouTube (wgrany 19.12.2026):** https://youtu.be/qjNWzzp13Ns, publikacja 29.12.2026 9:00 (GMT+1). Opis, tagi, język polski i napisy PL ustawione; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”, ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce.
+**YouTube (opublikowany 19.12.2026):** https://youtu.be/qjNWzzp13Ns. Opis, tagi, język polski i napisy PL ustawione; playlista modelowa PLEIz95PYI7EA, „Drukarka Zebra drukuje źle?”; miniatura `miniatura.jpg`; ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista modelowa).

@@ -9,7 +9,7 @@ YT = REPO / 'docs/youtube'
 BLOG = 'https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa'
 SERWIS = 'https://www.serwis-zebry.pl/serwis-drukarek-zebra'
 INSTR = 'https://www.serwis-zebry.pl/instrukcje/zd510'
-# Linki i terminy z YouTube Studio (film wgrany = wpis w tym pliku)
+# Linki i daty publikacji na YouTube (film wgrany = wpis w tym pliku)
 PUB = json.loads((YT / 'opaski-youtube.json').read_text())
 MODEL3D = 'Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.'
 
@@ -17,12 +17,12 @@ def youtube(nazwa, short):
     p = PUB.get(nazwa)
     if not p:
         return '**Do zrobienia przy publikacji:** miniatura i termin od Jakuba.'
-    r, mi, dz = p['publikacja'][:10].split('-')
+    r, mi, dz = p['publikacja'].split('-')
     glowny = PUB['serwis-hc100' if nazwa.endswith('hc100') else 'opaski-1-miga-zd510']['link']
-    return (f"**YouTube (wgrany 19.12.2026):** {p['link']}, publikacja {int(dz)}.{int(mi)}.{r} {p['publikacja'][11:]} (GMT+1). Opis, tagi, język polski i napisy PL ustawione"
-            + (f"; playlista Shortów. **Po publikacji filmu głównego:** podpiąć „Podobny film” {glowny} (YouTube pokazuje na liście tylko filmy już opublikowane)." if short else
-               "; miniatura `miniatura.jpg`, playlista „Drukarka Zebra drukuje źle?”" + (" i „Czyszczenie i konserwacja”" if 'blady' in nazwa else '')
-               + ", ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista). **Po publikacji serii:** karty do pozostałych filmów o tej samej drukarce."))
+    return (f"**YouTube (opublikowany {int(dz)}.{int(mi)}.{r}):** {p['link']}. Opis, tagi, język polski i napisy PL ustawione; playlista modelowa PLEIz95PYI7EA"
+            + (f" i playlista Shortów; „Podobny film” {glowny}." if short else
+               ", „Drukarka Zebra drukuje źle?”" + (" i „Czyszczenie i konserwacja”" if 'blady' in nazwa else '')
+               + "; miniatura `miniatura.jpg`; ekran końcowy od 5 s przed końcem (subskrypcja + 8sGEOWW19oI + playlista modelowa)."))
 
 def m(zd, a, b):
     return b if zd else a

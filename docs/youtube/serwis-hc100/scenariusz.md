@@ -81,21 +81,19 @@ Na wersję ZD510 trzeba: nowych zdań 1, 10 i 13, napisu „ZD510-HC” na model
 
 ## YouTube
 
-**Wgrany 19.12.2026:** https://youtu.be/sr-lzUn_16o, publikacja 21.12.2026 9:00 (GMT+1). Ustawione: opis z rozdziałami, tagi, język polski, napisy PL, miniatura `miniatura.jpg`, obie playlisty, ekran końcowy. Karty do filmów serii dopiero po ich publikacji.
+**Opublikowany 19.12.2026:** https://youtu.be/sr-lzUn_16o. Ustawione: opis z rozdziałami i linkami do filmów serii, tagi, język polski, napisy PL, miniatura `miniatura.jpg`, playlisty, ekran końcowy. **Karty:** 0:14 miga, 0:40 opaska wystaje, 0:47 kaseta, 1:00 blady wydruk, 1:11 ucięty tekst (filmy HC100).
 
 **Rola (od 19.12.2026):** film przeglądowy. Jakub: „każda usterka w tym filmie powinna mieć osobny film”, więc każda z siedmiu usterek ma własny film `docs/youtube/(short-)opaski-*-hc100` (i bliźniaczy `-zd510`). Tytuł zmieniony, żeby nie konkurował z `opaski-1-miga-hc100`.
 
 **Tytuł:** Zebra HC100: 7 najczęstszych usterek drukarki opasek – co zrobisz sam
 
-**Po publikacji filmów serii:** pod listą świateł w opisie dopisać linki do opublikowanych filmów serii.
-
 **Opis z rozdziałami:** `opis-youtube.txt`. **Napisy:** `napisy-pl.srt`.
 
 **Tagi:** zebra hc100, drukarka opasek zebra, zebra hc100 nie drukuje, zebra hc100 miga na pomarańczowo, zebra hc100 kaseta, zebra hc100 serwis, naprawa zebra hc100, drukarka opasek szpital, opaski identyfikacyjne pacjenta, karta czyszcząca zebra, z-band direct, zebra zd510-hc
 
-**Ekran końcowy (od 1:38):** lewa połowa: subskrypcja + serwis online 8sGEOWW19oI + playlista „Drukarka Zebra drukuje źle?”.
-**Playlisty:** Drukarka Zebra drukuje źle? (PLBfeXkZJ6KdE), Czyszczenie i konserwacja (PLJGxHYQG3Xg8).
-**Na blogu po publikacji:** osadzić pod „TL;DR — Serwis Zebra HC100 w pigułce” (rozbieżności już poprawione).
+**Ekran końcowy (od 1:38):** lewa połowa: subskrypcja + serwis online 8sGEOWW19oI + playlista „Zebra HC100 i ZD510-HC”.
+**Playlisty:** Zebra HC100 i ZD510-HC (PLEIz95PYI7EA), Drukarka Zebra drukuje źle? (PLBfeXkZJ6KdE), Czyszczenie i konserwacja (PLJGxHYQG3Xg8).
+**Na blogu (do zrobienia):** osadzić pod „TL;DR — Serwis Zebra HC100 w pigułce” (rozbieżności już poprawione).
 
 ## Dźwięk
 
