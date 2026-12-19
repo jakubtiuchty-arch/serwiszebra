@@ -44,4 +44,5 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt231, zebra zt231 media out, zebra media out, zebra brak etykiet, zt231 nie drukuje, drukarka etykiet nie widzi etykiet, czujnik etykiet zebra, kalibracja zebra zt231, zebra zt231 kalibracja ręczna, zt231r, serwis drukarek zebra, naprawa zebra zt231
 
-**YouTube:** nieopublikowany – film na próbę, czeka na ocenę Jakuba.
+**Ocena:** 19.12.2026 Jakub: „No jest mega!!! Dawaj następny.” Styl przyjęty dla kolejnych filmów.
+**YouTube:** nieopublikowany, miniatury jeszcze nie ma.

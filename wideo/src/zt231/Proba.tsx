@@ -21,6 +21,11 @@ export const KADRY: Poza[] = [
   (d) => (d.etykiety({ wystaje: 3 }), { kadr: orb([0, 13, 0], 110, 150, 15), ust: L }),
   (d) => (d.rozloz(() => 1), d.etykiety({ wystaje: 6 }), { kadr: orb([0, 14, 0], 190, 38, 14), ust: L }),
   (d) => (d.dioda('status', '#FF2A1F', 1), d.dioda('supplies', '#FF2A1F', 1), d.pokaz({ e: 'home', stan: 'out' }), { kadr: orb([-8.3, 19, 21], 30, 8, 6), ust: { ...L, cienR: 16, cienCel: [-6, 18, 18] as V3 } }),
+  // docisk głowicy: jak na rysunku „Toggle Assembly”, od przodu ze skalą, blady druk, słupki, czyszczenie
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 2 }), { kadr: orb([2, 14, 13], 46, 48, 16), ust: { ...L, cienR: 16, cienCel: [2, 14, 12] as V3 } }),
+  (d) => (d.otworz(1), d.obudowa(false), d.etykiety({ wystaje: 2 }), d.docisk(2.5, 1.5), d.skala(0, 1, 12), d.skala(1, 1, 12), { kadr: orb([2, 16.6, 17], 34, 12, 9), ust: { ...L, cienR: 12, cienCel: [2, 15, 15] as V3 } }),
+  (d) => (d.etykiety({ wystaje: 9, druk: 'kod' }), d.wydruk.gestosc({ od: -1e6, l: 0.12, p: 1 }), { kadr: orb([2, 10, 22], 36, 8, 30), ust: { ...L, cienR: 16, cienCel: [2, 12, 18] as V3 } }),
+  (d) => ((d.glowica.rotation.x = -0.5), d.otworz(1), d.zuzycie(1), d.patyczek.position.set(3, 14.2, 18.4), (d.patyczek.rotation.x = -0.5), (d.patyczek.visible = true), { kadr: orb([2.5, 14.5, 17], 26, 14, -24), ust: { ...L, cienR: 12, cienCel: [2, 14, 15] as V3 } }),
 ]
 export const Zt231Proba: React.FC<{ probki: number; skala: number }> = ({ probki, skala }) => {
   const f = useCurrentFrame()

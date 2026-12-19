@@ -13,16 +13,16 @@ export type Dane = { koniec: number; sceny: { od: number; do: number; tekstOd: n
 export type Slowa = { sceny: { s: string; t: number }[][] }
 export type Zt231Props = { dane: Dane; slowa: Slowa; katalog: string; probki?: number; skala?: number; tylkoDzwiek?: boolean }
 
-const CZERW = '#D3201A'
-const MROK = '#12161A'
+export const CZERW = '#D3201A'
+export const MROK = '#12161A'
 const STAL = '#8FA2AF' // pod białe wstęgi: na jasnym tle by znikły
-const IOQ: E = Easing.inOut(Easing.poly(4))
-const SPR: E = Easing.out(Easing.back(1.25))
+export const IOQ: E = Easing.inOut(Easing.poly(4))
+export const SPR: E = Easing.out(Easing.back(1.25))
 
 // ───────────────────────── kamera: jeden płynny lot przez wszystkie klucze (prędkość bez skoków, bez przestrzeleń) ─────────────────────────
 
-type Kl = { t: number; az: number; el: number; d: number; cel: V3; fov?: number; so?: number; dy?: number; prz?: number; os?: V3 }
-const krzywa = (T: number[], V: number[], t: number, ped0: boolean) => {
+export type Kl = { t: number; az: number; el: number; d: number; cel: V3; fov?: number; so?: number; dy?: number; prz?: number; os?: V3 }
+export const krzywa = (T: number[], V: number[], t: number, ped0: boolean) => {
   const n = T.length
   if (n === 1 || t <= T[0]) return V[0] + (ped0 && t < T[0] && n > 1 ? ((V[1] - V[0]) / (T[1] - T[0])) * (t - T[0]) : 0)
   if (t >= T[n - 1]) return V[n - 1]
@@ -45,7 +45,7 @@ const krzywa = (T: number[], V: number[], t: number, ped0: boolean) => {
   const x3 = x2 * x
   return (2 * x3 - 3 * x2 + 1) * V[i] + (x3 - 2 * x2 + x) * h(i) * m(i) + (3 * x2 - 2 * x3) * V[i + 1] + (x3 - x2) * h(i) * m(i + 1)
 }
-const lot = (t: number, K: Kl[], o: { dryf?: number; ped?: boolean } = {}): Kadr => {
+export const lot = (t: number, K: Kl[], o: { dryf?: number; ped?: boolean } = {}): Kadr => {
   const { dryf = 1, ped = false } = o
   const T = K.map((x) => x.t)
   const c = (f: (x: Kl) => number) => krzywa(T, K.map(f), t, ped)
@@ -69,25 +69,25 @@ const lot = (t: number, K: Kl[], o: { dryf?: number; ped?: boolean } = {}): Kadr
 
 // ───────────────────────── światło ─────────────────────────
 
-const PR: V3 = [18, 46, 38]
-const jasno = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: TLO, klucz: PR, cienR: 40, cienCel: [0, 12, 0], cien: 0.36, ...p })
-const czerwono = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: CZERW, klucz: PR, cienR: 40, cienCel: [0, 12, 0], cien: 0.5, kluczSila: 1.9, ...p })
-const ciemno = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: MROK, klucz: [26, 40, -8], kluczSila: 1.0, niebo: 0.5, otoczenie: 0.32, podloga: false, cienR: 30, cienCel: [0, 12, 2], ...p })
+export const PR: V3 = [18, 46, 38]
+export const jasno = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: TLO, klucz: PR, cienR: 40, cienCel: [0, 12, 0], cien: 0.36, ...p })
+export const czerwono = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: CZERW, klucz: PR, cienR: 40, cienCel: [0, 12, 0], cien: 0.5, kluczSila: 1.9, ...p })
+export const ciemno = (p: Partial<Ustawienia> = {}): Ustawienia => ({ tlo: MROK, klucz: [26, 40, -8], kluczSila: 1.0, niebo: 0.5, otoczenie: 0.32, podloga: false, cienR: 30, cienCel: [0, 12, 2], ...p })
 
 const blad = (d: Drukarka) => {
   d.dioda('status', CZERWONY, 1)
   d.dioda('supplies', CZERWONY, 1)
   d.pokaz({ e: 'home', stan: 'out' })
 }
-const KOL: Czesc[] = ['drzwi', 'przod', 'kolumna', 'lewa', 'tyl', 'spod', 'sciana']
+export const KOL: Czesc[] = ['drzwi', 'przod', 'kolumna', 'lewa', 'tyl', 'spod', 'sciana']
 /** wstęga lecąca w poziomie, przodem do kamery */
 const POZIOMO = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0)))
 
-type Ujecie = { od: number; poza: Poza; krag?: { p: V3; dl: number; przed?: number } }
+export type Ujecie = { od: number; poza: Poza; krag?: { p: V3; dl: number; przed?: number } }
 export type Dzw = { p: string; t: number; g: number; dl?: number; tempo?: number }
 
 /** wysunięcie etykiet: rozpędza się i staje w miejscu */
-const bieg = (t: number, a: number, b: number, v: number) => {
+export const bieg = (t: number, a: number, b: number, v: number) => {
   const r = 0.09
   const x = Math.max(0, Math.min(t, b) - a)
   const roz = x < r ? (x * x) / (2 * r) : x - r / 2
@@ -536,21 +536,21 @@ const film = (T: Tf, dane: Dane) => {
   return { U, L, D }
 }
 /** punkt za drukarką na osi patrzenia kamery o azymucie az (stopnie) */
-const zaPlecami = (az: number, gl: number, y: number): V3 => [-Math.sin((az * Math.PI) / 180) * gl, y, -Math.cos((az * Math.PI) / 180) * gl]
-const lerp3 = (a: V3, b: V3, x: number): V3 => [lerp(a[0], b[0], x), lerp(a[1], b[1], x), lerp(a[2], b[2], x)]
+export const zaPlecami = (az: number, gl: number, y: number): V3 => [-Math.sin((az * Math.PI) / 180) * gl, y, -Math.cos((az * Math.PI) / 180) * gl]
+export const lerp3 = (a: V3, b: V3, x: number): V3 => [lerp(a[0], b[0], x), lerp(a[1], b[1], x), lerp(a[2], b[2], x)]
 
 // moment uderzenia w plikach dźwiękowych
 const ATAK: Record<string, number> = { klik: 0.1, wysun: 0.13, kaseta: 0.48, pokrywa: 0.23, szum: 0.24, oderwij: 0.39, druk: 0, uderzenie: 0.25, dzwignia: 0.19, powietrze: 0.1, dotyk: 0.02 }
 const NOWE = new Set(['uderzenie', 'dzwignia', 'powietrze', 'dotyk'])
 
-const glosnoscMuzyki = (t: number, dane: Dane) => {
+export const glosnoscMuzyki = (t: number, dane: Dane) => {
   let g = 0.62
   for (const s of dane.sceny) g = Math.min(g, lerp(0.62, 0.28, Math.min(k(t, s.tekstOd - 0.22, s.tekstOd), 1 - k(t, s.tekstDo, s.tekstDo + 0.3))))
   return g * (1 - k(t, dane.koniec - 1.2, dane.koniec))
 }
 
 /** Jedna linia tekstu; z polem halo stoi na jasnej płytce (czytelna na tle mechanizmu). */
-const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
+export const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
   if (t < l.od - 0.02 || t > l.doo + 0.2) return null
   const we = k(t, l.od - 0.02, l.od + 0.2, OUT)
   const wy = k(t, l.doo - 0.02, l.doo + 0.14, IN)
@@ -566,6 +566,22 @@ const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
     </div>
   )
 }
+
+/** adres serwisu i logo na planszy końcowej; ad, li = chwile słów „serwis” i „link” */
+export const PlanszaKoncowa: React.FC<{ t: number; ad: number; li: number }> = ({ t, ad, li }) => (
+  <>
+    <div style={{ position: 'absolute', left: 1010, top: 92, width: 830 }}>
+      <div style={{ fontSize: 88, fontWeight: 750, letterSpacing: '-0.03em', color: TUSZ, opacity: k(t, ad - 0.05, ad + 0.15), transform: `translateY(${(1 - k(t, ad - 0.05, ad + 0.25, OUT)) * 22}px)` }}>serwis-zebry.pl</div>
+      <div style={{ marginTop: 12, fontSize: 36, fontWeight: 500, color: SZARY, opacity: k(t, li - 0.05, li + 0.2) }}>Link masz w opisie ↓</div>
+    </div>
+    <div style={{ position: 'absolute', right: 70, bottom: 34, display: 'flex', alignItems: 'center', gap: 18, opacity: k(t, li - 0.1, li + 0.2) }}>
+      <Img src={staticFile(KAT + 'obrazy/logo-takma.png')} style={{ width: 46, height: 46 }} />
+      <span style={{ fontSize: 26, fontWeight: 600, color: TUSZ }}>TAKMA Autoryzowany Serwis</span>
+      <div style={{ width: 2, height: 34, background: 'rgba(19,32,43,.18)' }} />
+      <Img src={staticFile(KAT + 'obrazy/logo-zebra.png')} style={{ height: 54 }} />
+    </div>
+  </>
+)
 
 export const Zt231Film: React.FC<Zt231Props> = ({ dane, slowa, katalog, probki = 20, skala = 1, tylkoDzwiek = false }) => {
   const frame = useCurrentFrame()
@@ -634,20 +650,7 @@ export const Zt231Film: React.FC<Zt231Props> = ({ dane, slowa, katalog, probki =
       {def.L.map((l, j) => (
         <Napis key={j} l={l} t={t} />
       ))}
-      {t > zgl && (
-        <>
-          <div style={{ position: 'absolute', left: 1010, top: 92, width: 830 }}>
-            <div style={{ fontSize: 88, fontWeight: 750, letterSpacing: '-0.03em', color: TUSZ, opacity: k(t, ad - 0.05, ad + 0.15), transform: `translateY(${(1 - k(t, ad - 0.05, ad + 0.25, OUT)) * 22}px)` }}>serwis-zebry.pl</div>
-            <div style={{ marginTop: 12, fontSize: 36, fontWeight: 500, color: SZARY, opacity: k(t, li - 0.05, li + 0.2) }}>Link masz w opisie ↓</div>
-          </div>
-          <div style={{ position: 'absolute', right: 70, bottom: 34, display: 'flex', alignItems: 'center', gap: 18, opacity: k(t, li - 0.1, li + 0.2) }}>
-            <Img src={staticFile(KAT + 'obrazy/logo-takma.png')} style={{ width: 46, height: 46 }} />
-            <span style={{ fontSize: 26, fontWeight: 600, color: TUSZ }}>TAKMA Autoryzowany Serwis</span>
-            <div style={{ width: 2, height: 34, background: 'rgba(19,32,43,.18)' }} />
-            <Img src={staticFile(KAT + 'obrazy/logo-zebra.png')} style={{ height: 54 }} />
-          </div>
-        </>
-      )}
+      {t > zgl && <PlanszaKoncowa t={t} ad={ad} li={li} />}
       {dzwiek}
     </AbsoluteFill>
   )

@@ -16,6 +16,14 @@ export const SKOK = 5.4 // etykieta 51 mm + przerwa 3 mm
 export const CZUJ = { y: 10.34, z: 7.5, kat: 0.217, x: -2.2 } // wiązka 11 mm od wewnętrznej krawędzi
 export const CZERWONY = '#FF2A1F'
 export const ZIELONY = '#2ECF5B'
+/** pokrętła docisku: [wewnętrzne przy ściance, zewnętrzne przy dźwigni] */
+export const POKR: { x: number; y: number; z: number }[] = [
+  { x: -1.6, y: 16.15, z: 16.9 },
+  { x: 5.6, y: 16.15, z: 16.9 },
+]
+/** obrót pokrętła na jedną działkę skali (skala 1–4 wokół pokrętła to grafika, nie nadruk) */
+const lerpL = (a: number, b: number, x: number) => a + (b - a) * x
+export const DZIALKA = (44 * Math.PI) / 180
 
 const zP = (y: number) => 21.6 - 1.25 * ((y - 13) / 13.2) ** 2 // wypukły przód
 const zT = (y: number) => -21.6 + 1.3 * ((y - 14) / 13) ** 2 // tył
@@ -240,7 +248,7 @@ const kod = (c: CanvasRenderingContext2D, x: number, y: number, w: number, h: nu
 }
 export const PODKLAD = '#E7D9B4'
 const PAPIER = '#FBFBF8'
-export type Rodzaj = 'puste' | 'druk' | 'adres' | 'ciagle' | 'spod' | 'spodZnak'
+export type Rodzaj = 'puste' | 'druk' | 'kod' | 'adres' | 'ciagle' | 'spod' | 'spodZnak'
 const SK = 150 // px na cm
 /** jedna powtórka taśmy: szerokość SZER, długość SKOK; dół płótna = krawędź, która wychodzi pierwsza */
 const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj) => {
@@ -272,7 +280,9 @@ const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj) => {
   c.fillStyle = '#15171A'
   c.textBaseline = 'alphabetic'
   const f = (w: number, s: number) => `${w} ${s * SK}px InterHC, Inter, Arial, sans-serif`
-  if (r === 'druk') {
+  if (r === 'kod') {
+    kod(c, m + 0.6 * SK, 0.75 * SK, W - 2 * m - 1.2 * SK, 3.9 * SK)
+  } else if (r === 'druk') {
     c.font = f(750, 0.92)
     c.fillText('PALETA 0417', m + 0.45 * SK, 1.32 * SK)
     c.font = f(500, 0.42)
@@ -296,8 +306,12 @@ const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj) => {
   }
 }
 
+/** odcinek druku: od którego centymetra taśmy obowiązuje i jak mocny jest druk po lewej i prawej (0..1) */
+export type Gestosc = { od: number; l: number; p: number }
+const ODC = 4
 export class Tasma {
   g = new THREE.Group()
+  private gest = { value: Array.from({ length: ODC }, () => new THREE.Vector3(-1e6, 1, 1)) }
   private geo = new THREE.BufferGeometry()
   private matG: THREE.MeshStandardMaterial
   private matD: THREE.MeshStandardMaterial
@@ -314,6 +328,25 @@ export class Tasma {
       }
     this.geo.setIndex(I)
     this.matG = new THREE.MeshStandardMaterial({ map: teks.puste, roughness: 0.62, side: THREE.FrontSide })
+    this.matG.onBeforeCompile = (sh) => {
+      sh.uniforms.uGest = this.gest
+      sh.fragmentShader = sh.fragmentShader
+        .replace('void main() {', `uniform vec3 uGest[${ODC}];
+          float szum(vec2 p){ return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }
+          void main() {`)
+        .replace('#include <map_fragment>', `#include <map_fragment>
+          { float q = vMapUv.y * ${SKOK.toFixed(3)};
+            vec2 lp = vec2(1.);
+            for (int i = 0; i < ${ODC}; i++) lp = mix(lp, uGest[i].yz, smoothstep(uGest[i].x - .12, uGest[i].x + .12, q));
+            float d = mix(lp.x, lp.y, lp.x < lp.y ? smoothstep(.16, .72, vMapUv.x) : smoothstep(.28, .84, vMapUv.x));
+            if (d < .999) {
+              float lum = dot(diffuseColor.rgb, vec3(.2126, .7152, .0722));
+              float tusz = 1. - smoothstep(.02, .42, lum);
+              float zr = szum(vec2(vMapUv.x * ${(SZER * 60).toFixed(1)}, q * 60.));
+              float m = clamp(d + (zr - .5) * .5 * d * (1. - d) * 2., 0., 1.);
+              diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.96, .96, .93), tusz * (1. - m));
+            } }`)
+    }
     this.matD = new THREE.MeshStandardMaterial({ map: teks.spod, roughness: 0.6, side: THREE.BackSide })
     for (const m of [this.matG, this.matD]) {
       const s = new THREE.Mesh(this.geo, m)
@@ -322,6 +355,14 @@ export class Tasma {
       this.g.add(s)
     }
     this.g.visible = false
+  }
+  /** bez argumentów = pełny, równy druk */
+  gestosc(...o: Gestosc[]) {
+    for (let i = 0; i < ODC; i++) {
+      const g = o[i]
+      if (g) this.gest.value[i].set(g.od, g.l, g.p)
+      else this.gest.value[i].set(i ? 1e6 : -1e6, 1, 1)
+    }
   }
   barwa(k: number, e = 0) {
     for (const m of [this.matG, this.matD]) {
@@ -395,6 +436,13 @@ export class Drukarka {
   wydruk: Tasma // za głowicą
   tasmy: Tasma[] = [] // trzy wstęgi do pokazania rodzajów etykiet
   rurka = new THREE.Group()
+  pokretla: THREE.Group[] = [] // docisk głowicy: wewnętrzne, zewnętrzne
+  patyczek = new THREE.Group() // czubek z waty = początek układu
+  private skale: { g: THREE.Group; n: { m: THREE.Mesh; v: number; b: number }[]; wsk: THREE.Mesh }[] = []
+  private slupki: THREE.InstancedMesh
+  private rysy: THREE.MeshStandardMaterial
+  private osad: THREE.Mesh[] = []
+  private glinaMat: { m: THREE.MeshStandardMaterial; k: THREE.Color; r: number }[] = []
   napis: THREE.Mesh[] = [] // wielkie słowa stojące za drukarką
   planszeEk: THREE.Mesh[] = [] // ekrany wyjęte z drukarki
   ekran!: THREE.Mesh
@@ -421,6 +469,7 @@ export class Drukarka {
     const szaryM = plast('#6E7378', 0.5, 0.12)
     const zloty = plast('#F3B21A', 0.45, 0.25)
     const guma = new THREE.MeshStandardMaterial({ color: '#1B1C1E', roughness: 0.78 })
+    this.glinaMat = [jasny, grafit, panel, czarny, sczern, ramaM, szaryM, guma].map((m) => ({ m, k: m.color.clone(), r: m.roughness }))
     const metal = new THREE.MeshStandardMaterial({ color: '#F1F4F5', metalness: 0.9, roughness: 0.22, envMapIntensity: 2.1 })
     const stal = new THREE.MeshStandardMaterial({ color: '#B4BABF', metalness: 0.85, roughness: 0.34, envMapIntensity: 1.5 })
     const siatka = (g: THREE.BufferGeometry, m: THREE.Material, rodzic: THREE.Object3D, cien = true) => {
@@ -844,18 +893,155 @@ export class Drukarka {
     siatka(boczna(zaokr([[18.2, 12.75, 0.1], [17.0, 12.46, 0.1], [14.6, 12.95, 0.1], [14.6, 13.3], [18.2, 13.3]]), -3.6, 9.0, 0.05), stal, gl)
     siatka(boczna(zaokr([[17.9, 12.95, 0.1], [18.55, 12.85, 0.1], [18.95, 14.35, 0.12], [18.45, 14.6, 0.12]]), -4.1, 9.2, 0.05), metal, gl)
     for (const x of [-4.2, 9.1]) siatka(walec(0.36, x, x + 0.3, 14.1, 18.35, 6, 0.05), stal, gl)
-    // dwie kolumny docisku, drążek i dźwignia ze złotym polem
-    for (const x of [-1.6, 5.6]) {
-      const k = siatka(new THREE.CylinderGeometry(1.12, 1.12, 3.4, 40), ramaM, gl)
-      k.position.set(x, 15.8, 16.9)
-      const p = siatka(new THREE.CylinderGeometry(1.32, 1.32, 0.3, 40), szaryM, gl)
-      p.position.set(x, 15.1, 16.9)
+    // brązowy pasek grzejny od spodu i jego przetarcia
+    siatka(boczna([[18.0, 12.69], [17.0, 12.435], [16.1, 12.62], [16.1, 12.66], [17.0, 12.475], [18.0, 12.73]], -3.5, 8.9, 0), new THREE.MeshPhysicalMaterial({ color: '#7A4A20', roughness: 0.3, clearcoat: 0.8, clearcoatRoughness: 0.2, side: THREE.DoubleSide }), gl)
+    {
+      const k = plotno(2480, 220)
+      const c = k.getContext('2d')!
+      let z = 11
+      const los = () => (z = (z * 16807) % 2147483647) / 2147483647
+      for (let i = 0; i < 420; i++) {
+        const x = los() * 2480
+        const sr = 110 + (los() - 0.5) * 70
+        const L = 20 + 120 * los() ** 2
+        c.strokeStyle = `rgba(${228 + 20 * los()},${214 + 20 * los()},${190 + 30 * los()},${0.25 + 0.7 * los()})`
+        c.lineWidth = 1 + 5 * los() ** 3
+        c.beginPath()
+        c.moveTo(x, sr - L / 2)
+        c.lineTo(x + (los() - 0.5) * 8, sr + L / 2)
+        c.stroke()
+      }
+      this.rysy = new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, opacity: 0, roughness: 0.7, side: THREE.DoubleSide, depthWrite: false })
+      // pasek jest lekko złamany w linii druku, więc przetarcia leżą na jego przedniej i tylnej połowie
+      const b = plotno(2480, 220)
+      const cb = b.getContext('2d')!
+      for (let i = 0; i < 900; i++) {
+        const r = 4 + 34 * los() ** 2
+        const x = los() * 2480
+        const y = 110 + (los() + los() - 1) * 88
+        const g = cb.createRadialGradient(x, y, 0, x, y, r)
+        const a = 0.16 + 0.4 * los()
+        g.addColorStop(0, `rgba(16,15,15,${a})`)
+        g.addColorStop(1, 'rgba(16,15,15,0)')
+        cb.fillStyle = g
+        cb.save()
+        cb.translate(x, y)
+        cb.scale(2.2, 1)
+        cb.translate(-x, -y)
+        cb.fillRect(x - r, y - r, 2 * r, 2 * r)
+        cb.restore()
+      }
+      const tb = tekstura(b)
+      for (const [z0, y0, z1, y1, v0, v1] of [
+        [18.0, 12.69, 17.0, 12.435, 0, 0.5],
+        [17.0, 12.435, 16.1, 12.62, 0.5, 1],
+      ]) {
+        const g = new THREE.BufferGeometry()
+        const e = 0.012
+        g.setAttribute('position', new THREE.Float32BufferAttribute([-3.45, y0 - e, z0, 8.85, y0 - e, z0, -3.45, y1 - e, z1, 8.85, y1 - e, z1], 3))
+        g.setAttribute('uv', new THREE.Float32BufferAttribute([0, v0, 1, v0, 0, v1, 1, v1], 2))
+        g.setIndex([0, 2, 1, 1, 2, 3])
+        g.computeVertexNormals()
+        const m = siatka(g, this.rysy, gl, false)
+        m.renderOrder = 1
+        // osad: trzy kolumny wierzchołków, pierwsza przezroczysta (miękki brzeg tuż za patyczkiem)
+        const go = new THREE.BufferGeometry()
+        const X3 = [-3.45, -3.45, 8.85]
+        go.setAttribute('position', new THREE.Float32BufferAttribute([...X3.flatMap((x) => [x, y0 - e - 0.006, z0]), ...X3.flatMap((x) => [x, y1 - e - 0.006, z1])], 3))
+        go.setAttribute('uv', new THREE.Float32BufferAttribute([0, v0, 0, v0, 1, v0, 0, v1, 0, v1, 1, v1], 2))
+        go.setAttribute('color', new THREE.Float32BufferAttribute([0, 1, 1, 0, 1, 1].flatMap((a) => [1, 1, 1, a]), 4))
+        go.setIndex([0, 3, 1, 1, 3, 4, 1, 4, 2, 2, 4, 5])
+        go.computeVertexNormals()
+        const o = siatka(go, new THREE.MeshStandardMaterial({ map: tb, transparent: true, vertexColors: true, roughness: 0.9, side: THREE.DoubleSide, depthWrite: false }), gl, false)
+        o.renderOrder = 1
+        this.osad.push(o)
+      }
     }
-    siatka(new RoundedBoxGeometry(4.2, 3.3, 1.7, 4, 0.25), szaryM, gl).position.set(2.0, 15.9, 16.9)
-    siatka(walec(1.13, -4.45, 7.9, 18.9, 17.1, 48, 0.2), szaryM, gl)
-    for (const x of [-2.8, 4.4]) siatka(new RoundedBoxGeometry(0.8, 0.7, 1.0, 3, 0.15), szaryM, gl).position.set(x, 19.9, 16.7)
-    siatka(walec(1.28, 7.9, 9.5, 18.9, 17.1, 48, 0.22), ramaM, gl)
-    this.dzwignia.position.set(0, 18.9, 17.1)
+    // zespół docisku z rysunku „Toggle Assembly”: szare słupki, złote pokrętła z kołnierzem i żeberkami, blok z okienkami, drążek, dźwignia
+    const BAR = 19.9
+    const jasnySz = plast('#AEB3B7', 0.5, 0.12)
+    this.glinaMat.push({ m: jasnySz, k: jasnySz.color.clone(), r: jasnySz.roughness })
+    const toczone = (p: [number, number][], seg = 72) => wygladz(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), seg), 0.5)
+    for (const { x, y, z } of POKR) {
+      // słupek z pionowymi prowadnicami
+      siatka(toczone([[0, 14.1 - y], [1.16, 14.1 - y], [1.16, 0.1], [0, 0.1]]), jasnySz, gl).position.set(x, y, z)
+      for (let i = 0; i < 9; i++) {
+        const a = (i / 9) * Math.PI * 2 + 0.25
+        siatka(new RoundedBoxGeometry(i % 2 ? 0.1 : 0.2, 0.55, 0.16, 2, 0.03), jasnySz, gl).position.set(x + 1.17 * Math.sin(a), y - 0.32, z + 1.17 * Math.cos(a))
+      }
+      // szary stożek pod drążkiem
+      siatka(toczone([[0, 2.5], [1.08, 2.5], [1.0, 3.4], [0, 3.4]]), szaryM, gl).position.set(x, y, z)
+      const p = new THREE.Group()
+      p.position.set(x, y, z)
+      gl.add(p)
+      this.pokretla.push(p)
+      siatka(toczone([[1.17, -0.06], [1.44, -0.06], [1.47, -0.03], [1.47, 0.05], [1.44, 0.08], [1.24, 0.1], [1.2, 0.18], [1.1, 2.5], [1.06, 2.54], [0.9, 2.54]]), zloty, p)
+      for (let c = 0; c < 3; c++)
+        for (let i = 0; i < 4; i++) {
+          const h = [0.95, 0.76, 0.58, 0.4][i]
+          const a = ((c * 120 - 66 + i * 13) * Math.PI) / 180
+          const zb = siatka(new RoundedBoxGeometry(0.15, h, 0.24, 3, 0.06), zloty, p)
+          zb.position.set(1.28 * Math.sin(a), 0.04 + h / 2, 1.28 * Math.cos(a))
+          zb.rotation.y = a
+        }
+      // skala 1–4 unosząca się wokół pokrętła: grafika w przestrzeni, nie część drukarki
+      const sk = new THREE.Group()
+      sk.position.set(x, y + 0.55, z)
+      gl.add(sk)
+      const n: { m: THREE.Mesh; v: number; b: number }[] = []
+      for (let v = 1; v <= 4; v += 0.5) {
+        const cal = v % 1 === 0
+        const k = plotno(512, 320)
+        const c = k.getContext('2d')!
+        c.fillStyle = '#FFFFFF'
+        c.textAlign = 'center'
+        c.font = `${cal ? 800 : 700} ${cal ? 290 : 200}px InterHC, Inter, Arial, sans-serif`
+        c.letterSpacing = '-8px'
+        c.fillText(String(v).replace('.', ','), 252, cal ? 262 : 230)
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1), new THREE.MeshBasicMaterial({ map: tekstura(k), transparent: true, toneMapped: false, depthWrite: false, side: THREE.DoubleSide }))
+        m.renderOrder = 3
+        sk.add(m)
+        n.push({ m, v, b: cal ? 1 : 1.16 })
+      }
+      const tr = new THREE.Shape([new THREE.Vector2(-0.24, 0), new THREE.Vector2(0.24, 0), new THREE.Vector2(0, 0.34)])
+      const wsk = new THREE.Mesh(new THREE.ShapeGeometry(tr), new THREE.MeshBasicMaterial({ color: CZERWONY, transparent: true, toneMapped: false, depthWrite: false, side: THREE.DoubleSide }))
+      wsk.renderOrder = 3
+      sk.add(wsk)
+      this.skale.push({ g: sk, n, wsk })
+    }
+    {
+      // blok między pokrętłami: dwa okienka, owalny otwór, warga u dołu i dwie nogi
+      const ks = new THREE.Shape()
+      const pkt: [number, number][] = [[-0.62, 19.5], [4.6, 19.5], [4.6, 16.0], [3.5, 15.75], [0.9, 15.75], [-0.62, 16.1]]
+      pkt.forEach(([x, y], i) => (i ? ks.lineTo(x, y) : ks.moveTo(x, y)))
+      ks.closePath()
+      for (const x of [0.15, 3.05]) {
+        const d = new THREE.Path()
+        d.moveTo(x, 17.9)
+        d.lineTo(x, 18.55)
+        d.lineTo(x + 0.68, 18.55)
+        d.lineTo(x + 0.68, 17.9)
+        ks.holes.push(d)
+      }
+      const ow = new THREE.Path()
+      ow.absellipse(2.0, 16.6, 0.22, 0.4, 0, Math.PI * 2, true)
+      ks.holes.push(ow)
+      const g = new THREE.ExtrudeGeometry(ks, { depth: 1.35, bevelEnabled: true, bevelThickness: 0.06, bevelSize: 0.06, bevelOffset: -0.06, bevelSegments: 3, curveSegments: 20 })
+      g.translate(0, 0, 16.35)
+      siatka(wygladz(g, 0.35), szaryM, gl)
+      siatka(new RoundedBoxGeometry(5.0, 3.4, 0.2, 2, 0.05), ramaM, gl).position.set(2.0, 17.7, 16.7)
+      siatka(new RoundedBoxGeometry(2.5, 0.5, 0.5, 3, 0.1), szaryM, gl).position.set(2.0, 15.85, 17.75)
+      for (const [x, o] of [[0.1, 0.1], [4.0, -0.1]]) {
+        const n = siatka(new RoundedBoxGeometry(0.75, 2.2, 1.0, 3, 0.1), szaryM, gl)
+        n.position.set(x, 15.0, 16.9)
+        n.rotation.z = o
+      }
+    }
+    siatka(walec(1.13, -4.45, 7.9, BAR, 17.1, 48, 0.2), szaryM, gl)
+    siatka(walec(0.1, -3.9, 7.2, BAR - 0.35, 17.1 + 1.06, 12, 0.04), ramaM, gl)
+    for (const x of [-2.8, 4.4]) siatka(new RoundedBoxGeometry(0.8, 0.7, 1.0, 3, 0.15), szaryM, gl).position.set(x, BAR + 1.0, 16.7)
+    siatka(walec(1.28, 7.9, 9.5, BAR, 17.1, 48, 0.22), ramaM, gl)
+    this.dzwignia.position.set(0, BAR, 17.1)
     gl.add(this.dzwignia)
     siatka(boczna(zaokr([[0.95, 0.2], [0.9, -1.6, 0.6], [0.35, -2.7, 0.5], [0.75, -3.9, 0.4], [-0.35, -4.25, 0.5], [-0.95, -3.0, 0.8], [-1.0, 0.2]]), 8.0, 9.3, 0.14), ramaM, this.dzwignia)
     siatka(boczna(zaokr([[1.02, -1.15, 0.1], [0.5, -2.7, 0.5], [0.92, -3.85, 0.1], [0.62, -3.95, 0.1], [0.22, -2.7, 0.5], [0.72, -1.2, 0.1]]), 8.1, 9.2, 0.04), zloty, this.dzwignia)
@@ -963,7 +1149,7 @@ export class Drukarka {
     this.rolka.position.set(0, ROLKA.y, ROLKA.z)
     this.g.add(this.rolka)
     this.teks = Object.fromEntries(
-      (['puste', 'druk', 'adres', 'ciagle', 'spod', 'spodZnak'] as Rodzaj[]).map((r) => {
+      (['puste', 'druk', 'kod', 'adres', 'ciagle', 'spod', 'spodZnak'] as Rodzaj[]).map((r) => {
         const k = plotno(Math.round(SZER * SK), Math.round(SKOK * SK))
         rysujTasme(k.getContext('2d')!, r)
         return [r, tekstura(k, true)]
@@ -1043,15 +1229,35 @@ export class Drukarka {
     siatka(walec(0.5, 8.6, 11, 0, 0, 32, 0.12), czarny, this.rurka)
     siatka(new RoundedBoxGeometry(3.2, 1.5, 1.5, 4, 0.3), czarny, this.rurka).position.set(12.4, 0, 0)
 
+    // ── patyczek do czyszczenia: wata w początku układu, trzonek w dół i do przodu
+    this.g.add(this.patyczek)
+    {
+      const w = siatka(new THREE.SphereGeometry(1, 32, 24), new THREE.MeshStandardMaterial({ color: '#FFFFFF', roughness: 0.95 }), this.patyczek)
+      w.scale.set(0.36, 0.95, 0.36)
+      const t = siatka(new THREE.CylinderGeometry(0.11, 0.11, 13, 20), new THREE.MeshStandardMaterial({ color: '#F4F1E8', roughness: 0.6 }), this.patyczek)
+      t.position.y = -7.1
+    }
+    // ── słupki nacisku wzdłuż linii druku (grafika)
+    this.slupki = new THREE.InstancedMesh(new RoundedBoxGeometry(1, 1, 1, 2, 0.06).translate(0, 0.5, 0), new THREE.MeshStandardMaterial({ color: '#FFFFFF', roughness: 0.5 }), 34)
+    this.slupki.castShadow = this.slupki.receiveShadow = true
+    this.slupki.frustumCulled = false
+    this.g.add(this.slupki)
+
     // ── wielkie słowa i ekrany w przestrzeni
-    for (const s of ['ZT231', 'MEDIA OUT']) {
-      const k = plotno(s.length > 6 ? 4096 : 2400, 900)
+    for (const s of ['ZT231', 'MEDIA OUT', 'BLADO', 'RÓWNO']) {
+      const k = plotno(s.length > 6 ? 4096 : s === 'ZT231' ? 2400 : 3300, 900)
       const c = k.getContext('2d')!
       c.fillStyle = '#FFFFFF'
       c.textAlign = 'center'
       c.textBaseline = 'alphabetic'
-      c.font = `800 ${s.length > 6 ? 800 : 900}px InterHC, Inter, Arial, sans-serif`
+      c.font = `800 ${s.length > 6 || s === 'RÓWNO' ? 800 : 900}px InterHC, Inter, Arial, sans-serif`
       c.letterSpacing = '-28px'
+      if (s === 'BLADO') {
+        // słowo samo jest wydrukowane blado z lewej strony
+        const g = c.createLinearGradient(k.width * 0.02, 0, k.width * 0.86, 0)
+        ;[[0, 0.09], [0.3, 0.16], [0.62, 0.72], [0.8, 1], [1, 1]].forEach(([x, a]) => g.addColorStop(x, `rgba(255,255,255,${a})`))
+        c.fillStyle = g
+      }
       c.fillText(s, k.width / 2, 780)
       const m = new THREE.Mesh(new THREE.PlaneGeometry(1, k.height / k.width), new THREE.MeshBasicMaterial({ map: tekstura(k), transparent: true, toneMapped: false, depthWrite: false }))
       m.renderOrder = -2
@@ -1161,6 +1367,86 @@ export class Drukarka {
     this.kurz.instanceMatrix.needsUpdate = true
     if (this.kurz.instanceColor) this.kurz.instanceColor.needsUpdate = true
   }
+  /** ustawienie pokręteł docisku (skala 1–4) */
+  docisk(wewn: number, zewn: number) {
+    ;[wewn, zewn].forEach((v, i) => {
+      this.pokretla[i].rotation.y = (v - 2) * DZIALKA
+      this.pokretla[i].userData.v = v
+    })
+  }
+  /** cyfry skali wokół pokrętła i: kryc 0..1, az = kierunek, z którego patrzy kamera (stopnie), kolor */
+  skala(i: number, kryc: number, az = 0, kolor = '#13202B', wielk = 1) {
+    const s = this.skale[i]
+    s.g.visible = kryc > 0.003
+    if (!s.g.visible) return
+    const v0 = (this.pokretla[i].userData.v as number) ?? 2
+    const a0 = (az * Math.PI) / 180
+    for (const { m, v, b } of s.n) {
+      const a0v = (v0 - v) * DZIALKA
+      const a = a0v + Math.sign(a0v) * 0.3 * (1 - Math.exp(-((a0v / 0.22) ** 2)))
+      const R = 2.35 + 0.55 * Math.exp(-((a / 0.2) ** 2))
+      const w = b * wielk * (0.95 + 1.15 * Math.exp(-((a / 0.2) ** 2)))
+      m.position.set(R * Math.sin(a0 + a), 0, R * Math.cos(a0 + a))
+      m.rotation.y = a0 + a
+      m.scale.setScalar(w)
+      const mt = m.material as THREE.MeshBasicMaterial
+      mt.color.set(kolor)
+      const bl = Math.exp(-((a0v / 0.26) ** 2)) // 1 = bieżące ustawienie
+      mt.opacity = kryc * Math.max(0, Math.min(1, 1.9 - Math.abs(a) / 0.75)) * (v % 1 ? bl : lerpL(0.5, 1, bl))
+      m.visible = mt.opacity > 0.01
+    }
+    s.wsk.position.set(2.95 * Math.sin(a0), -1.35 * wielk, 2.95 * Math.cos(a0))
+    s.wsk.rotation.y = a0
+    s.wsk.scale.setScalar(wielk)
+    const mw = s.wsk.material as THREE.MeshBasicMaterial
+    mw.opacity = kryc
+    mw.color.set(kolor)
+  }
+  /** słupki nacisku: h(x) w cm dla x 0..1 w poprzek etykiety, dno słupków na wysokości y */
+  nacisk(h: ((x: number) => number) | null, y = 12.5, kolor: (x: number, h: number) => string | THREE.Color = () => '#F3B21A', z = 17.1, szer = SZER) {
+    this.slupki.visible = !!h
+    if (!h) return
+    const n = this.slupki.count
+    const M = new THREE.Matrix4()
+    const kr = (szer - 0.5) / n
+    for (let i = 0; i < n; i++) {
+      const x = (i + 0.5) / n
+      const hh = Math.max(0.001, h(x))
+      M.makeScale(kr * 0.68, hh, 0.55)
+      M.setPosition(ET_X + 0.25 + kr * (i + 0.5), y, z)
+      this.slupki.setMatrixAt(i, M)
+      this.slupki.setColorAt(i, new THREE.Color(kolor(x, hh)))
+    }
+    this.slupki.instanceMatrix.needsUpdate = true
+    if (this.slupki.instanceColor) this.slupki.instanceColor.needsUpdate = true
+  }
+  /** przetarcia paska grzejnego 0..1 */
+  zuzycie(k: number) {
+    this.rysy.opacity = k
+    this.rysy.visible = k > 0.003
+  }
+  /** osad na pasku grzejnym na prawo od x (cm); null = czysto */
+  brud(x: number | null) {
+    const A = -3.45
+    const B = 8.85
+    const u = (v: number) => Math.max(0, Math.min(1, (v - A) / (B - A)))
+    const U = x === null ? [1, 1] : [u(x), u(x + 0.7)]
+    for (const o of this.osad) {
+      o.visible = U[0] < 0.995
+      const uv = o.geometry.getAttribute('uv')
+      const pz = o.geometry.getAttribute('position')
+      for (const i of [0, 1, 3, 4]) {
+        uv.setX(i, U[i % 3])
+        pz.setX(i, A + (B - A) * U[i % 3])
+      }
+      uv.needsUpdate = pz.needsUpdate = true
+    }
+  }
+  /** cała drukarka szarzeje jak na rysunku z instrukcji, kolor zostaje tylko na złotych częściach */
+  glina(k: number, kolor = '#C3C9CD') {
+    const c = new THREE.Color(kolor)
+    for (const g of this.glinaMat) g.m.color.copy(g.k).lerp(c, k)
+  }
   przygasRolke(k: number) {
     const [m, mb, rd] = this.rolkaMat
     m.color.setScalar(k)
@@ -1168,17 +1454,19 @@ export class Drukarka {
     rd.color.set('#A67C50').multiplyScalar(k)
   }
   /** etykiety na całym torze: posuw, ile wystaje z przodu, przesunięcie w bok (cm od ścianki), co wydrukowane */
-  etykiety(o: { posuw?: number; wystaje?: number; bok?: number; bokS?: (s: number) => number; druk?: Rodzaj; ugiecie?: number; od?: number; podnies?: number; fala?: (x: number, s: number) => number } = {}) {
-    const { posuw = 0, wystaje = 1.2, bok = 0, druk = 'druk', ugiecie = 1, od = -DROGA - 2, fala, bokS, podnies = 0 } = o
+  etykiety(o: { posuw?: number; wystaje?: number; bok?: number; bokS?: (s: number) => number; druk?: Rodzaj; ugiecie?: number; od?: number; podnies?: number; szer?: number; fala?: (x: number, s: number) => number } = {}) {
+    const { posuw = 0, wystaje = 1.2, bok = 0, druk = 'druk', ugiecie = 1, od = -DROGA - 2, fala, bokS, podnies = 0, szer = SZER } = o
     const x = bokS ? (s: number) => ET_X + bok + bokS(s) : ET_X + bok
     const gl = -1.75
     const p = (s: number): [number, number] => {
       const [z, y] = tor(s, ugiecie)
       return [z, y + podnies * gladko(-12, -6, s)]
     }
-    this.tasma.ustaw(od, Math.min(gl, wystaje), p, x, posuw, 'puste', { fala })
-    this.wydruk.ustaw(gl, Math.max(gl, wystaje), p, x, posuw, druk)
-    this.rolka.position.x = bok
+    this.tasma.ustaw(od, Math.min(gl, wystaje), p, x, posuw, 'puste', { fala, szer })
+    this.wydruk.ustaw(gl, Math.max(gl, wystaje), p, x, posuw, druk, { szer })
+    this.rolka.position.x = bok + ET_X * (1 - szer / SZER)
+    this.rolka.scale.x = szer / SZER
+    if (szer !== SZER) this.prowadnica.position.x = ET_X + szer
     this.rolka.rotation.x = posuw / ROLKA.r
   }
   otworz(x: number) {
@@ -1245,6 +1533,17 @@ export class Drukarka {
     this.swiatlo(CZERWONY, 0)
     this.ustawKurz(0, 0)
     this.rurka.visible = false
+    this.patyczek.visible = false
+    this.docisk(2, 2)
+    this.skala(0, 0)
+    this.skala(1, 0)
+    this.nacisk(null)
+    this.zuzycie(0)
+    this.brud(null)
+    this.glina(0)
+    this.pokretla.forEach((x) => x.scale.setScalar(1))
+    this.wydruk.gestosc()
+    this.glowica.scale.setScalar(1)
     this.napis.forEach((n) => (n.visible = false))
     this.planszeEk.forEach((n) => (n.visible = false))
   }

@@ -1,0 +1,40 @@
+Czy twoja Zebra ZT231 drukuje blado z jednej strony etykiety, a z drugiej normalnie? To znak, że głowica dociska nierówno. Docisk ustawiasz dwoma żółtymi pokrętłami nad głowicą.
+
+Które pokrętło jest które:
+• wewnętrzne – przy ściance drukarki
+• zewnętrzne – przy dźwigni głowicy
+
+Ustawienia na start (wewnętrzne / zewnętrzne):
+• etykiety od 89 mm: 2 / 2
+• 76 mm: 2,5 / 1,5
+• 51 mm: 3 / 1
+• 25 mm: 4 / 1
+
+Potem wydrukuj etykietę i sprawdź:
+• blado po lewej – wewnętrzne o jedną pozycję wyżej
+• blado po prawej – zewnętrzne o jedną pozycję wyżej
+• blado na całej szerokości – oba o jedną pozycję wyżej
+
+Nie dokręcaj na zapas. Ustaw najmniejszy docisk, przy którym druk jest dobry, bo zbyt mocny szybciej zużywa głowicę.
+
+Jeśli druk dalej jest blady, wyczyść głowicę: przetrzyj brązowy pasek od końca do końca patyczkiem z alkoholem izopropylowym 99,7% i poczekaj, aż odparuje.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Nie pomogło? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Blady druk z jednej strony
+0:10 Dwa pokrętła docisku
+0:17 Ustawienia według szerokości etykiet
+0:29 Blado po lewej albo po prawej
+0:43 Czyszczenie głowicy i serwis
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet
