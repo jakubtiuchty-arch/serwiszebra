@@ -147,8 +147,8 @@ const film = (T: Tf, dane: Dane) => {
   })
   const k1: Kl[] = [
     { t: START - 0.1, az: -62, el: 6, d: 92, cel: [0, 17.4, 0], fov: 28 },
-    { t: 1.2, az: -36, el: 6, d: 99, cel: [0, 18.8, 0], fov: 28 },
-    { t: zos - 0.16, az: -8, el: 6, d: 95, cel: [0.2, 18.8, 0], fov: 28 },
+    { t: 1.2, az: -36, el: 6, d: 104, cel: [0, 20.4, 0], fov: 28 },
+    { t: zos - 0.16, az: -8, el: 6, d: 101, cel: [0.2, 20.6, 0], fov: 28 },
     { t: cie - 0.06, az: 2, el: 52, d: 17, cel: [1.85, 10.6, 22.2], fov: 36 },
     { t: 4.9, az: 0, el: 60, d: 13.4, cel: [1.85, 10.4, 22.6], fov: 36 },
   ]
@@ -157,9 +157,9 @@ const film = (T: Tf, dane: Dane) => {
     d.etykiety({ posuw: p, wystaje: -0.2 + p, druk: 'kod', ugiecie: 0.7 - 0.12 * drga(t, cie - 0.12, 5, 6) })
     d.wydruk.kreski([k(t, cie - 0.02, cie + 0.12, OUT), k(t, uko - 0.02, uko + 0.12, OUT), k(t, kre - 0.04, kre + 0.1, OUT)], 1.25)
     const u = k(t, T(1, 'zt') - 0.08, T(1, 'zt') + 0.28, OUT)
-    const w = 1 - k(t, zos - 0.1, zos + 0.12)
+    const w = 1 - k(t, zos - 0.2, zos - 0.02)
     const aw = lerp(-34, -10, k(t, 0.7, zos, (v) => v)) // słowo obraca się razem z kamerą
-    if (t > 0.6 && w > 0) d.slowo(0, zaPlecami(aw, 32, lerp(0, 33, u)), 27, (aw * Math.PI) / 180, TUSZ, w)
+    if (t > 0.6 && w > 0) d.slowo(0, zaPlecami(aw, 32, lerp(0, 35.2, u)), 25.5, (aw * Math.PI) / 180, TUSZ, w)
     return lot(t, k1)
   }
   const GR1 = [-420, 40, 500]

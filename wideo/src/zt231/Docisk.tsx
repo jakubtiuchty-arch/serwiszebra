@@ -85,7 +85,7 @@ const film = (T: Tf, dane: Dane) => {
     d.etykiety({ posuw: p, wystaje: -0.2 + p, druk: 'kod', ugiecie: lerp(0.5, 0.95, k(t, STOP - 0.05, STOP + 0.5, OUT)) - 0.14 * drga(t, STOP, 5, 6) - 0.1 * drga(t, bl + 0.1, 5, 6) })
     d.wydruk.gestosc(BLADO)
     const u = k(t, bl - 0.12, bl + 0.26, OUT)
-    if (t > bl - 0.14) d.slowo(2, zaPlecami(13, 32, lerp(4, 32, u)), 25, (13 * Math.PI) / 180, TUSZ)
+    if (t > bl - 0.14) d.slowo(2, zaPlecami(13, 32, lerp(4, 34.1, u)), 22.6, (13 * Math.PI) / 180, TUSZ)
     return lot(t, k1, { ped: true })
   }
   const GLOW: V3 = [2, 12.6, 17.4]
@@ -438,7 +438,7 @@ const film = (T: Tf, dane: Dane) => {
     const p = wysun(t, s8 + 0.3, br1 - 0.04, 2 * SKOK) + wysun(t, PB - 0.14, PB + 0.4, SKOK)
     d.etykiety({ posuw: p, wystaje: -0.2 + p, druk: 'kod', ugiecie: 0.9 - 0.1 * drga(t, br1 - 0.04, 5, 6) })
     d.wydruk.gestosc(PELNE, { od: 2 * SKOK + 0.5, l: 0.1, p: 1 })
-    if (t > br2 + 0.2) d.slowo(3, zaPlecami(14, 32, lerp(2, 31.5, k(t, GOT - 0.16, GOT + 0.14, OUT))), 25, (14 * Math.PI) / 180, '#FFFFFF', 1 - k(t, PB - 0.1, PB + 0.14))
+    if (t > br2 + 0.2) d.slowo(3, zaPlecami(14, 32, lerp(2, 33.3, k(t, GOT - 0.16, GOT + 0.14, OUT))), 21.6, (14 * Math.PI) / 180, '#FFFFFF', 1 - k(t, PB - 0.1, PB + 0.14))
     return lot(t, k8)
   }
   U.push({ od: s8, krag: { p: [4, 16.2, 16.4], dl: 0.4, przed: 0.1 }, poza: (d, t) => ({ kadr: p8(d, t), ust: zlote() }) })

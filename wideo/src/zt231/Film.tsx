@@ -110,8 +110,8 @@ const film = (T: Tf, dane: Dane) => {
     { t: 0, az: 38, el: 13, d: 17, cel: [1.2, 11.0, 23], fov: 46, prz: -8 },
     { t: STOP, az: 25, el: 9, d: 18.5, cel: [1.4, 11.2, 23], fov: 43, prz: -4 },
     { t: STOP + 0.18, az: 20, el: 8, d: 22, cel: [1.2, 12, 21], fov: 41, prz: -3 },
-    { t: 1.15, az: -25, el: 6, d: 100, cel: [0, 20.5, 0], fov: 27 },
-    { t: 1.95, az: -20, el: 6, d: 95, cel: [0, 20.5, 0], fov: 27 },
+    { t: 1.15, az: -25, el: 6, d: 105, cel: [0, 21.6, 0], fov: 27 },
+    { t: 1.95, az: -20, el: 6, d: 101, cel: [0, 21.6, 0], fov: 27 },
     { t: 2.45, az: -14, el: 6, d: 13.5, cel: [-8.6, 25.4, 20.4], fov: 27, prz: 3, so: 0.12 },
     { t: czerw + 0.12, az: -4, el: 5, d: 12, cel: [-8.2, 25.4, 20.4], fov: 27, prz: 1, so: 0.12 },
     { t: T(1, 'brak') - 0.05, az: 8, el: 5, d: 21.5, cel: [-8.1, 19.6, 21], fov: 27 },
@@ -127,8 +127,8 @@ const film = (T: Tf, dane: Dane) => {
     if (t > STOP) blad(d)
     const u = k(t, 0.86, 1.22, OUT)
     const w = 1 - k(t, 2.0, 2.2)
-    if (t > 0.8 && t < 2.3) d.slowo(0, zaPlecami(-23, 32, lerp(0, 31.5, u)), 27, (-23 * Math.PI) / 180, TUSZ, w)
-    if (t > 3.9 && t < 5.6) d.slowo(1, zaPlecami(25, 32, lerp(4, 33, k(t, 3.98, 4.34, OUT))), 20.5, (25 * Math.PI) / 180, '#FFFFFF', 1 - k(t, 5.05, 5.3))
+    if (t > 0.8 && t < 2.3) d.slowo(0, zaPlecami(-23, 32, lerp(0, 35.2, u)), 25.5, (-23 * Math.PI) / 180, TUSZ, w)
+    if (t > 3.9 && t < 5.6) d.slowo(1, zaPlecami(25, 32, lerp(4, 33.5, k(t, 3.98, 4.34, OUT))), 19.6, (25 * Math.PI) / 180, '#FFFFFF', 1 - k(t, 5.05, 5.3))
     return lot(t, k1, { ped: true })
   }
   U.push({ od: 0, poza: (d, t) => ({ kadr: p1(d, t), ust: jasno({ klucz: lerp3(PR, LEWE, k(t, 0.7, 1.1)), cien: 0.3 }) }) })
@@ -481,7 +481,7 @@ const film = (T: Tf, dane: Dane) => {
       if (t > s9 - 0.06) blad(d)
       const p = bieg(t, RUSZ - 0.02, S(9) + 0.03, 15)
       d.etykiety({ posuw: 11.4 + p, wystaje: -0.2 + p, ugiecie: lerp(0.75, 1, k(t, s9, s9 + 0.4)) - 0.12 * drga(t, s9 + 0.05, 5, 6) })
-      if (t > s9 + 0.05) d.slowo(1, zaPlecami(18, 32, lerp(4, 33, k(t, s9 + 0.12, s9 + 0.46, OUT))), 20.5, (18 * Math.PI) / 180, '#FFFFFF')
+      if (t > s9 + 0.05) d.slowo(1, zaPlecami(18, 32, lerp(4, 33.5, k(t, s9 + 0.12, s9 + 0.46, OUT))), 19.6, (18 * Math.PI) / 180, '#FFFFFF')
       return { kadr: lot(t, k9), ust: czerwono() }
     },
   })

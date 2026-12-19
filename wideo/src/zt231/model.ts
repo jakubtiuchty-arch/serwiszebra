@@ -1489,21 +1489,42 @@ export class Drukarka {
     this.g.add(this.slupki)
 
     // ── wielkie słowa i ekrany w przestrzeni
-    for (const s of ['ZT231', 'MEDIA OUT', 'BLADO', 'RÓWNO', 'KRESKI', 'GŁADKO']) {
-      const k = plotno(s.length > 6 ? 4096 : s === 'ZT231' ? 2400 : 3300, 900)
+    // Płótno ma szerokość zmierzonego napisu plus margines: stała szerokość ucinała „1” w „ZT231”.
+    const SLOWA: [string, number][] = [['ZT231', 900], ['MEDIA OUT', 800], ['BLADO', 900], ['RÓWNO', 800], ['KRESKI', 900], ['GŁADKO', 740]]
+    const MARG = 60
+    const ODSTEP: Record<string, number> = { GŁ: 44, ŁA: 10, ÓW: 14, WN: 10, '31': 10 } // poprawki światła między literami
+    for (const [s, rozm] of SLOWA) {
+      const ustaw = (c: CanvasRenderingContext2D) => {
+        c.fillStyle = '#FFFFFF'
+        c.textAlign = 'left'
+        c.textBaseline = 'alphabetic'
+        c.font = `800 ${rozm}px InterHC, Inter, Arial, sans-serif`
+        c.letterSpacing = '-28px'
+      }
+      const miara = plotno(8, 8).getContext('2d')!
+      ustaw(miara)
+      // położenie każdej litery: z kerningiem czcionki i poprawkami światła
+      const szer = (x: string) => miara.measureText(x).width
+      let dod = 0
+      const litery = [...s].map((l, i) => {
+        if (i) dod += ODSTEP[s[i - 1] + l] ?? 0
+        return { l, x: szer(s.slice(0, i + 1)) - szer(l) + dod }
+      })
+      const pierwsza = miara.measureText(s[0]).actualBoundingBoxLeft
+      const ost = litery[litery.length - 1]
+      const k = plotno(Math.ceil(pierwsza + ost.x + miara.measureText(ost.l).actualBoundingBoxRight) + 2 * MARG, 900)
       const c = k.getContext('2d')!
-      c.fillStyle = '#FFFFFF'
-      c.textAlign = 'center'
-      c.textBaseline = 'alphabetic'
-      c.font = `800 ${s.length > 6 || s === 'RÓWNO' ? 800 : s === 'GŁADKO' ? 740 : 900}px InterHC, Inter, Arial, sans-serif`
-      c.letterSpacing = '-28px'
+      ustaw(c)
       if (s === 'BLADO') {
         // słowo samo jest wydrukowane blado z lewej strony
-        const g = c.createLinearGradient(k.width * 0.02, 0, k.width * 0.86, 0)
-        ;[[0, 0.09], [0.3, 0.16], [0.62, 0.72], [0.8, 1], [1, 1]].forEach(([x, a]) => g.addColorStop(x, `rgba(255,255,255,${a})`))
+        const g = c.createLinearGradient(MARG, 0, k.width * 0.86, 0)
+        ;[[0, 0.34], [0.3, 0.4], [0.62, 0.8], [0.8, 1], [1, 1]].forEach(([x, a]) => g.addColorStop(x, `rgba(255,255,255,${a})`))
         c.fillStyle = g
       }
-      c.fillText(s, k.width / 2, 780)
+      for (const { l, x } of litery) c.fillText(l, MARG + pierwsza + x, 780)
+      // żadna litera nie może dotykać brzegu płótna
+      for (const [x, y, w, h] of [[0, 0, k.width, 2], [0, k.height - 2, k.width, 2], [0, 0, 2, k.height], [k.width - 2, 0, 2, k.height]])
+        if (c.getImageData(x, y, w, h).data.some((v, i) => i % 4 === 3 && v > 0)) throw new Error(`Napis „${s}” wychodzi poza płótno`)
       if (s === 'KRESKI') {
         // słowo jest pocięte takimi samymi kreskami jak etykieta
         c.globalCompositeOperation = 'destination-out'
