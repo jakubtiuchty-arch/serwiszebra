@@ -8,6 +8,10 @@ import { Tc22Produkt } from './tc22/Tc22Produkt'
 import { Hc100Film } from './hc100/Film'
 import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
+import { KADRY, Zt231Proba } from './zt231/Proba'
+import { Zt231Film } from './zt231/Film'
+import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
+import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
 import hc100 from '../../docs/youtube/serwis-hc100/sceny.json'
 import hc100Slowa from '../../docs/youtube/serwis-hc100/slowa.json'
 import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
@@ -139,5 +143,9 @@ export const Root: React.FC = () => (
         defaultProps={{ ...p, probki: 20, skala: 1 }}
       />
     ))}
+    {/* Zebra ZT231, „Media Out” mimo włożonych etykiet. Render z --gl=angle */}
+    <Composition id="ZT231-Media-Out" component={Zt231Film} durationInFrames={Math.round(zt231.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231, slowa: zt231Slowa, katalog: 'zt231-media-out', probki: 20, skala: 1 }} />
+    {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
+    <Composition id="ZT231-Model" component={Zt231Proba} durationInFrames={KADRY.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )

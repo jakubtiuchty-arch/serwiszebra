@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT231 świeci na czerwono i pokazuje „Media Out”, chociaż rolka jest w środku? Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez czujnik etykiet, dlatego źle włożona taśma wygląda dla niej jak pusta drukarka.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę żółtą dźwignią.
+2. Wsuń etykiety w szczelinę czujnika, do samego końca.
+3. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+4. Wydmuchaj kurz z czujnika sprężonym powietrzem albo usuń go miękkim pędzelkiem.
+5. Na ekranie drukarki sprawdź rodzaj etykiet (Label Type): ciągłe (Continuous), z przerwami (Gap/Notch) albo z czarnym znacznikiem (Mark).
+6. Zrób kalibrację ręczną: Print > Sensors > Manual Calibration. Drukarka pokaże kolejne kroki.
+7. Naciśnij PAUSE i drukuj.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Jeśli „Media Out” dalej wraca, czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Media Out, chociaż rolka jest w środku
+0:10 Jak włożyć etykiety i ustawić prowadnicę
+0:22 Rodzaj etykiet i kalibracja ręczna
+0:37 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

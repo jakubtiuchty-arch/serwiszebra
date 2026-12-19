@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,943
+Czy twoja Zebra ZT231 świeci na czerwono i zgłasza brak etykiet,
+
+2
+00:00:03,993 --> 00:00:05,690
+chociaż rolka jest w środku?
+
+3
+00:00:06,250 --> 00:00:07,529
+Drukarka nie widzi rolki.
+
+4
+00:00:07,579 --> 00:00:10,080
+Widzi tylko to, co przechodzi przez ten czujnik.
+
+5
+00:00:10,750 --> 00:00:14,361
+Otwórz pokrywę, podnieś głowicę i wsuń etykiety w szczelinę czujnika,
+
+6
+00:00:14,411 --> 00:00:15,210
+do samego końca.
+
+7
+00:00:15,750 --> 00:00:17,011
+Potem dosuń prowadnicę.
+
+8
+00:00:17,061 --> 00:00:18,950
+Ma tylko dotykać krawędzi etykiet.
+
+9
+00:00:19,750 --> 00:00:21,158
+W czujniku zbiera się kurz.
+
+10
+00:00:21,208 --> 00:00:21,860
+Wydmuchaj go.
+
+11
+00:00:22,750 --> 00:00:27,040
+Na ekranie sprawdź rodzaj etykiet: ciągłe, z przerwami albo z czarnym znacznikiem.
+
+12
+00:00:27,750 --> 00:00:28,921
+Na koniec kalibracja.
+
+13
+00:00:28,971 --> 00:00:31,770
+Wybierz menu druku, czujniki i kalibrację ręczną.
+
+14
+00:00:31,820 --> 00:00:33,980
+Drukarka poprowadzi cię krok po kroku.
+
+15
+00:00:34,750 --> 00:00:36,590
+Naciśnij pauzę i możesz drukować.
+
+16
+00:00:37,250 --> 00:00:38,408
+Brak etykiet wraca?
+
+17
+00:00:38,458 --> 00:00:40,189
+Czujnik może być uszkodzony.
+
+18
+00:00:40,239 --> 00:00:42,352
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:42,402 --> 00:00:43,560
+Link masz w opisie.

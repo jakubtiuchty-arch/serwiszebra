@@ -16,6 +16,8 @@ export type Kadr = {
   gora?: V3
   /** przesunięcie obrazu w dół, jako część wysokości kadru (miejsce na napis u góry) */
   dy?: number
+  /** najbliższa rysowana odległość (domyślnie 1 cm) */
+  blisko?: number
 }
 export type Ustawienia = {
   tlo: string
@@ -24,6 +26,12 @@ export type Ustawienia = {
   cien?: number
   podloga?: boolean
   ekspozycja?: number
+  /** siła „nieba” i odbić otoczenia (domyślnie 1,5 i 0,5), np. do ciemnych scen */
+  niebo?: number
+  otoczenie?: number
+  /** obszar liczenia cieni: środek i połowa boku (domyślnie [0, 7, 0] i 26 cm); mniejszy = ostrzejsze cienie na zbliżeniach */
+  cienCel?: V3
+  cienR?: number
 }
 
 const halton = (i: number, b: number) => {
@@ -163,6 +171,7 @@ export function rysuj(
     const { kadr, ust } = poza(t + (u(2, 0) - 0.5) * migawka)
     eksp = ust.ekspozycja ?? 1
     kam.fov = kadr.fov ?? 28
+    kam.near = kadr.blisko ?? 1
     kam.aspect = w / h
     kam.position.set(...kadr.poz)
     kam.up.set(...(kadr.gora ?? [0, 1, 0]))
@@ -191,16 +200,26 @@ export function rysuj(
     const kl = ust.klucz ?? [16, 46, 38]
     const ra = Math.sqrt(u(7, 0)) * 4.6
     const al = u(2, 0.37) * Math.PI * 2
-    swiat.klucz.target.position.set(0, 7, 0)
-    swiat.klucz.position.set(kl[0] + ra * Math.cos(al), kl[1] + ra * 0.4 * Math.sin(al), kl[2] + ra * Math.sin(al))
+    const cc = ust.cienCel ?? [0, 7, 0]
+    swiat.klucz.target.position.set(...cc)
+    swiat.klucz.position.set(cc[0] + kl[0] + ra * Math.cos(al), cc[1] - 7 + kl[1] + ra * 0.4 * Math.sin(al), cc[2] + kl[2] + ra * Math.sin(al))
+    const cR = ust.cienR ?? 26
+    for (const l of [swiat.klucz, swiat.niebo])
+      if (l.shadow.camera.right !== cR) {
+        l.shadow.camera.left = l.shadow.camera.bottom = -cR
+        l.shadow.camera.right = l.shadow.camera.top = cR
+        l.shadow.camera.updateProjectionMatrix()
+      }
+    swiat.niebo.intensity = ust.niebo ?? 1.5
+    swiat.scena.environmentIntensity = ust.otoczenie ?? 0.5
     swiat.klucz.intensity = ust.kluczSila ?? 1.7
     // niebo: kierunki rozłożone równo po półkuli (spirala), zawsze te same
     const z = 1 - (((i * 7 + 3) % N) + 0.5) / N
     const el = Math.sqrt(z)
     const fi = i * 2.399963 + 0.7
     const rr = Math.sqrt(1 - z)
-    swiat.niebo.target.position.set(0, 7, 0)
-    swiat.niebo.position.set(60 * rr * Math.cos(fi), 7 + 60 * Math.max(0.12, el), 60 * rr * Math.sin(fi))
+    swiat.niebo.target.position.set(...cc)
+    swiat.niebo.position.set(cc[0] + 60 * rr * Math.cos(fi), cc[1] + 60 * Math.max(0.12, el), cc[2] + 60 * rr * Math.sin(fi))
     swiat.podloga.visible = ust.podloga !== false
     ;(swiat.podloga.material as THREE.ShadowMaterial).opacity = ust.cien ?? 0.42
     swiat.scena.background = new THREE.Color(ust.tlo)

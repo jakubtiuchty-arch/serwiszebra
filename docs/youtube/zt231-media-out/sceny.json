@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 świeci na czerwono i zgłasza brak etykiet, chociaż rolka jest w środku?",
+      "tekstOd": 0.0,
+      "tekstDo": 5.74,
+      "od": 0.0,
+      "do": 6.0
+    },
+    {
+      "tekst": "Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez ten czujnik.",
+      "tekstOd": 6.25,
+      "tekstDo": 10.13,
+      "od": 6.0,
+      "do": 10.5
+    },
+    {
+      "tekst": "Otwórz pokrywę, podnieś głowicę i wsuń etykiety w szczelinę czujnika, do samego końca.",
+      "tekstOd": 10.75,
+      "tekstDo": 15.26,
+      "od": 10.5,
+      "do": 15.5
+    },
+    {
+      "tekst": "Potem dosuń prowadnicę. Ma tylko dotykać krawędzi etykiet.",
+      "tekstOd": 15.75,
+      "tekstDo": 19.0,
+      "od": 15.5,
+      "do": 19.5
+    },
+    {
+      "tekst": "W czujniku zbiera się kurz. Wydmuchaj go.",
+      "tekstOd": 19.75,
+      "tekstDo": 21.91,
+      "od": 19.5,
+      "do": 22.5
+    },
+    {
+      "tekst": "Na ekranie sprawdź rodzaj etykiet: ciągłe, z przerwami albo z czarnym znacznikiem.",
+      "tekstOd": 22.75,
+      "tekstDo": 27.09,
+      "od": 22.5,
+      "do": 27.5
+    },
+    {
+      "tekst": "Na koniec kalibracja. Wybierz menu druku, czujniki i kalibrację ręczną. Drukarka poprowadzi cię krok po kroku.",
+      "tekstOd": 27.75,
+      "tekstDo": 34.03,
+      "od": 27.5,
+      "do": 34.5
+    },
+    {
+      "tekst": "Naciśnij pauzę i możesz drukować.",
+      "tekstOd": 34.75,
+      "tekstDo": 36.64,
+      "od": 34.5,
+      "do": 37.0
+    },
+    {
+      "tekst": "Brak etykiet wraca? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 37.25,
+      "tekstDo": 43.61,
+      "od": 37.0,
+      "do": 49.0
+    }
+  ],
+  "koniec": 49.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

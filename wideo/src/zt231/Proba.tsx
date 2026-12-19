@@ -1,0 +1,29 @@
+import React from 'react'
+import { AbsoluteFill, useCurrentFrame } from 'remotion'
+import type { V3 } from '../hc100/silnik'
+import { Plotno, useZasoby, type Poza } from './Zasoby'
+
+// Stanowisko do oglądania modelu: numer klatki = numer kadru (porównanie ze zdjęciami producenta).
+const orb = (cel: V3, d: number, az: number, el: number, fov = 24) => {
+  const a = (az * Math.PI) / 180
+  const e = (el * Math.PI) / 180
+  return { poz: [cel[0] + d * Math.sin(a) * Math.cos(e), cel[1] + d * Math.sin(e), cel[2] + d * Math.cos(a) * Math.cos(e)] as V3, cel, fov, dy: 0 }
+}
+const L = { tlo: '#FFFFFF', cienR: 36, cienCel: [0, 12, 0] as V3 }
+const LL = { ...L, klucz: [-20, 46, 36] as V3 }
+export const KADRY: Poza[] = [
+  (d) => (d.etykiety({ wystaje: -0.2 }), { kadr: orb([0, 13, 0], 110, 32, 9), ust: L }),
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 6 }), { kadr: orb([0, 18, 0], 125, 42, 14), ust: L }),
+  (d) => (d.etykiety({ wystaje: 9 }), { kadr: orb([0, 13, 0], 95, -30, 14), ust: LL }),
+  (d) => (d.etykiety({ wystaje: 3 }), { kadr: orb([0, 13, 18], 48, 0, 4), ust: L }),
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 3 }), { kadr: orb([2, 13, 8], 48, 70, 14), ust: { ...L, cienR: 20, cienCel: [2, 12, 8] as V3 } }),
+  (d) => (d.otworz(1), (d.glowica.rotation.x = -0.35), (d.dzwignia.rotation.x = 1.35), d.etykiety({ wystaje: 3, bok: 2.2 }), d.swiatlo('#FF2A1F', 1), { kadr: orb([1, 11, 8], 26, 60, 18), ust: { ...L, cienR: 16, cienCel: [2, 12, 8] as V3 } }),
+  (d) => (d.etykiety({ wystaje: 3 }), { kadr: orb([0, 13, 0], 110, 150, 15), ust: L }),
+  (d) => (d.rozloz(() => 1), d.etykiety({ wystaje: 6 }), { kadr: orb([0, 14, 0], 190, 38, 14), ust: L }),
+  (d) => (d.dioda('status', '#FF2A1F', 1), d.dioda('supplies', '#FF2A1F', 1), d.pokaz({ e: 'home', stan: 'out' }), { kadr: orb([-8.3, 19, 21], 30, 8, 6), ust: { ...L, cienR: 16, cienCel: [-6, 18, 18] as V3 } }),
+]
+export const Zt231Proba: React.FC<{ probki: number; skala: number }> = ({ probki, skala }) => {
+  const f = useCurrentFrame()
+  const plan = useZasoby()
+  return <AbsoluteFill style={{ background: '#fff' }}>{plan && <Plotno plan={plan} t={f} poza={KADRY[f % KADRY.length]} probki={probki} skala={skala} migawka={0} />}</AbsoluteFill>
+}
