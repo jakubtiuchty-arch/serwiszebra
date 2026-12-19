@@ -100,7 +100,7 @@ const rozetnij = (c: HTMLCanvasElement, f: (t: number) => Ciecie | null, t: numb
   x.restore()
 }
 
-type Znak = { od: number; doo: number; p: V3 | ((t: number) => V3); tx: string; dx: number; dy: number; tlo?: string; kol?: string; rozm?: number }
+export type Znak = { od: number; doo: number; p: V3 | ((t: number) => V3); tx: string; dx: number; dy: number; tlo?: string; kol?: string; rozm?: number }
 
 /** czarna folia tuż przed kamerą, biegnie na ukos kadru: s0..s1 = odcinek w cm wzdłuż kreski (0 = środek kadru) */
 const przedKamera = (d: Drukarka, kadr: Kadr, s0: number, s1: number, q: number, o: { odl?: number; zm?: number; kat?: number } = {}) => {
@@ -664,7 +664,7 @@ const ZRODLO: Record<string, string> = {
 }
 
 /** podpis na płytce, połączony kreską z punktem w 3D */
-const Podpis: React.FC<{ z: Znak; t: number; kadr: Kadr }> = ({ z, t, kadr }) => {
+export const Podpis: React.FC<{ z: Znak; t: number; kadr: Kadr }> = ({ z, t, kadr }) => {
   if (t < z.od || t > z.doo + 0.16) return null
   const we = k(t, z.od, z.od + 0.24, OUT)
   const wy = k(t, z.doo, z.doo + 0.14, IN)

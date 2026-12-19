@@ -3,6 +3,8 @@ import { mergeVertices, toCreasedNormals } from 'three/examples/jsm/utils/Buffer
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import { EK_H, EK_W, klucz, rysujEkran, type StanEkranu } from './ekrany'
 
+// ZT111 to ta sama drukarka w środku i w wymiarach (279 × 239 × 432 mm), ale w czarnej obudowie i bez ekranu: wersja 'ZT111'
+// ma inny panel (pięć diod i trzy przyciski u góry), jasną krawędź nad frontem i dwa krótkie zawiasy na wierzchu (zt111_1..3).
 // Model Zebry ZT231 w centymetrach: x w prawo, y w górę, z do przodu (wyjście etykiet). Wymiary 279 × 241 × 432 mm z instrukcji,
 // tor etykiet z przekroju „Media Path” (ZT231/ZT211/ZT111), wygląd ze zdjęć producenta w sklepie (zt231_1..3).
 
@@ -585,6 +587,7 @@ export class Tasma {
 // ───────────────────────── model ─────────────────────────
 
 export type Obrazy = { zebra: HTMLImageElement }
+export type Wersja = 'ZT231' | 'ZT111'
 export type Czesc = 'kolumna' | 'lewa' | 'drzwi' | 'przod' | 'spod' | 'tyl' | 'sciana'
 const IKONY = ['status', 'pause', 'data', 'supplies', 'network'] as const
 export type Ikona = (typeof IKONY)[number]
@@ -623,23 +626,26 @@ export class Drukarka {
   private glinaMat: { m: THREE.MeshStandardMaterial; k: THREE.Color; r: number }[] = []
   napis: THREE.Mesh[] = [] // wielkie słowa stojące za drukarką
   planszeEk: THREE.Mesh[] = [] // ekrany wyjęte z drukarki
+  kola: { g: THREE.Group; tlo: THREE.MeshBasicMaterial; ik: THREE.MeshBasicMaterial; nz: THREE.MeshBasicMaterial; nm: THREE.Mesh }[] = [] // pięć diod panelu jako wielkie koła za drukarką
   ekran!: THREE.Mesh
   private ekMat!: THREE.MeshBasicMaterial
   private diody = {} as Record<Ikona, THREE.MeshBasicMaterial>
-  private swDiody: THREE.PointLight[] = []
+  private swDiody: Partial<Record<Ikona, THREE.PointLight>> = {}
   private ekrTeks = new Map<string, THREE.CanvasTexture>()
   private wiazka: { rdzen: THREE.Mesh; otoka: THREE.Mesh; mR: THREE.MeshBasicMaterial; mO: THREE.MeshBasicMaterial; odb: THREE.MeshBasicMaterial; nad: THREE.MeshBasicMaterial; plama: THREE.Mesh; mP: THREE.MeshBasicMaterial; sw: THREE.PointLight }
   private kurz: THREE.InstancedMesh
   private ziarna: { p: THREE.Vector3; r: THREE.Euler; s: THREE.Vector3; f: number; osiadly: boolean }[] = []
   private rolkaMat: THREE.MeshStandardMaterial[] = []
+  private pas = { value: 1 } // ZT111: jasny pas nad frontem
   readonly biale: THREE.MeshPhysicalMaterial
   readonly teks: Record<Rodzaj, THREE.CanvasTexture>
 
-  constructor(obrazy: Obrazy) {
+  constructor(obrazy: Obrazy, readonly wersja: Wersja = 'ZT231') {
+    const z111 = wersja === 'ZT111'
     const plast = (kolor: string, r = 0.5, cc = 0.1) => new THREE.MeshPhysicalMaterial({ color: kolor, roughness: r, clearcoat: cc, clearcoatRoughness: 0.5, side: THREE.DoubleSide })
-    const jasny = plast('#C6CAC9', 0.5, 0.18)
+    const jasny = plast(z111 ? '#1F2023' : '#C6CAC9', z111 ? 0.55 : 0.5, z111 ? 0.1 : 0.18)
     this.biale = jasny
-    const grafit = plast('#3F4144', 0.62, 0.06)
+    const grafit = plast(z111 ? '#2D2E32' : '#3F4144', 0.62, 0.06)
     const panel = plast('#222427', 0.5, 0.1)
     const czarny = plast('#131416', 0.5, 0.15)
     const sczern = plast('#34373B', 0.7, 0)
@@ -667,22 +673,45 @@ export class Drukarka {
     const Z0 = -12.5
     const Z1 = 18.7
     const R = 1.0
+    // ZT111: zaokrąglona krawędź nad całym frontem jest jasnoszara (dwa pasy: wyżej ciemniejszy, niżej jaśniejszy),
+    // na rogach zawija się w dół i gaśnie. Liczone w shaderze, żeby brzeg pasa był ostry.
+    const front = (g: THREE.BufferGeometry, rodzic: THREE.Object3D) => {
+      if (!z111) return siatka(g, grafit, rodzic)
+      const m = grafit.clone()
+      m.onBeforeCompile = (sh) => {
+        sh.uniforms.uPas = this.pas
+        sh.vertexShader = sh.vertexShader.replace('void main() {', 'varying vec3 vMod;\nvoid main() {').replace('#include <begin_vertex>', '#include <begin_vertex>\n  vMod = position;')
+        sh.fragmentShader = sh.fragmentShader
+          .replace('void main() {', 'varying vec3 vMod;\nuniform float uPas;\nvoid main() {')
+          .replace('#include <map_fragment>', `#include <map_fragment>
+            if (vMod.z > ${(Z1 + 0.3).toFixed(2)}) {
+              vec2 q = vec2(max(max(0., -11.35 - vMod.x), .6 * max(0., vMod.x - 11.05)), max(0., vMod.y - 26.12));
+              float r = length(q);
+              float w = fwidth(r) + .004;
+              float pas = smoothstep(.6 - w, .6 + w, r) * smoothstep(25.5, 26.5, vMod.y);
+              float gora = smoothstep(.98 - w, .98 + w, r);
+              diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(.34, .35, .355), vec3(.17, .178, .19), gora), pas * uPas);
+            }`)
+      }
+      this.glinaMat.push({ m, k: m.color.clone(), r: m.roughness })
+      return siatka(g, m, rodzic)
+    }
 
     // ── kolumna z panelem sterowania
-    siatka(czolo({ x: [X0, -4.64], y: [1.3, 27.4], r: [R, 0.12, 0.3, 0.75],
+    front(czolo({ x: [X0, -4.64], y: [1.3, 27.4], r: [z111 ? 0.55 : R, 0.12, 0.3, 0.75],
         // pod ekranem kieszeń (przód jest wypukły, a tafla płaska); jej brzegi chowają się pod ramką
-        z: (x, y) => zP(y) - 0.4 * gladko(-11.5, -11.32, x) * gladko(-5.15, -5.33, x) * gladko(13.65, 13.9, y) * gladko(24.55, 24.3, y),
-        tyl: Z1, nx: 70, ny: 120 }), grafit, kolumna)
+        z: (x, y) => zP(y) - (z111 ? 0 : 0.4) * gladko(-11.5, -11.32, x) * gladko(-5.15, -5.33, x) * gladko(13.65, 13.9, y) * gladko(24.55, 24.3, y),
+        tyl: Z1, nx: 70, ny: 120, kat: z111 ? 1 : 0.42 }), kolumna)
     const plytka = (y0: number, y1: number, h: number, mat: THREE.Material, x0 = -11.6, x1 = -5.05, r = 0.12) => siatka(czolo({ x: [x0, x1], y: [y0, y1], r: [r, r, r, r], z: (_x, y) => zP(y) + h, tyl: 18.8, ny: 14 }), mat, kolumna)
-    plytka(24.95, 26.55, 0.16, panel)
-    // ramka ekranu z czterech listew, w środku cofnięta tafla
-    plytka(24.2, 24.75, 0.2, panel)
-    plytka(13.35, 14.0, 0.2, panel)
-    plytka(13.9, 24.35, 0.2, panel, -11.6, -11.28)
-    plytka(13.9, 24.35, 0.2, panel, -5.37, -5.05)
-    plytka(5.35, 13.1, 0.16, panel)
     this.ekMat = new THREE.MeshBasicMaterial({ color: '#FFFFFF', toneMapped: false })
-    {
+    if (!z111) {
+      plytka(24.95, 26.55, 0.16, panel)
+      // ramka ekranu z czterech listew, w środku cofnięta tafla
+      plytka(24.2, 24.75, 0.2, panel)
+      plytka(13.35, 14.0, 0.2, panel)
+      plytka(13.9, 24.35, 0.2, panel, -11.6, -11.28)
+      plytka(13.9, 24.35, 0.2, panel, -5.37, -5.05)
+      plytka(5.35, 13.1, 0.16, panel)
       const yA = 13.95
       const yB = 24.25
       const zA = zP(yA) + 0.02
@@ -702,8 +731,7 @@ export class Drukarka {
       kolumna.add(szklo)
     }
     // nadruk na panelu
-    const nadruk = (x0: number, x1: number, y0: number, y1: number, h: number, rys: (c: CanvasRenderingContext2D, w: number, hh: number) => void, mat?: THREE.Material) => {
-      const sk = 160
+    const nadruk = (x0: number, x1: number, y0: number, y1: number, h: number, rys: (c: CanvasRenderingContext2D, w: number, hh: number) => void, mat?: THREE.Material, sk = 160) => {
       const k = plotno(Math.round((x1 - x0) * sk), Math.round((y1 - y0) * sk))
       const c = k.getContext('2d')!
       c.scale(sk, sk)
@@ -727,7 +755,8 @@ export class Drukarka {
       kolumna.add(s)
       return s
     }
-    const IX = [-10.81, -9.6, -8.42, -7.2, -5.82]
+    const IX = z111 ? [-10.78, -9.58, -8.4, -7.23, -5.92] : [-10.81, -9.6, -8.42, -7.2, -5.82]
+    const IY = z111 ? 25.63 : 25.93
     const ikona = (c: CanvasRenderingContext2D, n: Ikona, x: number, y: number, s: number, kol: string) => {
       c.save()
       c.translate(x, y)
@@ -808,71 +837,164 @@ export class Drukarka {
       }
       c.restore()
     }
-    nadruk(-11.6, -5.05, 24.95, 26.55, 0.175, (c) => {
-      c.fillStyle = '#C9CCCE'
-      c.textAlign = 'center'
-      c.font = '600 0.235px InterHC, Inter, Arial, sans-serif'
-      ;['STATUS', 'PAUSE', 'DATA', 'SUPPLIES', 'NETWORK'].forEach((n, i) => c.fillText(n, IX[i] + 11.6, 1.32))
-      IKONY.forEach((n, i) => ikona(c, n, IX[i] + 11.6, 0.62, 0.62, '#3A3D40'))
-    })
-    IKONY.forEach((n, i) => {
-      this.diody[n] = new THREE.MeshBasicMaterial({ color: '#000', opacity: 0, toneMapped: false })
-      nadruk(IX[i] - 0.5, IX[i] + 0.5, 25.41, 26.45, 0.19, (c) => ikona(c, n, 0.5, 0.52, 0.64, '#FFFFFF'), this.diody[n]).renderOrder = 2 // nad szarym nadrukiem
-    })
-    for (const i of [0, 3]) {
-      const sw = new THREE.PointLight('#fff', 0, 5, 2)
-      sw.position.set(IX[i], 25.9, zP(25.9) + 0.8)
-      kolumna.add(sw)
-      this.swDiody.push(sw)
-    }
-    nadruk(-11.6, -5.05, 5.35, 13.1, 0.175, (c) => {
-      c.fillStyle = '#46494D'
-      c.beginPath()
-      c.roundRect(0.22, 0.2, 6.11, 3.95, 0.16)
-      c.fill()
-      c.fillStyle = '#E4E6E7'
-      c.textAlign = 'center'
-      c.font = '600 0.36px InterHC, Inter, Arial, sans-serif'
-      ;['PAUSE', 'FEED', 'CANCEL'].forEach((n, i) => c.fillText(n, 1.28 + i * 2.0, 3.62))
-      ikona(c, 'pause', 1.28, 2.62, 0.52, '#E4E6E7')
-      // podawanie: krążek i strzałka
-      c.lineWidth = 0.1
-      c.strokeStyle = '#E4E6E7'
-      c.beginPath()
-      c.arc(3.1, 2.62, 0.2, 0, 7)
-      c.stroke()
-      c.beginPath()
-      c.moveTo(3.1, 2.4)
-      c.lineTo(3.36, 2.4)
-      c.moveTo(3.4, 2.62)
-      c.lineTo(3.66, 2.62)
-      c.stroke()
-      c.beginPath()
-      c.moveTo(3.6, 2.46)
-      c.lineTo(3.8, 2.62)
-      c.lineTo(3.6, 2.78)
-      c.fill()
-      c.lineWidth = 0.13
-      c.beginPath()
-      c.moveTo(5.1, 2.42)
-      c.lineTo(5.46, 2.82)
-      c.moveTo(5.46, 2.42)
-      c.lineTo(5.1, 2.82)
-      c.stroke()
-      const t = plotno(446, 112)
-      const q = t.getContext('2d')!
+    const logoZebry = plotno(446, 112)
+    {
+      const q = logoZebry.getContext('2d')!
       q.drawImage(obrazy.zebra, 283, 90, 446, 112, 0, 0, 446, 112)
       q.globalCompositeOperation = 'source-in'
       q.fillStyle = '#DFE2E3'
       q.fillRect(0, 0, 446, 112)
-      c.drawImage(t, 1.42, 5.82, 2.55, 0.64)
-      c.textAlign = 'left'
-      c.font = '500 0.52px InterHC, Inter, Arial, sans-serif'
-      c.fillText('ZT231', 4.06, 6.2)
+    }
+    const PRZ = z111 ? [-10.48, -8.44, -6.42] : [-10.32, -8.32, -6.32]
+    if (z111) {
+      // ZT111: jedna ciemna nakładka z pięcioma diodami i trzema przyciskami; położenia zmierzone na zdjęciu frontu
+      const px = (x: number) => x + 11.77
+      const py = (y: number) => 26.45 - y
+      nadruk(-11.77, -5.02, 18.88, 26.45, 0.055, (c) => {
+        const T = '600 1px InterHC, Inter, Arial, sans-serif'
+        const tlo = c.createLinearGradient(0, 0, 0, 7.57)
+        tlo.addColorStop(0, '#08090A')
+        tlo.addColorStop(1, '#0E0F11')
+        c.fillStyle = tlo
+        c.beginPath()
+        c.roundRect(0.01, 0.01, 6.73, 7.55, 0.2)
+        c.fill()
+        const pole = c.createLinearGradient(0, py(23.77), 0, py(20.38))
+        pole.addColorStop(0, '#1E2026')
+        pole.addColorStop(1, '#252830')
+        c.fillStyle = pole
+        c.beginPath()
+        c.roundRect(px(-11.49), py(23.77), 6.13, 3.39, 0.1)
+        c.fill()
+        c.textAlign = 'center'
+        c.fillStyle = '#D3D5D6'
+        const napis = (n: string, x: number, y: number, h: number, w: number) => {
+          c.font = T.replace('1px', `${h}px`)
+          c.fillText(n, px(x), py(y), w)
+        }
+        ;([['STATUS', 0.92], ['PAUSE', 0.78], ['DATA', 0.62], ['SUPPLIES', 1.14], ['NETWORK', 1.2]] as [string, number][]).forEach(([n, w], i) => napis(n, IX[i], 24.97, 0.29, w))
+        // ciemne szczeliny wokół przycisków
+        for (const x of PRZ) {
+          c.fillStyle = '#050506'
+          c.beginPath()
+          c.roundRect(px(x) - 0.79, py(22.6) - 0.56, 1.58, 1.12, 0.2)
+          c.fill()
+        }
+        c.fillStyle = c.strokeStyle = '#D9DBDC'
+        napis('PAUSE', PRZ[0], 20.71, 0.355, 0.97)
+        napis('FEED', PRZ[1], 20.71, 0.355, 0.77)
+        napis('CANCEL', PRZ[2], 20.71, 0.355, 1.19)
+        c.beginPath()
+        c.roundRect(px(PRZ[0]) - 0.215, py(21.55) - 0.23, 0.16, 0.46, 0.03)
+        c.roundRect(px(PRZ[0]) + 0.055, py(21.55) - 0.23, 0.16, 0.46, 0.03)
+        c.fill()
+        c.lineWidth = 0.12
+        c.beginPath()
+        c.moveTo(px(PRZ[2]) - 0.17, py(21.55) - 0.17)
+        c.lineTo(px(PRZ[2]) + 0.17, py(21.55) + 0.17)
+        c.moveTo(px(PRZ[2]) + 0.17, py(21.55) - 0.17)
+        c.lineTo(px(PRZ[2]) - 0.17, py(21.55) + 0.17)
+        c.stroke()
+        // FEED: rolka, z której schodzi taśma, dwie rolki dociskowe i strzałka
+        {
+          const x = px(PRZ[1]) - 0.21
+          const y = py(21.55)
+          c.lineWidth = 0.1
+          c.beginPath()
+          c.arc(x, y, 0.155, 0, 7)
+          c.stroke()
+          c.lineWidth = 0.035
+          for (let i = 0; i < 4; i++) {
+            const a = (Math.PI / 2) * i
+            c.beginPath()
+            c.moveTo(x + 0.06 * Math.cos(a), y + 0.06 * Math.sin(a))
+            c.lineTo(x + 0.12 * Math.cos(a), y + 0.12 * Math.sin(a))
+            c.stroke()
+          }
+          c.lineWidth = 0.075
+          c.beginPath()
+          c.moveTo(x, y - 0.18)
+          c.bezierCurveTo(x + 0.2, y - 0.19, x + 0.22, y - 0.01, x + 0.4, y)
+          c.lineTo(x + 0.5, y)
+          c.stroke()
+          c.beginPath()
+          c.moveTo(x + 0.47, y - 0.1)
+          c.lineTo(x + 0.63, y)
+          c.lineTo(x + 0.47, y + 0.1)
+          c.fill()
+          for (const d of [-0.165, 0.165]) {
+            c.beginPath()
+            c.arc(x + 0.38, y + d, 0.062, 0, 7)
+            c.fill()
+          }
+        }
+        c.drawImage(logoZebry, px(-10.19), py(19.92), 2.19, 0.55)
+        c.textAlign = 'left'
+        c.font = '500 0.42px InterHC, Inter, Arial, sans-serif'
+        c.fillText('ZT111', px(-7.84), py(19.57), 1.16)
+      }, new THREE.MeshStandardMaterial({ roughness: 0.72, envMapIntensity: 0.5 }), 400)
+    } else {
+      nadruk(-11.6, -5.05, 24.95, 26.55, 0.175, (c) => {
+        c.fillStyle = '#C9CCCE'
+        c.textAlign = 'center'
+        c.font = '600 0.235px InterHC, Inter, Arial, sans-serif'
+        ;['STATUS', 'PAUSE', 'DATA', 'SUPPLIES', 'NETWORK'].forEach((n, i) => c.fillText(n, IX[i] + 11.6, 1.32))
+        IKONY.forEach((n, i) => ikona(c, n, IX[i] + 11.6, 0.62, 0.62, '#3A3D40'))
+      })
+      nadruk(-11.6, -5.05, 5.35, 13.1, 0.175, (c) => {
+        c.fillStyle = '#46494D'
+        c.beginPath()
+        c.roundRect(0.22, 0.2, 6.11, 3.95, 0.16)
+        c.fill()
+        c.fillStyle = '#E4E6E7'
+        c.textAlign = 'center'
+        c.font = '600 0.36px InterHC, Inter, Arial, sans-serif'
+        ;['PAUSE', 'FEED', 'CANCEL'].forEach((n, i) => c.fillText(n, 1.28 + i * 2.0, 3.62))
+        ikona(c, 'pause', 1.28, 2.62, 0.52, '#E4E6E7')
+        // podawanie: krążek i strzałka
+        c.lineWidth = 0.1
+        c.strokeStyle = '#E4E6E7'
+        c.beginPath()
+        c.arc(3.1, 2.62, 0.2, 0, 7)
+        c.stroke()
+        c.beginPath()
+        c.moveTo(3.1, 2.4)
+        c.lineTo(3.36, 2.4)
+        c.moveTo(3.4, 2.62)
+        c.lineTo(3.66, 2.62)
+        c.stroke()
+        c.beginPath()
+        c.moveTo(3.6, 2.46)
+        c.lineTo(3.8, 2.62)
+        c.lineTo(3.6, 2.78)
+        c.fill()
+        c.lineWidth = 0.13
+        c.beginPath()
+        c.moveTo(5.1, 2.42)
+        c.lineTo(5.46, 2.82)
+        c.moveTo(5.46, 2.42)
+        c.lineTo(5.1, 2.82)
+        c.stroke()
+        c.drawImage(logoZebry, 1.42, 5.82, 2.55, 0.64)
+        c.textAlign = 'left'
+        c.font = '500 0.52px InterHC, Inter, Arial, sans-serif'
+        c.fillText('ZT231', 4.06, 6.2)
+      })
+    }
+    IKONY.forEach((n, i) => {
+      this.diody[n] = new THREE.MeshBasicMaterial({ color: '#000', opacity: 0, toneMapped: false })
+      nadruk(IX[i] - 0.5, IX[i] + 0.5, IY - 0.52, IY + 0.52, z111 ? 0.07 : 0.19, (c) => ikona(c, n, 0.5, 0.52, z111 ? 0.5 : 0.64, '#FFFFFF'), this.diody[n], z111 ? 420 : 160).renderOrder = 2 // nad szarym nadrukiem
     })
+    for (const [n, i] of [['status', 0], ['supplies', 3], ['pause', 1]] as [Ikona, number][]) {
+      const sw = new THREE.PointLight('#fff', 0, 5, 2)
+      sw.position.set(IX[i], IY, zP(IY) + 0.8)
+      kolumna.add(sw)
+      this.swDiody[n] = sw
+    }
     for (let i = 0; i < 3; i++) {
-      const b = siatka(new RoundedBoxGeometry(1.42, 1.02, 0.5, 4, 0.16), czarny, kolumna)
-      b.position.set(-10.32 + i * 2.0, 11.95, zP(11.95) + 0.2)
+      const b = siatka(new RoundedBoxGeometry(1.42, z111 ? 0.96 : 1.02, 0.5, 4, 0.16), czarny, kolumna)
+      const y = z111 ? 22.6 : 11.95
+      b.position.set(PRZ[i], y, zP(y) + (z111 ? 0.04 : 0.2))
       b.userData.z = b.position.z
       this.przyciski.push(b)
     }
@@ -905,6 +1027,7 @@ export class Drukarka {
       return wygladz(e, 0.4)
     }
     siatka(arkusz(-1, 0.0, 1.3), jasny, lewa)
+    if (z111) siatka(new THREE.BoxGeometry(0.02, 0.05, Z1 - Z0 - 0.1), czarny, lewa, false).position.set(X0 - 0.004, 26.25, (Z0 + Z1) / 2)
     for (const z of [16.6, 6.2, -2.4, -10.8]) {
       const s = siatka(walec(0.34, -0.14, 0.06, 0, 0, 20, 0.04), stal, lewa)
       s.position.set(X0 - 0.06, 2.3, z)
@@ -925,14 +1048,14 @@ export class Drukarka {
     const szyba = new THREE.Mesh(boczna(prostokat(-8.9, 16.4, 15.4, 23.9, 1.3), X1 - 0.05, X1 + 0.0, 0), new THREE.MeshPhysicalMaterial({ color: '#4A5156', roughness: 0.06, transparent: true, opacity: 0.4, clearcoat: 1, clearcoatRoughness: 0.04, depthWrite: false, side: THREE.DoubleSide }))
     dr.add(szyba)
     // przód drzwi: płaszczyzna, pod nią skos w głąb nad wylotem etykiet
-    const YC = 18.7
+    const YC = z111 ? 18.96 : 18.7
     const zagl = (x: number, y: number) => {
       // skos kończy się przed prawym policzkiem; załamanie skręca tam łukiem w dół
       const d = YC - y - 0.9 * gladko(9.2, 10.5, x) ** 2
       const m = 0.07
       return 0.5 * m * Math.log(1 + Math.exp(Math.max(-30, Math.min(30, d / m)))) * gladko(10.65, 9.75, x)
     }
-    siatka(czolo({ x: [-4.54, X1], y: [15.1, 27.4], r: [0.1, R, 0.1, 0.75], z: (x, y) => zP(y) - zagl(x, y), tyl: Z1, nx: 130, ny: 110, kat: 1 }), grafit, dr)
+    front(czolo({ x: [-4.54, X1], y: [15.1, 27.4], r: [0.1, R, 0.1, 0.75], z: (x, y) => zP(y) - zagl(x, y), tyl: Z1, nx: 130, ny: 110, kat: 1 }), dr)
     siatka(czolo({ x: [10.95, X1], y: [YS + 0.05, 15.12], r: [0.05, R, 0.08, 0.001], z: (_x, y) => zP(y), tyl: Z1 }), grafit, dr)
     // wytłoczona głowa zebry: cienki relief z maski
     {
@@ -947,10 +1070,10 @@ export class Drukarka {
         z.fillRect(0, 0, 191, 216)
         q.drawImage(t, 8 + dx, 8 + dy, 382, 432)
       }
-      rel(-3, -4, '#6D7176')
-      rel(4, 5, '#25272A')
-      rel(0, 0, '#4B4E52')
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(1.75, 1.98), new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, roughness: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }))
+      rel(-3, -4, z111 ? '#4B4D53' : '#6D7176')
+      rel(4, 5, z111 ? '#08080A' : '#25272A')
+      rel(0, 0, z111 ? '#151618' : '#4B4E52')
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(z111 ? 1.95 : 1.75, z111 ? 2.2 : 1.98), new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, roughness: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }))
       m.position.set(3.3, 22.9, zP(22.9) + 0.02)
       m.rotation.x = -Math.atan2(zP(22) - zP(24), 2)
       m.receiveShadow = true
@@ -962,10 +1085,18 @@ export class Drukarka {
         [10.9, 16.0],
         [-9.8, -4.7],
       ]) {
-        const g = new THREE.CylinderGeometry(0.2, 0.2, b - a, 20)
-        g.rotateX(Math.PI / 2)
-        const w = siatka(g, jasny, rodzic)
-        w.position.set(0.05, 27.46, (a + b) / 2)
+        const walek = (r: number, z0: number, z1: number, m: THREE.Material) => {
+          const g = new THREE.CylinderGeometry(r, r, z1 - z0, 40)
+          g.rotateX(Math.PI / 2)
+          siatka(g, m, rodzic).position.set(0.05, z111 ? 27.5 : 27.46, (z0 + z1) / 2)
+        }
+        if (!z111) walek(0.2, a, b, jasny)
+        else {
+          // krótki, gruby zawias: ciemna tuleja, dwie stalowe obrączki i stalowe czoło
+          walek(0.47, a, b, jasny)
+          for (const z of [a + 1.05, b - 1.15]) walek(0.48, z, z + 0.1, stal)
+          walek(0.44, b - 0.02, b + 0.03, stal)
+        }
       }
     }
     zawiasy(lewa)
@@ -1490,9 +1621,9 @@ export class Drukarka {
 
     // ── wielkie słowa i ekrany w przestrzeni
     // Płótno ma szerokość zmierzonego napisu plus margines: stała szerokość ucinała „1” w „ZT231”.
-    const SLOWA: [string, number][] = [['ZT231', 900], ['MEDIA OUT', 800], ['BLADO', 900], ['RÓWNO', 800], ['KRESKI', 900], ['GŁADKO', 740]]
+    const SLOWA: [string, number][] = [['ZT231', 900], ['MEDIA OUT', 800], ['BLADO', 900], ['RÓWNO', 800], ['KRESKI', 900], ['GŁADKO', 740], ['ZT111', 900], ['STOP', 900], ['GOTOWE', 740]]
     const MARG = 60
-    const ODSTEP: Record<string, number> = { GŁ: 44, ŁA: 10, ÓW: 14, WN: 10, '31': 10 } // poprawki światła między literami
+    const ODSTEP: Record<string, number> = { GŁ: 44, ŁA: 10, ÓW: 14, WN: 10, '31': 10, '11': 26, T1: 10, TO: 12, OP: 8 } // poprawki światła między literami
     for (const [s, rozm] of SLOWA) {
       const ustaw = (c: CanvasRenderingContext2D) => {
         c.fillStyle = '#FFFFFF'
@@ -1543,6 +1674,35 @@ export class Drukarka {
       this.napis.push(m)
       this.g.add(m)
     }
+    // ── pięć diod panelu jako wielkie koła: te same ikony co na drukarce, pod spodem nazwa
+    for (const n of IKONY) {
+      const g = new THREE.Group()
+      const mat = (map?: THREE.Texture) => new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false })
+      const ki = plotno(768, 768)
+      const c = ki.getContext('2d')!
+      c.scale(768 / 1.6, 768 / 1.6)
+      ikona(c, n, 0.8 - (n === 'supplies' ? 0.03 : 0), 0.8, 0.92, '#FFFFFF')
+      const kn = plotno(1100, 240)
+      const cn = kn.getContext('2d')!
+      cn.fillStyle = '#FFFFFF'
+      cn.textAlign = 'center'
+      cn.textBaseline = 'alphabetic'
+      cn.font = '700 170px InterHC, Inter, Arial, sans-serif'
+      cn.letterSpacing = '4px'
+      cn.fillText(n.toUpperCase(), 550, 182)
+      const tlo = mat()
+      const ik = mat(tekstura(ki))
+      const nz = mat(tekstura(kn))
+      const kolo = new THREE.Mesh(new THREE.CircleGeometry(1, 160), tlo)
+      const mi = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.6), ik)
+      const nm = new THREE.Mesh(new THREE.PlaneGeometry(1100 / 240, 1), nz)
+      kolo.renderOrder = -5
+      mi.renderOrder = -4
+      nm.renderOrder = -4
+      g.add(kolo, mi, nm)
+      this.kola.push({ g, tlo, ik, nz, nm })
+      this.g.add(g)
+    }
     for (let i = 0; i < 7; i++) {
       const m = new THREE.Mesh(new THREE.PlaneGeometry(12, 20), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, side: THREE.DoubleSide }))
       m.castShadow = true
@@ -1566,6 +1726,7 @@ export class Drukarka {
     return t
   }
   pokaz(s: StanEkranu | null, moc = 1) {
+    if (this.wersja === 'ZT111') return // bez ekranu
     this.ekMat.map = s ? this.ekranTeks(s) : null
     this.ekMat.color.setScalar(s ? moc : 0.02)
     this.ekMat.needsUpdate = true
@@ -1584,10 +1745,10 @@ export class Drukarka {
     const m = this.diody[n]
     m.opacity = moc
     m.color.set(kolor)
-    const i = n === 'status' ? 0 : n === 'supplies' ? 1 : -1
-    if (i >= 0) {
-      this.swDiody[i].color.set(kolor)
-      this.swDiody[i].intensity = 2.4 * moc
+    const sw = this.swDiody[n]
+    if (sw) {
+      sw.color.set(kolor)
+      sw.intensity = 2.4 * moc
     }
   }
   /** wiązka czujnika: kolor, moc 0..1, zasłonięta = zatrzymuje się na etykiecie */
@@ -1733,15 +1894,15 @@ export class Drukarka {
     rd.color.set('#A67C50').multiplyScalar(k)
   }
   /** etykiety na całym torze: posuw, ile wystaje z przodu, przesunięcie w bok (cm od ścianki), co wydrukowane */
-  etykiety(o: { posuw?: number; wystaje?: number; bok?: number; bokS?: (s: number) => number; druk?: Rodzaj; ugiecie?: number; od?: number; podnies?: number; szer?: number; fala?: (x: number, s: number) => number } = {}) {
-    const { posuw = 0, wystaje = 1.2, bok = 0, druk = 'druk', ugiecie = 1, od = -DROGA - 2, fala, bokS, podnies = 0, szer = SZER } = o
+  etykiety(o: { posuw?: number; wystaje?: number; bok?: number; bokS?: (s: number) => number; druk?: Rodzaj; ugiecie?: number; od?: number; podnies?: number; szer?: number; fala?: (x: number, s: number) => number; pusta?: Rodzaj } = {}) {
+    const { pusta = 'puste', posuw = 0, wystaje = 1.2, bok = 0, druk = 'druk', ugiecie = 1, od = -DROGA - 2, fala, bokS, podnies = 0, szer = SZER } = o
     const x = bokS ? (s: number) => ET_X + bok + bokS(s) : ET_X + bok
     const gl = -1.75
     const p = (s: number): [number, number] => {
       const [z, y] = tor(s, ugiecie)
       return [z, y + podnies * gladko(-12, -6, s)]
     }
-    this.tasma.ustaw(od, Math.min(gl, wystaje), p, x, posuw, 'puste', { fala, szer })
+    this.tasma.ustaw(od, Math.min(gl, wystaje), p, x, posuw, pusta, { fala, szer })
     this.wydruk.ustaw(gl, Math.max(gl, wystaje), p, x, posuw, druk, { szer })
     this.rolka.position.x = bok + ET_X * (1 - szer / SZER)
     this.rolka.scale.x = szer / SZER
@@ -1864,7 +2025,28 @@ export class Drukarka {
     this.koncowka(1, 0)
     this.glowica.scale.setScalar(1)
     this.napis.forEach((n) => (n.visible = false))
+    this.kola.forEach((n) => (n.g.visible = false))
+    this.blona.g.position.set(0, 0, 0)
     this.planszeEk.forEach((n) => (n.visible = false))
+  }
+  /** wielkie koło nr i (dioda z panelu): środek, promień w cm, obrót do kamery, kolor koła i ikony, kolor nazwy pod spodem (null = bez nazwy) */
+  kolo(i: number, poz: [number, number, number], r: number, obrY: number, o: { kolor: string; ik?: string; ikKr?: number; nazwa?: string | null; nzKr?: number; kryc?: number; rn?: number }) {
+    const { kolor, ik = '#FFFFFF', ikKr = 1, nazwa = null, nzKr = 1, kryc = 1, rn = r } = o
+    const q = this.kola[i]
+    q.g.visible = kryc > 0.003 && r > 0.01
+    q.g.position.set(...poz)
+    q.g.rotation.set(0, obrY, 0)
+    q.g.scale.setScalar(r)
+    q.tlo.color.set(kolor)
+    q.tlo.opacity = kryc
+    q.ik.color.set(ik)
+    q.ik.opacity = kryc * ikKr
+    q.nm.visible = !!nazwa && nzKr > 0.003
+    if (nazwa) q.nz.color.set(nazwa)
+    q.nz.opacity = kryc * nzKr
+    // nazwa ma stałą wielkość i odstęp, także gdy samo koło rośnie
+    q.nm.scale.setScalar((0.46 * rn) / r)
+    q.nm.position.y = (-1.42 * rn) / r
   }
   wcisnij(i: number, x: number) {
     this.przyciski[i].position.z = this.przyciski[i].userData.z - 0.26 * x

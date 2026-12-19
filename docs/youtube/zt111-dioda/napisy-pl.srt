@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:03,550
+Czy twoja Zebra ZT111 nie drukuje i świeci na czerwono?
+
+2
+00:00:04,250 --> 00:00:05,610
+Ta drukarka nie ma ekranu.
+
+3
+00:00:05,660 --> 00:00:07,400
+Rozmawia z tobą pięcioma diodami.
+
+4
+00:00:08,250 --> 00:00:10,211
+Czerwony STATUS znaczy tylko: stop.
+
+5
+00:00:10,261 --> 00:00:12,280
+Powód pokazuje druga zapalona dioda.
+
+6
+00:00:13,250 --> 00:00:14,942
+Czwarta dioda świeci bez przerwy?
+
+7
+00:00:14,992 --> 00:00:16,367
+Drukarka nie widzi etykiet.
+
+8
+00:00:16,417 --> 00:00:19,850
+Załóż rolkę i wsuń etykiety w szczelinę czujnika, do samego końca.
+
+9
+00:00:20,750 --> 00:00:21,744
+Czwarta dioda miga?
+
+10
+00:00:21,794 --> 00:00:23,668
+Drukarka nie widzi taśmy barwiącej.
+
+11
+00:00:23,718 --> 00:00:26,690
+Przeciągnij ją pod głowicą, tuż przy ściance, i napnij.
+
+12
+00:00:27,250 --> 00:00:29,083
+Obok STATUSU świeci żółta PAUSE?
+
+13
+00:00:29,133 --> 00:00:30,318
+Głowica jest otwarta.
+
+14
+00:00:30,368 --> 00:00:32,260
+Opuść dźwignię, aż się zablokuje.
+
+15
+00:00:33,250 --> 00:00:36,588
+Etykiety i taśma są na miejscu, a czerwona dioda dalej świeci?
+
+16
+00:00:36,638 --> 00:00:37,626
+Skalibruj drukarkę.
+
+17
+00:00:37,676 --> 00:00:40,140
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+18
+00:00:40,750 --> 00:00:43,276
+Wsuń w czujnik sam podkład i naciśnij PAUSE.
+
+19
+00:00:43,326 --> 00:00:45,267
+Potem wsuń etykietę i znowu PAUSE.
+
+20
+00:00:45,317 --> 00:00:47,140
+Trzecie PAUSE włącza drukowanie.
+
+21
+00:00:47,750 --> 00:00:48,590
+Zielony STATUS?
+
+22
+00:00:48,640 --> 00:00:49,540
+Możesz drukować.
+
+23
+00:00:50,250 --> 00:00:51,630
+Czerwona dioda wraca?
+
+24
+00:00:51,680 --> 00:00:53,946
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:53,996 --> 00:00:55,240
+Link masz w opisie.

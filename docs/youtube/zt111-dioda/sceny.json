@@ -1,0 +1,78 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 nie drukuje i świeci na czerwono?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.6,
+      "od": 0.0,
+      "do": 4.0
+    },
+    {
+      "tekst": "Ta drukarka nie ma ekranu. Rozmawia z tobą pięcioma diodami.",
+      "tekstOd": 4.25,
+      "tekstDo": 7.45,
+      "od": 4.0,
+      "do": 8.0
+    },
+    {
+      "tekst": "Czerwony STATUS znaczy tylko: stop. Powód pokazuje druga zapalona dioda.",
+      "tekstOd": 8.25,
+      "tekstDo": 12.33,
+      "od": 8.0,
+      "do": 13.0
+    },
+    {
+      "tekst": "Czwarta dioda świeci bez przerwy? Drukarka nie widzi etykiet. Załóż rolkę i wsuń etykiety w szczelinę czujnika, do samego końca.",
+      "tekstOd": 13.25,
+      "tekstDo": 19.9,
+      "od": 13.0,
+      "do": 20.5
+    },
+    {
+      "tekst": "Czwarta dioda miga? Drukarka nie widzi taśmy barwiącej. Przeciągnij ją pod głowicą, tuż przy ściance, i napnij.",
+      "tekstOd": 20.75,
+      "tekstDo": 26.74,
+      "od": 20.5,
+      "do": 27.0
+    },
+    {
+      "tekst": "Obok STATUSU świeci żółta PAUSE? Głowica jest otwarta. Opuść dźwignię, aż się zablokuje.",
+      "tekstOd": 27.25,
+      "tekstDo": 32.31,
+      "od": 27.0,
+      "do": 33.0
+    },
+    {
+      "tekst": "Etykiety i taśma są na miejscu, a czerwona dioda dalej świeci? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "tekstOd": 33.25,
+      "tekstDo": 40.19,
+      "od": 33.0,
+      "do": 40.5
+    },
+    {
+      "tekst": "Wsuń w czujnik sam podkład i naciśnij PAUSE. Potem wsuń etykietę i znowu PAUSE. Trzecie PAUSE włącza drukowanie.",
+      "tekstOd": 40.75,
+      "tekstDo": 47.19,
+      "od": 40.5,
+      "do": 47.5
+    },
+    {
+      "tekst": "Zielony STATUS? Możesz drukować.",
+      "tekstOd": 47.75,
+      "tekstDo": 49.59,
+      "od": 47.5,
+      "do": 50.0
+    },
+    {
+      "tekst": "Czerwona dioda wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 50.25,
+      "tekstDo": 55.29,
+      "od": 50.0,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

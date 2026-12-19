@@ -49,3 +49,24 @@ export const Zt231Proba: React.FC<{ probki: number; skala: number }> = ({ probki
   const plan = useZasoby()
   return <AbsoluteFill style={{ background: '#fff' }}>{plan && <Plotno plan={plan} t={f} poza={KADRY[f % KADRY.length]} probki={probki} skala={skala} migawka={0} />}</AbsoluteFill>
 }
+
+// Zebra ZT111: front jak na zdjęciu producenta, oba boki, diody z bliska, otwarta, rozłożona, wielkie słowa
+const P = { ...L, cienR: 16, cienCel: [-6, 20, 18] as V3 }
+export const KADRY111: Poza[] = [
+  (d) => (d.etykiety({ wystaje: -0.2 }), { kadr: orb([0, 13.6, 0], 125, 0, 15, 19), ust: L }),
+  (d) => (d.etykiety({ wystaje: -0.2 }), { kadr: orb([0, 12.6, 0], 105, -38, 14), ust: LL }),
+  (d) => (d.etykiety({ wystaje: 13, druk: 'druk' }), { kadr: orb([0, 12.6, 0], 105, 34, 16), ust: L }),
+  (d) => (d.dioda('status', '#FF2A1F', 1), d.dioda('supplies', '#FF2A1F', 1), { kadr: orb([-8.4, 23.4, 21], 30, 6, 4), ust: P }),
+  (d) => (d.dioda('status', '#FF2A1F', 1), d.dioda('pause', '#FFC21A', 1), { kadr: orb([-8.6, 25.4, 20.6], 13, -14, 6), ust: P }),
+  (d) => (d.otworz(1), d.etykiety({ wystaje: 6 }), d.barwiaca({}), { kadr: orb([0, 18, 0], 125, 42, 14), ust: L }),
+  (d) => (d.rozloz(() => 1), d.etykiety({ wystaje: 6 }), { kadr: orb([0, 14, 0], 190, 38, 14), ust: L }),
+  (d) => (d.etykiety({ wystaje: 3 }), d.slowo(6, [0, 24, -34], 25.5, 0, '#13202B'), { kadr: orb([0, 18, 0], 120, 0, 4, 30), ust: L }),
+  (d) => (d.etykiety({ wystaje: 3 }), d.slowo(7, [0, 24, -34], 25.5, 0, '#13202B'), { kadr: orb([0, 18, 0], 120, 0, 4, 30), ust: L }),
+  (d) => (d.etykiety({ wystaje: 3 }), d.slowo(8, [0, 24, -34], 21, 0, '#13202B'), { kadr: orb([0, 18, 0], 120, 0, 4, 30), ust: L }),
+  (d) => (d.dioda('status', '#FF2A1F', 1), { kadr: orb([-10.9, 25.9, 20.4], 7, -24, 10), ust: P }),
+]
+export const Zt111Proba: React.FC<{ probki: number; skala: number }> = ({ probki, skala }) => {
+  const f = useCurrentFrame()
+  const plan = useZasoby('ZT111')
+  return <AbsoluteFill style={{ background: '#fff' }}>{plan && <Plotno plan={plan} t={f} poza={KADRY111[f % KADRY111.length]} probki={probki} skala={skala} migawka={0} />}</AbsoluteFill>
+}

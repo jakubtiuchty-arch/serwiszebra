@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT111 nie drukuje i świeci na czerwono? Czerwony STATUS znaczy tylko: stop. Powód pokazuje druga zapalona dioda.
+
+Co znaczą diody:
+1. Czwarta dioda (SUPPLIES) świeci na czerwono bez przerwy – drukarka nie widzi etykiet. Wsuń je w szczelinę czujnika do samego końca.
+2. SUPPLIES miga na czerwono – drukarka nie widzi taśmy barwiącej. Przeciągnij ją pod głowicą, tuż przy ściance, i napnij.
+3. Obok STATUSU świeci żółta PAUSE – głowica jest otwarta. Opuść dźwignię, aż się zablokuje.
+
+Etykiety i taśma są na miejscu, a dioda dalej świeci? Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Otwórz głowicę, odsuń taśmę barwiącą i odklej kilka etykiet, żeby w czujniku był sam podkład. Zamknij głowicę i naciśnij PAUSE.
+3. Wsuń w czujnik etykietę, zamknij głowicę i naciśnij PAUSE.
+4. Naciśnij PAUSE jeszcze raz, żeby włączyć drukowanie.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy wkładasz pod nią etykiety i taśmę.
+
+Czerwona dioda miga albo wraca mimo kalibracji? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czerwona dioda w Zebrze ZT111
+0:13 Brak etykiet i brak taśmy barwiącej
+0:33 Kalibracja przyciskami PAUSE i CANCEL
+0:50 Czerwona dioda wraca
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

@@ -8,7 +8,7 @@ import { Tc22Produkt } from './tc22/Tc22Produkt'
 import { Hc100Film } from './hc100/Film'
 import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
-import { KADRY, Zt231Proba } from './zt231/Proba'
+import { KADRY, KADRY111, Zt111Proba, Zt231Proba } from './zt231/Proba'
 import { Zt231Film } from './zt231/Film'
 import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
 import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
@@ -18,6 +18,9 @@ import zt231DociskSlowa from '../../docs/youtube/zt231-docisk/slowa.json'
 import { Zt231Kreski } from './zt231/Kreski'
 import zt231Kreski from '../../docs/youtube/zt231-kreski/sceny.json'
 import zt231KreskiSlowa from '../../docs/youtube/zt231-kreski/slowa.json'
+import { Zt111Dioda } from './zt231/Dioda'
+import zt111 from '../../docs/youtube/zt111-dioda/sceny.json'
+import zt111Slowa from '../../docs/youtube/zt111-dioda/slowa.json'
 import hc100 from '../../docs/youtube/serwis-hc100/sceny.json'
 import hc100Slowa from '../../docs/youtube/serwis-hc100/slowa.json'
 import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
@@ -155,7 +158,10 @@ export const Root: React.FC = () => (
     <Composition id="ZT231-Docisk" component={Zt231Docisk} durationInFrames={Math.round(zt231Docisk.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231Docisk, slowa: zt231DociskSlowa, katalog: 'zt231-docisk', probki: 20, skala: 1 }} />
     {/* Zebra ZT231, ukośne kreski na etykietach: marszczy się taśma barwiąca. Render z --gl=angle */}
     <Composition id="ZT231-Kreski" component={Zt231Kreski} durationInFrames={Math.round(zt231Kreski.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231Kreski, slowa: zt231KreskiSlowa, katalog: 'zt231-kreski', probki: 20, skala: 1 }} />
+    {/* Zebra ZT111, czerwona dioda: co znaczą diody panelu. Render z --gl=angle */}
+    <Composition id="ZT111-Dioda" component={Zt111Dioda} durationInFrames={Math.round(zt111.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt111, slowa: zt111Slowa, katalog: 'zt111-dioda', probki: 20, skala: 1 }} />
     {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
     <Composition id="ZT231-Model" component={Zt231Proba} durationInFrames={KADRY.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
+    <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )
