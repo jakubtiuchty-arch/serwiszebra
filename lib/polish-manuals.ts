@@ -20444,16 +20444,17 @@ Wykonaj ponowną kalibrację
   'zd510': {
     model: 'ZD510',
     title: 'Zebra ZD510 – Instrukcja obsługi po Polsku',
-    lastUpdated: '2025-01-20',
-    sourceDocument: 'Zebra ZD510 Wristband Printing Solution User Guide',
+    lastUpdated: '2026-12-19',
+    sourceDocument: 'Zebra ZD510 Wristband Printing Solution User Guide (P1099655-04EN Rev. A)',
     keywords: [
       'zebra zd510 instrukcja', 'zd510 instrukcja po polsku', 'zebra zd510 manual',
+      'zebra zd510-hc instrukcja', 'zd510-hc instrukcja po polsku',
       'drukarka opasek zebra', 'zd510 opaski na nadgarstek', 'zd510 healthcare',
       'zd510 kartridż', 'zd510 szpital', 'zd510 identyfikacja pacjentów',
       'drukarka opasek identyfikacyjnych', 'zd510 wristband', 'zd510 specyfikacja',
       'zd510 konfiguracja', 'zd510 czyszczenie', 'zd510 błędy', 'zd510 wifi',
       'zd510 bluetooth', 'zd510 nfc', 'zd510 link-os', 'opaski szpitalne zebra',
-      'identyfikacja pacjentów', 'opaski noworodkowe', 'centra krwiodawstwa'
+      'identyfikacja pacjentów', 'opaski noworodkowe'
     ],
     sections: [
       {
@@ -20461,7 +20462,7 @@ Wykonaj ponowną kalibrację
         content: `
 ### O drukarce ZD510
 
-Zebra ZD510 to specjalistyczna drukarka opasek identyfikacyjnych na nadgarstek, zaprojektowana z myślą o placówkach ochrony zdrowia. Wykorzystuje innowacyjny **system kartridżów**, który umożliwia szybką i łatwą wymianę materiałów bez bezpośredniego kontaktu z opaskami. Drukarka automatycznie ładuje materiał, kalibruje się i przygotowuje do druku po włożeniu kartridża. Obudowa drukarki jest odporna na działanie środków czyszczących stosowanych w szpitalach, a zasilacz posiada certyfikację medyczną.
+Zebra ZD510 (ZD510-HC) to drukarka opasek identyfikacyjnych na nadgarstek. Pracuje na **kartridżach** – zamkniętych kasetach z opaskami. Po włożeniu kartridża drukarka sama ładuje materiał, odczytuje z chipa ustawienia druku i ustawia pierwszą opaskę, a operator nie dotyka opasek. Druk jest termiczny bezpośredni, więc nie ma taśmy barwiącej. Obudowa znosi typowe szpitalne środki czyszczące, a zasilacz spełnia normę medyczną IEC 60601-1.
 
 ### Parametry techniczne
 
@@ -20469,33 +20470,30 @@ Zebra ZD510 to specjalistyczna drukarka opasek identyfikacyjnych na nadgarstek, 
 |----------|-------|
 | **Technologia druku** | Termiczny bezpośredni (Direct Thermal) |
 | **Rozdzielczość** | 300 dpi (12 punktów/mm) |
-| Szerokość druku | Określona przez kartridż |
-| Prędkość druku | Określona przez kartridż |
+| Szerokość opaski | 19,05 mm (0,75"), 25,4 mm (1") lub 30,16 mm (1,1875") |
+| Długość druku | od 76 mm (3") do 558 mm (22") |
+| Prędkość druku | Opaski medyczne do 51 mm/s (2"/s), Z-Band Fun i Splash do 102 mm/s (4"/s) |
 | Pamięć Flash | 512 MB |
 | Pamięć RAM | 256 MB |
-| Szerokość opaski | 25,4 mm (1") |
-| System zasilania materiałem | Kartridż z opaskami |
+| System zasilania materiałem | Kartridż z opaskami i chipem |
+
+Prędkość, ciemność i obszar druku ustawia kartridż.
 
 ### Cechy charakterystyczne
 
-- **System kartridży** – automatyczne ładowanie i kalibracja
-- **Obudowa odporna na środki dezynfekujące** – przystosowana do środowiska medycznego
-- **Zasilacz z certyfikatem medycznym** – zgodność z normami dla urządzeń medycznych
+- **System kartridży** – automatyczne ładowanie i ustawianie druku
+- **Obudowa odporna na środki dezynfekujące i światło UV**
+- **Zasilacz zgodny z normą medyczną IEC 60601-1**
+- **Wymiana głowicy i wałka bez specjalnych narzędzi**
 - **Link-OS** – platforma do zarządzania i integracji
-- **Bluetooth Low Energy (BTLE)** – konfiguracja przez urządzenia mobilne
-- **Zebra Print Touch (NFC)** – szybkie parowanie przez zbliżenie (opcja)
-- **USB Host** – łatwa aktualizacja firmware przez pendrive
+- **USB Host** – aktualizacja firmware z pendrive'a
 - **Ethernet 10/100** – wbudowany serwer wydruku
-- **Opcjonalne Wi-Fi i Bluetooth Classic** – bezprzewodowa łączność
+- **Wi-Fi i Bluetooth Classic** – opcja montowana fabrycznie
 
 ### Zastosowania ZD510
 
-- **Szpitale:** identyfikacja pacjentów, opaski identyfikacyjne
-- **Laboratoria:** oznaczanie próbek krwi i materiału biologicznego
-- **Centra krwiodawstwa:** identyfikacja dawców
-- **Izby przyjęć:** szybka rejestracja pacjentów
-- **Oddziały noworodkowe:** opaski identyfikacyjne dla niemowląt i matek
-- **Domy opieki:** identyfikacja pensjonariuszy
+- **Szpitale i izby przyjęć:** opaski pacjentów – dorosłych, dzieci i noworodków
+- **Obiekty rekreacyjne:** opaski wstępu w parkach rozrywki, parkach wodnych, ośrodkach wypoczynkowych i na imprezach
 
 ### Złącza i łączność
 
@@ -20503,8 +20501,9 @@ Zebra ZD510 to specjalistyczna drukarka opasek identyfikacyjnych na nadgarstek, 
 - Ethernet 10/100 RJ-45 (standard)
 - USB Host (standard)
 - Wi-Fi 802.11ac + Bluetooth Classic 4.1 (opcja fabryczna)
-- Bluetooth Low Energy (BTLE) – do konfiguracji mobilnej (opcja)
-- NFC (Zebra Print Touch) – do szybkiego parowania (opcja)
+- Bluetooth Low Energy (BTLE) i NFC Print Touch – zależnie od rynku
+
+> **Ważne dla urządzeń kupionych w Europie:** według karty katalogowej Zebry **Bluetooth Low Energy i Print Touch (NFC) nie są dostępne w regionie EMEA**. W tym regionie jest za to wersja wyłącznie z USB, USB Host i Ethernetem. Zanim zaczniesz szukać tych funkcji, sprawdź dokładny symbol swojej drukarki.
 `
       },
       {
@@ -20513,33 +20512,37 @@ Zebra ZD510 to specjalistyczna drukarka opasek identyfikacyjnych na nadgarstek, 
 ### Zawartość opakowania
 
 - Drukarka ZD510
-- Zasilacz z certyfikatem medycznym
+- Zasilacz
 - Przewód zasilający (zależny od regionu)
 - Dokumentacja drukarki
-- Skrócona instrukcja obsługi
+
+Po rozpakowaniu sprawdź obudowę z zewnątrz, otwórz drukarkę i obejrzyj komorę kartridża. Uszkodzenia transportowe zgłoś od razu przewoźnikowi i sprzedawcy. Zachowaj opakowanie.
 
 ### Wybór lokalizacji
 
 - **Powierzchnia:** solidna, pozioma, wystarczająca do utrzymania drukarki
-- **Przestrzeń:** pozostaw wolną przestrzeń wokół drukarki dla wentylacji i dostępu do złączy
-- **Zasilanie:** łatwy dostęp do gniazdka elektrycznego
-- **Środowisko:** unikaj bezpośredniego światła słonecznego i źródeł ciepła
+- **Przestrzeń:** zostaw wolne miejsce z każdej strony dla wentylacji i dostępu do złączy, a nad drukarką co najmniej **153 mm (6")** na włożenie kartridża
+- **Zasilanie:** gniazdko z uziemieniem, do którego łatwo sięgnąć
+- **Środowisko:** z dala od bezpośredniego słońca, źródeł ciepła i wody
 
-> **Ważne:** Nie umieszczaj materiałów ani podkładek pod drukarką – ogranicza to przepływ powietrza i może prowadzić do przegrzania.
+> **Ważne:** Nie kładź pod drukarką żadnych podkładek ani materiałów, a na niej przedmiotów – ogranicza to przepływ powietrza i może prowadzić do przegrzania.
 
 ### Podłączanie zasilania
 
 1. Podłącz zasilacz do gniazda DC drukarki
 2. Włóż przewód zasilający do zasilacza
 3. Podłącz przewód zasilający do gniazdka sieciowego
-4. Zielona dioda na zasilaczu wskazuje prawidłowe podłączenie
+4. Zielona dioda na zasilaczu oznacza, że w gniazdku jest napięcie
+
+Używaj tylko zasilacza dostarczonego z drukarką. Niewłaściwy zasilacz może pogorszyć jakość druku.
 
 ### Warunki pracy
 
 | Tryb | Temperatura | Wilgotność |
 |------|-------------|------------|
-| Praca | 0°C do +40°C | 20-85% bez kondensacji |
-| Przechowywanie | -40°C do +60°C | 5-85% bez kondensacji |
+| Praca drukarki | 0°C do +40°C | 20-85% bez kondensacji |
+| Przechowywanie drukarki | -40°C do +60°C | 5-85% bez kondensacji |
+| Przechowywanie kartridży | 0°C do +21°C | 35-50% bez kondensacji |
 `
       },
       {
@@ -20547,45 +20550,61 @@ Zebra ZD510 to specjalistyczna drukarka opasek identyfikacyjnych na nadgarstek, 
         content: `
 ### Elementy panelu sterowania
 
-Panel sterowania znajduje się na górnej przedniej części drukarki i zawiera trzy grupy wskaźników świetlnych oraz dwa przyciski.
+Panel sterowania znajduje się na górze, z przodu drukarki. Ma trzy grupy wskaźników świetlnych i dwa przyciski. Włącznik zasilania jest z tyłu (wciśnięty = włączone).
 
 ### Wskaźniki świetlne
 
 | Wskaźnik | Opis |
 |----------|------|
-| **Status mediów** | Informuje o stanie materiału w kartridżu |
+| **Status mediów** | Mała lampka nad pierścieniem – stan materiału w kartridżu |
 | **Status drukarki** | Zewnętrzny pierścień – główny wskaźnik stanu |
-| **Status Wi-Fi** | Informuje o połączeniu bezprzewodowym (jeśli zainstalowane) |
+| **Status Wi-Fi** | Środek panelu – połączenie bezprzewodowe (jeśli zainstalowane) |
 
 ### Przyciski sterujące
 
 | Przycisk | Funkcja |
 |----------|---------|
-| **EJECT** | Wysuwa kartridż (krótkie naciśnięcie) / wymuszony wysuw (przytrzymanie 6 sek.) |
-| **PAUSE/FEED** | Pauza drukowania / wysuw materiału / tryb konfiguracji użytkownika |
+| **EJECT** | Krótkie naciśnięcie: drukarka cofa opaskę i wysuwa kartridż. Przytrzymanie przez 6 sekund: wymuszony wysuw bez cofania opaski |
+| **PAUSE/FEED** | W trakcie druku: pauza. W spoczynku: wysuw jednej pustej opaski. Przytrzymanie: tryb konfiguracji użytkownika |
+
+EJECT działa tylko wtedy, gdy drukarka jest bezczynna albo wstrzymana.
 
 ### Znaczenie wzorów świetlnych
 
 | Wzór | Znaczenie |
 |------|-----------|
-| Pierścień zielony (stały) | Drukarka gotowa do pracy |
-| Pierścień zielony (2 mignięcia) | Drukarka wstrzymana (pauza) |
-| Pierścień zielony + Media pomarańczowy | Niski poziom materiału (~20 opasek) |
-| Oba wskaźniki migają pomarańczowo | Brak materiału lub błąd kartridża |
-| Obracające się zielone światło | Transfer danych |
-| Pierścień pomarańczowy (stały) | Alert temperatury |
-| Obracające się żółte światła | Wyłączenie termiczne głowicy |
+| Pierścień stale zielony | Drukarka gotowa do pracy |
+| Pierścień zielony, gaśnie dwa razy, potem świeci dłużej | Pauza – naciśnij PAUSE/FEED, aby wznowić |
+| Pierścień zielony + lampka mediów pomarańczowa | Kończy się materiał (domyślnie zostało 20 opasek) |
+| Pierścień i lampka mediów migają na pomarańczowo | Brak materiału, błąd czujnika albo kartridża. Tak samo drukarka sygnalizuje **otwartą pokrywę lub błąd toru mediów** |
+| Krążące zielone światło | Transfer danych |
+| Krążące pomarańczowe światło | Poprzednia opaska nie została odebrana ze szczeliny – zabierz ją i ponów druk |
+| Pierścień pomarańczowy, gaśnie dwa razy, potem świeci dłużej | Błąd danych albo brak wolnej pamięci |
+| Pierścień stale pomarańczowy | Temperatura wewnątrz drukarki poza zakresem pracy |
+| Żółte światła zapalają się i gasną po kolei | Przegrzana głowica – druk wznowi się sam po ostygnięciu |
+
+### Wskaźnik Wi-Fi (opcja)
+
+| Wzór | Znaczenie |
+|------|-----------|
+| Stale zielony | Połączono z siecią, sygnał mocny |
+| Miga na zielono | Brak połączenia z siecią, sygnał mocny |
+| Stale pomarańczowy | Połączono z siecią, sygnał słaby |
+| Miga na pomarańczowo | Brak połączenia z siecią, sygnał słaby |
+| Wyłączony | Drukarka nie wykrywa sieci |
 
 ### Tryb konfiguracji użytkownika
 
-Przytrzymaj przycisk PAUSE/FEED – wskaźnik będzie migać pomarańczowo co 2 sekundy:
+Przytrzymaj przycisk PAUSE/FEED. Pierścień miga na pomarańczowo w odstępach 2 sekund i za każdym razem dodaje jedno mignięcie:
 
 | Liczba mignięć | Akcja po zwolnieniu przycisku |
 |----------------|-------------------------------|
 | 1 | Drukuje raport konfiguracji |
 | 2 | Drukuje profil czujnika mediów |
-| 3 | Resetuje parametry sieciowe do domyślnych |
-| 4 | Resetuje wszystkie parametry drukarki do domyślnych |
+| 3 | Przywraca domyślne ustawienia serwera wydruku (Ethernet i Wi-Fi) |
+| 4 | Przywraca domyślne ustawienia drukarki |
+
+Po czterech mignięciach drukarka wychodzi z tego trybu i pierścień znów świeci na zielono. Zwolnienie przycisku dopiero wtedy wysuwa jedną opaskę i niczego nie resetuje.
 `
       },
       {
@@ -20593,36 +20612,42 @@ Przytrzymaj przycisk PAUSE/FEED – wskaźnik będzie migać pomarańczowo co 2 
         content: `
 ### O kartridżach Zebra
 
-Kartridże Zebra są zaprojektowane tak, aby maksymalnie uprościć obsługę drukarki:
+- **Sprawdzenie oryginalności** – drukarka przyjmuje tylko kartridże Zebra
+- **Automatyczne ustawienia** – prędkość, ciemność, obszar druku i długość opaski odczytuje z chipa
+- **Kontrola materiału** – drukarka wie, ile opasek zostało
+- **Automatyczne ładowanie** – operator nie dotyka opasek
 
-- **Automatyczna autentykacja** – drukarka weryfikuje oryginalność kartridża
-- **Automatyczne ustawienia** – parametry druku są odczytywane z chipa Smart Card
-- **Brak kontaktu z materiałem** – operator nie dotyka opasek podczas wymiany
-- **Automatyczne ładowanie** – drukarka sama przygotowuje materiał do druku
+Kartridży nie można napełniać ani używać ponownie.
 
 ### Ładowanie kartridża
 
 1. **Włącz drukarkę** – naciśnij przycisk zasilania z tyłu urządzenia
-2. **Poczekaj na inicjalizację** – wskaźniki będą migać, a następnie pokażą pomarańczowy (brak materiału)
-3. **Zorientuj kartridż** – chip Smart Card powinien być skierowany w dół, w stronę drukarki
-4. **Włóż kartridż** – naciśnij w środkowej części aż usłyszysz kliknięcie
-5. **Poczekaj na załadowanie** – drukarka automatycznie załaduje opaskę do pozycji druku
-6. **Gotowe** – pierścień statusu świeci na zielono
+2. **Poczekaj na koniec autotestu** – pierścień i lampka mediów zaczną migać na pomarańczowo, czyli w drukarce nie ma materiału
+3. **Ustaw kartridż** – szczeliną wyjścia opasek do przodu, w stronę panelu sterowania. Chip jest wtedy z tyłu
+4. **Włóż kartridż** i naciśnij go pośrodku, aż usłyszysz kliknięcie
+5. **Poczekaj na załadowanie** – drukarka sama wysunie opaskę do pozycji druku
+6. **Gotowe** – pierścień świeci na zielono, a lampka mediów jest zgaszona
 
-> **Uwaga:** Używaj wyłącznie oryginalnych kartridży Zebra. Kartridże nie mogą być napełniane ani przerabiane.
+> **Uwaga:** Używaj wyłącznie oryginalnych kartridży Zebra. Regenerowane i ponownie napełnione nie będą działać.
 
 ### Wskazówki dotyczące kartridży
 
-- **Nie ciągnij materiału** z kartridża – może to uszkodzić mechanizm
-- **Przechowuj w opakowaniu** aż do użycia
-- **Jeśli materiał wystaje** z kartridża, odetnij go nożyczkami przed włożeniem
-- **Sprawdzaj datę ważności** – materiały termiczne mają określony okres przydatności
+- **Nie otwieraj kartridża** – trwale go uszkodzisz
+- **Nie wyciągaj opasek** z kartridża ani z drukarki, gdy kartridż jest w środku
+- **Jeśli materiał wystaje** z kartridża, odetnij go równo nożyczkami przed włożeniem
+- **Przechowuj w opakowaniu** do chwili użycia, w miejscu czystym, suchym, chłodnym i ciemnym, z dala od chemikaliów
+- **Zużywaj najpierw najstarsze kartridże**, które nie przekroczyły daty ważności
 
 ### Wyjmowanie kartridża
 
-1. Naciśnij przycisk **EJECT**
-2. Drukarka automatycznie wcofa materiał i wysunie kartridż
+1. Naciśnij i od razu puść przycisk **EJECT**
+2. Drukarka cofnie opaskę i wysunie kartridż
 3. Wyjmij kartridż z drukarki
+
+### Zużyte kartridże
+
+- **Z czarnego plastiku** – nie nadają się do zwykłego recyklingu tworzyw; informacje o programie Zebry są na zebra.com/environment
+- **Z jasnoszarego plastiku** – po wyjęciu sprężyny, chipa i resztek opasek można je oddać do recyklingu plastiku. Chip trafia do elektroodpadów
 `
       },
       {
@@ -20630,27 +20655,29 @@ Kartridże Zebra są zaprojektowane tak, aby maksymalnie uprościć obsługę dr
         content: `
 ### Kiedy otwierać pokrywę
 
-Górna pokrywa nie wymaga otwierania podczas normalnej pracy. Otwórz ją w przypadku:
+Podczas normalnej pracy nie trzeba otwierać górnej pokrywy. Otwórz ją w przypadku:
 
-- **Konserwacji** – czyszczenie ścieżki mediów, głowicy i wałka
-- **Rozwiązywania problemów** – kartridż nie może prawidłowo wycofać materiału
-- **Wymuszonego wysunięcia** – po przytrzymaniu EJECT przez 6 sekund
+- **Konserwacji** – czyszczenie ścieżki mediów i czujnika, wymiana głowicy lub wałka
+- **Rozwiązywania problemów** – opaska nie może cofnąć się do kartridża
+- **Wymuszonego wysunięcia** – po przytrzymaniu EJECT przez 6 sekund opaska wystaje z kartridża i trzeba ją uwolnić
 
 ### Otwieranie pokrywy
 
 1. Naciśnij jednocześnie oba przyciski zwalniające pokrywę (po bokach drukarki)
-2. Pokrywa odskoczy częściowo
-3. Podnieś pokrywę do góry i odchyl do tyłu
-4. Uzyskujesz dostęp do głowicy drukującej, wałka i czujników
+2. Pokrywa odskoczy częściowo – to wystarczy, aby wyjąć kartridż z wystającą opaską
+3. Aby dostać się do głowicy, wałka i czujników, podnieś pokrywę do oporu i odchyl ją do tyłu
+
+Zamykając pokrywę, dociśnij oba przednie narożniki, aż zatrzaski klikną.
 
 ### Ręczne wyjmowanie kartridża (bez zasilania)
 
-1. Wyłącz drukarkę i odłącz zasilanie
-2. Obróć drukarkę spodem do góry
-3. Włóż płaski śrubokręt w środkowy otwór na spodzie drukarki
-4. Pchnij języczek zwalniający w kierunku tyłu drukarki
-5. Obróć drukarkę i wyjmij kartridż
-6. Jeśli materiał wystaje, otwórz pokrywę aby go uwolnić
+1. Wyłącz drukarkę i **odłącz ją od zasilania**
+2. Odwróć drukarkę i włóż płaski śrubokręt w środkową szczelinę na spodzie, w jej **przednią połowę** (szczelinę dzieli okrągły otwór)
+3. Pchnij bokiem ostrza ukryty czarny zaczep w stronę tyłu drukarki
+4. Postaw drukarkę i sprawdź, czy kartridż się zwolnił
+5. Jeśli opaska utknęła pod pokrywą, naciśnij oba przyciski zwalniające – pokrywa odskoczy i ją uwolni
+6. Wyjmij kartridż i **odetnij wystającą opaskę równo nożyczkami**, zanim włożysz go ponownie
+7. Dociśnij i zamknij pokrywę
 `
       },
       {
@@ -20658,25 +20685,27 @@ Górna pokrywa nie wymaga otwierania podczas normalnej pracy. Otwórz ją w przy
         content: `
 ### Zalecana strefa druku
 
-Nie wszystkie obszary opaski nadają się do druku. Aby uzyskać optymalne wyniki:
+Nie wszystkie obszary opaski nadają się do druku:
 
 | Parametr | Wartość |
 |----------|---------|
-| Początek strefy druku | 25 mm (1") od krawędzi wiodącej |
+| Początek opaski bez druku | Ok. 25 mm (1") od krawędzi wiodącej – tu leży pozycja zerowa (0,0) |
 | Odległość od krawędzi bocznych | Min. 1,2 mm (0,05") |
-| Strefa nadruku | Zależna od typu i długości opaski |
+| Zalecana strefa nadruku | Część widoczna po zapięciu opaski, zależnie od jej typu i długości |
 
 ### Zalecana pozycja startowa druku
 
-| Typ opaski | Długość | Pozycja startowa od krawędzi wiodącej |
-|------------|---------|---------------------------------------|
+Odległość liczona od krawędzi wiodącej opaski:
+
+| Typ opaski | Długość | Start druku |
+|------------|---------|-------------|
 | Zamknięcie klejone | 279 mm (11") | 114 mm (4,5") |
 | Zamknięcie klejone | 178 mm (7") | 64 mm (2,5") |
 | Zamknięcie klejone | 152 mm (6") | 51 mm (2") |
 | Zamknięcie klipsem | 279 mm (11") | 159 mm (6,25") |
 | Zamknięcie klipsem | 178 mm (7") | 83 mm (3,25") |
 
-> **Uwaga:** Unikaj drukowania na obszarach z otworami, nacięciami lub niepowlekanymi fragmentami opaski.
+> **Uwaga:** Unikaj drukowania na obszarach z otworami na klips, nacięciami i bez powłoki termicznej.
 `
       },
       {
@@ -20684,7 +20713,9 @@ Nie wszystkie obszary opaski nadają się do druku. Aby uzyskać optymalne wynik
         content: `
 ### O funkcji Print Touch
 
-Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposażonym w NFC (Android) przez zbliżenie telefonu do logo Print Touch na obudowie drukarki.
+Zebra Print Touch to **opcja**. Pozwala sparować drukarkę z urządzeniem z Androidem i NFC przez zbliżenie telefonu do logo Print Touch na obudowie.
+
+> **Uwaga:** Według karty katalogowej Zebry drukarki sprzedawane w regionie EMEA, czyli także w Polsce, nie mają Print Touch ani Bluetooth Low Energy. Ten rozdział dotyczy wersji z innych rynków.
 
 ### Dane zakodowane w tagu NFC
 
@@ -20693,7 +20724,7 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 - Adres MAC Bluetooth Classic (jeśli zainstalowany)
 - Adres MAC Wi-Fi (jeśli zainstalowany)
 - Adres MAC Ethernet
-- SKU drukarki (np. ZD42022-D01W01EZ)
+- SKU drukarki
 - Numer seryjny drukarki
 
 ### Zastosowania NFC
@@ -20701,6 +20732,8 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 - Ułatwienie parowania Bluetooth z urządzeniem mobilnym
 - Uruchomienie aplikacji
 - Otwarcie strony internetowej w przeglądarce mobilnej
+
+Jeśli telefon nie reaguje, sprawdź, czy ma włączone NFC.
 `
       },
       {
@@ -20709,37 +20742,42 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 ### Metody dostępu do ustawień
 
 - **Strony WWW serwera wydruku** – przez przeglądarkę internetową
-- **Zebra Setup Utility** – aplikacja Windows
+- **Zebra Setup Utilities** – program dla Windows
 - **Sterownik Zebra Windows**
 - **ZebraNet Bridge** – narzędzie do zarządzania drukarkami
 - **Aplikacje mobilne Link-OS**
 
+Zwykle niczego nie trzeba ustawiać: drukarka dopasowuje się do włożonego kartridża.
+
 ### Dostęp przez stronę WWW
 
-1. Upewnij się, że drukarka jest podłączona do sieci Ethernet
-2. Wydrukuj raport konfiguracji, aby uzyskać adres IP
+1. Połącz drukarkę z siecią przez Ethernet lub Wi-Fi. Komputer musi być w tej samej sieci lokalnej
+2. Wydrukuj raport konfiguracji, aby poznać adres IP
 3. Wpisz adres IP drukarki w przeglądarce
-4. Domyślne dane logowania:
+4. Aby zmienić ustawienia, wybierz **View and Modify Printer Settings** i podaj domyślne dane logowania:
    - **User ID:** admin
    - **Password:** 1234
 
 ### Najczęściej używane ustawienia
 
-| Parametr | Opis | Domyślna wartość |
-|----------|------|------------------|
-| DARKNESS | Ciemność druku | 21 (zakres 0-30) |
+| Parametr | Opis | Wartość domyślna i zakres |
+|----------|------|---------------------------|
+| DARKNESS | Ciemność druku | Zwykle 21, zakres 0–30 |
 | DARKNESS MODE | Tryb ciemności | CARTRIDGE |
-| TEAR OFF | Pozycja odrywania | +000 |
-| LABEL TOP | Pozycja pionowa obrazu | +000 |
-| LEFT POSITION | Pozycja pozioma obrazu | +0000 |
+| TEAR OFF | Pozycja odrywania | 0, zakres 0–120 punktów |
+| LABEL TOP | Pozycja obrazu wzdłuż opaski | 0, zakres 0–120 punktów |
+| LEFT POSITION | Pozycja obrazu w poprzek opaski | 0, zakres od –9999 do 9999 |
+| REPRINT MODE | Ponowny wydruk ostatniej opaski przyciskiem FEED | Wyłączony |
 
 ### Tryby ciemności druku
 
 | Tryb | Opis |
 |------|------|
-| CARTRIDGE | Ciemność ustawiana przez kartridż (domyślne) |
-| USER | Ciemność ustawiana przez użytkownika |
-| RELATIVE | Różnica względem domyślnej wartości kartridża |
+| CARTRIDGE | Wartość z kartridża (domyślnie). Drukarka ignoruje próby zmiany ciemności |
+| USER | Jedna wartość ustawiona przez użytkownika dla wszystkich kartridży |
+| RELATIVE | Stała poprawka dodawana do wartości z każdego kartridża |
+
+Ustawiaj najniższą ciemność, która daje dobry wydruk. Zbyt wysoka rozmazuje kody i szybciej zużywa głowicę.
 `
       },
       {
@@ -20748,21 +20786,25 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 ### Instalacja sterowników (Windows)
 
 1. Pobierz **Zebra Setup Utilities** ze strony zebra.com
-2. Zainstaluj oprogramowanie **PRZED** podłączeniem drukarki
-3. Podłącz drukarkę kablem USB lub przez sieć
-4. Postępuj zgodnie z kreatorem konfiguracji
+2. Zainstaluj program **PRZED** włączeniem drukarki podłączonej do komputera
+3. Wybierz **Install New Printer** i wskaż model
+4. Włącz drukarkę, gdy kreator o to poprosi
 
 ### Połączenie USB
 
-1. Podłącz kabel USB do drukarki
-2. Podłącz drugi koniec do komputera
-3. Windows automatycznie rozpozna drukarkę (jeśli sterowniki są zainstalowane)
+1. **Wyłącz drukarkę**
+2. Podłącz kabel USB do drukarki i do komputera
+3. Włącz drukarkę, gdy kreator instalacji o to poprosi
+
+Najlepiej sprawdza się ekranowany kabel o długości do 1,8 m, prowadzony z dala od przewodów zasilających.
 
 ### Połączenie Ethernet (przewodowe)
 
-1. Podłącz kabel Ethernet (RJ-45) do drukarki
-2. Drukarka automatycznie uzyska adres IP przez DHCP
+1. Podłącz kabel Ethernet (RJ-45, kategoria 5 lub wyższa) do drukarki
+2. Drukarka domyślnie pobiera adres IP z DHCP
 3. Wydrukuj raport konfiguracji, aby poznać adres IP
+
+W sieci zarządzanej administrator powinien nadać drukarce stały adres IP. Przy DHCP adres może się zmienić, gdy drukarka była dłużej wyłączona.
 
 ### Wskaźniki Ethernet
 
@@ -20774,14 +20816,26 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 | Bursztynowa | Połączenie 10 Mbps |
 | Bursztynowa + migająca zielona | Połączenie 10 Mbps z aktywnością |
 
-### Konfiguracja Wi-Fi (opcja)
+### Konfiguracja Wi-Fi (opcja fabryczna)
 
-1. Użyj **Zebra Setup Utilities** > Connectivity Wizard
-2. Wybierz **Wireless** jako typ połączenia
-3. Wprowadź ESSID (nazwę sieci)
-4. Skonfiguruj zabezpieczenia (WPA2, itp.)
-5. Wyślij konfigurację do drukarki
-6. Zrestartuj drukarkę
+Wi-Fi ustawia się kreatorem **Connectivity Wizard**, który jest częścią programu **ZebraNet Bridge Enterprise** (wersja 1.2.5 lub nowsza). Nowszym narzędziem zalecanym przez Zebrę jest Link-OS Profile Manager.
+
+1. Podłącz drukarkę do komputera kablem USB i włącz ją
+2. W ZebraNet Bridge Enterprise wybierz **Tools > Connectivity Wizard**
+3. Wskaż port drukarki, a potem **Wireless** i typ drukarki
+4. Wybierz DHCP albo wpisz stały adres IP, bramę i maskę
+5. Wpisz ESSID (nazwę sieci) i ustaw zabezpieczenia
+6. Kliknij **Finish**, aby wysłać ustawienia do drukarki
+7. Wyłącz drukarkę i włącz ją ponownie
+8. Sprawdź wskaźnik Wi-Fi: stale zielony oznacza połączenie i mocny sygnał
+
+### Bluetooth Classic (opcja fabryczna)
+
+1. Podłącz drukarkę kablem USB i uruchom **Zebra Setup Utilities**
+2. Zaznacz drukarkę i wybierz **Configure Printer Connectivity > Bluetooth**
+3. Włącz Bluetooth, nadaj nazwę i ustaw widoczność
+4. Wyślij ustawienia – drukarka uruchomi się ponownie
+5. Sparuj drukarkę z komputerem i porównaj kod z tym, który wydrukuje drukarka
 `
       },
       {
@@ -20789,9 +20843,9 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
         content: `
 ### Drukowanie raportu konfiguracji
 
-1. Upewnij się, że drukarka jest gotowa (zielony wskaźnik)
+1. Upewnij się, że drukarka jest gotowa (zielony pierścień)
 2. Przytrzymaj przycisk **PAUSE/FEED**
-3. Zwolnij po pierwszym pomarańczowym mignięciu
+3. Zwolnij go od razu po pierwszym pomarańczowym mignięciu
 4. Drukarka wydrukuje raport konfiguracji
 
 ### Zawartość raportu konfiguracji
@@ -20800,14 +20854,16 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 - USB COMM – status połączenia USB
 - BLUETOOTH ADDRESS – adres Bluetooth (jeśli zainstalowany)
 - FIRMWARE – wersja oprogramowania
-- IP ADDRESS – adres IP (dla połączeń sieciowych)
-- MAC ADDRESS – adres fizyczny interfejsu sieciowego
+- IP ADDRESS – adres IP; same zera oznaczają, że drukarka nie ma jeszcze adresu
+- MAC ADDRESS – adres fizyczny aktywnego interfejsu sieciowego
+
+Gdy działa i Ethernet, i Wi-Fi, raport domyślnie pokazuje połączenie przewodowe. Pełną listę ustawień zobaczysz na stronie WWW drukarki.
 
 ### Test druku z Windows
 
-1. Otwórz **Drukarki i urządzenia** w Panelu sterowania
-2. Kliknij prawym przyciskiem na drukarkę Zebra
-3. Wybierz **Właściwości** > **Drukuj stronę testową**
+1. Otwórz **Urządzenia i drukarki** w Panelu sterowania
+2. Kliknij prawym przyciskiem drukarkę Zebra i wybierz **Właściwości drukarki**
+3. Na karcie **Ogólne** kliknij **Drukuj stronę testową**
 `
       },
       {
@@ -20817,42 +20873,83 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
 
 | Element | Częstotliwość |
 |---------|---------------|
-| Ścieżka mediów | Co wymianę kartridża lub w razie problemów z jakością |
-| Głowica drukująca | Co wymianę kartridża |
-| Wałek dociskowy (platen) | Co wymianę kartridża |
-| Czujnik mediów | W razie problemów z wykrywaniem materiału |
-| Styki Smart Card | W razie problemów z rozpoznawaniem kartridża |
+| Ścieżka mediów (z głowicą i wałkiem) | **Co 5 kartridży**, kartą czyszczącą |
+| Czujnik mediów | W razie potrzeby, sprężonym powietrzem |
+| Kartridż i jego chip | W razie potrzeby |
+| Styki czytnika chipa w drukarce | W razie problemów z rozpoznawaniem kartridża |
 | Obudowa zewnętrzna | W razie potrzeby |
+
+Jeśli czyścisz kilka elementów, **ścieżkę mediów zostaw na koniec**.
 
 ### Materiały do czyszczenia
 
-- Karty czyszczące Zebra
-- Waciki bezpyłowe
-- Alkohol izopropylowy (90%+)
-- Ściereczka bezpyłowa
+- Karty czyszczące Zebra (nr 61332M, opakowanie 10 szt.)
+- Alkohol izopropylowy **99%**
+- Bezpyłowe waciki i ściereczki
+- Sprężone powietrze **w puszce** – nie ze sprężarki, która wdmuchuje olej i zanieczyszczenia
 
-### Czyszczenie ścieżki mediów (kartą czyszczącą)
+> **Uwaga:** Nie nasączaj ponownie użytych wacików i ściereczek. Nie przesadzaj z alkoholem, bo nadmiar wydłuża schnięcie i może zaszkodzić elektronice. Przy sprężonym powietrzu chroń oczy.
 
-1. Wyjmij kartridż z drukarki
-2. Włóż kartę czyszczącą do szczeliny kartridża
-3. Naciśnij przycisk PAUSE/FEED aby przeprowadzić kartę
-4. Powtórz 2-3 razy
-5. Poczekaj na wyschnięcie przed włożeniem kartridża
+### Czyszczenie ścieżki mediów kartą czyszczącą
 
-### Czyszczenie głowicy drukującej
+Karta czyści jednocześnie głowicę, wałek i rolkę podającą. Osobne przecieranie głowicy nie jest potrzebne.
 
-> **Ostrzeżenie:** Głowica może być gorąca! Poczekaj na ostygnięcie.
+1. Naciśnij **EJECT** i wyjmij kartridż
+2. **Wyłącz drukarkę**
+3. Naciśnij oba przyciski zwalniające pokrywę – pokrywa odskoczy częściowo
+4. Wyjmij kartę czyszczącą z opakowania
+5. Wsuń kartę **od tyłu drukarki** w szczelinę pod czarnym wspornikiem głowicy, nad szarym korpusem, aż wysunie się z przodu na ok. 6–10 mm
+6. Zamknij pokrywę
+7. Przytrzymaj **EJECT** i **włącz drukarkę**
+8. Trzymaj EJECT ok. 15 sekund, do końca autotestu. Puść, gdy karta zacznie się przesuwać
+9. Czyszczenie jest skończone, gdy karta się zatrzyma i wróci na miejsce. Wyjmij ją i wyrzuć
+10. Odczekaj **ok. 2 minuty**, aż alkohol odparuje
+11. Włóż kartridż
 
-1. Wyłącz drukarkę
-2. Otwórz górną pokrywę
-3. Przetrzyj brązowy pasek elementów grzejnych wacikiem nasączonym alkoholem
-4. Poczekaj aż wyschnie przed zamknięciem pokrywy
+> **Ostrzeżenie:** Karta zawiera łatwopalny alkohol izopropylowy. Trzymaj ją z dala od ognia.
 
-### Czyszczenie styków Smart Card
+### Czyszczenie obudowy
 
-1. Użyj wacika zwilżonego alkoholem
-2. Przetrzyj złote styki czytnika w szczelinie kartridża
-3. Poczekaj aż wyschnie przed włożeniem kartridża
+1. Wyjmij kartridż, wyłącz drukarkę i odłącz zasilacz oraz kable
+2. Odwróć drukarkę nad koszem, aby wypadły luźne zanieczyszczenia, i przedmuchaj komorę kartridża
+3. Przetrzyj obudowę lekko zwilżoną ściereczką (woda z mydłem). Niczego nie wylewaj ani nie rozpylaj na drukarkę
+4. Nie dotykaj wilgotną ściereczką złączy z tyłu, styków czytnika chipa ani rolki podającej w komorze
+5. Poczekaj, aż drukarka całkiem wyschnie, dopiero potem podłącz zasilanie
+
+W placówkach medycznych używaj środków z listy w dokumencie Zebry „Guide to Disinfecting and Cleaning Zebra Healthcare Printers”.
+
+### Czyszczenie kartridża i jego chipa
+
+1. Wyjmij kartridż przyciskiem EJECT
+2. Przetrzyj obudowę kartridża wacikiem lekko zwilżonym alkoholem. Omijaj okienko i szczelinę wyjścia opasek
+3. Na końcu **nowym wacikiem** przetrzyj złote styki chipa z tyłu kartridża
+4. Poczekaj, aż alkohol odparuje
+
+### Czyszczenie styków czytnika w drukarce
+
+1. Wyjmij kartridż, wyłącz drukarkę i odłącz zasilacz
+2. Wacikiem zwilżonym alkoholem przetrzyj złote styki na dole tylnej ściany komory kartridża. Prowadź wacik **tylko pionowo** – ruch w poprzek może uszkodzić styki
+3. Poczekaj, aż alkohol odparuje
+4. Podłącz zasilacz, włącz drukarkę i włóż kartridż
+
+### Czyszczenie czujnika mediów
+
+> **Ostrzeżenie:** Głowica może być gorąca – poczekaj, aż ostygnie. Zdejmij biżuterię i rozładuj ładunki elektrostatyczne, dotykając metalowej płyty z tyłu drukarki.
+
+1. Wyjmij kartridż, wyłącz drukarkę i otwórz górną pokrywę do oporu
+2. Chwyć błyszczącą metalową blaszkę na zespole głowicy i unieś go z drukarki
+3. Przedmuchaj czujniki sprężonym powietrzem z puszki. **Nie używaj wacików** – łatwo uszkodzić elementy
+4. Wstaw głowicę tak, aby jej dwa zaczepy trafiły w szczeliny w ramie, i zamknij pokrywę
+5. Włącz drukarkę i wyczyść ścieżkę mediów kartą
+
+### Wymiana głowicy i wałka
+
+Obie części można wymienić samodzielnie. Głowica jest wrażliwa na ładunki elektrostatyczne, więc potrzebne są opaska antystatyczna i mata. Przed wymianą wyłącz drukarkę, odłącz zasilanie i poczekaj, aż głowica ostygnie.
+
+- **Głowica (nr P1100266-003):** otwórz pokrywę, odłącz zielony przewód uziemiający i dwie wtyczki (lewą i prawą), wyjmij zespół głowicy i podłącz nowy w odwrotnej kolejności
+- **Wałek (nr P1100266-008):** wyjmij zespół głowicy, obróć do góry dwa zielone ramiona po bokach wałka i unieś go. Nowy ustaw kołem zębatym z lewej strony i opuść ramiona
+
+Na koniec wyczyść ścieżkę mediów kartą. Drukarki nie trzeba smarować. Baterię zegara wymienia wyłącznie serwis.
 `
       },
       {
@@ -20860,42 +20957,72 @@ Zebra Print Touch umożliwia sparowanie drukarki z urządzeniem mobilnym wyposa�
         content: `
 ### Alerty i rozwiązania
 
-| Alert | Wskaźniki | Przyczyna | Rozwiązanie |
-|-------|-----------|-----------|-------------|
-| Pokrywa otwarta | Czerwone miganie | Pokrywa nie jest zamknięta | Zamknij pokrywę i naciśnij PAUSE/FEED |
-| Brak materiału | Pomarańczowe miganie | Kartridż pusty lub błąd | Wymień kartridż |
-| Alert temperatury | Pomarańczowy stały | Temp. poza zakresem | Poczekaj na normalizację temperatury |
-| Wyłączenie termiczne | Żółte obracające się | Przegrzanie głowicy | Poczekaj na ostygnięcie |
-| Błąd pamięci | Pomarańczowe 2 mignięcia | Błąd danych lub brak pamięci | Sprawdź format lub zwolnij pamięć |
+| Alert i światła | Przyczyna | Rozwiązanie |
+|-----------------|-----------|-------------|
+| **Pokrywa otwarta lub błąd toru mediów** – pomarańczowe miganie | Pokrywa nie jest domknięta | Dociśnij przednie narożniki pokrywy, aż klikną, i naciśnij PAUSE/FEED |
+| **Brak materiału w trakcie druku** – pomarańczowe miganie | Kartridż jest pusty | Włóż nowy kartridż |
+| **Brak materiału po włożeniu, opaska się nie przesuwa** – pomarańczowe miganie | Pusty lub uszkodzony kartridż, brudny chip albo styki czytnika | Wyczyść chip, spróbuj innego kartridża, potem wyczyść styki czytnika |
+| **Brak materiału po włożeniu, opaska się przesuwa** – pomarańczowe miganie | Brudny czujnik mediów albo kartridż regenerowany | Wyczyść czujnik, użyj oryginalnego kartridża Zebra |
+| **Alert temperatury** – pomarańczowy stały | Otoczenie za ciepłe lub za zimne, zasłonięte otwory | Przestaw drukarkę w miejsce o temperaturze pokojowej i poczekaj |
+| **Wyłączenie termiczne głowicy** – żółte światła po kolei | Dużo wydruków w krótkim czasie albo gorące otoczenie | Poczekaj – druk wznowi się sam |
+| **Nieodebrana opaska** – krążące pomarańczowe światło | Opaska została w szczelinie | Zabierz opaskę i ponów druk |
+| **Błąd danych lub pamięci** – pomarańczowy, dwa zgaśnięcia | Błąd w formacie albo brak pamięci | Popraw format, usuń zbędne grafiki i czcionki |
+
+Jeśli alert temperatury nie znika w normalnych warunkach, przytrzymaj przycisk zasilania przez 5 sekund, poczekaj na pełne wyłączenie i włącz drukarkę. Gdy to nie pomoże, potrzebny jest serwis.
 
 ### Problemy z jakością druku
 
 | Problem | Przyczyna | Rozwiązanie |
 |---------|-----------|-------------|
-| Słaby/wyblakły druk | Brudna głowica | Wyczyść głowicę |
-| | Zbyt niska ciemność | Zwiększ ciemność (tryb USER) |
-| Brakujące fragmenty | Uszkodzona głowica | Wymień głowicę |
-| | Zanieczyszczenia | Wyczyść ścieżkę mediów |
-| Zniekształcony wydruk | Błąd komunikacji | Sprawdź kable i ustawienia |
-| Ciemny wydruk | Wysoka temp./wilgotność | Zmniejsz ciemność |
+| Słaby lub nierówny wydruk | Brudna głowica lub wałek | Wyczyść ścieżkę mediów kartą |
+| | Zużyty wałek lub głowica | Wymień zużytą część |
+| | Niewłaściwy zasilacz | Użyj zasilacza dostarczonego z drukarką |
+| | Za niska ciemność w trybie USER lub RELATIVE | Wróć do trybu CARTRIDGE |
+| Wydruk za ciemny | Wysoka temperatura i wilgotność | Włącz tryb USER lub RELATIVE i zmniejsz ciemność |
+| Brak druku na początku opaski | Pierwsze 25 mm nie jest zadrukowywane | Przesuń projekt do strefy druku |
+| Miejscowe braki w druku | Otwory, nacięcia lub brak powłoki | Przesuń projekt do strefy druku |
+| Zły rozmiar lub pływający start druku | Czujnik nie widzi znaczników | Wydrukuj profil czujnika (2 mignięcia) i wyczyść czujnik |
+| | Ślizgający się wałek | Wyczyść ścieżkę mediów, w razie potrzeby wymień wałek |
 
 ### Problemy z kartridżem
 
+Kartridże są dwojakiego rodzaju: starsze **czarne** i nowsze **jasne, nadające się do recyklingu**. Sami naprawisz tylko jasne.
+
 | Problem | Rozwiązanie |
 |---------|-------------|
-| Kartridż nie jest rozpoznawany | Wyczyść styki Smart Card |
-| | Sprawdź czy kartridż jest oryginalny Zebra |
-| Materiał wciąga się do kartridża | Otwórz kartridż i wyciągnij materiał |
-| Chip odłączył się od kartridża | Wciśnij chip z powrotem i zamknij zatrzaski |
-| Kartridż nie wysuwa się | Użyj ręcznego wysuwu (śrubokręt) |
+| Kartridż nie jest rozpoznawany | Wyczyść chip kartridża, potem styki czytnika. Sprawdź, czy kartridż jest oryginalny |
+| Opaska schowała się w kartridżu | **Jasny:** wciśnij zaczep szpuli, aby obracała się swobodnie, i kręć nią, aż koniec opaski będzie przy wyjściu. Podnieś zaczepy kartridża, aby otworzyć szczelinę, i przepchnij opaskę śrubokrętem. **Czarny:** wymień kartridż u dostawcy |
+| Chip odpadł od kartridża | **Jasny:** otwórz zatrzaski wokół chipa, wciśnij chip na miejsce i zamknij zatrzaski. **Czarny:** nie da się go naprawić samodzielnie |
 
-### Przywracanie ustawień fabrycznych
+### Kartridż się nie wysuwa
 
-**Ustawienia sieciowe:**
-Przytrzymaj PAUSE/FEED - zwolnij po 3 pomarańczowych mignięciach
+1. Wyłącz i włącz drukarkę. Gdy będzie gotowa, naciśnij **EJECT**
+2. Przytrzymaj **EJECT przez 6 sekund** (wymuszony wysuw). Potem otwórz pokrywę, wyjmij kartridż i odetnij wystającą opaskę
+3. Wyłącz drukarkę, odłącz ją od zasilania i wyjmij kartridż ręcznie – opis w rozdziale 5
 
-**Wszystkie ustawienia:**
-Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
+Jeśli z innym kartridżem problem się powtarza, drukarka wymaga serwisu.
+
+### Problemy z siecią i danymi
+
+| Problem | Rozwiązanie |
+|---------|-------------|
+| Adres IP się zmienia | Ustaw stały adres: protokół IP na PERMANENT, potem adres, maskę i bramę, i zresetuj sieć |
+| Brak adresu IP z Ethernetu | Sprawdź oba końce kabla i ustawienie protokołu IP (zwykle DHCP) |
+| Brak połączenia z Wi-Fi | Sprawdź ESSID i zabezpieczenia, potem zresetuj sieć |
+| Drukarka nie odbiera zadania (brak krążącego zielonego światła) | Sprawdź sterownik i ustawienia połączenia |
+| Drukarka odbiera dane, ale nie drukuje | Sprawdź format ZPL oraz znaki prefiksu i separatora |
+| Ustawienia znikają po wyłączeniu | Zapisz je poleceniem ZPL ^JUS |
+| Wszystkie wskaźniki świecą i drukarka nie reaguje | Przywróć ustawienia fabryczne, wgraj ponownie firmware, a jeśli to nie pomoże – oddaj drukarkę do serwisu |
+
+### Przywracanie ustawień domyślnych
+
+**Ustawienia sieciowe (Ethernet i Wi-Fi):**
+Przytrzymaj PAUSE/FEED i zwolnij po 3 pomarańczowych mignięciach
+
+**Ustawienia drukarki:**
+Przytrzymaj PAUSE/FEED i zwolnij po 4 pomarańczowych mignięciach
+
+> **Uwaga:** Reset kasuje wprowadzone ręcznie ustawienia. Zanotuj je wcześniej, zwłaszcza adres IP i dane sieci Wi-Fi.
 `
       },
       {
@@ -20904,21 +21031,33 @@ Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
 ### Zastosowania portu USB Host
 
 - **Aktualizacja firmware** – z pendrive'a
-- **Transfer plików** – kopiowanie formatów, czcionek, grafik
-- **Urządzenia wejściowe** – podłączenie klawiatury lub skanera
+- **Transfer plików** – formaty, czcionki, grafiki
+- **Urządzenia wejściowe** – klawiatura, skaner lub waga o małym poborze prądu
 
 ### Aktualizacja firmware przez USB
 
 1. Na pendrive'ie utwórz folder **Zebra** z podfolderami:
-   - /appl (firmware)
-   - /commands (polecenia)
-   - /files (pliki)
-2. Umieść plik firmware w folderze /appl
-3. Włóż pendrive do portu USB Host
-4. Drukarka automatycznie zaktualizuje firmware
-5. Po restarcie wydrukuj raport konfiguracji
+   - appl (firmware)
+   - commands (polecenia)
+   - files (pliki)
+2. Umieść plik firmware w folderze appl
+3. Włóż do drukarki kartridż z opaskami
+4. Włóż pendrive do portu USB Host
+5. Jeśli wersja na pendrive'ie jest inna niż w drukarce, zacznie się wgrywanie: po pierścieniu krąży zielone światło, a potem drukarka uruchomi się ponownie. **Nie wyłączaj jej w tym czasie**
+6. Gdy pierścień świeci stale na zielono, wydrukuj raport konfiguracji i sprawdź wersję firmware
+7. Wyjmij pendrive
 
-> **Uwaga:** Pendrive musi być sformatowany w systemie FAT. Maksymalna pojemność: 1 TB.
+> **Uwaga:** Pendrive musi mieć system plików FAT i pojemność do 1 TB. Nazwy plików: od 1 do 16 liter i cyfr, bez polskich znaków. Zamiast podkreślnika używaj kropki.
+
+### Tryb wymuszonego pobierania firmware
+
+Przydaje się, gdy zwykła aktualizacja się nie udaje.
+
+1. Wyłącz drukarkę
+2. Przytrzymaj **PAUSE/FEED** i włącz drukarkę
+3. Gdy pierścień przez 3 sekundy szybko miga na żółto i pomarańczowo, puść przycisk
+4. Pierścień na przemian zielony i pomarańczowy oznacza gotowość do wgrania firmware dowolnym połączeniem
+5. Gdy pierścień świeci w połowie na pomarańczowo i w połowie na zielono, trwa zapis do pamięci. **Nie odłączaj zasilania**
 `
       },
       {
@@ -20928,10 +21067,11 @@ Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
 
 | Parametr | Wartość |
 |----------|---------|
-| Szerokość | 121 mm (4,8") |
-| Głębokość | 238 mm (9,4") |
-| Wysokość | 170 mm (6,7") |
-| Waga | ~1,6 kg (bez kartridża) |
+| Szerokość | 127 mm (5") |
+| Głębokość | 242 mm (9,5") |
+| Wysokość | 178 mm (7") |
+| Miejsce nad drukarką na kartridż | 153 mm (6") |
+| Waga | 1,4 kg (3,1 lb) |
 
 ### Druk
 
@@ -20939,8 +21079,11 @@ Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
 |----------|---------|
 | Technologia druku | Termiczny bezpośredni |
 | Rozdzielczość | 300 dpi (12 punktów/mm) |
-| Szerokość druku | Określona przez kartridż |
-| Prędkość druku | Określona przez kartridż |
+| Szerokość opaski | 19,05 / 25,4 / 30,16 mm |
+| Długość druku | 76–558 mm |
+| Maks. prędkość, opaski medyczne | 51 mm/s (2"/s) |
+| Maks. prędkość, Z-Band Fun i Splash | 102 mm/s (4"/s) |
+| Języki programowania | ZPL, ZPL II, XML |
 
 ### Pamięć
 
@@ -20949,35 +21092,42 @@ Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
 | RAM | 256 MB |
 | Flash | 512 MB |
 
-### Łączność (standard)
+### Łączność
 
 | Parametr | Wartość |
 |----------|---------|
-| USB 2.0 | Tak |
-| Ethernet | 10/100 Base-T (RJ-45) |
-| USB Host | Tak |
+| USB 2.0 | Standard |
+| USB Host | Standard |
+| Ethernet 10/100 (RJ-45) | Standard |
+| Wi-Fi 802.11ac | Opcja fabryczna |
+| Bluetooth Classic 4.1 | Opcja fabryczna, razem z Wi-Fi |
+| Bluetooth Low Energy | Niedostępny w regionie EMEA |
+| NFC (Zebra Print Touch) | Niedostępny w regionie EMEA |
 
-### Łączność (opcja fabryczna)
+### Zasilanie
 
 | Parametr | Wartość |
 |----------|---------|
-| Wi-Fi | 802.11ac |
-| Bluetooth Classic | 4.1 (kompatybilny z 3.0) |
-| Bluetooth Low Energy | BTLE (do konfiguracji) |
-| NFC | Zebra Print Touch |
+| Zasilacz | Zewnętrzny, 100–240 V AC, 50–60 Hz, 70 W |
+| Wejście drukarki | 24 V DC |
 
 ### Środowisko
 
 | Tryb | Temperatura | Wilgotność |
 |------|-------------|------------|
-| Praca | 0°C do +40°C | 20-85% bez kondensacji |
-| Przechowywanie | -40°C do +60°C | 5-85% bez kondensacji |
+| Praca drukarki | 0°C do +40°C | 20-85% bez kondensacji |
+| Przechowywanie drukarki | -40°C do +60°C | 5-85% bez kondensacji |
+| Przechowywanie kartridży | 0°C do +21°C | 35-50% bez kondensacji |
+
+Nowsza karta katalogowa ZD510-HC podaje dla pracy drukarki zakres od 4,4°C do 40°C.
 
 ### Certyfikaty
 
-- FCC Class B
-- CE
-- Zasilacz z certyfikatem medycznym
+- CE, EN 55032 klasa B, EN 55024
+- FCC Part 15 klasa B
+- IEC 60950-1 i IEC 62368-1 (bezpieczeństwo)
+- IEC 60601-1 (zasilacz)
+- ENERGY STAR
 `
       },
       {
@@ -20985,51 +21135,59 @@ Przytrzymaj PAUSE/FEED - zwolnij po 4 pomarańczowych mignięciach
         content: `
 ### Czym jest drukarka ZD510?
 
-**Odpowiedź:** Zebra ZD510 to specjalistyczna **drukarka opasek identyfikacyjnych na nadgarstek** dla służby zdrowia. Wykorzystuje system kartridżów z automatycznym ładowaniem i kalibracją.
+**Odpowiedź:** Zebra ZD510 (ZD510-HC) to **drukarka opasek identyfikacyjnych na nadgarstek**. Pracuje na kartridżach, które sama ładuje i z których odczytuje ustawienia druku.
 
 ### Do czego służy drukarka ZD510?
 
-**Odpowiedź:** ZD510 służy do drukowania **opasek identyfikacyjnych** dla pacjentów w szpitalach, laboratoriach, centrach krwiodawstwa, na izbach przyjęć i oddziałach noworodkowych.
+**Odpowiedź:** Do drukowania **opasek pacjentów** w szpitalach i na izbach przyjęć – dla dorosłych, dzieci i noworodków. Z opaskami Z-Band Fun i Splash drukuje też opaski wstępu, np. do parków wodnych i na imprezy.
 
 ### Jak załadować kartridż do ZD510?
 
-**Odpowiedź:** Włącz drukarkę, zorientuj kartridż (chip Smart Card w dół), włóż kartridż i naciśnij aż kliknie. Drukarka **automatycznie załaduje** materiał. Zielony wskaźnik = gotowość.
+**Odpowiedź:** Włącz drukarkę i ustaw kartridż **szczeliną wyjścia opasek do przodu**, w stronę panelu. Włóż go i naciśnij pośrodku, aż kliknie. Drukarka sama załaduje opaskę, a zielony pierścień oznacza gotowość.
 
 ### Czy mogę używać kartridży innych producentów?
 
-**Odpowiedź:** **Nie.** ZD510 wymaga oryginalnych kartridży Zebra. Drukarka automatycznie weryfikuje oryginalność kartridża przez chip Smart Card.
+**Odpowiedź:** **Nie.** ZD510 przyjmuje tylko oryginalne kartridże Zebra i sprawdza je po chipie. Regenerowane i ponownie napełnione nie zadziałają.
 
 ### Jak wydrukować raport konfiguracji?
 
-**Odpowiedź:** Przytrzymaj **PAUSE/FEED** i zwolnij po **pierwszym pomarańczowym mignięciu**. Raport zawiera adres IP, MAC, wersję firmware.
+**Odpowiedź:** Przytrzymaj **PAUSE/FEED** i zwolnij po **pierwszym pomarańczowym mignięciu**. Raport zawiera adres IP, MAC i wersję firmware.
 
 ### Co oznacza pomarańczowe miganie?
 
-**Odpowiedź:** Pomarańczowe miganie oznacza **brak materiału** lub **błąd kartridża**. Wymień lub ponownie włóż kartridż.
+**Odpowiedź:** Najczęściej **brak materiału** albo **błąd kartridża**. Tak samo drukarka sygnalizuje **niedomkniętą pokrywę**. Dociśnij pokrywę i naciśnij PAUSE/FEED, a jeśli miga dalej, włóż inny kartridż.
 
 ### Jak wyczyścić drukarkę ZD510?
 
-**Odpowiedź:** Używaj **kart czyszczących Zebra** – włóż kartę w szczelinę kartridża i naciśnij PAUSE/FEED. Do głowicy używaj wacików z alkoholem izopropylowym (90%+).
+**Odpowiedź:** **Co 5 kartridży** kartą czyszczącą Zebra. Wyjmij kartridż i wyłącz drukarkę. Uchyl pokrywę, wsuń kartę od tyłu pod głowicę i zamknij pokrywę. Przytrzymaj **EJECT** i włącz drukarkę, a po ok. 15 sekundach, gdy karta ruszy, puść przycisk. Przed włożeniem kartridża odczekaj 2 minuty.
 
 ### Jak zresetować drukarkę do ustawień fabrycznych?
 
-**Odpowiedź:** Przytrzymaj **PAUSE/FEED** i zwolnij po **4 pomarańczowych mignięciach** (reset wszystkich ustawień) lub po 3 mignięciach (reset sieci).
+**Odpowiedź:** Przytrzymaj **PAUSE/FEED** i zwolnij po **4 pomarańczowych mignięciach** (ustawienia drukarki) albo po **3 mignięciach** (ustawienia sieci).
 
 ### Czy ZD510 ma certyfikat medyczny?
 
-**Odpowiedź:** Tak, **zasilacz ZD510 ma certyfikat medyczny**. Obudowa jest odporna na środki dezynfekujące stosowane w placówkach medycznych.
+**Odpowiedź:** Normę medyczną IEC 60601-1 spełnia **zasilacz**, nie cała drukarka. Obudowa jest przystosowana do dezynfekcji środkami używanymi w szpitalach.
 
 ### Jak wyjąć zacięty kartridż?
 
-**Odpowiedź:** Przytrzymaj **EJECT przez 6 sekund** (wymuszony wysuw). Jeśli nie pomoże – obróć drukarkę spodem do góry i użyj śrubokręta w środkowym otworze.
+**Odpowiedź:** Najpierw wyłącz i włącz drukarkę, a potem naciśnij EJECT. Jeśli to nie pomoże, przytrzymaj **EJECT przez 6 sekund**, otwórz pokrywę i odetnij wystającą opaskę nożyczkami. W ostateczności **wyłącz drukarkę, odłącz ją od zasilania** i zwolnij kartridż płaskim śrubokrętem przez środkową szczelinę na spodzie.
+
+### Opaska schowała się w kartridżu – co zrobić?
+
+**Odpowiedź:** Jasny kartridż można naprawić: obracaj szpulę, aż koniec opaski będzie przy wyjściu, i przepchnij go śrubokrętem przez szczelinę (kolejne kroki są w rozdziale o rozwiązywaniu problemów). Czarny trzeba wymienić u dostawcy. Nie ciągnij opaski na siłę.
 
 ### Jak skonfigurować Wi-Fi w ZD510?
 
-**Odpowiedź:** Użyj **Zebra Setup Utilities** > Connectivity Wizard > Wireless. Wprowadź ESSID i ustawienia zabezpieczeń, wyślij konfigurację i zrestartuj drukarkę.
+**Odpowiedź:** Jeśli drukarka ma fabryczną opcję Wi-Fi, użyj programu **ZebraNet Bridge Enterprise** > Tools > Connectivity Wizard > Wireless. Wpisz ESSID i zabezpieczenia, wyślij ustawienia, a potem wyłącz i włącz drukarkę.
+
+### Czy ZD510 ma Bluetooth i NFC?
+
+**Odpowiedź:** Bluetooth Classic 4.1 jest opcją fabryczną razem z Wi-Fi. Bluetooth Low Energy i NFC (Print Touch) według karty katalogowej Zebry **nie są dostępne w regionie EMEA**, czyli także w Polsce.
 
 ### Gdzie na opasce drukować?
 
-**Odpowiedź:** Zacznij druk **min. 25 mm od krawędzi wiodącej**. Unikaj obszarów z otworami, nacięciami i niepowlekanymi fragmentami. Zachowaj min. 1,2 mm od krawędzi bocznych.
+**Odpowiedź:** Pierwsze **25 mm od krawędzi wiodącej** nie nadaje się do druku. Zachowaj min. 1,2 mm od krawędzi bocznych i omijaj otwory oraz nacięcia. Zalecane miejsce startu zależy od opaski, np. 114 mm dla klejonej o długości 279 mm.
 `
       }
     ]
