@@ -93,7 +93,7 @@ Na wersję ZD510 trzeba: nowych zdań 1, 10 i 13, napisu „ZD510-HC” na model
 
 **Ekran końcowy (od 1:38):** lewa połowa: subskrypcja + serwis online 8sGEOWW19oI + playlista „Zebra HC100 i ZD510-HC”.
 **Playlisty:** Zebra HC100 i ZD510-HC (PLEIz95PYI7EA), Drukarka Zebra drukuje źle? (PLBfeXkZJ6KdE), Czyszczenie i konserwacja (PLJGxHYQG3Xg8).
-**Na blogu (do zrobienia):** osadzić pod „TL;DR — Serwis Zebra HC100 w pigułce” (rozbieżności już poprawione).
+**Na blogu:** osadzony 19.12.2026 we wpisie serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa pod tabelą „TL;DR — Serwis Zebra HC100 w pigułce”, z linkiem do playlisty PLEIz95PYI7EA (kadr: `public/wideo/serwis-zebra-hc100.jpg`).
 
 ## Dźwięk
 

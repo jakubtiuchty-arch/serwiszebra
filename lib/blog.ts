@@ -34825,12 +34825,21 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
     excerpt: 'Kompletny przewodnik serwisowy drukarki opasek identyfikacyjnych Zebra HC100. Diagnostyka diod LED, problemy z kasetą mediów, wymiana głowicy termicznej (61330M), wymiana wałka dociskowego (61331M), czyszczenie i styki kasety. Czym HC100 różni się od następcy ZD510-HC. Cennik napraw, diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa.webp',
     coverImageAlt: 'Serwis drukarki opasek identyfikacyjnych Zebra HC100 — profesjonalna diagnostyka, wymiana głowicy, czyszczenie i naprawa',
+    filmy: [{
+      youtubeId: 'sr-lzUn_16o',
+      tytul: 'Zebra HC100: 7 najczęstszych usterek drukarki opasek – co zrobisz sam',
+      opis: 'Animowany poradnik serwis-zebry.pl: siedem najczęstszych usterek drukarki opasek Zebra HC100 (miga na pomarańczowo, kaseta nie wychodzi, opaska wystaje z kasety, blady wydruk, ucięty początek tekstu, pomarańczowe światło wiruje albo świeci bez przerwy), znaczenie pierścienia wokół przycisków i małej diody, czyszczenie styków i głowicy kartą 61332M oraz kiedy potrzebny jest serwis.',
+      kadr: '/wideo/serwis-zebra-hc100.jpg',
+      czas: 'PT1M44S',
+      dodano: '2026-12-19T19:21:37+01:00',
+      podpis: 'Film: 7 najczęstszych usterek drukarki opasek Zebra HC100 i co zrobisz sam (1:44).',
+    }],
     author: {
       name: 'Krzysztof Wójcik',
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-09',
-    updatedAt: '2026-12-19', // diody, wysuwanie kasety i czyszczenie według instrukcji Zebry (61207L-003, 61311L-001), różnice HC100 / ZD510-HC według karty i instrukcji ZD510
+    updatedAt: '2026-12-19', // diody, wysuwanie kasety i czyszczenie według instrukcji Zebry (61207L-003, 61311L-001), różnice HC100 / ZD510-HC według karty i instrukcji ZD510, film sr-lzUn_16o
     readingTime: 18,
     deviceType: 'drukarki',
     subDeviceType: 'opasek',
@@ -34913,6 +34922,10 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
 | **Zużyty wałek dociskowy** | Nierówny docisk | ❌ Serwis | od 400 zł |
 | **Uszkodzona płyta główna** | Drukarka nie startuje | ❌ Serwis | od 700 zł |
 | **Uszkodzony czytnik smart card** | Żadna kaseta nie działa | ❌ Serwis | od 400 zł |
+
+Wolisz instrukcję na wideo (1:44)? W filmie pokazujemy siedem najczęstszych usterek HC100 i co zrobić po kolei. Każda usterka ma też osobny, krótki film, także dla ZD510-HC: [playlista o drukarkach opasek](https://www.youtube.com/playlist?list=PLEIz95PYI7EA).
+
+{{film:sr-lzUn_16o}}
 
 > **💡 Wskazówka:** HC100 została wycofana ze sprzedaży (EMEA: styczeń 2019), ale **kasety z opaskami są nadal produkowane** i kompatybilne z następcą ZD510-HC. Części zamienne również są dostępne.
 
