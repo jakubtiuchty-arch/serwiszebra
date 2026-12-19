@@ -1,0 +1,35 @@
+Drukarka opasek Zebra HC100 miga na pomarańczowo i nie drukuje? Stan drukarki pokazuje pierścień wokół przycisków i mała dioda nad nim. Gdy migają oba, kłopot jest z kasetą: sprawdź okienko z boku, potem wyczyść złote styki. Kaseta nie wychodzi? Wyłącz i włącz drukarkę, a w ostateczności przytrzymaj EJECT przez 6 sekund, aż pierścień zacznie migać na żółto. Wszystkie kroki według instrukcji Zebry (HC100 User Guide).
+
+Co znaczą światła HC100:
+• zielony pierścień: drukarka gotowa,
+• zielony pierścień i pomarańczowa dioda: w kasecie zostało ok. 20 opasek,
+• pierścień i dioda migają na pomarańczowo: kłopot z kasetą (pusta, brudne styki, zacięta opaska),
+• miga sam pierścień: sprawdź też, czy górna pokrywa jest zamknięta,
+• pomarańczowy wiruje: oderwij gotową opaskę, która wisi z drukarki,
+• pomarańczowy świeci stale: głowica albo silnik mają złą temperaturę, poczekaj kilka minut.
+
+⚠️ Opaski wystającej z kasety nigdy nie ciągnij – uszkodzisz kasetę. Obetnij ją nożyczkami równo z krawędzią.
+⚠️ Przed czyszczeniem styków wyłącz drukarkę i odłącz zasilacz. Piny w gnieździe przecieraj tylko w pionie, alkoholem izopropylowym min. 90%.
+⚠️ Głowica może być gorąca – zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Czyszczenie kartą czyszczącą 61332M: wyjmij kasetę, wyłącz drukarkę, wsuń kartę tak, żeby z przodu wystawało ok. 6 mm, zamknij pokrywę, przytrzymaj EJECT i włącz drukarkę. Trzymaj ok. 15 sekund i puść, gdy karta zacznie się przesuwać. Zebra zaleca czyszczenie po każdej kasecie, a pinów w gnieździe po każdych pięciu.
+
+Zebra zakończyła wsparcie HC100 w Europie 28.02.2022. Następcą jest ZD510-HC i według Zebry działa z kasetami, które masz do HC100.
+
+📖 Pełny poradnik: diagnostyka i naprawa Zebra HC100:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Zebra HC100 miga na pomarańczowo
+0:13 Kłopot z kasetą i brudne styki
+0:33 Opaska wisi z drukarki lub wystaje z kasety
+0:46 Kaseta nie wychodzi: EJECT przez 6 sekund
+0:59 Blady wydruk: karta czyszcząca
+1:10 Ucięty tekst i stały pomarańczowy
+1:23 Kiedy potrzebny jest serwis
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i filmów Zebry. Dane na opaskach są przykładowe.
+
+#Zebra #HC100 #drukarkaopasek

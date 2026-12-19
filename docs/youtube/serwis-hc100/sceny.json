@@ -1,0 +1,101 @@
+{
+  "tytul": "Zebra HC100 miga na pomarańczowo i nie drukuje – co zrobisz sam, a kiedy serwis",
+  "uwagi": "Film na podstawie wpisu /blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa (Jakub 19.12.2026), reżyseria według skilla cinetic-studio. Fakty z instrukcji Zebry HC100 User Guide 61207L-003 i oficjalnych filmów Zebry. Lektor ElevenLabs Piotr, eleven_v4, tempo 1,25×.",
+  "koniec": 103.0,
+  "sceny": [
+    {
+      "od": 0.0,
+      "do": 4.5,
+      "tekst": "Czy twoja drukarka opasek Zebra HC100 miga na pomarańczowo i nie drukuje?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.95
+    },
+    {
+      "od": 4.5,
+      "do": 13.0,
+      "tekst": "Spójrz na pierścień wokół przycisków. Zielony oznacza, że drukarka jest gotowa. Pomarańczowa dioda nad nim: w kasecie zostało około dwudziestu opasek.",
+      "tekstOd": 4.8,
+      "tekstDo": 12.65
+    },
+    {
+      "od": 13.0,
+      "do": 22.0,
+      "tekst": "Miga i dioda, i pierścień? To kłopot z kasetą. Naciśnij przycisk wysuwania, wyjmij ją i zajrzyj do okienka z boku. Pusta? Włóż nową.",
+      "tekstOd": 13.3,
+      "tekstDo": 21.78
+    },
+    {
+      "od": 22.0,
+      "do": 33.0,
+      "tekst": "Są w niej opaski? Wyłącz drukarkę, odłącz zasilacz i przetrzyj alkoholem izopropylowym złote styki: z tyłu kasety i w gnieździe. W gnieździe tylko ruchem góra-dół, żeby nie uszkodzić pinów.",
+      "tekstOd": 22.3,
+      "tekstDo": 32.62
+    },
+    {
+      "od": 33.0,
+      "do": 38.5,
+      "tekst": "Pierścień wiruje na pomarańczowo? Oderwij gotową opaskę, która wisi z drukarki, i spróbuj jeszcze raz.",
+      "tekstOd": 33.3,
+      "tekstDo": 38.25
+    },
+    {
+      "od": 38.5,
+      "do": 46.0,
+      "tekst": "Opaska wystaje z samej kasety? Nigdy za nią nie ciągnij, bo uszkodzisz kasetę. Obetnij ją równo z krawędzią i włóż kasetę z powrotem.",
+      "tekstOd": 38.8,
+      "tekstDo": 45.76
+    },
+    {
+      "od": 46.0,
+      "do": 51.0,
+      "tekst": "Kaseta nie wychodzi? Wyłącz i włącz drukarkę, a potem naciśnij wysuwanie jeszcze raz.",
+      "tekstOd": 46.3,
+      "tekstDo": 50.75
+    },
+    {
+      "od": 51.0,
+      "do": 59.0,
+      "tekst": "Nadal nic? Przytrzymaj przycisk przez sześć sekund. Gdy pierścień zacznie migać na żółto, puść przycisk, otwórz pokrywę i uwolnij opaskę.",
+      "tekstOd": 51.3,
+      "tekstDo": 58.62
+    },
+    {
+      "od": 59.0,
+      "do": 70.0,
+      "tekst": "Wydruk jest blady? Czas wyczyścić głowicę. Wyjmij kasetę, wyłącz drukarkę, wsuń kartę czyszczącą i zamknij pokrywę. Trzymając przycisk wysuwania, włącz drukarkę. Puść, gdy karta ruszy.",
+      "tekstOd": 59.3,
+      "tekstDo": 69.73
+    },
+    {
+      "od": 70.0,
+      "do": 77.0,
+      "tekst": "Brakuje początku tekstu? Na pierwszych dwóch i pół centymetra opaski HC100 nie drukuje. Przesuń projekt dalej od krawędzi.",
+      "tekstOd": 70.3,
+      "tekstDo": 76.8
+    },
+    {
+      "od": 77.0,
+      "do": 83.5,
+      "tekst": "Pierścień świeci na pomarańczowo bez przerwy? Głowica albo silnik mają złą temperaturę. Poczekaj kilka minut.",
+      "tekstOd": 77.3,
+      "tekstDo": 82.81
+    },
+    {
+      "od": 83.5,
+      "do": 90.0,
+      "tekst": "Nie działa żadna kaseta, głowica jest zużyta albo drukarka w ogóle się nie włącza? Wtedy potrzebny jest serwis.",
+      "tekstOd": 83.8,
+      "tekstDo": 89.42
+    },
+    {
+      "od": 90.0,
+      "do": 103.0,
+      "tekst": "Zebra zakończyła wsparcie HC100, ale my nadal ją naprawiamy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 90.3,
+      "tekstDo": 97.62
+    }
+  ],
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

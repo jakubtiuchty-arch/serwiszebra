@@ -5,6 +5,9 @@ import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
 import { Tc201Reklama } from './tc201/Tc201Reklama'
 import tc201Reklama from '../../docs/youtube/tc201-reklama/sceny.json'
 import { Tc22Produkt } from './tc22/Tc22Produkt'
+import { Hc100Film } from './hc100/Film'
+import hc100 from '../../docs/youtube/serwis-hc100/sceny.json'
+import hc100Slowa from '../../docs/youtube/serwis-hc100/slowa.json'
 import tc22Produkt from '../../docs/youtube/tc22-produkt/sceny.json'
 import tc22Slowa from '../../docs/youtube/tc22-produkt/slowa.json'
 import film01 from '../../docs/youtube/01-skaner-enter-tab/sceny.json'
@@ -110,6 +113,16 @@ export const Root: React.FC = () => (
       width={1920}
       height={1080}
       defaultProps={{ dane: tc22Produkt, slowa: tc22Slowa, lektor: 'tc22-produkt/lektor.mp3', muzyka: 'tc22-produkt/muzyka.mp3' }}
+    />
+    {/* Serwis drukarki opasek Zebra HC100: model 3D w three.js, reżyseria według skilla cinetic-studio. Render z --gl=angle */}
+    <Composition
+      id="Serwis-HC100"
+      component={Hc100Film}
+      durationInFrames={Math.max(1, Math.round(hc100.koniec * 60))}
+      fps={60}
+      width={1920}
+      height={1080}
+      defaultProps={{ dane: hc100, slowa: hc100Slowa, lektor: 'serwis-hc100/lektor.mp3', muzyka: 'serwis-hc100/muzyka.mp3', probki: 20, skala: 1 }}
     />
   </>
 )

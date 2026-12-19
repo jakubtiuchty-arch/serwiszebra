@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,900
+Czy twoja drukarka opasek Zebra HC100 miga na pomarańczowo i nie drukuje?
+
+2
+00:00:04,800 --> 00:00:06,713
+Spójrz na pierścień wokół przycisków.
+
+3
+00:00:06,763 --> 00:00:08,887
+Zielony oznacza, że drukarka jest gotowa.
+
+4
+00:00:08,937 --> 00:00:12,600
+Pomarańczowa dioda nad nim: w kasecie zostało około dwudziestu opasek.
+
+5
+00:00:13,300 --> 00:00:14,973
+Miga i dioda, i pierścień?
+
+6
+00:00:15,023 --> 00:00:16,231
+To kłopot z kasetą.
+
+7
+00:00:16,281 --> 00:00:20,670
+Naciśnij przycisk wysuwania, wyjmij ją i zajrzyj do okienka z boku.
+
+8
+00:00:20,720 --> 00:00:21,068
+Pusta?
+
+9
+00:00:21,118 --> 00:00:21,730
+Włóż nową.
+
+10
+00:00:22,300 --> 00:00:23,193
+Są w niej opaski?
+
+11
+00:00:23,243 --> 00:00:27,798
+Wyłącz drukarkę, odłącz zasilacz i przetrzyj alkoholem izopropylowym złote styki: z
+
+12
+00:00:27,848 --> 00:00:29,241
+tyłu kasety i w gnieździe.
+
+13
+00:00:29,291 --> 00:00:32,570
+W gnieździe tylko ruchem góra-dół, żeby nie uszkodzić pinów.
+
+14
+00:00:33,300 --> 00:00:34,867
+Pierścień wiruje na pomarańczowo?
+
+15
+00:00:34,917 --> 00:00:38,200
+Oderwij gotową opaskę, która wisi z drukarki, i spróbuj jeszcze raz.
+
+16
+00:00:38,800 --> 00:00:40,344
+Opaska wystaje z samej kasety?
+
+17
+00:00:40,394 --> 00:00:42,841
+Nigdy za nią nie ciągnij, bo uszkodzisz kasetę.
+
+18
+00:00:42,891 --> 00:00:45,710
+Obetnij ją równo z krawędzią i włóż kasetę z powrotem.
+
+19
+00:00:46,300 --> 00:00:47,310
+Kaseta nie wychodzi?
+
+20
+00:00:47,360 --> 00:00:50,700
+Wyłącz i włącz drukarkę, a potem naciśnij wysuwanie jeszcze raz.
+
+21
+00:00:51,300 --> 00:00:51,796
+Nadal nic?
+
+22
+00:00:51,846 --> 00:00:53,981
+Przytrzymaj przycisk przez sześć sekund.
+
+23
+00:00:54,031 --> 00:00:56,822
+Gdy pierścień zacznie migać na żółto, puść przycisk,
+
+24
+00:00:56,872 --> 00:00:58,570
+otwórz pokrywę i uwolnij opaskę.
+
+25
+00:00:59,300 --> 00:01:00,293
+Wydruk jest blady?
+
+26
+00:01:00,343 --> 00:01:01,626
+Czas wyczyścić głowicę.
+
+27
+00:01:01,676 --> 00:01:05,798
+Wyjmij kasetę, wyłącz drukarkę, wsuń kartę czyszczącą i zamknij pokrywę.
+
+28
+00:01:05,848 --> 00:01:08,405
+Trzymając przycisk wysuwania, włącz drukarkę.
+
+29
+00:01:08,455 --> 00:01:09,680
+Puść, gdy karta ruszy.
+
+30
+00:01:10,300 --> 00:01:11,550
+Brakuje początku tekstu?
+
+31
+00:01:11,600 --> 00:01:14,908
+Na pierwszych dwóch i pół centymetra opaski HC100 nie drukuje.
+
+32
+00:01:14,958 --> 00:01:16,750
+Przesuń projekt dalej od krawędzi.
+
+33
+00:01:17,300 --> 00:01:19,567
+Pierścień świeci na pomarańczowo bez przerwy?
+
+34
+00:01:19,617 --> 00:01:21,679
+Głowica albo silnik mają złą temperaturę.
+
+35
+00:01:21,729 --> 00:01:22,760
+Poczekaj kilka minut.
+
+36
+00:01:23,800 --> 00:01:27,939
+Nie działa żadna kaseta, głowica jest zużyta albo drukarka w ogóle się nie włącza?
+
+37
+00:01:27,989 --> 00:01:29,370
+Wtedy potrzebny jest serwis.
+
+38
+00:01:30,300 --> 00:01:34,137
+Zebra zakończyła wsparcie HC100, ale my nadal ją naprawiamy.
+
+39
+00:01:34,187 --> 00:01:36,339
+Zgłoś drukarkę na serwis-zebry.pl.
+
+40
+00:01:36,389 --> 00:01:37,570
+Link masz w opisie.
