@@ -34822,7 +34822,7 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
   {
     slug: 'serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa',
     title: 'Serwis drukarki opasek Zebra HC100 — diagnostyka, naprawa i konserwacja [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy drukarki opasek identyfikacyjnych Zebra HC100. Diagnostyka diod LED, problemy z kasetą mediów, wymiana głowicy termicznej (61330M), wymiana wałka dociskowego (61331M), czyszczenie, kody błędów. Następca ZD510-HC. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+    excerpt: 'Kompletny przewodnik serwisowy drukarki opasek identyfikacyjnych Zebra HC100. Diagnostyka diod LED, problemy z kasetą mediów, wymiana głowicy termicznej (61330M), wymiana wałka dociskowego (61331M), czyszczenie i styki kasety. Czym HC100 różni się od następcy ZD510-HC. Cennik napraw, diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa.webp',
     coverImageAlt: 'Serwis drukarki opasek identyfikacyjnych Zebra HC100 — profesjonalna diagnostyka, wymiana głowicy, czyszczenie i naprawa',
     author: {
@@ -34830,6 +34830,7 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-09',
+    updatedAt: '2026-12-19', // diody, wysuwanie kasety i czyszczenie według instrukcji Zebry (61207L-003, 61311L-001), różnice HC100 / ZD510-HC według karty i instrukcji ZD510
     readingTime: 18,
     deviceType: 'drukarki',
     subDeviceType: 'opasek',
@@ -34837,7 +34838,7 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
     tags: ['HC100', 'drukarka opasek', 'drukarka opaski na rękę', 'wristband printer', 'serwis drukarki zebra', 'naprawa HC100', 'diagnostyka', 'LED', 'opaski identyfikacyjne', 'szpital', 'opieka zdrowotna', 'ZD510-HC', 'Z-Band'],
     seo: {
       metaTitle: 'Serwis drukarki opasek Zebra HC100 — diagnostyka, naprawa i konserwacja [2026]',
-      metaDescription: 'Drukarka opasek Zebra HC100 nie drukuje? Diody LED, kaseta, wymiana głowicy i wałka, kody błędów. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Drukarka opasek Zebra HC100 nie drukuje? Znaczenie diod, kaseta, czyszczenie, wymiana głowicy i wałka, różnice HC100 i ZD510-HC oraz cennik napraw.',
       keywords: [
         'serwis drukarki opasek zebra hc100', 'serwis zebra hc100', 'naprawa zebra hc100', 'naprawa hc100',
         'zebra hc100 serwis', 'zebra hc100 naprawa', 'serwis drukarki opasek', 'naprawa drukarki opasek zebra',
@@ -34861,7 +34862,7 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
       faqSchema: [
         {
           question: 'Co to jest Zebra HC100 i do czego służy?',
-          answer: 'Zebra HC100 to drukarka opasek identyfikacyjnych na rękę (wristband printer). Drukuje opaski dla pacjentów w szpitalach, klinikach, przychodniach — ale też na basenach, w parkach rozrywki, na koncertach i w ośrodkach wypoczynkowych. Wykorzystuje technologię druku termicznego bezpośredniego (300 dpi) i zamknięte kasety z opaskami (Z-Band Direct, Z-Band QuickClip, Z-Band UltraSoft). Opaski mają powłokę antybakteryjną skuteczną przeciw MRSA, E. coli i S. aureus.'
+          answer: 'Zebra HC100 to drukarka opasek identyfikacyjnych na rękę (wristband printer). Drukuje opaski dla pacjentów w szpitalach, klinikach, przychodniach — ale też na basenach, w parkach rozrywki, na koncertach i w ośrodkach wypoczynkowych. Wykorzystuje technologię druku termicznego bezpośredniego (300 dpi) i zamknięte kasety z opaskami (Z-Band Direct, Z-Band QuickClip, Z-Band UltraSoft). Opaski medyczne mają powłokę antybakteryjną, która według Zebry pomaga ograniczać rozprzestrzenianie się m.in. MRSA, E. coli i S. aureus.'
         },
         {
           question: 'Czy Zebra HC100 jest jeszcze produkowana?',
@@ -34869,31 +34870,31 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
         },
         {
           question: 'Co oznacza pomarańczowa dioda media na drukarce Zebra HC100?',
-          answer: 'Stała pomarańczowa dioda Media (przy zielonej diodzie drukarki) oznacza niski poziom opasek w kasecie — zwykle 20 lub mniej sztuk. Drukarka nadal drukuje, ale należy przygotować nową kasetę. Migająca pomarańczowa dioda Media oznacza błąd medium — np. zacięcie opaski, brak kasety lub uszkodzony czytnik smart card.'
+          answer: 'Stała pomarańczowa dioda mediów przy zielonym pierścieniu oznacza, że w kasecie zostało zwykle 20 opasek lub mniej. Drukarka nadal drukuje, ale przygotuj nową kasetę. Gdy dioda mediów i pierścień migają razem na pomarańczowo, wystąpił błąd mediów: nie ma kasety, jest pusta, opaska się zacięła albo styki są brudne. Przy dobrej kasecie dioda mediów jest zgaszona.'
         },
         {
           question: 'Jak wyczyścić głowicę w drukarce Zebra HC100?',
-          answer: 'Metodą rekomendowaną jest użycie karty czyszczącej (P/N 61332M). Włóż kartę czyszczącą w szczelinę mediów tak, aby ok. 6 mm wystawało z przodu. Zamknij pokrywę, włącz drukarkę i przytrzymaj Eject przez ok. 15 sekund podczas autotestu. Alternatywnie: otwórz pokrywę, przetrzyj brązowy pasek na głowicy wacikiem z alkoholem izopropylowym (90% alkohol, 10% woda dejonizowana), poczekaj aż wyschnie.'
+          answer: 'Najprościej kartą czyszczącą 61332M. Wyjmij kasetę i wyłącz drukarkę. Otwórz pokrywę, wsuń kartę tak, żeby z przodu wystawało ok. 6 mm, i zamknij pokrywę. Przytrzymaj Eject i, nie puszczając go, włącz drukarkę. Trzymaj ok. 15 sekund i puść, gdy karta zacznie się przesuwać. Możesz też przetrzeć brązowy pasek na spodzie wyłączonej i ostudzonej głowicy wacikiem z alkoholem izopropylowym (min. 90%).'
         },
         {
           question: 'Ile kosztuje naprawa drukarki opasek Zebra HC100?',
-          answer: 'Cennik orientacyjny: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie i konserwacja — od 200 zł, wymiana głowicy termicznej — od 800 zł, wymiana wałka dociskowego — od 400 zł, naprawa/wymiana płyty głównej — od 700 zł, naprawa mechanizmu kasety — od 350 zł. Ceny mogą się różnić w zależności od stanu urządzenia.'
+          answer: 'Cennik orientacyjny: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie i konserwacja — od 200 zł, wymiana głowicy termicznej — od 800 zł, wymiana wałka dociskowego — od 400 zł, naprawa/wymiana płyty głównej — od 700 zł, naprawa mechanizmu kasety — od 350 zł. Ceny mogą się różnić w zależności od stanu urządzenia.'
         },
         {
           question: 'Jakie opaski pasują do drukarki Zebra HC100?',
-          answer: 'Do HC100 pasują zamknięte kasety Zebra: Z-Band Direct (klejone, białe i kolorowe, rozmiary adult/child/infant), Z-Band QuickClip (z klipsem, wielokrotne zakładanie), Z-Band UltraSoft (ultra miękkie, polypropylene), Z-Band Splash (wodoodporne, na baseny i imprezy), Z-Band Fun (rozrywka). Kasety są kompatybilne również z następcą ZD510-HC.'
+          answer: 'Do HC100 pasują zamknięte kasety Zebra: Z-Band Direct (klejone, białe i kolorowe, rozmiary adult/child/infant), Z-Band QuickClip (zapinane na klips), Z-Band UltraSoft (ultra miękkie, polypropylene), Z-Band Splash (wodoodporne, na baseny i imprezy), Z-Band Fun (rozrywka). Kasety są kompatybilne również z następcą ZD510-HC.'
         },
         {
           question: 'Kaseta nie wysuwa się z drukarki Zebra HC100 — co zrobić?',
-          answer: 'Krok 1: Wyłącz drukarkę, włącz ponownie i naciśnij Eject. Krok 2: Jeśli nie pomoże — wymuszone wysunięcie: przytrzymaj Eject przez minimum 6 sekund, aż dioda statusu zamiga na żółto. Krok 3: Jeśli kaseta nadal nie wychodzi — wyłącz drukarkę, przytrzymaj Eject 6 sekund, zwolnij, otwórz pokrywę i wyjmij ręcznie. Krok 4: Jeśli żaden z kroków nie pomaga — wymagany serwis (problem z mechanizmem wysuwu).'
+          answer: 'Krok 1: wyłącz drukarkę, włącz ją ponownie, poczekaj na pełne uruchomienie i naciśnij Eject. Krok 2: jeśli to nie pomoże, przytrzymaj Eject przez co najmniej 6 sekund. Pierścień po 2 sekundach zaświeci na żółto, a po 6 zacznie migać, wtedy puść przycisk. Krok 3: otwórz pokrywę przyciskami po obu stronach, uwolnij opaskę i wyjmij kasetę. Wystającą opaskę obetnij równo z kasetą, nigdy za nią nie ciągnij. Krok 4: jeśli kaseta nadal nie wychodzi, potrzebny jest serwis.'
         },
         {
           question: 'Czym zastąpić drukarkę Zebra HC100?',
-          answer: 'Oficjalnym następcą Zebra HC100 jest Zebra ZD510-HC. Kluczowe ulepszenia: Ethernet + USB + Bluetooth (opcjonalnie WiFi), chip NFC do parowania mobilnego, obudowa odporna na dezynfekcję (UV + chemikalia), system Link-OS, platforma Print DNA. Co ważne — kasety z opaskami HC100 są w pełni kompatybilne z ZD510-HC, nie trzeba wymieniać zapasów.'
+          answer: 'Oficjalny następca to Zebra ZD510-HC. Ma ten sam rozmiar, panel i kasety z opaskami, więc zapasów nie trzeba wymieniać. Różnice: Ethernet i USB Host w standardzie, Wi-Fi 802.11ac z Bluetooth 4.1 jako opcja, więcej pamięci (512 MB Flash, 256 MB SDRAM), system Link-OS, obudowa odporna na środki dezynfekujące i UV oraz zasilacz zgodny z normą medyczną IEC 60601-1. ZD510-HC nie ma portu RS-232, a w Europie także NFC i Bluetooth Low Energy.'
         }
       ]
     },
-    content: `> **🎯 Szybka odpowiedź:** Drukarka opasek **Zebra HC100** nie drukuje? Sprawdź **3 diody LED**: pomarańczowa **Media** ciągła = mało opasek (~20 szt.), migająca pomarańczowa **Media** = błąd kasety, migająca pomarańczowa **Printer** = otwarta pokrywa, czerwona **Printer** = błąd krytyczny. Kaseta nie wysuwa się? Przytrzymaj **Eject 6 sekund** (wymuszone wysunięcie). Czyszczenie głowicy: karta czyszcząca **61332M** lub wacik z 90% IPA. Następca HC100 → **ZD510-HC** (te same kasety z opaskami). [Wyślij drukarkę do diagnostyki →](https://www.serwis-zebry.pl/#formularz)
+    content: `> **🎯 Szybka odpowiedź:** Drukarka opasek **Zebra HC100** nie drukuje? Spójrz na **pierścień wokół przycisków** i małą diodę nad nim. **Oba migają na pomarańczowo** = błąd kasety (pusta, zacięta opaska, brudne styki). **Miga sam pierścień** = sprawdź też, czy górna pokrywa jest zamknięta. **Pomarańczowy wiruje** = oderwij opaskę, która wisi z drukarki. **Pomarańczowy świeci stale** = głowica lub silnik mają złą temperaturę, poczekaj kilka minut. Kaseta nie wychodzi? Wyłącz i włącz drukarkę, a w ostateczności przytrzymaj **Eject przez 6 sekund**. Czyszczenie głowicy: karta czyszcząca **61332M** lub wacik z alkoholem izopropylowym (min. 90%). Następca HC100 → **ZD510-HC** (te same kasety z opaskami). [Wyślij drukarkę do diagnostyki →](https://www.serwis-zebry.pl/#formularz)
 
 **Zebra HC100** to specjalistyczna drukarka opasek identyfikacyjnych na rękę (wristband printer), zaprojektowana przede wszystkim dla sektora opieki zdrowotnej — szpitali, klinik, przychodni i laboratoriów. Wykorzystuje zamknięte kasety z opaskami, druk termiczny bezpośredni o rozdzielczości **300 dpi** i wbudowany czytnik kart smart do śledzenia zużycia mediów. Choć model HC100 został oficjalnie **wycofany ze sprzedaży** (zastąpiony przez ZD510-HC), tysiące tych drukarek nadal pracują w placówkach medycznych w Polsce i Europie.
 
@@ -34903,10 +34904,11 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
 
 | Problem | Objaw LED | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
-| **Kaseta nie wysuwa się** | Brak reakcji na Eject | ✅ Tak (Eject 6s) | od 350 zł |
-| **Drukarka nie rozpoznaje kasety** | 🔴 Media czerwona/migająca | ✅ Tak (czyszczenie styków) | od 400 zł |
+| **Kaseta nie wysuwa się** | Brak reakcji na Eject | ✅ Tak (restart, potem Eject 6 s) | od 350 zł |
+| **Drukarka nie rozpoznaje kasety** | 🟠 Pierścień i dioda mediów migają | ✅ Tak (czyszczenie styków) | od 400 zł |
 | **Słaba jakość wydruku** | Brak sygnału LED | ✅ Tak (czyszczenie) | od 200 zł |
-| **Zacięcie opaski** | 🟠 Media obrotowa | ✅ Tak (wyjęcie + czyszczenie) | od 200 zł |
+| **Zacięcie opaski** | 🟠 Pierścień i dioda mediów migają | ✅ Tak (obcięcie opaski + czyszczenie) | od 200 zł |
+| **Opaska wisi z drukarki** | 🟠 Pierścień wiruje | ✅ Tak (oderwij opaskę) | — |
 | **Zużyta głowica termiczna** | Blady druk, przerwy | ❌ Serwis | od 800 zł |
 | **Zużyty wałek dociskowy** | Nierówny docisk | ❌ Serwis | od 400 zł |
 | **Uszkodzona płyta główna** | Drukarka nie startuje | ❌ Serwis | od 700 zł |
@@ -34924,7 +34926,7 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
 | **Rozdzielczość** | 300 dpi (12 dot/mm) |
 | **Prędkość druku** | 2"/s (51 mm/s) — opieka zdrowotna; 4"/s (102 mm/s) — Z-Band Fun/Splash |
 | **Procesor** | 32-bit RISC |
-| **Pamięć** | 8 MB Flash / 16 MB SDRAM |
+| **Pamięć** | 8 MB Flash (opcja 64 MB) / 16 MB SDRAM |
 | **Łączność** | USB, RS-232, opcjonalnie 802.11b/g WiFi, 10/100 Ethernet |
 | **Język programowania** | ZPL (Zebra Programming Language) |
 | **Wymiary** | 127 x 178 x 242 mm (szer. x wys. x gł.) |
@@ -34934,45 +34936,50 @@ Ethernet: podłącz kabel RJ-45 — drukarka automatycznie pobiera adres IP prze
 | **Rozmiary opasek** | Adult, Child, Infant |
 | **Samokalibracja** | Tak |
 
-**Kluczowa cecha HC100:** opaski z serii Z-Band Direct i Z-Band UltraSoft posiadają **powłokę antybakteryjną** skuteczną przeciwko Staphylococcus aureus, Pseudomonas aeruginosa, Escherichia coli i MRSA — co jest krytyczne w środowisku szpitalnym.
+**Opaski medyczne:** według instrukcji serwisowej Zebry opaski medyczne do HC100 mają **powłokę antybakteryjną**, która pomaga ograniczać rozprzestrzenianie się bakterii Staphylococcus aureus, Pseudomonas aeruginosa, Escherichia coli i MRSA. To wsparcie higieny, a nie zamiennik procedur szpitalnych.
 
 ---
 
 ## Diagnostyka diod LED — tabela statusów Zebra HC100
 
-HC100 posiada trzy wskaźniki świetlne: **dioda drukarki** (Printer Status), **dioda mediów** (Media Status) i **dioda sieci bezprzewodowej** (Wireless Status). Poprawna interpretacja ich stanów to podstawa diagnostyki.
+HC100 pokazuje swój stan trzema światłami: **pierścieniem wokół przycisków** (Printer Status), małą **diodą mediów** nad nim (Media Status) i, w wersji z Wi-Fi, **diodą sieci** (Wireless Status). Pierścień świeci na zielono, żółto albo pomarańczowo. **Czerwonego światła HC100 nie ma.**
 
-**Dioda drukarki (Printer Status)**
+**Pierścień drukarki (Printer Status)**
 
-| Stan diody | Znaczenie | Co zrobić |
+| Stan pierścienia | Znaczenie | Co zrobić |
 |---|---|---|
-| 🟢 **Zielona ciągła** | Drukarka gotowa do pracy | Normalna praca — nie wymaga działań |
-| 🟢 **Zielona migająca** | Trwa przetwarzanie danych / drukowanie | Poczekaj na zakończenie druku |
-| 🟠 **Pomarańczowa migająca** | Pokrywa otwarta | Zamknij pokrywę górną — naciśnij aż do kliknięcia z obu stron |
-| 🟠 **Pomarańczowa ciągła** | Błąd drukarki / pauza | Sprawdź komunikaty na hoście, naciśnij Pause/Feed |
-| 🔴 **Czerwona ciągła** | Błąd krytyczny | Wyłącz drukarkę, odczekaj 10 sekund, włącz. Jeśli nadal czerwona — serwis |
-| ⚫ **Wygaszona** | Brak zasilania | Sprawdź zasilacz (24 VDC), kabel, bezpiecznik |
+| 🟢 **Zielony ciągły** | Drukarka gotowa do pracy | Nic nie trzeba robić |
+| 🟢 **Zielony wiruje** | Drukarka pobiera lub przetwarza dane | Poczekaj |
+| 🟢 **Zielony, gaśnie dwa razy** | Pauza | Naciśnij Pause/Feed |
+| 🟠 **Pomarańczowy miga** | Błąd mediów albo otwarta pokrywa górna | Sprawdź diodę mediów i kasetę, domknij pokrywę do zatrzaśnięcia |
+| 🟠 **Pomarańczowy wiruje** | Opaska czekała na odebranie, gdy drukarka próbowała wysunąć kasetę | Oderwij opaskę wiszącą z drukarki i ponów wysunięcie |
+| 🟠 **Pomarańczowy ciągły** (dłużej niż 3 sekundy) | Głowica jest za zimna lub za gorąca albo silnik wałka się przegrzał | Poczekaj kilka minut. Jeśli druk nie rusza: wyłącz drukarkę, poczekaj, aż głowica ostygnie, i włącz ponownie |
+| 🟠 **Pomarańczowy, gaśnie dwa razy** | Pauza po błędzie pobierania formatu lub grafiki albo z braku pamięci | Naciśnij Pause/Feed, sprawdź format opaski |
+| 🟡 **Żółty ciągły** | Trzymasz Eject, zaczyna się wymuszone wysunięcie | Trzymaj dalej albo puść, żeby wysunąć kasetę normalnie |
+| 🟡 **Żółty miga** | Wymuszone wysunięcie jest gotowe | Puść Eject |
+| 🟡 **Żółty wypełnia się dookoła** | Głowica osiągnęła temperaturę bezpieczeństwa | Wyłącz drukarkę i poczekaj, aż głowica ostygnie (może poparzyć) |
+| 🟠🟢 **Pół na pół, świeci stale** | Trwa zapis nowego oprogramowania | **Nie wyłączaj drukarki**, bo przestanie działać |
+| ⚫ **Zgaszony** | Brak zasilania | Sprawdź włącznik, zasilacz (24 VDC) i kabel |
 
 **Dioda mediów (Media Status)**
 
 | Stan diody | Znaczenie | Co zrobić |
 |---|---|---|
-| 🟢 **Zielona ciągła** | Media OK — kaseta prawidłowo załadowana | Normalna praca |
-| 🟠 **Pomarańczowa ciągła** (przy zielonej drukarki) | Niski poziom opasek (~20 lub mniej) | Przygotuj nową kasetę, drukarka nadal drukuje |
-| 🟠 **Pomarańczowa migająca** | Błąd mediów | Wyjmij i włóż ponownie kasetę, wyczyść styki smart card |
-| 🟠 **Pomarańczowa obrotowa** | Opaska wisi z drukarki podczas próby wysunięcia kasety | Oderwij opaskę wystającą z drukarki, ponów wysunięcie |
-| 🔴 **Czerwona ciągła** | Brak kasety / kaseta uszkodzona | Włóż kasetę, sprawdź chip smart card |
-| ⚫ **Wygaszona** | Brak kasety w drukarce | Włóż kasetę z opaskami |
+| ⚫ **Zgaszona**, pierścień zielony | Kaseta jest w porządku, opasek jest dużo | Nic nie trzeba robić |
+| 🟠 **Pomarańczowa ciągła**, pierścień zielony | Zostało zwykle 20 opasek lub mniej | Przygotuj nową kasetę, drukarka nadal drukuje |
+| 🟠 **Miga razem z pierścieniem** | Błąd mediów: brak kasety, pusta kaseta, zacięta opaska albo brudne styki | Wyjmij kasetę i sprawdź okienko z boku. Pusta: włóż nową. Pełna: włóż ją ponownie, a jeśli błąd wraca, wyczyść styki |
 
 **Dioda sieci bezprzewodowej (Wireless Status)**
 
 | Stan diody | Znaczenie | Co zrobić |
 |---|---|---|
-| 🟢 **Zielona ciągła** | Połączenie WiFi aktywne, silny sygnał | Normalna praca |
-| 🟢 **Zielona migająca** | Wyszukiwanie sieci / słaby sygnał | Zbliż drukarkę do access pointu |
-| ⚫ **Wygaszona** | WiFi wyłączone lub brak modułu wireless | Sprawdź konfigurację sieci, moduł WiFi |
+| 🟢 **Zielona ciągła** | Połączono z siecią, silny sygnał | Nic nie trzeba robić |
+| 🟢 **Zielona miga** | Brak połączenia z siecią, sygnał jest silny | Sprawdź ustawienia Wi-Fi (nazwa sieci, hasło) |
+| 🟠 **Pomarańczowa ciągła** | Połączono z siecią, słaby sygnał | Zbliż drukarkę do punktu dostępowego |
+| 🟠 **Pomarańczowa miga** | Brak połączenia z siecią, słaby sygnał | Zbliż drukarkę i sprawdź ustawienia Wi-Fi |
+| ⚫ **Zgaszona** | Drukarka nie znajduje żadnej sieci albo nie ma modułu Wi-Fi | Sprawdź, czy sieć działa i czy drukarka ma moduł |
 
-> **⚠️ Najczęstsza kombinacja błędu:** 🔴 czerwona Printer + 🟠 migająca Media = jednoczesny **błąd krytyczny i problem z kasetą** — wyłącz drukarkę, wyjmij kasetę, wyczyść styki smart card, włóż ponownie. Jeśli czerwona Printer nie gaśnie po restarcie — wymagany serwis.
+> **⚠️ Najczęstszy błąd:** pierścień i dioda mediów **migają razem na pomarańczowo**. Wyjmij kasetę i zajrzyj do okienka z boku. Jeśli są w niej opaski, wyczyść styki kasety i piny w gnieździe. Jeśli błąd wraca także z inną kasetą, potrzebny jest serwis.
 
 ---
 
@@ -34985,23 +34992,25 @@ To najczęstszy problem zgłaszany przez użytkowników HC100. Przyczyny: zacię
 **Procedura krok po kroku:**
 
 1. Naciśnij przycisk **Eject** (ikona trójkąta w górę)
-2. Jeśli kaseta nie wyszła — wyłącz drukarkę (O), włącz ponownie (I), poczekaj na pełne uruchomienie, naciśnij **Eject**
-3. Jeśli nadal bez efektu — **wymuszone wysunięcie**: przytrzymaj **Eject przez 6 sekund**, dioda statusu zamiga na żółto, zwolnij przycisk
-4. Jeśli wymuszone wysunięcie nie działa — wyłącz drukarkę, przytrzymaj **Eject przez 6 sekund**, otwórz pokrywę górną (przyciski po obu stronach) i wyjmij kasetę ręcznie
+2. Jeśli kaseta nie wyszła — wyłącz drukarkę (O), włącz ponownie (I), poczekaj na pełne uruchomienie i naciśnij **Eject**
+3. Jeśli nadal bez efektu — **wymuszone wysunięcie**: przytrzymaj **Eject przez co najmniej 6 sekund**. Pierścień po 2 sekundach zaświeci na żółto, a po 6 zacznie migać. Wtedy puść przycisk
+4. Naciśnij przyciski po obu stronach drukarki, otwórz pokrywę górną, uwolnij opaskę i wyjmij kasetę. Wystającą opaskę **obetnij nożyczkami równo z kasetą**
 5. Jeśli żaden krok nie pomógł — **skontaktuj się z serwisem** (uszkodzony mechanizm wysuwu, problem z płytą główną lub silnikiem)
 
-> **💡 Wskazówka:** Wymuszone wysunięcie (Eject 6s) rozwiązuje **~80% problemów** z kasetą. Jeśli musisz używać go regularnie — wałek dociskowy lub mechanizm wysuwu wymaga serwisu.
+> **⚠️ Nigdy nie wyciągaj opaski z kasety.** Zebra ostrzega, że to uszkadza kasetę i drukarka jej już nie przyjmie. Wymuszone wysunięcie zostaw na koniec: jeśli musisz używać go regularnie, wałek dociskowy lub mechanizm wysuwu wymaga serwisu.
 
 ### Problem 2: Drukarka nie rozpoznaje kasety
 
-Objawy: dioda Media czerwona lub pomarańczowa migająca, drukarka nie drukuje pomimo włożonej kasety.
+Objawy: pierścień i dioda mediów migają na pomarańczowo, drukarka nie drukuje pomimo włożonej kasety.
 
 **Rozwiązanie:**
 
-1. Wyjmij kasetę i sprawdź **styki chipa smart card** z tyłu kasety — wyczyść wacikiem z alkoholem izopropylowym (90/10)
-2. Wyczyść **piny czytnika smart card** wewnątrz drukarki (widoczne z tyłu gniazda kasety) — użyj wacika z alkoholem
-3. Poczekaj aż roztwór wyschnie, włóż kasetę ponownie
-4. Spróbuj inną kasetę — jeśli żadna nie jest rozpoznawana, problem leży w **czytniku smart card** (P/N 61339M) — wymagany serwis
+1. Naciśnij **Eject**, wyjmij kasetę i sprawdź w okienku z boku, czy są w niej opaski
+2. Wyłącz drukarkę (O) i **odłącz zasilacz** od gniazda z tyłu
+3. Wyczyść złote **styki chipa** z tyłu kasety wacikiem z alkoholem izopropylowym (min. 90%)
+4. Wyczyść złote **piny czytnika** z tyłu gniazda kasety. Prowadź wacik **tylko w pionie**, bo ruch w poziomie może je uszkodzić
+5. Poczekaj, aż alkohol wyschnie, podłącz zasilacz, włącz drukarkę i włóż kasetę
+6. Spróbuj z inną kasetą. Jeśli tylko jedna nie działa, jest uszkodzona albo regenerowana (HC100 przyjmuje tylko oryginalne kasety Zebra). Jeśli nie działa żadna, problem leży w **czytniku smart card** (P/N 61339M) — wymagany serwis
 
 ### Problem 3: Słaba jakość wydruku na opaskach
 
@@ -35010,24 +35019,25 @@ Objawy: blady druk, przerwy w tekście lub kodach kreskowych, plamy, smugi.
 **Przyczyny i rozwiązania:**
 
 - **Brudna głowica termiczna** — wyczyść kartą czyszczącą (P/N 61332M) lub wacikiem z alkoholem izopropylowym
-- **Zużyta głowica** — po wydrukowaniu kilkudziesięciu tysięcy opasek głowica się zużywa → wymiana (P/N 61330M)
-- **Druk na niepokrytych obszarach opaski** — zmodyfikuj szablon ZPL, aby druk mieścił się w strefie druku (start 25,4 mm od krawędzi wiodącej)
+- **Zużyta głowica** — jeśli czyszczenie nie pomaga, głowica kwalifikuje się do wymiany (P/N 61330M)
+- **Brakuje początku tekstu** — pierwszych 25,4 mm opaski HC100 nie zadrukuje. Przesuń projekt dalej od krawędzi. Zebra zaleca początek druku 114 mm od krawędzi dla Z-Band Direct o długości 279 mm i 64 mm dla opasek 178 mm, a dla Z-Band QuickClip odpowiednio 159 mm i 83 mm
 - **Druk na otworach klipsów (Z-Band QuickClip)** lub **szczelinach zabezpieczających (Z-Band Direct)** — przesuń pola wydruku
 - **Zużyty wałek dociskowy** — wymiana (P/N 61331M)
 
-> **💡 Wskazówka:** Jeśli kody kreskowe na opaskach nie skanują się — to najczęściej brudna głowica lub druk w złej strefie (za blisko krawędzi). Wyczyść głowicę i sprawdź szablon ZPL — strefa druku zaczyna się **25,4 mm** od krawędzi wiodącej opaski.
+> **💡 Wskazówka:** Jeśli kody kreskowe na opaskach nie skanują się — to najczęściej brudna głowica lub druk w złej strefie (za blisko krawędzi). Wyczyść głowicę i sprawdź w szablonie, czy kod nie wchodzi na pierwsze **25,4 mm** opaski.
 
 ### Problem 4: Zacięcie opaski w drukarce
 
-Objawy: opaska wystaje z drukarki, ale nie wysuwa się do końca; drukarka nie reaguje na polecenia.
+Objawy: opaska nie wysuwa się do końca albo wystaje z kasety, pierścień i dioda mediów migają na pomarańczowo.
 
 **Rozwiązanie:**
 
-1. **Odetnij** wystającą część opaski
-2. Wyjmij kasetę (Eject lub wymuszone wysunięcie)
-3. Otwórz pokrywę górną i sprawdź ścieżkę mediów — usuń resztki opaski
-4. Wyczyść ścieżkę mediów wacikiem z alkoholem
-5. Zamknij pokrywę, włóż kasetę, drukuj testowo
+1. Wyjmij kasetę (Eject lub wymuszone wysunięcie)
+2. Jeśli opaska wystaje z kasety, **obetnij ją nożyczkami równo z krawędzią**. Nie wyciągaj jej, resztę wysunie drukarka
+3. Wyłącz drukarkę, otwórz pokrywę górną i usuń resztki opaski ze ścieżki mediów
+4. Wyczyść ścieżkę mediów kartą czyszczącą albo wacikiem z alkoholem (opis niżej)
+5. Zamknij pokrywę, włącz drukarkę, włóż kasetę i wydrukuj opaskę testową
+6. Jeśli zacięcia wracają także z nową kasetą, serwis powinien sprawdzić czujnik mediów
 
 ### Problem 5: Drukarka nie włącza się / brak zasilania
 
@@ -35052,41 +35062,45 @@ Objawy: żadna dioda nie świeci, brak reakcji na włącznik.
 - Sprawdź kabel null-modem
 
 **WiFi (802.11b/g):**
-- Dioda wireless wygaszona = moduł WiFi nieaktywny lub nie zainstalowany
+- Dioda sieci zgaszona = drukarka nie znajduje żadnej sieci albo nie ma modułu WiFi
 - Skonfiguruj parametry sieci przez ZPL lub Zebra Setup Utilities
 - Sprawdź zasięg — zbliż drukarkę do access pointu
 
 **Ethernet (10/100):**
 - Sprawdź diody na porcie RJ-45
-- Drukarka otrzymuje IP przez DHCP — wydrukuj stronę konfiguracji (przytrzymaj Pause/Feed przy włączaniu)
+- Drukarka otrzymuje IP przez DHCP — sprawdź go na opasce konfiguracyjnej: na włączonej drukarce przytrzymaj Pause/Feed i puść po pierwszym pomarańczowym mignięciu (nie trzymaj go przy włączaniu, bo to uruchamia tryb wgrywania oprogramowania)
 
 ---
 
 ## Czyszczenie drukarki Zebra HC100 — procedura krok po kroku
 
-Regularne czyszczenie głowicy termicznej i ścieżki mediów to klucz do długiej żywotności HC100 i wysokiej jakości wydruku. Zebra zaleca czyszczenie **po każdej wymianie kasety z opaskami**.
+Regularne czyszczenie głowicy termicznej i ścieżki mediów to klucz do długiej żywotności HC100 i wysokiej jakości wydruku. Zebra zaleca czyszczenie ścieżki mediów **po każdej kasecie z opaskami**, a pinów czytnika **po każdych pięciu**.
 
 **Metoda 1: Karta czyszcząca (zalecana)**
 
-1. Wyjmij kasetę z opaskami (Eject)
-2. Włóż kartę czyszczącą (P/N **61332M**) w szczelinę mediów — niech ok. 6 mm wystaje z przodu drukarki
-3. Zamknij pokrywę górną
-4. Włącz drukarkę (I)
-5. Podczas autotestu przytrzymaj przycisk **Eject przez ok. 15 sekund**
-6. Drukarka przeciągnie kartę czyszczącą przez głowicę i ścieżkę mediów
-7. Wyjmij kartę i włóż kasetę z opaskami
+1. Naciśnij Eject i wyjmij kasetę z opaskami
+2. **Wyłącz drukarkę (O)**
+3. Naciśnij przyciski po obu stronach, pokrywa górna się uchyli
+4. Wsuń kartę czyszczącą (P/N **61332M**) w szczelinę mediów, tak żeby z przodu drukarki wystawało ok. 6 mm
+5. Zamknij pokrywę górną
+6. Przytrzymaj **Eject** i, nie puszczając go, **włącz drukarkę (I)**
+7. Trzymaj ok. 15 sekund i puść, gdy karta zacznie się przesuwać
+8. Gdy karta się zatrzyma i wróci na miejsce, wyjmij ją, wyrzuć i włóż kasetę z opaskami
 
 > **⚠️ Uwaga:** Karta czyszcząca zawiera alkohol izopropylowy — jest łatwopalna. Przechowuj z dala od źródeł ognia.
 
 **Metoda 2: Ręczne czyszczenie**
 
-1. Wyłącz drukarkę (O)
-2. Otwórz pokrywę górną (przyciski po obu stronach)
-3. Unieś pokrywę do tyłu
-4. Zamocz wacik w roztworze: 90% alkohol izopropylowy + 10% woda dejonizowana (lub użyj wacika z Zebra Preventive Maintenance Kit P/N **47362**)
-5. Na spodzie głowicy termicznej przetrzyj brązowy pasek od końca do końca
-6. Poczekaj aż roztwór wyschnie
-7. Zamknij pokrywę, włóż kasetę
+1. Naciśnij Eject, wyjmij kasetę i wyłącz drukarkę (O)
+2. Zdejmij pierścionki, zegarek i identyfikator, a potem dotknij metalowej płyty z tyłu drukarki, żeby rozładować ładunki elektrostatyczne
+3. Naciśnij przyciski po obu stronach i odchyl pokrywę górną do tyłu
+4. **Poczekaj, aż głowica ostygnie** (może poparzyć), i unieś ją za metalową dźwignię
+5. Zwilż wacik alkoholem izopropylowym (min. 90%, reszta to woda dejonizowana) lub użyj wacika z zestawu Zebra Preventive Maintenance Kit P/N **47362**
+6. Przetrzyj brązowy pasek na spodzie głowicy od końca do końca, a potem prowadnice mediów i wałek dociskowy
+7. Poczekaj, aż alkohol wyschnie, dociśnij głowicę do zatrzaśnięcia i zamknij pokrywę
+8. Włącz drukarkę i włóż kasetę
+
+**Styki kasety i piny czytnika** czyść po każdych pięciu kasetach albo gdy drukarka nie widzi kasety. Wyłącz drukarkę, odłącz zasilacz i przecieraj piny tylko w pionie (kroki w Problemie 2).
 
 ---
 
@@ -35163,13 +35177,13 @@ Zebra HC100 wykorzystuje zamknięte kasety z opaskami. Każda kaseta ma chip sma
 
 **Z-Band Direct** — opaski samoprzylepne (adhesive closure)
 - Najbardziej popularne w szpitalach
-- Powłoka antybakteryjna (S. aureus, E. coli, MRSA, P. aeruginosa)
+- Powłoka antybakteryjna wspierająca higienę
 - Rozmiary: Adult (1" x 11"), Child (1" x 7"), Infant (0.75" x 7.6875")
 - Kolory: białe, z paskiem czerwonym, niebieskim, zielonym, żółtym, różowym, pomarańczowym
 - Przykład P/N: **10006995K** (adult biały, 200/rolka, 6/box)
 
 **Z-Band QuickClip** — opaski z klipsem
-- Wielokrotne zakładanie i zdejmowanie
+- Zapinane na klips, rozmiar dobierasz otworem w opasce
 - Syntetyczne, wytrzymałe
 - Przykład P/N: **10007000K** (1.1875" x 11", 4 rolki + 1160 klipsów)
 
@@ -35194,7 +35208,7 @@ Zebra HC100 wykorzystuje zamknięte kasety z opaskami. Każda kaseta ma chip sma
 
 | Usługa | Cena od |
 |---|---|
-| **Diagnostyka** | Bezpłatna przy zleceniu naprawy, 99 zł netto przy rezygnacji |
+| **Diagnostyka** | w cenie naprawy, 99 zł netto przy rezygnacji |
 | **Czyszczenie i konserwacja** | 200 zł |
 | **Wymiana głowicy termicznej** | 800 zł |
 | **Wymiana wałka dociskowego** | 400 zł |
@@ -35205,7 +35219,7 @@ Zebra HC100 wykorzystuje zamknięte kasety z opaskami. Każda kaseta ma chip sma
 | **Wymiana obudowy zewnętrznej** | 300 zł |
 | **Przegląd serwisowy (kompletny)** | 350 zł |
 
-Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Drukarkę należy przysłać kurierem albo dostarczyć osobiście. Dokładną wycenę podajemy przed rozpoczęciem naprawy.
+Diagnostyka jest wliczona w cenę naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Drukarkę należy przysłać kurierem albo dostarczyć osobiście. Dokładną wycenę podajemy przed rozpoczęciem naprawy.
 
 > **💡 Wskazówka:** Naprawa HC100 jest opłacalna, gdy koszt nie przekracza **50%** wartości nowej drukarki ZD510-HC. Przy awarii płyty głównej + głowicy jednocześnie — rozważ migrację na ZD510-HC.
 
@@ -35215,23 +35229,40 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy k
 
 ## Zebra HC100 vs ZD510-HC — porównanie z następcą
 
+ZD510-HC to następca HC100 w niemal tej samej obudowie: ma **ten sam rozmiar, układ panelu i kasety z opaskami**. Różni się elektroniką, łącznością i odpornością na dezynfekcję.
+
 | Parametr | HC100 | ZD510-HC |
 |---|---|---|
-| **Status** | Wycofana (EoS 2022) | Aktualnie w sprzedaży |
+| **Status** | Wycofana, wsparcie Zebry w Europie do 28.02.2022 | W ofercie Zebry |
+| **Kasety opasek** | Z-Band | Z-Band, te same co w HC100 |
 | **Rozdzielczość** | 300 dpi | 300 dpi |
-| **Prędkość** | 2-4"/s | 2-4"/s |
-| **Łączność** | USB, RS-232, opcja WiFi/Ethernet | USB, Ethernet, Bluetooth, opcja WiFi |
-| **NFC (Print Touch)** | Nie | Tak — parowanie mobilne |
-| **System operacyjny** | Firmware | Link-OS |
-| **Dezynfekcja UV** | Nie | Tak — obudowa odporna na UV i chemikalia |
-| **Print DNA** | Nie | Tak — pełna platforma zarządzania |
-| **Kasety opasek** | Z-Band (wszystkie typy) | Z-Band (wszystkie typy) — kompatybilne! |
+| **Prędkość** | 2 lub 4"/s, zależnie od kasety | 2 lub 4"/s, zależnie od kasety |
+| **Wymiary (szer. x wys. x gł.)** | 127 x 178 x 242 mm | 127 x 178 x 242 mm |
+| **Pamięć** | 8 MB Flash (opcja 64 MB), 16 MB SDRAM | 512 MB Flash, 256 MB SDRAM |
+| **Złącza w standardzie** | USB, RS-232 | USB, USB Host, Ethernet 10/100 |
+| **Opcje łączności** | Ethernet 10/100, WiFi 802.11b/g | WiFi 802.11ac z Bluetooth 4.1 |
+| **RS-232** | Tak | **Nie** |
+| **NFC (Print Touch) i Bluetooth Low Energy** | Nie | Tak, ale **nie w wersji na Europę** |
+| **System** | Firmware z ZPL II | Link-OS z ZPL II, zdalne zarządzanie |
+| **Obudowa** | Instrukcja nie podaje odporności na dezynfekcję | Odporna na środki dezynfekujące i UV |
+| **Zasilacz** | 24 V, 70 W (FSP070-RDBM) | 24 V, 70 W, zgodny z normą medyczną IEC 60601-1 |
+| **Czyszczenie ścieżki mediów** | Po każdej kasecie | Po każdych pięciu kasetach |
+
+### Czy porady z tego wpisu działają w ZD510-HC?
+
+W większości tak, bo obie drukarki obsługuje się tak samo:
+
+- **Tak samo:** zielony pierścień to gotowość, pomarańczowa dioda to ok. 20 opasek, a miganie obu świateł to błąd kasety. Bez zmian zostają też Eject przez 6 sekund, obcinanie wystającej opaski, czyszczenie pinów tylko w pionie, karta czyszcząca 61332M i pierwsze 25 mm opaski bez druku.
+- **Inaczej:** do styków i pinów Zebra zaleca w ZD510-HC alkohol izopropylowy 99% (w HC100 min. 90%). Stały pomarańczowy pierścień oznacza, że temperatura w drukarce wyszła poza zakres pracy, bo w pomieszczeniu jest za gorąco albo za zimno. Pomarańczowy wiruje, gdy nie odebrano opaski przed kolejnym wydrukiem.
+- **Części nie są wspólne:** głowica ZD510 ma numer P1100266-003, a wałek P1100266-008. W HC100 to 61330M i 61331M.
 
 **Kiedy wymienić HC100 na ZD510-HC?**
 - Gdy koszty naprawy przekraczają 50% wartości nowej drukarki
-- Gdy potrzebujesz łączności Ethernet/Bluetooth
-- Gdy wymagana jest zgodność z nowymi standardami dezynfekcji UV
-- Gdy potrzebujesz zdalnego zarządzania (Link-OS / Print DNA)
+- Gdy potrzebujesz Ethernetu w standardzie, nowszego WiFi (802.11ac) albo Bluetooth
+- Gdy drukarka ma być regularnie dezynfekowana chemicznie lub światłem UV
+- Gdy potrzebujesz zdalnego zarządzania (Link-OS)
+
+> **⚠️ Przed wymianą sprawdź złącza:** ZD510-HC nie ma portu RS-232. Jeśli HC100 jest podłączona kablem szeregowym, trzeba przejść na USB lub Ethernet.
 
 **Kiedy warto naprawić HC100?**
 - Gdy drukarka działa poprawnie poza jednym komponentem
@@ -35273,7 +35304,7 @@ Mimo zakończenia oficjalnego wsparcia Zebra, autoryzowane serwisy nadal naprawi
 
 **Co to jest Zebra HC100 i do czego służy?**
 
-Zebra HC100 to drukarka opasek identyfikacyjnych na rękę (wristband printer) wykorzystująca druk termiczny bezpośredni 300 dpi. Drukuje opaski dla pacjentów w szpitalach (z powłoką antybakteryjną przeciw MRSA, E. coli, S. aureus) oraz dla gości w parkach rozrywki, na basenach i imprezach. Używa zamkniętych kaset Z-Band z chipem smart card do śledzenia zużycia mediów.
+Zebra HC100 to drukarka opasek identyfikacyjnych na rękę (wristband printer) wykorzystująca druk termiczny bezpośredni 300 dpi. Drukuje opaski dla pacjentów w szpitalach (z powłoką antybakteryjną wspierającą higienę) oraz dla gości w parkach rozrywki, na basenach i imprezach. Używa zamkniętych kaset Z-Band z chipem smart card do śledzenia zużycia mediów.
 
 **Czy Zebra HC100 jest jeszcze produkowana?**
 
@@ -35281,31 +35312,31 @@ Nie. HC100 została wycofana ze sprzedaży w regionie EMEA 31 stycznia 2019 r. W
 
 **Co oznacza pomarańczowa dioda media na drukarce Zebra HC100?**
 
-Stała pomarańczowa dioda Media (przy zielonej diodzie drukarki) = niski poziom opasek w kasecie (~20 lub mniej). Drukarka nadal drukuje — przygotuj nową kasetę. Migająca pomarańczowa = błąd mediów (zacięcie opaski, problem z kasetą, uszkodzony chip smart card). Obrotowa pomarańczowa = opaska wisi z drukarki podczas próby wysunięcia kasety — oderwij opaskę i spróbuj ponownie.
+Stała pomarańczowa dioda mediów przy zielonym pierścieniu oznacza, że w kasecie zostało zwykle 20 opasek lub mniej. Drukarka nadal drukuje, ale przygotuj nową kasetę. Gdy dioda mediów i pierścień migają razem na pomarańczowo, wystąpił błąd mediów: nie ma kasety, jest pusta, opaska się zacięła albo styki są brudne. Przy dobrej kasecie dioda mediów jest zgaszona. Jeśli na pomarańczowo wiruje pierścień, oderwij opaskę, która wisi z drukarki, i ponów wysunięcie kasety.
 
 **Jak wyczyścić głowicę w drukarce Zebra HC100?**
 
-Karta czyszcząca (P/N 61332M): wyjmij kasetę, włóż kartę czyszczącą w szczelinę (~6 mm wystaje z przodu), zamknij pokrywę, włącz drukarkę i trzymaj Eject 15 sekund podczas autotestu. Ręcznie: wyłącz drukarkę, otwórz pokrywę, przetrzyj brązowy pasek na spodzie głowicy wacikiem z 90% alkoholem izopropylowym (od końca do końca), poczekaj aż wyschnie.
+Kartą czyszczącą 61332M: wyjmij kasetę i wyłącz drukarkę, wsuń kartę tak, żeby z przodu wystawało ok. 6 mm, i zamknij pokrywę. Przytrzymaj Eject i, nie puszczając go, włącz drukarkę. Trzymaj ok. 15 sekund i puść, gdy karta ruszy. Ręcznie: wyłącz drukarkę, otwórz pokrywę, poczekaj, aż głowica ostygnie, i przetrzyj brązowy pasek na jej spodzie wacikiem z alkoholem izopropylowym (min. 90%).
 
 **Kaseta nie wysuwa się z drukarki Zebra HC100 — co zrobić?**
 
-1) Naciśnij Eject. 2) Wyłącz/włącz drukarkę i naciśnij Eject. 3) Wymuszone wysunięcie: przytrzymaj Eject 6 sekund aż dioda zamiga na żółto. 4) Wyłącz drukarkę, przytrzymaj Eject 6 sekund, otwórz pokrywę i wyjmij ręcznie. 5) Jeśli nic nie pomaga — serwis. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
+1) Wyłącz i włącz drukarkę, poczekaj na pełne uruchomienie i naciśnij Eject. 2) Jeśli to nie pomoże, przytrzymaj Eject przez co najmniej 6 sekund, aż pierścień zacznie migać na żółto, i puść. 3) Otwórz pokrywę, uwolnij opaskę i wyjmij kasetę. Wystającą opaskę obetnij równo z kasetą, nigdy za nią nie ciągnij. 4) Jeśli nic nie pomaga, potrzebny jest serwis. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
 
 **Ile kosztuje naprawa drukarki opasek Zebra HC100?**
 
-Cennik: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy — od 800 zł, wymiana wałka — od 400 zł, naprawa mechanizmu kasety — od 350 zł, naprawa czytnika smart card — od 400 zł, naprawa płyty głównej — od 700 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
+Cennik: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy — od 800 zł, wymiana wałka — od 400 zł, naprawa mechanizmu kasety — od 350 zł, naprawa czytnika smart card — od 400 zł, naprawa płyty głównej — od 700 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
 
 **Jakie opaski pasują do drukarki Zebra HC100?**
 
-Zamknięte kasety Zebra: Z-Band Direct (klejone, białe/kolorowe, adult/child/infant, z powłoką antybakteryjną), Z-Band QuickClip (z klipsem), Z-Band UltraSoft (ultra miękkie, idealne dla noworodków), Z-Band Splash (wodoodporne, na baseny), Z-Band Fun (rozrywka). Wszystkie kasety HC100 pasują też do następcy ZD510-HC.
+Zamknięte kasety Zebra: Z-Band Direct (klejone, białe/kolorowe, adult/child/infant), Z-Band QuickClip (z klipsem), Z-Band UltraSoft (ultra miękkie, idealne dla noworodków), Z-Band Splash (wodoodporne, na baseny), Z-Band Fun (rozrywka). Wszystkie kasety HC100 pasują też do następcy ZD510-HC.
 
 **Czym zastąpić drukarkę Zebra HC100?**
 
-Oficjalny następca: Zebra ZD510-HC. Kluczowe ulepszenia: Ethernet + USB + Bluetooth (opcja WiFi), NFC do parowania mobilnego, obudowa odporna na UV i dezynfekcję chemiczną, Link-OS, Print DNA. Kasety z opaskami HC100 są kompatybilne z ZD510-HC — nie trzeba wymieniać zapasów.
+Oficjalny następca to Zebra ZD510-HC. Ma ten sam rozmiar, panel i kasety z opaskami, więc zapasów nie trzeba wymieniać. Różnice: Ethernet i USB Host w standardzie, Wi-Fi 802.11ac z Bluetooth 4.1 jako opcja, więcej pamięci (512 MB Flash, 256 MB SDRAM), system Link-OS, obudowa odporna na środki dezynfekujące i UV oraz zasilacz zgodny z normą medyczną IEC 60601-1. ZD510-HC nie ma portu RS-232, a w Europie także NFC i Bluetooth Low Energy.
 
 **Jak podłączyć drukarkę Zebra HC100 do sieci?**
 
-USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel null-modem, skonfiguruj parametry portu. WiFi (opcja 802.11b/g): skonfiguruj przez ZPL lub Setup Utilities — dioda wireless 🟢 zielona = połączenie OK. Ethernet (opcja 10/100): kabel RJ-45, DHCP automatycznie — wydrukuj stronę konfiguracji (Pause/Feed przy włączaniu) aby sprawdzić IP.
+USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel null-modem, skonfiguruj parametry portu. WiFi (opcja 802.11b/g): skonfiguruj przez ZPL lub Setup Utilities — dioda sieci świeci stale na zielono = połączenie OK, miga = brak połączenia. Ethernet (opcja 10/100): kabel RJ-45, DHCP automatycznie — adres IP sprawdzisz na opasce konfiguracyjnej (na włączonej drukarce przytrzymaj Pause/Feed i puść po pierwszym pomarańczowym mignięciu).
 
 ---
 

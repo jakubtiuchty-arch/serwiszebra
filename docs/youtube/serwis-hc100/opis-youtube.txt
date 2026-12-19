@@ -16,6 +16,8 @@ Czyszczenie kartą czyszczącą 61332M: wyjmij kasetę, wyłącz drukarkę, wsu�
 
 Zebra zakończyła wsparcie HC100 w Europie 28.02.2022. Następcą jest ZD510-HC i według Zebry działa z kasetami, które masz do HC100.
 
+Masz ZD510-HC? Najważniejsze światła, EJECT, obcinanie opaski, karta 61332M i pierwsze 2,5 cm bez druku działają tak samo. Do styków Zebra zaleca w niej alkohol izopropylowy 99%, a ścieżkę opasek czyści się po każdych pięciu kasetach.
+
 📖 Pełny poradnik: diagnostyka i naprawa Zebra HC100:
 https://www.serwis-zebry.pl/blog/serwis-drukarki-opasek-zebra-hc100-diagnostyka-naprawa
 🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:

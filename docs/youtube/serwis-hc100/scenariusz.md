@@ -47,7 +47,7 @@ Film zaczyna się w środku akcji (opaska się drukuje i staje), nie od planszy 
 - Awaryjne zwolnienie kasety przez otwór w spodzie (film Zebry -08eject) pominięte: wymaga odwrócenia drukarki i łatwo coś uszkodzić, lepiej zostawić serwisowi.
 - Bez cen: wpis podaje czyszczenie od 200 zł, a cennik serwisu konserwację 149 zł.
 
-## Rozbieżności wpisu z instrukcją Zebry (wpis nie był zmieniany)
+## Rozbieżności wpisu z instrukcją Zebry (poprawione we wpisie 19.12.2026 na polecenie Jakuba: „Popraw wpis”)
 
 1. **Czerwonej diody nie ma.** Instrukcja zna tylko zielony, żółty i pomarańczowy. Wpis podaje czerwoną Printer („błąd krytyczny”) i czerwoną Media.
 2. **Dioda mediów nie świeci na zielono.** Przy dobrej kasecie jest zgaszona; wpis: „zielona ciągła = Media OK”, „wygaszona = brak kasety”. Brak kasety to miganie obu na pomarańczowo.
@@ -58,6 +58,26 @@ Film zaczyna się w środku akcji (opaska się drukuje i staje), nie od planszy 
 7. Brak ostrzeżeń: piny tylko w pionie, odłączyć zasilacz, nie ciągnąć opaski z kasety. „~80% problemów” nie ma źródła.
 8. Dioda Wi-Fi ma też stany pomarańczowe (słaby sygnał), a miganie = brak połączenia.
 9. „Bezpłatna diagnostyka” w opisie, FAQ i cenniku – sprzeczne z zasadą „nic za darmo” (29.11).
+10. Opaska konfiguracyjna: PAUSE/FEED trzyma się na **włączonej** drukarce i puszcza po pierwszym pomarańczowym mignięciu. Trzymanie przy włączaniu uruchamia tryb wgrywania oprogramowania.
+
+Ceny we wpisie zostały bez zmian (czyszczenie od 200 zł, cennik serwisu: 149 zł) – decyzja Jakuba.
+
+## Czy film pasuje do ZD510-HC (pytanie Jakuba, 19.12.2026)
+
+Źródła: ZD510 User Guide P1099655-04EN Rev. A (10.2025), karta ZD510-HC (20.10.2025), katalog części ZD510, filmy Zebry zd510-07cleanmp i zd510-08eject.
+
+**Nie jako film „o ZD510”, tak jako pomoc z dopiskiem w opisie.** Obudowa (127 × 178 × 242 mm), panel, kasety i obsługa są takie same.
+
+| Zdanie | ZD510-HC |
+|---|---|
+| 2–7, 9, 12 (światła, kaseta, styki, opaska, wysuwanie, karta 61332M, serwis) | zgadza się |
+| 8 (EJECT 6 s) | zgadza się, ale instrukcja ZD510 nie opisuje żółtego migania – sprawdzić na drukarce |
+| 10 (2,5 cm bez druku) | zasada ta sama, pada nazwa „HC100” |
+| 11 (stały pomarańczowy) | też temperatura: instrukcja mówi o zakresie pracy drukarki, druk rusza sam |
+| 1 (nazwa modelu) | nie pasuje |
+| 13 („Zebra zakończyła wsparcie HC100”) | **nieprawda dla ZD510-HC**: model jest w ofercie i ma wsparcie |
+
+Na wersję ZD510 trzeba: nowych zdań 1, 10 i 13, napisu „ZD510-HC” na modelu, znaku Print Touch tylko jeśli ma go wersja europejska (karta: NFC i BLE niedostępne w EMEA), alkoholu 99% zamiast „min. 90%” na planszy oraz czyszczenia ścieżki co 5 kaset (nie po każdej) w opisie.
 
 ## YouTube (wgrywanie po decyzji Jakuba o miniaturze i terminie)
 
@@ -69,7 +89,7 @@ Film zaczyna się w środku akcji (opaska się drukuje i staje), nie od planszy 
 
 **Ekran końcowy (od 1:38):** lewa połowa: subskrypcja + serwis online 8sGEOWW19oI + playlista „Drukarka Zebra drukuje źle?”.
 **Playlisty:** Drukarka Zebra drukuje źle? (PLBfeXkZJ6KdE), Czyszczenie i konserwacja (PLJGxHYQG3Xg8).
-**Na blogu po publikacji:** osadzić pod „TL;DR — Serwis Zebra HC100 w pigułce” (wcześniej poprawić rozbieżności wyżej).
+**Na blogu po publikacji:** osadzić pod „TL;DR — Serwis Zebra HC100 w pigułce” (rozbieżności już poprawione).
 
 ## Dźwięk
 
