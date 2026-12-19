@@ -126,9 +126,10 @@ const film = (T: Tf, dane: Dane) => {
     d.etykiety({ posuw: p, wystaje: -0.2 + p, ugiecie: lerp(0.5, 1, k(t, STOP - 0.05, STOP + 0.5, OUT)) - 0.16 * drga(t, STOP, 5, 6) })
     if (t > STOP) blad(d)
     const u = k(t, 0.86, 1.22, OUT)
-    const w = 1 - k(t, 2.0, 2.2)
-    if (t > 0.8 && t < 2.3) d.slowo(0, zaPlecami(-23, 32, lerp(0, 35.2, u)), 25.5, (-23 * Math.PI) / 180, TUSZ, w)
-    if (t > 3.9 && t < 5.6) d.slowo(1, zaPlecami(25, 32, lerp(4, 33.5, k(t, 3.98, 4.34, OUT))), 19.6, (25 * Math.PI) / 180, '#FFFFFF', 1 - k(t, 5.05, 5.3))
+    const w = k(t, 0.98, 1.05) * (1 - k(t, 1.97, 2.09)) // tylko gdy całe słowo jest w kadrze
+    if (t > 0.9 && t < 2.1) d.slowo(0, zaPlecami(-23, 32, lerp(0, 35.2, u)), 25.5, (-23 * Math.PI) / 180, TUSZ, w)
+    // napis jest widoczny tylko wtedy, gdy cały mieści się w kadrze: wstaje po odjeździe kamery, chowa się przed najazdem
+    if (t > 4.14 && t < 4.92) d.slowo(1, zaPlecami(25, 32, lerp(20, 33.5, k(t, 4.14, 4.4, OUT)) - lerp(0, 16, k(t, 4.74, 4.92, IN))), 19.6, (25 * Math.PI) / 180, '#FFFFFF', k(t, 4.21, 4.28) * (1 - k(t, 4.8, 4.9)))
     return lot(t, k1, { ped: true })
   }
   U.push({ od: 0, poza: (d, t) => ({ kadr: p1(d, t), ust: jasno({ klucz: lerp3(PR, LEWE, k(t, 0.7, 1.1)), cien: 0.3 }) }) })

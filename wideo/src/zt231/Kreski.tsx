@@ -157,7 +157,7 @@ const film = (T: Tf, dane: Dane) => {
     d.etykiety({ posuw: p, wystaje: -0.2 + p, druk: 'kod', ugiecie: 0.7 - 0.12 * drga(t, cie - 0.12, 5, 6) })
     d.wydruk.kreski([k(t, cie - 0.02, cie + 0.12, OUT), k(t, uko - 0.02, uko + 0.12, OUT), k(t, kre - 0.04, kre + 0.1, OUT)], 1.25)
     const u = k(t, T(1, 'zt') - 0.08, T(1, 'zt') + 0.28, OUT)
-    const w = 1 - k(t, zos - 0.2, zos - 0.02)
+    const w = k(t, 0.74, 0.84) * (1 - k(t, zos - 0.2, zos - 0.02))
     const aw = lerp(-34, -10, k(t, 0.7, zos, (v) => v)) // słowo obraca się razem z kamerą
     if (t > 0.6 && w > 0) d.slowo(0, zaPlecami(aw, 32, lerp(0, 35.2, u)), 25.5, (aw * Math.PI) / 180, TUSZ, w)
     return lot(t, k1)
@@ -569,7 +569,7 @@ const film = (T: Tf, dane: Dane) => {
       const p = wysun(t, GOT + 0.02, GOT + 0.6, 2 * SKOK) + wysun(t, mar9 - 0.1, mar9 + 0.36, SKOK)
       d.etykiety({ posuw: p, wystaje: -0.2 + p, druk: 'kod', ugiecie: 0.9 - 0.1 * drga(t, GOT + 0.6, 5, 6) })
       d.wydruk.kreski(k(t, mar9 - 0.1, mar9 - 0.08), 2, 2 * SKOK + 0.6)
-      d.slowo(5, zaPlecami(16, 32, lerp(2, 35.5, k(t, GOT - 0.04, GOT + 0.3, OUT))), 21, (16 * Math.PI) / 180, '#FFFFFF')
+      d.slowo(5, zaPlecami(16, 32, lerp(2, 35.5, k(t, GOT - 0.04, GOT + 0.3, OUT))), 21, (16 * Math.PI) / 180, '#FFFFFF', k(t, GOT + 0.06, GOT + 0.14) * (1 - k(t, mar9 - 0.16, mar9 - 0.02)))
       return { kadr: lot(t, k8c), ust: niebiesko({ cien: 0.4 }) }
     },
     tnij: (t) => {
