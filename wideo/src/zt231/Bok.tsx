@@ -432,7 +432,9 @@ const bok = (B: Budowa): Koniec => {
     const zdj = k(t, wal - 0.2, wal + 0.3, IN) // głowica odjeżdża, widać wałek pod nią
     d.etykiety({ posuw: 9 + skoki(t, TY9), wystaje: 9, druk: 'druk', ugiecie: 0.66, bokS: skos(b), od: -9 })
     d.rolka.visible = false
-    if (t > wal - 0.2) d.tasma.g.visible = d.wydruk.g.visible = zdj < 0.2
+    // etykiety odjeżdżają w górę razem z głowicą
+    d.tasma.g.position.y = d.wydruk.g.position.y = 40 * zdj
+    if (zdj > 0.98) d.tasma.g.visible = d.wydruk.g.visible = false
     d.glowica.rotation.y = 0.085 * k(t, glo - 0.06, glo + 0.24, OUT)
     d.glowica.position.y += 40 * zdj
     d.glowica.visible = zdj < 0.98

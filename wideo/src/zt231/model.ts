@@ -1768,7 +1768,7 @@ export class Drukarka {
     }
   }
   /** wiązka czujnika: kolor, moc 0..1, zasłonięta = zatrzymuje się na etykiecie */
-  swiatlo(kolor: string, moc: number, zaslon = 0, spot = 1) {
+  swiatlo(kolor: string, moc: number, zaslon = 0, spot = 1, odblask = 1) {
     const w = this.wiazka
     const gora = 0.34
     const dol = -0.34 + (0.34 + 0.012) * Math.min(1, zaslon)
@@ -1788,7 +1788,7 @@ export class Drukarka {
     w.nad.color.set(kolor).lerp(new THREE.Color('#FFFFFF'), 0.5).multiplyScalar(0.12 + 0.88 * moc)
     w.odb.color.set(zaslon > 0.5 ? '#15171A' : kolor).multiplyScalar(zaslon > 0.5 ? 1 : 0.1 + 0.9 * moc)
     w.sw.color.set(kolor)
-    w.sw.intensity = 3.2 * moc
+    w.sw.intensity = 3.2 * moc * odblask
     w.sw.position.y = zaslon > 0.5 ? 0.2 : -0.1
   }
   /** kurz w szczelinie: ile (0..1), t = czas unoszenia, dmuch = 0..1 podmuch od prawej, wSwietle = rozjaśnienie w wiązce */

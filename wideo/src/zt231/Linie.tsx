@@ -354,7 +354,7 @@ const linie = (B: Budowa): Koniec => {
     panel(d, ['g', null, null, null, null])
     const wt = k(t, wyj + 0.06, tas + 0.5, IN)
     if (wt < 1) {
-      d.barwiaca({ kat: 0.475 * o, folia: wt <= 0.02 })
+      d.barwiaca({ kat: 0.475 * o })
       przesunTasme(d, 60 * wt)
     }
     // koniec etykiet cofa się spod głowicy, dopiero potem rolka zjeżdża w prawo

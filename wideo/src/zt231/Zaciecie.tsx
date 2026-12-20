@@ -7,7 +7,7 @@ import type { StanEkranu } from './ekrany'
 import { CZERW, IOQ, czerwono, jasno, lerp3, lot, type Kl } from './Film'
 import { DROGA, ET_X, ROLKA, SKOK, SZER, S_CZUJ, WALEK, ZIELONY, tor, type Drukarka } from './model'
 import type { Poza } from './Zasoby'
-import { CZ, ZIEL, ZOLTE, cien, czyscWalek, haslo, odlec, oknoSlowa, otwarta, panel, scenaKoncowa, utworzFilm, wBok, wcis, zalane, zamknij, type Budowa, type Koniec, type St } from './Zestaw'
+import { CZ, ZIEL, ZOLTE, cien, czyscWalek, haslo, odlec, oknoSlowa, otwarta, panel, rolkaPrecz, scenaKoncowa, utworzFilm, wBok, wcis, zalane, zamknij, type Budowa, type Koniec, type St } from './Zestaw'
 
 // „Paper Jam” (ZT231) i „nie podaje etykiet” (ZT111): etykieta utknęła przy wałku.
 // Motyw: taśmociąg. Kamera jedzie na pasie etykiet; zacięcie zatrzymuje naraz pas, kamerę i muzykę.
@@ -339,16 +339,17 @@ const film = (B: Budowa): Koniec => {
     const we = k(t, s4 - 0.1, pok + 0.02, (v) => v) // obudowa wraca, żeby można ją było otworzyć
     odlec(d, 1 - we)
     d.czesci.sciana.visible = true
-    if (we < 0.02) bezRamy(d)
-    d.rolka.visible = d.wieszak.visible = we > 0.4
+    const otw = t >= pok // rama i nawinięta etykieta podmieniają się, gdy obudowa jest zamknięta, więc nic nie wskakuje na oczach widza
+    if (!otw) bezRamy(d)
+    rolkaPrecz(d, 1 - k(we, 0.1, 0.86, OUT)) // rolka wjeżdża od tyłu, spoza kadru
     panel(d, zle)
     d.pokaz(ALERT)
     d.otworz(k(t, pok + 0.04, pod + 0.3, IOQ))
     otwarta(d, k(t, OTW, glo + 0.16, IO))
     const cofa = k(t, KODW - 0.5, KODW + 0.2, IO) // po odwinięciu pas wraca z wałka na rolkę
-    if (t < s4) {
-      // wałek kręci się pod stojącą etykietą, harmonijka ledwo drży
-      pas(d, 1.2, 9.4 + 0.05 * Math.sin(obieg3(t) * 2), 1.15 + 0.05 * Math.sin(obieg3(t)))
+    if (!otw) {
+      // wałek kręci się pod stojącą etykietą, harmonijka ledwo drży; przy zamykaniu obudowy koniec pasa chowa się pod głowicę
+      pas(d, lerp(1.2, -1.9, k(t, s4 - 0.1, pok - 0.1, IO)), 9.4 + 0.05 * Math.sin(obieg3(t) * 2), 1.15 + 0.05 * Math.sin(obieg3(t)))
       d.walek.rotation.x = obieg3(t)
     } else {
       pas(d, lerp(-1.9, -15, cofa), lerp(9.4, -3.7, cofa), 1.15 * (1 - k(cofa, 0, 0.6)))

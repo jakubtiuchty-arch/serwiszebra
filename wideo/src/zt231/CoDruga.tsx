@@ -515,7 +515,7 @@ const coDruga = (B: Budowa): Koniec => {
 
     // kalibracja: z lewej czujnik, z prawej przycisk
     B.ujecie({ od: K.a, poza: pP })
-    kalibracja111(B, K, { tasma: true })
+    kalibracja111(B, K, { tasma: { bok: T(4, 'taśma') + 0.06, czuj: T(4, 'taśma') - 0.24 } })
     B.napis('sam podkład', K.pod - 0.36, T(4, 'taśma') - 0.14, { x: 590, rozm: 50 })
     B.napis('taśma obok', T(4, 'taśma') - 0.04, K.z1 - 0.4, { x: 590, rozm: 50 })
     B.napis('mierzy przerwę', T(5, 'drukarka') - 0.04, K.o2 - 0.16, { x: 590, rozm: 50 })

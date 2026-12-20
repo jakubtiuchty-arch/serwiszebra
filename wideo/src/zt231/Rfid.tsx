@@ -494,7 +494,7 @@ const rfid = (B: Budowa): Koniec => {
     od: ods - 0.2,
     doo: c9,
     el: (t, c) => {
-      const we = k(t, ods - 0.2, ods + 0.1, OUT)
+      const we = k(t, ods - 0.2, ods + 0.1, OUT) * (1 - k(t, c9 - 0.24, c9 - 0.04, IN))
       const u = k(t, inn - 0.1, T(8, 'czytniki') + 0.45, IO)
       const kol = u > 0.75 ? '#5B6873' : CZERW
       const [, gr] = naEkran(c, [0, 0.1, 6])
@@ -560,11 +560,12 @@ const rfid = (B: Budowa): Koniec => {
   })
   const Xan = (t: number) => naEkran(lot(t, k9), [1.6, 11, 15.5])[0]
   const SZ9 = (t: number) => lerp(SZ, 820, k(t, mod - 0.1, mod + 0.5, IO))
-  const X9 = (t: number) => lerp(W + SKOS + 20, Xan(t) - SZ9(t) / 2, k(t, T(9, 'pomogło'), mod + 0.2, IO))
+  // pasmo wchodzi z prawej, a przed zgłoszeniem zjeżdża z kadru w lewo
+  const X9 = (t: number) => lerp(lerp(W + SKOS + 20, Xan(t) - SZ9(t) / 2, k(t, T(9, 'pomogło'), mod + 0.2, IO)), -SZ9(t) - SKOS - 30, k(t, KON - 0.42, KON - 0.02, IN))
   B.ujecie({ od: c9, poza: p9 })
   przeswietl(B, c9, p8, { chipy: chip8 })
   skan(B, T(9, 'pomogło'), KON, X9, p9x, SZ9)
-  B.podpis('moduł RFID', [-1.2, 11.3, 15.7], mod + 0.16, KON - 0.12, -330, 240)
+  B.podpis('moduł RFID', [-1.2, 11.3, 15.7], mod + 0.16, KON - 0.5, -330, 240)
   B.dz('klik', mod + 0.2, 0.7)
   B.dz('uderzenie', nap, 0.4)
 
@@ -575,6 +576,7 @@ const rfid = (B: Budowa): Koniec => {
   kon.krag = undefined
   kon.od = KON
   przeswietl(B, KON, p9, { wPrawo: false, stareRtg: p9x })
+  B.dz('wysun', KON - 0.34, 0.4)
   return q
 }
 

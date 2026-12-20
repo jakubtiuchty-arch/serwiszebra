@@ -10,10 +10,11 @@
 ## Pomysł na ruch (ten sam styl, własny motyw)
 
 - czarna taśma barwiąca prowadzi kamerę: film zaczyna się jazdą wzdłuż niej, od rolki pod głowicę, a obudowa składa się dookoła,
-- taśma mruga i znika, gdy lektor mówi, że czujnik jej nie widzi: widz widzi to, co drukarka,
+- taśma jest cały czas widoczna i czarna; gdy lektor mówi, że czujnik jej nie widzi, kamera podjeżdża do szpary między taśmą a ścianką i szpara mruga na czerwono (pierwsza wersja, w której mrugała i znikała sama taśma, wyglądała jak błąd filmu: uwaga Jakuba z 20.12.2026),
+- stara taśma wyjeżdża razem z rolkami, zanim przyjedzie nowa; nic nie znika w jednej klatce,
 - cały montaż taśmy (rolka, gilza, przeciąganie, nawijanie, dźwignia) to jedno ujęcie bez cięć,
 - czerń taśmy zasłania kadr i otwiera następną scenę,
-- cały kadr miga razem z diodą SUPPLIES, raz na sekundę; w kalibracji podzielony kadr: czujnik i przyciski.
+- cały kadr miga razem z diodą SUPPLIES, raz na sekundę; w kalibracji podzielony kadr: z lewej wnętrze od przodu (taśma odjeżdża od ścianki i wraca), z prawej przyciski.
 
 ## Sceny
 

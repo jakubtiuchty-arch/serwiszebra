@@ -622,7 +622,7 @@ const prad = (B: Budowa): Koniec => {
     const c = lot(t, k7)
     panel(d, [null, null, null, null, null])
     d.pokaz(null, 0)
-    d.etykiety({ wystaje: t < ROZ ? 12 : -0.2, druk: 'druk', ugiecie: 0.85 })
+    d.etykiety({ wystaje: 12, druk: 'druk', ugiecie: 0.85 })
     rozlozNa(d, t, ROZ, ZAT, 1)
     // lewa osłona idzie w górę, żeby odsłonić ściankę; tył ze złączami i ścianka zostają przy kablu
     const e = -d.czesci.lewa.position.x / 30

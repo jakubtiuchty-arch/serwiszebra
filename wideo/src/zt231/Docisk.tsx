@@ -23,7 +23,7 @@ import {
   type Ujecie,
   type Zt231Props,
 } from './Film'
-import { ET_X, POKR, SZER, tor, type Drukarka } from './model'
+import { DROGA, ET_X, POKR, SZER, tor, type Drukarka } from './model'
 import { Plotno, useZasoby, type Poza } from './Zasoby'
 
 // Film „blado z jednej strony etykiety” (Zebra ZT231): docisk głowicy ustawiany dwoma złotymi pokrętłami.
@@ -131,7 +131,7 @@ const film = (T: Tf, dane: Dane) => {
       d.docisk(2, 2)
       const p = P1 + SKOK + wysun(t, UDER + 0.1, S(3) + 0.3, 12.5)
       const wys = 2.2 + p - (P1 + SKOK)
-      d.etykiety({ posuw: p, wystaje: wys, druk: 'kod', ugiecie: 0.75, od: t > s2 + 0.8 ? -9 : undefined })
+      d.etykiety({ posuw: p, wystaje: wys, druk: 'kod', ugiecie: 0.75, od: lerp(-DROGA - 2, -9, k(t, s2 - 0.05, s2 + 0.8, IO)) })
       d.wydruk.gestosc(BLADO)
       if (t > UDER + 0.04) {
         const f = k(t, UDER + 0.04, T(2, 'nierówno') + 0.42, IO)
@@ -504,7 +504,7 @@ const film = (T: Tf, dane: Dane) => {
     const c = U.find((u) => u.od - (u.krag?.przed ?? 0) > z.od + 0.3)
     if (c) z.doo = Math.min(z.doo, c.od - (c.krag?.przed ?? 0) - 0.15)
   }
-  const blednie = (t: number) => Math.max(k(t, jedn - 0.06, jedn + 0.36, OUT) * (t < s2 - 0.02 ? 1 : 0), t > PB ? k(t, PB, PB + 0.3, OUT) * (t < wyc + 0.1 ? 1 : 0) : 0)
+  const blednie = (t: number) => Math.max(k(t, jedn - 0.06, jedn + 0.36, OUT) * (1 - k(t, s2 - 0.02, s2 + 0.3, IO)), t > PB ? k(t, PB, PB + 0.3, OUT) * (t < wyc + 0.1 ? 1 : 0) : 0)
   const tabela = { wym: T(4, 'szerokości') - 0.1, od: T(5, 'im') - 0.02, doo: s6, wiersz: (t: number) => k(t, T(5, 'węższe') + 0.1, T(5, 'węższe') + 0.5, IOQ) + k(t, piec, piec + 0.4, IOQ), szer, kadr: poza45, wyst: WYST, jestWiersz: T(5, 'im') + 0.12 }
   return { U, L, D, A, blednie, tabela, zgl, ad, li: T(9, 'link') }
 }

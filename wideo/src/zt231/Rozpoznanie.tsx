@@ -436,7 +436,7 @@ const film = (B: Budowa): Koniec => {
     { t: s6 + 0.3, az: 0, el: 5, d: 56, cel: [0, 14.6, 4], fov: 28 },
   ]
   const lin5 = (t: number) => lerp(1930, 960, k(t, WEZ - 0.02, WEZ + 0.42, IOQ))
-  const p5 = okaz({ od: WEZ, kam: (t) => lot(t, K5, { dryf: 0.2 }), lewa: 'm', prawa: 'm', lin: lin5, linDo: s6 + 0.3, st: (t, lewa) => ({ poz: [lewa ? -12.6 : 12.6, 16, 4], ry: 0.5 - 0.75 * (t - WEZ), rx: -0.12 }) })
+  const p5 = okaz({ od: WEZ, kam: (t) => lot(t, K5, { dryf: 0.2 }), lewa: 'm', prawa: 'm', lin: lin5, linDo: s6 + 0.3, st: (t, lewa) => ({ poz: [lewa ? lerp(-42, -12.6, k(t, WEZ - 0.02, WEZ + 0.44, OUT)) : 12.6, 16, 4], ry: 0.5 - 0.75 * (t - WEZ), rx: -0.12 }) })
   B.N.push({
     od: WEZ + 0.2,
     doo: s6 + 0.3,

@@ -1,17 +1,22 @@
 import type { Kadr, V3 } from '../hc100/silnik'
+import { naEkran } from '../hc100/silnik'
 import { IN, IO, LEWE, OUT, TLO, k, lerp } from '../hc100/wspolne'
 import type { StanEkranu } from './ekrany'
 import { CZERW, IOQ, PR, bieg, czerwono, jasno, lerp3, lot, type Kl } from './Film'
-import type { Drukarka } from './model'
-import { ZIEL, ZOLTE, cien, bl, haslo, kalibracja111, lotMenu, miesz, nawlekanie, odlec, oknoSlowa, otwarta, panel, przesunTasme, scenaKoncowa, trzymaj, utworzFilm, wBok, wcis, zalane, type Budowa, type Koniec, type St } from './Zestaw'
+import { KAL_X, SCIANA, type Drukarka } from './model'
+import { ZIEL, ZOLTE, cien, bl, haslo, kalibracja111, lotMenu, miesz, NAW_KAT, nawlekanie, odlec, oknoSlowa, otwarta, panel, przesunTasme, scenaKoncowa, trzymaj, utworzFilm, wBok, wcis, zalane, type Budowa, type Koniec, type St } from './Zestaw'
 
 // „Ribbon Out” (ZT231) i migająca SUPPLIES (ZT111): drukarka nie widzi taśmy barwiącej.
-// Motyw: czarna taśma prowadzi kamerę. Jedziemy wzdłuż niej, znika i wraca, zasłania kadr i otwiera następną scenę.
+// Motyw: czarna taśma prowadzi kamerę. Jedziemy wzdłuż niej, widać wolne miejsce przy ściance, zasłania kadr i otwiera następną scenę.
+// Taśma nigdy nie mruga ani nie znika: przesuwa się i schodzi z trzpieni jak prawdziwa.
 
 /** pionowy odcinek taśmy przed głowicą: tu kamera wpada w czerń */
 const PION: V3 = [2.1, 18, 19.4]
 const ALERT_OUT: StanEkranu = { e: 'alert', tyt: 'Ribbon Out', l: ['Ribbon is out.', 'Replace the ribbon.'], kol: 'r' }
 const ALERT_IN: StanEkranu = { e: 'alert', tyt: 'Ribbon In', l: ['Ribbon was detected in', 'Direct Thermal mode.', 'Remove the ribbon.'], kol: 'y' }
+
+/** źle założona taśma: tyle cm brakuje jej do ścianki, przy której patrzy czujnik */
+const LUKA = 2.6
 
 /** mechanizm bez obudowy, ze ścianką; bez rolki etykiet */
 const wnetrze = (d: Drukarka) => {
@@ -58,6 +63,7 @@ const tasma = (B: Budowa): Koniec => {
     d.otworz(k(t, cho - 0.06, tas + 0.25, IOQ))
     const pr = t < ZAM ? 46 * (t - 0.5 * (t * t) / (ZAM + 0.4)) : 46 * (ZAM - 0.5 * (ZAM * ZAM) / (ZAM + 0.4))
     d.barwiaca({ posuw: pr })
+    przesunTasme(d, LUKA)
     d.etykiety({ posuw: pr * 0.5, wystaje: 1.2, druk: 'druk', ugiecie: 0.8 })
     const alarm = t > ALARM
     if (!alarm) {
@@ -82,7 +88,7 @@ const tasma = (B: Budowa): Koniec => {
   B.dz('pokrywa', cho + 0.1, 0.55)
   if (z) for (const x of [4, 5]) B.dz('lampka', x + 0.02, 0.5)
 
-  // ═════ 2. Co mówi komunikat; taśma znika z oczu drukarki ═════
+  // ═════ 2. Co mówi komunikat; czujnik patrzy w puste miejsce między ścianką a taśmą ═════
   const s2 = S(2)
   const brk = T(2, 'brak')
   const czu = T(2, 'czujnik')
@@ -133,8 +139,8 @@ const tasma = (B: Budowa): Koniec => {
   const k3: Kl[] = [
     { t: ZNIK - 0.1, az: 26, el: 8, d: 68, cel: [1.4, 21.4, 6], fov: 28 },
     { t: czu - 0.05, az: 33, el: 8, d: 63, cel: [1.4, 21.2, 6.4], fov: 28 },
-    { t: czu + 0.7, az: 41, el: 9, d: 50, cel: [1.8, 18.9, 8], fov: 28 },
-    { t: s3 - 0.1, az: 50, el: 10, d: 44, cel: [2.2, 18.2, 9], fov: 28 },
+    { t: czu + 0.62, az: 20, el: 7, d: 29, cel: [0.1, 18, 16.4], fov: 28 },
+    { t: s3 - 0.1, az: 12, el: 6, d: 25, cel: [-0.3, 17.8, 17], fov: 28 },
     { t: T(3, 'głowicę') + 0.2, az: 55, el: 9, d: 42, cel: [2.6, 17.4, 11], fov: 28 },
     { t: gil + 0.1, az: 40, el: 14, d: 52, cel: [4, 18.8, 9], fov: 28 },
     { t: sci + 0.1, az: 17, el: 16, d: 40, cel: [2.0, 18.9, 11], fov: 28 },
@@ -149,8 +155,9 @@ const tasma = (B: Budowa): Koniec => {
     { t: zab + 0.15, az: 57, el: 8, d: 36, cel: [3.6, 15.4, 14], fov: 28 },
     { t: s6 - 0.02, az: 8, el: 2, d: 5.2, cel: [2.1, 18.2, 19.5], fov: 28 },
   ]
-  // taśma mruga i gaśnie: drukarka „widzi” puste miejsce
-  const widac = (t: number) => (t < brk + 0.06 ? 1 : t < czu ? (Math.floor((t - brk) * 8) % 2 ? 1 : 0) : t < nie ? 1 : t < nie + 0.5 ? (Math.floor((t - nie) * 10) % 2 ? 1 : 0) : 0)
+  // stara taśma zjeżdża z trzpieni w całości, zanim wjedzie nowa rolka
+  const ZDJ = s3 + 0.52
+  const KZD = rol - 0.08
   const s2b = haslo({ tx: 'BRAK TAŚMY', ref: lot(czu, k3, { dryf: 0 }), szer: 0.74, gora: 27.6, gl: 26 })
   B.ujecie({
     od: ZNIK,
@@ -158,9 +165,11 @@ const tasma = (B: Budowa): Koniec => {
     poza: (d, t) => {
       const c = lot(t, k3)
       wnetrze(d)
-      if (t < rol - 0.2) {
-        otwarta(d, 0.72 * k(t, s3 + 0.2, s3 + 0.75, IO))
-        if (widac(t)) d.barwiaca({})
+      if (t < rol - 0.16) {
+        const o = k(t, s3 + 0.14, s3 + 0.6, IO)
+        otwarta(d, 0.72 * o)
+        d.barwiaca({ kat: NAW_KAT * o })
+        przesunTasme(d, LUKA + 44 * k(t, ZDJ, KZD, IN))
         s2b(d, c, oknoSlowa(t, brk + 0.12, czu - 0.02), CZERW)
       } else threading(d, t)
       const cz = t < s3 + 0.1 ? 1 : 0
@@ -168,6 +177,23 @@ const tasma = (B: Budowa): Koniec => {
     },
   })
   B.napis('czujnik jej nie widzi', czu + 0.08, s3 - 0.1)
+  // wolne miejsce między ścianką a brzegiem taśmy świeci na czerwono
+  B.N.push({
+    od: czu,
+    doo: s3 + 0.1,
+    el: (t, c) => {
+      const we = k(t, czu + 0.34, czu + 0.62, OUT)
+      const x = [SCIANA + 0.1, KAL_X + LUKA - 0.06]
+      const y = [13.2, lerp(13.2, 21.4, we)]
+      const p = [[x[0], y[0]], [x[1], y[0]], [x[1], y[1]], [x[0], y[1]]].map(([a, b]) => naEkran(c, [a, b, 19.3]).map((v) => v.toFixed(1)).join(' '))
+      return (
+        <svg width={1920} height={1080} style={{ position: 'absolute', left: 0, top: 0, opacity: we > 0 ? lerp(0.5, 0.8, bl(t)) * (1 - k(t, s3 - 0.1, s3 + 0.06)) : 0 }}>
+          <path d={`M${p.join('L')}Z`} fill={CZERW} />
+        </svg>
+      )
+    },
+  })
+  B.podpis('taśma za daleko od ścianki', [KAL_X + LUKA / 2 - 0.5, 16.6, 19.3], nie - 0.1, s3 - 0.1, -230, 240)
   B.podpis('rolka', [8.4, 24.2, 4.2], rol + 0.4, T(3, 'do') - 0.24, 250, -130)
   B.podpis('pusta gilza', [9.4, 20, 12.2], gil + 0.36, T(3, 'do') - 0.24, 330, 190)
   B.napis('do samej ścianki', T(3, 'do') - 0.1, S(4) + 0.05)
@@ -176,7 +202,7 @@ const tasma = (B: Budowa): Koniec => {
   B.dz('szum', ZNIK + 0.04, 0.4)
   B.dz('lampka', brk, 0.8)
   B.dz('lampka', nie, 0.9)
-  B.dz('prasa', nie + 0.5, 0.6)
+  B.dz('wysun', ZDJ + 0.24, 0.6)
   B.dz('dzwignia', s3 + 0.42, 0.7)
   B.dz('nasun', rol + 0.24, 0.6)
   B.dz('nasun', gil + 0.24, 0.6)
@@ -231,7 +257,7 @@ const tasma = (B: Budowa): Koniec => {
     for (const x of [27]) B.dz('lampka', x + 0.02, 0.9)
     B.dz('guziki', HOLD, 1)
     B.dz('lampka', PUSC, 0.8)
-    kalibracja111(B, K, { tasma: true })
+    kalibracja111(B, K, { tasma: { bok: T(7, 'odsunięta') - 0.16 } })
     B.napis('sam podkład, taśma na bok', K.pod - 0.5, K.z1 + 0.1, { x: 590, rozm: 50 })
     B.napis('etykieta, taśma na miejscu', K.etk - 0.4, K.z2 - 0.1, { x: 590, rozm: 50 })
     B.napis('PAUSE', K.n1 - 0.16, K.n1 + 0.5, { x: 1550, rozm: 50 })
@@ -308,7 +334,7 @@ const tasma = (B: Budowa): Koniec => {
         const w = k(t, bez - 0.12, bez + 0.5, IN)
         otwarta(d, 0.72 * k(t, s7 + 0.1, s7 + 0.5, IO) * (1 - k(t, bez + 0.4, bez + 0.62, IN)))
         if (w < 1) {
-          d.barwiaca({ kat: 0.36 * k(t, s7 + 0.1, s7 + 0.5, IO), folia: w <= 0.02 })
+          d.barwiaca({ kat: NAW_KAT * k(t, s7 + 0.1, s7 + 0.5, IO) })
           przesunTasme(d, 46 * w)
         }
         const c = lot(t, k7)
@@ -368,7 +394,7 @@ const tasma = (B: Budowa): Koniec => {
       const w = k(t, wyj + 0.02, wyj + 0.62, IN)
       otwarta(d, 0.72 * o)
       if (w < 1) {
-        d.barwiaca({ kat: 0.36 * o, folia: w <= 0.02 })
+        d.barwiaca({ kat: NAW_KAT * o })
         przesunTasme(d, 46 * w)
       }
       const c = lot(t, k8b)

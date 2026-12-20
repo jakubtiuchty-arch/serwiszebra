@@ -7,7 +7,7 @@ import type { StanEkranu } from './ekrany'
 import { CZERW, IOQ, PR, czerwono, jasno, lerp3, lot, type Kl } from './Film'
 import type { Drukarka } from './model'
 import type { Poza } from './Zasoby'
-import { ZIEL, ZOLTE, cien, haslo, odlec, oknoSlowa, panel, rozlozNa, samaGlowica, scenaKoncowa, tylkoPustka, utworzFilm, wBok, wcis, zalane, zamknij, type Budowa, type Koniec, type St, type Ujecie } from './Zestaw'
+import { ZIEL, ZOLTE, cien, haslo, odlec, oknoSlowa, panel, przesunTasme, rozlozNa, samaGlowica, scenaKoncowa, tylkoPustka, utworzFilm, wBok, wcis, zalane, zamknij, type Budowa, type Koniec, type St, type Ujecie } from './Zestaw'
 
 // „Head Open” (ZT231) i czerwony STATUS z żółtą PAUSE (ZT111): głowica nie jest zamknięta.
 // Motyw: szczelina. Dopóki głowica jest otwarta, obraz jest rozcięty wzdłuż linii, na której głowica spotyka się z wałkiem.
@@ -243,8 +243,13 @@ const film = (B: Budowa): Koniec => {
     odlec(d, 1 - we)
     zamknij(d, t, 0.16, ZAT, 0.34)
     d.etykiety({ posuw: 10.6, wystaje: 1.2, druk: 'druk', ugiecie: 0.8, od: we < 1 ? -9 : undefined })
-    if (we <= 0.4) d.rolka.visible = d.wieszak.visible = false
-    d.barwiaca(we > 0.6 ? {} : null) // na początku bez taśmy: widać światło w szparze
+    // na początku bez taśmy: widać światło w szparze; rolka i taśma wjeżdżają z prawej, spoza kadru
+    if (we <= 0.2) d.rolka.visible = d.wieszak.visible = false
+    const zR = 70 * (1 - k(we, 0.2, 0.86, OUT))
+    d.rolka.position.x += zR
+    d.wieszak.position.x += zR
+    d.barwiaca(we > 0.3 ? {} : null)
+    if (we > 0.3) przesunTasme(d, 64 * (1 - k(we, 0.3, 0.98, OUT)))
     const bl = t > PEK
     panel(d, bl ? [z && kolor === 'j' ? 'g' : 'r', !z || t > PEK2 ? 'y' : null, null, null, null] : dobrze)
     d.pokaz(bl ? ALERT : { e: 'home', stan: 'idle' })

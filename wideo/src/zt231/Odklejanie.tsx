@@ -619,7 +619,7 @@ const odklejanie = (B: Budowa): Koniec => {
       const li = Array.from({ length: 61 }, (_, i) => pk((u * i) / 60, X0))
       const ile = Math.floor(u / 10 + 1e-6)
       return (
-        <svg width={W} height={HH} style={{ position: 'absolute', left: 0, top: 0, fontVariantNumeric: 'tabular-nums' }}>
+        <svg width={W} height={HH} style={{ position: 'absolute', left: 0, top: 0, fontVariantNumeric: 'tabular-nums', opacity: 1 - k(t, c7b - 0.22, c7b - 0.04, IN) }}>
           <path d={`M${li.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join('L')}`} fill="none" stroke="#13202B" strokeWidth={8} strokeLinecap="round" />
           {Array.from({ length: 6 }, (_, i) => {
             if (i > ile) return null

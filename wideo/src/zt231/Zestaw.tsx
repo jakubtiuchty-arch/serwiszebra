@@ -421,15 +421,31 @@ export const R_WYBOR = (i: number) => 9.7 * (0.5 - (232 + i * 78 + 38) / 800)
  * Kalibracja ZT111 przyciskami: kadr dzieli się na dwoje, z lewej czujnik (podkład, potem etykieta), z prawej przycisk PAUSE.
  * a..b = kiedy widać podział, pod/etk = chwile wsunięcia podkładu i etykiety, z1/z2 = zamknięcia głowicy, n = naciśnięcia PAUSE.
  * G = poza panelu w prawej połowie (musi sama przesuwać kadr przez wBok(…, 0.307 * x), gdzie x = podzial(t)).
+ * tasma = z taśmą barwiącą: kamera patrzy z przodu, widać, jak taśma odjeżdża od ścianki (chwila bok) i wraca; taśma nigdy nie znika.
+ * czuj = do tej chwili kamera pokazuje najpierw sam czujnik, zza taśmy.
  */
 export type Kal111 = { a: number; b: number; pod: number; z1: number; n1: number; o2: number; etk: number; z2: number; n2: number }
-export const kalibracja111 = (B: Budowa, K: Kal111, o: { tasma?: boolean; bliz?: Partial<Kl> } = {}) => {
+export const kalibracja111 = (B: Budowa, K: Kal111, o: { tasma?: { bok: number; czuj?: number }; bliz?: Partial<Kl> } = {}) => {
   const podzial = (t: number) => k(t, K.a, K.a + 0.42) * (1 - k(t, K.b - 0.32, K.b, IOQ))
   const X = (t: number) => lerp(0, 1180, podzial(t))
   const P0 = S_CZUJ - 3.6 + 2 * SKOK
   const BLI = { az: 35, el: 23, d: 15, cel: [-0.95, 10.6, 7.7] as V3, fov: 30, ...o.bliz }
   const DAL = { az: 57, el: 12, d: 40, cel: [3.8, 13.4, 9.5] as V3, fov: 30 }
-  const kH: Kl[] = [
+  const PRZOD = { az: 21, el: 18, d: 33, cel: [1, 14, 14.4] as V3, fov: 30 }
+  const ZAMK = { az: 45, el: 13, d: 37, cel: [2.6, 14.4, 12] as V3, fov: 30 }
+  const CZU = { az: 104, el: 12, d: 21, cel: [0, 11.2, 8.4] as V3, fov: 30 }
+  const { bok = 0, czuj } = o.tasma ?? {}
+  const kT: Kl[] = [
+    ...(czuj ? [{ t: K.a - 0.1, ...CZU, az: 92, d: 25 }, { t: czuj, ...CZU }, { t: czuj + 0.5, ...PRZOD }] : [{ t: K.a - 0.1, ...PRZOD, az: 34, d: 38 }, { t: K.pod, ...PRZOD }]),
+    { t: K.z1 - 0.44, ...PRZOD, az: 24, d: 32 },
+    { t: K.z1 - 0.04, ...ZAMK },
+    { t: K.o2, ...ZAMK, az: 47, d: 36 },
+    { t: Math.min(K.etk - 0.1, K.o2 + 0.46), ...PRZOD },
+    { t: K.z2 - 0.44, ...PRZOD, az: 18, d: 32 },
+    { t: K.z2 - 0.04, ...ZAMK },
+    { t: K.b + 0.2, ...ZAMK, az: 48, d: 36 },
+  ]
+  const kB: Kl[] = [
     { t: K.a - 0.1, ...BLI, az: BLI.az + 14, d: 21 },
     { t: K.pod, ...BLI },
     { t: K.z1 - 0.46, ...BLI, d: 14.6 },
@@ -449,27 +465,22 @@ export const kalibracja111 = (B: Budowa, K: Kal111, o: { tasma?: boolean; bliz?:
     const wj = Easing.bezier(0.45, 0, 0.15, 1)
     const b = 8 * (1 - k(t, K.pod - 0.42, K.pod + 0.02, wj))
     const x = k(t, K.etk - 0.4, K.etk + 0.04, wj)
-    const P = P0 + 8 * x
+    // z przodu widać, co wychodzi z drukarki: najpierw sam podkład, potem etykieta
+    const ile = o.tasma ? 3 - (P0 - 2 * SKOK) : 8
+    const P = P0 + ile * x
     const gr = P - 2 * SKOK // tu kończą się etykiety, dalej sam podkład
     const bokS = (s: number) => b * k(s, -DROGA + 1, -DROGA + 7)
     const unies = 2.1 * (1 - k(t, K.pod - 0.3, K.pod, IO))
     d.etykiety({ posuw: P, wystaje: gr, bokS, druk: 'puste', podnies: unies })
     d.tasmy[0].g.visible = true
-    d.tasmy[0].ustaw(gr, 3, (s) => { const [zz, y] = tor(s, 1); return [zz, y + unies * k(s, -12, -6)] }, (s) => ET_X + bokS(s), P, 'spod')
+    d.tasmy[0].ustaw(gr, o.tasma ? 2.8 + ile * x : 3, (s) => { const [zz, y] = tor(s, 1); return [zz, y + unies * k(s, -12, -6)] }, (s) => ET_X + bokS(s), P, 'spod')
     if (o.tasma) {
       d.barwiaca({ kat: 0.5 * op })
-      przesunTasme(d, 4.2 * k(t, K.a - 0.2, K.pod + 0.5, IO) * (1 - k(t, K.etk + 0.3, K.etk + 0.85, IO)))
-      // w zbliżeniu na czujnik folia się rozpływa (inaczej zasłania to, o czym mowa), w szerokim kadrze wraca
-      const szer = (c: number, p: number) => k(t, c - 0.46, c - 0.12) * (1 - k(t, p, p + 0.3))
-      const jestF = Math.max(szer(K.z1, K.o2), szer(K.z2, K.b + 9))
-      d.blona.mat.transparent = jestF < 1
-      d.blona.mat.opacity = jestF
-      d.blona.g.visible = jestF > 0.01
-      d.blona.g.castShadow = jestF > 0.5
+      przesunTasme(d, 4.2 * k(t, bok, bok + 0.5, IO) * (1 - k(t, K.etk + 0.16, K.etk + 0.66, IO)))
     }
     const jest = k(t, K.etk - 0.06, K.etk + 0.04)
-    d.swiatlo(jest > 0.5 ? ZIELONY : CZERWONY, 1, jest)
-    return { kadr: wBok(lot(t, kH), -0.193), ust: jasno({ cienR: 12, cienCel: [2, 11.5, 10], cien: 0 }) }
+    d.swiatlo(jest > 0.5 ? ZIELONY : CZERWONY, 1, jest, 1, o.tasma ? 0 : 1) // z taśmą bez odblasku na folii nad czujnikiem
+    return { kadr: wBok(lot(t, o.tasma ? kT : kB), -0.193), ust: jasno({ cienR: 12, cienCel: [2, 11.5, 10], cien: 0 }) }
   }
   B.ujecie({ od: K.a, doo: K.b, poza, sc: (t) => (X(t) > 1 ? `M0 0H${X(t).toFixed(1)}V1080H0Z` : 'M0 0Z') })
   B.N.push({ od: K.a, doo: K.b, el: (t) => <div style={{ position: 'absolute', left: X(t) - 5, top: 0, width: 10, height: 1080, background: '#FFFFFF' }} /> })
@@ -616,7 +627,7 @@ export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.F
     // warstwy od góry: schodzimy w dół, dopóki wierzchnia scena nie zasłania całego kadru
     const start = (u: Ujecie) => u.od - (u.krag?.przed ?? 0)
     const zywe = B.U.map((u, nr) => ({ u, nr })).filter(({ u }) => t >= start(u) && t < (u.doo ?? Infinity))
-    const czesc = (u: Ujecie) => (u.sc?.(t) ?? null) !== null || (u.styl?.(t) ?? null) !== null
+    const czesc = (u: Ujecie, w = t) => (u.sc?.(w) ?? null) !== null || (u.styl?.(w) ?? null) !== null
     const warstwy: { u: Ujecie; st?: React.CSSProperties; nr: number }[] = []
     for (let j = zywe.length - 1; j >= 0; j--) {
       const { u, nr } = zywe[j]
@@ -639,8 +650,12 @@ export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.F
       break
     }
     const pam = new Map<Poza, Kadr>()
-    const kadrZ = (p?: Poza): Kadr | null => {
-      const q = p ?? [...warstwy].reverse().find((z) => !czesc(z.u))?.u.poza
+    const kadrZ = (p?: Poza, od = -Infinity, doo = Infinity): Kadr | null => {
+      // podpis, który znika tuż po wejściu nowej sceny, zostaje przy kamerze starej (inaczej przeskakuje w inne miejsce)
+      const nowa = [...warstwy].reverse().find((z) => !czesc(z.u))?.u
+      const przed = nowa && od < start(nowa) && doo - start(nowa) < 0.4 ? start(nowa) - 0.01 : null
+      const stara = przed === null ? undefined : [...B.U].reverse().find((u) => przed >= start(u) && przed < (u.doo ?? Infinity) && !czesc(u, przed))
+      const q = p ?? (stara ?? nowa)?.poza
       if (!plan || !q) return null
       if (!pam.has(q)) {
         plan.d.zeruj()
@@ -652,19 +667,19 @@ export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.F
       <AbsoluteFill style={{ backgroundColor: TLO, fontFamily: FONT, overflow: 'hidden' }}>
         {plan && warstwy.map(({ u, st, nr }) => <Plotno key={nr} plan={plan} t={t} poza={u.poza} probki={probki} skala={skala} w={w} h={h} style={st} />)}
         {B.N.filter((n) => t >= n.od && t < n.doo).map((n, j) => {
-          const c = kadrZ(n.poza)
+          const c = kadrZ(n.poza, n.od, n.doo)
           return c && <React.Fragment key={`n${j}${n.od}`}>{n.el(t, c)}</React.Fragment>
         })}
         {B.R.filter((r) => t > r.od - 0.12 && t < r.doo + 0.3).map((r) => {
-          const c = kadrZ(r.poza)
+          const c = kadrZ(r.poza, r.od, r.doo)
           return c && <Obrys key={`r${r.i}${r.od}`} z={r} t={t} kadr={c} H={H} />
         })}
         {B.C.filter((z) => t >= z.od && t <= z.doo).map((z) => {
-          const c = kadrZ(z.poza)
+          const c = kadrZ(z.poza, z.od, z.doo)
           return c && <Licz key={`c${z.od}`} z={z} t={t} kadr={c} H={H} />
         })}
         {B.A.filter((z) => t >= z.od && t <= z.doo + 0.16).map((z) => {
-          const c = kadrZ(z.poza)
+          const c = kadrZ(z.poza, z.od, z.doo)
           return c && <Podpis key={`a${z.tx}${z.od}`} z={z} t={t} kadr={c} />
         })}
         {B.L.map((l, j) => (

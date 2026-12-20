@@ -3,7 +3,7 @@ import { Easing } from 'remotion'
 import * as THREE from 'three'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import { naEkran, type Kadr, type V3 } from '../hc100/silnik'
-import { IN, IO, LEWE, OUT, TUSZ, drga, k, lerp } from '../hc100/wspolne'
+import { IN, IO, LEWE, OUT, TUSZ, clamp01, drga, k, lerp } from '../hc100/wspolne'
 import { wysun } from './Docisk'
 import { Kabel, ZL } from './dodatki'
 import { CZERW, IOQ, SPR, jasno, lot, type Kl } from './Film'
@@ -869,7 +869,7 @@ const komputer = (B: Budowa): Koniec => {
       const x = [zm1, lerp(zm1 - 1, zm2, zm2 > 0 ? 1 : 0), zm2 - 1] // −1 = czeka z tyłu, 0 = na miejscu, 1 = odjechał
       G.forEach((g, i) => {
         g.visible = Math.abs(x[i]) < 1
-        const s = [1, 0.8, 1.1][i]
+        const s = [1, 0.8, 1.1][i] * (x[i] < 0 ? clamp01((1 + x[i]) / 0.3) : 1) // czekający z tyłu rośnie, nie wskakuje
         g.scale.setScalar(s)
         g.rotation.set(0, OB, 0)
         // bok z gniazdem zostaje w jednym miejscu także dla mniejszego i większego monitora

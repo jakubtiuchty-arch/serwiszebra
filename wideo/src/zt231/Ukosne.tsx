@@ -4,7 +4,7 @@ import { IN, IO, OUT, TLO, TUSZ, clamp01, drga, k, lerp } from '../hc100/wspolne
 import { azDo, wysun } from './Docisk'
 import { CZERW, IOQ, SPR, czerwono, jasno, lot, type Kl } from './Film'
 import { ET_X, KAL_SZER, SKOK, SZER, TRZ_P, TRZ_T, WALEK, ZM, ZM_P, ZM_SKOS, zmarszczka, type Drukarka } from './model'
-import { ZIEL, ZOLTE, cien, haslo, nawlekanie, oknoSlowa, scenaKoncowa, tylkoPustka, utworzFilm, wBok, zalane, type Budowa, type Koniec } from './Zestaw'
+import { cien, haslo, NAW_KAT, nawlekanie, oknoSlowa, otwarta, przesunTasme, scenaKoncowa, tylkoPustka, utworzFilm, wBok, zalane, ZIEL, ZOLTE, type Budowa, type Koniec } from './Zestaw'
 
 // ZT111: ukośne kreski na etykietach, czyli marszczy się taśma barwiąca.
 // Motyw: skos fałdy. Nowa scena wchodzi ukośnymi pasami, które otwierają się falą od lewej, a tam, gdzie dwie rzeczy mają być
@@ -165,11 +165,12 @@ const ukosne = (B: Budowa): Koniec => {
     d.otworz(k(t, otw - 0.06, otw + 0.6, IOQ) + 0.012 * drga(t, otw + 0.6, 5, 7))
     d.etykiety({ posuw: 10.6, wystaje: 2.4, druk: 'kod', ugiecie: 0.75 })
     d.wydruk.kreski(1, 1.2)
+    const gl = k(t, ZDJ - 0.56, ZDJ - 0.08, IO) // głowica w górę, dopiero wtedy taśma schodzi z trzpieni razem z rolkami
+    otwarta(d, 0.72 * gl)
     const w = k(t, ZDJ, ZDJ + 0.5, IN)
     if (w < 1) {
-      d.barwiaca({ rz: 3.0, rn: 2.2, posuw: 8, zm: 1, folia: w <= 0 })
-      d.rolkaK.position.x += 60 * w
-      d.gilza.position.x += 60 * w
+      d.barwiaca({ rz: 3.0, rn: 2.2, posuw: 8, zm: 1, kat: NAW_KAT * gl })
+      przesunTasme(d, 60 * w)
     }
     const c = lot(t, k3a)
     return { kadr: c, ust: jasno(cien(c)) }
@@ -213,7 +214,8 @@ const ukosne = (B: Budowa): Koniec => {
   B.napis('gładka i napięta', gla - 0.02, s5 - 0.02)
   B.dz('szum', s3 + 0.1, 0.4)
   B.dz('pokrywa', otw + 0.14, 0.7)
-  B.dz('oderwij', ZDJ + 0.2, 0.5)
+  B.dz('dzwignia', ZDJ - 0.24, 0.6)
+  B.dz('wysun', ZDJ + 0.26, 0.6)
   B.dz('nasun', rol + 0.24, 0.6)
   B.dz('nasun', gil + 0.24, 0.6)
   B.dz('uderzenie', kon, 0.9)
