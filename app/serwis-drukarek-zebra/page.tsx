@@ -225,7 +225,7 @@ const faq = [
   },
   {
     question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
-    answer: 'Naprawa drukarki Zebra GK420 kosztuje od 150 zł (czyszczenie) do 590 zł (wymiana głowicy). Najczęstsze problemy to: czerwona dioda (uszkodzony czujnik 100-200 zł), zużyta głowica (510-590 zł), uszkodzony mechanizm (150-300 zł). Dokładną cenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.',
+    answer: 'Naprawa drukarki Zebra GK420 kosztuje od 150 zł (czyszczenie) do 590 zł (wymiana głowicy). Najczęstsze problemy to: czerwona dioda (uszkodzony czujnik 100-200 zł), zużyta głowica (510-590 zł), uszkodzony mechanizm (150-300 zł). Dokładną cenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.',
     link: '/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu',
     linkText: 'Cennik napraw wszystkich modeli →'
   },
@@ -660,7 +660,7 @@ export default function DrukarkiPage() {
           <div className="max-w-6xl mx-auto px-3 sm:px-4">
             <h2 className="text-2xl sm:text-3xl font-semibold text-gray-900 mb-2 text-center">Cennik napraw drukarek Zebra wg modelu</h2>
             <p className="text-sm text-gray-600 text-center mb-6 sm:mb-8 max-w-3xl mx-auto">
-              Ceny orientacyjne na podstawie typowych zleceń. Każda naprawa zaczyna się od <strong>bezpłatnej diagnostyki*</strong> — dokładną wycenę otrzymujesz przed rozpoczęciem prac. Wszystkie ceny netto.
+              Ceny orientacyjne na podstawie typowych zleceń. Każda naprawa zaczyna się od <strong>diagnostyki*</strong> — dokładną wycenę otrzymujesz przed rozpoczęciem prac. Wszystkie ceny netto.
             </p>
             <div className="bg-white rounded-xl shadow-lg overflow-hidden mb-6">
               <div className="overflow-x-auto">
@@ -675,13 +675,13 @@ export default function DrukarkiPage() {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-100">
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop ZD421/ZD420/ZD220</td><td className="text-center p-3 sm:p-4 text-gray-700">520-600 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-280 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop GK420/GC420/GX420</td><td className="text-center p-3 sm:p-4 text-gray-700">510-590 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-300 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT411/ZT421</td><td className="text-center p-3 sm:p-4 text-gray-700">2010-2230 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT610/ZT620</td><td className="text-center p-3 sm:p-4 text-gray-700">2390-3000 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1200 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe 105SL / S4M / Xi4</td><td className="text-center p-3 sm:p-4 text-gray-700">1980-3670 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">450-900 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Mobilne ZQ520/ZQ630/ZQ521</td><td className="text-center p-3 sm:p-4 text-gray-700">380-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250-450 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
-                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Kart plastikowych ZC300/ZXP7</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1500 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-850 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">bezpłatna*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop ZD421/ZD420/ZD220</td><td className="text-center p-3 sm:p-4 text-gray-700">520-600 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-280 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Desktop GK420/GC420/GX420</td><td className="text-center p-3 sm:p-4 text-gray-700">510-590 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">150-300 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">149 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT411/ZT421</td><td className="text-center p-3 sm:p-4 text-gray-700">2010-2230 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe ZT610/ZT620</td><td className="text-center p-3 sm:p-4 text-gray-700">2390-3000 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1200 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Przemysłowe 105SL / S4M / Xi4</td><td className="text-center p-3 sm:p-4 text-gray-700">1980-3670 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">450-900 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Mobilne ZQ520/ZQ630/ZQ521</td><td className="text-center p-3 sm:p-4 text-gray-700">380-650 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">250-450 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
+                    <tr className="hover:bg-gray-50"><td className="p-3 sm:p-4 font-medium text-gray-900">Kart plastikowych ZC300/ZXP7</td><td className="text-center p-3 sm:p-4 text-gray-700">580-1500 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">350-850 zł</td><td className="text-center p-3 sm:p-4 text-gray-700">199 zł</td><td className="text-center p-3 sm:p-4 text-[#6B8A00] font-medium">w cenie naprawy*</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -694,7 +694,7 @@ export default function DrukarkiPage() {
             </div>
 
             <p className="text-xs text-gray-500 mt-4 text-center">
-              * Diagnostyka jest bezpłatna w przypadku zlecenia naprawy w naszym serwisie. W przypadku rezygnacji z naprawy koszt diagnostyki wynosi 99,00 zł netto.
+              * Diagnostyka jest w cenie naprawy wykonanej w naszym serwisie. W przypadku rezygnacji z naprawy koszt diagnostyki wynosi 99,00 zł netto.
             </p>
           </div>
         </section>

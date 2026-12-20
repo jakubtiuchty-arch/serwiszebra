@@ -764,7 +764,7 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
               Cennik orientacyjny
             </h2>
             <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-              Ceny podane poniżej są orientacyjne. Dokładną cenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+              Ceny podane poniżej są orientacyjne. Dokładną cenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
             </p>
           </div>
 
@@ -923,15 +923,15 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                         Diagnostyka i wycena
                       </h3>
                       <p className="text-xs text-gray-600">
-                        Gratis przy realizacji naprawy, w innym przypadku 99 zł + VAT
+                        Przy rezygnacji z naprawy 99 zł + VAT
                       </p>
                     </div>
                     <div className="text-right ml-4">
                       <div className="text-lg font-bold text-green-600">
-                        GRATIS*
+                        W cenie
                       </div>
                       <div className="text-[10px] text-gray-500 mt-0.5">
-                        *przy naprawie
+                        naprawy
                       </div>
                     </div>
                   </div>
@@ -1037,15 +1037,15 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                         Diagnostyka i wycena
                       </h3>
                       <p className="text-xs text-gray-600">
-                        Gratis przy realizacji naprawy, w innym przypadku 99 zł + VAT
+                        Przy rezygnacji z naprawy 99 zł + VAT
                       </p>
                     </div>
                     <div className="text-right ml-4">
                       <div className="text-lg font-bold text-green-600">
-                        GRATIS*
+                        W cenie
                       </div>
                       <div className="text-[10px] text-gray-500 mt-0.5">
-                        *przy naprawie
+                        naprawy
                       </div>
                     </div>
                   </div>
@@ -1151,15 +1151,15 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                         Diagnostyka i wycena
                       </h3>
                       <p className="text-xs text-gray-600">
-                        Gratis przy realizacji naprawy, w innym przypadku 99 zł + VAT
+                        Przy rezygnacji z naprawy 99 zł + VAT
                       </p>
                     </div>
                     <div className="text-right ml-4">
                       <div className="text-lg font-bold text-green-600">
-                        GRATIS*
+                        W cenie
                       </div>
                       <div className="text-[10px] text-gray-500 mt-0.5">
-                        *przy naprawie
+                        naprawy
                       </div>
                     </div>
                   </div>
@@ -1265,15 +1265,15 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                         Diagnostyka i wycena
                       </h3>
                       <p className="text-xs text-gray-600">
-                        Gratis przy realizacji naprawy, w innym przypadku 99 zł + VAT
+                        Przy rezygnacji z naprawy 99 zł + VAT
                       </p>
                     </div>
                     <div className="text-right ml-4">
                       <div className="text-lg font-bold text-green-600">
-                        GRATIS*
+                        W cenie
                       </div>
                       <div className="text-[10px] text-gray-500 mt-0.5">
-                        *przy naprawie
+                        naprawy
                       </div>
                     </div>
                   </div>
@@ -1288,7 +1288,7 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                   <span className="text-white text-xs font-bold">!</span>
                 </div>
                 <p className="text-xs text-gray-700 leading-relaxed">
-                  <strong className="font-semibold">Ważne:</strong> Podane ceny są orientacyjne i mogą się różnić w zależności od modelu urządzenia i zakresu uszkodzeń. Dokładną cenę podajemy po diagnostyce w serwisie. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+                  <strong className="font-semibold">Ważne:</strong> Podane ceny są orientacyjne i mogą się różnić w zależności od modelu urządzenia i zakresu uszkodzeń. Dokładną cenę podajemy po diagnostyce w serwisie. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
                 </p>
               </div>
             </div>
@@ -1855,7 +1855,7 @@ export default function HomePage({ opinie }: { opinie: OpinieGoogleDane | null }
                 {[
                   { icon: Eye, label: 'Status na żywo' },
                   { icon: MessageSquare, label: 'Chat z serwisem' },
-                  { icon: Truck, label: 'Darmowa logistyka' },
+                  { icon: Truck, label: 'Odbiór kurierem' },
                   { icon: FileText, label: 'Historia napraw' },
                   { icon: BarChart3, label: 'Analityka' },
                   { icon: CreditCard, label: 'Szybka płatność' },

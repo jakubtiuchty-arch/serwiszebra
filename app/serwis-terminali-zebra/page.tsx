@@ -120,7 +120,7 @@ const faq: { question: string; answer: string; link: string | null; linkText: st
   },
   {
     question: 'Czy naprawiacie skanery w terminalach Zebra?',
-    answer: 'Tak! Naprawiamy moduły skanujące SE4710, SE4750, SE4850, SE55 i inne. Koszt naprawy skanera to 500-1100 zł w zależności od modelu terminala. Diagnostyka jest bezpłatna przy akceptacji naprawy.',
+    answer: 'Tak! Naprawiamy moduły skanujące SE4710, SE4750, SE4850, SE55 i inne. Koszt naprawy skanera to 500-1100 zł w zależności od modelu terminala. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).',
     link: '/blog/skaner-terminala-zebra-nie-dziala-diagnostyka-naprawa',
     linkText: 'Diagnostyka skanera krok po kroku →'
   },
@@ -162,7 +162,7 @@ const faq: { question: string; answer: string; link: string | null; linkText: st
   },
   {
     question: 'Ile kosztuje naprawa terminala Zebra MC3400?',
-    answer: 'Naprawa terminala Zebra MC3400/MC3450 kosztuje od 200 zł (wymiana baterii) do 1200 zł (wymiana wyświetlacza lub płyty głównej). Najczęstsze naprawy: wymiana ekranu 800-1000 zł, naprawa skanera 500-800 zł, wymiana klawiatury 300-500 zł. Dokładna wycena po bezpłatnej diagnozie.',
+    answer: 'Naprawa terminala Zebra MC3400/MC3450 kosztuje od 200 zł (wymiana baterii) do 1200 zł (wymiana wyświetlacza lub płyty głównej). Najczęstsze naprawy: wymiana ekranu 800-1000 zł, naprawa skanera 500-800 zł, wymiana klawiatury 300-500 zł. Dokładna wycena po diagnostyce, która jest w cenie naprawy (99 zł netto przy rezygnacji).',
     link: '/blog/serwis-terminala-zebra-mc3400-diagnostyka-naprawa',
     linkText: 'Serwis MC3400 — szczegóły →'
   },
@@ -524,7 +524,7 @@ export default function TerminalePage() {
               Cennik orientacyjny
             </h2>
             <p className="text-sm text-gray-600 text-center mb-6">
-              Dokładna wycena po bezpłatnej diagnostyce
+              Dokładna wycena po diagnostyce. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">

@@ -1105,7 +1105,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
         },
         {
           question: 'Ile kosztuje naprawa terminala Zebra?',
-          answer: 'Orientacyjne koszty netto naprawy terminali Zebra: wymiana ekranu 600-1200 zł (zależy od modelu), naprawa skanera 500-1100 zł, wymiana baterii 150-450 zł, wymiana klawiatury MC 300-500 zł, konserwacja od 149 zł. Diagnostyka jest bezpłatna przy akceptacji naprawy.'
+          answer: 'Orientacyjne koszty netto naprawy terminali Zebra: wymiana ekranu 600-1200 zł (zależy od modelu), naprawa skanera 500-1100 zł, wymiana baterii 150-450 zł, wymiana klawiatury MC 300-500 zł, konserwacja od 149 zł. Diagnostyka jest w cenie naprawy.'
         },
         {
           question: 'Które problemy z terminalem Zebra mogę naprawić samodzielnie?',
@@ -1497,7 +1497,7 @@ Naprawa nieopłacalna lub potrzebujesz dodatkowe urządzenie? W sklepie **TAKMA*
 
 Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ naprawionych urządzeń.
 
-- **Bezpłatna diagnostyka** — wycenimy naprawę przed rozpoczęciem
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — wycenimy naprawę przed rozpoczęciem
 - **Odbiór kurierem 24h** z całej Polski
 - **Naprawa 2-5 dni** roboczych (ekspres 24-48h za dopłatą)
 - **6 miesięcy gwarancji** na każdą naprawę
@@ -1524,7 +1524,7 @@ Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ n
     tags: ['TC52', 'TC53', 'TC52x', 'TC53e', 'serwis terminala zebra', 'naprawa TC52', 'naprawa TC53', 'diagnostyka', 'troubleshooting', 'TC52 EOL', 'wymiana ekranu', 'bateria TC53'],
     seo: {
       metaTitle: 'Serwis terminala Zebra TC52/TC53 — diagnostyka i naprawa [2026]',
-      metaDescription: 'Terminal Zebra TC52 lub TC53 nie działa? Diagnostyka LED, awarie ekranu, baterii, skanera. Cennik napraw od 150 zł. TC52 EOL — naprawić czy wymienić? Bezpłatna diagnostyka.',
+      metaDescription: 'Terminal Zebra TC52 lub TC53 nie działa? Diagnostyka LED, awarie ekranu, baterii, skanera. Cennik napraw od 150 zł. TC52 EOL — naprawić czy wymienić? Diagnostyka w cenie naprawy.',
       keywords: [
         // Główne frazy serwisowe
         'serwis terminala zebra tc52',
@@ -1624,11 +1624,11 @@ Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ n
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC52?',
-          answer: 'Koszt naprawy Zebra TC52 zależy od usterki: wymiana ekranu dotykowego: 700-1000 zł netto, wymiana baterii: 150-350 zł, naprawa portu USB/ładowania: 200-400 zł, naprawa płyty głównej: 500-900 zł. Diagnostyka jest bezpłatna.'
+          answer: 'Koszt naprawy Zebra TC52 zależy od usterki: wymiana ekranu dotykowego: 700-1000 zł netto, wymiana baterii: 150-350 zł, naprawa portu USB/ładowania: 200-400 zł, naprawa płyty głównej: 500-900 zł. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC53?',
-          answer: 'Koszt naprawy Zebra TC53 zależy od usterki: wymiana ekranu 6" FHD+: 800-1200 zł netto, wymiana baterii PowerPrecision+: 200-400 zł, naprawa skanera SE4720/SE55: 300-600 zł, naprawa płyty głównej: 600-1100 zł. Diagnostyka bezpłatna.'
+          answer: 'Koszt naprawy Zebra TC53 zależy od usterki: wymiana ekranu 6" FHD+: 800-1200 zł netto, wymiana baterii PowerPrecision+: 200-400 zł, naprawa skanera SE4720/SE55: 300-600 zł, naprawa płyty głównej: 600-1100 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Czy warto naprawiać Zebra TC52 po końcu wsparcia (EOL)?',
@@ -1657,7 +1657,7 @@ Jesteśmy **autoryzowanym serwisem Zebra** z 25-letnim doświadczeniem i 5000+ n
       ]
     },
     content: `
-> **Szybka odpowiedź:** Terminale **Zebra TC52** i **TC53** to najpopularniejsze urządzenia mobilne w logistyce i handlu — naprawiamy ich setki rocznie. Najczęstsze awarie: **pęknięty ekran** (upadki), **zużyta bateria** (cykle), **skaner nie czyta** (DataWedge/okno). **TC52 osiągnął EOL** (październik 2024), ale wsparcie serwisowe trwa do **grudnia 2028**. Koszt naprawy: od **150 zł** (bateria) do **1200 zł** (ekran TC53). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** Terminale **Zebra TC52** i **TC53** to najpopularniejsze urządzenia mobilne w logistyce i handlu — naprawiamy ich setki rocznie. Najczęstsze awarie: **pęknięty ekran** (upadki), **zużyta bateria** (cykle), **skaner nie czyta** (DataWedge/okno). **TC52 osiągnął EOL** (październik 2024), ale wsparcie serwisowe trwa do **grudnia 2028**. Koszt naprawy: od **150 zł** (bateria) do **1200 zł** (ekran TC53). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka TC52/TC53 w pigułce
 
@@ -1980,7 +1980,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 
 | Usługa | TC52 / TC52x | TC53 / TC53e | Gwarancja |
 |--------|-------------|-------------|-----------|
-| **Diagnostyka** | Bezpłatna | Bezpłatna | — |
+| **Diagnostyka** | w cenie naprawy (przy rezygnacji 99 zł netto) | w cenie naprawy (przy rezygnacji 99 zł netto) | — |
 | Wymiana baterii | 150-350 zł | 200-400 zł | 6 mies. |
 | Czyszczenie + diagnostyka | 80-120 zł | 80-120 zł | 1 mies. |
 | **Wymiana ekranu** | 700-1000 zł | 800-1200 zł | 6 mies. |
@@ -2017,7 +2017,7 @@ TC52 osiągnął **End of Life w październiku 2024**. Wsparcie serwisowe Zebra 
 
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist) oferujemy:
 
-- **Bezpłatna diagnostyka** — wycenimy zanim naprawimy
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — wycenimy zanim naprawimy
 - **Odbiór kurierem** z całej Polski (UPS/DPD)
 - **Naprawa 3-5 dni** roboczych (tryb express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na każdą naprawę
@@ -2133,7 +2133,7 @@ Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Speciali
         },
         {
           question: 'Ile kosztuje wymiana ekranu w terminalu Zebra?',
-          answer: 'Koszt wymiany ekranu (LCD + digitizer): TC21/TC22: 500-800 zł, TC52/TC53: 700-1200 zł, TC72/TC73: 800-1300 zł, MC3400: 400-700 zł. Ceny netto, z gwarancją 6 miesięcy. Diagnostyka bezpłatna.'
+          answer: 'Koszt wymiany ekranu (LCD + digitizer): TC21/TC22: 500-800 zł, TC52/TC53: 700-1200 zł, TC72/TC73: 800-1300 zł, MC3400: 400-700 zł. Ceny netto, z gwarancją 6 miesięcy. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Co to jest ghost touch i jak go naprawić?',
@@ -2344,7 +2344,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 | **MC3300x** | 400-650 zł | 300-450 zł | 6 mies. |
 | **MC3400 / MC3450** | 400-700 zł | 300-500 zł | 6 mies. |
 
-> Ceny netto. **Diagnostyka bezpłatna.** Odbiór kurierem w całej Polsce.
+> Ceny netto. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji). Odbiór kurierem w całej Polsce.
 
 ### Samodzielna wymiana vs serwis
 
@@ -2392,7 +2392,7 @@ Wszystkie terminale Zebra mają **Corning Gorilla Glass**, ale ma swoje limity:
 
 Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Specialist):
 
-- **Bezpłatna diagnostyka** — sprawdzimy czy wymiana ekranu jest konieczna
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzimy czy wymiana ekranu jest konieczna
 - **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę ekranu
@@ -2437,7 +2437,7 @@ Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Speciali
     tags: ['bateria', 'PowerPrecision', 'PowerPrecision+', 'Hot Swap', 'Warm Swap', 'ładowanie', 'LED', 'TC52', 'TC53', 'TC22', 'MC3400', 'wymiana baterii', 'BLE Beacon'],
     seo: {
       metaTitle: 'Bateria terminala Zebra szybko się rozładowuje — diagnostyka i wymiana [2026]',
-      metaDescription: 'Bateria terminala Zebra nie trzyma? Diagnostyka LED, PowerPrecision+, Hot Swap vs Warm Swap. Cennik baterii od 150 zł. Wymiana krok po kroku. Bezpłatna diagnostyka.',
+      metaDescription: 'Bateria terminala Zebra nie trzyma? Diagnostyka LED, PowerPrecision+, Hot Swap vs Warm Swap. Cennik baterii od 150 zł. Wymiana krok po kroku. Diagnostyka w cenie naprawy.',
       keywords: [
         'bateria terminal zebra',
         'bateria zebra szybko się rozładowuje',
@@ -2506,7 +2506,7 @@ Jako **Autoryzowany Serwis Zebra** (Premier Partner + Authorized Repair Speciali
       ]
     },
     content: `
-> **Szybka odpowiedź:** Bateria terminala Zebra szybko się rozładowuje? Sprawdź **Battery Manager** (Settings → Battery) — jeśli Health = **Decommission** lub cykli > 500, czas na wymianę. LED ładowania **czerwony stały** = bateria zużyta. **Wymiana baterii to 2 minuty** bez narzędzi (snap-in). Koszt nowej baterii: od **120 zł** (TC22) do **450 zł** (TC53 rozszerzona). Diagnostyka w serwisie **bezpłatna**.
+> **Szybka odpowiedź:** Bateria terminala Zebra szybko się rozładowuje? Sprawdź **Battery Manager** (Settings → Battery) — jeśli Health = **Decommission** lub cykli > 500, czas na wymianę. LED ładowania **czerwony stały** = bateria zużyta. **Wymiana baterii to 2 minuty** bez narzędzi (snap-in). Koszt nowej baterii: od **120 zł** (TC22) do **450 zł** (TC53 rozszerzona). Diagnostyka w serwisie **w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka baterii w pigułce
 
@@ -2745,7 +2745,7 @@ Wymiana baterii w terminalach Zebra to **2 minuty bez narzędzi**:
 
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- **Bezpłatna diagnostyka** baterii (sprawdzenie cykli, pojemności, stanu)
+- **Diagnostyka baterii w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzenie cykli, pojemności, stanu
 - **[Oryginalne baterie Zebra](/sklep/akumulatory/terminale)** PowerPrecision/PowerPrecision+ w magazynie
 - **Ładowarki baterii zapasowych** (4-slot, 20-slot) — sprzedaż i konfiguracja
 - **Kontrakty serwisowe** z wymianą baterii w cenie
@@ -2832,7 +2832,7 @@ Jako **Autoryzowany Serwis Zebra** oferujemy:
         },
         {
           question: 'Ile kosztuje wymiana klawiatury w MC3300/MC3400?',
-          answer: 'Wymiana klawiatury MC3300x: 300-450 zł netto, MC3400: 350-500 zł netto. Cena zawiera części i robociznę. Diagnostyka bezpłatna, gwarancja 6 miesięcy na naprawę.'
+          answer: 'Wymiana klawiatury MC3300x: 300-450 zł netto, MC3400: 350-500 zł netto. Cena zawiera części i robociznę. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 6 miesięcy na naprawę.'
         },
         {
           question: 'Jak przeprogramować klawisze w MC3400?',
@@ -2845,7 +2845,7 @@ Jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **Szybka odpowiedź:** Klawiatura MC3300/MC3400 wpisuje złe znaki? W **90% przypadków** to aktywny tryb **Orange** (alfa) lub **Blue** (funkcyjny) — sprawdź ikonę w pasku stanu i naciśnij klawisz Orange/Blue aby wyłączyć. Klawisze nie reagują? Spróbuj **restart** (Power 10 sek.) i reset Key Programmer. Fizyczne uszkodzenie → wymiana klawiatury od **300 zł**. **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** Klawiatura MC3300/MC3400 wpisuje złe znaki? W **90% przypadków** to aktywny tryb **Orange** (alfa) lub **Blue** (funkcyjny) — sprawdź ikonę w pasku stanu i naciśnij klawisz Orange/Blue aby wyłączyć. Klawisze nie reagują? Spróbuj **restart** (Power 10 sek.) i reset Key Programmer. Fizyczne uszkodzenie → wymiana klawiatury od **300 zł**. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka klawiatury w pigułce
 
@@ -3026,7 +3026,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 
 | Usługa | MC3300x | MC3400 | Gwarancja |
 |--------|---------|--------|-----------|
-| **Diagnostyka** | Bezpłatna | Bezpłatna | — |
+| **Diagnostyka** | w cenie naprawy (przy rezygnacji 99 zł netto) | w cenie naprawy (przy rezygnacji 99 zł netto) | — |
 | Czyszczenie klawiatury | 80-120 zł | 80-120 zł | 1 mies. |
 | **Wymiana klawiatury (29-key)** | 300-400 zł | 350-450 zł | 6 mies. |
 | **Wymiana klawiatury (38-key)** | 320-420 zł | 370-470 zł | 6 mies. |
@@ -3056,7 +3056,7 @@ MC3300x i MC3400 pozwalają na przeprogramowanie większości klawiszy:
 
 Jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzimy czy wymiana jest konieczna
 - **Odbiór kurierem** z całej Polski
 - **Naprawa 3-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 6 miesięcy** na wymianę klawiatury
@@ -3436,7 +3436,7 @@ TC501 ma sens jeśli potrzebujesz **przynajmniej jednej** z tych funkcji:
 | Naprawa serwisowa | 6 miesięcy |
 | Oryginalna bateria Zebra | 6 miesięcy |
 | Wymiana ekranu (oryginalny) | 6 miesięcy |
-| Diagnostyka | Bezpłatna |
+| Diagnostyka | w cenie naprawy (przy rezygnacji 99 zł netto) |
 
 ---
 
@@ -3457,7 +3457,7 @@ TC501 ma sens jeśli potrzebujesz **przynajmniej jednej** z tych funkcji:
 
 **Rekomendacja: Planowana migracja na TC53 (opcjonalnie mix z TC501)**
 
-1. **Audyt floty:** Sprawdź wiek i stan każdego TC52 (bezpłatnie w TAKMA)
+1. **Audyt floty:** Sprawdź wiek i stan każdego TC52 (możesz to zlecić TAKMA)
 2. **Priorytetyzacja:** Najstarsze i najbardziej zużyte — pierwsze do wymiany
 3. **Zakup hurtowy TC53:** Negocjuj cenę przy 50+ szt. (oszczędność 10-15%)
 4. **Konfiguracja StageNow:** Jeden profil konfiguracyjny dla całej floty
@@ -3516,7 +3516,7 @@ Najszybsza metoda:
 3. **Ręcznie** — backup → restore (dla pojedynczych urządzeń)
 
 ### Czy TAKMA naprawia TC52 po EOL?
-**Tak.** Naprawiamy TC52 niezależnie od statusu EOL u producenta. Mamy zapas części zamiennych i doświadczenie w serwisie TC52 od 2019 roku. Diagnostyka bezpłatna, gwarancja 6 miesięcy na naprawę.
+**Tak.** Naprawiamy TC52 niezależnie od statusu EOL u producenta. Mamy zapas części zamiennych i doświadczenie w serwisie TC52 od 2019 roku. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 6 miesięcy na naprawę.
 
 ---
 
@@ -3539,10 +3539,10 @@ Najszybsza metoda:
 
 ## Potrzebujesz pomocy z migracją?
 
-**Bezpłatna konsultacja** — pomożemy dobrać najlepszą ścieżkę migracji dla Twojej floty.
+**Zadzwoń lub napisz** — pomożemy dobrać najlepszą ścieżkę migracji dla Twojej floty.
 
 **TAKMA — Autoryzowany Serwis Zebra:**
-- Diagnoza stanu Twoich TC52 — **bezpłatna**
+- Diagnostyka stanu Twoich TC52
 - Doradztwo: TC53 vs TC501 — dopasowane do Twoich potrzeb
 - Konfiguracja StageNow — masowe wdrożenie nowych terminali
 - Serwis TC52/TC53 — gwarancja 6 mies.
@@ -3660,7 +3660,7 @@ Najszybsza metoda:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra MC3300x?',
-          answer: 'Koszty napraw MC3300x: wymiana baterii 200-400 zł, naprawa ekranu 400-700 zł, naprawa skanera SE4720 400-600 zł (SE4850-ER 600-900 zł), naprawa płyty głównej 1000-1800 zł, naprawa złącza ładowania 250-450 zł. Diagnostyka bezpłatna, gwarancja 6 miesięcy.'
+          answer: 'Koszty napraw MC3300x: wymiana baterii 200-400 zł, naprawa ekranu 400-700 zł, naprawa skanera SE4720 400-600 zł (SE4850-ER 600-900 zł), naprawa płyty głównej 1000-1800 zł, naprawa złącza ładowania 250-450 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 6 miesięcy.'
         },
         {
           question: 'Czy MC3300x jest jeszcze wspierany przez Zebra?',
@@ -3685,7 +3685,7 @@ Najszybsza metoda:
       ]
     },
     content: `
-> **Szybka odpowiedź:** MC3300x nie włącza się? Ładuj baterię 15 minut, potem przytrzymaj Power 10 sek. (hard reset). Skaner SE4850-ER nie skanuje daleko? Sprawdź oświetlenie (min. 20 ft-cd) i wyczyść okienko skanera. Hot Swap nie działa? Odczekaj 10 minut po włączeniu (ładowanie superkondensatora). Koszt naprawy MC3300x: od **200 zł** (bateria) do **1800 zł** (płyta główna). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** MC3300x nie włącza się? Ładuj baterię 15 minut, potem przytrzymaj Power 10 sek. (hard reset). Skaner SE4850-ER nie skanuje daleko? Sprawdź oświetlenie (min. 20 ft-cd) i wyczyść okienko skanera. Hot Swap nie działa? Odczekaj 10 minut po włączeniu (ładowanie superkondensatora). Koszt naprawy MC3300x: od **200 zł** (bateria) do **1800 zł** (płyta główna). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka MC3300x w pigułce
 
@@ -4002,7 +4002,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
 
 | Naprawa | Koszt | Czas | Gwarancja |
 |---------|-------|------|-----------|
-| **Diagnostyka** | **Bezpłatna** | 1-2 dni | — |
+| **Diagnostyka** | w cenie naprawy (przy rezygnacji 99 zł netto) | 1-2 dni | — |
 | Wymiana baterii 2740 mAh | 200-280 zł | 1 dzień | 6 mies. |
 | Wymiana baterii 5200 mAh | 280-350 zł | 1 dzień | 6 mies. |
 | Wymiana baterii 7000 mAh | 350-400 zł | 1 dzień | 6 mies. |
@@ -4067,7 +4067,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
 
 **TAKMA — Autoryzowany Serwis Zebra**
 
-- **Bezpłatna diagnostyka** — sprawdzimy i wycenimy przed naprawą
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzimy i wycenimy przed naprawą
 - **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny dla pilnych zgłoszeń
@@ -4190,7 +4190,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra MC3400?',
-          answer: 'Koszty napraw MC3400: wymiana baterii 350-400 zł, naprawa ekranu 500-800 zł, naprawa skanera SE4710/SE4770 400-600 zł (SE55 700-1000 zł, SE58 900-1200 zł), naprawa płyty głównej 1200-2000 zł. Diagnostyka bezpłatna, gwarancja 6 miesięcy na każdą naprawę.'
+          answer: 'Koszty napraw MC3400: wymiana baterii 350-400 zł, naprawa ekranu 500-800 zł, naprawa skanera SE4710/SE4770 400-600 zł (SE55 700-1000 zł, SE58 900-1200 zł), naprawa płyty głównej 1200-2000 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 6 miesięcy na każdą naprawę.'
         },
         {
           question: 'Jaka jest różnica między skanerem SE55 a SE58 w MC3400?',
@@ -4215,7 +4215,7 @@ MC3300x został **zastąpiony przez MC3400/MC3450**. Choć Zebra nie ogłosiła 
       ]
     },
     content: `
-> **Szybka odpowiedź:** MC3400 nie włącza się? Ładuj baterię 15 min, potem przytrzymaj Power 10 sek. (hard reset). Skaner SE55/SE58 nie skanuje daleko? Sprawdź oświetlenie (min. 20 ft-cd), wyczyść okienko, sprawdź kąt (15-18° od prostopadłej). Hot Swap nie działa? Odczekaj 10 min po włączeniu — superkondensator musi się naładować. Koszt naprawy MC3400: od **350 zł** (bateria) do **2000 zł** (płyta główna). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** MC3400 nie włącza się? Ładuj baterię 15 min, potem przytrzymaj Power 10 sek. (hard reset). Skaner SE55/SE58 nie skanuje daleko? Sprawdź oświetlenie (min. 20 ft-cd), wyczyść okienko, sprawdź kąt (15-18° od prostopadłej). Hot Swap nie działa? Odczekaj 10 min po włączeniu — superkondensator musi się naładować. Koszt naprawy MC3400: od **350 zł** (bateria) do **2000 zł** (płyta główna). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka MC3400 w pigułce
 
@@ -4510,7 +4510,7 @@ MC3450 to wersja MC3400 z łącznością komórkową. Specyficzne problemy:
 
 | Naprawa | Koszt | Czas | Gwarancja |
 |---------|-------|------|-----------|
-| **Diagnostyka** | **Bezpłatna** | 1-2 dni | — |
+| **Diagnostyka** | w cenie naprawy (przy rezygnacji 99 zł netto) | 1-2 dni | — |
 | Wymiana baterii 7000 mAh | 350-400 zł | 1 dzień | 6 mies. |
 | Wymiana baterii 7000 mAh BLE | 400-500 zł | 1 dzień | 6 mies. |
 | Czyszczenie klawiatury | 80-120 zł | 1-2 dni | 3 mies. |
@@ -4595,7 +4595,7 @@ Dla administratorów IT: Settings → RxLogger → Start. Logi zapisywane w /sdc
 
 **TAKMA — Autoryzowany Serwis Zebra**
 
-- **Bezpłatna diagnostyka** — sprawdzimy i wycenimy
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzimy i wycenimy
 - **Odbiór kurierem** — z całej Polski
 - **Gwarancja 6 miesięcy** na każdą naprawę
 - **Ekspres 24-48 h** dostępny
@@ -4986,7 +4986,7 @@ Jako **autoryzowany serwis Zebra** (Wrocław) oferujemy:
 - ✅ **Naprawy gwarancyjne i pogwarancyjne** wszystkich modeli
 - ✅ **Wymiana głowic drukujących** – ZD220, ZD421, ZT411
 - ✅ **Kalibracja i czyszczenie** – przedłużamy żywotność urządzenia
-- ✅ **Pomoc w wyborze drukarki** – bezpłatna konsultacja
+- ✅ **Pomoc w wyborze drukarki** – doradzimy model do Twoich zadań
 - ✅ **Materiały eksploatacyjne** – etykiety, taśmy, głowice
 
 **Potrzebujesz pomocy?**
@@ -6895,7 +6895,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
   {
     slug: 'cennik-naprawy-drukarki-zebra-koszty-serwisu',
     title: 'Ile kosztuje naprawa drukarki Zebra? Cennik serwisu 2026',
-    excerpt: 'Sprawdź aktualne ceny napraw drukarek Zebra: wymiana głowicy od 520 zł, naprawa mechanizmu od 150 zł, diagnostyka bezpłatna przy zleceniu naprawy. Cennik serwisu dla ZD420, ZD621, ZT411, GK420.',
+    excerpt: 'Sprawdź aktualne ceny napraw drukarek Zebra: wymiana głowicy od 520 zł, naprawa mechanizmu od 150 zł, diagnostyka w cenie naprawy. Cennik serwisu dla ZD420, ZD621, ZT411, GK420.',
     coverImage: '/blog/ile-kosztuje-naprawa-drukarki-zebra-cennik-2026.jpeg',
     author: {
       name: 'Zespół TAKMA',
@@ -6909,7 +6909,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
     tags: ['cennik serwisu zebra', 'ile kosztuje naprawa', 'naprawa drukarki zebra', 'wymiana głowicy cena', 'serwis drukarek zebra', 'koszt naprawy', 'ZD420', 'ZD621', 'ZT411', 'GK420', 'cena serwisu'],
     seo: {
       metaTitle: 'Ile kosztuje naprawa drukarki Zebra? Cennik serwisu 2026',
-      metaDescription: 'Cennik napraw drukarek Zebra 2026: wymiana głowicy od 520 zł netto, naprawa mechanizmu 180-650 zł, bezpłatna diagnostyka przy zleceniu naprawy. ZD420, ZT411.',
+      metaDescription: 'Cennik napraw drukarek Zebra 2026: wymiana głowicy od 520 zł netto, naprawa mechanizmu 180-650 zł, diagnostyka w cenie naprawy. ZD420, ZT411.',
       keywords: [
         'ile kosztuje naprawa drukarki zebra',
         'cennik naprawy drukarki zebra',
@@ -6928,7 +6928,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra?',
-          answer: 'Koszt naprawy drukarki Zebra zależy od typu usterki (ceny netto). Drukarki biurkowe: wymiana głowicy 520-1140 zł, naprawa mechanizmu 180-320 zł, naprawa płyty głównej 350-580 zł. Drukarki przemysłowe: wymiana głowicy 2010-6030 zł, naprawa mechanizmu 300-650 zł, naprawa płyty głównej 800-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Koszt naprawy drukarki Zebra zależy od typu usterki (ceny netto). Drukarki biurkowe: wymiana głowicy 520-1140 zł, naprawa mechanizmu 180-320 zł, naprawa płyty głównej 350-580 zł. Drukarki przemysłowe: wymiana głowicy 2010-6030 zł, naprawa mechanizmu 300-650 zł, naprawa płyty głównej 800-1540 zł. Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Ile kosztuje wymiana głowicy w drukarce Zebra?',
@@ -6936,7 +6936,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Czy diagnostyka drukarki Zebra jest płatna?',
-          answer: 'Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
+          answer: 'Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Po przesłaniu drukarki kurierem otrzymasz szczegółową wycenę naprawy w ciągu 24-48h.'
         },
         {
           question: 'Ile trwa naprawa drukarki Zebra?',
@@ -6948,7 +6948,7 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
         },
         {
           question: 'Jakie są koszty naprawy drukarki Zebra ZD420/ZD421?',
-          answer: 'Typowe koszty naprawy ZD420/ZD421 (netto): wymiana głowicy 203dpi - 520-600 zł, głowica 300dpi - 1010-1140 zł, wymiana wałka dociskowego - 120-180 zł, naprawa mechanizmu - 180-280 zł, naprawa płyty głównej - 350-520 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
+          answer: 'Typowe koszty naprawy ZD420/ZD421 (netto): wymiana głowicy 203dpi - 520-600 zł, głowica 300dpi - 1010-1140 zł, wymiana wałka dociskowego - 120-180 zł, naprawa mechanizmu - 180-280 zł, naprawa płyty głównej - 350-520 zł. Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Gwarancja na głowicę: 6 miesięcy.'
         },
         {
           question: 'Ile kosztuje naprawa drukarki przemysłowej Zebra ZT411?',
@@ -6969,13 +6969,13 @@ Jako autoryzowany partner Zebra oferujemy pełne wsparcie w doborze konfiguracji
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Naprawa drukarki Zebra kosztuje od **180 zł netto** (drobne naprawy) do **ok. 6000 zł** (wymiana głowicy 600dpi w modelach przemysłowych). **Diagnostyka jest bezpłatna przy zleceniu naprawy.** Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Wymiana głowicy kosztuje **520-1140 zł netto** dla drukarek biurkowych (ZD420/ZD621) i **2010-6030 zł netto** dla przemysłowych (ZT411/ZT610). Gwarancja na głowicę: 6 miesięcy. Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
+> **🎯 Szybka odpowiedź:** Naprawa drukarki Zebra kosztuje od **180 zł netto** (drobne naprawy) do **ok. 6000 zł** (wymiana głowicy 600dpi w modelach przemysłowych). **Diagnostyka jest w cenie naprawy.** Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Wymiana głowicy kosztuje **520-1140 zł netto** dla drukarek biurkowych (ZD420/ZD621) i **2010-6030 zł netto** dla przemysłowych (ZT411/ZT610). Gwarancja na głowicę: 6 miesięcy. Standardowa naprawa trwa 5–7 dni roboczych. Czas zależy od dostępności części. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
 ## TL;DR - Cennik napraw drukarek Zebra 2026
 
 | Typ naprawy | Cena od-do |
 |-------------|------------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h |
+| **Diagnostyka** | w cenie naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h |
 | **Wymiana głowicy** | 520-6030 zł netto |
 | **Naprawa mechanizmu** | 150-400 zł |
 | **Wymiana wałka dociskowego** | 100-250 zł |
@@ -7115,7 +7115,7 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 1. **Zgłoszenie** — wypełnij [formularz online](/#formularz) lub zadzwoń
 2. **Odbiór kurierem** — z podanego adresu, w ciągu 24-48h
-3. **Diagnostyka** — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h
+3. **Diagnostyka** — w cenie naprawy (99 zł netto przy rezygnacji), wycena w 24–48 h
 4. **Akceptacja wyceny** — decyzja należy do Ciebie
 5. **Naprawa** — 5–7 dni roboczych
 6. **Odesłanie** — kurierem, z gwarancją na naprawę
@@ -7154,11 +7154,11 @@ Koszt zależy od typu usterki:
 - **Naprawa mechanizmu**: 150-400 zł
 - **Naprawa elektroniki**: 300-800 zł
 
-Diagnostyka jest **bezpłatna przy zleceniu naprawy**. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
+Diagnostyka jest **w cenie naprawy**. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
 ### Czy diagnostyka jest płatna?
 
-Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę z podanego adresu. Po diagnostyce przekazujemy szczegółową wycenę.
+Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Kurier odbiera drukarkę z podanego adresu. Po diagnostyce przekazujemy szczegółową wycenę.
 
 ### Ile trwa naprawa drukarki Zebra?
 
@@ -7206,7 +7206,7 @@ Przy cenie nowej ZT411 (~8000 zł) naprawy są prawie zawsze opłacalne.
 
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę (głowica 6 mies., inne 12 mies.)
 - ✅ **Oryginalne części** Zebra
@@ -7775,7 +7775,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
         },
         {
           question: 'Ile kosztuje naprawa najczęstszych awarii drukarki Zebra?',
-          answer: 'Orientacyjne koszty netto: wymiana głowicy 520-6030 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz za darmo samodzielnie.'
+          answer: 'Orientacyjne koszty netto: wymiana głowicy 520-6030 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz za darmo samodzielnie.'
         },
         {
           question: 'Kiedy drukarkę Zebra oddać do serwisu?',
@@ -8135,7 +8135,7 @@ Profilaktyka:
 
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
@@ -8223,7 +8223,7 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT411?',
-          answer: 'Koszt naprawy Zebra ZT411 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2010-2030 zł, głowicy 300dpi: 2330-2350 zł, głowicy 600dpi: 6010-6030 zł, naprawa mechanizmu: 300-650 zł, naprawa obcinacza: 200-400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT411 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2010-2030 zł, głowicy 300dpi: 2330-2350 zł, głowicy 600dpi: 6010-6030 zł, naprawa mechanizmu: 300-650 zł, naprawa obcinacza: 200-400 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznacza czerwony ekran w drukarce Zebra ZT411?',
@@ -8264,7 +8264,7 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZT411** (4") i **ZT421** (6") to przemysłowe workhorse'y - naprawiamy je w zakładach produkcyjnych i centrach logistycznych. Najczęstsze problemy: **PAPER OUT** (kalibracja), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/darkness). **Kolorowy wyświetlacz dotykowy** pokazuje dokładny błąd. Koszt naprawy: od **300 zł** (mechanizm) do **6030 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **🎯 Szybka odpowiedź:** Drukarki **Zebra ZT411** (4") i **ZT421** (6") to przemysłowe workhorse'y - naprawiamy je w zakładach produkcyjnych i centrach logistycznych. Najczęstsze problemy: **PAPER OUT** (kalibracja), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/darkness). **Kolorowy wyświetlacz dotykowy** pokazuje dokładny błąd. Koszt naprawy: od **300 zł** (mechanizm) do **6030 zł** (głowica 600dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR - Diagnostyka ZT411/ZT421 w pigułce
 
@@ -8555,7 +8555,7 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 | [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-przemyslowe) | 200-390 zł |
 | Naprawa płyty głównej | 800-1540 zł |
 | Czyszczenie i konserwacja | 120-180 zł |
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
@@ -8569,7 +8569,7 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 
 Skontaktuj się z nami - jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
@@ -8712,7 +8712,7 @@ Jeśli drukarka ma za sobą kilka lat pracy na trzy zmiany i naprawa przestaje s
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra?',
-          answer: 'Ceny napraw drukarek Zebra zaczynają się od 150 zł za czyszczenie mechanizmu. Wymiana głowicy drukującej kosztuje 520-3000 zł w zależności od modelu (203 dpi). Sprawdź cennik na serwis-zebry.pl/cennik. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Ceny napraw drukarek Zebra zaczynają się od 150 zł za czyszczenie mechanizmu. Wymiana głowicy drukującej kosztuje 520-3000 zł w zależności od modelu (203 dpi). Sprawdź cennik na serwis-zebry.pl/cennik. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jak długo trwa naprawa drukarki Zebra?',
@@ -9042,7 +9042,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Gwarancja na naprawę** 12 miesięcy
 [CHECK] **Oryginalne części** Zebra
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 [**Wyślij zgłoszenie →**](/#formularz)
 
@@ -9075,7 +9075,7 @@ Sprawdź również inne artykuły i zasoby, które mogą Ci pomóc:
 Najczęstsze przyczyny to: **nieprawidłowo załadowany ribbon** (35% przypadków), **problemy z kalibracją sensora** (25%), **zużyta głowica drukująca** (15%), **problemy ze sterownikami** (10%), **błędne ustawienia formatu etykiety** (10%) oraz problemy z zasilaniem lub połączeniem (5%).
 
 ### Ile kosztuje naprawa drukarki Zebra?
-Ceny napraw drukarek Zebra zaczynają się od **150 zł** za czyszczenie mechanizmu. [Wymiana głowicy drukującej](/sklep/glowice) kosztuje **520-3000 zł** w zależności od modelu (203 dpi). Sprawdź nasz [pełny cennik napraw](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu). Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Ceny napraw drukarek Zebra zaczynają się od **150 zł** za czyszczenie mechanizmu. [Wymiana głowicy drukującej](/sklep/glowice) kosztuje **520-3000 zł** w zależności od modelu (203 dpi). Sprawdź nasz [pełny cennik napraw](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu). Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Jak długo trwa naprawa drukarki Zebra?
 Standardowa naprawa trwa **5–7 dni roboczych**. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia. [Zgłoś naprawę online](/formularz) - oddzwonimy w 24h.
@@ -9698,7 +9698,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Gwarancja 6 miesięcy** na wymianę głowicy
 [CHECK] **Odbiór kurierem** z całej Polski
 
-*Diagnostyka bezpłatna w przypadku realizacji naprawy w naszym serwisie. W innym przypadku koszt diagnostyki wynosi 99 zł + VAT.
+*Diagnostyka w cenie naprawy. W innym przypadku koszt diagnostyki wynosi 99 zł + VAT.
 
 [**Wyślij drukarkę do wymiany głowicy →**](/#formularz)
 
@@ -9996,7 +9996,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 [CHECK] **Oryginalne części** Zebra
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś drukarkę do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -10028,7 +10028,7 @@ Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk Feed i pu�
 Nie zalecamy. Zasilacze zamienniki często mają niższą moc, co skutkuje bladym wydrukiem i restartami. Do GK420 pasuje oryginalny zasilacz Zebra 60 W / 24 V (P1025950-042).
 
 ### Ile kosztuje naprawa GK420 z czerwoną diodą?
-Zależy od przyczyny: wymiana czujnika 100-200 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 300-500 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Zależy od przyczyny: wymiana czujnika 100-200 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 300-500 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Czy seria GK420 jest jeszcze wspierana?
 Zebra oficjalnie zakończyła produkcję serii GK, ale jako autoryzowany serwis nadal naprawiamy te drukarki i mamy dostęp do części zamiennych.
@@ -10347,7 +10347,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 [CHECK] **Oryginalne części** Zebra
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś drukarkę do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -10376,7 +10376,7 @@ Zalecamy czyszczenie po każdej wymianie rolki etykiet lub taśmy ribbon. Przy i
 Nagłe pogorszenie jakości często wskazuje na uszkodzenie głowicy lub problem z ribbon. Sprawdź najpierw czy taśma jest prawidłowo założona i nie jest zerwana.
 
 ### Ile kosztuje naprawa bladego wydruku?
-Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 150-290 zł, wymiana głowicy 520-3000 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 150-290 zł, wymiana głowicy 520-3000 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 `
   },
   {
@@ -10840,7 +10840,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 
 **Cennik napraw sensorów:** 150-550 zł (w zależności od modelu)
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 [**Wyślij drukarkę do serwisu →**](/#formularz)
 
@@ -11171,7 +11171,7 @@ Po factory reset terminal wyświetla:
 | Wymiana przycisku trigger | 200-350 zł | 200-350 zł | 250-400 zł | 300-450 zł |
 | Flash firmware (FRP) | 150-250 zł | 150-250 zł | 150-250 zł | 150-250 zł |
 
-*Diagnostyka bezpłatna przy akceptacji naprawy. W przypadku rezygnacji: 99 zł netto.*
+*Diagnostyka w cenie naprawy. W przypadku rezygnacji: 99 zł netto.*
 
 > **Uwaga:** Jeśli koszt naprawy starszego modelu (TC21, TC52, MC33) zbliża się do ceny nowego terminala, warto rozważyć wymianę na następcę: [Zebra TC22](/sklep/terminale-mobilne/zebra-tc22), [TC53](https://www.takma.com.pl/produkt/zebra-tc53) lub [MC3400](/sklep/terminale-mobilne/zebra-mc3400).
 
@@ -11188,7 +11188,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 [CHECK] **Oryginalne części** Zebra
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś terminal do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -11568,7 +11568,7 @@ DataWedge → Menu → Ustawienia → **Import** → wybierz plik .db
 | Wymiana przycisku spustu | 180-280 zł | 220-350 zł | 280-400 zł |
 | Czyszczenie + kalibracja | 100-150 zł | 100-150 zł | 100-150 zł |
 
-*Diagnostyka bezpłatna przy akceptacji naprawy.*
+*Diagnostyka w cenie naprawy.*
 
 ---
 
@@ -11583,7 +11583,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Oryginalne moduły** skanerów Zebra
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś terminal do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -11995,7 +11995,7 @@ Niektóre urządzenia mają kilka profili. Upewnij się że właściwy jest wł�
 | Naprawa NFC | 180-350 zł |
 | Diagnostyka + konfiguracja | 100-150 zł |
 
-*Diagnostyka bezpłatna przy akceptacji naprawy.*
+*Diagnostyka w cenie naprawy.*
 
 ---
 
@@ -12010,7 +12010,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Oryginalne moduły** WiFi/Bluetooth
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś terminal do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -12406,7 +12406,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Oryginalne części** Zebra
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś terminal do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -12726,7 +12726,7 @@ Jako **autoryzowany partner serwisowy Zebra** oferujemy:
 [CHECK] **Oryginalne części** Zebra
 [CHECK] **Gwarancja 12 miesięcy** na naprawę
 
-*Diagnostyka bezpłatna przy zleceniu naprawy. Bez naprawy: 99 zł netto.
+*Diagnostyka w cenie naprawy. Bez naprawy: 99 zł netto.
 
 **[Zgłoś terminal do serwisu](/#formularz)** — wypełnij krótki formularz, a oddzwonimy w ciągu 24h
 
@@ -14240,7 +14240,7 @@ Według oficjalnej dokumentacji Zebra Technologies [1]:
 
 ## Potrzebujesz pomocy?
 
-> 🔧 **Zgłoś skaner do serwisu** — [Wypełnij formularz →](/formularz) — bezpłatna diagnostyka, naprawa modułu skanującego.
+> 🔧 **Zgłoś skaner do serwisu** — [Wypełnij formularz →](/formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), naprawa modułu skanującego.
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy skonfigurować skaner przez telefon.
 
@@ -16006,7 +16006,7 @@ Ale to tylko punkt wyjścia. Przy droższych skanerach (DS8178, DS3678) próg op
 ## FAQ
 
 ### Ile kosztuje diagnostyka?
-Diagnostyka jest **bezpłatna** jeśli zlecisz naprawę. Jeśli zrezygnujesz — 50-100 zł.
+Diagnostyka jest **w cenie naprawy**. Jeśli zrezygnujesz z naprawy — 99 zł netto.
 
 ### Dostanę skaner zastępczy?
 Tak, oferujemy **wynajem skanerów** ~50-100 zł/tydzień w zależności od modelu.
@@ -16038,7 +16038,7 @@ Tak, przy naprawie flotowej (5+ skanerów) oferujemy rabaty 10-20%.
 
 ---
 
-> 🔧 **Potrzebujesz wyceny naprawy?** [Zgłoś skaner do serwisu](/panel) — bezpłatna wycena w 24h!
+> 🔧 **Potrzebujesz wyceny naprawy?** [Zgłoś skaner do serwisu](/panel) — wycena w 24h!
 
 > 💡 **Nie wiesz czy naprawiać?** Zadzwoń: **+48 601 619 898** — doradzimy!
 `
@@ -16730,7 +16730,7 @@ Problem z **DataWedge** lub konfiguracją aplikacji. Zgłoś do IT – to nie je
 
 *Orientacyjnie, w zależności od uszkodzenia
 
-> 💰 **Chcesz dokładną wycenę?** [Wyślij zgłoszenie online](/panel) – bezpłatna wycena w 24h. Płacisz tylko gdy akceptujesz cenę.
+> 💰 **Chcesz dokładną wycenę?** [Wyślij zgłoszenie online](/panel) – wycena w 24h. Naprawę zaczynamy dopiero po Twojej akceptacji ceny.
 
 ---
 
@@ -18313,7 +18313,7 @@ W tych przypadkach **odłącz zasilacz, wyjmij baterię** (jeśli bezpieczne) i 
 | Wymiana LCD (L10 10.1") | 900-1500 zł | L10 |
 | Naprawa płyty głównej | 400-800 zł | Wszystkie |
 
-> 💡 **Bezpłatna diagnostyka:** Nie wiesz co się zepsuło? Wyślij do nas – diagnoza jest bezpłatna jeśli zlecisz naprawę.
+> 💡 **Nie wiesz, co się zepsuło?** Wyślij do nas – diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).
 
 ---
 
@@ -18382,7 +18382,7 @@ Uszkodzony firmware lub SSD. Wymaga:
 
 ---
 
-> 🔧 **Tablet Zebra się nie włącza?** [Zgłoś do diagnostyki](/panel) — sprawdzimy bezpłatnie co się zepsuło.
+> 🔧 **Tablet Zebra się nie włącza?** [Zgłoś do diagnostyki](/panel) — sprawdzimy, co się zepsuło.
 
 > 📞 **Pilna naprawa?** Zadzwoń: **+48 601 619 898** — serwis express dla służb i firm.
 `
@@ -19799,7 +19799,7 @@ Zależy od stanu urządzenia. **Warto naprawić:** terminal <3 lata, tylko probl
 
 ---
 
-> 🔧 **Przycisk w TC21/TC26 nie działa?** [Zgłoś do naprawy](/panel) — diagnostyka gratis, naprawa od 150 zł.
+> 🔧 **Przycisk w TC21/TC26 nie działa?** [Zgłoś do naprawy](/panel) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), naprawa od 150 zł.
 
 > 📞 **Pilna naprawa?** Zadzwoń: **+48 601 619 898** — serwis express dla firm.
 `
@@ -20257,7 +20257,7 @@ Przed kontaktem z serwisem sprawdź:
 
 Jeśli powyższe rozwiązania nie pomogły lub błąd wymaga serwisu:
 
-> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), odbiór kurierem z całej Polski.
+> 🔧 **Zgłoś drukarkę do naprawy** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (przy rezygnacji z naprawy 99 zł netto), odbiór kurierem z całej Polski.
 
 > 📞 **Pilna sprawa?** Zadzwoń: **+48 601 619 898** — serwis drukarek kart Zebra w całej Polsce.
 
@@ -20574,7 +20574,7 @@ Zależy od przyczyny. Naprawa mechanizmu kosztuje od 350 do 850 zł netto. Konse
 
 Jeśli zacięcia powtarzają się mimo wykonania wszystkich kroków:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (przy rezygnacji z naprawy 99 zł netto), naprawiamy wałki i flippery.
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (przy rezygnacji z naprawy 99 zł netto), naprawiamy wałki i flippery.
 
 > 📞 **Pilna sprawa?** Zadzwoń: **+48 601 619 898** — serwis drukarek kart w całej Polsce.
 
@@ -22007,7 +22007,7 @@ Jeśli nadal nie wiesz, którą drukarkę wybrać:
 
 > 🔧 **Zapytaj eksperta** — [Wypełnij formularz →](/#formularz) — pomożemy dobrać drukarkę do Twoich potrzeb.
 
-> 📞 **Zadzwoń:** **+48 601 619 898** — bezpłatna konsultacja.
+> 📞 **Zadzwoń:** **+48 601 619 898** — doradzimy przez telefon.
 
 Serwisujemy wszystkie modele: ZC100, ZC300, ZC350, ZXP Series 1, 3, 7, 8, 9.
 `
@@ -22330,7 +22330,7 @@ Czynniki skracające żywotność:
 Technicznie tak, ale jeśli linia przechodzi przez kod kreskowy – **kod nie będzie się skanować**. Dla tekstów i grafik problem jest kosmetyczny.
 
 ### Ile kosztuje wymiana głowicy w serwisie?
-Wymiana głowicy (części + robocizna): **450-800 zł** w zależności od modelu. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Wymiana głowicy (części + robocizna): **450-800 zł** w zależności od modelu. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Czy mogę wymienić głowicę samodzielnie?
 Tak, w drukarkach ZQ głowica jest wymienna. Wymaga ostrożności i antystatycznych środków ochrony.
@@ -22359,7 +22359,7 @@ Standardowa naprawa trwa **5–7 dni roboczych** od otrzymania urządzenia. Tryb
 
 Jeśli czyszczenie i ustawienia nie pomogły:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji), szybka wymiana głowicy.
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), szybka wymiana głowicy.
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy zdiagnozować problem przez telefon.
 
@@ -22677,7 +22677,7 @@ Najczęściej problem z kalibracją – czujnik wykrywa "podwójną" szczelinę.
 Tak, ale musisz zmienić typ nośnika na \`continuous\` i ustawić długość etykiety ręcznie.
 
 ### Ile kosztuje wymiana czujnika?
-Wymiana czujnika w serwisie: **150-350 zł** w zależności od modelu. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Wymiana czujnika w serwisie: **150-350 zł** w zależności od modelu. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ### Jak długo trwa kalibracja?
 Automatyczna kalibracja trwa **10-30 sekund** i zużywa 2-4 etykiety.
@@ -22703,7 +22703,7 @@ Automatyczna kalibracja trwa **10-30 sekund** i zużywa 2-4 etykiety.
 
 Jeśli czyszczenie i kalibracja nie pomogły:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji), profesjonalna naprawa czujników.
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), profesjonalna naprawa czujników.
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy zdiagnozować problem przez telefon.
 
@@ -23062,7 +23062,7 @@ Połącz drukarkę przez USB i wydrukuj. Jeśli działa – problem z siecią. J
 
 Jeśli konfiguracja nie pomogła:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji), profesjonalna konfiguracja sieci.
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), profesjonalna konfiguracja sieci.
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy skonfigurować drukarkę przez telefon.
 
@@ -23395,7 +23395,7 @@ Naładowaną do 40-60%, w temperaturze pokojowej – **do 1 roku** bez znaczące
 
 Jeśli diagnostyka nie pomogła:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji). [Oryginalne baterie Zebra w sklepie →](/sklep/akumulatory/drukarki-mobilne)
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji). [Oryginalne baterie Zebra w sklepie →](/sklep/akumulatory/drukarki-mobilne)
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy zdiagnozować problem przez telefon.
 
@@ -23731,7 +23731,7 @@ Zebra oferuje **Soft Case** i **Hard Case** z izolacją termiczną. Dla ekstrema
 
 Jeśli drukarka nie działa prawidłowo mimo aklimatyzacji:
 
-> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji), media cold-chain, akcesoria zimowe.
+> 🔧 **Zgłoś drukarkę do serwisu** — [Wypełnij formularz →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), media cold-chain, akcesoria zimowe.
 
 > 📞 **Pilne?** Zadzwoń: **+48 601 619 898** — pomożemy dobrać rozwiązanie dla Twoich warunków.
 
@@ -23821,7 +23821,7 @@ Serwisujemy wszystkie modele mobilne: ZQ630, ZQ620, ZQ610, ZQ521, ZQ520, ZQ511, 
         },
         {
           question: 'Czy mogę przedłużyć gwarancję Zebra bez OneCare?',
-          answer: 'Tak, alternatywą dla OneCare jest indywidualna umowa serwisowa z autoryzowanym serwisem Zebra w Polsce. TAKMA jako Zebra Premier Partner oferuje naprawy na oryginalnych częściach z gwarancją producenta, czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu), bezpłatną diagnostykę przy zleceniu naprawy (99 zł netto przy rezygnacji) i elastyczne warunki umowy.'
+          answer: 'Tak, alternatywą dla OneCare jest indywidualna umowa serwisowa z autoryzowanym serwisem Zebra w Polsce. TAKMA jako Zebra Premier Partner oferuje naprawy na oryginalnych częściach z gwarancją producenta, czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu), diagnostykę w cenie naprawy (99 zł netto przy rezygnacji) i elastyczne warunki umowy.'
         },
         {
           question: 'Jaki jest czas naprawy w ramach Zebra OneCare?',
@@ -24087,7 +24087,7 @@ Jako **Zebra Premier Partner** i **Authorized Repair Center** oferujemy:
 
 - Naprawy na oryginalnych częściach z gwarancją producenta
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
-- Bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
+- Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
 - Odbiór kurierem z całej Polski
 - Indywidualne umowy serwisowe dla firm
 
@@ -24112,7 +24112,7 @@ Nie wiesz, który kontrakt będzie najlepszy dla Twojej firmy? Skontaktuj się z
 
 > **Napisz do nas:** [Formularz kontaktowy](/kontakt) — przygotujemy indywidualną ofertę
 
-> **Zgłoś naprawę:** [Wypełnij formularz](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
+> **Zgłoś naprawę:** [Wypełnij formularz](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
 
 Jako **Autoryzowany Partner Zebra** z 25-letnim doświadczeniem pomożemy Ci wybrać optymalne rozwiązanie serwisowe — czy to kontrakt OneCare, czy indywidualną umowę z naszym serwisem.
 
@@ -24224,7 +24224,7 @@ Tak, alternatywą jest **indywidualna umowa serwisowa** z autoryzowanym serwisem
 **TAKMA jako Zebra Premier Partner oferuje:**
 - Naprawy na oryginalnych częściach z gwarancją
 - Czas naprawy standardowo 5–7 dni roboczych (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
-- Bezpłatną diagnostykę przy zleceniu naprawy (99 zł netto przy rezygnacji)
+- Diagnostykę w cenie naprawy (99 zł netto przy rezygnacji)
 - Odbiór kurierem z całej Polski
 - Elastyczne warunki umowy
 - Pełna komunikacja po polsku
@@ -29308,7 +29308,7 @@ Wdrażamy i serwisujemy sprzęt Zebry na co dzień, więc wiemy, gdzie takie pro
 
 > 📞 **Zadzwoń:** +48 601 619 898 — powiemy, czy przy Twojej flocie to się opłaca
 
-> 🔧 **Zgłoś naprawę:** [Formularz serwisowy →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
+> 🔧 **Zgłoś naprawę:** [Formularz serwisowy →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
 
 > 💬 **Szybka pomoc:** [Czat z AI →](/#czat) — diagnostyka 24/7
 
@@ -29687,7 +29687,7 @@ Konfigurujemy drukarki objęte trybem chronionym na co dzień — także zdalnie
 
 > 📞 **Zadzwoń:** +48 601 619 898 — pomożemy skonfigurować drukarkę zdalnie
 
-> 🔧 **Zgłoś naprawę:** [Formularz serwisowy →](/#formularz) — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji)
+> 🔧 **Zgłoś naprawę:** [Formularz serwisowy →](/#formularz) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
 
 > 💬 **Szybka pomoc:** [Czat z AI →](/#czat) — diagnostyka 24/7
 
@@ -30273,7 +30273,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
-          answer: 'Koszt naprawy GK420 zależy od usterki: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy GK420 zależy od usterki: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jak często czyścić głowicę w drukarce GK420?',
@@ -30322,7 +30322,7 @@ Jako **autoryzowany serwis Zebra** oferujemy:
 | **Czyszczenie głowicy** | Po każdej rolce etykiet, IPA 90% |
 | **Wymiana głowicy** | 510-590 zł (część + usługa) |
 | **[Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe)** | 120-180 zł |
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 | **Gwarancja naprawy** | 12 miesięcy |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
@@ -30577,7 +30577,7 @@ Wydruk przesuwa się między etykietami.
 | Wymiana czujników | 150-250 zł | 12 mies. |
 | Wymiana zasilacza | 150-200 zł | 12 mies. |
 
-*Ceny netto. Diagnostyka bezpłatna przy zleceniu naprawy, przy rezygnacji z naprawy 99 zł netto.*
+*Ceny netto. Diagnostyka w cenie naprawy, przy rezygnacji z naprawy 99 zł netto.*
 
 ### Wymiana głowicy drukującej
 
@@ -30637,7 +30637,7 @@ Oddaj do serwisu gdy:
 
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra
 - ✅ **Gwarancja 12 miesięcy** na naprawę
@@ -30803,7 +30803,7 @@ Model "d" jest prostszy, model "t" oferuje trwalsze wydruki na etykiety syntetyc
         },
         {
           question: 'Ile kosztuje naprawa drukarki mobilnej Zebra ZQ610/ZQ620/ZQ630?',
-          answer: 'Koszt naprawy drukarek mobilnych Zebra: wymiana baterii PowerPrecision+ 180-350 zł, naprawa Bluetooth/Wi-Fi 250-450 zł, wymiana głowicy 350-550 zł, naprawa LCD 300-500 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy drukarek mobilnych Zebra: wymiana baterii PowerPrecision+ 180-350 zł, naprawa Bluetooth/Wi-Fi 250-450 zł, wymiana głowicy 350-550 zł, naprawa LCD 300-500 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jak wydrukować etykietę konfiguracyjną w ZQ610/ZQ620/ZQ630?',
@@ -30852,7 +30852,7 @@ Model "d" jest prostszy, model "t" oferuje trwalsze wydruki na etykiety syntetyc
 | **Wymiana baterii** | 180-350 zł |
 | **Wymiana głowicy** | 350-550 zł |
 | **Naprawa Bluetooth/Wi-Fi** | 250-450 zł |
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 | **Gwarancja naprawy** | 12 miesięcy |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
@@ -31083,7 +31083,7 @@ Przydatny gdy drukarka nie reaguje na polecenia.
 | Naprawa mechanizmu druku | 250-400 zł | 12 mies. |
 | Wymiana obudowy | 200-350 zł | 12 mies. |
 
-*Ceny netto. Diagnostyka bezpłatna przy zleceniu naprawy, przy rezygnacji z naprawy 99 zł netto.*
+*Ceny netto. Diagnostyka w cenie naprawy, przy rezygnacji z naprawy 99 zł netto.*
 
 📖 Szczegóły: [Ile kosztuje naprawa drukarki Zebra?](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
 
@@ -31107,7 +31107,7 @@ Oddaj do serwisu gdy:
 
 Jako **autoryzowany serwis Zebra Technologies** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** z całej Polski
 - ✅ **Oryginalne części** Zebra (baterie, głowice, moduły)
 - ✅ **Gwarancja 12 miesięcy** na naprawę
@@ -31193,7 +31193,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
     tags: ['ZD620', 'ZD621', 'ZD620d', 'ZD620t', 'ZD621d', 'ZD621t', 'ZD621R', 'RFID', 'serwis drukarki zebra', 'naprawa ZD620', 'naprawa ZD621', 'diagnostyka', 'Link-OS', 'wyświetlacz dotykowy'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZD620/ZD621 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Zebra ZD620 lub ZD621 nie działa? Diagnostyka wyświetlacza, alerty, SmartCal, procedury serwisowe. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Zebra ZD620 lub ZD621 nie działa? Diagnostyka wyświetlacza, alerty, SmartCal, procedury serwisowe. Cennik napraw. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zd620', 'serwis drukarki zebra zd621',
         'naprawa zebra zd620', 'naprawa zebra zd621',
@@ -31221,7 +31221,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD621?',
-          answer: 'Koszt naprawy Zebra ZD621 zależy od usterki: wymiana głowicy 203dpi: 570-600 zł netto, głowicy 300dpi: 1110-1140 zł netto, naprawa mechanizmu: 200-400 zł, czyszczenie i kalibracja: 100-150 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD621 zależy od usterki: wymiana głowicy 203dpi: 570-600 zł netto, głowicy 300dpi: 1110-1140 zł netto, naprawa mechanizmu: 200-400 zł, czyszczenie i kalibracja: 100-150 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Jaka jest różnica między Zebra ZD620 a ZD621?',
@@ -31262,7 +31262,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       ]
     },
     content: `
-> **🎯 Szybka odpowiedź:** **Zebra ZD620** i **ZD621** to drukarki premium klasy desktop z wyświetlaczem dotykowym i Link-OS. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **PRINTHEAD OVER TEMP** (przegrzanie), **CUT ERROR** (zablokowana gilotyna). Koszt naprawy: od **100 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](/zgloszenie)
+> **🎯 Szybka odpowiedź:** **Zebra ZD620** i **ZD621** to drukarki premium klasy desktop z wyświetlaczem dotykowym i Link-OS. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **PRINTHEAD OVER TEMP** (przegrzanie), **CUT ERROR** (zablokowana gilotyna). Koszt naprawy: od **100 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](/zgloszenie)
 
 ## TL;DR - Serwis ZD620/ZD621 w pigułce
 
@@ -31522,7 +31522,7 @@ Open Printer Tools → Action → Load printer defaults
 
 | Usługa | Cena netto | Gwarancja |
 |--------|------------|-----------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* | - |
+| **Diagnostyka** | w cenie naprawy* | - |
 | Czyszczenie + kalibracja | 100-150 zł | 30 dni |
 | Naprawa mechanizmu podawania | 200-400 zł | 6 miesięcy |
 | Naprawa gilotyny | 250-450 zł | 6 miesięcy |
@@ -31583,7 +31583,7 @@ Open Printer Tools → Action → Load printer defaults
   {
     slug: 'serwis-drukarki-zebra-zd220-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZD220 - diagnostyka i naprawa [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy dla drukarki Zebra ZD220 (ZD220d/ZD220t). Diagnostyka diod LED, kalibracja SmartCal, najczęstsze błędy i procedury naprawcze. Cennik napraw ZD220. Bezpłatna diagnostyka przy zleceniu naprawy.',
+    excerpt: 'Kompletny przewodnik serwisowy dla drukarki Zebra ZD220 (ZD220d/ZD220t). Diagnostyka diod LED, kalibracja SmartCal, najczęstsze błędy i procedury naprawcze. Cennik napraw ZD220. Diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zd220-zd220d-zd220t-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarki Zebra ZD220 ZD220d ZD220t - profesjonalna diagnostyka i naprawa drukarki etykiet z wymianą głowicy i kalibracją',
     author: {
@@ -31598,7 +31598,7 @@ Open Printer Tools → Action → Load printer defaults
     tags: ['ZD220', 'ZD220d', 'ZD220t', 'ZD230', 'serwis drukarki zebra', 'naprawa ZD220', 'diagnostyka', 'drukarka etykiet', 'GK420', 'kalibracja', 'SmartCal', 'etykiety kurierskie', 'InPost'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZD220 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Zebra ZD220 nie drukuje? Diody LED, SmartCal, błędy MEDIA OUT, RIBBON OUT, puste etykiety. Cennik napraw ZD220. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Zebra ZD220 nie drukuje? Diody LED, SmartCal, błędy MEDIA OUT, RIBBON OUT, puste etykiety. Cennik napraw ZD220. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zd220', 'serwis drukarki zebra zd220d', 'serwis drukarki zebra zd220t',
         'naprawa zebra zd220', 'naprawa zd220', 'naprawa zd220d', 'naprawa zd220t',
@@ -31628,7 +31628,7 @@ Open Printer Tools → Action → Load printer defaults
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZD220?',
-          answer: 'Koszt naprawy Zebra ZD220 zależy od usterki: wymiana głowicy 203dpi: 550-580 zł netto, naprawa mechanizmu podawania: 150-300 zł, czyszczenie i kalibracja: 80-120 zł, wymiana wałka platena: 120-180 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZD220 zależy od usterki: wymiana głowicy 203dpi: 550-580 zł netto, naprawa mechanizmu podawania: 150-300 zł, czyszczenie i kalibracja: 80-120 zł, wymiana wałka platena: 120-180 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznacza migająca czerwona dioda w drukarce Zebra ZD220?',
@@ -31669,7 +31669,7 @@ Open Printer Tools → Action → Load printer defaults
       ]
     },
     content: `
-> **Szybka odpowiedź:** **Zebra ZD220** to najpopularniejsza drukarka etykiet klasy entry-level — następca legendarnej GK420. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **puste etykiety** (zła strona materiału), **PRINTHEAD SHUTDOWN** (zużyta głowica). Koszt naprawy: od **80 zł** (czyszczenie) do **580 zł** (głowica 203dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](https://www.serwis-zebry.pl/#formularz)
+> **Szybka odpowiedź:** **Zebra ZD220** to najpopularniejsza drukarka etykiet klasy entry-level — następca legendarnej GK420. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **puste etykiety** (zła strona materiału), **PRINTHEAD SHUTDOWN** (zużyta głowica). Koszt naprawy: od **80 zł** (czyszczenie) do **580 zł** (głowica 203dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](https://www.serwis-zebry.pl/#formularz)
 
 ## TL;DR - Serwis ZD220 w pigułce
 
@@ -32062,7 +32062,7 @@ Zebra ZD220 nie ma wyświetlacza — komunikuje się **jedną diodą LED STATUS*
 
 | Usługa | Cena netto | Gwarancja |
 |--------|------------|-----------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* | - |
+| **Diagnostyka** | w cenie naprawy* | - |
 | Czyszczenie + kalibracja | 80-120 zł | 30 dni |
 | Naprawa mechanizmu podawania | 150-300 zł | 6 miesięcy |
 | Naprawa płyty głównej | 250-450 zł | 6 miesięcy |
@@ -34085,7 +34085,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
   {
     slug: 'serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZT220/ZT230 — diagnostyka, naprawa i kalibracja [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy drukarek przemysłowych Zebra ZT220 i ZT230. Diagnostyka 5 diod LED (ZT220), komunikaty LCD (ZT230), 8 schematów naprawczych krok po kroku, kalibracja ręczna 14 kroków, regulacja docisku głowicy i napięcia taśmy. Koniec wsparcia 2027 — migracja do ZT111/ZT231. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+    excerpt: 'Kompletny przewodnik serwisowy drukarek przemysłowych Zebra ZT220 i ZT230. Diagnostyka 5 diod LED (ZT220), komunikaty LCD (ZT230), 8 schematów naprawczych krok po kroku, kalibracja ręczna 14 kroków, regulacja docisku głowicy i napięcia taśmy. Koniec wsparcia 2027 — migracja do ZT111/ZT231. Cennik napraw. Diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarek przemysłowych Zebra ZT220 i ZT230 — profesjonalna diagnostyka LED i LCD, kalibracja czujników, wymiana głowicy i konserwacja',
     author: {
@@ -34100,7 +34100,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
     tags: ['ZT220', 'ZT230', 'ZT200 Series', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT220', 'naprawa ZT230', 'diagnostyka', 'drukarka etykiet', 'kalibracja', 'LCD', 'LED', 'EOL', 'ZT111', 'ZT231'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT220/ZT230 — diagnostyka, naprawa i kalibracja [2026]',
-      metaDescription: 'Zebra ZT220/ZT230 nie drukuje? Diody LED, błędy MEDIA OUT, RIBBON OUT, HEAD OPEN. Koniec wsparcia 2027. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Zebra ZT220/ZT230 nie drukuje? Diody LED, błędy MEDIA OUT, RIBBON OUT, HEAD OPEN. Koniec wsparcia 2027. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zt220', 'serwis drukarki zebra zt230', 'serwis zebra zt220', 'serwis zebra zt230',
         'naprawa zebra zt220', 'naprawa zebra zt230', 'naprawa zt220', 'naprawa zt230',
@@ -34143,7 +34143,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
       faqSchema: [
         {
           question: 'Drukarka Zebra ZT220 nie drukuje — co zrobić?',
-          answer: 'Sprawdź 5 diod LED na panelu: STATUS (zielona=OK, czerwona=błąd), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy). Wykonaj kalibrację czujników: przytrzymaj PAUSE + CANCEL przez 2 sekundy i postępuj według kolejnych kroków. Jeśli dioda STATUS jest czerwona — otwórz pokrywę i sprawdź czy głowica jest zamknięta, media i taśma załadowane prawidłowo. Diagnostyka w serwisie (bezpłatna przy zleceniu naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
+          answer: 'Sprawdź 5 diod LED na panelu: STATUS (zielona=OK, czerwona=błąd), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy). Wykonaj kalibrację czujników: przytrzymaj PAUSE + CANCEL przez 2 sekundy i postępuj według kolejnych kroków. Jeśli dioda STATUS jest czerwona — otwórz pokrywę i sprawdź czy głowica jest zamknięta, media i taśma załadowane prawidłowo. Diagnostyka w serwisie (w cenie naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
         },
         {
           question: 'Co oznaczają diody LED na drukarce Zebra ZT220?',
@@ -34159,7 +34159,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?',
-          answer: 'Cennik napraw ZT220/ZT230: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny (ZT230) — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT220/ZT230: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny (ZT230) — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?',
@@ -34651,7 +34651,7 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 
 | Usługa | Cena od (netto) |
 |--------|-----------------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 | **Czyszczenie i konserwacja** | 200 zł |
 | **[Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe)** | 1 610 zł |
 | **[Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe)** | 2 130 zł |
@@ -34666,7 +34666,7 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 
 Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
-> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ---
 
@@ -34690,7 +34690,7 @@ Kalibrację uruchamia się, przytrzymując **PAUSE + CANCEL** przez 2 sekundy pr
 
 **Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?**
 
-Cennik: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny — od 400 zł, wymiana wałka — od 300 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
+Cennik: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny — od 400 zł, wymiana wałka — od 300 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
 
 **Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?**
 
@@ -35848,7 +35848,7 @@ USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel 
     tags: ['TC21', 'TC26', 'TC21-HC', 'TC26-HC', 'serwis terminala zebra', 'naprawa TC21', 'naprawa TC26', 'diagnostyka', 'troubleshooting', 'TC21 EOL', 'wymiana ekranu', 'bateria TC21', 'SE4710', 'SE4100'],
     seo: {
       metaTitle: 'Serwis terminala Zebra TC21/TC26 — diagnostyka i naprawa [2026]',
-      metaDescription: 'Terminal Zebra TC21 lub TC26 nie działa? Diagnostyka ekranu, baterii, skanera, WiFi. Cennik napraw od 150 zł. TC21 EOL (luty 2025) — naprawić czy wymienić na TC22? Bezpłatna diagnostyka.',
+      metaDescription: 'Terminal Zebra TC21 lub TC26 nie działa? Diagnostyka ekranu, baterii, skanera, WiFi. Cennik napraw od 150 zł. TC21 EOL (luty 2025) — naprawić czy wymienić na TC22? Diagnostyka w cenie naprawy.',
       keywords: [
         // Główne frazy serwisowe
         'serwis terminala zebra tc21',
@@ -35924,11 +35924,11 @@ USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel 
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC21?',
-          answer: 'Koszt naprawy Zebra TC21 zależy od usterki: wymiana ekranu dotykowego (LCD + digitizer): 600-800 zł netto, wymiana baterii: 150-250 zł, naprawa skanera SE4710/SE4100: 500-800 zł, naprawa przycisku Power: 200-350 zł, naprawa portu USB-C: 200-350 zł. Diagnostyka jest bezpłatna, gwarancja 12 miesięcy na każdą naprawę.'
+          answer: 'Koszt naprawy Zebra TC21 zależy od usterki: wymiana ekranu dotykowego (LCD + digitizer): 600-800 zł netto, wymiana baterii: 150-250 zł, naprawa skanera SE4710/SE4100: 500-800 zł, naprawa przycisku Power: 200-350 zł, naprawa portu USB-C: 200-350 zł. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 12 miesięcy na każdą naprawę.'
         },
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC26?',
-          answer: 'Koszt naprawy Zebra TC26 zależy od usterki: wymiana ekranu: 600-900 zł netto, wymiana baterii: 150-300 zł, naprawa skanera: 500-800 zł, naprawa portu USB/ładowania: 200-400 zł, naprawa płyty głównej: 400-700 zł. Diagnostyka bezpłatna, czas naprawy 2-5 dni roboczych.'
+          answer: 'Koszt naprawy Zebra TC26 zależy od usterki: wymiana ekranu: 600-900 zł netto, wymiana baterii: 150-300 zł, naprawa skanera: 500-800 zł, naprawa portu USB/ładowania: 200-400 zł, naprawa płyty głównej: 400-700 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), czas naprawy 2-5 dni roboczych.'
         },
         {
           question: 'Zebra TC21 nie skanuje kodów — jak naprawić?',
@@ -35957,7 +35957,7 @@ USB: podłącz kabel, zainstaluj sterownik Zebra Setup Utilities. RS-232: kabel 
       ]
     },
     content: `
-> **Szybka odpowiedź:** Terminale **Zebra TC21** i **TC26** to jedne z najpopularniejszych urządzeń mobilnych w polskich magazynach i handlu detalicznym — naprawiamy ich setki rocznie. Najczęstsze awarie: **pęknięty ekran** (upadki), **zużyta bateria** (cykle), **skaner nie czyta** (DataWedge/sprzęt), **WiFi zrywa połączenie** (znany problem TC21). TC21/TC26 osiągnęły **EOL w lutym 2025** — wsparcie serwisowe Zebra trwa do **marca 2028**. Następca: **TC22/TC27**. Koszt naprawy: od **150 zł** (bateria) do **900 zł** (ekran). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** Terminale **Zebra TC21** i **TC26** to jedne z najpopularniejszych urządzeń mobilnych w polskich magazynach i handlu detalicznym — naprawiamy ich setki rocznie. Najczęstsze awarie: **pęknięty ekran** (upadki), **zużyta bateria** (cykle), **skaner nie czyta** (DataWedge/sprzęt), **WiFi zrywa połączenie** (znany problem TC21). TC21/TC26 osiągnęły **EOL w lutym 2025** — wsparcie serwisowe Zebra trwa do **marca 2028**. Następca: **TC22/TC27**. Koszt naprawy: od **150 zł** (bateria) do **900 zł** (ekran). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 *Dane na podstawie 5000+ napraw terminali Zebra w autoryzowanym serwisie TAKMA (25 lat doświadczenia). Statystyki awaryjności oparte na własnej bazie serwisowej z lat 2020-2026.*
 
@@ -36317,7 +36317,7 @@ TC22 to następca TC21 z istotnymi ulepszeniami. Porównanie:
 | Wymiana obudowy | 250-450 zł | 300-500 zł | 3-5 dni |
 | Konserwacja (czyszczenie + testy) | 149 zł | 149 zł | 1-2 dni |
 
-**Ceny netto. Diagnostyka bezpłatna. Gwarancja 12 miesięcy na każdą naprawę.**
+**Ceny netto. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji). Gwarancja 12 miesięcy na każdą naprawę.**
 
 ---
 
@@ -36387,7 +36387,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
 
 ## Zgłoś naprawę TC21/TC26
 
-- **Bezpłatna diagnostyka** — sprawdzimy czy wymiana jest konieczna
+- **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — sprawdzimy czy wymiana jest konieczna
 - **Odbiór kurierem** z całej Polski
 - **Naprawa 2-5 dni** roboczych (express 24-48h za dopłatą)
 - **Gwarancja 12 miesięcy** na każdą naprawę
@@ -36430,7 +36430,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
     tags: ['TC58', 'serwis terminala zebra', 'naprawa TC58', 'diagnostyka', 'troubleshooting', '5G', 'kurier', 'SE4720', 'SE55', 'DHL', 'InPost', 'DPD', 'wymiana ekranu', 'bateria TC58', 'GNSS'],
     seo: {
       metaTitle: 'Serwis terminala Zebra TC58 — diagnostyka i naprawa [2026]',
-      metaDescription: 'Terminal Zebra TC58 nie działa? Diagnostyka ekranu, baterii, skanera 5G, GPS. Cennik napraw od 150 zł. Najczęstsze awarie kurierskich TC58 (DHL, InPost, DPD). Bezpłatna diagnostyka TAKMA.',
+      metaDescription: 'Terminal Zebra TC58 nie działa? Diagnostyka ekranu, baterii, skanera 5G, GPS. Cennik napraw od 150 zł. Najczęstsze awarie kurierskich TC58 (DHL, InPost, DPD). Serwis TAKMA, diagnostyka w cenie naprawy.',
       keywords: [
         // Główne frazy serwisowe
         'serwis terminala zebra tc58',
@@ -36481,7 +36481,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC58?',
-          answer: 'Koszt naprawy Zebra TC58 zależy od usterki: wymiana ekranu dotykowego 6" (LCD + digitizer): 800-1200 zł netto, wymiana baterii: 150-350 zł, naprawa skanera SE4720/SE55: 600-1000 zł, naprawa modułu 5G: 500-900 zł, naprawa portu USB-C: 250-400 zł. Diagnostyka jest bezpłatna, gwarancja 12 miesięcy na każdą naprawę.'
+          answer: 'Koszt naprawy Zebra TC58 zależy od usterki: wymiana ekranu dotykowego 6" (LCD + digitizer): 800-1200 zł netto, wymiana baterii: 150-350 zł, naprawa skanera SE4720/SE55: 600-1000 zł, naprawa modułu 5G: 500-900 zł, naprawa portu USB-C: 250-400 zł. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 12 miesięcy na każdą naprawę.'
         },
         {
           question: 'Ile trwa naprawa terminala Zebra TC58?',
@@ -36509,12 +36509,12 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
         },
         {
           question: 'Gdzie naprawić terminal Zebra TC58?',
-          answer: 'TAKMA to autoryzowany serwis Zebra z certyfikatem Zebra Registered Repair. Serwisujemy TC58 w naszym centrum serwisowym. Oferujemy: bezpłatną diagnostykę, oryginalne części Zebra, gwarancję 12 miesięcy, odbiór kurierem z całej Polski. Kontakt: formularz na serwis-zebry.pl lub telefon.'
+          answer: 'TAKMA to autoryzowany serwis Zebra z certyfikatem Zebra Registered Repair. Serwisujemy TC58 w naszym centrum serwisowym. Oferujemy: diagnostykę w cenie naprawy (99 zł netto przy rezygnacji), oryginalne części Zebra, gwarancję 12 miesięcy, odbiór kurierem z całej Polski. Kontakt: formularz na serwis-zebry.pl lub telefon.'
         }
       ]
     },
     content: `
-> **Szybka odpowiedź:** Najczęstsze awarie Zebra TC58 w serwisie kurierskim to: **pęknięte ekrany 6"** (upadki przy dostawach), **bateria nie wytrzymuje trasy** (szczególnie z 5G), **problemy ze skanerem** SE4720/SE55 i **utrata łączności 5G/LTE**. Około **45% problemów** rozwiążesz samodzielnie (reset, DataWedge, optymalizacja baterii). Reszta wymaga serwisu — koszt naprawy od **150 zł**, bezpłatna diagnostyka.
+> **Szybka odpowiedź:** Najczęstsze awarie Zebra TC58 w serwisie kurierskim to: **pęknięte ekrany 6"** (upadki przy dostawach), **bateria nie wytrzymuje trasy** (szczególnie z 5G), **problemy ze skanerem** SE4720/SE55 i **utrata łączności 5G/LTE**. Około **45% problemów** rozwiążesz samodzielnie (reset, DataWedge, optymalizacja baterii). Reszta wymaga serwisu — koszt naprawy od **150 zł**, diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).
 
 ## TL;DR — najczęstsze awarie TC58 i koszty napraw
 
@@ -36528,7 +36528,7 @@ Darmowa aplikacja od Zebra — zainstaluj z Google Play (**Zebra Device Diagnost
 | Uszkodzenia temperaturowe | 7% | ⚠️ Profilaktyka | 300–800 zł |
 | Boot loop / zawieszanie | 5% | ✅ 60% tak | 200–500 zł |
 
-> Ceny netto. Diagnostyka zawsze bezpłatna. Gwarancja 12 miesięcy na naprawę.
+> Ceny netto. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji). Gwarancja 12 miesięcy na naprawę.
 
 ## Zebra TC58 — specyfikacja serwisowa
 
@@ -36729,7 +36729,7 @@ Przytrzymaj przycisk **Power 10-12 sekund** → terminal się zrestartuje.
 | Naprawa software / Enterprise Reset | 200–400 zł | 1-2 dni | 12 miesięcy |
 | Czyszczenie po zalaniu | 300–600 zł | 3-5 dni | 6 miesięcy |
 
-> Wszystkie ceny netto. **Diagnostyka bezpłatna.** Odbiór kurierem z całej Polski.
+> Wszystkie ceny netto. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji). Odbiór kurierem z całej Polski.
 
 > 🛒 **Naprawa nieopłacalna?** Kup [nowy terminal Zebra TC58](https://www.takma.com.pl/produkt/zebra-tc58) w sklepie TAKMA — autoryzowanego partnera Zebra. Oryginalne urządzenie z pełną gwarancją producenta.
 
@@ -36777,7 +36777,7 @@ Uruchomienie: Ustawienia → System → Zebra Device Diagnostic Tool (lub wyszuk
 Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
 
 1. **Wypełnij formularz** na [serwis-zebry.pl/formularz](/formularz) — opisz usterkę
-2. **Bezpłatna diagnostyka** — określimy problem i kosztorys
+2. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — określimy problem i kosztorys
 3. **Odbiór kurierem** z dowolnego miejsca w Polsce
 4. **Naprawa 3-5 dni** z gwarancją 12 miesięcy
 5. **Wysyłka zwrotna** — terminal wraca sprawny
@@ -36818,7 +36818,7 @@ Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
     tags: ['serwis skanerów', 'naprawa skanera', 'DS2208', 'DS4608', 'DS8288', 'DS3678', 'DS9308', 'LS2208', 'LI4278', 'diagnostyka', 'troubleshooting', 'Bluetooth', 'okienko skanera', 'trigger', 'kabel USB', 'czyszczenie'],
     seo: {
       metaTitle: 'Serwis skanerów Zebra — diagnostyka i naprawa wszystkich modeli [2026]',
-      metaDescription: 'Skaner Zebra nie skanuje? Diagnostyka DS2208, DS4608, DS8288, DS3678, DS9308, LS2208. Cennik napraw od 100 zł. Najczęstsze awarie skanerów kodów kreskowych. Bezpłatna diagnostyka TAKMA.',
+      metaDescription: 'Skaner Zebra nie skanuje? Diagnostyka DS2208, DS4608, DS8288, DS3678, DS9308, LS2208. Cennik napraw od 100 zł. Najczęstsze awarie skanerów kodów kreskowych. Serwis TAKMA, diagnostyka w cenie naprawy.',
       keywords: [
         'serwis skanerów zebra',
         'naprawa skanera zebra',
@@ -36857,7 +36857,7 @@ Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa skanera Zebra?',
-          answer: 'Koszt naprawy skanera Zebra zależy od modelu i usterki: wymiana kabla USB/RS-232: 100-200 zł netto, wymiana okienka skanera: 150-300 zł, naprawa triggera: 150-250 zł, wymiana modułu skanującego (SE2100/SE4710/SE4770): 300-700 zł, naprawa płyty głównej: 400-800 zł, wymiana baterii (modele bezprzewodowe): 100-250 zł. Diagnostyka jest bezpłatna, gwarancja 12 miesięcy na każdą naprawę.'
+          answer: 'Koszt naprawy skanera Zebra zależy od modelu i usterki: wymiana kabla USB/RS-232: 100-200 zł netto, wymiana okienka skanera: 150-300 zł, naprawa triggera: 150-250 zł, wymiana modułu skanującego (SE2100/SE4710/SE4770): 300-700 zł, naprawa płyty głównej: 400-800 zł, wymiana baterii (modele bezprzewodowe): 100-250 zł. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji), gwarancja 12 miesięcy na każdą naprawę.'
         },
         {
           question: 'Ile trwa naprawa skanera Zebra?',
@@ -36881,7 +36881,7 @@ Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
         },
         {
           question: 'Gdzie naprawić skaner Zebra?',
-          answer: 'TAKMA to autoryzowany serwis Zebra z certyfikatem Zebra Registered Repair. Serwisujemy wszystkie modele skanerów: DS2208, DS4608, DS8288, DS3678, DS9308, LS2208, LI4278 i inne. Oferujemy: bezpłatną diagnostykę, oryginalne części Zebra, gwarancję 12 miesięcy, odbiór kurierem z całej Polski. Kontakt: formularz na serwis-zebry.pl lub telefon.'
+          answer: 'TAKMA to autoryzowany serwis Zebra z certyfikatem Zebra Registered Repair. Serwisujemy wszystkie modele skanerów: DS2208, DS4608, DS8288, DS3678, DS9308, LS2208, LI4278 i inne. Oferujemy: diagnostykę w cenie naprawy (99 zł netto przy rezygnacji), oryginalne części Zebra, gwarancję 12 miesięcy, odbiór kurierem z całej Polski. Kontakt: formularz na serwis-zebry.pl lub telefon.'
         },
         {
           question: 'Jak wyczyścić okienko skanera Zebra?',
@@ -36890,7 +36890,7 @@ Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
       ]
     },
     content: `
-> **Szybka odpowiedź:** Najczęstsze awarie skanerów Zebra to: **uszkodzony kabel USB** (30%), **zarysowane okienko** (20%), **problemy z Bluetooth** (15%) i **zużyty trigger** (10%). Około **60% problemów** rozwiążesz samodzielnie (reset, czyszczenie, konfiguracja symbologii). Reszta wymaga serwisu — koszt naprawy od **100 zł**, bezpłatna diagnostyka.
+> **Szybka odpowiedź:** Najczęstsze awarie skanerów Zebra to: **uszkodzony kabel USB** (30%), **zarysowane okienko** (20%), **problemy z Bluetooth** (15%) i **zużyty trigger** (10%). Około **60% problemów** rozwiążesz samodzielnie (reset, czyszczenie, konfiguracja symbologii). Reszta wymaga serwisu — koszt naprawy od **100 zł**, diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).
 
 ## TL;DR — najczęstsze awarie skanerów Zebra i koszty napraw
 
@@ -36904,7 +36904,7 @@ Twój terminal TC58 wymaga naprawy? Skontaktuj się z serwisem TAKMA:
 | Problemy z baterią | 8% | ✅ Wymiana | 100–250 zł |
 | Uszkodzenia po upadku | 7% | ❌ Nie | 200–600 zł |
 
-> Ceny netto. Diagnostyka zawsze bezpłatna. Gwarancja 12 miesięcy na naprawę.
+> Ceny netto. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji). Gwarancja 12 miesięcy na naprawę.
 
 ## Skanery Zebra — przegląd modeli serwisowanych
 
@@ -37133,7 +37133,7 @@ Skanery Zebra są projektowane do upadków (IP52-IP67, 1.5-2.4m na beton), ale p
 | Czyszczenie + konserwacja | 50–100 zł | 1 dzień | — |
 | Reset / konfiguracja software | 100–150 zł | 1 dzień | — |
 
-> Wszystkie ceny netto. **Diagnostyka bezpłatna.** Odbiór kurierem z całej Polski.
+> Wszystkie ceny netto. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji). Odbiór kurierem z całej Polski.
 
 ## Co możesz naprawić sam, a co wymaga serwisu?
 
@@ -37245,7 +37245,7 @@ Potrzebujesz nowego skanera zamiast naprawy? W sklepie **TAKMA** — autoryzowan
 Twój skaner Zebra wymaga naprawy? Skontaktuj się z serwisem TAKMA:
 
 1. **Wypełnij formularz** na [serwis-zebry.pl/formularz](/formularz) — opisz usterkę i podaj model skanera
-2. **Bezpłatna diagnostyka** — określimy problem i kosztorys
+2. **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) — określimy problem i kosztorys
 3. **Odbiór kurierem** z dowolnego miejsca w Polsce
 4. **Naprawa 2-5 dni** z gwarancją 12 miesięcy
 5. **Wysyłka zwrotna** — skaner wraca sprawny
@@ -37338,7 +37338,7 @@ Twój skaner Zebra wymaga naprawy? Skontaktuj się z serwisem TAKMA:
         },
         {
           question: 'Ile kosztuje naprawa skanera Zebra DS2208?',
-          answer: 'Koszty naprawy DS2208/DS2278: wymiana okienka skanera 100-300 zł, wymiana modułu skanującego 300-800 zł, naprawa triggera 200-400 zł, wymiana baterii DS2278 80-250 zł (DIY), reflash firmware 200-400 zł. Reset konfiguracji i instalacja sterowników to 0 zł — można wykonać samodzielnie. W serwisie Zebra diagnostyka jest bezpłatna.'
+          answer: 'Koszty naprawy DS2208/DS2278: wymiana okienka skanera 100-300 zł, wymiana modułu skanującego 300-800 zł, naprawa triggera 200-400 zł, wymiana baterii DS2278 80-250 zł (DIY), reflash firmware 200-400 zł. Reset konfiguracji i instalacja sterowników to 0 zł — można wykonać samodzielnie. W serwisie Zebra diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Jak dodać Enter (Carriage Return) po skanowaniu na DS2208?',
@@ -37355,7 +37355,7 @@ Twój skaner Zebra wymaga naprawy? Skontaktuj się z serwisem TAKMA:
       ]
     },
     content: `
-> **Szybka odpowiedź:** Skaner **Zebra DS2208** nie skanuje? **DS2278** nie łączy się po Bluetooth? Miga na czerwono? W **70% przypadków** to problem z konfiguracją — rozwiążesz go samodzielnie przez **reset fabryczny** (zeskanuj kod „Set All Defaults" z Quick Start Guide) lub narzędzie **Zebra 123Scan** (darmowe). Czerwona LED = **błąd transmisji** (sprawdź kabel i tryb interfejsu). Koszt naprawy serwisowej: od **0 zł** (konfiguracja) do **800 zł** (wymiana modułu imagera). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** Skaner **Zebra DS2208** nie skanuje? **DS2278** nie łączy się po Bluetooth? Miga na czerwono? W **70% przypadków** to problem z konfiguracją — rozwiążesz go samodzielnie przez **reset fabryczny** (zeskanuj kod „Set All Defaults" z Quick Start Guide) lub narzędzie **Zebra 123Scan** (darmowe). Czerwona LED = **błąd transmisji** (sprawdź kabel i tryb interfejsu). Koszt naprawy serwisowej: od **0 zł** (konfiguracja) do **800 zł** (wymiana modułu imagera). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — 9 najczęstszych usterek DS2208/DS2278
 
@@ -37811,7 +37811,7 @@ Regularna konserwacja znacząco wydłuża żywotność skanera i zapobiega więk
 | Naprawa modułu Bluetooth | 400–700 zł | ❌ Wymaga serwisu |
 | Wymiana modułu imagera | 300–800 zł | ❌ Wymaga serwisu |
 
-> **Czas naprawy w serwisie:** diagnostyka gratis, naprawa 1–5 dni roboczych, gwarancja 12 miesięcy na naprawę.
+> **Czas naprawy w serwisie:** diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), naprawa 1–5 dni roboczych, gwarancja 12 miesięcy na naprawę.
 
 > **Naprawa nieopłacalna?** Jeśli koszt naprawy przekracza 50% ceny nowego skanera, rozważ wymianę:
 > - [Nowy Zebra DS2208 (przewodowy) — sprawdź cenę →](https://www.takma.com.pl/produkt/zebra-ds2208)
@@ -37861,7 +37861,7 @@ Poniższe problemy **wymagają profesjonalnej naprawy** — nie próbuj naprawia
 - ❌ Firmware „bricked" po nieudanej aktualizacji (wymaga programatora JTAG)
 - ❌ Uszkodzony moduł Bluetooth w DS2278
 
-W serwisie Serwis Zebra oferujemy **bezpłatną diagnostykę** każdego skanera DS2200 Series. Czas naprawy: 1–5 dni roboczych z 12-miesięczną gwarancją.
+W serwisie Serwis Zebra diagnostyka każdego skanera DS2200 Series jest **w cenie naprawy** (99 zł netto przy rezygnacji). Czas naprawy: 1–5 dni roboczych z 12-miesięczną gwarancją.
 
 Jeśli skaner jest po gwarancji i koszt naprawy jest nieopłacalny — rozważ zakup nowego: [Zebra DS2208 (przewodowy)](https://www.takma.com.pl/produkt/zebra-ds2208) lub [Zebra DS2278 (bezprzewodowy)](https://www.takma.com.pl/produkt/zebra-ds2278) w sklepie TAKMA.
 
@@ -37940,7 +37940,7 @@ Jeśli skaner jest po gwarancji i koszt naprawy jest nieopłacalny — rozważ z
         },
         {
           question: 'Ile kosztuje naprawa skanera Zebra DS3608 / DS3678?',
-          answer: 'Koszty naprawy: wymiana okienka 100-350 zł, wymiana triggera 200-400 zł, wymiana flex cable silnika 200-400 zł, wymiana silnika SE4750 400-800 zł, wymiana SE4850 (Extended Range) 400-1100 zł, naprawa Bluetooth/płytka STB3678 250-500 zł, wymiana baterii DS3678 80-250 zł (DIY). Reset konfiguracji i firmware to 0 zł — można wykonać samodzielnie przez 123Scan. Diagnostyka w serwisie jest bezpłatna.'
+          answer: 'Koszty naprawy: wymiana okienka 100-350 zł, wymiana triggera 200-400 zł, wymiana flex cable silnika 200-400 zł, wymiana silnika SE4750 400-800 zł, wymiana SE4850 (Extended Range) 400-1100 zł, naprawa Bluetooth/płytka STB3678 250-500 zł, wymiana baterii DS3678 80-250 zł (DIY). Reset konfiguracji i firmware to 0 zł — można wykonać samodzielnie przez 123Scan. Diagnostyka w serwisie jest w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Jak zresetować skaner Zebra DS3608 do ustawień fabrycznych?',
@@ -37965,7 +37965,7 @@ Jeśli skaner jest po gwarancji i koszt naprawy jest nieopłacalny — rozważ z
       ]
     },
     content: `
-> **Szybka odpowiedź:** Skaner **Zebra DS3608** nie skanuje? **DS3678** traci połączenie z bazą? W **60% przypadków** to problem z **firmware lub konfiguracją** — rozwiążesz przez **aktualizację 123Scan** i ponowne parowanie z bazą STB3678. 4 długie niskie tony = **błąd transmisji** (sprawdź kabel). Niebieska LED + 6 pisków + wibracje na DS3678 = **bateria krytyczna** (natychmiast ładuj). Warianty: **SR** (do 1,5 m), **ER** (do 21 m), **HP** (OCR), **HD** (miniaturowe kody), **DP** (DPM). Koszt naprawy: od **0 zł** (konfiguracja) do **1100 zł** (wymiana silnika SE4850). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** Skaner **Zebra DS3608** nie skanuje? **DS3678** traci połączenie z bazą? W **60% przypadków** to problem z **firmware lub konfiguracją** — rozwiążesz przez **aktualizację 123Scan** i ponowne parowanie z bazą STB3678. 4 długie niskie tony = **błąd transmisji** (sprawdź kabel). Niebieska LED + 6 pisków + wibracje na DS3678 = **bateria krytyczna** (natychmiast ładuj). Warianty: **SR** (do 1,5 m), **ER** (do 21 m), **HP** (OCR), **HD** (miniaturowe kody), **DP** (DPM). Koszt naprawy: od **0 zł** (konfiguracja) do **1100 zł** (wymiana silnika SE4850). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — 10 najczęstszych usterek DS3608/DS3678
 
@@ -38988,7 +38988,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
 - [Zebra DS2208 i DS2278 — najczęstsze problemy i naprawa](/blog/zebra-ds2208-ds2278-problemy-naprawa-serwis)
 - [Zebra DS3608 i DS3678 — skanery przemysłowe: problemy i naprawa](/blog/zebra-ds3608-ds3678-skaner-przemyslowy-naprawa)
 
-> **Potrzebujesz pomocy?** [Zgłoś skaner do serwisu](/panel) — bezpłatna diagnostyka, wycena w 24h. Odbiór kurierem z całej Polski.
+> **Potrzebujesz pomocy?** [Zgłoś skaner do serwisu](/panel) — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), wycena w 24h. Odbiór kurierem z całej Polski.
 
 *Ostatnia aktualizacja: luty 2026*
 `
@@ -39058,7 +39058,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT610?',
-          answer: 'Koszt naprawy Zebra ZT610 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2390-2450 zł, głowicy 300dpi: 2660-2710 zł, głowicy 600dpi: 3360-3420 zł, naprawa mechanizmu: 350-700 zł, naprawa obcinacza: 250-450 zł, naprawa płyty głównej: 900-1600 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT610 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2390-2450 zł, głowicy 300dpi: 2660-2710 zł, głowicy 600dpi: 3360-3420 zł, naprawa mechanizmu: 350-700 zł, naprawa obcinacza: 250-450 zł, naprawa płyty głównej: 900-1600 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznaczają diody LED w drukarce Zebra ZT610?',
@@ -39099,7 +39099,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
       ]
     },
     content: `
-> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **PAPER OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **3420 zł** (głowica 600dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **PAPER OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **3420 zł** (głowica 600dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT610/ZT620 w pigułce
 
@@ -39565,7 +39565,7 @@ Przesuń paznokciem po powierzchni materiału:
 | Naprawa płyty głównej | 900-1 600 zł |
 | Naprawa/wymiana zasilacza | 350-600 zł |
 | Czyszczenie i konserwacja | 150-200 zł |
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
@@ -39581,7 +39581,7 @@ Przesuń paznokciem po powierzchni materiału:
 
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
@@ -39669,7 +39669,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT510?',
-          answer: 'Koszt naprawy Zebra ZT510 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2110-2130 zł, głowicy 300dpi: 2330-2350 zł, naprawa mechanizmu: 300-600 zł, naprawa obcinacza: 200-400 zł, naprawa płyty głównej: 800-1400 zł. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          answer: 'Koszt naprawy Zebra ZT510 zależy od usterki (ceny netto): wymiana głowicy 203dpi: 2110-2130 zł, głowicy 300dpi: 2330-2350 zł, naprawa mechanizmu: 300-600 zł, naprawa obcinacza: 200-400 zł, naprawa płyty głównej: 800-1400 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
           question: 'Co oznaczają diody LED w drukarce Zebra ZT510?',
@@ -39710,7 +39710,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       ]
     },
     content: `
-> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **PAPER OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **2350 zł** (głowica 300dpi). **Diagnostyka jest bezpłatna przy zleceniu naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **PAPER OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **2350 zł** (głowica 300dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT510 w pigułce
 
@@ -40111,7 +40111,7 @@ ZT510 obsługuje 6 trybów:
 | Naprawa płyty głównej | 800-1 400 zł |
 | Naprawa/wymiana zasilacza | 300-550 zł |
 | Czyszczenie i konserwacja | 120-180 zł |
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
@@ -40127,7 +40127,7 @@ ZT510 obsługuje 6 trybów:
 
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka przy zleceniu naprawy** (99 zł netto przy rezygnacji)
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra
@@ -40167,7 +40167,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
   {
     slug: 'serwis-terminala-zebra-tc501-problemy-diagnostyka-naprawa',
     title: 'Zebra TC501 — problemy, diagnostyka i naprawa [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy po terminalu Zebra TC501. Najczęstsze awarie, diagnostyka krok po kroku, cennik napraw, porównanie z TC53 i TC701. Kiedy naprawić, a kiedy wymienić? Bezpłatna diagnostyka.',
+    excerpt: 'Kompletny przewodnik serwisowy po terminalu Zebra TC501. Najczęstsze awarie, diagnostyka krok po kroku, cennik napraw, porównanie z TC53 i TC701. Kiedy naprawić, a kiedy wymienić? Diagnostyka w cenie naprawy.',
     coverImage: '/blog/zebra-tc501-problemy-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Terminal mobilny Zebra TC501 z narzędziami serwisowymi — diagnostyka i naprawa najczęstszych usterek',
     author: {
@@ -40182,7 +40182,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
     tags: ['TC501', 'serwis terminala zebra', 'naprawa TC501', 'diagnostyka TC501', 'troubleshooting', 'zebra tc501 problemy', 'wymiana ekranu TC501', 'bateria TC501', 'skaner TC501', 'wifi 7 TC501', 'android 15 TC501', 'TC501 vs TC53', 'TC501 vs TC701', 'bluetooth TC501'],
     seo: {
       metaTitle: 'Serwis Zebra TC501 — problemy, diagnostyka i naprawa [2026]',
-      metaDescription: 'Terminal Zebra TC501 nie działa? Diagnostyka LED, awarie ekranu, baterii, skanera, Wi-Fi 7, UHF RFID. Cennik napraw od 200 zł. TC501 vs TC53 vs TC701 — co wybrać? Bezpłatna diagnostyka.',
+      metaDescription: 'Terminal Zebra TC501 nie działa? Diagnostyka LED, awarie ekranu, baterii, skanera, Wi-Fi 7, UHF RFID. Cennik napraw od 200 zł. TC501 vs TC53 vs TC701 — co wybrać? Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis terminala zebra tc501',
         'naprawa zebra tc501',
@@ -40242,7 +40242,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Ile kosztuje naprawa terminala Zebra TC501?',
-          answer: 'Koszt naprawy Zebra TC501 zależy od usterki: wymiana ekranu dotykowego 6" LCD: 900-1400 zł netto, wymiana baterii PowerPrecision Plus: 200-450 zł, naprawa portu USB-C: 250-450 zł, naprawa skanera SR500/SR560/AC670: 400-700 zł, naprawa płyty głównej: 700-1200 zł. Diagnostyka jest bezpłatna.'
+          answer: 'Koszt naprawy Zebra TC501 zależy od usterki: wymiana ekranu dotykowego 6" LCD: 900-1400 zł netto, wymiana baterii PowerPrecision Plus: 200-450 zł, naprawa portu USB-C: 250-450 zł, naprawa skanera SR500/SR560/AC670: 400-700 zł, naprawa płyty głównej: 700-1200 zł. Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).'
         },
         {
           question: 'Jak zresetować terminal Zebra TC501?',
@@ -40270,12 +40270,12 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
         },
         {
           question: 'Jak długo trwa naprawa terminala TC501?',
-          answer: 'Standardowa naprawa TC501 trwa 3-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Diagnostyka bezpłatna, odbiór kurierem w całej Polsce.'
+          answer: 'Standardowa naprawa TC501 trwa 3-5 dni roboczych. Wymiana baterii: 1 dzień. Wymiana ekranu: 3-5 dni. Naprawa płyty głównej: 5-7 dni. Tryb express (24-48h) dostępny za dopłatą. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), odbiór kurierem w całej Polsce.'
         }
       ]
     },
     content: `
-> **Szybka odpowiedź:** **Zebra TC501** to najnowszy terminal mobilny Zebra z procesorem AI, Wi-Fi 7 i kamerą 50 MP — następca popularnego TC53. Jako nowe urządzenie (premiera 2025/2026) najczęstsze zgłoszenia dotyczą: **konfiguracji Wi-Fi 7** (tri-band), **problemów z Hot Swap baterii**, **ustawień skanera SR500/SR560/AC670** i **wbudowanego UHF RFID**. Koszt naprawy: od **200 zł** (bateria) do **1400 zł** (ekran). **Diagnostyka bezpłatna.**
+> **Szybka odpowiedź:** **Zebra TC501** to najnowszy terminal mobilny Zebra z procesorem AI, Wi-Fi 7 i kamerą 50 MP — następca popularnego TC53. Jako nowe urządzenie (premiera 2025/2026) najczęstsze zgłoszenia dotyczą: **konfiguracji Wi-Fi 7** (tri-band), **problemów z Hot Swap baterii**, **ustawień skanera SR500/SR560/AC670** i **wbudowanego UHF RFID**. Koszt naprawy: od **200 zł** (bateria) do **1400 zł** (ekran). **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji).
 
 ## TL;DR — Diagnostyka TC501 w pigułce
 
@@ -40676,7 +40676,7 @@ TC501 obsługuje **Bluetooth 6.0** z BLE Audio 5.3. Problemy z parowaniem skaner
 
 | Usługa | Koszt (netto) | Gwarancja |
 |--------|---------------|-----------|
-| **Diagnostyka** | **Bezpłatna** | — |
+| **Diagnostyka** | w cenie naprawy (przy rezygnacji 99 zł netto) | — |
 | Wymiana baterii standardowej | 200-350 zł | 6 mies. |
 | Wymiana baterii rozszerzonej | 300-450 zł | 6 mies. |
 | Wymiana ekranu (LCD + digitizer) | 900-1400 zł | 12 mies. |
@@ -40712,7 +40712,7 @@ TC501 jest nowym urządzeniem, więc naprawa prawie zawsze się opłaca. Orienta
 
 Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
-- ✅ **Bezpłatna diagnostyka** i wycena
+- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji) i wycena
 - ✅ **Odbiór kurierem** w całej Polsce
 - ✅ **Gwarancja** na naprawę
 - ✅ **Oryginalne części** Zebra

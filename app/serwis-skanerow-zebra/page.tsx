@@ -55,7 +55,7 @@ const scannerArticles = blogPosts
 const faq = [
   {
     question: 'Ile kosztuje naprawa skanera Zebra?',
-    answer: 'Koszt naprawy skanera zależy od rodzaju usterki. Naprawa modułu skanującego to 300-800 zł, wymiana okna skanera 100-300 zł, naprawa przycisku/spustu 200-400 zł, naprawa Bluetooth 250-500 zł. Diagnostyka bezpłatna przy akceptacji naprawy.'
+    answer: 'Koszt naprawy skanera zależy od rodzaju usterki. Naprawa modułu skanującego to 300-800 zł, wymiana okna skanera 100-300 zł, naprawa przycisku/spustu 200-400 zł, naprawa Bluetooth 250-500 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).'
   },
   {
     question: 'Czy naprawiacie skanery Bluetooth Zebra?',
@@ -360,7 +360,7 @@ export default function SkaneryPage() {
               Cennik orientacyjny
             </h2>
             <p className="text-sm text-gray-600 text-center mb-6">
-              Dokładna wycena po bezpłatnej diagnostyce
+              Dokładna wycena po diagnostyce. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">

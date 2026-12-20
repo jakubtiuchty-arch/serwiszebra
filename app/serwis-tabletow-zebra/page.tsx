@@ -358,7 +358,7 @@ export default function TabletyPage() {
               Cennik orientacyjny
             </h2>
             <p className="text-sm text-gray-600 text-center mb-6">
-              Dokładna wycena po bezpłatnej diagnostyce
+              Dokładna wycena po diagnostyce. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji)
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">

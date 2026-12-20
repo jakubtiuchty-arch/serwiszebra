@@ -192,7 +192,7 @@ export default function HowItWorksCity({ cityName, cityNameLocative, deliveryTim
                 {[
                   { icon: Eye, label: 'Status na żywo' },
                   { icon: MessageSquare, label: 'Chat z serwisem' },
-                  { icon: Truck, label: 'Darmowa logistyka' },
+                  { icon: Truck, label: 'Odbiór kurierem' },
                   { icon: FileText, label: 'Historia napraw' },
                   { icon: BarChart3, label: 'Analityka' },
                   { icon: CreditCard, label: 'Szybka płatność' },

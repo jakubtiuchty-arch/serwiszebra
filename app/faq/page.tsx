@@ -40,7 +40,7 @@ const faqItems: FAQItem[] = [
   },
   {
     question: 'Czy diagnostyka jest płatna?',
-    answer: 'Diagnostyka jest BEZPŁATNA, jeśli zdecydujesz się na naprawę urządzenia. W przypadku rezygnacji z naprawy po otrzymaniu wyceny, pobieramy opłatę diagnostyczną w wysokości 99 zł netto.',
+    answer: 'Diagnostyka jest w cenie naprawy, jeśli zdecydujesz się na naprawę urządzenia. W przypadku rezygnacji z naprawy po otrzymaniu wyceny, pobieramy opłatę diagnostyczną w wysokości 99 zł netto.',
     category: 'ogolne'
   },
   {
@@ -126,7 +126,7 @@ const faqItems: FAQItem[] = [
   },
   {
     question: 'Ile kosztuje naprawa skanera Zebra?',
-    answer: 'Koszty naprawy skanerów: naprawa modułu skanującego 300-800 zł, wymiana okna skanera 100-300 zł, naprawa przycisku/spustu 200-400 zł, naprawa Bluetooth 250-450 zł. Czyszczenie optyki to 89-189 zł. Diagnostyka bezpłatna przy naprawie.',
+    answer: 'Koszty naprawy skanerów: naprawa modułu skanującego 300-800 zł, wymiana okna skanera 100-300 zł, naprawa przycisku/spustu 200-400 zł, naprawa Bluetooth 250-450 zł. Czyszczenie optyki to 89-189 zł. Diagnostyka w cenie naprawy (99 zł netto przy rezygnacji).',
     category: 'skanery'
   },
 

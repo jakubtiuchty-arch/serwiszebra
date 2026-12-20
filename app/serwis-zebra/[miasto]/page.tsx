@@ -40,7 +40,7 @@ const citiesData: Record<string, {
     slug: 'warszawa',
     deliveryTime: '24h',
     metaTitle: 'Serwis Zebra Warszawa – Naprawa, Kurier 24h',
-    metaDescription: 'Serwis Zebra w Warszawie. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Warszawie. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Warszawy i okolic',
     introText: 'Obsługujemy firmy z Warszawy i całego Mazowsza. Kurier odbierze Twoje urządzenie w ciągu 24 godzin – bez wychodzenia z biura.',
     lat: 52.2297,
@@ -53,7 +53,7 @@ const citiesData: Record<string, {
     slug: 'krakow',
     deliveryTime: '24h',
     metaTitle: 'Serwis Zebra Kraków – Naprawa, Kurier 24h',
-    metaDescription: 'Serwis Zebra w Krakowie. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Krakowie. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Krakowa i okolic',
     introText: 'Obsługujemy firmy z Krakowa i całej Małopolski. Kurier odbierze Twoje urządzenie w ciągu 24 godzin – bez wychodzenia z biura.',
     lat: 50.0647,
@@ -66,7 +66,7 @@ const citiesData: Record<string, {
     slug: 'wroclaw',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Wrocław – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra we Wrocławiu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra we Wrocławiu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Wrocławia i okolic',
     introText: 'Obsługujemy firmy z Wrocławia i całego Dolnego Śląska. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 51.1079,
@@ -79,7 +79,7 @@ const citiesData: Record<string, {
     slug: 'poznan',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Poznań – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Poznaniu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Poznaniu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Poznania i okolic',
     introText: 'Obsługujemy firmy z Poznania i całej Wielkopolski. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 52.4064,
@@ -118,7 +118,7 @@ const citiesData: Record<string, {
     slug: 'lodz',
     deliveryTime: '24h',
     metaTitle: 'Serwis Zebra Łódź – Naprawa, Kurier 24h',
-    metaDescription: 'Serwis Zebra w Łodzi. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Łodzi. Kurier 24h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Łodzi i okolic',
     introText: 'Obsługujemy firmy z Łodzi i całego województwa łódzkiego. Kurier odbierze Twoje urządzenie w ciągu 24 godzin – bez wychodzenia z biura.',
     lat: 51.7592,
@@ -131,7 +131,7 @@ const citiesData: Record<string, {
     slug: 'szczecin',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Szczecin – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Szczecinie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Szczecinie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm ze Szczecina i okolic',
     introText: 'Obsługujemy firmy ze Szczecina i całego Pomorza Zachodniego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 53.4285,
@@ -144,7 +144,7 @@ const citiesData: Record<string, {
     slug: 'bydgoszcz',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Bydgoszcz – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Bydgoszczy. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Bydgoszczy. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Bydgoszczy i okolic',
     introText: 'Obsługujemy firmy z Bydgoszczy, Torunia i całego Kujawsko-Pomorskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin.',
     lat: 53.1235,
@@ -157,7 +157,7 @@ const citiesData: Record<string, {
     slug: 'lublin',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Lublin – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Lublinie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Lublinie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Lublina i okolic',
     introText: 'Obsługujemy firmy z Lublina i całego województwa lubelskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 51.2465,
@@ -170,7 +170,7 @@ const citiesData: Record<string, {
     slug: 'bialystok',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Białystok – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Białymstoku. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Białymstoku. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Białegostoku i okolic',
     introText: 'Obsługujemy firmy z Białegostoku i całego Podlasia. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 53.1325,
@@ -183,7 +183,7 @@ const citiesData: Record<string, {
     slug: 'rzeszow',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Rzeszów – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Rzeszowie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Rzeszowie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Rzeszowa i Doliny Lotniczej',
     introText: 'Obsługujemy firmy z Rzeszowa, Doliny Lotniczej i całego Podkarpacia. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin.',
     lat: 50.0412,
@@ -196,7 +196,7 @@ const citiesData: Record<string, {
     slug: 'torun',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Toruń – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Toruniu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Toruniu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Torunia i okolic',
     introText: 'Obsługujemy firmy z Torunia, Bydgoszczy i całego Kujawsko-Pomorskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin.',
     lat: 53.0138,
@@ -209,7 +209,7 @@ const citiesData: Record<string, {
     slug: 'kielce',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Kielce – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Kielcach. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Kielcach. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Kielc i okolic',
     introText: 'Obsługujemy firmy z Kielc i całego województwa świętokrzyskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 50.8661,
@@ -222,7 +222,7 @@ const citiesData: Record<string, {
     slug: 'olsztyn',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Olsztyn – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Olsztynie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Olsztynie. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Olsztyna i okolic',
     introText: 'Obsługujemy firmy z Olsztyna i całej Warmii i Mazur. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 53.7784,
@@ -235,7 +235,7 @@ const citiesData: Record<string, {
     slug: 'opole',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Opole – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Opolu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Opolu. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis urządzeń Zebra dla firm z Opola i okolic',
     introText: 'Obsługujemy firmy z Opola i całego Opolskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin – bez wychodzenia z biura.',
     lat: 50.6751,
@@ -248,7 +248,7 @@ const citiesData: Record<string, {
     slug: 'zielona-gora',
     deliveryTime: '24-48h',
     metaTitle: 'Serwis Zebra Zielona Góra – Naprawa, Kurier 24-48h',
-    metaDescription: 'Serwis Zebra w Zielonej Górze. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, bezpłatna diagnostyka przy naprawie. Drukarki, terminale, skanery.',
+    metaDescription: 'Serwis Zebra w Zielonej Górze. Kurier 24-48h, naprawa 5–7 dni, 12 mies. gwarancji, diagnostyka w cenie naprawy. Drukarki, terminale, skanery.',
     heroText: 'Profesjonalny serwis Zebra dla firm z Zielonej Góry i okolic',
     introText: 'Obsługujemy firmy z Zielonej Góry, Gorzowa Wielkopolskiego i całego Lubuskiego. Kurier odbierze Twoje urządzenie w ciągu 24-48 godzin.',
     lat: 51.9356,
@@ -337,7 +337,7 @@ function getFAQ(cityNameLocative: string, region: string) {
   return [
     {
       question: `Ile kosztuje naprawa drukarki Zebra w ${cityNameLocative}?`,
-      answer: `Ceny napraw zależą od typu usterki. Orientacyjnie: wymiana głowicy od 510 do ok. 3000 zł (głowice 203 dpi; 300 i 600 dpi są droższe), naprawa mechanizmu od 150 do 1200 zł netto, zależnie od modelu (w drukarkach kart: głowica 580–1500 zł, mechanizm 350–850 zł). Diagnostyka jest bezpłatna przy zleceniu naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Obsługujemy firmy ${wMiescie(cityNameLocative)} i z całego ${region}.`
+      answer: `Ceny napraw zależą od typu usterki. Orientacyjnie: wymiana głowicy od 510 do ok. 3000 zł (głowice 203 dpi; 300 i 600 dpi są droższe), naprawa mechanizmu od 150 do 1200 zł netto, zależnie od modelu (w drukarkach kart: głowica 580–1500 zł, mechanizm 350–850 zł). Diagnostyka jest w cenie naprawy. Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Obsługujemy firmy ${wMiescie(cityNameLocative)} i z całego ${region}.`
     },
     {
       question: `Jak długo trwa naprawa urządzenia Zebra?`,
@@ -624,7 +624,7 @@ export default async function CityServicePage({ params }: { params: { miasto: st
               <p>
                 Cały proces serwisowy jest maksymalnie uproszczony: wypełniasz <Link href="/#formularz" className="text-blue-600 hover:underline">formularz zgłoszeniowy online</Link>, 
                 kurier odbiera urządzenie z Twojego adresu w {city.nameLocative} w ciągu {city.deliveryTime}, 
-                przeprowadzamy diagnostykę (bezpłatną przy zleceniu naprawy), a po Twojej akceptacji wyceny – naprawiamy i odsyłamy sprzęt. 
+                przeprowadzamy diagnostykę (w cenie naprawy), a po Twojej akceptacji wyceny – naprawiamy i odsyłamy sprzęt. 
                 Na wszystkie naprawy udzielamy <strong>12 miesięcy gwarancji</strong>.
               </p>
               <p className="mt-3">
@@ -639,7 +639,7 @@ export default async function CityServicePage({ params }: { params: { miasto: st
                 <li><strong>Autoryzowany serwis</strong> – oficjalny partner Zebra Technologies</li>
                 <li><strong>Oryginalne części</strong> – gwarancja jakości i trwałości</li>
                 <li><strong>Szybka realizacja</strong> – standardowo 5–7 dni roboczych</li>
-                <li><strong>Bezpłatna diagnostyka przy zleceniu naprawy</strong> – przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto</li>
+                <li><strong>Diagnostyka w cenie naprawy</strong> – przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto</li>
                 <li><strong>Odbiór kurierem</strong> – kurier odbiera sprzęt i odwozi go po naprawie</li>
               </ul>
 
@@ -779,7 +779,7 @@ export default async function CityServicePage({ params }: { params: { miasto: st
               Cennik orientacyjny
             </h2>
             <p className="text-sm text-gray-600 text-center mb-6">
-              Dokładna wycena po diagnostyce. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+              Dokładna wycena po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">

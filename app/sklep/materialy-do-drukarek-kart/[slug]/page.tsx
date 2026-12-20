@@ -209,7 +209,7 @@ export default async function Page({ params }: { params: { slug: string } }) {
         <div className="p-4 sm:p-5 bg-white rounded-xl border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
           <div className="text-center sm:text-left">
             <p className="text-sm sm:text-base font-medium text-gray-900">Pomoc w doborze taśmy lub kart?</p>
-            <p className="text-xs sm:text-sm text-gray-500">Zadzwoń – doradzimy bezpłatnie</p>
+            <p className="text-xs sm:text-sm text-gray-500">Zadzwoń – doradzimy</p>
           </div>
           <a href="tel:+48601619898" className="flex items-center gap-2 bg-gray-100 text-gray-900 px-4 sm:px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-gray-200 transition-colors border border-gray-200">
             <Phone className="w-4 h-4 text-blue-600" />

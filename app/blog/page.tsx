@@ -874,7 +874,7 @@ function BlogLista({ parametry }: { parametry: { get(nazwa: string): string | nu
             Potrzebujesz pomocy z urządzeniem Zebra?
           </h2>
           <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
-            Skorzystaj z naszego darmowego czatu AI lub wyślij zgłoszenie serwisowe. 
+            Skorzystaj z naszego czatu AI lub wyślij zgłoszenie serwisowe. 
             Jesteśmy autoryzowanym partnerem Zebra.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

@@ -1508,7 +1508,7 @@ export default async function ShopCategoryPage({ params }: { params: { slug: str
             <div className="p-4 sm:p-5 bg-white rounded-xl border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
               <div className="text-center sm:text-left">
                 <p className="text-sm sm:text-base font-medium text-gray-900">Pomoc w doborze części?</p>
-                <p className="text-xs sm:text-sm text-gray-500">Zadzwoń – doradzimy bezpłatnie</p>
+                <p className="text-xs sm:text-sm text-gray-500">Zadzwoń – doradzimy</p>
               </div>
               <a
                 href="tel:+48601619898"

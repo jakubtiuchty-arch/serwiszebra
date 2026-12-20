@@ -111,7 +111,7 @@ const cennik = [
   { usluga: 'Naprawa mechanizmu', cena: '350–850 zł' },
   { usluga: 'Konserwacja', cena: '199 zł' },
   { usluga: 'Tryb ekspresowy (24–48 h)', cena: '299 zł' },
-  { usluga: 'Diagnostyka', cena: 'bezpłatna*' },
+  { usluga: 'Diagnostyka', cena: 'w cenie naprawy*' },
 ]
 
 const wysylka = [
@@ -441,7 +441,7 @@ export default function SerwisDrukarekKartPage() {
                 Ceny dotyczą drukarek kart Zebra i są cenami netto. Dokładną cenę podajemy po diagnostyce. Naprawę rozpoczynamy po akceptacji wyceny.
               </p>
               <p className="text-xs text-gray-500 leading-relaxed">
-                * Diagnostyka jest bezpłatna przy zleceniu naprawy w naszym serwisie. Przy rezygnacji z naprawy koszt diagnostyki wynosi 99,00 zł netto.
+                * Diagnostyka jest w cenie naprawy wykonanej w naszym serwisie. Przy rezygnacji z naprawy koszt diagnostyki wynosi 99,00 zł netto.
               </p>
             </div>
             <table className="w-full text-sm sm:text-base border-t border-gray-200">
@@ -449,7 +449,7 @@ export default function SerwisDrukarekKartPage() {
                 {cennik.map((c) => (
                   <tr key={c.usluga} className="border-b border-gray-200">
                     <td className="py-3 pr-4 text-gray-700">{c.usluga}</td>
-                    <td className={`py-3 text-right font-semibold ${c.cena.startsWith('bezpłatna') ? 'text-[#6B8A00]' : 'text-gray-900'}`}>{c.cena}</td>
+                    <td className={`py-3 text-right font-semibold ${c.cena.startsWith('w cenie') ? 'text-[#6B8A00]' : 'text-gray-900'}`}>{c.cena}</td>
                   </tr>
                 ))}
               </tbody>
