@@ -758,7 +758,7 @@ export default function BlogPostPage({
               Potrzebujesz pomocy z urządzeniem Zebra?
             </h2>
             <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
-              Skorzystaj z darmowej diagnostyki AI lub wyślij zgłoszenie serwisowe.
+              Skorzystaj z diagnostyki AI lub wyślij zgłoszenie serwisowe.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

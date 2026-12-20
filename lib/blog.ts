@@ -32161,7 +32161,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
   {
     slug: 'serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZT231/ZT231R - diagnostyka i naprawa [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy dla drukarki przemysłowej Zebra ZT231 i ZT231R (RFID). Diagnostyka 5 diod LED, schematy naprawcze krok po kroku, kalibracja czujników, regulacja docisku głowicy, diagnostyka sieci. Cennik napraw ZT231. Bezpłatna diagnostyka przy zleceniu naprawy.',
+    excerpt: 'Kompletny przewodnik serwisowy dla drukarki przemysłowej Zebra ZT231 i ZT231R (RFID). Diagnostyka 5 diod LED, schematy naprawcze krok po kroku, kalibracja czujników, regulacja docisku głowicy, diagnostyka sieci. Cennik napraw ZT231, diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarki przemysłowej Zebra ZT231 ZT231R RFID - profesjonalna diagnostyka i naprawa z wymianą głowicy, kalibracją sensorów i naprawą sieci',
     filmy: [
@@ -32324,7 +32324,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-08',
-    updatedAt: '2026-12-20', // 17 filmów o usterkach ZT231 i ZT231R
+    updatedAt: '2026-12-20', // 17 filmów o usterkach ZT231 i ZT231R; diagnostyka w cenie naprawy
     readingTime: 22,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -32332,7 +32332,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
     tags: ['ZT231', 'ZT231R', 'RFID', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT231', 'diagnostyka', 'drukarka etykiet', 'ZT230', 'kalibracja', 'etykiety logistyczne', 'Ethernet', 'WiFi', 'ZPL'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT231/ZT231R - diagnostyka i naprawa [2026]',
-      metaDescription: 'Zebra ZT231 nie drukuje? Diody LED, kalibracja czujników, błędy MEDIA OUT, RIBBON IN/OUT, HEAD OPEN. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Zebra ZT231 nie drukuje? Diody LED, kalibracja czujników, błędy MEDIA OUT, RIBBON IN/OUT, HEAD OPEN. Cennik napraw, diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zt231', 'serwis drukarki zebra zt231r', 'serwis zebra zt231',
         'naprawa zebra zt231', 'naprawa zt231', 'naprawa zt231r', 'naprawa drukarki przemysłowej zebra',
@@ -32364,7 +32364,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
       faqSchema: [
         {
           question: 'Drukarka Zebra ZT231 nie włącza się — co zrobić?',
-          answer: 'Sprawdź podłączenie do zasilania i pozycję włącznika. Jeśli drukarka nie reaguje: zweryfikuj kabel zasilający, sprawdź czy panel sterowania jest poprawnie podłączony, sprawdź zasilacz i kable MLB. Jeśli to nie pomoże — konieczna jest wymiana panelu sterowania, zasilacza lub płyty głównej (MLB). Diagnostyka w serwisie (bezpłatna przy zleceniu naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
+          answer: 'Sprawdź podłączenie do zasilania i pozycję włącznika. Jeśli drukarka nie reaguje: zweryfikuj kabel zasilający, sprawdź czy panel sterowania jest poprawnie podłączony, sprawdź zasilacz i kable MLB. Jeśli to nie pomoże — konieczna jest wymiana panelu sterowania, zasilacza lub płyty głównej (MLB). Diagnostyka w serwisie (w cenie naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
         },
         {
           question: 'Co oznaczają diody STATUS i SUPPLIES na drukarce Zebra ZT231?',
@@ -32376,7 +32376,7 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT231?',
-          answer: 'Cennik napraw ZT231: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 800 zł, naprawa gilotyny — od 400 zł, naprawa modułu RFID — od 600 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT231: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 800 zł, naprawa gilotyny — od 400 zł, naprawa modułu RFID — od 600 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT231 do ustawień fabrycznych?',
@@ -33092,14 +33092,14 @@ Weryfikacja połączenia z komputerem:
 - Wymiana zębatek i pasków napędu
 - Regulacja pozycji wałka dociskowego (wymaga narzędzi)
 
-> **[Zgłoś naprawę drukarki Zebra ZT231](https://www.serwis-zebry.pl/#formularz)** — bezpłatna diagnostyka przy zleceniu naprawy (99 zł netto przy rezygnacji), odbiór kurierem z całej Polski. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu.
+> **[Zgłoś naprawę drukarki Zebra ZT231](https://www.serwis-zebry.pl/#formularz)** — diagnostyka w cenie naprawy (99 zł netto przy rezygnacji), odbiór kurierem z całej Polski. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu.
 
 ---
 
 ## Cennik napraw ZT231
 | Usługa | Cena od |
 |--------|---------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 | Czyszczenie i konserwacja | 200 zł |
 | Kalibracja sensorów | 150 zł |
 | Regulacja docisku głowicy | 150 zł |

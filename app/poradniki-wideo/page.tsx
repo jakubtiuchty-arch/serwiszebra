@@ -1190,7 +1190,7 @@ export default function VideoTutorialsPage() {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             name: 'Poradniki wideo Zebra - Kalibracja, konfiguracja, naprawa',
-            description: 'Darmowe poradniki wideo do drukarek Zebra od autoryzowanego serwisu',
+            description: 'Poradniki wideo do drukarek Zebra od autoryzowanego serwisu',
             numberOfItems: videos.length,
             itemListElement: videos.map((video, idx) => ({
               '@type': 'VideoObject',
@@ -1375,10 +1375,6 @@ export default function VideoTutorialsPage() {
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white">3</div>
                 <div className="text-[10px] sm:text-xs text-slate-400">Kategorie</div>
               </div>
-              <div className="text-center">
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white">∞</div>
-                <div className="text-[10px] sm:text-xs text-slate-400">Darmowe</div>
-              </div>
             </div>
           </div>
         </section>
@@ -1451,7 +1447,7 @@ export default function VideoTutorialsPage() {
         <section className="py-8 sm:py-12 bg-white border-t border-gray-200">
           <div className="max-w-4xl mx-auto px-4">
             <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 text-center">
-              Darmowe poradniki wideo do urządzeń Zebra
+              Poradniki wideo do urządzeń Zebra
             </h2>
             
             <div className="prose prose-sm sm:prose max-w-none text-gray-600">
@@ -1509,7 +1505,7 @@ export default function VideoTutorialsPage() {
               </div>
               
               <p className="mb-4">
-                Wszystkie poradniki są <strong>całkowicie darmowe</strong> i dostępne bez rejestracji. 
+                Wszystkie poradniki obejrzysz <strong>bez rejestracji</strong>. 
                 Filmy dotyczą najpopularniejszych modeli: drukarki <strong>ZD220, ZD230, ZD421, ZT410</strong>, 
                 terminale <strong>TC52, TC72, MC3300</strong>, skanery <strong>DS2208, DS3678</strong> 
                 i tablety <strong>ET40, ET45</strong>. Regularnie dodajemy nowe materiały!

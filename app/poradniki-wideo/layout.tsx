@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Poradniki wideo Zebra – Kalibracja, naprawa',
-  description: 'Darmowe poradniki wideo Zebra: kalibracja, wymiana głowicy, konfiguracja sieci. Drukarki, terminale, skanery krok po kroku.',
+  description: 'Poradniki wideo Zebra: kalibracja, wymiana głowicy, konfiguracja sieci. Drukarki, terminale, skanery krok po kroku.',
   keywords: [
     // Główne frazy
     'poradniki wideo zebra',
@@ -163,7 +163,6 @@ export const metadata: Metadata = {
     'oficjalne instrukcje zebra',
     
     // Ogólne
-    'darmowe poradniki zebra',
     'nauka obsługi urządzeń zebra',
     'samodzielna naprawa zebra',
     'konserwacja urządzeń zebra',
@@ -178,7 +177,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Poradniki wideo Zebra - Kalibracja, konfiguracja, naprawa',
-    description: 'Darmowe poradniki wideo do drukarek Zebra. Kalibracja, wymiana głowicy, konfiguracja sieci. Instrukcje od autoryzowanego serwisu.',
+    description: 'Poradniki wideo do drukarek Zebra. Kalibracja, wymiana głowicy, konfiguracja sieci. Instrukcje od autoryzowanego serwisu.',
     url: 'https://www.serwis-zebry.pl/poradniki-wideo',
     type: 'website',
     siteName: 'TAKMA - Autoryzowany Serwis Zebra',
@@ -195,7 +194,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Poradniki wideo Zebra - Kalibracja, konfiguracja, naprawa',
-    description: 'Darmowe poradniki wideo do drukarek Zebra od autoryzowanego serwisu.',
+    description: 'Poradniki wideo do drukarek Zebra od autoryzowanego serwisu.',
     images: ['https://www.serwis-zebry.pl/zd220_zd230_odlejak_yt.jpeg'],
   },
 }
