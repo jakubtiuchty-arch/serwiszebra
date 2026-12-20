@@ -3,73 +3,73 @@
 Czy skaner nie czyta kodów z twojej drukarki Zebra ZT111?
 
 2
-00:00:04,300 --> 00:00:05,904
+00:00:04,300 --> 00:00:05,899
 Obejrzyj etykietę z bliska.
 
 3
-00:00:05,954 --> 00:00:07,925
+00:00:05,949 --> 00:00:07,914
 Kreski są grube, a litery zalane?
 
 4
-00:00:07,975 --> 00:00:09,150
+00:00:07,964 --> 00:00:09,136
 Druk jest za ciemny.
 
 5
-00:00:09,800 --> 00:00:11,824
+00:00:09,800 --> 00:00:11,815
 Kreski są poszarpane i mają dziury?
 
 6
-00:00:11,874 --> 00:00:12,950
+00:00:11,865 --> 00:00:12,936
 Druk jest za jasny.
 
 7
-00:00:13,800 --> 00:00:16,228
+00:00:13,800 --> 00:00:16,653
 Najlepsze ustawienie pokaże ci sama drukarka.
 
 8
-00:00:16,278 --> 00:00:18,210
+00:00:16,703 --> 00:00:18,976
 Wyłącz ją, przytrzymaj FEED i włącz.
 
 9
-00:00:18,800 --> 00:00:21,402
+00:00:19,800 --> 00:00:22,392
 Wydrukuje serię etykiet, od jasnych do ciemnych.
 
 10
-00:00:21,452 --> 00:00:23,170
+00:00:22,442 --> 00:00:24,154
 Zeskanuj je i wybierz najlepszą.
 
 11
-00:00:23,800 --> 00:00:26,768
+00:00:24,800 --> 00:00:27,758
 Na etykiecie jest poprawka temperatury, na przykład plus dwa.
 
 12
-00:00:26,818 --> 00:00:28,500
+00:00:27,808 --> 00:00:29,484
 Wpisz ją w ustawieniach sterownika.
 
 13
-00:00:29,300 --> 00:00:32,940
+00:00:30,300 --> 00:00:33,936
 Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
 
 14
-00:00:33,800 --> 00:00:34,691
+00:00:34,800 --> 00:00:35,682
 Skaner pika?
 
 15
-00:00:34,741 --> 00:00:35,240
+00:00:35,732 --> 00:00:36,226
 Gotowe.
 
 16
-00:00:35,800 --> 00:00:37,398
+00:00:36,800 --> 00:00:38,407
 Kod dalej się nie skanuje?
 
 17
-00:00:37,448 --> 00:00:38,920
+00:00:38,457 --> 00:00:39,936
 Głowica może być zużyta.
 
 18
-00:00:38,970 --> 00:00:41,075
+00:00:39,986 --> 00:00:42,102
 Zgłoś drukarkę na serwis-zebry.pl.
 
 19
-00:00:41,125 --> 00:00:42,280
+00:00:42,152 --> 00:00:43,313
 Link masz w opisie.

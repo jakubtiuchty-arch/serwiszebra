@@ -1,17 +1,17 @@
 1
-00:00:00,000 --> 00:00:04,320
-Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”?
+00:00:00,000 --> 00:00:05,064
+Czy twoja Zebra ZT231 pokazuje komunikat „Head Identification Failed”?
 
 2
-00:00:05,300 --> 00:00:07,073
+00:00:05,800 --> 00:00:07,569
 Drukarka nie rozpoznaje głowicy.
 
 3
-00:00:07,123 --> 00:00:09,010
+00:00:07,619 --> 00:00:09,502
 Uważa, że to nie jest część Zebry.
 
 4
-00:00:09,800 --> 00:00:12,760
+00:00:10,300 --> 00:00:13,244
 Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
 
 5
@@ -19,49 +19,49 @@ Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
 Komunikat wraca?
 
 6
-00:00:14,641 --> 00:00:16,957
+00:00:14,641 --> 00:00:16,956
 Sprawdź, czy ktoś ostatnio wymieniał głowicę.
 
 7
-00:00:17,007 --> 00:00:19,060
+00:00:17,006 --> 00:00:19,058
 Potrzebna jest oryginalna głowica Zebry.
 
 8
-00:00:19,800 --> 00:00:22,030
+00:00:19,800 --> 00:00:22,022
 Są dwie wersje: 203 i 300 dpi.
 
 9
-00:00:22,080 --> 00:00:23,930
+00:00:22,072 --> 00:00:23,916
 Weź taką samą, jaka była.
 
 10
-00:00:24,800 --> 00:00:26,074
+00:00:24,800 --> 00:00:26,208
 Głowica jest oryginalna?
 
 11
-00:00:26,124 --> 00:00:27,453
+00:00:26,258 --> 00:00:27,726
 Winny bywa też jej kabel.
 
 12
-00:00:27,503 --> 00:00:31,700
-Luźny albo uszkodzony daje błędy „Head Under Temp” i „Head Thermistor Fault”.
+00:00:27,776 --> 00:00:32,646
+Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.
 
 13
-00:00:32,300 --> 00:00:34,667
+00:00:33,300 --> 00:00:35,658
 Nie ma komunikatu, ale STATUS miga na czerwono?
 
 14
-00:00:34,717 --> 00:00:36,930
+00:00:35,708 --> 00:00:37,913
 Drukarka nie może odczytać, jaka to głowica.
 
 15
-00:00:37,800 --> 00:00:39,995
+00:00:38,800 --> 00:00:41,009
 Głowicę i kabel wymienisz w serwisie.
 
 16
-00:00:40,045 --> 00:00:42,057
+00:00:41,059 --> 00:00:43,086
 Zgłoś drukarkę na serwis-zebry.pl.
 
 17
-00:00:42,107 --> 00:00:43,210
+00:00:43,136 --> 00:00:44,246
 Link masz w opisie.

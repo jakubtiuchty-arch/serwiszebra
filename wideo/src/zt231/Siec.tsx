@@ -379,7 +379,7 @@ const siec = (B: Budowa): Koniec => {
 
   // ═════ 2 (ZT231). Adres na ekranie, zakładka Printer Info ═════
   const sD = S(nDio)
-  const netD = T(nDio, 'netłork')
+  const netD = T(nDio, 'sieci')
   const gas = T(nDio, 'nie')
   const czu = T(nDio, 'nie', 2)
   const sK = S(nKab)
@@ -426,7 +426,7 @@ const siec = (B: Budowa): Koniec => {
   let dodatek: ((d: Drukarka, t: number) => void) | undefined // mały licznik obok ekranu (tylko ZT231)
   if (!z) {
     const ekr = T(2, 'ekranie')
-    TAP = T(2, 'info') + 0.02
+    TAP = T(2, 'informacjami') + 0.02
     const zer = T(2, 'same')
     const dos = T(2, 'dostała')
     k2 = [
@@ -509,7 +509,7 @@ const siec = (B: Budowa): Koniec => {
   const ustK = (c: Kadr, t: number) => jasno({ ...cien(c), tlo: tloD(t), klucz: c.poz[2] < 0 ? [-30, 46, -40] : [18, 46, 38], cienR: c.poz[2] < 0 ? 46 : cien(c).cienR, cienCel: c.poz[2] < 0 ? [-24, 6, -26] : cien(c).cienCel })
   if (!z) B.ujecie({ od: s2 - 0.06, krag: { p: H.EKR, dl: 0.38 }, poza: (d, t) => { const c = p2(d, t); return { kadr: c, ust: ustK(c, t) } } })
   else B.ujecie({ od: s2, krag: { p: NET, dl: 0.36 }, poza: (d, t) => { const c = p2(d, t); return { kadr: c, ust: ustK(c, t) } } })
-  B.podpis('NETWORK', NET, netD + 0.08, gas - 0.12, 420, 190)
+  B.podpis('NETWORK', NET, netD - 0.12, gas - 0.12, 420, 190)
   B.podpis('nie świeci', NET, gas - 0.04, czu - 0.1, 420, 190)
   B.napis('nie czuje kabla', czu - 0.02, sK - 0.12, { x: 1480, y: 860 })
   B.napis('z obu stron', T(nKab, 'obu') - 0.04, T(nKab, 'gniazdo') - 0.08)
@@ -590,7 +590,7 @@ const siec = (B: Budowa): Koniec => {
     B.dz('uderzenie', RES + 0.98, 0.7)
     // ═════ ZT111 5. Włączenie z przytrzymanymi CANCEL i PAUSE; bęben liczy kroki ═════
     const wyl = T(5, 'wyłącz') + 0.1
-    const hold = T(5, 'kancel') - 0.06
+    const hold = T(5, 'anulowania') - 0.06
     const wl = T(5, 'włącz') + 0.1
     const s6 = S(6)
     const b5 = s6 - 0.02
@@ -643,7 +643,7 @@ const siec = (B: Budowa): Koniec => {
     B.napis('sprawdź adres', T(6, 'sprawdź') - 0.02, HOLD - 0.16, { x: 1440, y: 240 })
     B.napis('FEED + CANCEL, 2 sekundy', HOLD - 0.02, PUSC + 0.06, { x: 1440, y: 240, rozm: 56 })
     B.napis('druga etykieta', T(6, 'drugiej') - 0.04, T(6, 'adres', 2) - 0.12, { x: 1590, y: 540 })
-    B.napis('adres IP', T(6, 'adres', 2) - 0.02, s7 - 0.02, { x: 1590, y: 540 })
+    B.napis('adres IP', T(6, 'zobaczysz') + 0.18, s7 - 0.02, { x: 1590, y: 540 })
     B.dz('guziki', HOLD, 1)
     B.dz('licznik', HOLD + 0.95, 0.6)
     B.dz('licznik', HOLD + 1.95, 0.6)
@@ -682,18 +682,18 @@ const siec = (B: Budowa): Koniec => {
     B.dz('szum', NOW + 0.2, 0.5)
   } else {
     // ═════ ZT231 5b–7. Ekrany na wielkim bębnie; obok bębny adresu ═════
-    const kon = T(5, 'konekszyn')
-    const nets = T(5, 'netłorks')
+    const kon = T(5, 'połączenie')
+    const nets = T(5, 'sieci', 2)
     const res = T(5, 'reset')
-    const TAK = T(5, 'netłork', 2) + 0.26
+    const TAK = T(5, 'sieci', 3) + 0.26
     const s6 = S(6)
     const sta = T(6, 'stałego')
     const ust = T(6, 'ustaw')
-    const pip = T(6, 'łajerd')
-    const per = T(6, 'permanent') + 0.1
+    const pip = T(6, 'protokół')
+    const per = T(6, 'stały') + 0.1
     const wpi = T(6, 'wpisz')
     const re2 = T(6, 'reset')
-    const TAK2 = T(6, 'netłork') + 0.3
+    const TAK2 = T(6, 'sieci', 2) + 0.3
     const ADR = '192.168.0.13'
     const p0 = wpi + 0.12
     const kr = (re2 - 0.42 - p0) / ADR.length

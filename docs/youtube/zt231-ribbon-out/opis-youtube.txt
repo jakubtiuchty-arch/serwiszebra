@@ -22,9 +22,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Co znaczy Ribbon Out
-0:10 Jak założyć taśmę barwiącą
-0:24 Kalibracja i druk bez taśmy
-0:37 Ribbon In i powracający Ribbon Out
+0:11 Jak założyć taśmę barwiącą
+0:25 Kalibracja i druk bez taśmy
+0:38 Ribbon In i powracający Ribbon Out
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

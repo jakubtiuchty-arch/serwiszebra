@@ -18,8 +18,8 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Test przyciskiem FEED
-0:13 Etykieta na wałku i czyszczenie kleju
-0:28 Jak założyć etykiety od nowa
+0:15 Etykieta na wałku i czyszczenie kleju
+0:30 Jak założyć etykiety od nowa
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

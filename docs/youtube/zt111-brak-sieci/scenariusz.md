@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria filmów o usterkach ZT111, jedna usterka = jeden film.
 **Dlaczego ta usterka:** ZT111 nie ma ekranu, więc adresu nie widać; trzeba wiedzieć, co mówi dioda NETWORK i jak wydrukować adres.
-**Format:** 53,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-brak-sieci` (`wideo/src/zt231/Siec.tsx`, `Zt111BrakSieci`; model wspólny `model.ts` w wersji `'ZT111'`).
+**Format:** 55 s, 1920×1080, 60 kl./s, kompozycja `zt111-brak-sieci` (`wideo/src/zt231/Siec.tsx`, `Zt111BrakSieci`; model wspólny `model.ts` w wersji `'ZT111'`).
 **Lektor:** `lektor.mp3`, 1,25×, −14 LUFS. Muzyka: utwór „siec”, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh Siec <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** ZT111 User Guide (Zebra): diody, złącza z tyłu, reset sieci i wydruk konfiguracji przyciskami.
@@ -28,13 +28,13 @@ Nowe w filmie (w `Siec.tsx`, nie w modelu): bębny adresu, drugi (szary) kabel s
 |---|---|
 | 0:00 | Czy twojej drukarki Zebra ZT111 nie widać w sieci? |
 | 0:03 | Spójrz na ostatnią diodę, NETWORK. Nie świeci? Drukarka nie czuje kabla. |
-| 0:08 | Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu. |
+| 0:09 | Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu. |
 | 0:15 | NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci. |
 | 0:21 | Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją. |
-| 0:25 | Teraz sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Na drugiej etykiecie zobaczysz adres IP. |
-| 0:31 | Same zera? Router nie dał adresu. Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło. |
-| 0:38 | NETWORK świeci na zielono i jest adres? Gotowe. |
-| 0:41 | Dalej nic? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:26 | Teraz sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Na drugiej etykiecie zobaczysz adres IP. |
+| 0:33 | Same zera? Router nie dał adresu. Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło. |
+| 0:39 | NETWORK świeci na zielono i jest adres? Gotowe. |
+| 0:43 | Dalej nic? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty (ZT111 User Guide)
 

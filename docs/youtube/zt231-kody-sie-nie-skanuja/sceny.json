@@ -3,63 +3,63 @@
     {
       "tekst": "Czy skaner nie czyta kodów z twojej drukarki Zebra ZT231?",
       "tekstOd": 0.0,
-      "tekstDo": 3.9,
+      "tekstDo": 3.889,
       "od": 0.0,
       "do": 4.5
     },
     {
       "tekst": "Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny.",
       "tekstOd": 4.8,
-      "tekstDo": 9.65,
+      "tekstDo": 9.643,
       "od": 4.5,
       "do": 10.0
     },
     {
       "tekst": "Kreski są poszarpane i mają dziury? Druk jest za jasny.",
       "tekstOd": 10.3,
-      "tekstDo": 13.36,
+      "tekstDo": 13.35,
       "od": 10.0,
       "do": 14.0
     },
     {
       "tekst": "Wejdź w Menu, Print, Print Quality, Darkness. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.",
       "tekstOd": 14.3,
-      "tekstDo": 20.92,
+      "tekstDo": 20.876,
       "od": 14.0,
       "do": 21.5
     },
     {
       "tekst": "Zostaw najniższą liczbę, przy której kreski są czarne i równe.",
       "tekstOd": 21.8,
-      "tekstDo": 24.9,
+      "tekstDo": 24.882,
       "od": 21.5,
       "do": 25.5
     },
     {
       "tekst": "Dalej nieostro? Zwolnij drukowanie. Print Speed jest w tym samym menu.",
       "tekstOd": 25.8,
-      "tekstDo": 29.66,
+      "tekstDo": 29.785,
       "od": 25.5,
       "do": 30.0
     },
     {
       "tekst": "Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.",
       "tekstOd": 30.3,
-      "tekstDo": 33.94,
+      "tekstDo": 33.932,
       "od": 30.0,
       "do": 34.5
     },
     {
       "tekst": "Skaner pika? Gotowe.",
       "tekstOd": 34.8,
-      "tekstDo": 36.28,
+      "tekstDo": 36.269,
       "od": 34.5,
       "do": 36.5
     },
     {
       "tekst": "Kod dalej się nie skanuje? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
       "tekstOd": 36.8,
-      "tekstDo": 43.12,
+      "tekstDo": 43.16,
       "od": 36.5,
       "do": 48.5
     }
@@ -67,5 +67,5 @@
   "koniec": 48.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

@@ -1,71 +1,71 @@
 1
-00:00:00,000 --> 00:00:04,290
+00:00:00,000 --> 00:00:04,291
 Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto?
 
 2
-00:00:05,300 --> 00:00:07,018
-Na ekranie jest „Head Over Temp”.
+00:00:05,300 --> 00:00:07,544
+Na ekranie jest komunikat „Head Over Temp”.
 
 3
-00:00:07,068 --> 00:00:09,910
+00:00:07,594 --> 00:00:10,425
 Głowica jest za gorąca, więc drukarka zrobiła przerwę.
 
 4
-00:00:10,800 --> 00:00:13,270
+00:00:11,300 --> 00:00:13,765
 Poczekaj i nie dotykaj głowicy, bo może poparzyć.
 
 5
-00:00:13,320 --> 00:00:15,430
+00:00:13,815 --> 00:00:15,920
 Kiedy ostygnie, drukarka sama ruszy dalej.
 
 6
-00:00:16,300 --> 00:00:17,086
+00:00:16,800 --> 00:00:17,586
 Komunikat wraca?
 
 7
-00:00:17,136 --> 00:00:18,288
+00:00:17,636 --> 00:00:18,787
 Daj drukarce powietrze.
 
 8
-00:00:18,338 --> 00:00:21,580
+00:00:18,837 --> 00:00:22,077
 Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.
 
 9
-00:00:22,300 --> 00:00:24,500
+00:00:22,800 --> 00:00:24,997
 W pomieszczeniu może być najwyżej czterdzieści stopni.
 
 10
-00:00:25,300 --> 00:00:26,730
+00:00:25,800 --> 00:00:27,372
 Potem zwolnij drukowanie.
 
 11
-00:00:26,780 --> 00:00:31,110
+00:00:27,422 --> 00:00:32,172
 Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.
 
 12
-00:00:31,800 --> 00:00:34,109
+00:00:32,800 --> 00:00:35,183
 Sprawdź też Darkness, czyli temperaturę druku.
 
 13
-00:00:34,159 --> 00:00:36,520
+00:00:35,233 --> 00:00:37,669
 Ustaw najniższą, przy której druk jest wyraźny.
 
 14
-00:00:37,300 --> 00:00:38,663
+00:00:38,300 --> 00:00:39,655
 STATUS znowu jest zielony?
 
 15
-00:00:38,713 --> 00:00:39,370
+00:00:39,705 --> 00:00:40,357
 Drukuj dalej.
 
 16
-00:00:40,300 --> 00:00:42,922
+00:00:41,300 --> 00:00:43,930
 Komunikat wraca, chociaż głowica jest chłodna?
 
 17
-00:00:42,972 --> 00:00:44,896
+00:00:43,980 --> 00:00:45,911
 Zgłoś drukarkę na serwis-zebry.pl.
 
 18
-00:00:44,946 --> 00:00:46,000
+00:00:45,961 --> 00:00:47,018
 Link masz w opisie.

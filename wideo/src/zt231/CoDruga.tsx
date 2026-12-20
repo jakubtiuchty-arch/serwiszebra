@@ -293,10 +293,10 @@ const coDruga = (B: Budowa): Koniec => {
   // ═════ 3–6 (ZT231). Label Type, Manual Calibration, czujnik ═════
   function sceny231() {
     const men = T(3, 'menu')
-    const sen = T(3, 'sensor')
-    const lab = T(3, 'lejbel')
+    const sen = T(3, 'czujniki')
+    const lab = T(3, 'rodzaj')
     const pas = T(3, 'pasować')
-    const gep = T(3, 'gep')
+    const gep = T(3, 'gap')
     const zPrz = T(3, 'z')
     const SENS = (typ: string) => ({ e: 'lista' as const, karta: 2, nag: 'Print', poz: [['Print Quality', 0], ['Label Position', 0], ['Sensors', 0], ['Manual Calibration', 1], ['Label Type', 1, typ], ['Print Station', 0]] as [string, 0 | 1, string?][] })
     const wPasach = (a: number) => {
@@ -315,7 +315,7 @@ const coDruga = (B: Budowa): Koniec => {
       { od: lab + 0.34, e: { e: 'typ', wybor: 0 } },
     ], NA + 0.6)
     wPasach(s3 - 0.14)
-    B.sciezka([['Print', T(3, 'print') - 0.06], ['Sensors', sen - 0.06], ['Label Type', lab - 0.06]], NA - 0.02)
+    B.sciezka([['Print', T(3, 'druk') - 0.06], ['Sensors', sen - 0.06], ['Label Type', lab - 0.06]], NA - 0.02)
 
     // etykiety z przerwami: świeci co druga przerwa, potem wszystkie
     const PF = 4.2
@@ -338,7 +338,7 @@ const coDruga = (B: Budowa): Koniec => {
     B.dz('klik', zPrz + 0.26, 0.7)
 
     // z powrotem na ekran, potem Manual Calibration i karty kroków w jednym locie
-    const man = T(4, 'menual')
+    const man = T(4, 'ręczną')
     const sta = T(4, 'start')
     const ekr = T(4, 'ekran')
     lotMenu(B, [
@@ -432,7 +432,7 @@ const coDruga = (B: Budowa): Koniec => {
 
   // ═════ 3–6 (ZT111). PAUSE + CANCEL, sam podkład, etykieta z powrotem ═════
   function sceny111() {
-    const HOLD = T(3, 'kancel')
+    const HOLD = T(3, 'anulowania')
     const PUSC = HOLD + 2
     const gl4 = T(4, 'głowicę')
     const odk = T(4, 'odklej')

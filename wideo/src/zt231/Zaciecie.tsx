@@ -233,8 +233,8 @@ const film = (B: Budowa): Koniec => {
   B.dz('uderzenie', STOP, 1)
   B.dz('marszcz', STOP + 0.14, 1)
 
-  const fid = T(2, 'fid')
-  const ZALEW = z ? 0 : T(1, 'pejper') - 0.12
+  const fid = T(2, 'wysuwu')
+  const ZALEW = z ? 0 : T(1, 'paper') - 0.12
   const W1 = z ? KON1 + 0.34 : ZALEW + 0.27
   const W2 = W1 + 1.17 // słowo w pełni widoczne co najmniej 0,9 s
   const K1b: Kl[] = z
@@ -393,7 +393,7 @@ const film = (B: Budowa): Koniec => {
   const wal = T(7, 'wałek')
   const zam = T(7, 'zamknij')
   const ZAB = T(7, 'głowicę') + 0.3
-  const fi2 = T(7, 'fid')
+  const fi2 = T(7, 'wysuwu')
   const s8 = S(8)
   const wyc = T(8, 'wychodzi')
   const got = T(8, 'gotowe')

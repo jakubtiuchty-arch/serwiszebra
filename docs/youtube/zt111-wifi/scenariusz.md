@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria filmów o usterkach ZT111, jedna usterka = jeden film.
 **Dlaczego ta usterka:** ZT111 nie ma ekranu, więc o Wi-Fi mówi tylko dioda NETWORK: jej kolor i to, czy miga.
-**Format:** 54,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt111Wifi`; model wspólny `model.ts` w wersji `'ZT111'`).
+**Format:** 53,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt111Wifi`; model wspólny `model.ts` w wersji `'ZT111'`).
 **Lektor:** `lektor.mp3`, 1,25×, −14 LUFS. Muzyka: utwór „wifi”, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh Wifi <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** ZT111 User Guide (Zebra): diody przy połączeniu Wi-Fi.
@@ -31,13 +31,13 @@ Nowe w filmie (w `Wifi.tsx`, nie w modelu): łuki, porównanie nazw, karty hasł
 |---|---|
 | 0:00 | Czy twoja Zebra ZT111 nie łączy się z Wi-Fi? |
 | 0:03 | Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła. |
-| 0:08 | Miga na czerwono? Szuka sieci. Nazwa sieci, czyli ESSID, musi się zgadzać co do litery. |
-| 0:15 | Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń. |
-| 0:21 | Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę. |
-| 0:27 | Te ustawienia zmienisz z komputera. Na czas konfiguracji podłącz drukarkę kablem USB. |
-| 0:32 | Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
-| 0:38 | Dioda świeci na zielono i już nie miga? Gotowe. |
-| 0:42 | Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:09 | Miga na czerwono? Szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery. |
+| 0:14 | Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń. |
+| 0:20 | Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę. |
+| 0:26 | Te ustawienia zmienisz z komputera. Na czas konfiguracji podłącz drukarkę kablem USB. |
+| 0:31 | Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
+| 0:37 | Dioda świeci na zielono i już nie miga? Gotowe. |
+| 0:41 | Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty (ZT111 User Guide)
 

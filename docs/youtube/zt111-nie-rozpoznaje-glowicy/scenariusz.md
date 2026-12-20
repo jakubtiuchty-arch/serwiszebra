@@ -2,7 +2,7 @@
 
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” dla ZT231 i ZT111.
 **Dlaczego ta usterka:** drukarka bez ekranu zgłasza nieznaną głowicę samymi diodami; przyczyną bywa nieoryginalna głowica, zła wersja albo kabel.
-**Format:** 39,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-nie-rozpoznaje-glowicy` (`wideo/src/zt231/Rozpoznanie.tsx`, zestaw `Zestaw.tsx`).
+**Format:** 40 s, 1920×1080, 60 kl./s, kompozycja `zt111-nie-rozpoznaje-glowicy` (`wideo/src/zt231/Rozpoznanie.tsx`, zestaw `Zestaw.tsx`).
 **Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music „glowica”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Podgląd:** `wideo/scripts/zt-podglad.sh Rozpoznanie <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT111 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt111-industrial-printer-user-guide.html) (Zebra) – według listy sprawdzonych faktów z briefu serii.
@@ -33,7 +33,7 @@ Głowica, kabel i gniazdo są takie jak w modelu. Punkty paska grzejnego to sche
 | 0:12 | A może świecą na czerwono trzy diody: STATUS, PAUSE i DATA? Wtedy głowica nie jest oryginalna. |
 | 0:18 | Potrzebna jest głowica Zebry, w wersji 203 albo 300 dpi. Weź taką samą, jaka była. |
 | 0:24 | Głowica jest oryginalna? Winny bywa jej kabel: luźny albo uszkodzony. |
-| 0:28 | Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:29 | Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty
 

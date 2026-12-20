@@ -22,9 +22,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Co znaczy Cutter Error
-0:15 Osłona gilotyny i czyszczenie ostrzy
-0:25 Olej silikonowy i składanie
-0:41 Cutter Error wraca
+0:16 Osłona gilotyny i czyszczenie ostrzy
+0:26 Olej silikonowy i składanie
+0:42 Cutter Error wraca
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

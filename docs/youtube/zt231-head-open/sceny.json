@@ -1,58 +1,64 @@
 {
   "sceny": [
     {
-      "tekst": "Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta?",
+      "tekst": "Czy twoja Zebra ZT231 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta?",
       "tekstOd": 0.0,
-      "tekstDo": 5.11,
+      "tekstDo": 5.692,
       "od": 0.0,
-      "do": 5.5
+      "do": 6.0,
+      "wolno": [
+        [
+          4.033,
+          5.151
+        ]
+      ]
     },
     {
       "tekst": "Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.",
-      "tekstOd": 5.8,
-      "tekstDo": 10.75,
-      "od": 5.5,
-      "do": 11.0
+      "tekstOd": 6.3,
+      "tekstDo": 11.258,
+      "od": 6.0,
+      "do": 11.5
     },
     {
       "tekst": "Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca.",
-      "tekstOd": 11.3,
-      "tekstDo": 15.15,
-      "od": 11.0,
-      "do": 15.5
+      "tekstOd": 11.8,
+      "tekstDo": 15.64,
+      "od": 11.5,
+      "do": 16.0
     },
     {
       "tekst": "Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.",
-      "tekstOd": 15.8,
-      "tekstDo": 19.99,
-      "od": 15.5,
-      "do": 20.5
+      "tekstOd": 16.3,
+      "tekstDo": 20.475,
+      "od": 16.0,
+      "do": 21.0
     },
     {
       "tekst": "Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować.",
-      "tekstOd": 20.8,
-      "tekstDo": 24.5,
-      "od": 20.5,
-      "do": 25.0
+      "tekstOd": 21.3,
+      "tekstDo": 24.982,
+      "od": 21.0,
+      "do": 25.5
     },
     {
       "tekst": "Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.",
-      "tekstOd": 25.3,
-      "tekstDo": 28.06,
-      "od": 25.0,
-      "do": 28.5
+      "tekstOd": 25.8,
+      "tekstDo": 28.547,
+      "od": 25.5,
+      "do": 29.0
     },
     {
-      "tekst": "Dalej widzisz „Head Open”? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte.",
-      "tekstOd": 28.8,
-      "tekstDo": 34.52,
-      "od": 28.5,
+      "tekst": "Komunikat nie znika? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte.",
+      "tekstOd": 29.3,
+      "tekstDo": 34.795,
+      "od": 29.0,
       "do": 35.0
     },
     {
       "tekst": "Zaczep jest pęknięty albo czujnik nie działa? To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
       "tekstOd": 35.3,
-      "tekstDo": 42.62,
+      "tekstDo": 42.637,
       "od": 35.0,
       "do": 48.0
     }
@@ -60,5 +66,5 @@
   "koniec": 48.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

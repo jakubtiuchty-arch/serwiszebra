@@ -20,9 +20,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Co znaczy Head Over Temp
-0:10 Przerwa na ostygnięcie i miejsce wokół drukarki
+0:11 Przerwa na ostygnięcie i miejsce wokół drukarki
 0:25 Print Speed i Darkness
-0:40 Komunikat wraca przy chłodnej głowicy
+0:41 Komunikat wraca przy chłodnej głowicy
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

@@ -210,7 +210,7 @@ const goraco = (B: Budowa): Koniec => {
           { t: NUR + 0.4, az: 4, el: 4, d: 12, cel: [-9.9, 25.1, 20.5], fov: 27 },
         ] as Kl[])
       : ([
-          { t: T(2, 'hed') - 0.1, az: -9, el: 4, d: 25, cel: [-8.2, 19.8, 21], fov: 27 },
+          { t: T(2, 'head') - 0.1, az: -9, el: 4, d: 25, cel: [-8.2, 19.8, 21], fov: 27 },
           { t: NUR + 0.4, az: 3, el: 4, d: 22, cel: [-8.3, 19.8, 21], fov: 27 },
         ] as Kl[])),
   ]
@@ -238,7 +238,7 @@ const goraco = (B: Budowa): Koniec => {
   B.dz('uderzenie', PELNE + 0.04, 0.9)
   B.dz('szum', s2 + 0.1, 0.4)
   if (z) B.podpis('tylko STATUS', LED(0), T(2, 'status') - 0.06, NUR - 0.06, -400, -40)
-  else B.dz('dotyk', T(2, 'hed'), 0.6)
+  else B.dz('dotyk', T(2, 'head'), 0.6)
 
   // ═════ 2b–3a. Głowica od spodu: gorący pasek stygnie razem z kadrem ═════
   const prz = T(2, 'przerwę')
@@ -441,11 +441,11 @@ const goraco = (B: Budowa): Koniec => {
     B.dz('wysun', MENU + 0.2, 0.5)
   } else {
     // ═════ ZT231: Print Speed, potem Darkness; obok cały czas widać skutek ═════
-    const kla = T(6, 'kłality')
-    const spi = T(6, 'spid')
+    const kla = T(6, 'druku')
+    const spi = T(6, 'druku', 2)
     const mni = T(6, 'mniejszą')
     const s7 = S(7)
-    const dar = T(7, 'darknes')
+    const dar = T(7, 'zaczernienie')
     const ust = T(7, 'ustaw')
     const PLUS = T(7, 'druk') + 0.1
     const V = [8, 6, 5, 4, 3]
@@ -480,7 +480,7 @@ const goraco = (B: Budowa): Koniec => {
       const o = c.poz.map((v, i) => c.cel[i] + (v - c.cel[i]) * 1.08) as V3
       return { kadr: { ...c, poz: o, dy: 0.085 }, ust: { ...r.ust, tlo: BLEKIT } }
     }
-    B.sciezka([['Menu', MENU + 0.1], ['Print', T(6, 'print') - 0.06], ['Print Quality', T(6, 'print', 2) - 0.06], ['Print Speed', T(6, 'print', 3) - 0.06]], mni - 0.16)
+    B.sciezka([['Menu', MENU + 0.1], ['Print', T(6, 'druk') - 0.06], ['Print Quality', T(6, 'jakość') - 0.06], ['Print Speed', T(6, 'prędkość') - 0.06]], mni - 0.16)
     B.napis('mniejsza liczba', mni - 0.1, s7 - 0.06)
     B.sciezka([['Print Quality', T(7, 'sprawdź')], ['Darkness', dar - 0.06]], ust - 0.1)
     B.napis('najniższa, przy której druk jest wyraźny', T(7, 'najniższą') - 0.06, s8 - 0.06, { rozm: 54 })

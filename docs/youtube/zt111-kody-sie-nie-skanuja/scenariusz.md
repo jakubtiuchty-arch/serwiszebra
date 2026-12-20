@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria „jedna usterka = jeden film” dla ZT231 i ZT111 (19.12.2026).
 **Dlaczego ta usterka:** ZT111 nie ma ekranu, ale sama drukuje próbę temperatury; film pokazuje, jak ją uruchomić i gdzie wpisać wynik.
-**Format:** 47,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-kody-sie-nie-skanuja` (`wideo/src/zt231/Kody.tsx`, model wspólny `model.ts` w wersji `'ZT111'`; ta sama choreografia obsługuje oba modele).
+**Format:** 48,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-kody-sie-nie-skanuja` (`wideo/src/zt231/Kody.tsx`, model wspólny `model.ts` w wersji `'ZT111'`; ta sama choreografia obsługuje oba modele).
 **Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „kody”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`).
 **Podgląd:** `wideo/scripts/zt-podglad.sh Kody <katalog>`, potem `zt231-arkusz.sh` (FILM=zt111-kody-sie-nie-skanuja) i `zt-kadry.mjs zt111-kody-sie-nie-skanuja`.
 
@@ -21,11 +21,11 @@
 | 0:04 | Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny. |
 | 0:09 | Kreski są poszarpane i mają dziury? Druk jest za jasny. |
 | 0:13 | Najlepsze ustawienie pokaże ci sama drukarka. Wyłącz ją, przytrzymaj FEED i włącz. |
-| 0:18 | Wydrukuje serię etykiet, od jasnych do ciemnych. Zeskanuj je i wybierz najlepszą. |
-| 0:23 | Na etykiecie jest poprawka temperatury, na przykład plus dwa. Wpisz ją w ustawieniach sterownika. |
-| 0:29 | Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony. |
-| 0:33 | Skaner pika? Gotowe. |
-| 0:35 | Kod dalej się nie skanuje? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:19 | Wydrukuje serię etykiet, od jasnych do ciemnych. Zeskanuj je i wybierz najlepszą. |
+| 0:24 | Na etykiecie jest poprawka temperatury, na przykład plus dwa. Wpisz ją w ustawieniach sterownika. |
+| 0:30 | Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony. |
+| 0:34 | Skaner pika? Gotowe. |
+| 0:36 | Kod dalej się nie skanuje? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 Obraz w scenach:
 

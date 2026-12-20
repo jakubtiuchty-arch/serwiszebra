@@ -3,76 +3,76 @@
     {
       "tekst": "Czy w twojej drukarce Zebra ZT111 miga czerwona dioda, chociaż taśma barwiąca jest w środku?",
       "tekstOd": 0.0,
-      "tekstDo": 5.42,
+      "tekstDo": 5.413,
       "od": 0.0,
       "do": 6.0
     },
     {
       "tekst": "Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.",
       "tekstOd": 6.3,
-      "tekstDo": 11.35,
+      "tekstDo": 10.552,
       "od": 6.0,
-      "do": 12.0
+      "do": 11.0
     },
     {
       "tekst": "Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.",
-      "tekstOd": 12.3,
-      "tekstDo": 16.56,
-      "od": 12.0,
-      "do": 17.0
+      "tekstOd": 11.3,
+      "tekstDo": 15.563,
+      "od": 11.0,
+      "do": 16.0
     },
     {
       "tekst": "Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.",
-      "tekstOd": 17.3,
-      "tekstDo": 21.09,
-      "od": 17.0,
-      "do": 21.5
+      "tekstOd": 16.3,
+      "tekstDo": 20.083,
+      "od": 16.0,
+      "do": 20.5
     },
     {
       "tekst": "Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.",
-      "tekstOd": 21.8,
-      "tekstDo": 25.9,
-      "od": 21.5,
-      "do": 26.5
+      "tekstOd": 20.8,
+      "tekstDo": 24.891,
+      "od": 20.5,
+      "do": 25.5
     },
     {
       "tekst": "Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
-      "tekstOd": 26.8,
-      "tekstDo": 31.39,
-      "od": 26.5,
-      "do": 32.0
+      "tekstOd": 25.8,
+      "tekstDo": 31.226,
+      "od": 25.5,
+      "do": 31.5
     },
     {
       "tekst": "Najpierw sam podkład i taśma odsunięta na bok. Potem etykieta i taśma na miejscu. Za każdym razem zamknij głowicę i naciśnij PAUSE.",
-      "tekstOd": 32.3,
-      "tekstDo": 39.78,
-      "od": 32.0,
-      "do": 40.0
+      "tekstOd": 31.8,
+      "tekstDo": 39.272,
+      "od": 31.5,
+      "do": 39.5
     },
     {
       "tekst": "SUPPLIES miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.",
-      "tekstOd": 40.3,
-      "tekstDo": 45.54,
-      "od": 40.0,
-      "do": 46.0
+      "tekstOd": 39.8,
+      "tekstDo": 44.935,
+      "od": 39.5,
+      "do": 45.5
     },
     {
       "tekst": "Został zielony STATUS? Gotowe.",
-      "tekstOd": 46.3,
-      "tekstDo": 47.99,
-      "od": 46.0,
-      "do": 48.5
+      "tekstOd": 45.8,
+      "tekstDo": 47.477,
+      "od": 45.5,
+      "do": 48.0
     },
     {
       "tekst": "Dioda dalej miga? Czujnik taśmy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 48.8,
-      "tekstDo": 55.33,
-      "od": 48.5,
-      "do": 60.5
+      "tekstOd": 48.3,
+      "tekstDo": 54.858,
+      "od": 48.0,
+      "do": 60.0
     }
   ],
-  "koniec": 60.5,
+  "koniec": 60.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

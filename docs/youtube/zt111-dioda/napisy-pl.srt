@@ -55,15 +55,15 @@ Głowica jest otwarta.
 Opuść dźwignię, aż się zablokuje.
 
 15
-00:00:33,250 --> 00:00:36,588
+00:00:33,250 --> 00:00:36,621
 Etykiety i taśma są na miejscu, a czerwona dioda dalej świeci?
 
 16
-00:00:36,638 --> 00:00:37,626
+00:00:36,671 --> 00:00:37,670
 Skalibruj drukarkę.
 
 17
-00:00:37,676 --> 00:00:40,140
+00:00:37,720 --> 00:00:40,208
 Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
 
 18

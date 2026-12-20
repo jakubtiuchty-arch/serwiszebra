@@ -1,64 +1,80 @@
 {
   "sceny": [
     {
-      "tekst": "Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”?",
+      "tekst": "Czy twoja Zebra ZT231 pokazuje komunikat „Head Identification Failed”?",
       "tekstOd": 0.0,
-      "tekstDo": 4.37,
+      "tekstDo": 5.114,
       "od": 0.0,
-      "do": 5.0
+      "do": 5.5,
+      "wolno": [
+        [
+          4.054,
+          5.925
+        ]
+      ]
     },
     {
       "tekst": "Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.",
-      "tekstOd": 5.3,
-      "tekstDo": 9.06,
-      "od": 5.0,
-      "do": 9.5
+      "tekstOd": 5.8,
+      "tekstDo": 9.552,
+      "od": 5.5,
+      "do": 10.0
     },
     {
       "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
-      "tekstOd": 9.8,
-      "tekstDo": 12.81,
-      "od": 9.5,
+      "tekstOd": 10.3,
+      "tekstDo": 13.294,
+      "od": 10.0,
       "do": 13.5
     },
     {
       "tekst": "Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.",
       "tekstOd": 13.8,
-      "tekstDo": 19.11,
+      "tekstDo": 19.108,
       "od": 13.5,
       "do": 19.5
     },
     {
       "tekst": "Są dwie wersje: 203 i 300 dpi. Weź taką samą, jaka była.",
       "tekstOd": 19.8,
-      "tekstDo": 23.98,
+      "tekstDo": 23.966,
       "od": 19.5,
       "do": 24.5
     },
     {
-      "tekst": "Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” i „Head Thermistor Fault”.",
+      "tekst": "Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.",
       "tekstOd": 24.8,
-      "tekstDo": 31.75,
+      "tekstDo": 32.696,
       "od": 24.5,
-      "do": 32.0
+      "do": 33.0,
+      "wolno": [
+        [
+          6.12,
+          7.362
+        ],
+        [
+          7.892,
+          9.226
+        ]
+      ]
     },
     {
       "tekst": "Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.",
-      "tekstOd": 32.3,
-      "tekstDo": 36.98,
-      "od": 32.0,
-      "do": 37.5
+      "tekstOd": 33.3,
+      "tekstDo": 37.963,
+      "od": 33.0,
+      "do": 38.5
     },
     {
       "tekst": "Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 37.8,
-      "tekstDo": 43.26,
-      "od": 37.5,
-      "do": 48.5
+      "tekstOd": 38.8,
+      "tekstDo": 44.296,
+      "od": 38.5,
+      "do": 49.5
     }
   ],
-  "koniec": 48.5,
+  "koniec": 49.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

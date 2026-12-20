@@ -19,8 +19,8 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 Rozdziały:
 0:00 Kreski zalane albo poszarpane
 0:13 Wydruk próbny z przyciskiem FEED
-0:23 Poprawka temperatury w sterowniku
-0:35 Skaner dalej nie czyta kodu
+0:24 Poprawka temperatury w sterowniku
+0:36 Skaner dalej nie czyta kodu
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

@@ -18,9 +18,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Co znaczy VOID na etykiecie
-0:14 Kalibracja etykiet i RFID Calibrate
-0:32 RFID Test i inne czytniki
-0:42 VOID dalej się drukuje
+0:15 Kalibracja etykiet i RFID Calibrate
+0:33 RFID Test i inne czytniki
+0:44 VOID dalej się drukuje
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

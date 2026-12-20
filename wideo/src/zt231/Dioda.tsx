@@ -486,7 +486,7 @@ const film = (T: Tf, dane: Dane) => {
   A.push({ od: otwa - 0.3, doo: opu - 0.06, p: [1.2, 17.9, 16.4], tx: 'głowica otwarta', dx: -300, dy: -190 })
   A.push({ od: T(7, 'etykiety') - 0.04, doo: ZLO - 0.62, p: [6.6, 23.2, -9.8], tx: 'etykiety', dx: 330, dy: -150 })
   A.push({ od: T(7, 'taśma') - 0.04, doo: ZLO - 0.62, p: [6.9, 24.2, 4.4], tx: 'taśma barwiąca', dx: -300, dy: -170 })
-  L.push({ od: T(7, 'dwie') - 0.04, doo: 40.3, y: 80, rozm: 62, halo: TLO, grupy: [{ tx: '2 sekundy', od: T(7, 'dwie') }] })
+  L.push({ od: T(7, 'przez') - 0.04, doo: 40.4, y: 80, rozm: 62, halo: TLO, grupy: [{ tx: '2 sekundy', od: T(7, 'dwie') }] })
   dz('uderzenie', s6 + 0.04, 0.7)
   dz('lampka', zol, 1)
   dz('uderzenie', zol + 0.12, 0.8)

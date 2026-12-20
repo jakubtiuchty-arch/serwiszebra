@@ -3,69 +3,69 @@
     {
       "tekst": "Czy twojej drukarki Zebra ZT111 nie widać w sieci?",
       "tekstOd": 0.0,
-      "tekstDo": 3.24,
+      "tekstDo": 3.242,
       "od": 0.0,
       "do": 3.5
     },
     {
       "tekst": "Spójrz na ostatnią diodę, NETWORK. Nie świeci? Drukarka nie czuje kabla.",
       "tekstOd": 3.8,
-      "tekstDo": 8.07,
+      "tekstDo": 8.495,
       "od": 3.5,
-      "do": 8.5
+      "do": 9.0
     },
     {
       "tekst": "Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.",
-      "tekstOd": 8.8,
-      "tekstDo": 14.62,
-      "od": 8.5,
-      "do": 15.0
+      "tekstOd": 9.3,
+      "tekstDo": 15.113,
+      "od": 9.0,
+      "do": 15.5
     },
     {
       "tekst": "NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci.",
-      "tekstOd": 15.3,
-      "tekstDo": 20.32,
-      "od": 15.0,
-      "do": 21.0
+      "tekstOd": 15.8,
+      "tekstDo": 20.918,
+      "od": 15.5,
+      "do": 21.5
     },
     {
       "tekst": "Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.",
-      "tekstOd": 21.3,
-      "tekstDo": 24.5,
-      "od": 21.0,
-      "do": 25.0
+      "tekstOd": 21.8,
+      "tekstDo": 25.398,
+      "od": 21.5,
+      "do": 26.0
     },
     {
       "tekst": "Teraz sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Na drugiej etykiecie zobaczysz adres IP.",
-      "tekstOd": 25.3,
-      "tekstDo": 31.26,
-      "od": 25.0,
-      "do": 31.5
+      "tekstOd": 26.3,
+      "tekstDo": 32.794,
+      "od": 26.0,
+      "do": 33.0
     },
     {
       "tekst": "Same zera? Router nie dał adresu. Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło.",
-      "tekstOd": 31.8,
-      "tekstDo": 37.77,
-      "od": 31.5,
-      "do": 38.0
+      "tekstOd": 33.3,
+      "tekstDo": 39.252,
+      "od": 33.0,
+      "do": 39.5
     },
     {
       "tekst": "NETWORK świeci na zielono i jest adres? Gotowe.",
-      "tekstOd": 38.3,
-      "tekstDo": 40.94,
-      "od": 38.0,
-      "do": 41.5
+      "tekstOd": 39.8,
+      "tekstDo": 42.759,
+      "od": 39.5,
+      "do": 43.0
     },
     {
       "tekst": "Dalej nic? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 41.8,
-      "tekstDo": 48.02,
-      "od": 41.5,
-      "do": 53.5
+      "tekstOd": 43.3,
+      "tekstDo": 49.552,
+      "od": 43.0,
+      "do": 55.0
     }
   ],
-  "koniec": 53.5,
+  "koniec": 55.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

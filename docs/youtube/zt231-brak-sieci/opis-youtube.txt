@@ -25,7 +25,7 @@ Rozdziały:
 0:00 Same zera zamiast adresu IP
 0:12 NETWORK nie świeci: kabel i port
 0:23 NETWORK na czerwono: Reset Network i stały adres
-0:37 Tryb chroniony i dalej same zera
+0:36 Tryb chroniony i dalej same zera
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

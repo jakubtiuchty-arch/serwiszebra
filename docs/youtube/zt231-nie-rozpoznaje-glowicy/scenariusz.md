@@ -2,8 +2,8 @@
 
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” dla ZT231 i ZT111.
 **Dlaczego ta usterka:** po wymianie głowicy drukarka potrafi jej nie przyjąć; przyczyną bywa nieoryginalna głowica, zła wersja albo kabel.
-**Format:** 48,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-nie-rozpoznaje-glowicy` (`wideo/src/zt231/Rozpoznanie.tsx`, zestaw `Zestaw.tsx`).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music „glowica”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
+**Format:** 49,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-nie-rozpoznaje-glowicy` (`wideo/src/zt231/Rozpoznanie.tsx`, zestaw `Zestaw.tsx`).
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music „glowica”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Podgląd:** `wideo/scripts/zt-podglad.sh Rozpoznanie <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT231 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide.html) (Zebra) – według listy sprawdzonych faktów z briefu serii.
 
@@ -28,14 +28,14 @@ Głowica, kabel i gniazdo są takie jak w modelu. Punkty paska grzejnego to sche
 
 | Czas | Lektor |
 |---|---|
-| 0:00 | Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”? |
+| 0:00 | Czy twoja Zebra ZT231 pokazuje komunikat „Head Identification Failed”? |
 | 0:05 | Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry. |
-| 0:09 | Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz. |
+| 0:10 | Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz. |
 | 0:13 | Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry. |
 | 0:19 | Są dwie wersje: 203 i 300 dpi. Weź taką samą, jaka była. |
-| 0:24 | Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” i „Head Thermistor Fault”. |
-| 0:32 | Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica. |
-| 0:37 | Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:24 | Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”. |
+| 0:33 | Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica. |
+| 0:38 | Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty
 

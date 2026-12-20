@@ -2,7 +2,7 @@
 
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” dla ZT231 i ZT111.
 **Dlaczego ta usterka:** wałek się kręci, a etykieta stoi; zwykle wystarczy odwinąć ją z wałka i wyczyścić klej.
-**Format:** 50 s, 1920×1080, 60 kl./s, kompozycja `zt111-nie-podaje-etykiet` (`wideo/src/zt231/Zaciecie.tsx`, zestaw `Zestaw.tsx`).
+**Format:** 51 s, 1920×1080, 60 kl./s, kompozycja `zt111-nie-podaje-etykiet` (`wideo/src/zt231/Zaciecie.tsx`, zestaw `Zestaw.tsx`).
 **Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music „paperjam”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Podgląd:** `wideo/scripts/zt-podglad.sh Zaciecie <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT111 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt111-industrial-printer-user-guide.html) (Zebra) – według listy sprawdzonych faktów z briefu serii.
@@ -34,8 +34,8 @@ Napęd (silnik, koła zębate, elektronika) to prosty schemat 2D z podpisem „s
 | 0:16 | Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów. |
 | 0:22 | Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką. |
 | 0:27 | Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED. |
-| 0:34 | Etykieta wychodzi równo? Gotowe. |
-| 0:36 | Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:35 | Etykieta wychodzi równo? Gotowe. |
+| 0:37 | Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty
 

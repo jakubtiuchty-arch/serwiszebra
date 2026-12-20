@@ -3,69 +3,75 @@
     {
       "tekst": "Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto?",
       "tekstOd": 0.0,
-      "tekstDo": 4.34,
+      "tekstDo": 4.341,
       "od": 0.0,
       "do": 5.0
     },
     {
-      "tekst": "Na ekranie jest „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.",
+      "tekst": "Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.",
       "tekstOd": 5.3,
-      "tekstDo": 9.96,
+      "tekstDo": 10.475,
       "od": 5.0,
-      "do": 10.5
+      "do": 11.0,
+      "wolno": [
+        [
+          1.441,
+          2.871
+        ]
+      ]
     },
     {
       "tekst": "Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej.",
-      "tekstOd": 10.8,
-      "tekstDo": 15.48,
-      "od": 10.5,
-      "do": 16.0
+      "tekstOd": 11.3,
+      "tekstDo": 15.97,
+      "od": 11.0,
+      "do": 16.5
     },
     {
       "tekst": "Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.",
-      "tekstOd": 16.3,
-      "tekstDo": 21.63,
-      "od": 16.0,
-      "do": 22.0
+      "tekstOd": 16.8,
+      "tekstDo": 22.127,
+      "od": 16.5,
+      "do": 22.5
     },
     {
       "tekst": "W pomieszczeniu może być najwyżej czterdzieści stopni.",
-      "tekstOd": 22.3,
-      "tekstDo": 24.55,
-      "od": 22.0,
-      "do": 25.0
+      "tekstOd": 22.8,
+      "tekstDo": 25.047,
+      "od": 22.5,
+      "do": 25.5
     },
     {
       "tekst": "Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.",
-      "tekstOd": 25.3,
-      "tekstDo": 31.16,
-      "od": 25.0,
-      "do": 31.5
+      "tekstOd": 25.8,
+      "tekstDo": 32.222,
+      "od": 25.5,
+      "do": 32.5
     },
     {
       "tekst": "Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.",
-      "tekstOd": 31.8,
-      "tekstDo": 36.57,
-      "od": 31.5,
-      "do": 37.0
+      "tekstOd": 32.8,
+      "tekstDo": 37.719,
+      "od": 32.5,
+      "do": 38.0
     },
     {
       "tekst": "STATUS znowu jest zielony? Drukuj dalej.",
-      "tekstOd": 37.3,
-      "tekstDo": 39.42,
-      "od": 37.0,
-      "do": 40.0
+      "tekstOd": 38.3,
+      "tekstDo": 40.407,
+      "od": 38.0,
+      "do": 41.0
     },
     {
       "tekst": "Komunikat wraca, chociaż głowica jest chłodna? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 40.3,
-      "tekstDo": 46.05,
-      "od": 40.0,
-      "do": 51.5
+      "tekstOd": 41.3,
+      "tekstDo": 47.068,
+      "od": 41.0,
+      "do": 52.5
     }
   ],
-  "koniec": 51.5,
+  "koniec": 52.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

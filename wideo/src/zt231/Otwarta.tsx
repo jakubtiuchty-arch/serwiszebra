@@ -208,7 +208,7 @@ const film = (B: Budowa): Koniec => {
   // ═════ 1. Szpara między głowicą a wałkiem, zatrzask, obudowa; obraz pęka ═════
   const ZAT = 1.02
   const ZAM = z ? T(1, 'świeci') + 0.05 : T(1, 'pokazuje') - 0.12
-  const PEK = z ? T(1, 'czerwono') - 0.08 : T(1, 'hed') - 0.14
+  const PEK = z ? T(1, 'czerwono') - 0.08 : T(1, 'head') - 0.14
   const PEK2 = z ? T(1, 'żółto') - 0.06 : PEK
   const s2 = S(2)
   const brk = T(2, 'głowica') // w tej chwili widać głowicę z boku
@@ -299,7 +299,7 @@ const film = (B: Budowa): Koniec => {
     const doOkna: F = (t) => (c1(t) + 0.1 * g1(t)) / 1080 - 0.5 // środek okna jest niżej niż środek kadru
     const kam = (t: number): Kadr => ({ ...lot(t, Ko), dy: clamp01(doOkna(t)) * (1 - k(t, s2 - 0.34, s2, IN)) })
     war(90, { od: KS, doo: s2 + 0.3, poza: (d, t) => { mechanizm(d, { sciana: true }); d.barwiaca({}); const c = kam(t); return { kadr: c, ust: jasno({ ...cien(c), podloga: false }) } } })
-    B.podpis('zamknięta', [8.8, 17.4, 18], T(1, 'zamknięta') - 0.08, s2 - 0.36, 400, -60, { poza: (_, t) => ({ kadr: kam(t), ust: jasno() }) })
+    B.podpis('zamknięta', [8.8, 17.4, 18], T(1, 'zamknięta') - 0.08, s2 - 0.2, 400, -60, { poza: (_, t) => ({ kadr: kam(t), ust: jasno() }) })
     B.dz('wysun', KS + 0.12, 0.6)
     B.dz('dotyk', T(1, 'zamknięta'), 0.6)
 
@@ -497,10 +497,10 @@ const film = (B: Budowa): Koniec => {
     { t: dru + 0.06, az: 11, el: 5, d: 102, cel: [0, 22.2, 0], fov: 28 },
     { t: s7 - 0.06, az: 4, el: 5, d: 98, cel: [0, 22.2, 0], fov: 28 },
     { t: s7 + 0.4, az: -5, el: 5, d: 86, cel: [-1, 21.4, 2], fov: 28 },
-    { t: T(7, z ? 'świecą' : 'ołpen'), az: -12, el: 5, d: z ? 17 : 30, cel: z ? [-8.7, 24.6, 20.5] : [-8.2, 20.6, 20.8], fov: 27 },
+    { t: T(7, z ? 'świecą' : 'znika'), az: -12, el: 5, d: z ? 17 : 30, cel: z ? [-8.7, 24.6, 20.5] : [-8.2, 20.6, 20.8], fov: 27 },
     { t: obe + 0.4, az: -6, el: 4, d: z ? 16 : 28, cel: z ? [-8.7, 24.6, 20.5] : [-8.2, 20.6, 20.8], fov: 27 },
   ]
-  const c6: F = liniaZ(K6, (t) => lerp3(LINIA, z ? LEDY : [-8.3, 19.45, 21.3], k(t, s7 + 0.3, T(7, z ? 'świecą' : 'ołpen'), IO)))
+  const c6: F = liniaZ(K6, (t) => lerp3(LINIA, z ? LEDY : [-8.3, 19.45, 21.3], k(t, s7 + 0.3, T(7, z ? 'świecą' : 'znika'), IO)))
   const s6w = haslo({ tx: 'DRUKUJE', ref: lot(s7 - 0.4, K6, { dryf: 0 }), szer: 0.74, maxH: 15 })
   const p6 = (kolor: 'j' | 'g' | 'r' | 'y'): Poza => (d, t) => {
     const c = lot(t, K6)

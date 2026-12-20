@@ -19,9 +19,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 NETWORK miga na czerwono: nazwa sieci
-0:15 NETWORK miga na żółto albo na zielono
-0:27 Reset Network i tryb chroniony
-0:42 NETWORK świeci na czerwono bez przerwy
+0:14 NETWORK miga na żółto albo na zielono
+0:26 Reset Network i tryb chroniony
+0:41 NETWORK świeci na czerwono bez przerwy
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

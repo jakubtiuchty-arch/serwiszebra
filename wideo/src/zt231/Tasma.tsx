@@ -38,7 +38,7 @@ const tasma = (B: Budowa): Koniec => {
   const cho = T(1, 'chociaż')
   const tas = T(1, 'taśma')
   const ZAM = ala - 0.3 // części wpadają na miejsce
-  const ALARM = z ? T(1, 'czerwona') - 0.05 : T(1, 'ribon') - 0.1
+  const ALARM = z ? T(1, 'czerwona') - 0.05 : T(1, 'ribbon') - 0.1
   const st0: St[] = ['r', null, null, 'r', null]
   const mig = (t: number, kol: 'r' | 'y' = 'r'): St[] => [kol, null, null, bl(t) > 0.5 ? kol : null, null]
   const k1: Kl[] = [
@@ -111,7 +111,7 @@ const tasma = (B: Budowa): Koniec => {
       },
     })
     B.C.push({ od: T(2, 'czwarta') - 0.1, doo: brk - 0.26, do_: 3 })
-    B.podpis('SUPPLIES', LED(3), T(2, 'saplajs') - 0.05, brk - 0.26, 250, -250)
+    B.podpis('SUPPLIES', LED(3), T(2, 'czwarta') + 0.02, brk - 0.26, 250, -250)
     B.dz('szum', s2, 0.4)
     for (const x of [7, 8]) B.dz('lampka', x + 0.02, 0.9)
     void mi
@@ -222,7 +222,7 @@ const tasma = (B: Budowa): Koniec => {
   const s9 = S(9)
   if (z) {
     const prz = T(6, 'przytrzymaj')
-    const HOLD = T(6, 'kancel')
+    const HOLD = T(6, 'anulowania')
     const PUSC = HOLD + 2
     const K = { a: PUSC + 0.12, b: s8 + 0.12, pod: T(7, 'podkład'), z1: T(7, 'bok') + 0.2, n1: T(7, 'potem') - 0.02, o2: T(7, 'etykieta') - 0.06, etk: T(7, 'taśma', 2), z2: T(7, 'zamknij') + 0.1, n2: T(7, 'pauzę') }
     const k6: Kl[] = [
@@ -281,12 +281,12 @@ const tasma = (B: Budowa): Koniec => {
     })
     B.podpis('miga na żółto', LED(3), T(8, 'na') - 0.06, T(8, 'drukarka') - 0.16, 240, -260)
     B.dz('szum', s8, 0.4)
-    B.dz('lampka', 41.02, 0.9)
+    B.dz('lampka', Math.ceil(s8 + 0.3) + 0.02, 0.9)
   } else {
     const men = T(6, 'menu')
-    const pri = T(6, 'print')
-    const sen = T(6, 'sensor')
-    const man = T(6, 'menual')
+    const pri = T(6, 'druk')
+    const sen = T(6, 'czujniki')
+    const man = T(6, 'ręczna')
     const dal = T(6, 'dalej')
     // z czerni taśmy wychodzi czarny panel alertu na ekranie drukarki
     const k6: Kl[] = [
@@ -314,7 +314,7 @@ const tasma = (B: Budowa): Koniec => {
         { od: sen + 0.26, e: { e: 'kal' }, tr: man + 0.1, traf: true, r: -8.4 },
       ],
       s7,
-      { talia: { od: T(6, 'kalibrejszyn') + 0.36, kon: dal + 0.9 } }
+      { talia: { od: T(6, 'kalibracja') + 0.36, kon: dal + 0.9 } }
     )
     B.sciezka([['Print', pri - 0.06], ['Sensors', sen - 0.06], ['Manual Calibration', man - 0.06]], s7 - 0.06)
 
@@ -343,12 +343,12 @@ const tasma = (B: Budowa): Koniec => {
     })
     B.napis('druk bez taśmy', bez - 0.04, zmi - 0.06)
     B.dz('wysun', bez + 0.1, 0.6)
-    lotMenu(B, [{ od: zmi, e: (t) => ({ e: 'wybor', karta: 2, nag: 'Print', nazwa: 'Print Type', op: ['Thermal Transfer', 'Direct Thermal'], wyb: t < T(7, 'dajrekt') + 0.12 ? 0 : 1 }), tr: T(7, 'dajrekt'), traf: 1 }], s8 + 0.3, { krag: { p: [2, 13, 17], dl: 0.36 } })
-    B.sciezka([['Print', zmi], ['Print Quality', zmi + 0.14], ['Print Type', T(7, 'print') + 0.1]], s8 - 0.08)
+    lotMenu(B, [{ od: zmi, e: (t) => ({ e: 'wybor', karta: 2, nag: 'Print', nazwa: 'Print Type', op: ['Thermal Transfer', 'Direct Thermal'], wyb: t < T(7, 'termiczny') + 0.12 ? 0 : 1 }), tr: T(7, 'termiczny'), traf: 1 }], s8 + 0.3, { krag: { p: [2, 13, 17], dl: 0.36 } })
+    B.sciezka([['Print', zmi], ['Print Quality', zmi + 0.14], ['Print Type', T(7, 'rodzaj')]], s8 - 0.08)
     B.dz('szum', zmi, 0.4)
 
     // ═════ 8. Ribbon In: karta odwraca się z czerwonej na żółtą ═════
-    const rin = T(8, 'ribon')
+    const rin = T(8, 'ribbon')
     const ODW = T(8, 'odwrotna')
     const obr = (t: number) => Math.PI * k(t, rin - 0.1, rin + 0.5, IO)
     B.ujecie({

@@ -140,12 +140,12 @@ const film = (B: Budowa): Koniec => {
   const SK1 = 1.22
   const SK2 = 2.12
   const wyjazd = (t: number) => k(t, 0.34, 1.16, IOQ)
-  const ZAL = z ? T(1, 'czerwono') : T(1, 'fejld') - 0.36
+  const ZAL = z ? T(1, 'czerwono') : T(1, 'failed') - 0.36
   const W1 = ZAL + 0.27
   const s2 = S(2)
   const W2 = z ? s2 + 0.44 : s2 + 0.18
   const BOK = z ? 0 : 1
-  const KOMU = z ? 2.3 : T(1, 'hed') - 0.1
+  const KOMU = z ? 2.3 : T(1, 'head') - 0.1
   const naBok = (t: number) => BOK * k(t, KOMU - 0.16, KOMU + 0.3, IOQ) * (1 - k(t, ZAL + 0.02, ZAL + 0.4, IOQ))
   const st1 = (t: number): Stan => {
     const w = wyjazd(t)
@@ -302,7 +302,7 @@ const film = (B: Budowa): Koniec => {
   const KE: Kl[] = []
   if (z) {
     const cz3 = T(4, 'czerwono')
-    const imiona = [T(4, 'status'), T(4, 'pauza'), T(4, 'data')]
+    const imiona = [T(4, 'status'), T(4, 'pauza'), T(4, 'dane')]
     const wte = T(4, 'wtedy')
     const A4 = s4 + 0.12
     WEJ = T(5, 'potrzebna') + 0.3
@@ -490,7 +490,7 @@ const film = (B: Budowa): Koniec => {
   B.podpis('kabel głowicy', naKablu, T(N.kab, 'kabel') - 0.06, luz - 0.16, 420, -230, { poza: p6 })
   B.podpis('luźny wtyk', wtyk, luz - 0.04, WSK - 0.06, 460, 170, { poza: p6 })
   const PEK: V3 = [1.2, 15.4, 4.8]
-  const KU = z ? s7 - 0.06 : T(6, 'hed') - 0.3
+  const KU = z ? s7 - 0.06 : T(6, 'head') - 0.3
   B.podpis('uszkodzony kabel', PEK, usz + 0.08, KU, 520, -150, { poza: p6, tlo: CZERW, kol: '#FFFFFF' })
   B.N.push({
     od: usz + 0.02,
@@ -515,8 +515,8 @@ const film = (B: Budowa): Koniec => {
 
   if (!z) {
     // dwa komunikaty od uszkodzonego kabla: linia odczytu dzieli kadr na żółty i czerwony
-    const H1 = T(6, 'hed') - 0.2
-    const H2 = T(6, 'hed', 2) - 0.08
+    const H1 = T(6, 'head') - 0.2
+    const H2 = T(6, 'head', 2) - 0.08
     const Km: Kl[] = [
       { t: H1, az: 0, el: 1, d: 42, cel: [0, 60, 0], fov: 28 },
       { t: s7 + 0.3, az: 0, el: 1, d: 39, cel: [0, 60, 0], fov: 28 },

@@ -24,9 +24,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 SUPPLIES miga na czerwono: brak taśmy
-0:12 Jak założyć taśmę barwiącą
-0:26 Kalibracja przyciskami PAUSE i CANCEL
-0:40 SUPPLIES miga na żółto
+0:11 Jak założyć taśmę barwiącą
+0:25 Kalibracja przyciskami PAUSE i CANCEL
+0:39 SUPPLIES miga na żółto
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

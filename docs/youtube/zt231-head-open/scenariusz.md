@@ -3,7 +3,7 @@
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” dla ZT231 i ZT111.
 **Dlaczego ta usterka:** komunikat „Head Open” zatrzymuje drukarkę, a z zewnątrz głowica wygląda na zamkniętą; zwykle wystarczy docisnąć dźwignię do końca.
 **Format:** 48 s, 1920×1080, 60 kl./s, kompozycja `zt231-head-open` (`wideo/src/zt231/Otwarta.tsx`, zestaw `Zestaw.tsx`).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music „headopen”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music „headopen”, 120 BPM, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Podgląd:** `wideo/scripts/zt-podglad.sh Otwarta <katalog>`, potem `zt231-arkusz.sh` i `zt231-kadry.sh`.
 **Źródła:** [ZT231 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide.html) (Zebra) – znaczenie diod i treść alertu według listy sprawdzonych faktów z briefu serii.
 
@@ -27,13 +27,13 @@ Zaczep i czujnik to prosty rysunek 2D. W modelu 3D niczego nie dodano, żeby nie
 
 | Czas | Lektor |
 |---|---|
-| 0:00 | Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta? |
-| 0:05 | Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi. |
+| 0:00 | Czy twoja Zebra ZT231 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta? |
+| 0:06 | Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi. |
 | 0:11 | Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca. |
-| 0:15 | Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę. |
-| 0:20 | Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować. |
+| 0:16 | Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę. |
+| 0:21 | Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować. |
 | 0:25 | Komunikat zniknął? Naciśnij PAUSE i drukuj dalej. |
-| 0:28 | Dalej widzisz „Head Open”? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte. |
+| 0:29 | Komunikat nie znika? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte. |
 | 0:35 | Zaczep jest pęknięty albo czujnik nie działa? To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty

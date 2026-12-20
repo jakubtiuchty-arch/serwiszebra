@@ -25,7 +25,7 @@ Rozdziały:
 0:00 Dwie czerwone diody: STATUS i SUPPLIES
 0:13 Etykiety w czujniku, prowadnica i kurz
 0:27 Kalibracja czujnika
-0:42 Czerwone diody wracają
+0:43 Czerwone diody wracają
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

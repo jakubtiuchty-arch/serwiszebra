@@ -2,8 +2,8 @@
 
 **Zlecenie:** seria „jedna usterka = jeden film” dla ZT231 i ZT111 (19.12.2026).
 **Dlaczego ta usterka:** drukarka staje w połowie pracy i wygląda na zepsutą, a najczęściej robi tylko przerwę na ostygnięcie; film mówi, co wtedy zrobić i jak nie doprowadzić do tego ponownie.
-**Format:** 51,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-head-over-temp` (`wideo/src/zt231/Goraco.tsx`, model wspólny `model.ts` w wersji `'ZT231'`; ta sama choreografia obsługuje oba modele).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „temp”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`).
+**Format:** 52,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-head-over-temp` (`wideo/src/zt231/Goraco.tsx`, model wspólny `model.ts` w wersji `'ZT231'`; ta sama choreografia obsługuje oba modele).
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „temp”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`).
 **Podgląd:** `wideo/scripts/zt-podglad.sh Goraco <katalog>`, potem `zt231-arkusz.sh` (FILM=zt231-head-over-temp) i `zt-kadry.mjs zt231-head-over-temp`.
 
 ## Pomysł na ruch (ten sam styl, własny motyw)
@@ -18,14 +18,14 @@
 | Czas | Lektor |
 |---|---|
 | 0:00 | Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto? |
-| 0:05 | Na ekranie jest „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę. |
-| 0:10 | Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej. |
+| 0:05 | Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę. |
+| 0:11 | Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej. |
 | 0:16 | Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj. |
 | 0:22 | W pomieszczeniu może być najwyżej czterdzieści stopni. |
 | 0:25 | Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę. |
-| 0:31 | Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny. |
-| 0:37 | STATUS znowu jest zielony? Drukuj dalej. |
-| 0:40 | Komunikat wraca, chociaż głowica jest chłodna? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:32 | Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny. |
+| 0:38 | STATUS znowu jest zielony? Drukuj dalej. |
+| 0:41 | Komunikat wraca, chociaż głowica jest chłodna? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 Obraz w scenach:
 

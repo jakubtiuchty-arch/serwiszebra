@@ -3,76 +3,76 @@
     {
       "tekst": "Czy twoja Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie?",
       "tekstOd": 0.0,
-      "tekstDo": 4.6,
+      "tekstDo": 4.591,
       "od": 0.0,
       "do": 5.0
     },
     {
       "tekst": "Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.",
       "tekstOd": 5.3,
-      "tekstDo": 8.63,
+      "tekstDo": 8.615,
       "od": 5.0,
       "do": 9.0
     },
     {
       "tekst": "Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Zaczyna się kalibracja.",
       "tekstOd": 9.3,
-      "tekstDo": 12.89,
+      "tekstDo": 13.615,
       "od": 9.0,
-      "do": 13.5
+      "do": 14.0
     },
     {
       "tekst": "Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok.",
-      "tekstOd": 13.8,
-      "tekstDo": 18.72,
-      "od": 13.5,
-      "do": 19.0
+      "tekstOd": 14.3,
+      "tekstDo": 19.218,
+      "od": 14.0,
+      "do": 19.5
     },
     {
       "tekst": "Zamknij głowicę i naciśnij PAUSE. Drukarka mierzy przerwę.",
-      "tekstOd": 19.3,
-      "tekstDo": 22.62,
-      "od": 19.0,
-      "do": 23.0
+      "tekstOd": 19.8,
+      "tekstDo": 23.105,
+      "od": 19.5,
+      "do": 23.5
     },
     {
       "tekst": "Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE. Trzecie naciśnięcie włącza drukowanie.",
-      "tekstOd": 23.3,
-      "tekstDo": 29.87,
-      "od": 23.0,
-      "do": 30.5
+      "tekstOd": 23.8,
+      "tekstDo": 30.354,
+      "od": 23.5,
+      "do": 31.0
     },
     {
       "tekst": "Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.",
-      "tekstOd": 30.8,
-      "tekstDo": 34.32,
-      "od": 30.5,
-      "do": 35.0
+      "tekstOd": 31.3,
+      "tekstDo": 34.807,
+      "od": 31.0,
+      "do": 35.5
     },
     {
       "tekst": "Sprawdź też etykiety. Przerwa między nimi musi mieć od dwóch do czterech milimetrów.",
-      "tekstOd": 35.3,
-      "tekstDo": 39.4,
-      "od": 35.0,
-      "do": 40.0
+      "tekstOd": 35.8,
+      "tekstDo": 39.881,
+      "od": 35.5,
+      "do": 40.5
     },
     {
       "tekst": "Każda etykieta trafia w swoje miejsce? Gotowe.",
-      "tekstOd": 40.3,
-      "tekstDo": 42.79,
-      "od": 40.0,
-      "do": 43.0
+      "tekstOd": 40.8,
+      "tekstDo": 43.285,
+      "od": 40.5,
+      "do": 43.5
     },
     {
       "tekst": "Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 43.3,
-      "tekstDo": 49.51,
-      "od": 43.0,
-      "do": 55.0
+      "tekstOd": 43.8,
+      "tekstDo": 50.034,
+      "od": 43.5,
+      "do": 55.5
     }
   ],
-  "koniec": 55.0,
+  "koniec": 55.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

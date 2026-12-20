@@ -482,7 +482,7 @@ const komputer = (B: Budowa): Koniec => {
   for (const x of [1.2, 1.62, 2.04, 2.46]) B.dz('klik', x, 0.28)
 
   // ═════ 2. Sama drukarka: FEED + CANCEL, etykieta z ustawieniami ═════
-  const HOLD = T(2, 'fid')
+  const HOLD = T(2, 'wysuwu')
   const PUSC = HOLD + 2
   const DR = T(2, 'drukarka')
   const SPR_ = T(2, 'jest') - 0.02
@@ -668,7 +668,7 @@ const komputer = (B: Budowa): Koniec => {
 
   // ═════ 5. DATA nie miga: dane wychodzą złym portem ═════
   const wys5 = T(5, 'wyślij')
-  const dat5 = T(5, 'data')
+  const dat5 = T(5, 'danych')
   const nie5 = T(5, 'nie')
   const dan = T(5, 'dane')
   const spr5 = T(5, 'sprawdź')
@@ -757,7 +757,7 @@ const komputer = (B: Budowa): Koniec => {
       return { kadr: c, ust: jasno(cien(c)) }
     },
   })
-  B.podpis('DATA miga', LED(2), T(6, 'data') - 0.02, mig + 0.3, 300, -230)
+  B.podpis('DATA miga', LED(2), T(6, 'danych') - 0.02, mig + 0.3, 300, -230)
   B.podpis('nic nie wychodzi', [2.4, 12.2, 19.4], nic + 0.12, ste - 0.16, 330, 250)
   B.dz('szum', s6, 0.4)
   for (let i = 0; i < 4; i++) B.dz('lampka', s6 + 0.26 + i * 2 * RYTM, 0.4)

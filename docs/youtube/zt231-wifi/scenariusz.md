@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria filmów o usterkach ZT231, jedna usterka = jeden film.
 **Dlaczego ta usterka:** przy Wi-Fi sama dioda NETWORK mówi kolorem i miganiem, na czym drukarka stanęła, ale bez instrukcji nikt tego nie odczyta.
-**Format:** 54,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt231Wifi`; model wspólny `model.ts` w wersji `'ZT231'`).
+**Format:** 54 s, 1920×1080, 60 kl./s, kompozycja `zt231-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt231Wifi`; model wspólny `model.ts` w wersji `'ZT231'`).
 **Lektor:** `lektor.mp3`, 1,25×, −14 LUFS. Muzyka: utwór „wifi”, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh Wifi <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT231 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide.html) (Zebra): diody przy połączeniu Wi-Fi, menu Connection.
@@ -31,13 +31,13 @@ Nowe w filmie (w `Wifi.tsx`, nie w modelu): łuki, porównanie nazw, karty hasł
 |---|---|
 | 0:00 | Czy twoja Zebra ZT231 nie łączy się z Wi-Fi? |
 | 0:04 | Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła. |
-| 0:08 | Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci, czyli ESSID. Musi się zgadzać co do litery. |
-| 0:15 | Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń. |
-| 0:21 | Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę. |
-| 0:27 | Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni. |
-| 0:32 | Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
-| 0:38 | Dioda świeci na zielono i już nie miga? Gotowe. |
-| 0:42 | Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:08 | Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci (ESSID). Musi się zgadzać co do litery. |
+| 0:14 | Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń. |
+| 0:20 | Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę. |
+| 0:26 | Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni. |
+| 0:31 | Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
+| 0:37 | Dioda świeci na zielono i już nie miga? Gotowe. |
+| 0:41 | Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty (ZT231 User Guide)
 

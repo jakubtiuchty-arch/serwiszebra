@@ -338,9 +338,9 @@ const gilotyna = (B: Budowa): Koniec => {
 
   // ═════ 1. Ostrze tnie w rytm, trzecie cięcie rozcina też kadr; potem staje w połowie ═════
   const C1 = [0.5, 1.0, 1.5]
-  const C2 = [2.5]
+  const C2 = z ? [2.5] : [2.5, 3.0]
   const ZAM = 2.0
-  const ALARM = 3.0
+  const ALARM = z ? 3.0 : T(1, 'cutter') - 0.36
   const kA: Kl[] = [
     { t: 0, az: 56, el: 26, d: 26, cel: [2.6, 12, 20], fov: 30 },
     { t: 0.5, az: 44, el: 18, d: 20, cel: [2.6, 12.2, 19.8], fov: 30 },
@@ -417,7 +417,7 @@ const gilotyna = (B: Budowa): Koniec => {
   B.dz('druk', 0.02, 0.35, { dl: 1.4 })
   B.dz('uderzenie', ZAM, 0.9)
   B.dz('druk', ZAM, 0.35, { dl: 0.42 })
-  B.dz('ciecie', 2.5, 0.7)
+  for (const c of C2) B.dz('ciecie', c, 0.7)
   B.dz('klik', ALARM, 0.9)
   B.dz('prasa', ALARM, 0.7)
   B.dz('uderzenie', ALARM + 0.24, 1)

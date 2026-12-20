@@ -2,7 +2,7 @@
 """Podkład muzyczny filmów serii ZT231/ZT111: tnie utwór z ElevenLabs (120 BPM) pod sceny filmu.
 
 Każda scena zaczyna się na pierwszej mierze taktu źródła, więc zmiana sceny trafia w mocne uderzenie.
-CIECIA: film -> (utwór, [(początek w filmie, skąd w źródle)], [(cisza od, do)]). Koniec filmu z sceny.json.
+Cięcia są w folderze filmu, w muzyka.json: {"utwor": …, "ciecia": [[początek w filmie, skąd w źródle], …], "cisza": [[od, do], …]}. Koniec filmu z sceny.json.
 Użycie: zt-dzwiek.py <katalog z utworami> <film> [<film>...]"""
 import json
 import subprocess
@@ -13,10 +13,6 @@ import numpy as np
 
 SR, X = 48000, 0.014
 DOC = Path(__file__).resolve().parents[2] / 'docs/youtube'
-CIECIA = {
-    'zt231-ribbon-out': ('ribbon', [(0, 16), (5.5, 12), (10, 0), (15, 20), (24.5, 30), (32, 4), (37.5, 40), (43.5, 48), (46.5, 52)], []),
-    'zt111-nie-widzi-tasmy': ('ribbon', [(0, 16), (6, 12), (12, 0), (17, 20), (26.5, 30), (32, 4), (40, 40), (46, 48), (50, 52)], []),
-}
 
 
 def zloz(a, cz, kon):
@@ -41,13 +37,8 @@ def zloz(a, cz, kon):
 
 
 for film in sys.argv[2:]:
-    # nowe filmy mają cięcia w swoim folderze: muzyka.json {"utwor": …, "ciecia": [[film, źródło], …], "cisza": [[od, do], …]}
-    pm = DOC / film / 'muzyka.json'
-    if pm.exists():
-        m = json.loads(pm.read_text())
-        utw, cz, cisza = m['utwor'], m['ciecia'], m.get('cisza', [])
-    else:
-        utw, cz, cisza = CIECIA[film]
+    m = json.loads((DOC / film / 'muzyka.json').read_text())
+    utw, cz, cisza = m['utwor'], m['ciecia'], m.get('cisza', [])
     kon = json.loads((DOC / film / 'sceny.json').read_text())['koniec']
     r = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f'{sys.argv[1]}/{utw}.mp3', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
     out = zloz(np.frombuffer(r.stdout, np.float32).reshape(-1, 2).copy(), cz, kon)

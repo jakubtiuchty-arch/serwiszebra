@@ -3,69 +3,69 @@
     {
       "tekst": "Czy twoja Zebra ZT111 wysuwa etykiety, ale wszystkie są puste?",
       "tekstOd": 0.0,
-      "tekstDo": 4.22,
+      "tekstDo": 4.208,
       "od": 0.0,
       "do": 4.5
     },
     {
       "tekst": "Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.",
       "tekstOd": 4.8,
-      "tekstDo": 10.89,
+      "tekstDo": 11.577,
       "od": 4.5,
-      "do": 11.5
+      "do": 12.0
     },
     {
       "tekst": "Wyszła etykieta pełna tekstu? Drukarka jest sprawna. Szukaj błędu w komputerze, w sterowniku albo w projekcie etykiety.",
-      "tekstOd": 11.8,
-      "tekstDo": 18.0,
-      "od": 11.5,
-      "do": 18.5
+      "tekstOd": 12.3,
+      "tekstDo": 18.481,
+      "od": 12.0,
+      "do": 19.0
     },
     {
       "tekst": "Test też jest pusty? Sprawdź, czy etykiety potrzebują taśmy barwiącej. Zadrap jedną paznokciem.",
-      "tekstOd": 18.8,
-      "tekstDo": 23.91,
-      "od": 18.5,
-      "do": 24.5
+      "tekstOd": 19.3,
+      "tekstDo": 24.402,
+      "od": 19.0,
+      "do": 25.0
     },
     {
       "tekst": "Została ciemna kreska? To etykieta termiczna, drukuje bez taśmy.",
-      "tekstOd": 24.8,
-      "tekstDo": 28.3,
-      "od": 24.5,
-      "do": 28.5
+      "tekstOd": 25.3,
+      "tekstDo": 28.784,
+      "od": 25.0,
+      "do": 29.0
     },
     {
       "tekst": "Nie ma kreski? Załóż taśmę. Barwiąca strona musi dotykać etykiety.",
-      "tekstOd": 28.8,
-      "tekstDo": 32.53,
-      "od": 28.5,
-      "do": 33.0
+      "tekstOd": 29.3,
+      "tekstDo": 33.014,
+      "od": 29.0,
+      "do": 33.5
     },
     {
       "tekst": "Przeciągnij ją pod głowicą, nawiń na gilzę i opuść dźwignię, aż się zablokuje.",
-      "tekstOd": 33.3,
-      "tekstDo": 37.41,
-      "od": 33.0,
-      "do": 38.0
+      "tekstOd": 33.8,
+      "tekstDo": 37.898,
+      "od": 33.5,
+      "do": 38.5
     },
     {
       "tekst": "Tekst jest na etykiecie? Gotowe.",
-      "tekstOd": 38.3,
-      "tekstDo": 40.09,
-      "od": 38.0,
-      "do": 40.5
+      "tekstOd": 38.8,
+      "tekstDo": 40.581,
+      "od": 38.5,
+      "do": 41.0
     },
     {
       "tekst": "Dalej pusto? Głowica albo jej kabel mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 40.8,
-      "tekstDo": 47.75,
-      "od": 40.5,
-      "do": 53.0
+      "tekstOd": 41.3,
+      "tekstDo": 48.274,
+      "od": 41.0,
+      "do": 53.5
     }
   ],
-  "koniec": 53.0,
+  "koniec": 53.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

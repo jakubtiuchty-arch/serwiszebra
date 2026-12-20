@@ -1,71 +1,77 @@
 {
   "sceny": [
     {
-      "tekst": "Czy twoja Zebra ZT231R drukuje „VOID” na każdej etykiecie?",
+      "tekst": "Czy twoja Zebra ZT231R drukuje napis „VOID” na każdej etykiecie?",
       "tekstOd": 0.0,
-      "tekstDo": 4.31,
+      "tekstDo": 5.226,
       "od": 0.0,
-      "do": 5.0
+      "do": 5.5,
+      "wolno": [
+        [
+          4.29,
+          4.982
+        ]
+      ]
     },
     {
       "tekst": "To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.",
-      "tekstOd": 5.3,
-      "tekstDo": 9.23,
-      "od": 5.0,
-      "do": 9.5
+      "tekstOd": 5.8,
+      "tekstDo": 9.716,
+      "od": 5.5,
+      "do": 10.0
     },
     {
       "tekst": "Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2.",
-      "tekstOd": 9.8,
-      "tekstDo": 13.97,
-      "od": 9.5,
-      "do": 14.5
+      "tekstOd": 10.3,
+      "tekstDo": 14.85,
+      "od": 10.0,
+      "do": 15.5
     },
     {
       "tekst": "Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.",
-      "tekstOd": 14.8,
-      "tekstDo": 18.93,
-      "od": 14.5,
-      "do": 19.5
+      "tekstOd": 15.8,
+      "tekstDo": 19.974,
+      "od": 15.5,
+      "do": 20.5
     },
     {
       "tekst": "Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej.",
-      "tekstOd": 19.8,
-      "tekstDo": 24.95,
-      "od": 19.5,
-      "do": 25.5
+      "tekstOd": 20.8,
+      "tekstDo": 26.527,
+      "od": 20.5,
+      "do": 27.0
     },
     {
       "tekst": "Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.",
-      "tekstOd": 25.8,
-      "tekstDo": 32.03,
-      "od": 25.5,
-      "do": 32.5
+      "tekstOd": 27.3,
+      "tekstDo": 32.954,
+      "od": 27.0,
+      "do": 33.5
     },
     {
       "tekst": "Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe.",
-      "tekstOd": 32.8,
-      "tekstDo": 37.06,
-      "od": 32.5,
-      "do": 37.5
+      "tekstOd": 33.8,
+      "tekstDo": 38.213,
+      "od": 33.5,
+      "do": 38.5
     },
     {
-      "tekst": "Dalej VOID? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.",
-      "tekstOd": 37.8,
-      "tekstDo": 42.22,
-      "od": 37.5,
-      "do": 42.5
+      "tekst": "Napis dalej jest? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.",
+      "tekstOd": 38.8,
+      "tekstDo": 43.638,
+      "od": 38.5,
+      "do": 44.0
     },
     {
       "tekst": "Nie pomogło? Moduł RFID wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 42.8,
-      "tekstDo": 49.23,
-      "od": 42.5,
-      "do": 54.5
+      "tekstOd": 44.3,
+      "tekstDo": 50.755,
+      "od": 44.0,
+      "do": 56.0
     }
   ],
-  "koniec": 54.5,
+  "koniec": 56.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

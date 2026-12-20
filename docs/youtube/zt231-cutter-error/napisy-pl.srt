@@ -1,79 +1,79 @@
 1
-00:00:00,000 --> 00:00:04,010
-Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”?
+00:00:00,000 --> 00:00:04,827
+Czy twoja Zebra ZT231 z gilotyną pokazuje komunikat „Cutter Error”?
 
 2
-00:00:04,800 --> 00:00:06,820
+00:00:05,800 --> 00:00:07,818
 Ostrze zatrzymało się na drodze etykiet.
 
 3
-00:00:06,870 --> 00:00:08,580
+00:00:07,868 --> 00:00:09,575
 Drukarka czeka, aż je odblokujesz.
 
 4
-00:00:09,300 --> 00:00:12,025
+00:00:10,300 --> 00:00:13,013
 Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka.
 
 5
-00:00:12,075 --> 00:00:14,310
+00:00:13,063 --> 00:00:15,289
 Ostrze jest ostre, nie dotykaj go palcami.
 
 6
-00:00:15,300 --> 00:00:17,808
+00:00:16,300 --> 00:00:18,805
 Otwórz pokrywę i wyjmij etykiety z gilotyny.
 
 7
-00:00:17,858 --> 00:00:19,900
+00:00:18,855 --> 00:00:20,896
 Odkręć śrubę i wysuń osłonę do góry.
 
 8
-00:00:20,800 --> 00:00:24,073
+00:00:21,800 --> 00:00:25,059
 Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy.
 
 9
-00:00:24,123 --> 00:00:25,180
+00:00:25,109 --> 00:00:26,162
 Poczekaj, aż wyschną.
 
 10
-00:00:25,800 --> 00:00:28,515
+00:00:26,800 --> 00:00:29,508
 Nałóż na ostrza cienką warstwę oleju silikonowego.
 
 11
-00:00:28,565 --> 00:00:29,400
+00:00:29,558 --> 00:00:30,390
 Nadmiar zetrzyj.
 
 12
-00:00:30,300 --> 00:00:33,777
+00:00:31,300 --> 00:00:34,763
 Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
 
 13
-00:00:33,827 --> 00:00:35,510
+00:00:34,813 --> 00:00:36,489
 Ostrze samo wróci na miejsce.
 
 14
-00:00:36,300 --> 00:00:37,317
+00:00:37,300 --> 00:00:38,314
 Komunikat zniknął?
 
 15
-00:00:37,367 --> 00:00:37,732
+00:00:38,364 --> 00:00:38,728
 Gotowe.
 
 16
-00:00:37,782 --> 00:00:40,280
+00:00:38,778 --> 00:00:41,271
 Czyść gilotynę co dwie, trzy rolki etykiet.
 
 17
-00:00:41,300 --> 00:00:42,005
+00:00:42,300 --> 00:00:43,010
 Błąd wraca?
 
 18
-00:00:42,055 --> 00:00:43,652
+00:00:43,060 --> 00:00:44,667
 Gilotyna wymaga naprawy.
 
 19
-00:00:43,702 --> 00:00:45,986
+00:00:44,717 --> 00:00:47,016
 Zgłoś drukarkę na serwis-zebry.pl.
 
 20
-00:00:46,036 --> 00:00:47,290
+00:00:47,066 --> 00:00:48,328
 Link masz w opisie.

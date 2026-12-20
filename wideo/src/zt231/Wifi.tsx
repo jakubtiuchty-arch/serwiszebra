@@ -224,7 +224,7 @@ const wifi = (B: Budowa): Koniec => {
 
   // ═════ 2. NETWORK: trzy łuki to trzy etapy ═════
   const s3 = S(3)
-  const net = T(2, 'netłork')
+  const net = T(2, 'sieci')
   const ETAP = [T(2, 'pokazuje') - 0.02, T(2, 'którym') - 0.06, T(2, 'etapie') + 0.02]
   const UTK = T(2, 'utknęła')
   const k2: Kl[] = [MAK(s2 - 0.1, -22, 16), MAK(net, -4, 13), MAK(UTK, 6, 12.4), MAK(s3 + 0.5, 10, 12)]
@@ -237,7 +237,7 @@ const wifi = (B: Budowa): Koniec => {
     return { kadr: c, ust: jasno(makro(c, { tlo: '#CBD5DB' })) }
   }
   fala(B, s2 - 0.04, px(k1, NET), p2, 0.4)
-  B.podpis('NETWORK', NET, net - 0.02, ETAP[0] - 0.12, 430, 150)
+  B.podpis('NETWORK', NET, net - 0.2, ETAP[0] - 0.12, 430, 150)
   const KOLE = [CZERW, ZOLTE, ZIEL]
   B.N.push({
     od: ETAP[0],
@@ -275,7 +275,7 @@ const wifi = (B: Budowa): Koniec => {
   const mi3 = T(3, 'miga')
   const szu = T(3, 'szuka')
   const naz = T(3, z ? 'nazwa' : 'nazwę')
-  const ess = T(3, 'es')
+  const ess = T(3, 'sieci', 2)
   const mus = T(3, 'musi')
   const codo = T(3, 'co')
   const r3 = migajaca(3, 'r', naz - 0.3)
@@ -284,7 +284,7 @@ const wifi = (B: Budowa): Koniec => {
     B.N.push({ od: od - 0.1, doo, el: (t, c) => { const [x, y] = naEkran(c, NET); return <Luki x={x} y={y} L={fale(t, od, doo, { r0: 90, r1: 500, gr: 44, kol })} /> } })
   faleGora(r3.K, mi3, naz - 0.3, '#FFFFFF')
   B.podpis('miga na czerwono', NET, s3 + 0.02 + PELNE, szu - 0.12, 400, 190)
-  B.napis('szuka sieci', szu - 0.02, naz - 0.36)
+  B.napis('szuka sieci', szu - 0.02, naz - 0.24)
   B.N.push({ od: naz - 0.04, doo: S(4) + 0.02, el: (t) => <Nazwy t={t} a={naz - 0.02} por={mus} ost={codo + 0.3} doo={S(4) - 0.02} x={1300} /> })
   B.napis('nazwa sieci (ESSID)', ess - 0.04, codo - 0.1, { x: 1300, y: 130 })
   B.napis('co do litery', codo - 0.02, S(4) - 0.04, { x: 1300, y: 130 })
@@ -318,7 +318,7 @@ const wifi = (B: Budowa): Koniec => {
   B.napis('nie może się zalogować', nmo - 0.02, spr4 - 0.1)
   B.N.push({ od: spr4, doo: S(5) + 0.02, el: (t) => <Logowanie t={t} a={T(4, 'hasło')} b={T(4, 'rodzaj')} doo={S(5) - 0.02} x={1300} /> })
   B.dz('klik', zna + 0.1, 0.8)
-  for (const s of [17, 18]) B.dz('prasa', s + 0.6, 0.5)
+  for (const s of [2, 3]) B.dz('prasa', S(4) + s + 0.6, 0.5)
   B.dz('wysun', T(4, 'hasło'), 0.6)
   for (let i = 0; i < 8; i++) B.dz('dotyk', T(4, 'hasło') + 0.2 + i * 0.07, 0.4)
   B.dz('wysun', T(4, 'rodzaj'), 0.6)
@@ -383,7 +383,7 @@ const wifi = (B: Budowa): Koniec => {
   B.napis('połączona, słaby sygnał', sla - 0.04, prz - 0.08)
   B.napis('bliżej routera', T(5, 'bliżej') - 0.04, dok - 0.12)
   B.napis('dokręć antenę', dok + 0.3, s6 - 0.04, { x: 500, y: 900 })
-  B.dz('lampka', 21.03, 0.5)
+  B.dz('lampka', S(5) + 0.03, 0.5)
   for (let i = 0; i < 3; i++) B.dz('klik', pol + 0.1 + i * 0.12, 0.6)
   B.dz('wysun', prz + 0.2, 0.7)
   B.dz('klik', blz, 0.9)
@@ -410,10 +410,10 @@ const wifi = (B: Budowa): Koniec => {
   let k6: Kl[]
   let z6: V3
   if (!z) {
-    const kon = T(6, 'konekszyn')
-    const nets = T(6, 'netłorks')
+    const kon = T(6, 'połączenie')
+    const nets = T(6, 'sieci')
     const res = T(6, 'reset')
-    const TAK = T(6, 'netłork') + 0.36
+    const TAK = T(6, 'sieci', 2) + 0.36
     const bez = T(6, 'bez')
     const lista = (x?: number) => ({ e: 'lista' as const, karta: 1, nag: 'Connection', poz: LISTA_SIEC, traf: x })
     lotMenu(

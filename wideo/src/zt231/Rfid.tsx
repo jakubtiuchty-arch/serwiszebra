@@ -140,7 +140,7 @@ const rfid = (B: Budowa): Koniec => {
   const { GUZ, EKR } = H
 
   // ═════ 1. Każda etykieta z nadrukiem VOID ═════
-  const woj = T(1, 'wojd')
+  const woj = T(1, 'void')
   const CZ = woj - 0.2
   const s2 = S(2)
   const c2 = s2 - 0.1
@@ -235,7 +235,7 @@ const rfid = (B: Budowa): Koniec => {
   const mus = T(3, 'musi')
   const chi3 = T(3, 'chip')
   const std = T(3, 'standardzie')
-  const gen = T(3, 'dżen')
+  const gen = T(3, 'drugiej')
   const s4 = S(4)
   const c4 = s4 - 0.1
   const Y3 = 60
@@ -310,10 +310,10 @@ const rfid = (B: Budowa): Koniec => {
 
   // ═════ 4. Kalibracja etykiet: lot przez menu ═════
   const men = T(4, 'menu')
-  const pri = T(4, 'print')
-  const sen = T(4, 'sensor')
-  const man = T(4, 'menual')
-  const kal = T(4, 'kalibrejszyn')
+  const pri = T(4, 'druk')
+  const sen = T(4, 'czujniki')
+  const man = T(4, 'ręczna')
+  const kal = T(4, 'kalibracja', 2)
   const s5 = S(5)
   const c5 = s5 - 0.1
   const SENS: StanEkranu = { e: 'menu', sensory: true }
@@ -329,7 +329,7 @@ const rfid = (B: Budowa): Koniec => {
   B.dz('szum', c4 + 0.2, 0.3)
 
   // ═════ 5. FEED: jedna etykieta wystaje ═════
-  const fid = T(5, 'fid')
+  const fid = T(5, 'wysuwu')
   const wys5 = T(5, 'wysunie')
   const jed = T(5, 'jedna')
   const odr = T(5, 'nie')
@@ -365,18 +365,18 @@ const rfid = (B: Budowa): Koniec => {
   // ═════ 6a. Menu RFID › RFID Calibrate ═════
   const men6 = T(6, 'menu')
   const wyb = T(6, 'wybierz')
-  const kal6 = T(6, 'kalibrejt')
+  const kal6 = T(6, 'kalibrację')
   const dru = T(6, 'drukarka')
   const c6b = dru - 0.2
   const RF: [string, 0 | 1, string?][] = [['RFID Status', 1], ['RFID Test', 1], ['RFID Calibrate', 1], ['Read Power', 1], ['Write Power', 1]]
   lotMenu(B, [
     { od: c6, e: { e: 'home', stan: 'idle' } },
-    { od: men6 + 0.3, e: { e: 'lista', karta: 3, nag: 'RFID', poz: RF }, tr: wyb + 0.3, traf: 2, r: R_LISTA(2) },
-    { od: wyb + 0.62, e: { e: 'rfidkal', stan: 'start' }, tr: kal6 + 0.3, traf: true },
+    { od: men6 + 0.3, e: { e: 'lista', karta: 3, nag: 'RFID', poz: RF }, tr: wyb + 0.1, traf: 2, r: R_LISTA(2) },
+    { od: wyb + 0.36, e: { e: 'rfidkal', stan: 'start' }, tr: kal6 + 0.3, traf: true },
   ], c6b + 0.6)
   const p6m = B.U[B.U.length - 1].poza
   przeswietl(B, c6, p5z, { chipy: (d, t) => { for (let i = 0; i < 3; i++) d.op.chipNaTorze(i, srodek(3 * SKOK + w5(t) + 0.05, i)) } })
-  B.sciezka([['Menu', men6 - 0.04], ['RFID', T(6, 'er') - 0.02], ['RFID Calibrate', kal6 - 0.5]], c6b - 0.02)
+  B.sciezka([['Menu', men6 - 0.04], ['RFID', T(6, 'er') - 0.02], ['RFID Calibrate', wyb - 0.06]], c6b - 0.02)
 
   // ═════ 6b. Cały kadr prześwietlony: etykieta szuka miejsca nad anteną ═════
   const mie = T(6, 'miejsce')
@@ -429,7 +429,7 @@ const rfid = (B: Budowa): Koniec => {
   B.dz('lampka', ZI6 + 0.04, 0.8)
 
   // ═════ 7. RFID Test: odczyt i zapis, GOTOWE ═════
-  const tes = T(7, 'test')
+  const tes = T(7, 'er') + 0.4
   const odc = T(7, 'okej', 1)
   const zap = T(7, 'okej', 2)
   const got = T(7, 'gotowe')
@@ -437,11 +437,11 @@ const rfid = (B: Budowa): Koniec => {
   const ZI = got - 0.22
   const c8 = s8 - 0.06
   lotMenu(B, [
-    { od: c7, e: { e: 'lista', karta: 3, nag: 'RFID', poz: RF }, tr: T(7, 'er') + 0.06, traf: 1, r: R_LISTA(1) },
-    { od: T(7, 'er') + 0.4, e: (t) => ({ e: 'rfidtest', odczyt: t > odc, zapis: t > zap }), tr: tes + 0.02, traf: true },
+    { od: c7, e: { e: 'lista', karta: 3, nag: 'RFID', poz: RF }, tr: T(7, 'teście') + 0.06, traf: 1, r: R_LISTA(1) },
+    { od: T(7, 'teście') + 0.4, e: (t) => ({ e: 'rfidtest', odczyt: t > odc, zapis: t > zap }), tr: tes + 0.02, traf: true },
   ], ZI + 0.5)
   przeswietl(B, c7, p6z, { stareRtg: p6x })
-  B.sciezka([['RFID', c7 + 0.2], ['RFID Test', T(7, 'er') - 0.02]], ZI - 0.04)
+  B.sciezka([['RFID', c7 + 0.2], ['RFID Test', T(7, 'teście') - 0.02]], ZI - 0.04)
   B.dz('klik', odc, 1)
   B.dz('klik', zap, 1)
   const k7: Kl[] = [

@@ -19,7 +19,7 @@ Rozdziały:
 0:00 Co znaczy Head Identification Failed
 0:13 Oryginalna głowica: 203 albo 300 dpi
 0:24 Kabel głowicy i migający STATUS
-0:37 Wymiana głowicy i kabla
+0:38 Wymiana głowicy i kabla
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

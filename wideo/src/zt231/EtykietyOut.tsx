@@ -132,8 +132,8 @@ const etykiety = (B: Budowa): Koniec => {
   const s3 = S(3)
   const dwo = T(2, 'dwóch')
   const DIO = T(2, 'czerwonych')
-  const sta = T(2, 'status')
-  const sap = T(2, 'saplajs')
+  const sta = T(2, 'pierwsza')
+  const sap = T(2, 'czwarta')
   const swi = T(2, 'świecą')
   const k2: Kl[] = [
     { t: s2 - 0.1, az: -16, el: 8, d: 17, cel: [-8.4, 24.4, 20.5], fov: 27 },
@@ -438,7 +438,7 @@ const etykiety = (B: Budowa): Koniec => {
 
   // ═════ 7. Diody dalej świecą: PAUSE i CANCEL przez dwie sekundy ═════
   const skl = T(7, 'skalibruj')
-  const HOLD = T(7, 'pauzę') + 0.3
+  const HOLD = T(7, 'pauzy') + 0.3
   const PUSC = HOLD + 2
   const n3 = T(8, 'naciśnięcie') + 0.22
   const K8 = { a: PUSC + 0.12, b: S(9), pod: T(8, 'podkład'), z1: T(8, 'głowicę') + 0.2, n1: T(8, 'pauzę') + 0.06, o2: T(8, 'potem') - 0.1, etk: T(8, 'z') - 0.04, z2: T(8, 'z') + 0.38, n2: T(8, 'trzecie') - 0.12 }

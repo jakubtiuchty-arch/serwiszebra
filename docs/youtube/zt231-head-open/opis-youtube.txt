@@ -19,7 +19,7 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 Rozdziały:
 0:00 Co znaczy Head Open
 0:11 Co blokuje głowicę i jak ją zamknąć
-0:28 Zaczep na dźwigni i czujnik
+0:29 Zaczep na dźwigni i czujnik
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

@@ -3,69 +3,69 @@
     {
       "tekst": "Czy twoja Zebra ZT231 nie łączy się z Wi-Fi?",
       "tekstOd": 0.0,
-      "tekstDo": 3.45,
+      "tekstDo": 3.455,
       "od": 0.0,
       "do": 4.0
     },
     {
       "tekst": "Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.",
       "tekstOd": 4.3,
-      "tekstDo": 7.86,
+      "tekstDo": 8.026,
       "od": 4.0,
       "do": 8.5
     },
     {
-      "tekst": "Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci, czyli ESSID. Musi się zgadzać co do litery.",
+      "tekst": "Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci (ESSID). Musi się zgadzać co do litery.",
       "tekstOd": 8.8,
-      "tekstDo": 14.79,
+      "tekstDo": 13.635,
       "od": 8.5,
-      "do": 15.0
+      "do": 14.0
     },
     {
       "tekst": "Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.",
-      "tekstOd": 15.3,
-      "tekstDo": 20.44,
-      "od": 15.0,
-      "do": 21.0
+      "tekstOd": 14.3,
+      "tekstDo": 19.432,
+      "od": 14.0,
+      "do": 20.0
     },
     {
       "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.",
-      "tekstOd": 21.3,
-      "tekstDo": 26.77,
-      "od": 21.0,
-      "do": 27.0
+      "tekstOd": 20.3,
+      "tekstDo": 25.766,
+      "od": 20.0,
+      "do": 26.0
     },
     {
       "tekst": "Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni.",
-      "tekstOd": 27.3,
-      "tekstDo": 32.15,
-      "od": 27.0,
-      "do": 32.5
+      "tekstOd": 26.3,
+      "tekstDo": 30.956,
+      "od": 26.0,
+      "do": 31.5
     },
     {
       "tekst": "Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.",
-      "tekstOd": 32.8,
-      "tekstDo": 37.87,
-      "od": 32.5,
-      "do": 38.5
+      "tekstOd": 31.8,
+      "tekstDo": 36.866,
+      "od": 31.5,
+      "do": 37.5
     },
     {
       "tekst": "Dioda świeci na zielono i już nie miga? Gotowe.",
-      "tekstOd": 38.8,
-      "tekstDo": 41.44,
-      "od": 38.5,
-      "do": 42.0
+      "tekstOd": 37.8,
+      "tekstDo": 40.428,
+      "od": 37.5,
+      "do": 41.0
     },
     {
       "tekst": "Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 42.3,
-      "tekstDo": 49.49,
-      "od": 42.0,
-      "do": 54.5
+      "tekstOd": 41.3,
+      "tekstDo": 48.508,
+      "od": 41.0,
+      "do": 54.0
     }
   ],
-  "koniec": 54.5,
+  "koniec": 54.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

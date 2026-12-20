@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria filmów o usterkach ZT231, jedna usterka = jeden film.
 **Dlaczego ta usterka:** same zera na ekranie nie mówią, czy winny jest kabel, router czy ustawienie; dioda NETWORK pozwala to rozdzielić bez serwisu.
-**Format:** 58,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-brak-sieci` (`wideo/src/zt231/Siec.tsx`, `Zt231BrakSieci`; model wspólny `model.ts` w wersji `'ZT231'`).
+**Format:** 57 s, 1920×1080, 60 kl./s, kompozycja `zt231-brak-sieci` (`wideo/src/zt231/Siec.tsx`, `Zt231BrakSieci`; model wspólny `model.ts` w wersji `'ZT231'`).
 **Lektor:** `lektor.mp3`, 1,25×, −14 LUFS. Muzyka: utwór „siec”, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh Siec <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT231 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide.html) (Zebra): diody, zakładka Printer Info, menu Connection.
@@ -32,9 +32,9 @@ Nowe w filmie (w `Siec.tsx`, nie w modelu): bębny adresu, drugi (szary) kabel s
 | 0:16 | Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu. |
 | 0:23 | NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network. |
 | 0:30 | Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network. |
-| 0:37 | Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
-| 0:43 | NETWORK świeci na zielono i jest adres? Gotowe. |
-| 0:46 | Dalej same zera? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
+| 0:36 | Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło. |
+| 0:41 | NETWORK świeci na zielono i jest adres? Gotowe. |
+| 0:45 | Dalej same zera? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |
 
 ## Fakty (ZT231 User Guide)
 

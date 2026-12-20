@@ -3,69 +3,69 @@
     {
       "tekst": "Czy twoja Zebra ZT111 nie podaje etykiet?",
       "tekstOd": 0.0,
-      "tekstDo": 2.94,
+      "tekstDo": 2.931,
       "od": 0.0,
       "do": 3.5
     },
     {
       "tekst": "Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.",
       "tekstOd": 3.8,
-      "tekstDo": 7.48,
+      "tekstDo": 7.822,
       "od": 3.5,
-      "do": 8.0
+      "do": 8.5
     },
     {
       "tekst": "Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.",
-      "tekstOd": 8.3,
-      "tekstDo": 11.65,
-      "od": 8.0,
-      "do": 12.0
+      "tekstOd": 8.8,
+      "tekstDo": 12.135,
+      "od": 8.5,
+      "do": 12.5
     },
     {
       "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
-      "tekstOd": 12.3,
-      "tekstDo": 15.68,
-      "od": 12.0,
-      "do": 16.0
+      "tekstOd": 12.8,
+      "tekstDo": 16.174,
+      "od": 12.5,
+      "do": 16.5
     },
     {
       "tekst": "Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.",
-      "tekstOd": 16.3,
-      "tekstDo": 21.42,
-      "od": 16.0,
-      "do": 22.0
+      "tekstOd": 16.8,
+      "tekstDo": 21.913,
+      "od": 16.5,
+      "do": 22.5
     },
     {
       "tekst": "Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.",
-      "tekstOd": 22.3,
-      "tekstDo": 26.67,
-      "od": 22.0,
-      "do": 27.0
+      "tekstOd": 22.8,
+      "tekstDo": 27.156,
+      "od": 22.5,
+      "do": 27.5
     },
     {
       "tekst": "Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.",
-      "tekstOd": 27.3,
-      "tekstDo": 33.54,
-      "od": 27.0,
-      "do": 34.0
+      "tekstOd": 27.8,
+      "tekstDo": 34.614,
+      "od": 27.5,
+      "do": 35.0
     },
     {
       "tekst": "Etykieta wychodzi równo? Gotowe.",
-      "tekstOd": 34.3,
-      "tekstDo": 36.11,
-      "od": 34.0,
-      "do": 36.5
+      "tekstOd": 35.3,
+      "tekstDo": 37.092,
+      "od": 35.0,
+      "do": 37.5
     },
     {
       "tekst": "Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 36.8,
-      "tekstDo": 44.77,
-      "od": 36.5,
-      "do": 50.0
+      "tekstOd": 37.8,
+      "tekstDo": 45.787,
+      "od": 37.5,
+      "do": 51.0
     }
   ],
-  "koniec": 50.0,
+  "koniec": 51.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

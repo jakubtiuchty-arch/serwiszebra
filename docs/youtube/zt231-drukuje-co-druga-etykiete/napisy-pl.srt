@@ -1,87 +1,87 @@
 1
-00:00:00,000 --> 00:00:04,770
+00:00:00,000 --> 00:00:04,767
 Czy twoja Zebra ZT231 pomija co drugą etykietę albo drukuje na przerwie?
 
 2
-00:00:05,800 --> 00:00:07,950
+00:00:05,800 --> 00:00:07,941
 Drukarka nie wie, gdzie kończy się etykieta.
 
 3
-00:00:08,000 --> 00:00:09,050
+00:00:07,991 --> 00:00:09,037
 Trzeba jej to pokazać.
 
 4
-00:00:09,800 --> 00:00:11,612
+00:00:09,800 --> 00:00:11,745
 Wejdź w Menu, Print, Sensors.
 
 5
-00:00:11,662 --> 00:00:13,732
+00:00:11,795 --> 00:00:14,016
 Label Type ma pasować do etykiet.
 
 6
-00:00:13,782 --> 00:00:15,530
+00:00:14,066 --> 00:00:15,942
 Te z przerwami to Gap/Notch.
 
 7
-00:00:16,300 --> 00:00:19,099
+00:00:16,800 --> 00:00:19,433
 Teraz wybierz Manual Calibration i Start Calibration.
 
 8
-00:00:19,149 --> 00:00:20,980
+00:00:19,483 --> 00:00:21,204
 Ekran poprowadzi cię krok po kroku.
 
 9
-00:00:21,800 --> 00:00:25,306
+00:00:21,800 --> 00:00:25,298
 Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety.
 
 10
-00:00:25,356 --> 00:00:26,640
+00:00:25,348 --> 00:00:26,628
 Drukarka mierzy przerwę.
 
 11
-00:00:27,300 --> 00:00:28,427
+00:00:27,300 --> 00:00:28,423
 Potem wraca etykieta.
 
 12
-00:00:28,477 --> 00:00:31,340
+00:00:28,473 --> 00:00:31,326
 Od teraz drukarka widzi różnicę i wie, gdzie zacząć.
 
 13
-00:00:32,300 --> 00:00:33,655
+00:00:32,300 --> 00:00:33,647
 Wydruk dalej się przesuwa?
 
 14
-00:00:33,705 --> 00:00:35,600
+00:00:33,697 --> 00:00:35,582
 Wyczyść wałek, bo brudny się ślizga.
 
 15
-00:00:36,300 --> 00:00:37,287
+00:00:36,300 --> 00:00:37,282
 Sprawdź też etykiety.
 
 16
-00:00:37,337 --> 00:00:40,350
+00:00:37,332 --> 00:00:40,330
 Przerwa między nimi musi mieć od dwóch do czterech milimetrów.
 
 17
-00:00:41,300 --> 00:00:43,310
+00:00:41,300 --> 00:00:43,294
 Każda etykieta trafia w swoje miejsce?
 
 18
-00:00:43,360 --> 00:00:43,690
+00:00:43,344 --> 00:00:43,671
 Gotowe.
 
 19
-00:00:44,300 --> 00:00:45,060
+00:00:44,300 --> 00:00:45,064
 Dalej pomija?
 
 20
-00:00:45,110 --> 00:00:46,806
+00:00:45,114 --> 00:00:46,817
 Czujnik może być uszkodzony.
 
 21
-00:00:46,856 --> 00:00:48,926
+00:00:46,867 --> 00:00:48,946
 Zgłoś drukarkę na serwis-zebry.pl.
 
 22
-00:00:48,976 --> 00:00:50,110
+00:00:48,996 --> 00:00:50,136
 Link masz w opisie.

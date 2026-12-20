@@ -1,75 +1,75 @@
 1
-00:00:00,000 --> 00:00:04,260
-Czy twoja Zebra ZT231R drukuje „VOID” na każdej etykiecie?
+00:00:00,000 --> 00:00:05,176
+Czy twoja Zebra ZT231R drukuje napis „VOID” na każdej etykiecie?
 
 2
-00:00:05,300 --> 00:00:09,180
+00:00:05,800 --> 00:00:09,666
 To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.
 
 3
-00:00:09,800 --> 00:00:10,887
+00:00:10,300 --> 00:00:11,491
 Najpierw etykiety.
 
 4
-00:00:10,937 --> 00:00:13,920
+00:00:11,541 --> 00:00:14,800
 W każdej musi być chip RFID w standardzie Gen 2.
 
 5
-00:00:14,800 --> 00:00:18,880
+00:00:15,800 --> 00:00:19,924
 Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.
 
 6
-00:00:19,800 --> 00:00:21,067
+00:00:20,800 --> 00:00:22,215
 Teraz kalibracja RFID.
 
 7
-00:00:21,117 --> 00:00:23,942
+00:00:22,265 --> 00:00:25,412
 Naciśnij FEED, niech wysunie się jedna etykieta.
 
 8
-00:00:23,992 --> 00:00:24,900
+00:00:25,462 --> 00:00:26,477
 Nie odrywaj jej.
 
 9
-00:00:25,800 --> 00:00:28,301
+00:00:27,300 --> 00:00:29,565
 Wejdź w menu RFID i wybierz RFID Calibrate.
 
 10
-00:00:28,351 --> 00:00:31,980
+00:00:29,615 --> 00:00:32,904
 Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.
 
 11
-00:00:32,800 --> 00:00:34,801
+00:00:33,800 --> 00:00:35,875
 Sprawdź wynik w RFID Test.
 
 12
-00:00:34,851 --> 00:00:36,458
+00:00:35,925 --> 00:00:37,591
 Odczyt OK i zapis OK?
 
 13
-00:00:36,508 --> 00:00:37,010
+00:00:37,641 --> 00:00:38,163
 Gotowe.
 
 14
-00:00:37,800 --> 00:00:38,487
-Dalej VOID?
+00:00:38,800 --> 00:00:39,892
+Napis dalej jest?
 
 15
-00:00:38,537 --> 00:00:42,170
+00:00:39,942 --> 00:00:43,588
 Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.
 
 16
-00:00:42,800 --> 00:00:43,598
+00:00:44,300 --> 00:00:45,101
 Nie pomogło?
 
 17
-00:00:43,648 --> 00:00:45,435
+00:00:45,151 --> 00:00:46,945
 Moduł RFID wymaga naprawy.
 
 18
-00:00:45,485 --> 00:00:47,837
+00:00:46,995 --> 00:00:49,357
 Zgłoś drukarkę na serwis-zebry.pl.
 
 19
-00:00:47,887 --> 00:00:49,180
+00:00:49,407 --> 00:00:50,705
 Link masz w opisie.

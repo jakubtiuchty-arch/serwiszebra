@@ -3,7 +3,7 @@
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” o drukarkach ZT231 i ZT111.
 **Dlaczego ta usterka:** drukarka pomija etykiety albo drukuje na przerwie, a przyczyną jest najczęściej brak kalibracji czujnika, nie awaria.
 **Format:** 55.5 s, 1920×1080, 60 kl./s, kompozycja `zt231-drukuje-co-druga-etykiete` (`wideo/src/zt231/CoDruga.tsx`, ta sama choreografia dla ZT231 i ZT111, sceny 3–6 osobne).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „codruga”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „codruga”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh CoDruga <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** ZT231 User Guide (Zebra): typ etykiet, kalibracja czujnika, czyszczenie wałka, wymagana przerwa między etykietami.
 

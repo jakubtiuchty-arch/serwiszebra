@@ -3,76 +3,76 @@
     {
       "tekst": "Czy twoja Zebra ZT111 nie widzi etykiet, chociaż rolka jest w środku?",
       "tekstOd": 0.0,
-      "tekstDo": 4.17,
+      "tekstDo": 4.173,
       "od": 0.0,
       "do": 4.5
     },
     {
       "tekst": "Poznasz to po dwóch czerwonych diodach. STATUS i SUPPLIES świecą bez przerwy.",
       "tekstOd": 4.8,
-      "tekstDo": 8.74,
+      "tekstDo": 8.642,
       "od": 4.5,
       "do": 9.0
     },
     {
       "tekst": "Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez ten czujnik.",
       "tekstOd": 9.3,
-      "tekstDo": 12.84,
+      "tekstDo": 12.828,
       "od": 9.0,
       "do": 13.5
     },
     {
       "tekst": "Otwórz pokrywę, podnieś głowicę i wsuń etykiety w szczelinę czujnika, do samego końca.",
       "tekstOd": 13.8,
-      "tekstDo": 18.34,
+      "tekstDo": 18.345,
       "od": 13.5,
       "do": 19.0
     },
     {
       "tekst": "Potem dosuń prowadnicę. Ma tylko dotykać krawędzi etykiet.",
       "tekstOd": 19.3,
-      "tekstDo": 22.39,
+      "tekstDo": 22.377,
       "od": 19.0,
       "do": 23.0
     },
     {
       "tekst": "W czujniku zbiera się kurz. Wydmuchaj go sprężonym powietrzem.",
       "tekstOd": 23.3,
-      "tekstDo": 26.38,
+      "tekstDo": 26.366,
       "od": 23.0,
       "do": 27.0
     },
     {
       "tekst": "Diody dalej świecą? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
       "tekstOd": 27.3,
-      "tekstDo": 32.11,
+      "tekstDo": 32.938,
       "od": 27.0,
-      "do": 32.5
+      "do": 33.5
     },
     {
       "tekst": "Wsuń w czujnik sam podkład, zamknij głowicę i naciśnij PAUSE. Potem to samo z etykietą. Trzecie naciśnięcie włącza drukowanie.",
-      "tekstOd": 32.8,
-      "tekstDo": 39.72,
-      "od": 32.5,
-      "do": 40.0
+      "tekstOd": 33.8,
+      "tekstDo": 40.709,
+      "od": 33.5,
+      "do": 41.0
     },
     {
       "tekst": "Został zielony STATUS? Gotowe.",
-      "tekstOd": 40.3,
-      "tekstDo": 41.99,
-      "od": 40.0,
-      "do": 42.5
+      "tekstOd": 41.3,
+      "tekstDo": 42.978,
+      "od": 41.0,
+      "do": 43.5
     },
     {
       "tekst": "Diody wracają? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 42.8,
-      "tekstDo": 49.03,
-      "od": 42.5,
-      "do": 54.5
+      "tekstOd": 43.8,
+      "tekstDo": 50.058,
+      "od": 43.5,
+      "do": 55.5
     }
   ],
-  "koniec": 54.5,
+  "koniec": 55.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

@@ -145,7 +145,7 @@ const puste = (B: Budowa): Koniec => {
   // ═════ 2. Test bez komputera: komputer odjeżdża, potem CANCEL i włącznik ═════
   const bez = T(2, 'bez')
   const wyl = T(2, 'wyłącz') + 0.2
-  const hold = T(2, 'kancel') - 0.02
+  const hold = T(2, 'anulowania') - 0.02
   const wl = T(2, 'włącz') + 0.06
   const pusc = T(2, 'dioda') + 0.2
   const A2 = wyl - 0.5
@@ -163,7 +163,7 @@ const puste = (B: Budowa): Koniec => {
     const c = lot(t, k2)
     return { kadr: c, ust: jasno({ ...cien(c), cienR: 70 }) }
   }, 'nic')
-  B.napis('test bez komputera', bez - 0.06, A2 - 0.14)
+  B.napis('test bez komputera', T(2, 'test') - 0.04, A2 - 0.14)
   B.dz('wysun', bez + 0.2, 0.5)
   startPrzyciskiem(B, { a: A2, b: s3 - 0.1, wyl, hold, wl, pusc, guz: [2] })
   B.napis('wyłącz', wyl - 0.2, hold - 0.2, { x: 480, rozm: 54 })

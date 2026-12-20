@@ -22,8 +22,8 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Drukarka pomija etykiety: PAUSE i CANCEL
-0:13 Pomiar przerwy na samym podkładzie
-0:30 Brudny wałek i złe etykiety
+0:14 Pomiar przerwy na samym podkładzie
+0:31 Brudny wałek i złe etykiety
 0:43 Zebra ZT111 dalej pomija etykiety
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.

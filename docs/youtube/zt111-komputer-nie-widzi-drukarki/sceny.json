@@ -3,62 +3,62 @@
     {
       "tekst": "Czy twój komputer nie widzi drukarki Zebra ZT111?",
       "tekstOd": 0.0,
-      "tekstDo": 3.22,
+      "tekstDo": 3.217,
       "od": 0.0,
       "do": 3.5
     },
     {
       "tekst": "Najpierw sprawdź samą drukarkę. Przytrzymaj FEED i CANCEL przez dwie sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.",
       "tekstOd": 3.8,
-      "tekstDo": 10.83,
+      "tekstDo": 11.669,
       "od": 3.5,
-      "do": 11.5
+      "do": 12.0
     },
     {
       "tekst": "Wciśnij kabel USB z obu stron. Podłącz go prosto do komputera, bez rozgałęziacza.",
-      "tekstOd": 11.8,
-      "tekstDo": 16.44,
-      "od": 11.5,
-      "do": 17.0
+      "tekstOd": 12.3,
+      "tekstDo": 16.923,
+      "od": 12.0,
+      "do": 17.5
     },
     {
       "tekst": "Windows pokazuje nieznane urządzenie? Brakuje sterownika. Zainstaluj sterownik Zebry i podłącz drukarkę jeszcze raz.",
-      "tekstOd": 17.3,
-      "tekstDo": 23.36,
-      "od": 17.0,
-      "do": 24.0
+      "tekstOd": 17.8,
+      "tekstDo": 23.851,
+      "od": 17.5,
+      "do": 24.5
     },
     {
       "tekst": "Teraz wyślij etykietę i patrz na diodę DATA. Nie miga? Dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.",
-      "tekstOd": 24.3,
-      "tekstDo": 31.22,
-      "od": 24.0,
-      "do": 31.5
+      "tekstOd": 24.8,
+      "tekstDo": 31.747,
+      "od": 24.5,
+      "do": 32.0
     },
     {
       "tekst": "DATA miga, a nic się nie drukuje? Sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.",
-      "tekstOd": 31.8,
-      "tekstDo": 38.3,
-      "od": 31.5,
-      "do": 38.5
+      "tekstOd": 32.3,
+      "tekstDo": 39.253,
+      "od": 32.0,
+      "do": 39.5
     },
     {
       "tekst": "Etykieta wyszła? Gotowe.",
-      "tekstOd": 38.8,
-      "tekstDo": 40.25,
-      "od": 38.5,
-      "do": 40.5
+      "tekstOd": 39.8,
+      "tekstDo": 41.235,
+      "od": 39.5,
+      "do": 41.5
     },
     {
       "tekst": "Nie działa z żadnym komputerem? Gniazdo albo płyta główna mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 40.8,
-      "tekstDo": 48.49,
-      "od": 40.5,
-      "do": 53.5
+      "tekstOd": 41.8,
+      "tekstDo": 49.517,
+      "od": 41.5,
+      "do": 55.0
     }
   ],
-  "koniec": 53.5,
+  "koniec": 55.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

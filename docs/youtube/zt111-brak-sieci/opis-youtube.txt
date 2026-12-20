@@ -23,8 +23,8 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 Rozdziały:
 0:00 NETWORK nie świeci: kabel i port
 0:15 NETWORK na czerwono: reset sieci
-0:25 Adres IP na wydruku i tryb chroniony
-0:41 Drukarki dalej nie widać w sieci
+0:26 Adres IP na wydruku i tryb chroniony
+0:43 Drukarki dalej nie widać w sieci
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

@@ -478,8 +478,8 @@ const kody = (B: Budowa): Koniec => {
 
   if (!z) {
     // ═════ ZT231, 4–5. Darkness krokami w dół; po każdym kroku wychodzi nowa etykieta ═════
-    const kla = T(4, 'kłality')
-    const dar = T(4, 'darknes')
+    const kla = T(4, 'druku')
+    const dar = T(4, 'zaczernienie')
     const zmi = T(4, 'zmieniaj')
     const wyd = T(4, 'wydrukuj')
     const naj = T(5, 'najniższą')
@@ -501,7 +501,7 @@ const kody = (B: Budowa): Koniec => {
       tasma(d, X_OBOK, 60, 1.75, p, (i) => druk(V[Math.max(0, Math.min(8, i))]))
     }, kreskami(MENU, 0.3))
     szum(MENU)
-    B.sciezka([['Menu', MENU + 0.1], ['Print', T(4, 'print') - 0.06], ['Print Quality', T(4, 'print', 2) - 0.06], ['Darkness', dar - 0.06]], zmi - 0.2)
+    B.sciezka([['Menu', MENU + 0.1], ['Print', T(4, 'druk') - 0.06], ['Print Quality', T(4, 'jakość') - 0.06], ['Darkness', dar - 0.06]], zmi - 0.2)
     nadEkranem()
     B.napis('po trochu', T(4, 'po') - 0.1, T(4, 'po', 2) - 0.14, { x: NAD })
     B.napis('po każdej zmianie etykieta', T(4, 'po', 2) - 0.04, s5 - 0.06, { x: NAD })
@@ -531,8 +531,8 @@ const kody = (B: Budowa): Koniec => {
 
     // ═════ ZT231, 6. Nieostro, bo za szybko: etykiety zwalniają, druk robi się czysty; Print Speed ═════
     const zwo = T(6, 'zwolnij')
-    const PS = T(6, 'print') - 0.12
-    const spi = T(6, 'spid')
+    const PS = T(6, 'prędkość') - 0.12
+    const spi = T(6, 'druku')
     const droga = (t: number) => {
       const a = zwo + 0.1
       const u = Math.max(0, Math.min(0.7, t - a))

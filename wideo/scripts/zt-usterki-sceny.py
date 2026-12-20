@@ -4,6 +4,9 @@
 Źródło faktów: ZT231 User Guide i ZT111 User Guide (docs.zebra.com) oraz wpisy na blogu serwis-zebry.pl.
 Każda scena to tekst na ekran i do napisów; gdy lektor ma powiedzieć to inaczej, scena jest parą (tekst, mowa).
 Wymowę nazw załatwia docs/youtube/wymowa.json (wideo/scripts/tekst-lektora.py).
+Zasada Jakuba (20.12.2026: „Czytanie angielskich nazw (…) Musi mówić bardzo dokładnie”): lektor czyta po angielsku tylko
+komunikaty z ekranu drukarki, w mowie ujęte w {klamry}: idą w oryginalnej pisowni, po dwukropku, bez przyspieszenia
+(lektor-nazwy.py). Przyciski, menu i diody lektor mówi po polsku, a na ekranie i w SRT zostają nazwy jak na drukarce.
 
 Użycie: zt-usterki-sceny.py [slug …]  – zapisuje docs/youtube/<slug>/sceny.json (tylko gdy jeszcze nie ma czasów)
         zt-usterki-sceny.py --lektor <slug>  – wypisuje tekst dla ElevenLabs
@@ -21,25 +24,25 @@ KON = 'Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.'
 FILMY: dict[str, list] = {
     # ═════ ZT231 ═════
     'zt231-ribbon-out': [
-        'Czy twoja Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku?',
+        ('Czy twoja Zebra ZT231 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku?', 'Czy twoja Zebra ZT231 pokazuje komunikat: {Ribbon Out}, chociaż taśma barwiąca jest w środku?'),
         'Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.',
         'Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.',
         'Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.',
         'Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.',
-        'Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.',
-        'Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.',
-        'A „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.',
+        ('Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.', 'Komunikat zostaje? Skalibruj drukarkę: menu, druk, czujniki, ręczna kalibracja. Dalej prowadzi cię ekran.'),
+        ('Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.', 'Masz etykiety termiczne i drukujesz bez taśmy? Zmień rodzaj druku na termiczny.'),
+        ('A komunikat „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.', 'A komunikat: {Ribbon In}? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.'),
         ('STATUS świeci na zielono? Możesz drukować.', 'Status świeci na zielono? Możesz drukować.'),
-        f'„Ribbon Out” wraca? {KON}',
+        f'Komunikat dalej wraca? {KON}',
     ],
     'zt231-head-open': [
-        'Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta?',
+        ('Czy twoja Zebra ZT231 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta?', 'Czy twoja Zebra ZT231 pokazuje komunikat: {Head Open}, chociaż głowica jest zamknięta?'),
         'Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.',
         'Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca.',
         'Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.',
         'Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować.',
         'Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.',
-        'Dalej widzisz „Head Open”? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte.',
+        'Komunikat nie znika? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte.',
         f'Zaczep jest pęknięty albo czujnik nie działa? To naprawa w serwisie. {KON}',
     ],
     'zt231-nie-wlacza-sie': [
@@ -53,40 +56,40 @@ FILMY: dict[str, list] = {
         f'Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. {KON}',
     ],
     'zt231-nie-podaje-etykiet': [
-        'Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”?',
-        'Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.',
+        ('Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?', 'Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje komunikat: {Paper Jam}?'),
+        ('Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.', 'Naciśnij przycisk wysuwu. Drukarka powinna wysunąć jedną pustą etykietę.'),
         'Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.',
         'Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.',
         'Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.',
         'Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.',
-        'Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.',
+        ('Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.', 'Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij przycisk wysuwu.'),
         'Etykieta wychodzi równo? Gotowe.',
         f'Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. {KON}',
     ],
     'zt231-head-over-temp': [
         'Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto?',
-        'Na ekranie jest „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.',
+        ('Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.', 'Na ekranie jest komunikat: {Head Over Temp}. Głowica jest za gorąca, więc drukarka zrobiła przerwę.'),
         'Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej.',
         'Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.',
         'W pomieszczeniu może być najwyżej czterdzieści stopni.',
-        'Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.',
-        'Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.',
+        ('Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.', 'Potem zwolnij drukowanie. Wejdź w menu, druk, jakość druku, prędkość druku i wybierz mniejszą liczbę.'),
+        ('Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.', 'Sprawdź też zaczernienie, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.'),
         ('STATUS znowu jest zielony? Drukuj dalej.', 'Status znowu jest zielony? Drukuj dalej.'),
         f'Komunikat wraca, chociaż głowica jest chłodna? {KON}',
     ],
     'zt231-nie-rozpoznaje-glowicy': [
-        'Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”?',
+        ('Czy twoja Zebra ZT231 pokazuje komunikat „Head Identification Failed”?', 'Czy twoja Zebra ZT231 pokazuje komunikat: {Head Identification Failed}?'),
         'Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.',
         'Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.',
         'Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.',
         'Są dwie wersje: 203 i 300 dpi. Weź taką samą, jaka była.',
-        'Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” i „Head Thermistor Fault”.',
+        ('Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.', 'Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: {Head Under Temp}, albo: {Head Thermistor Fault}.'),
         ('Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.',
          'Nie ma komunikatu, ale status miga na czerwono? Drukarka nie może odczytać, jaka to głowica.'),
         f'Głowicę i kabel wymienisz w serwisie. {KON}',
     ],
     'zt231-cutter-error': [
-        'Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”?',
+        ('Czy twoja Zebra ZT231 z gilotyną pokazuje komunikat „Cutter Error”?', 'Czy twoja Zebra ZT231 z gilotyną pokazuje komunikat: {Cutter Error}?'),
         'Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz.',
         'Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.',
         'Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i wysuń osłonę do góry.',
@@ -100,9 +103,9 @@ FILMY: dict[str, list] = {
         'Czy skaner nie czyta kodów z twojej drukarki Zebra ZT231?',
         'Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny.',
         'Kreski są poszarpane i mają dziury? Druk jest za jasny.',
-        'Wejdź w Menu, Print, Print Quality, Darkness. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.',
+        ('Wejdź w Menu, Print, Print Quality, Darkness. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.', 'Wejdź w menu, druk, jakość druku, zaczernienie. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.'),
         'Zostaw najniższą liczbę, przy której kreski są czarne i równe.',
-        'Dalej nieostro? Zwolnij drukowanie. Print Speed jest w tym samym menu.',
+        ('Dalej nieostro? Zwolnij drukowanie. Print Speed jest w tym samym menu.', 'Dalej nieostro? Zwolnij drukowanie. Prędkość druku jest w tym samym menu.'),
         'Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.',
         'Skaner pika? Gotowe.',
         f'Kod dalej się nie skanuje? Głowica może być zużyta. {KON}',
@@ -132,8 +135,8 @@ FILMY: dict[str, list] = {
     'zt231-drukuje-co-druga-etykiete': [
         'Czy twoja Zebra ZT231 pomija co drugą etykietę albo drukuje na przerwie?',
         'Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.',
-        'Wejdź w Menu, Print, Sensors. Label Type ma pasować do etykiet. Te z przerwami to Gap/Notch.',
-        'Teraz wybierz Manual Calibration i Start Calibration. Ekran poprowadzi cię krok po kroku.',
+        ('Wejdź w Menu, Print, Sensors. Label Type ma pasować do etykiet. Te z przerwami to Gap/Notch.', 'Wejdź w menu, druk, czujniki. Rodzaj etykiet ma pasować do tych, które masz. Te z przerwami to: {Gap Notch}.'),
+        ('Teraz wybierz Manual Calibration i Start Calibration. Ekran poprowadzi cię krok po kroku.', 'Teraz wybierz ręczną kalibrację i start. Ekran poprowadzi cię krok po kroku.'),
         'Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety. Drukarka mierzy przerwę.',
         'Potem wraca etykieta. Od teraz drukarka widzi różnicę i wie, gdzie zacząć.',
         'Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.',
@@ -143,36 +146,35 @@ FILMY: dict[str, list] = {
     ],
     'zt231-brak-sieci': [
         'Czy twoja Zebra ZT231 nie ma sieci, a zamiast adresu pokazuje same zera?',
-        'Adres sprawdzisz na ekranie, w zakładce Printer Info. Same zera znaczą: drukarka nie dostała adresu.',
-        ('Spójrz na diodę NETWORK. Nie świeci? Drukarka nie czuje kabla.', 'Spójrz na diodę netłork. Nie świeci? Drukarka nie czuje kabla.'),
+        ('Adres sprawdzisz na ekranie, w zakładce Printer Info. Same zera znaczą: drukarka nie dostała adresu.', 'Adres sprawdzisz na ekranie, w zakładce z informacjami o drukarce. Same zera znaczą: drukarka nie dostała adresu.'),
+        ('Spójrz na diodę NETWORK. Nie świeci? Drukarka nie czuje kabla.', 'Spójrz na diodę sieci. Nie świeci? Drukarka nie czuje kabla.'),
         'Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.',
-        ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network.',
-         'Netłork świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz konekszyn, netłorks, reset netłork.'),
-        'Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.',
+        ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network.', 'Dioda sieci świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz połączenie, sieci i reset sieci.'),
+        ('Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.', 'Potrzebujesz stałego adresu? Ustaw protokół sieci na stały, wpisz adres i znowu zrób reset sieci.'),
         'Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.',
-        ('NETWORK świeci na zielono i jest adres? Gotowe.', 'Netłork świeci na zielono i jest adres? Gotowe.'),
+        ('NETWORK świeci na zielono i jest adres? Gotowe.', 'Dioda sieci świeci na zielono i jest adres? Gotowe.'),
         f'Dalej same zera? Karta sieciowa może być uszkodzona. {KON}',
     ],
     'zt231-wifi': [
         'Czy twoja Zebra ZT231 nie łączy się z Wi-Fi?',
-        ('Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.', 'Popatrz na diodę netłork. Pokazuje, na którym etapie drukarka utknęła.'),
-        'Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci, czyli ESSID. Musi się zgadzać co do litery.',
+        ('Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.', 'Popatrz na diodę sieci. Pokazuje, na którym etapie drukarka utknęła.'),
+        ('Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci (ESSID). Musi się zgadzać co do litery.', 'Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci. Musi się zgadzać co do litery.'),
         'Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.',
         'Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.',
-        'Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni.',
+        ('Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni.', 'Po każdej zmianie wybierz połączenie, sieci i reset sieci. Bez tego nic się nie zmieni.'),
         'Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.',
         'Dioda świeci na zielono i już nie miga? Gotowe.',
         f'Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. {KON}',
     ],
     'zt231r-rfid-void': [
-        'Czy twoja Zebra ZT231R drukuje „VOID” na każdej etykiecie?',
+        ('Czy twoja Zebra ZT231R drukuje napis „VOID” na każdej etykiecie?', 'Czy twoja Zebra ZT231R drukuje napis: {Void}, na każdej etykiecie?'),
         'To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.',
-        'Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2.',
-        'Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.',
-        'Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej.',
-        'Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.',
-        'Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe.',
-        'Dalej VOID? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.',
+        ('Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2.', 'Najpierw etykiety. W każdej musi być chip RFID w standardzie drugiej generacji.'),
+        ('Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.', 'Potem kalibracja etykiet: menu, druk, czujniki, ręczna kalibracja.'),
+        ('Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej.', 'Teraz kalibracja RFID. Naciśnij przycisk wysuwu, niech wysunie się jedna etykieta. Nie odrywaj jej.'),
+        ('Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.', 'Wejdź w menu RFID i wybierz kalibrację. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.'),
+        ('Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe.', 'Sprawdź wynik w teście RFID. Odczyt okej i zapis okej? Gotowe.'),
+        'Napis dalej jest? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.',
         f'Nie pomogło? Moduł RFID wymaga naprawy. {KON}',
     ],
     # ═════ ZT111 ═════
@@ -189,7 +191,7 @@ FILMY: dict[str, list] = {
     ],
     'zt111-puste-etykiety': [
         'Czy twoja Zebra ZT111 wysuwa etykiety, ale wszystkie są puste?',
-        'Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.',
+        ('Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.', 'Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj przycisk anulowania i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.'),
         'Wyszła etykieta pełna tekstu? Drukarka jest sprawna. Szukaj błędu w komputerze, w sterowniku albo w projekcie etykiety.',
         'Test też jest pusty? Sprawdź, czy etykiety potrzebują taśmy barwiącej. Zadrap jedną paznokciem.',
         'Została ciemna kreska? To etykieta termiczna, drukuje bez taśmy.',
@@ -200,25 +202,25 @@ FILMY: dict[str, list] = {
     ],
     'zt111-nie-widzi-etykiet': [
         'Czy twoja Zebra ZT111 nie widzi etykiet, chociaż rolka jest w środku?',
-        ('Poznasz to po dwóch czerwonych diodach. STATUS i SUPPLIES świecą bez przerwy.', 'Poznasz to po dwóch czerwonych diodach. Status i saplajs świecą bez przerwy.'),
+        ('Poznasz to po dwóch czerwonych diodach. STATUS i SUPPLIES świecą bez przerwy.', 'Poznasz to po dwóch czerwonych diodach. Pierwsza i czwarta świecą bez przerwy.'),
         'Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez ten czujnik.',
         'Otwórz pokrywę, podnieś głowicę i wsuń etykiety w szczelinę czujnika, do samego końca.',
         'Potem dosuń prowadnicę. Ma tylko dotykać krawędzi etykiet.',
         'W czujniku zbiera się kurz. Wydmuchaj go sprężonym powietrzem.',
-        'Diody dalej świecą? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.',
+        ('Diody dalej świecą? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.', 'Diody dalej świecą? Skalibruj drukarkę. Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.'),
         'Wsuń w czujnik sam podkład, zamknij głowicę i naciśnij PAUSE. Potem to samo z etykietą. Trzecie naciśnięcie włącza drukowanie.',
         'Został zielony STATUS? Gotowe.',
         f'Diody wracają? Czujnik może być uszkodzony. {KON}',
     ],
     'zt111-nie-widzi-tasmy': [
         'Czy w twojej drukarce Zebra ZT111 miga czerwona dioda, chociaż taśma barwiąca jest w środku?',
-        ('Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.', 'Miga czwarta dioda, saplajs. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.'),
+        ('Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.', 'Miga czwarta dioda. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.'),
         'Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.',
         'Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.',
         'Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.',
-        'Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.',
+        ('Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.', 'Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.'),
         'Najpierw sam podkład i taśma odsunięta na bok. Potem etykieta i taśma na miejscu. Za każdym razem zamknij głowicę i naciśnij PAUSE.',
-        ('SUPPLIES miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.', 'Saplajs miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.'),
+        ('SUPPLIES miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.', 'Miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.'),
         'Został zielony STATUS? Gotowe.',
         f'Dioda dalej miga? Czujnik taśmy może być uszkodzony. {KON}',
     ],
@@ -249,8 +251,7 @@ FILMY: dict[str, list] = {
         ('Czy w twojej drukarce Zebra ZT111 STATUS miga na czerwono?', 'Czy w twojej drukarce Zebra ZT111 status miga na czerwono?'),
         'Drukarka nie może odczytać, jaka głowica jest w środku.',
         'Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.',
-        ('A może świecą na czerwono trzy diody: STATUS, PAUSE i DATA? Wtedy głowica nie jest oryginalna.',
-         'A może świecą na czerwono trzy diody: status, pauza i data? Wtedy głowica nie jest oryginalna.'),
+        ('A może świecą na czerwono trzy diody: STATUS, PAUSE i DATA? Wtedy głowica nie jest oryginalna.', 'A może świecą na czerwono trzy diody: status, pauza i dane? Wtedy głowica nie jest oryginalna.'),
         'Potrzebna jest głowica Zebry, w wersji 203 albo 300 dpi. Weź taką samą, jaka była.',
         'Głowica jest oryginalna? Winny bywa jej kabel: luźny albo uszkodzony.',
         f'Głowicę i kabel wymienisz w serwisie. {KON}',
@@ -303,7 +304,7 @@ FILMY: dict[str, list] = {
         'Czy skaner nie czyta kodów z twojej drukarki Zebra ZT111?',
         'Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny.',
         'Kreski są poszarpane i mają dziury? Druk jest za jasny.',
-        'Najlepsze ustawienie pokaże ci sama drukarka. Wyłącz ją, przytrzymaj FEED i włącz.',
+        ('Najlepsze ustawienie pokaże ci sama drukarka. Wyłącz ją, przytrzymaj FEED i włącz.', 'Najlepsze ustawienie pokaże ci sama drukarka. Wyłącz ją, przytrzymaj przycisk wysuwu i włącz.'),
         'Wydrukuje serię etykiet, od jasnych do ciemnych. Zeskanuj je i wybierz najlepszą.',
         'Na etykiecie jest poprawka temperatury, na przykład plus dwa. Wpisz ją w ustawieniach sterownika.',
         'Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.',
@@ -324,7 +325,7 @@ FILMY: dict[str, list] = {
     'zt111-drukuje-co-druga-etykiete': [
         'Czy twoja Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie?',
         'Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.',
-        'Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Zaczyna się kalibracja.',
+        ('Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Zaczyna się kalibracja.', 'Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy. Zaczyna się kalibracja.'),
         'Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok.',
         'Zamknij głowicę i naciśnij PAUSE. Drukarka mierzy przerwę.',
         'Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE. Trzecie naciśnięcie włącza drukowanie.',
@@ -335,30 +336,30 @@ FILMY: dict[str, list] = {
     ],
     'zt111-nie-podaje-etykiet': [
         'Czy twoja Zebra ZT111 nie podaje etykiet?',
-        'Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.',
+        ('Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.', 'Naciśnij przycisk wysuwu. Drukarka powinna wysunąć jedną pustą etykietę.'),
         'Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.',
         'Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.',
         'Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.',
         'Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.',
-        'Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.',
+        ('Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.', 'Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij przycisk wysuwu.'),
         'Etykieta wychodzi równo? Gotowe.',
         f'Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. {KON}',
     ],
     'zt111-brak-sieci': [
         'Czy twojej drukarki Zebra ZT111 nie widać w sieci?',
-        ('Spójrz na ostatnią diodę, NETWORK. Nie świeci? Drukarka nie czuje kabla.', 'Spójrz na ostatnią diodę, netłork. Nie świeci? Drukarka nie czuje kabla.'),
+        ('Spójrz na ostatnią diodę, NETWORK. Nie świeci? Drukarka nie czuje kabla.', 'Spójrz na ostatnią diodę, to dioda sieci. Nie świeci? Drukarka nie czuje kabla.'),
         'Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.',
-        ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci.', 'Netłork świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci.'),
-        'Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.',
-        'Teraz sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Na drugiej etykiecie zobaczysz adres IP.',
+        ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci.', 'Dioda sieci świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Zresetuj ustawienia sieci.'),
+        ('Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.', 'Wyłącz drukarkę, przytrzymaj przyciski anulowania i pauzy i włącz ją.'),
+        ('Teraz sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Na drugiej etykiecie zobaczysz adres IP.', 'Teraz sprawdź adres. Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy. Na drugiej etykiecie zobaczysz adres.'),
         'Same zera? Router nie dał adresu. Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło.',
-        ('NETWORK świeci na zielono i jest adres? Gotowe.', 'Netłork świeci na zielono i jest adres? Gotowe.'),
+        ('NETWORK świeci na zielono i jest adres? Gotowe.', 'Dioda sieci świeci na zielono i jest adres? Gotowe.'),
         f'Dalej nic? Karta sieciowa może być uszkodzona. {KON}',
     ],
     'zt111-wifi': [
         'Czy twoja Zebra ZT111 nie łączy się z Wi-Fi?',
-        ('Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła.', 'Popatrz na ostatnią diodę, netłork. Pokazuje, na którym etapie drukarka utknęła.'),
-        'Miga na czerwono? Szuka sieci. Nazwa sieci, czyli ESSID, musi się zgadzać co do litery.',
+        ('Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła.', 'Popatrz na ostatnią diodę, to dioda sieci. Pokazuje, na którym etapie drukarka utknęła.'),
+        ('Miga na czerwono? Szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery.', 'Miga na czerwono? Szuka sieci. Nazwa sieci musi się zgadzać co do litery.'),
         'Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.',
         'Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.',
         'Te ustawienia zmienisz z komputera. Na czas konfiguracji podłącz drukarkę kablem USB.',
@@ -379,13 +380,11 @@ FILMY: dict[str, list] = {
     ],
     'zt111-komputer-nie-widzi-drukarki': [
         'Czy twój komputer nie widzi drukarki Zebra ZT111?',
-        'Najpierw sprawdź samą drukarkę. Przytrzymaj FEED i CANCEL przez dwie sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.',
+        ('Najpierw sprawdź samą drukarkę. Przytrzymaj FEED i CANCEL przez dwie sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.', 'Najpierw sprawdź samą drukarkę. Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.'),
         'Wciśnij kabel USB z obu stron. Podłącz go prosto do komputera, bez rozgałęziacza.',
         'Windows pokazuje nieznane urządzenie? Brakuje sterownika. Zainstaluj sterownik Zebry i podłącz drukarkę jeszcze raz.',
-        ('Teraz wyślij etykietę i patrz na diodę DATA. Nie miga? Dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.',
-         'Teraz wyślij etykietę i patrz na diodę data. Nie miga? Dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.'),
-        ('DATA miga, a nic się nie drukuje? Sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.',
-         'Data miga, a nic się nie drukuje? Sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.'),
+        ('Teraz wyślij etykietę i patrz na diodę DATA. Nie miga? Dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.', 'Teraz wyślij etykietę i patrz na diodę danych. Nie miga? Dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.'),
+        ('DATA miga, a nic się nie drukuje? Sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.', 'Dioda danych miga, a nic się nie drukuje? Sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.'),
         'Etykieta wyszła? Gotowe.',
         f'Nie działa z żadnym komputerem? Gniazdo albo płyta główna mogą być uszkodzone. {KON}',
     ],
@@ -396,12 +395,18 @@ def teksty(slug: str) -> list[tuple[str, str]]:
     return [(s, s) if isinstance(s, str) else s for s in FILMY[slug]]
 
 
+def mowa(tl, m: str, slowa: dict) -> str:
+    """Tekst dla ElevenLabs: {nazwa} zostaje po angielsku, reszta z polską wymową ze słownika."""
+    m = m.replace('„', '').replace('”', '')
+    return ''.join(x[1:-1] if x.startswith('{') else tl.wymowa(x, slowa) for x in re.split(r'(\{[^}]+\})', m))
+
+
 def lektor(slug: str) -> str:
     spec = importlib.util.spec_from_file_location('tl', WIDEO / 'scripts/tekst-lektora.py')
     tl = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(tl)
     slowa = json.loads((YT / 'wymowa.json').read_text())['slowa']
-    t = ' [long pause] '.join(tl.wymowa(m.replace('„', '').replace('”', ''), slowa) for _, m in teksty(slug))
+    t = ' [long pause] '.join(mowa(tl, m, slowa) for _, m in teksty(slug))
     return re.sub(r'(^|[.?!] |\] )([a-ząćęłńóśźż])', lambda m: m[1] + m[2].upper(), t)
 
 

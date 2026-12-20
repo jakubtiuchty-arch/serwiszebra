@@ -2,7 +2,7 @@
 
 **Zlecenie:** Jakub, 19.12.2026 – seria „jedna usterka = jeden film” o drukarkach ZT231 i ZT111.
 **Dlaczego ta usterka:** drukarka pomija etykiety albo drukuje na przerwie, a przyczyną jest najczęściej brak kalibracji czujnika, nie awaria.
-**Format:** 55 s, 1920×1080, 60 kl./s, kompozycja `zt111-drukuje-co-druga-etykiete` (`wideo/src/zt231/CoDruga.tsx`, ta sama choreografia dla ZT231 i ZT111, sceny 3–6 osobne).
+**Format:** 55,5 s, 1920×1080, 60 kl./s, kompozycja `zt111-drukuje-co-druga-etykiete` (`wideo/src/zt231/CoDruga.tsx`, ta sama choreografia dla ZT231 i ZT111, sceny 3–6 osobne).
 **Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „codruga”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: `../zt-efekty/`, `../zt231-*/efekty/`, `../zt111-dioda/efekty/`, `../opaski-efekty/`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh CoDruga <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** ZT111 User Guide (Zebra): typ etykiet, kalibracja czujnika, czyszczenie wałka, wymagana przerwa między etykietami.
@@ -24,10 +24,10 @@
 | 0:00 | Czy twoja Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie? |
 | 0:05 | Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać. |
 | 0:09 | Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Zaczyna się kalibracja. |
-| 0:13 | Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok. |
+| 0:14 | Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok. |
 | 0:19 | Zamknij głowicę i naciśnij PAUSE. Drukarka mierzy przerwę. |
 | 0:23 | Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE. Trzecie naciśnięcie włącza drukowanie. |
-| 0:30 | Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga. |
+| 0:31 | Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga. |
 | 0:35 | Sprawdź też etykiety. Przerwa między nimi musi mieć od dwóch do czterech milimetrów. |
 | 0:40 | Każda etykieta trafia w swoje miejsce? Gotowe. |
 | 0:43 | Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. |

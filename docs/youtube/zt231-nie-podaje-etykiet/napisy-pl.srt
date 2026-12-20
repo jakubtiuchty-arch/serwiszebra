@@ -1,79 +1,79 @@
 1
-00:00:00,000 --> 00:00:04,720
-Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”?
+00:00:00,000 --> 00:00:05,284
+Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?
 
 2
-00:00:05,300 --> 00:00:06,088
+00:00:06,300 --> 00:00:07,188
 Naciśnij FEED.
 
 3
-00:00:06,138 --> 00:00:08,840
+00:00:07,238 --> 00:00:10,272
 Drukarka powinna wysunąć jedną pustą etykietę.
 
 4
-00:00:09,800 --> 00:00:11,742
+00:00:11,300 --> 00:00:13,229
 Wałek się kręci, a etykieta stoi?
 
 5
-00:00:11,792 --> 00:00:13,070
+00:00:13,279 --> 00:00:14,549
 Coś blokuje jej drogę.
 
 6
-00:00:13,800 --> 00:00:15,684
+00:00:15,300 --> 00:00:17,176
 Otwórz pokrywę i podnieś głowicę.
 
 7
-00:00:15,734 --> 00:00:17,090
+00:00:17,226 --> 00:00:18,576
 Uważaj, może być gorąca.
 
 8
-00:00:17,800 --> 00:00:19,561
+00:00:19,300 --> 00:00:21,058
 Etykieta owinęła się na wałku?
 
 9
-00:00:19,611 --> 00:00:21,010
+00:00:21,108 --> 00:00:22,504
 Odwiń ją powoli palcami.
 
 10
-00:00:21,060 --> 00:00:22,760
+00:00:22,554 --> 00:00:24,252
 Żadnych noży ani śrubokrętów.
 
 11
-00:00:23,800 --> 00:00:26,517
+00:00:25,300 --> 00:00:28,005
 Potem zetrzyj klej patyczkiem z alkoholem izopropylowym.
 
 12
-00:00:26,567 --> 00:00:27,900
+00:00:28,055 --> 00:00:29,382
 Obracaj przy tym wałek ręką.
 
 13
-00:00:28,800 --> 00:00:32,950
+00:00:30,300 --> 00:00:34,926
 Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
 
 14
-00:00:33,000 --> 00:00:34,870
+00:00:34,976 --> 00:00:37,064
 Zamknij głowicę i naciśnij FEED.
 
 15
-00:00:35,800 --> 00:00:37,136
+00:00:37,800 --> 00:00:39,123
 Etykieta wychodzi równo?
 
 16
-00:00:37,186 --> 00:00:37,540
+00:00:39,173 --> 00:00:39,523
 Gotowe.
 
 17
-00:00:38,300 --> 00:00:40,030
+00:00:40,300 --> 00:00:42,033
 Wałek w ogóle się nie kręci?
 
 18
-00:00:40,080 --> 00:00:42,572
+00:00:42,083 --> 00:00:44,581
 To silnik, koła zębate albo elektronika.
 
 19
-00:00:42,622 --> 00:00:44,732
+00:00:44,631 --> 00:00:46,746
 Zgłoś drukarkę na serwis-zebry.pl.
 
 20
-00:00:44,782 --> 00:00:45,940
+00:00:46,796 --> 00:00:47,956
 Link masz w opisie.

@@ -16,9 +16,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Test samej drukarki
-0:11 Kabel USB i sterownik
+0:12 Kabel USB i sterownik
 0:24 Dioda DATA, port i wersja ZPL
-0:40 Nie działa z żadnym komputerem
+0:41 Nie działa z żadnym komputerem
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

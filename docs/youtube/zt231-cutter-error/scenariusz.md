@@ -2,8 +2,8 @@
 
 **Zlecenie:** seria „jedna usterka = jeden film” dla ZT231 i ZT111 (Jakub, 19.12.2026).
 **Dlaczego ta usterka:** komunikat „Cutter Error” zatrzymuje drukarkę z gilotyną, a najczęściej wystarczy oczyścić i naoliwić ostrze.
-**Format:** 52,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-cutter-error` (`wideo/src/zt231/Gilotyna.tsx`, eksport `Zt231CutterError`; jedna choreografia dla obu modeli).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „cutter”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt111-dioda/efekty/`, `../zt231-*/efekty/`, `../opaski-efekty/`).
+**Format:** 53,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-cutter-error` (`wideo/src/zt231/Gilotyna.tsx`, eksport `Zt231CutterError`; jedna choreografia dla obu modeli).
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „cutter”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt111-dioda/efekty/`, `../zt231-*/efekty/`, `../opaski-efekty/`).
 **Podgląd:** `wideo/scripts/zt-podglad.sh Gilotyna <katalog>`, potem `FILM=zt231-cutter-error ./scripts/zt231-arkusz.sh` i `./scripts/zt231-kadry.sh zt231-cutter-error`.
 **Źródła:** ZT231 User Guide (Zebra): Cleaning and Lubricating the Cutter Module (rysunki gilotyny, śruby, osłony i ostrza w kształcie litery V), komunikaty i diody.
 
@@ -18,15 +18,15 @@
 
 | Czas | Lektor | Obraz |
 |---|---|---|
-| 0:00 | Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”? | Ostrze tnie w rytm muzyki trzy etykiety; trzecie cięcie rozcina też kadr i pod nim stoi cała drukarka. Czwarta etykieta staje, czerwień wychodzi z ekranu, CUTTER ERROR, a kadr pęka tylko do połowy i zwisa. |
-| 0:04 | Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz. | Zbliżenie przez przezroczystą osłonę: ostrze stoi w torze, czerwona linia obrysowuje jego krawędź, napęd szarpie etykietą. Potem ekran z komunikatem. |
-| 0:09 | Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami. | Kadr zostaje docięty. Wyłącznik z tyłu, kabel wychodzi z gniazdka. Sama gilotyna w pustej przestrzeni, żółty kadr i OSTRE. |
-| 0:15 | Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i wysuń osłonę do góry. | Pokrywa, głowica w górę, etykiety cofają się z gilotyny, śruba się wykręca, osłona odjeżdża w górę. |
-| 0:20 | Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną. | W tym samym ujęciu patyczek przejeżdża po obu skosach, klej znika za nim, alkohol wysycha. |
-| 0:25 | Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj. | Patyczek nakłada olej w drugą stronę, nadmiar zbiera się w środku litery V i schodzi po drugim przejściu. |
-| 0:30 | Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce. | Osłona opada, śruba się wkręca; cięcie; kabel do gniazdka, wyłącznik; cięcie; ostrze samo opada. |
-| 0:36 | Komunikat zniknął? Gotowe. Czyść gilotynę co dwie, trzy rolki etykiet. | Ekran bez komunikatu, zieleń z diody STATUS, GOTOWE, etykiety znowu spadają równo odcięte. Obok drukarki stają trzy rolki. |
-| 0:41 | Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. | Czerwień wraca, kadr znowu pęka do połowy. Przy zgłoszeniu zostaje docięty do końca i odsłania planszę serwisu. |
+| 0:00 | Czy twoja Zebra ZT231 z gilotyną pokazuje komunikat „Cutter Error”? | Ostrze tnie w rytm muzyki trzy etykiety; trzecie cięcie rozcina też kadr i pod nim stoi cała drukarka. Czwarta etykieta staje, czerwień wychodzi z ekranu, CUTTER ERROR, a kadr pęka tylko do połowy i zwisa. |
+| 0:05 | Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz. | Zbliżenie przez przezroczystą osłonę: ostrze stoi w torze, czerwona linia obrysowuje jego krawędź, napęd szarpie etykietą. Potem ekran z komunikatem. |
+| 0:10 | Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami. | Kadr zostaje docięty. Wyłącznik z tyłu, kabel wychodzi z gniazdka. Sama gilotyna w pustej przestrzeni, żółty kadr i OSTRE. |
+| 0:16 | Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i wysuń osłonę do góry. | Pokrywa, głowica w górę, etykiety cofają się z gilotyny, śruba się wykręca, osłona odjeżdża w górę. |
+| 0:21 | Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną. | W tym samym ujęciu patyczek przejeżdża po obu skosach, klej znika za nim, alkohol wysycha. |
+| 0:26 | Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj. | Patyczek nakłada olej w drugą stronę, nadmiar zbiera się w środku litery V i schodzi po drugim przejściu. |
+| 0:31 | Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce. | Osłona opada, śruba się wkręca; cięcie; kabel do gniazdka, wyłącznik; cięcie; ostrze samo opada. |
+| 0:37 | Komunikat zniknął? Gotowe. Czyść gilotynę co dwie, trzy rolki etykiet. | Ekran bez komunikatu, zieleń z diody STATUS, GOTOWE, etykiety znowu spadają równo odcięte. Obok drukarki stają trzy rolki. |
+| 0:42 | Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. | Czerwień wraca, kadr znowu pęka do połowy. Przy zgłoszeniu zostaje docięty do końca i odsłania planszę serwisu. |
 
 ## Fakty (ZT231 User Guide)
 

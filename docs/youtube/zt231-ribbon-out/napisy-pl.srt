@@ -1,83 +1,87 @@
 1
-00:00:00,000 --> 00:00:05,180
-Czy twoja Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku?
+00:00:00,000 --> 00:00:03,545
+Czy twoja Zebra ZT231 pokazuje komunikat „Ribbon Out”,
 
 2
-00:00:05,800 --> 00:00:07,532
-Ten komunikat znaczy: brak taśmy.
+00:00:03,595 --> 00:00:06,009
+chociaż taśma barwiąca jest w środku?
 
 3
-00:00:07,582 --> 00:00:09,260
-Czujnik po prostu jej nie widzi.
+00:00:06,800 --> 00:00:08,530
+Ten komunikat znaczy: brak taśmy.
 
 4
-00:00:10,300 --> 00:00:11,138
-Otwórz głowicę.
+00:00:08,580 --> 00:00:10,257
+Czujnik po prostu jej nie widzi.
 
 5
-00:00:11,188 --> 00:00:14,570
-Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+00:00:11,300 --> 00:00:12,134
+Otwórz głowicę.
 
 6
-00:00:15,300 --> 00:00:17,791
-Przeciągnij taśmę pod głowicą, tuż przy ściance.
+00:00:12,184 --> 00:00:15,554
+Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
 
 7
-00:00:17,841 --> 00:00:19,220
-Tylko tam widzi ją czujnik.
+00:00:16,300 --> 00:00:18,779
+Przeciągnij taśmę pod głowicą, tuż przy ściance.
 
 8
-00:00:19,800 --> 00:00:23,850
-Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
+00:00:18,829 --> 00:00:20,202
+Tylko tam widzi ją czujnik.
 
 9
-00:00:24,800 --> 00:00:25,882
-Komunikat zostaje?
+00:00:20,800 --> 00:00:24,846
+Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
 
 10
-00:00:25,932 --> 00:00:29,718
-Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration.
+00:00:25,800 --> 00:00:26,964
+Komunikat zostaje?
 
 11
-00:00:29,768 --> 00:00:31,290
-Dalej prowadzi cię ekran.
+00:00:27,014 --> 00:00:31,078
+Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration.
 
 12
-00:00:32,300 --> 00:00:34,857
-Masz etykiety termiczne i drukujesz bez taśmy?
+00:00:31,128 --> 00:00:32,764
+Dalej prowadzi cię ekran.
 
 13
-00:00:34,907 --> 00:00:36,840
-Zmień Print Type na Direct Thermal.
+00:00:33,800 --> 00:00:36,062
+Masz etykiety termiczne i drukujesz bez taśmy?
 
 14
-00:00:37,800 --> 00:00:38,652
-A „Ribbon In”?
+00:00:36,112 --> 00:00:37,822
+Zmień Print Type na Direct Thermal.
 
 15
-00:00:38,702 --> 00:00:42,516
-To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona.
+00:00:38,800 --> 00:00:40,371
+A komunikat „Ribbon In”?
 
 16
-00:00:42,566 --> 00:00:43,160
-Wyjmij ją.
+00:00:40,421 --> 00:00:44,424
+To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona.
 
 17
-00:00:43,800 --> 00:00:45,104
-STATUS świeci na zielono?
+00:00:44,474 --> 00:00:45,099
+Wyjmij ją.
 
 18
-00:00:45,154 --> 00:00:45,970
-Możesz drukować.
+00:00:45,800 --> 00:00:47,101
+STATUS świeci na zielono?
 
 19
-00:00:46,800 --> 00:00:48,006
-„Ribbon Out” wraca?
+00:00:47,151 --> 00:00:47,965
+Możesz drukować.
 
 20
-00:00:48,056 --> 00:00:50,254
-Zgłoś drukarkę na serwis-zebry.pl.
+00:00:48,800 --> 00:00:50,185
+Komunikat dalej wraca?
 
 21
-00:00:50,304 --> 00:00:51,510
+00:00:50,235 --> 00:00:52,403
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:52,453 --> 00:00:53,643
 Link masz w opisie.

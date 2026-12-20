@@ -3,69 +3,69 @@
     {
       "tekst": "Czy twoja Zebra ZT231 nie ma sieci, a zamiast adresu pokazuje same zera?",
       "tekstOd": 0.0,
-      "tekstDo": 4.95,
+      "tekstDo": 4.947,
       "od": 0.0,
       "do": 5.5
     },
     {
       "tekst": "Adres sprawdzisz na ekranie, w zakładce Printer Info. Same zera znaczą: drukarka nie dostała adresu.",
       "tekstOd": 5.8,
-      "tekstDo": 11.56,
+      "tekstDo": 12.096,
       "od": 5.5,
-      "do": 12.0
+      "do": 12.5
     },
     {
       "tekst": "Spójrz na diodę NETWORK. Nie świeci? Drukarka nie czuje kabla.",
-      "tekstOd": 12.3,
-      "tekstDo": 16.0,
-      "od": 12.0,
+      "tekstOd": 12.8,
+      "tekstDo": 16.282,
+      "od": 12.5,
       "do": 16.5
     },
     {
       "tekst": "Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.",
       "tekstOd": 16.8,
-      "tekstDo": 22.72,
+      "tekstDo": 22.715,
       "od": 16.5,
       "do": 23.0
     },
     {
       "tekst": "NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network.",
       "tekstOd": 23.3,
-      "tekstDo": 29.57,
+      "tekstDo": 29.569,
       "od": 23.0,
       "do": 30.0
     },
     {
       "tekst": "Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.",
       "tekstOd": 30.3,
-      "tekstDo": 36.83,
+      "tekstDo": 35.604,
       "od": 30.0,
-      "do": 37.5
+      "do": 36.0
     },
     {
       "tekst": "Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.",
-      "tekstOd": 37.8,
-      "tekstDo": 42.75,
-      "od": 37.5,
-      "do": 43.0
+      "tekstOd": 36.3,
+      "tekstDo": 41.24,
+      "od": 36.0,
+      "do": 41.5
     },
     {
       "tekst": "NETWORK świeci na zielono i jest adres? Gotowe.",
-      "tekstOd": 43.3,
-      "tekstDo": 46.03,
-      "od": 43.0,
-      "do": 46.5
+      "tekstOd": 41.8,
+      "tekstDo": 44.759,
+      "od": 41.5,
+      "do": 45.0
     },
     {
       "tekst": "Dalej same zera? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 46.8,
-      "tekstDo": 53.38,
-      "od": 46.5,
-      "do": 58.5
+      "tekstOd": 45.3,
+      "tekstDo": 51.904,
+      "od": 45.0,
+      "do": 57.0
     }
   ],
-  "koniec": 58.5,
+  "koniec": 57.0,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

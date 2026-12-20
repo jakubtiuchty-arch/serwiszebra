@@ -19,9 +19,9 @@ https://www.serwis-zebry.pl/serwis-drukarek-zebra
 
 Rozdziały:
 0:00 Miga na czerwono: drukarka szuka sieci
-0:15 Miga na żółto albo na zielono
-0:27 Konfiguracja kablem USB i tryb chroniony
-0:42 Czerwona dioda NETWORK bez przerwy
+0:14 Miga na żółto albo na zielono
+0:26 Konfiguracja kablem USB i tryb chroniony
+0:41 Czerwona dioda NETWORK bez przerwy
 
 Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
 

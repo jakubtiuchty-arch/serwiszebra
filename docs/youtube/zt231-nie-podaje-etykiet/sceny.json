@@ -1,71 +1,77 @@
 {
   "sceny": [
     {
-      "tekst": "Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”?",
+      "tekst": "Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?",
       "tekstOd": 0.0,
-      "tekstDo": 4.77,
+      "tekstDo": 5.334,
       "od": 0.0,
-      "do": 5.0
+      "do": 6.0,
+      "wolno": [
+        [
+          5.793,
+          6.493
+        ]
+      ]
     },
     {
       "tekst": "Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.",
-      "tekstOd": 5.3,
-      "tekstDo": 8.89,
-      "od": 5.0,
-      "do": 9.5
+      "tekstOd": 6.3,
+      "tekstDo": 10.322,
+      "od": 6.0,
+      "do": 11.0
     },
     {
       "tekst": "Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.",
-      "tekstOd": 9.8,
-      "tekstDo": 13.12,
-      "od": 9.5,
-      "do": 13.5
+      "tekstOd": 11.3,
+      "tekstDo": 14.599,
+      "od": 11.0,
+      "do": 15.0
     },
     {
       "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
-      "tekstOd": 13.8,
-      "tekstDo": 17.14,
-      "od": 13.5,
-      "do": 17.5
+      "tekstOd": 15.3,
+      "tekstDo": 18.626,
+      "od": 15.0,
+      "do": 19.0
     },
     {
       "tekst": "Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.",
-      "tekstOd": 17.8,
-      "tekstDo": 22.81,
-      "od": 17.5,
-      "do": 23.5
+      "tekstOd": 19.3,
+      "tekstDo": 24.302,
+      "od": 19.0,
+      "do": 25.0
     },
     {
       "tekst": "Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.",
-      "tekstOd": 23.8,
-      "tekstDo": 27.95,
-      "od": 23.5,
-      "do": 28.5
+      "tekstOd": 25.3,
+      "tekstDo": 29.432,
+      "od": 25.0,
+      "do": 30.0
     },
     {
       "tekst": "Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.",
-      "tekstOd": 28.8,
-      "tekstDo": 34.92,
-      "od": 28.5,
-      "do": 35.5
+      "tekstOd": 30.3,
+      "tekstDo": 37.114,
+      "od": 30.0,
+      "do": 37.5
     },
     {
       "tekst": "Etykieta wychodzi równo? Gotowe.",
-      "tekstOd": 35.8,
-      "tekstDo": 37.59,
-      "od": 35.5,
-      "do": 38.0
+      "tekstOd": 37.8,
+      "tekstDo": 39.573,
+      "od": 37.5,
+      "do": 40.0
     },
     {
       "tekst": "Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
-      "tekstOd": 38.3,
-      "tekstDo": 45.99,
-      "od": 38.0,
-      "do": 51.0
+      "tekstOd": 40.3,
+      "tekstDo": 48.006,
+      "od": 40.0,
+      "do": 53.5
     }
   ],
-  "koniec": 51.0,
+  "koniec": 53.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
-  "glosnoscLektora": -14.0
+  "glosnoscLektora": -14
 }

@@ -2,8 +2,8 @@
 
 **Zlecenie:** seria „jedna usterka = jeden film” dla ZT231 i ZT111 (Jakub, 19.12.2026).
 **Dlaczego ta usterka:** VOID wygląda jak błąd wydruku, a oznacza niezapisany chip RFID; zwykle pomaga kalibracja.
-**Format:** 54,5 s, 1920×1080, 60 kl./s, kompozycja `zt231r-rfid-void` (`wideo/src/zt231/Rfid.tsx`, eksport `Zt231rRfidVoid`).
-**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25×, −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „rfid”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt111-dioda/efekty/`, `../zt231-*/efekty/`, `../opaski-efekty/`).
+**Format:** 56 s, 1920×1080, 60 kl./s, kompozycja `zt231r-rfid-void` (`wideo/src/zt231/Rfid.tsx`, eksport `Zt231rRfidVoid`).
+**Lektor:** ElevenLabs „Piotr”, eleven_v4, 1,25× (angielskie komunikaty z ekranu 1,0×, `lektor-nazwy.py`), −14 LUFS. Muzyka: ElevenLabs Music, 120 BPM, utwór „rfid”, cięcia w `muzyka.json`, montaż `wideo/scripts/zt-dzwiek.py`. Efekty: ElevenLabs (`../zt-efekty/`, `../zt111-dioda/efekty/`, `../zt231-*/efekty/`, `../opaski-efekty/`).
 **Podgląd:** `wideo/scripts/zt-podglad.sh Rfid <katalog>`, potem `SERWIS=<paczka> node scripts/zt-kadry.mjs zt231r-rfid-void <wynik.jpg> <klatki>`.
 **Źródła:** ZT231 User Guide (Zebra): RFID Calibrate, RFID Test, Manual Calibration; ekrany narysowane wg instrukcji.
 
@@ -18,15 +18,15 @@
 
 | Czas | Lektor | Obraz |
 |---|---|---|
-| 0:00 | Czy twoja Zebra ZT231R drukuje „VOID” na każdej etykiecie? | Co pół sekundy wychodzi i spada etykieta z nadrukiem VOID. Czerwień z etykiety, wielkie VOID, etykiety spadają dalej. |
+| 0:00 | Czy twoja Zebra ZT231R drukuje napis „VOID” na każdej etykiecie? | Co pół sekundy wychodzi i spada etykieta z nadrukiem VOID. Czerwień z etykiety, wielkie VOID, etykiety spadają dalej. |
 | 0:05 | To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną. | Pasmo staje na etykiecie i pokazuje chip z anteną. Potem dwie czerwone kreski przekreślają etykietę. |
-| 0:09 | Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2. | Trzy etykiety w pustej przestrzeni. Pasmo sprawdza je po kolei: dwie mają chip, trzecia nie. Trzecia odwraca się i ma już chip. |
-| 0:14 | Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration. | Lot przez menu: Print, Sensors, Manual Calibration, talia kroków kalibracji. |
-| 0:19 | Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej. | Przycisk FEED, jedna etykieta wysuwa się z drukarki. Żółty kadr przy „nie odrywaj jej”. |
-| 0:25 | Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną. | Menu RFID, RFID Calibrate. Pasmo wypełnia kadr: etykieta cofa się i przesuwa nad anteną, aż chip staje dokładnie nad nią; zieleń z tego miejsca. |
-| 0:32 | Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe. | RFID Test: odczyt i zapis z zielonymi znakami. GOTOWE, etykiety mają zwykły nadruk. |
-| 0:37 | Dalej VOID? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID. | Pokrywa się zamyka. Dwa obce czytniki (schemat 2D) odjeżdżają od drukarki razem ze swoimi falami. |
-| 0:42 | Nie pomogło? Moduł RFID wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. | Czerwień, pasmo staje na module RFID. Pasmo odsłania planszę serwisu. |
+| 0:10 | Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2. | Trzy etykiety w pustej przestrzeni. Pasmo sprawdza je po kolei: dwie mają chip, trzecia nie. Trzecia odwraca się i ma już chip. |
+| 0:15 | Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration. | Lot przez menu: Print, Sensors, Manual Calibration, talia kroków kalibracji. |
+| 0:20 | Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej. | Przycisk FEED, jedna etykieta wysuwa się z drukarki. Żółty kadr przy „nie odrywaj jej”. |
+| 0:27 | Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną. | Menu RFID, RFID Calibrate. Pasmo wypełnia kadr: etykieta cofa się i przesuwa nad anteną, aż chip staje dokładnie nad nią; zieleń z tego miejsca. |
+| 0:33 | Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe. | RFID Test: odczyt i zapis z zielonymi znakami. GOTOWE, etykiety mają zwykły nadruk. |
+| 0:38 | Napis dalej jest? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID. | Pokrywa się zamyka. Dwa obce czytniki (schemat 2D) odjeżdżają od drukarki razem ze swoimi falami. |
+| 0:44 | Nie pomogło? Moduł RFID wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie. | Czerwień, pasmo staje na module RFID. Pasmo odsłania planszę serwisu. |
 
 ## Fakty
 
