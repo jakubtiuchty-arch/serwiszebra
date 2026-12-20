@@ -3,21 +3,21 @@
     {
       "tekst": "Czy twoja Zebra ZT111 nie łączy się z Wi-Fi?",
       "tekstOd": 0.0,
-      "tekstDo": 3.094,
+      "tekstDo": 3.024,
       "od": 0.0,
       "do": 3.5
     },
     {
       "tekst": "Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła.",
       "tekstOd": 3.8,
-      "tekstDo": 8.382,
+      "tekstDo": 8.38,
       "od": 3.5,
       "do": 9.0
     },
     {
       "tekst": "Miga na czerwono? Szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery.",
       "tekstOd": 9.3,
-      "tekstDo": 13.388,
+      "tekstDo": 13.381,
       "od": 9.0,
       "do": 14.0
     },
@@ -38,7 +38,7 @@
     {
       "tekst": "Te ustawienia zmienisz z komputera. Na czas konfiguracji podłącz drukarkę kablem USB.",
       "tekstOd": 26.8,
-      "tekstDo": 31.216,
+      "tekstDo": 31.209,
       "od": 26.5,
       "do": 31.5
     },
@@ -59,7 +59,7 @@
     {
       "tekst": "Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
       "tekstOd": 41.3,
-      "tekstDo": 48.383,
+      "tekstDo": 48.404,
       "od": 41.0,
       "do": 53.5
     }

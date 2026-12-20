@@ -3,21 +3,21 @@
     {
       "tekst": "Czy twoja Zebra ZT231 nie łączy się z Wi-Fi?",
       "tekstOd": 0.0,
-      "tekstDo": 3.455,
+      "tekstDo": 3.32,
       "od": 0.0,
       "do": 4.0
     },
     {
       "tekst": "Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.",
       "tekstOd": 4.3,
-      "tekstDo": 8.026,
+      "tekstDo": 7.809,
       "od": 4.0,
       "do": 8.5
     },
     {
       "tekst": "Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci (ESSID). Musi się zgadzać co do litery.",
       "tekstOd": 8.8,
-      "tekstDo": 13.635,
+      "tekstDo": 13.597,
       "od": 8.5,
       "do": 14.0
     },
@@ -31,14 +31,14 @@
     {
       "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.",
       "tekstOd": 20.3,
-      "tekstDo": 25.766,
+      "tekstDo": 25.765,
       "od": 20.0,
       "do": 26.0
     },
     {
       "tekst": "Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni.",
       "tekstOd": 26.3,
-      "tekstDo": 30.956,
+      "tekstDo": 30.952,
       "od": 26.0,
       "do": 31.5
     },
@@ -59,12 +59,12 @@
     {
       "tekst": "Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
       "tekstOd": 41.3,
-      "tekstDo": 48.508,
+      "tekstDo": 48.404,
       "od": 41.0,
-      "do": 54.0
+      "do": 53.5
     }
   ],
-  "koniec": 54.0,
+  "koniec": 53.5,
   "lektor": "lektor.mp3",
   "tempoLektora": 1.25,
   "glosnoscLektora": -14

@@ -5,7 +5,7 @@ import type { Kadr, V3 } from '../hc100/silnik'
 import { IN, IO, OUT, TLO, TUSZ, clamp01, drga, k, lerp } from '../hc100/wspolne'
 import { wlasnaTasma, type Nadruk } from './CoDruga'
 import { wysun } from './Docisk'
-import { IOQ, SPR, bieg, czerwono, jasno, lerp3, lot, type Kl } from './Film'
+import { IOQ, PR as PRAWE, SPR, bieg, czerwono, jasno, lerp3, lot, type Kl } from './Film'
 import { LISTA_SIEC, type StanEkranu } from './ekrany'
 import { Kabel, TYL_Z, ZL } from './dodatki'
 import { ET_X, SKOK, plotno, tekstura, tor, type Drukarka } from './model'
@@ -21,6 +21,8 @@ const PRZ = 3.2 // miejsce na kropkę
 const RAM = 2.2
 const WO = 8.6 // wysokość okienka
 const PR = 7 // promień bębna
+/** 0 z przodu, 1 z tyłu drukarki: światło przechodzi razem z kamerą, więc bok obudowy nie zmienia jasności w jednej klatce */
+const zaTyl = (c: Kadr) => k(c.poz[2], 24, -24)
 const SCI = PR * 1.2566 // łuk na jedną liczbę (72°): sąsiednie liczby są schowane za ramką
 const PX = 64
 export const szerLicznika = (n: number) => n * OKNO + (n - 1) * PRZ + 2 * RAM
@@ -118,7 +120,16 @@ export class Licznik {
     })
   }
   /** p = co stoi w okienkach: numer liczby na bębnie, ułamek = bęben w ruchu */
+  /** czy licznik rzuca cień (ustaw() zawsze go przywraca) */
+  cienie(jest: boolean) {
+    this.g.traverse((x) => {
+      x.userData.cien ??= x.castShadow
+      x.castShadow = jest && x.userData.cien
+    })
+  }
+
   ustaw(m: Miejsce, p: number[]) {
+    this.cienie(true)
     this.g.visible = true
     this.g.position.set(...m.poz)
     this.g.rotation.set(0, m.a, 0)
@@ -506,7 +517,7 @@ const siec = (B: Budowa): Koniec => {
     }
     return c
   }
-  const ustK = (c: Kadr, t: number) => jasno({ ...cien(c), tlo: tloD(t), klucz: c.poz[2] < 0 ? [-30, 46, -40] : [18, 46, 38], cienR: c.poz[2] < 0 ? 46 : cien(c).cienR, cienCel: c.poz[2] < 0 ? [-24, 6, -26] : cien(c).cienCel })
+  const ustK = (c: Kadr, t: number) => jasno({ ...cien(c), tlo: tloD(t), klucz: lerp3(PRAWE, [-30, 46, -40], zaTyl(c)), cienR: lerp(cien(c).cienR!, 46, zaTyl(c)), cienCel: lerp3(cien(c).cienCel!, [-24, 6, -26], zaTyl(c)) })
   if (!z) B.ujecie({ od: s2 - 0.06, krag: { p: H.EKR, dl: 0.38 }, poza: (d, t) => { const c = p2(d, t); return { kadr: c, ust: ustK(c, t) } } })
   else B.ujecie({ od: s2, krag: { p: NET, dl: 0.36 }, poza: (d, t) => { const c = p2(d, t); return { kadr: c, ust: ustK(c, t) } } })
   B.podpis('NETWORK', NET, netD - 0.12, gas - 0.12, 420, 190)
@@ -789,7 +800,7 @@ const siec = (B: Budowa): Koniec => {
   const sz = { cienR: 62, cienCel: [0, 22, -10] as V3 }
   B.ujecie({ od: s8 - 0.04, krag: { p: z ? [34, 14, 0] : [10, YB, 0], dl: 0.36 }, poza: (d, t) => { const c = p8(d, t); return { kadr: c, ust: jasno(cien(c)) } } })
   B.ujecie({ od: swi + 0.06, krag: { p: NET, dl: 0.4 }, poza: (d, t) => { const c = p8(d, t); const r = k(t, STOP8[0] - 0.5, STOP8[0]); return { kadr: c, ust: zalane(ZIEL, { cienR: lerp(cien(c).cienR!, 62, r), cienCel: lerp3(cien(c).cienCel!, sz.cienCel, r) }) } } })
-  B.ujecie({ od: ZER9[3] + 0.02, krag: { p: naLicu(M8, 23.4), dl: 0.4 }, poza: (d, t) => { const c = p8(d, t); const tyl = c.poz[2] < 0; return { kadr: c, ust: czerwono(tyl ? { klucz: [-30, 40, -34], cienR: 26, cienCel: [-10, 14, -18] } : sz) } } })
+  B.ujecie({ od: ZER9[3] + 0.02, krag: { p: naLicu(M8, 23.4), dl: 0.4 }, poza: (d, t) => { const c = p8(d, t); moje(d).adres.cienie(false); const x = zaTyl(c); return { kadr: c, ust: czerwono({ klucz: lerp3(PRAWE, [-30, 40, -34], x), cienR: lerp(sz.cienR, 26, x), cienCel: lerp3(sz.cienCel, [-10, 14, -18], x) }) } } })
   B.napis('jest adres', adr - 0.02, got - 0.1, { x: 330, y: 700 })
   B.napis('gotowe', got - 0.02, dal - 0.04, { x: 1590, y: 700, rozm: 84 })
   B.podpis('karta sieciowa', ZL.sieciowe, T(9, 'sieciowa') + 0.12, zgl - 0.2, 470, -210)

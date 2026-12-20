@@ -2,7 +2,7 @@ import React from 'react'
 import { Easing } from 'remotion'
 import { naEkran, type Kadr, type V3 } from '../hc100/silnik'
 import { IN, IO, OUT, TLO, TUSZ, clamp01, drga, k, lerp } from '../hc100/wspolne'
-import { CZERW, SPR, bieg, jasno, lerp3, lot, type Kl } from './Film'
+import { CZERW, PR, SPR, bieg, jasno, lerp3, lot, type Kl } from './Film'
 import { trybChroniony } from './Siec'
 import { LISTA_SIEC } from './ekrany'
 import { TYL_Z, ZL } from './dodatki'
@@ -175,7 +175,7 @@ const wifi = (B: Budowa): Koniec => {
   // ═════ 1. Fale z diody, potem cała droga do routera: urywają się w połowie, WI-FI gaśnie w całości ═════
   const s2 = S(2)
   const lac = T(1, 'łączy')
-  const GAS = T(1, 'łaj') + (z ? 0.24 : 0.34)
+  const GAS = T(1, 'wifi') + (z ? 0.24 : 0.34)
   const RX = 74
   const k1: Kl[] = [
     MAK(0, 18, 9),
@@ -571,7 +571,7 @@ const wifi = (B: Budowa): Koniec => {
   B.dz('druk', GOT, 0.4, { dl: 0.9 })
 
   // ═════ 9. Stały czerwony: łuki spadają, moduł Wi-Fi ═════
-  fala(B, ALA, px(k8, NET), (d, t) => { const c = p8(d, t); const tyl = c.poz[2] < 0; return { kadr: c, ust: zalane(CZERW, tyl ? { ...cien(c), klucz: [-30, 40, -34], podloga: false } : cien(c)) } })
+  fala(B, ALA, px(k8, NET), (d, t) => { const c = p8(d, t); return { kadr: c, ust: zalane(CZERW, { ...cien(c), klucz: lerp3(PR, [-30, 40, -34], k(t, mod - 0.1, T(9, 'może') + 0.1)), podloga: c.poz[2] >= 0 }) } })
   B.N.push({
     od: ALA + 0.4,
     doo: mod + 0.1,

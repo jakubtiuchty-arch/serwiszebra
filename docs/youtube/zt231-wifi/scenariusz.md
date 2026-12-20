@@ -2,7 +2,7 @@
 
 **Zlecenie:** seria filmów o usterkach ZT231, jedna usterka = jeden film.
 **Dlaczego ta usterka:** przy Wi-Fi sama dioda NETWORK mówi kolorem i miganiem, na czym drukarka stanęła, ale bez instrukcji nikt tego nie odczyta.
-**Format:** 54 s, 1920×1080, 60 kl./s, kompozycja `zt231-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt231Wifi`; model wspólny `model.ts` w wersji `'ZT231'`).
+**Format:** 53,5 s, 1920×1080, 60 kl./s, kompozycja `zt231-wifi` (`wideo/src/zt231/Wifi.tsx`, `Zt231Wifi`; model wspólny `model.ts` w wersji `'ZT231'`).
 **Lektor:** `lektor.mp3`, 1,25×, −14 LUFS. Muzyka: utwór „wifi”, cięcia w `muzyka.json`, montaż w `wideo/scripts/zt-dzwiek.py`.
 **Render:** `wideo/scripts/zt231-render.sh`; podgląd: `wideo/scripts/zt-podglad.sh Wifi <katalog>`, potem `zt231-arkusz.sh` i `zt-kadry.mjs`.
 **Źródła:** [ZT231 User Guide](https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide.html) (Zebra): diody przy połączeniu Wi-Fi, menu Connection.

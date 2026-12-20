@@ -1,25 +1,25 @@
 1
-00:00:00,000 --> 00:00:03,044
+00:00:00,000 --> 00:00:02,974
 Czy twoja Zebra ZT111 nie łączy się z Wi-Fi?
 
 2
-00:00:03,800 --> 00:00:05,780
+00:00:03,800 --> 00:00:05,779
 Popatrz na ostatnią diodę, NETWORK.
 
 3
-00:00:05,830 --> 00:00:08,332
+00:00:05,829 --> 00:00:08,330
 Pokazuje, na którym etapie drukarka utknęła.
 
 4
-00:00:09,300 --> 00:00:10,130
+00:00:09,300 --> 00:00:10,128
 Miga na czerwono?
 
 5
-00:00:10,180 --> 00:00:10,751
+00:00:10,178 --> 00:00:10,748
 Szuka sieci.
 
 6
-00:00:10,801 --> 00:00:13,338
+00:00:10,798 --> 00:00:13,331
 Nazwa sieci (ESSID) musi się zgadzać co do litery.
 
 7
@@ -47,11 +47,11 @@ Jest połączona, ale sygnał jest słaby.
 Przysuń ją bliżej routera i dokręć antenę.
 
 13
-00:00:26,800 --> 00:00:28,590
+00:00:26,800 --> 00:00:28,587
 Te ustawienia zmienisz z komputera.
 
 14
-00:00:28,640 --> 00:00:31,166
+00:00:28,637 --> 00:00:31,159
 Na czas konfiguracji podłącz drukarkę kablem USB.
 
 15
@@ -75,17 +75,17 @@ Dioda świeci na zielono i już nie miga?
 Gotowe.
 
 20
-00:00:41,300 --> 00:00:43,143
+00:00:41,300 --> 00:00:43,148
 Świeci na czerwono bez przerwy?
 
 21
-00:00:43,193 --> 00:00:45,097
+00:00:43,198 --> 00:00:45,108
 Moduł Wi-Fi może być uszkodzony.
 
 22
-00:00:45,147 --> 00:00:47,173
+00:00:45,158 --> 00:00:47,190
 Zgłoś drukarkę na serwis-zebry.pl.
 
 23
-00:00:47,223 --> 00:00:48,333
+00:00:47,240 --> 00:00:48,354
 Link masz w opisie.

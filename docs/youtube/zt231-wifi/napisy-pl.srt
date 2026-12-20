@@ -1,29 +1,29 @@
 1
-00:00:00,000 --> 00:00:03,405
+00:00:00,000 --> 00:00:03,270
 Czy twoja Zebra ZT231 nie łączy się z Wi-Fi?
 
 2
-00:00:04,300 --> 00:00:05,600
+00:00:04,300 --> 00:00:05,521
 Popatrz na diodę NETWORK.
 
 3
-00:00:05,650 --> 00:00:07,976
+00:00:05,571 --> 00:00:07,759
 Pokazuje, na którym etapie drukarka utknęła.
 
 4
-00:00:08,800 --> 00:00:09,695
+00:00:08,800 --> 00:00:09,687
 Miga na czerwono?
 
 5
-00:00:09,745 --> 00:00:10,362
+00:00:09,737 --> 00:00:10,349
 Szuka sieci.
 
 6
-00:00:10,412 --> 00:00:11,918
+00:00:10,399 --> 00:00:11,893
 Sprawdź nazwę sieci (ESSID).
 
 7
-00:00:11,968 --> 00:00:13,585
+00:00:11,943 --> 00:00:13,547
 Musi się zgadzać co do litery.
 
 8
@@ -43,19 +43,19 @@ Sprawdź hasło i rodzaj zabezpieczeń.
 Miga na zielono?
 
 12
-00:00:21,211 --> 00:00:23,325
+00:00:21,211 --> 00:00:23,324
 Jest połączona, ale sygnał jest słaby.
 
 13
-00:00:23,375 --> 00:00:25,716
+00:00:23,374 --> 00:00:25,715
 Przysuń ją bliżej routera i dokręć antenę.
 
 14
-00:00:26,300 --> 00:00:29,457
+00:00:26,300 --> 00:00:29,455
 Po każdej zmianie wybierz Connection, Networks, Reset Network.
 
 15
-00:00:29,507 --> 00:00:30,906
+00:00:29,505 --> 00:00:30,902
 Bez tego nic się nie zmieni.
 
 16
@@ -79,17 +79,17 @@ Dioda świeci na zielono i już nie miga?
 Gotowe.
 
 21
-00:00:41,300 --> 00:00:43,176
+00:00:41,300 --> 00:00:43,148
 Świeci na czerwono bez przerwy?
 
 22
-00:00:43,226 --> 00:00:45,165
+00:00:43,198 --> 00:00:45,108
 Moduł Wi-Fi może być uszkodzony.
 
 23
-00:00:45,215 --> 00:00:47,277
+00:00:45,158 --> 00:00:47,190
 Zgłoś drukarkę na serwis-zebry.pl.
 
 24
-00:00:47,327 --> 00:00:48,458
+00:00:47,240 --> 00:00:48,354
 Link masz w opisie.
