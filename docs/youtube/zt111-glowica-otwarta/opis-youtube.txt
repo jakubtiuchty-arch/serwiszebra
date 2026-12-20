@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT111 świeci naraz na czerwono i na żółto? Czerwony STATUS i żółta PAUSE znaczą, że głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę dźwignią.
+2. Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.
+3. Opuść dźwignię mocno, do samego końca. Ma się zablokować.
+4. Jeśli STATUS jest zielony, naciśnij PAUSE i drukuj dalej.
+5. Jeśli diody dalej świecą, obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce, że głowica jest zamknięta.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Zaczep jest pęknięty albo czujnik nie działa? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czerwony STATUS i żółta PAUSE
+0:11 Jak zamknąć głowicę do końca
+0:29 Diody dalej świecą: zaczep na dźwigni
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

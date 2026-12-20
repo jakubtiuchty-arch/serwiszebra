@@ -1,0 +1,78 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku?",
+      "tekstOd": 0.0,
+      "tekstDo": 5.23,
+      "od": 0.0,
+      "do": 5.5
+    },
+    {
+      "tekst": "Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.",
+      "tekstOd": 5.8,
+      "tekstDo": 9.31,
+      "od": 5.5,
+      "do": 10.0
+    },
+    {
+      "tekst": "Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.",
+      "tekstOd": 10.3,
+      "tekstDo": 14.62,
+      "od": 10.0,
+      "do": 15.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.",
+      "tekstOd": 15.3,
+      "tekstDo": 19.27,
+      "od": 15.0,
+      "do": 19.5
+    },
+    {
+      "tekst": "Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.",
+      "tekstOd": 19.8,
+      "tekstDo": 23.9,
+      "od": 19.5,
+      "do": 24.5
+    },
+    {
+      "tekst": "Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.",
+      "tekstOd": 24.8,
+      "tekstDo": 31.34,
+      "od": 24.5,
+      "do": 32.0
+    },
+    {
+      "tekst": "Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.",
+      "tekstOd": 32.3,
+      "tekstDo": 36.89,
+      "od": 32.0,
+      "do": 37.5
+    },
+    {
+      "tekst": "A „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.",
+      "tekstOd": 37.8,
+      "tekstDo": 43.21,
+      "od": 37.5,
+      "do": 43.5
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "tekstOd": 43.8,
+      "tekstDo": 46.02,
+      "od": 43.5,
+      "do": 46.5
+    },
+    {
+      "tekst": "„Ribbon Out” wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 46.8,
+      "tekstDo": 51.56,
+      "od": 46.5,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

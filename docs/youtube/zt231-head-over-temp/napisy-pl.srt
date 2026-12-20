@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,290
+Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:07,018
+Na ekranie jest „Head Over Temp”.
+
+3
+00:00:07,068 --> 00:00:09,910
+Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+4
+00:00:10,800 --> 00:00:13,270
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:13,320 --> 00:00:15,430
+Kiedy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:16,300 --> 00:00:17,086
+Komunikat wraca?
+
+7
+00:00:17,136 --> 00:00:18,288
+Daj drukarce powietrze.
+
+8
+00:00:18,338 --> 00:00:21,580
+Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.
+
+9
+00:00:22,300 --> 00:00:24,500
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+10
+00:00:25,300 --> 00:00:26,730
+Potem zwolnij drukowanie.
+
+11
+00:00:26,780 --> 00:00:31,110
+Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.
+
+12
+00:00:31,800 --> 00:00:34,109
+Sprawdź też Darkness, czyli temperaturę druku.
+
+13
+00:00:34,159 --> 00:00:36,520
+Ustaw najniższą, przy której druk jest wyraźny.
+
+14
+00:00:37,300 --> 00:00:38,663
+STATUS znowu jest zielony?
+
+15
+00:00:38,713 --> 00:00:39,370
+Drukuj dalej.
+
+16
+00:00:40,300 --> 00:00:42,922
+Komunikat wraca, chociaż głowica jest chłodna?
+
+17
+00:00:42,972 --> 00:00:44,896
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:44,946 --> 00:00:46,000
+Link masz w opisie.

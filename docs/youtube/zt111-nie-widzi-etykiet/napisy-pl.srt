@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:04,120
+Czy twoja Zebra ZT111 nie widzi etykiet, chociaż rolka jest w środku?
+
+2
+00:00:04,800 --> 00:00:06,772
+Poznasz to po dwóch czerwonych diodach.
+
+3
+00:00:06,822 --> 00:00:08,690
+STATUS i SUPPLIES świecą bez przerwy.
+
+4
+00:00:09,300 --> 00:00:10,462
+Drukarka nie widzi rolki.
+
+5
+00:00:10,512 --> 00:00:12,790
+Widzi tylko to, co przechodzi przez ten czujnik.
+
+6
+00:00:13,800 --> 00:00:17,435
+Otwórz pokrywę, podnieś głowicę i wsuń etykiety w szczelinę czujnika,
+
+7
+00:00:17,485 --> 00:00:18,290
+do samego końca.
+
+8
+00:00:19,300 --> 00:00:20,497
+Potem dosuń prowadnicę.
+
+9
+00:00:20,547 --> 00:00:22,340
+Ma tylko dotykać krawędzi etykiet.
+
+10
+00:00:23,300 --> 00:00:24,613
+W czujniku zbiera się kurz.
+
+11
+00:00:24,663 --> 00:00:26,330
+Wydmuchaj go sprężonym powietrzem.
+
+12
+00:00:27,300 --> 00:00:28,338
+Diody dalej świecą?
+
+13
+00:00:28,388 --> 00:00:29,426
+Skalibruj drukarkę.
+
+14
+00:00:29,476 --> 00:00:32,060
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+15
+00:00:32,800 --> 00:00:36,154
+Wsuń w czujnik sam podkład, zamknij głowicę i naciśnij PAUSE.
+
+16
+00:00:36,204 --> 00:00:37,549
+Potem to samo z etykietą.
+
+17
+00:00:37,599 --> 00:00:39,670
+Trzecie naciśnięcie włącza drukowanie.
+
+18
+00:00:40,300 --> 00:00:41,532
+Został zielony STATUS?
+
+19
+00:00:41,582 --> 00:00:41,940
+Gotowe.
+
+20
+00:00:42,800 --> 00:00:43,668
+Diody wracają?
+
+21
+00:00:43,718 --> 00:00:45,504
+Czujnik może być uszkodzony.
+
+22
+00:00:45,554 --> 00:00:47,734
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:47,784 --> 00:00:48,980
+Link masz w opisie.

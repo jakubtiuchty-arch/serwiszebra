@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,180
+Czy twoja Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku?
+
+2
+00:00:05,800 --> 00:00:07,532
+Ten komunikat znaczy: brak taśmy.
+
+3
+00:00:07,582 --> 00:00:09,260
+Czujnik po prostu jej nie widzi.
+
+4
+00:00:10,300 --> 00:00:11,138
+Otwórz głowicę.
+
+5
+00:00:11,188 --> 00:00:14,570
+Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+
+6
+00:00:15,300 --> 00:00:17,791
+Przeciągnij taśmę pod głowicą, tuż przy ściance.
+
+7
+00:00:17,841 --> 00:00:19,220
+Tylko tam widzi ją czujnik.
+
+8
+00:00:19,800 --> 00:00:23,850
+Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
+
+9
+00:00:24,800 --> 00:00:25,882
+Komunikat zostaje?
+
+10
+00:00:25,932 --> 00:00:29,718
+Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration.
+
+11
+00:00:29,768 --> 00:00:31,290
+Dalej prowadzi cię ekran.
+
+12
+00:00:32,300 --> 00:00:34,857
+Masz etykiety termiczne i drukujesz bez taśmy?
+
+13
+00:00:34,907 --> 00:00:36,840
+Zmień Print Type na Direct Thermal.
+
+14
+00:00:37,800 --> 00:00:38,652
+A „Ribbon In”?
+
+15
+00:00:38,702 --> 00:00:42,516
+To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona.
+
+16
+00:00:42,566 --> 00:00:43,160
+Wyjmij ją.
+
+17
+00:00:43,800 --> 00:00:45,104
+STATUS świeci na zielono?
+
+18
+00:00:45,154 --> 00:00:45,970
+Możesz drukować.
+
+19
+00:00:46,800 --> 00:00:48,006
+„Ribbon Out” wraca?
+
+20
+00:00:48,056 --> 00:00:50,254
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,304 --> 00:00:51,510
+Link masz w opisie.

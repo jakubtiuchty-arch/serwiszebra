@@ -559,7 +559,7 @@ export const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
     <div style={{ position: 'absolute', left: 0, width: 1920, top: l.y ?? 88, display: 'flex', justifyContent: 'center', opacity: (1 - wy) * clamp01(we * 3), transform: `translateY(${(1 - we) * 18 - 14 * wy}px)`, filter: we < 1 ? `blur(${(1 - we) * 5}px)` : undefined }}>
       <div style={{ fontSize: l.rozm ?? 62, fontWeight: 650, letterSpacing: '-0.022em', lineHeight: 1.15, whiteSpace: 'pre', color: l.b ? '#FFFFFF' : TUSZ, ...(l.halo ? { background: '#FFFFFF', borderRadius: 18, padding: '10px 30px 14px' } : {}) }}>
         {l.grupy.map((g, i) => (
-          <span key={i} style={{ opacity: i ? k(t, g.od - 0.04, g.od + 0.14) : 1 }}>
+          <span key={i} style={{ opacity: i ? k(t, g.od - 0.04, g.od + 0.14) : 1, ...(l.czl ? { display: 'inline-block', background: '#FFFFFF', padding: `8px 26px 11px ${i ? 0 : 26}px`, marginLeft: i ? -26 : 0, borderRadius: i ? '0 16px 16px 0' : 16 } : {}) }}>
             {typeof g.tx === 'function' ? g.tx(t) : g.tx}
           </span>
         ))}

@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,060
+Czy twoja Zebra ZT111 stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:04,800 --> 00:00:07,545
+Sam żółty STATUS znaczy: głowica jest za gorąca.
+
+3
+00:00:07,595 --> 00:00:09,350
+Drukarka zrobiła sobie przerwę.
+
+4
+00:00:10,300 --> 00:00:12,948
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:12,998 --> 00:00:15,260
+Kiedy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:16,300 --> 00:00:16,921
+Dioda wraca?
+
+7
+00:00:16,971 --> 00:00:18,207
+Daj drukarce powietrze.
+
+8
+00:00:18,257 --> 00:00:21,730
+Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.
+
+9
+00:00:22,300 --> 00:00:24,640
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+10
+00:00:25,300 --> 00:00:26,507
+Potem zwolnij drukowanie.
+
+11
+00:00:26,557 --> 00:00:30,480
+Prędkość i temperaturę druku zmienisz na komputerze, w ustawieniach sterownika.
+
+12
+00:00:31,300 --> 00:00:32,743
+STATUS znowu jest zielony?
+
+13
+00:00:32,793 --> 00:00:33,490
+Drukuj dalej.
+
+14
+00:00:34,300 --> 00:00:35,786
+A jeśli żółty STATUS miga?
+
+15
+00:00:35,836 --> 00:00:38,975
+Głowica jest za zimna albo przegrzewa się elektronika.
+
+16
+00:00:39,025 --> 00:00:41,220
+Uważaj, głowica i tak może być gorąca.
+
+17
+00:00:41,800 --> 00:00:43,000
+Żółta dioda wraca?
+
+18
+00:00:43,050 --> 00:00:45,361
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:45,411 --> 00:00:46,680
+Link masz w opisie.

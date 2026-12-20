@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”? Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+2. Jeśli komunikat wraca, sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.
+3. Sprawdź wersję głowicy: 203 albo 300 dpi. Nowa ma być taka sama jak poprzednia.
+4. Jeśli głowica jest oryginalna, przyczyną bywa jej kabel. Luźny albo uszkodzony kabel daje błędy „Head Under Temp” i „Head Thermistor Fault”.
+
+Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.
+
+Głowicę i kabel wymienisz w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Identification Failed
+0:13 Oryginalna głowica: 203 albo 300 dpi
+0:24 Kabel głowicy i migający STATUS
+0:37 Wymiana głowicy i kabla
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

@@ -1,0 +1,64 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta?",
+      "tekstOd": 0.0,
+      "tekstDo": 5.11,
+      "od": 0.0,
+      "do": 5.5
+    },
+    {
+      "tekst": "Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.",
+      "tekstOd": 5.8,
+      "tekstDo": 10.75,
+      "od": 5.5,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca.",
+      "tekstOd": 11.3,
+      "tekstDo": 15.15,
+      "od": 11.0,
+      "do": 15.5
+    },
+    {
+      "tekst": "Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.",
+      "tekstOd": 15.8,
+      "tekstDo": 19.99,
+      "od": 15.5,
+      "do": 20.5
+    },
+    {
+      "tekst": "Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować.",
+      "tekstOd": 20.8,
+      "tekstDo": 24.5,
+      "od": 20.5,
+      "do": 25.0
+    },
+    {
+      "tekst": "Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.",
+      "tekstOd": 25.3,
+      "tekstDo": 28.06,
+      "od": 25.0,
+      "do": 28.5
+    },
+    {
+      "tekst": "Dalej widzisz „Head Open”? Obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce: zamknięte.",
+      "tekstOd": 28.8,
+      "tekstDo": 34.52,
+      "od": 28.5,
+      "do": 35.0
+    },
+    {
+      "tekst": "Zaczep jest pęknięty albo czujnik nie działa? To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 35.3,
+      "tekstDo": 42.62,
+      "od": 35.0,
+      "do": 48.0
+    }
+  ],
+  "koniec": 48.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

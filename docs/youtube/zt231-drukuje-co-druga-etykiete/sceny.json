@@ -1,0 +1,78 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 pomija co drugą etykietę albo drukuje na przerwie?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.82,
+      "od": 0.0,
+      "do": 5.5
+    },
+    {
+      "tekst": "Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.",
+      "tekstOd": 5.8,
+      "tekstDo": 9.1,
+      "od": 5.5,
+      "do": 9.5
+    },
+    {
+      "tekst": "Wejdź w Menu, Print, Sensors. Label Type ma pasować do etykiet. Te z przerwami to Gap/Notch.",
+      "tekstOd": 9.8,
+      "tekstDo": 15.58,
+      "od": 9.5,
+      "do": 16.0
+    },
+    {
+      "tekst": "Teraz wybierz Manual Calibration i Start Calibration. Ekran poprowadzi cię krok po kroku.",
+      "tekstOd": 16.3,
+      "tekstDo": 21.03,
+      "od": 16.0,
+      "do": 21.5
+    },
+    {
+      "tekst": "Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety. Drukarka mierzy przerwę.",
+      "tekstOd": 21.8,
+      "tekstDo": 26.69,
+      "od": 21.5,
+      "do": 27.0
+    },
+    {
+      "tekst": "Potem wraca etykieta. Od teraz drukarka widzi różnicę i wie, gdzie zacząć.",
+      "tekstOd": 27.3,
+      "tekstDo": 31.39,
+      "od": 27.0,
+      "do": 32.0
+    },
+    {
+      "tekst": "Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.",
+      "tekstOd": 32.3,
+      "tekstDo": 35.65,
+      "od": 32.0,
+      "do": 36.0
+    },
+    {
+      "tekst": "Sprawdź też etykiety. Przerwa między nimi musi mieć od dwóch do czterech milimetrów.",
+      "tekstOd": 36.3,
+      "tekstDo": 40.4,
+      "od": 36.0,
+      "do": 41.0
+    },
+    {
+      "tekst": "Każda etykieta trafia w swoje miejsce? Gotowe.",
+      "tekstOd": 41.3,
+      "tekstDo": 43.74,
+      "od": 41.0,
+      "do": 44.0
+    },
+    {
+      "tekst": "Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 44.3,
+      "tekstDo": 50.16,
+      "od": 44.0,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

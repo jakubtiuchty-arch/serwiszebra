@@ -64,7 +64,7 @@ export const zgas = { kolor: POMARANCZ, moc: 0 }
 // ───────────────────────── napisy ─────────────────────────
 
 export type Grupa = { tx: string | ((t: number) => string); od: number }
-export type Linia = { od: number; doo: number; y?: number; x?: number; rozm?: number; grupy: Grupa[]; b?: 1; halo?: string }
+export type Linia = { czl?: boolean; od: number; doo: number; y?: number; x?: number; rozm?: number; grupy: Grupa[]; b?: 1; halo?: string }
 
 /** Jedna linia: wszystkie słowa mają od razu ostateczne miejsce, kolejne grupy wyostrzają się na swoim słowie. */
 export const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {

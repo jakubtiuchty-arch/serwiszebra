@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 zostawia na etykietach cienkie, ukośne kreski?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.34,
+      "od": 0.0,
+      "do": 5.0
+    },
+    {
+      "tekst": "To marszczy się taśma barwiąca. Każda zmarszczka odbija się na etykiecie.",
+      "tekstOd": 5.3,
+      "tekstDo": 9.46,
+      "od": 5.0,
+      "do": 10.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.",
+      "tekstOd": 10.3,
+      "tekstDo": 15.42,
+      "od": 10.0,
+      "do": 16.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.",
+      "tekstOd": 16.3,
+      "tekstDo": 21.73,
+      "od": 16.0,
+      "do": 22.0
+    },
+    {
+      "tekst": "Wyciągnij końcówki obu trzpieni, aż klikną. Wąska taśma? Wciśnij obie. Zawsze tak samo.",
+      "tekstOd": 22.3,
+      "tekstDo": 27.35,
+      "od": 22.0,
+      "do": 28.0
+    },
+    {
+      "tekst": "Teraz temperatura druku. W ustawieniach sterownika wybierz najniższą, przy której druk jest wyraźny.",
+      "tekstOd": 28.3,
+      "tekstDo": 33.24,
+      "od": 28.0,
+      "do": 33.5
+    },
+    {
+      "tekst": "Etykiety nie mogą jeździć na boki. Dosuń prowadnicę do ich krawędzi i wyrównaj docisk głowicy.",
+      "tekstOd": 33.8,
+      "tekstDo": 38.86,
+      "od": 33.5,
+      "do": 39.5
+    },
+    {
+      "tekst": "Taśma jest gładka, a etykieta czysta? Gotowe.",
+      "tekstOd": 39.8,
+      "tekstDo": 42.31,
+      "od": 39.5,
+      "do": 43.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 43.3,
+      "tekstDo": 50.88,
+      "od": 43.0,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

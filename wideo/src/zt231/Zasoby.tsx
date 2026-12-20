@@ -2,6 +2,8 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { continueRender, delayRender, staticFile } from 'remotion'
 import { nowySwiat, rysuj, type Kadr, type Swiat, type Ustawienia } from '../hc100/silnik'
 import { KAT } from '../hc100/wspolne'
+import { Dodatki } from './dodatki'
+import { Opcje } from './opcje'
 import { Drukarka, type Wersja } from './model'
 
 export type Plan = { sw: Swiat; d: Drukarka }
@@ -31,6 +33,8 @@ export const useZasoby = (wersja: Wersja = 'ZT231'): Plan | null => {
       if (!p) {
         const sw = nowySwiat()
         const d = new Drukarka({ zebra: w[2] as HTMLImageElement }, wersja)
+        d.dod = new Dodatki(d)
+        d.op = new Opcje(d)
         sw.scena.add(d.g)
         p = wspolne[wersja] = { sw, d }
       }

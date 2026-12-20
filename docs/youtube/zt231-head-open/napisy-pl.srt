@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:05,060
+Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta?
+
+2
+00:00:05,800 --> 00:00:08,115
+Ten komunikat znaczy: głowica jest otwarta.
+
+3
+00:00:08,165 --> 00:00:10,700
+Dopóki nie zamknie się do końca, drukarka stoi.
+
+4
+00:00:11,300 --> 00:00:13,700
+Otwórz pokrywę i podnieś głowicę dźwignią.
+
+5
+00:00:13,750 --> 00:00:15,100
+Uważaj, może być gorąca.
+
+6
+00:00:15,800 --> 00:00:17,675
+Sprawdź, czy nic pod nią nie leży.
+
+7
+00:00:17,725 --> 00:00:19,940
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+8
+00:00:20,800 --> 00:00:23,376
+Teraz opuść dźwignię mocno, do samego końca.
+
+9
+00:00:23,426 --> 00:00:24,450
+Ma się zablokować.
+
+10
+00:00:25,300 --> 00:00:26,285
+Komunikat zniknął?
+
+11
+00:00:26,335 --> 00:00:28,010
+Naciśnij PAUSE i drukuj dalej.
+
+12
+00:00:28,800 --> 00:00:30,180
+Dalej widzisz „Head Open”?
+
+13
+00:00:30,230 --> 00:00:31,665
+Obejrzyj zaczep na dźwigni.
+
+14
+00:00:31,715 --> 00:00:34,470
+To on wchodzi w czujnik i mówi drukarce: zamknięte.
+
+15
+00:00:35,300 --> 00:00:37,995
+Zaczep jest pęknięty albo czujnik nie działa?
+
+16
+00:00:38,045 --> 00:00:39,337
+To naprawa w serwisie.
+
+17
+00:00:39,387 --> 00:00:41,411
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:41,461 --> 00:00:42,570
+Link masz w opisie.

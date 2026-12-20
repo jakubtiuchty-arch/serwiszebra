@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 nie łączy się z Wi-Fi?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.09,
+      "od": 0.0,
+      "do": 3.5
+    },
+    {
+      "tekst": "Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła.",
+      "tekstOd": 3.8,
+      "tekstDo": 7.93,
+      "od": 3.5,
+      "do": 8.5
+    },
+    {
+      "tekst": "Miga na czerwono? Szuka sieci. Nazwa sieci, czyli ESSID, musi się zgadzać co do litery.",
+      "tekstOd": 8.8,
+      "tekstDo": 14.55,
+      "od": 8.5,
+      "do": 15.0
+    },
+    {
+      "tekst": "Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.",
+      "tekstOd": 15.3,
+      "tekstDo": 20.52,
+      "od": 15.0,
+      "do": 21.0
+    },
+    {
+      "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.",
+      "tekstOd": 21.3,
+      "tekstDo": 26.86,
+      "od": 21.0,
+      "do": 27.5
+    },
+    {
+      "tekst": "Te ustawienia zmienisz z komputera. Na czas konfiguracji podłącz drukarkę kablem USB.",
+      "tekstOd": 27.8,
+      "tekstDo": 32.23,
+      "od": 27.5,
+      "do": 32.5
+    },
+    {
+      "tekst": "Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.",
+      "tekstOd": 32.8,
+      "tekstDo": 37.82,
+      "od": 32.5,
+      "do": 38.5
+    },
+    {
+      "tekst": "Dioda świeci na zielono i już nie miga? Gotowe.",
+      "tekstOd": 38.8,
+      "tekstDo": 41.36,
+      "od": 38.5,
+      "do": 42.0
+    },
+    {
+      "tekst": "Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 42.3,
+      "tekstDo": 49.36,
+      "od": 42.0,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

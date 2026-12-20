@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,550
+Czy twoja Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie?
+
+2
+00:00:05,300 --> 00:00:07,470
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,520 --> 00:00:08,580
+Trzeba jej to pokazać.
+
+4
+00:00:09,300 --> 00:00:11,643
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+5
+00:00:11,693 --> 00:00:12,840
+Zaczyna się kalibracja.
+
+6
+00:00:13,800 --> 00:00:15,976
+Otwórz głowicę i odklej kilka etykiet.
+
+7
+00:00:16,026 --> 00:00:18,670
+W czujniku ma leżeć sam podkład, a taśma obok.
+
+8
+00:00:19,300 --> 00:00:21,172
+Zamknij głowicę i naciśnij PAUSE.
+
+9
+00:00:21,222 --> 00:00:22,570
+Drukarka mierzy przerwę.
+
+10
+00:00:23,300 --> 00:00:27,686
+Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE.
+
+11
+00:00:27,736 --> 00:00:29,820
+Trzecie naciśnięcie włącza drukowanie.
+
+12
+00:00:30,800 --> 00:00:32,226
+Wydruk dalej się przesuwa?
+
+13
+00:00:32,276 --> 00:00:34,270
+Wyczyść wałek, bo brudny się ślizga.
+
+14
+00:00:35,300 --> 00:00:36,287
+Sprawdź też etykiety.
+
+15
+00:00:36,337 --> 00:00:39,350
+Przerwa między nimi musi mieć od dwóch do czterech milimetrów.
+
+16
+00:00:40,300 --> 00:00:42,353
+Każda etykieta trafia w swoje miejsce?
+
+17
+00:00:42,403 --> 00:00:42,740
+Gotowe.
+
+18
+00:00:43,300 --> 00:00:44,109
+Dalej pomija?
+
+19
+00:00:44,159 --> 00:00:45,959
+Czujnik może być uszkodzony.
+
+20
+00:00:46,009 --> 00:00:48,205
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,255 --> 00:00:49,460
+Link masz w opisie.

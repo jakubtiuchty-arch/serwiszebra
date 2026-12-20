@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 z gilotyną świeci na czerwono i nie tnie etykiet?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.33,
+      "od": 0.0,
+      "do": 5.0
+    },
+    {
+      "tekst": "Świeci tylko jedna dioda: czerwony STATUS. Ostrze zatrzymało się na drodze etykiet.",
+      "tekstOd": 5.3,
+      "tekstDo": 9.91,
+      "od": 5.0,
+      "do": 10.5
+    },
+    {
+      "tekst": "Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.",
+      "tekstOd": 10.8,
+      "tekstDo": 15.91,
+      "od": 10.5,
+      "do": 16.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i wysuń osłonę do góry.",
+      "tekstOd": 16.8,
+      "tekstDo": 21.4,
+      "od": 16.5,
+      "do": 22.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną.",
+      "tekstOd": 22.3,
+      "tekstDo": 26.74,
+      "od": 22.0,
+      "do": 27.0
+    },
+    {
+      "tekst": "Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj.",
+      "tekstOd": 27.3,
+      "tekstDo": 31.03,
+      "od": 27.0,
+      "do": 31.5
+    },
+    {
+      "tekst": "Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.",
+      "tekstOd": 31.8,
+      "tekstDo": 37.24,
+      "od": 31.5,
+      "do": 37.5
+    },
+    {
+      "tekst": "STATUS jest zielony? Gotowe. Czyść gilotynę co dwie, trzy rolki etykiet.",
+      "tekstOd": 37.8,
+      "tekstDo": 41.84,
+      "od": 37.5,
+      "do": 42.5
+    },
+    {
+      "tekst": "Czerwona dioda wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 42.8,
+      "tekstDo": 49.24,
+      "od": 42.5,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

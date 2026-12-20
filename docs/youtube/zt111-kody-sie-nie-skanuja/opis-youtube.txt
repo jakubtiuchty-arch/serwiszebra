@@ -1,0 +1,27 @@
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT111? Obejrzyj etykietę z bliska:
+• kreski są grube, a litery zalane – druk jest za ciemny
+• kreski są poszarpane i mają dziury – druk jest za jasny
+
+Najlepsze ustawienie pokaże sama drukarka:
+1. Wyłącz drukarkę, przytrzymaj FEED i włącz ją. Wydrukuje serię etykiet, od jasnych do ciemnych.
+2. Zeskanuj etykiety i wybierz najlepszą.
+3. Odczytaj z niej poprawkę temperatury, na przykład +2.
+4. Wpisz poprawkę w ustawieniach sterownika.
+5. Zostaw puste miejsce wokół kodu: ponad 3 mm z każdej strony.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Kreski zalane albo poszarpane
+0:13 Wydruk próbny z przyciskiem FEED
+0:23 Poprawka temperatury w sterowniku
+0:35 Skaner dalej nie czyta kodu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,720
+Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”?
+
+2
+00:00:05,300 --> 00:00:06,088
+Naciśnij FEED.
+
+3
+00:00:06,138 --> 00:00:08,840
+Drukarka powinna wysunąć jedną pustą etykietę.
+
+4
+00:00:09,800 --> 00:00:11,742
+Wałek się kręci, a etykieta stoi?
+
+5
+00:00:11,792 --> 00:00:13,070
+Coś blokuje jej drogę.
+
+6
+00:00:13,800 --> 00:00:15,684
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:15,734 --> 00:00:17,090
+Uważaj, może być gorąca.
+
+8
+00:00:17,800 --> 00:00:19,561
+Etykieta owinęła się na wałku?
+
+9
+00:00:19,611 --> 00:00:21,010
+Odwiń ją powoli palcami.
+
+10
+00:00:21,060 --> 00:00:22,760
+Żadnych noży ani śrubokrętów.
+
+11
+00:00:23,800 --> 00:00:26,517
+Potem zetrzyj klej patyczkiem z alkoholem izopropylowym.
+
+12
+00:00:26,567 --> 00:00:27,900
+Obracaj przy tym wałek ręką.
+
+13
+00:00:28,800 --> 00:00:32,950
+Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+
+14
+00:00:33,000 --> 00:00:34,870
+Zamknij głowicę i naciśnij FEED.
+
+15
+00:00:35,800 --> 00:00:37,136
+Etykieta wychodzi równo?
+
+16
+00:00:37,186 --> 00:00:37,540
+Gotowe.
+
+17
+00:00:38,300 --> 00:00:40,030
+Wałek w ogóle się nie kręci?
+
+18
+00:00:40,080 --> 00:00:42,572
+To silnik, koła zębate albo elektronika.
+
+19
+00:00:42,622 --> 00:00:44,732
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:44,782 --> 00:00:45,940
+Link masz w opisie.

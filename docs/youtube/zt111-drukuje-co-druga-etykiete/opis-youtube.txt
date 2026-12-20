@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Kalibracja krok po kroku:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok.
+3. Zamknij głowicę i naciśnij PAUSE. Drukarka mierzy przerwę.
+4. Wsuń z powrotem etykietę i taśmę. Zamknij głowicę i znowu naciśnij PAUSE.
+5. Naciśnij PAUSE trzeci raz, żeby włączyć drukowanie.
+
+Wydruk dalej się przesuwa?
+1. Wyczyść wałek. Brudny się ślizga.
+2. Sprawdź etykiety. Przerwa między nimi musi mieć od 2 do 4 mm.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy wkładasz pod nią etykiety i taśmę.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka pomija etykiety: PAUSE i CANCEL
+0:13 Pomiar przerwy na samym podkładzie
+0:30 Brudny wałek i złe etykiety
+0:43 Zebra ZT111 dalej pomija etykiety
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

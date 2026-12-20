@@ -1,0 +1,64 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 nie włącza się i nie świeci żadna dioda?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.06,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Zacznij od prądu. Z tyłu drukarki jest przełącznik. Kreska znaczy: włączona. Kółko znaczy: wyłączona.",
+      "tekstOd": 4.8,
+      "tekstDo": 11.15,
+      "od": 4.5,
+      "do": 11.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z obu stron. Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.",
+      "tekstOd": 11.8,
+      "tekstDo": 18.07,
+      "od": 11.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Sprawdź samo gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.",
+      "tekstOd": 18.8,
+      "tekstDo": 23.12,
+      "od": 18.5,
+      "do": 23.5
+    },
+    {
+      "tekst": "Masz listwę albo przedłużacz? Omiń je i podłącz drukarkę prosto do ściany.",
+      "tekstOd": 23.8,
+      "tekstDo": 27.88,
+      "od": 23.5,
+      "do": 28.5
+    },
+    {
+      "tekst": "Włącz drukarkę. Diody świecą na żółto, a po dwóch sekundach zostaje zielony STATUS? Gotowe.",
+      "tekstOd": 28.8,
+      "tekstDo": 33.77,
+      "od": 28.5,
+      "do": 34.0
+    },
+    {
+      "tekst": "Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna.",
+      "tekstOd": 34.3,
+      "tekstDo": 39.87,
+      "od": 34.0,
+      "do": 40.5
+    },
+    {
+      "tekst": "Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 40.8,
+      "tekstDo": 47.57,
+      "od": 40.5,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

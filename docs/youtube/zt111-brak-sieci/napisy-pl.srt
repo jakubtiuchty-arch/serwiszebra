@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:03,190
+Czy twojej drukarki Zebra ZT111 nie widać w sieci?
+
+2
+00:00:03,800 --> 00:00:05,824
+Spójrz na ostatnią diodę, NETWORK.
+
+3
+00:00:05,874 --> 00:00:06,495
+Nie świeci?
+
+4
+00:00:06,545 --> 00:00:08,020
+Drukarka nie czuje kabla.
+
+5
+00:00:08,800 --> 00:00:12,332
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+6
+00:00:12,382 --> 00:00:14,570
+Spróbuj też innego kabla i innego portu.
+
+7
+00:00:15,300 --> 00:00:16,790
+NETWORK świeci na czerwono?
+
+8
+00:00:16,840 --> 00:00:18,787
+Kabel jest, ale sieć nie odpowiada.
+
+9
+00:00:18,837 --> 00:00:20,270
+Zresetuj ustawienia sieci.
+
+10
+00:00:21,300 --> 00:00:24,450
+Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.
+
+11
+00:00:25,300 --> 00:00:26,385
+Teraz sprawdź adres.
+
+12
+00:00:26,435 --> 00:00:28,940
+Przytrzymaj FEED i CANCEL przez dwie sekundy.
+
+13
+00:00:28,990 --> 00:00:31,210
+Na drugiej etykiecie zobaczysz adres IP.
+
+14
+00:00:31,800 --> 00:00:32,288
+Same zera?
+
+15
+00:00:32,338 --> 00:00:33,471
+Router nie dał adresu.
+
+16
+00:00:33,521 --> 00:00:37,720
+Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło.
+
+17
+00:00:38,300 --> 00:00:40,488
+NETWORK świeci na zielono i jest adres?
+
+18
+00:00:40,538 --> 00:00:40,890
+Gotowe.
+
+19
+00:00:41,800 --> 00:00:42,385
+Dalej nic?
+
+20
+00:00:42,435 --> 00:00:44,606
+Karta sieciowa może być uszkodzona.
+
+21
+00:00:44,656 --> 00:00:46,764
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:46,814 --> 00:00:47,970
+Link masz w opisie.

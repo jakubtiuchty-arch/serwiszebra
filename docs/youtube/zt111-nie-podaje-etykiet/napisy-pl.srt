@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:02,890
+Czy twoja Zebra ZT111 nie podaje etykiet?
+
+2
+00:00:03,800 --> 00:00:04,609
+Naciśnij FEED.
+
+3
+00:00:04,659 --> 00:00:07,430
+Drukarka powinna wysunąć jedną pustą etykietę.
+
+4
+00:00:08,300 --> 00:00:10,260
+Wałek się kręci, a etykieta stoi?
+
+5
+00:00:10,310 --> 00:00:11,600
+Coś blokuje jej drogę.
+
+6
+00:00:12,300 --> 00:00:14,207
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:14,257 --> 00:00:15,630
+Uważaj, może być gorąca.
+
+8
+00:00:16,300 --> 00:00:18,101
+Etykieta owinęła się na wałku?
+
+9
+00:00:18,151 --> 00:00:19,581
+Odwiń ją powoli palcami.
+
+10
+00:00:19,631 --> 00:00:21,370
+Żadnych noży ani śrubokrętów.
+
+11
+00:00:22,300 --> 00:00:25,163
+Potem zetrzyj klej patyczkiem z alkoholem izopropylowym.
+
+12
+00:00:25,213 --> 00:00:26,620
+Obracaj przy tym wałek ręką.
+
+13
+00:00:27,300 --> 00:00:31,532
+Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+
+14
+00:00:31,582 --> 00:00:33,490
+Zamknij głowicę i naciśnij FEED.
+
+15
+00:00:34,300 --> 00:00:35,651
+Etykieta wychodzi równo?
+
+16
+00:00:35,701 --> 00:00:36,060
+Gotowe.
+
+17
+00:00:36,800 --> 00:00:38,594
+Wałek w ogóle się nie kręci?
+
+18
+00:00:38,644 --> 00:00:41,229
+To silnik, koła zębate albo elektronika.
+
+19
+00:00:41,279 --> 00:00:43,469
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:43,519 --> 00:00:44,720
+Link masz w opisie.

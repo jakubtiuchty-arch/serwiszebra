@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT111 zostawia na etykietach białe linie? Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje. Czasem jest tylko brudny.
+
+Jak wyczyścić głowicę:
+1. Otwórz pokrywę i podnieś głowicę. Wyjmij taśmę i etykiety.
+2. Dotknij metalowej ramy drukarki.
+3. Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy, od końca do końca.
+4. Wyczyść też wałek. Obracaj go przy tym ręką.
+5. Poczekaj, aż alkohol odparuje.
+6. Zrób test: wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Drukarka wydrukuje 15 etykiet.
+
+Linia zniknęła? Czyść głowicę przy każdej nowej rolce taśmy.
+
+⚠️ Zanim zaczniesz czyścić głowicę, dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę. Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego na etykiecie jest biała linia
+0:15 Jak wyczyścić głowicę i wałek
+0:29 Test z przyciskiem PAUSE
+0:39 Spalony punkt głowicy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

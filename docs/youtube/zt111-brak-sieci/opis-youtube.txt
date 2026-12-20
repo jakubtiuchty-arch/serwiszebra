@@ -1,0 +1,31 @@
+Czy twojej drukarki Zebra ZT111 nie widać w sieci? Spójrz na ostatnią diodę, NETWORK.
+
+NETWORK nie świeci – drukarka nie czuje kabla:
+1. Wciśnij kabel do końca w gniazdo z tyłu drukarki i w router.
+2. Spróbuj innego kabla.
+3. Spróbuj innego portu.
+
+NETWORK świeci na czerwono – kabel jest, ale sieć nie odpowiada:
+1. Zresetuj ustawienia sieci: wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.
+2. Sprawdź adres: przytrzymaj FEED i CANCEL przez 2 sekundy. Adres IP jest na drugiej etykiecie.
+
+Zamiast adresu są same zera? Router nie dał adresu. Nowsze drukarki mają też tryb chroniony i najpierw trzeba ustawić w nich hasło.
+
+NETWORK świeci na zielono i jest adres? Gotowe.
+
+Dalej nic? Karta sieciowa może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 NETWORK nie świeci: kabel i port
+0:15 NETWORK na czerwono: reset sieci
+0:25 Adres IP na wydruku i tryb chroniony
+0:41 Drukarki dalej nie widać w sieci
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

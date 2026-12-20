@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,810
+Czy twoja Zebra ZT111 drukuje blado z jednej strony etykiety?
+
+2
+00:00:04,800 --> 00:00:06,716
+To znak, że głowica dociska nierówno.
+
+3
+00:00:06,766 --> 00:00:09,000
+Z jednej strony mocniej, z drugiej słabiej.
+
+4
+00:00:09,800 --> 00:00:10,569
+Otwórz pokrywę.
+
+5
+00:00:10,619 --> 00:00:12,862
+Docisk ustawiasz dwoma żółtymi pokrętłami.
+
+6
+00:00:12,912 --> 00:00:15,920
+Wewnętrzne jest przy ściance, a zewnętrzne przy dźwigni.
+
+7
+00:00:16,800 --> 00:00:18,449
+Zacznij od szerokości etykiet.
+
+8
+00:00:18,499 --> 00:00:20,147
+Dziewięć centymetrów i więcej?
+
+9
+00:00:20,197 --> 00:00:21,110
+Ustaw oba na dwa.
+
+10
+00:00:21,800 --> 00:00:25,276
+Im węższe etykiety, tym wyżej wewnętrzne, a niżej zewnętrzne.
+
+11
+00:00:25,326 --> 00:00:27,820
+Przy pięciu centymetrach ustaw trzy i jeden.
+
+12
+00:00:28,800 --> 00:00:30,252
+Teraz wydrukuj etykietę.
+
+13
+00:00:30,302 --> 00:00:31,191
+Blado po lewej?
+
+14
+00:00:31,241 --> 00:00:33,820
+Przekręć wewnętrzne o jedną pozycję wyżej.
+
+15
+00:00:33,870 --> 00:00:34,821
+Blado po prawej?
+
+16
+00:00:34,871 --> 00:00:35,510
+Zewnętrzne.
+
+17
+00:00:36,300 --> 00:00:37,436
+Nie dokręcaj na zapas.
+
+18
+00:00:37,486 --> 00:00:39,700
+Zbyt mocny docisk szybciej zużywa głowicę.
+
+19
+00:00:40,300 --> 00:00:42,393
+Druk jest równy od brzegu do brzegu?
+
+20
+00:00:42,443 --> 00:00:42,810
+Gotowe.
+
+21
+00:00:43,800 --> 00:00:44,539
+Dalej blado?
+
+22
+00:00:44,589 --> 00:00:45,592
+Wyczyść głowicę.
+
+23
+00:00:45,642 --> 00:00:49,210
+Jeśli to nie pomoże, zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:49,260 --> 00:00:50,460
+Link masz w opisie.

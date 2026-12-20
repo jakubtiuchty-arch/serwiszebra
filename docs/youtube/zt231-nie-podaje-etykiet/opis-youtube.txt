@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”? Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę. Jeśli wałek się kręci, a etykieta stoi, coś blokuje jej drogę.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Jeśli etykieta owinęła się na wałku, odwiń ją powoli palcami. Nie używaj noża ani śrubokręta.
+3. Zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.
+4. Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+5. Zamknij głowicę i naciśnij FEED. Etykieta ma wyjść równo.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Test przyciskiem FEED
+0:13 Etykieta na wałku i czyszczenie kleju
+0:28 Jak założyć etykiety od nowa
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

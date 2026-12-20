@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:03,170
+Czy twój komputer nie widzi drukarki Zebra ZT111?
+
+2
+00:00:03,800 --> 00:00:05,439
+Najpierw sprawdź samą drukarkę.
+
+3
+00:00:05,489 --> 00:00:07,892
+Przytrzymaj FEED i CANCEL przez dwie sekundy.
+
+4
+00:00:07,942 --> 00:00:09,581
+Wyszła etykieta z ustawieniami?
+
+5
+00:00:09,631 --> 00:00:10,780
+Drukarka jest sprawna.
+
+6
+00:00:11,800 --> 00:00:13,490
+Wciśnij kabel USB z obu stron.
+
+7
+00:00:13,540 --> 00:00:16,390
+Podłącz go prosto do komputera, bez rozgałęziacza.
+
+8
+00:00:17,300 --> 00:00:19,217
+Windows pokazuje nieznane urządzenie?
+
+9
+00:00:19,267 --> 00:00:20,227
+Brakuje sterownika.
+
+10
+00:00:20,277 --> 00:00:23,310
+Zainstaluj sterownik Zebry i podłącz drukarkę jeszcze raz.
+
+11
+00:00:24,300 --> 00:00:26,746
+Teraz wyślij etykietę i patrz na diodę DATA.
+
+12
+00:00:26,796 --> 00:00:27,256
+Nie miga?
+
+13
+00:00:27,306 --> 00:00:28,334
+Dane nie docierają.
+
+14
+00:00:28,384 --> 00:00:31,170
+Sprawdź, czy w sterowniku jest wybrany dobry port.
+
+15
+00:00:31,800 --> 00:00:34,032
+DATA miga, a nic się nie drukuje?
+
+16
+00:00:34,082 --> 00:00:36,314
+Sterownik nie pasuje do drukarki.
+
+17
+00:00:36,364 --> 00:00:38,250
+Wybierz ZT111, w wersji ZPL.
+
+18
+00:00:38,800 --> 00:00:39,759
+Etykieta wyszła?
+
+19
+00:00:39,809 --> 00:00:40,200
+Gotowe.
+
+20
+00:00:40,800 --> 00:00:42,584
+Nie działa z żadnym komputerem?
+
+21
+00:00:42,634 --> 00:00:45,305
+Gniazdo albo płyta główna mogą być uszkodzone.
+
+22
+00:00:45,355 --> 00:00:47,316
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:47,366 --> 00:00:48,440
+Link masz w opisie.

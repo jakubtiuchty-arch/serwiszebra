@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,010
+Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”?
+
+2
+00:00:04,800 --> 00:00:06,820
+Ostrze zatrzymało się na drodze etykiet.
+
+3
+00:00:06,870 --> 00:00:08,580
+Drukarka czeka, aż je odblokujesz.
+
+4
+00:00:09,300 --> 00:00:12,025
+Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+5
+00:00:12,075 --> 00:00:14,310
+Ostrze jest ostre, nie dotykaj go palcami.
+
+6
+00:00:15,300 --> 00:00:17,808
+Otwórz pokrywę i wyjmij etykiety z gilotyny.
+
+7
+00:00:17,858 --> 00:00:19,900
+Odkręć śrubę i wysuń osłonę do góry.
+
+8
+00:00:20,800 --> 00:00:24,073
+Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy.
+
+9
+00:00:24,123 --> 00:00:25,180
+Poczekaj, aż wyschną.
+
+10
+00:00:25,800 --> 00:00:28,515
+Nałóż na ostrza cienką warstwę oleju silikonowego.
+
+11
+00:00:28,565 --> 00:00:29,400
+Nadmiar zetrzyj.
+
+12
+00:00:30,300 --> 00:00:33,777
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+13
+00:00:33,827 --> 00:00:35,510
+Ostrze samo wróci na miejsce.
+
+14
+00:00:36,300 --> 00:00:37,317
+Komunikat zniknął?
+
+15
+00:00:37,367 --> 00:00:37,732
+Gotowe.
+
+16
+00:00:37,782 --> 00:00:40,280
+Czyść gilotynę co dwie, trzy rolki etykiet.
+
+17
+00:00:41,300 --> 00:00:42,005
+Błąd wraca?
+
+18
+00:00:42,055 --> 00:00:43,652
+Gilotyna wymaga naprawy.
+
+19
+00:00:43,702 --> 00:00:45,986
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,036 --> 00:00:47,290
+Link masz w opisie.

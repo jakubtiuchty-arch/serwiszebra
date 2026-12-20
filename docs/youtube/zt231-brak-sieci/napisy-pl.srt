@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,900
+Czy twoja Zebra ZT231 nie ma sieci, a zamiast adresu pokazuje same zera?
+
+2
+00:00:05,800 --> 00:00:08,834
+Adres sprawdzisz na ekranie, w zakładce Printer Info.
+
+3
+00:00:08,884 --> 00:00:11,510
+Same zera znaczą: drukarka nie dostała adresu.
+
+4
+00:00:12,300 --> 00:00:13,730
+Spójrz na diodę NETWORK.
+
+5
+00:00:13,780 --> 00:00:14,408
+Nie świeci?
+
+6
+00:00:14,458 --> 00:00:15,950
+Drukarka nie czuje kabla.
+
+7
+00:00:16,800 --> 00:00:20,393
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+8
+00:00:20,443 --> 00:00:22,670
+Spróbuj też innego kabla i innego portu.
+
+9
+00:00:23,300 --> 00:00:24,847
+NETWORK świeci na czerwono?
+
+10
+00:00:24,897 --> 00:00:26,917
+Kabel jest, ale sieć nie odpowiada.
+
+11
+00:00:26,967 --> 00:00:29,520
+Wybierz Connection, Networks, Reset Network.
+
+12
+00:00:30,300 --> 00:00:31,991
+Potrzebujesz stałego adresu?
+
+13
+00:00:32,041 --> 00:00:36,780
+Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.
+
+14
+00:00:37,800 --> 00:00:38,936
+Nie możesz nic zmienić?
+
+15
+00:00:38,986 --> 00:00:40,792
+Nowsze drukarki mają tryb chroniony.
+
+16
+00:00:40,842 --> 00:00:42,700
+Najpierw trzeba ustawić w nich hasło.
+
+17
+00:00:43,300 --> 00:00:45,565
+NETWORK świeci na zielono i jest adres?
+
+18
+00:00:45,615 --> 00:00:45,980
+Gotowe.
+
+19
+00:00:46,800 --> 00:00:47,762
+Dalej same zera?
+
+20
+00:00:47,812 --> 00:00:49,977
+Karta sieciowa może być uszkodzona.
+
+21
+00:00:50,027 --> 00:00:52,128
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:52,178 --> 00:00:53,330
+Link masz w opisie.

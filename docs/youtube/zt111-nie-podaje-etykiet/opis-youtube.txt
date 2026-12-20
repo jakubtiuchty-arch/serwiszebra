@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT111 nie podaje etykiet? Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę. Jeśli wałek się kręci, a etykieta stoi, coś blokuje jej drogę.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Jeśli etykieta owinęła się na wałku, odwiń ją powoli palcami. Nie używaj noża ani śrubokręta.
+3. Zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.
+4. Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+5. Zamknij głowicę i naciśnij FEED. Etykieta ma wyjść równo.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Naciśnij FEED i patrz na wałek
+0:12 Co blokuje etykietę
+0:27 Zakładanie etykiet i test
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

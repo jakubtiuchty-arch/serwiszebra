@@ -1,0 +1,64 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.37,
+      "od": 0.0,
+      "do": 5.0
+    },
+    {
+      "tekst": "Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.",
+      "tekstOd": 5.3,
+      "tekstDo": 9.06,
+      "od": 5.0,
+      "do": 9.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
+      "tekstOd": 9.8,
+      "tekstDo": 12.81,
+      "od": 9.5,
+      "do": 13.5
+    },
+    {
+      "tekst": "Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.",
+      "tekstOd": 13.8,
+      "tekstDo": 19.11,
+      "od": 13.5,
+      "do": 19.5
+    },
+    {
+      "tekst": "Są dwie wersje: 203 i 300 dpi. Weź taką samą, jaka była.",
+      "tekstOd": 19.8,
+      "tekstDo": 23.98,
+      "od": 19.5,
+      "do": 24.5
+    },
+    {
+      "tekst": "Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” i „Head Thermistor Fault”.",
+      "tekstOd": 24.8,
+      "tekstDo": 31.75,
+      "od": 24.5,
+      "do": 32.0
+    },
+    {
+      "tekst": "Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.",
+      "tekstOd": 32.3,
+      "tekstDo": 36.98,
+      "od": 32.0,
+      "do": 37.5
+    },
+    {
+      "tekst": "Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 37.8,
+      "tekstDo": 43.26,
+      "od": 37.5,
+      "do": 48.5
+    }
+  ],
+  "koniec": 48.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy etykiety w twojej drukarce Zebra ZT231 uciekają na bok?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.15,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Najpierw prowadnica. Dosuń ją tak, żeby tylko dotykała krawędzi etykiet.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.82,
+      "od": 4.5,
+      "do": 9.5
+    },
+    {
+      "tekst": "Potem odrywanie. Ciągnij etykietę w dół i w lewo. Szarpnięcie w prawo przesuwa cały pas.",
+      "tekstOd": 9.8,
+      "tekstDo": 14.89,
+      "od": 9.5,
+      "do": 15.5
+    },
+    {
+      "tekst": "Dalej uciekają? Wyrównaj docisk głowicy dwoma żółtymi pokrętłami.",
+      "tekstOd": 15.8,
+      "tekstDo": 19.44,
+      "od": 15.5,
+      "do": 20.0
+    },
+    {
+      "tekst": "Etykiety jadą w lewo? Zwiększ docisk na zewnętrznym pokrętle o jeden.",
+      "tekstOd": 20.3,
+      "tekstDo": 23.98,
+      "od": 20.0,
+      "do": 24.5
+    },
+    {
+      "tekst": "Jadą w prawo? Zwiększ docisk na wewnętrznym, tym przy ściance.",
+      "tekstOd": 24.8,
+      "tekstDo": 28.07,
+      "od": 24.5,
+      "do": 28.5
+    },
+    {
+      "tekst": "Po każdej zmianie wydrukuj kilka etykiet i sprawdź krawędź.",
+      "tekstOd": 28.8,
+      "tekstDo": 31.65,
+      "od": 28.5,
+      "do": 32.0
+    },
+    {
+      "tekst": "Etykiety idą prosto? Gotowe.",
+      "tekstOd": 32.3,
+      "tekstDo": 34.04,
+      "od": 32.0,
+      "do": 34.5
+    },
+    {
+      "tekst": "Nic nie pomaga? Głowica albo wałek mogą być krzywo zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 34.8,
+      "tekstDo": 42.0,
+      "od": 34.5,
+      "do": 47.0
+    }
+  ],
+  "koniec": 47.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

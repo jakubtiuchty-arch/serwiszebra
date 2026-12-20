@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,820
+Czy etykiety w twojej drukarce Zebra ZT111 uciekają na bok?
+
+2
+00:00:04,800 --> 00:00:05,868
+Najpierw prowadnica.
+
+3
+00:00:05,918 --> 00:00:08,720
+Dosuń ją tak, żeby tylko dotykała krawędzi etykiet.
+
+4
+00:00:09,300 --> 00:00:10,197
+Potem odrywanie.
+
+5
+00:00:10,247 --> 00:00:12,091
+Ciągnij etykietę w dół i w lewo.
+
+6
+00:00:12,141 --> 00:00:14,340
+Szarpnięcie w prawo przesuwa cały pas.
+
+7
+00:00:15,300 --> 00:00:16,108
+Dalej uciekają?
+
+8
+00:00:16,158 --> 00:00:18,910
+Wyrównaj docisk głowicy dwoma żółtymi pokrętłami.
+
+9
+00:00:19,800 --> 00:00:20,905
+Etykiety jadą w lewo?
+
+10
+00:00:20,955 --> 00:00:23,490
+Zwiększ docisk na zewnętrznym pokrętle o jeden.
+
+11
+00:00:24,300 --> 00:00:24,977
+Jadą w prawo?
+
+12
+00:00:25,027 --> 00:00:27,660
+Zwiększ docisk na wewnętrznym, tym przy ściance.
+
+13
+00:00:28,300 --> 00:00:31,210
+Po każdej zmianie wydrukuj kilka etykiet i sprawdź krawędź.
+
+14
+00:00:31,800 --> 00:00:33,069
+Etykiety idą prosto?
+
+15
+00:00:33,119 --> 00:00:33,530
+Gotowe.
+
+16
+00:00:34,300 --> 00:00:35,228
+Nic nie pomaga?
+
+17
+00:00:35,278 --> 00:00:38,293
+Głowica albo wałek mogą być krzywo zamontowane.
+
+18
+00:00:38,343 --> 00:00:40,511
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:40,561 --> 00:00:41,750
+Link masz w opisie.

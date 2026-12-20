@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta? Ten komunikat znaczy, że głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę dźwignią.
+2. Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.
+3. Opuść dźwignię mocno, do samego końca. Ma się zablokować.
+4. Jeśli komunikat zniknął, naciśnij PAUSE i drukuj dalej.
+5. Jeśli dalej widzisz „Head Open”, obejrzyj zaczep na dźwigni. To on wchodzi w czujnik i mówi drukarce, że głowica jest zamknięta.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Zaczep jest pęknięty albo czujnik nie działa? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Open
+0:11 Co blokuje głowicę i jak ją zamknąć
+0:28 Zaczep na dźwigni i czujnik
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

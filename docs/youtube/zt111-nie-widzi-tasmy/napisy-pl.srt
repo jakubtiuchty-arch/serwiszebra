@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:03,166
+Czy w twojej drukarce Zebra ZT111 miga czerwona dioda,
+
+2
+00:00:03,216 --> 00:00:05,370
+chociaż taśma barwiąca jest w środku?
+
+3
+00:00:06,300 --> 00:00:08,014
+Miga czwarta dioda, SUPPLIES.
+
+4
+00:00:08,064 --> 00:00:09,353
+To znaczy: brak taśmy.
+
+5
+00:00:09,403 --> 00:00:11,300
+Czujnik po prostu jej nie widzi.
+
+6
+00:00:12,300 --> 00:00:13,125
+Otwórz głowicę.
+
+7
+00:00:13,175 --> 00:00:16,510
+Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+
+8
+00:00:17,300 --> 00:00:19,676
+Przeciągnij taśmę pod głowicą, tuż przy ściance.
+
+9
+00:00:19,726 --> 00:00:21,040
+Tylko tam widzi ją czujnik.
+
+10
+00:00:21,800 --> 00:00:25,850
+Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
+
+11
+00:00:26,800 --> 00:00:27,702
+Dioda dalej miga?
+
+12
+00:00:27,752 --> 00:00:28,765
+Skalibruj drukarkę.
+
+13
+00:00:28,815 --> 00:00:31,340
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+14
+00:00:32,300 --> 00:00:34,917
+Najpierw sam podkład i taśma odsunięta na bok.
+
+15
+00:00:34,967 --> 00:00:36,889
+Potem etykieta i taśma na miejscu.
+
+16
+00:00:36,939 --> 00:00:39,730
+Za każdym razem zamknij głowicę i naciśnij PAUSE.
+
+17
+00:00:40,300 --> 00:00:41,546
+SUPPLIES miga na żółto?
+
+18
+00:00:41,596 --> 00:00:44,927
+Drukarka ma ustawiony druk bez taśmy, a taśma jest założona.
+
+19
+00:00:44,977 --> 00:00:45,490
+Wyjmij ją.
+
+20
+00:00:46,300 --> 00:00:47,532
+Został zielony STATUS?
+
+21
+00:00:47,582 --> 00:00:47,940
+Gotowe.
+
+22
+00:00:48,800 --> 00:00:49,817
+Dioda dalej miga?
+
+23
+00:00:49,867 --> 00:00:51,952
+Czujnik taśmy może być uszkodzony.
+
+24
+00:00:52,002 --> 00:00:54,087
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:54,137 --> 00:00:55,280
+Link masz w opisie.

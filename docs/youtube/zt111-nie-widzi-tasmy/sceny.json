@@ -1,0 +1,78 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT111 miga czerwona dioda, chociaż taśma barwiąca jest w środku?",
+      "tekstOd": 0.0,
+      "tekstDo": 5.42,
+      "od": 0.0,
+      "do": 6.0
+    },
+    {
+      "tekst": "Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.",
+      "tekstOd": 6.3,
+      "tekstDo": 11.35,
+      "od": 6.0,
+      "do": 12.0
+    },
+    {
+      "tekst": "Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.",
+      "tekstOd": 12.3,
+      "tekstDo": 16.56,
+      "od": 12.0,
+      "do": 17.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.",
+      "tekstOd": 17.3,
+      "tekstDo": 21.09,
+      "od": 17.0,
+      "do": 21.5
+    },
+    {
+      "tekst": "Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.",
+      "tekstOd": 21.8,
+      "tekstDo": 25.9,
+      "od": 21.5,
+      "do": 26.5
+    },
+    {
+      "tekst": "Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "tekstOd": 26.8,
+      "tekstDo": 31.39,
+      "od": 26.5,
+      "do": 32.0
+    },
+    {
+      "tekst": "Najpierw sam podkład i taśma odsunięta na bok. Potem etykieta i taśma na miejscu. Za każdym razem zamknij głowicę i naciśnij PAUSE.",
+      "tekstOd": 32.3,
+      "tekstDo": 39.78,
+      "od": 32.0,
+      "do": 40.0
+    },
+    {
+      "tekst": "SUPPLIES miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.",
+      "tekstOd": 40.3,
+      "tekstDo": 45.54,
+      "od": 40.0,
+      "do": 46.0
+    },
+    {
+      "tekst": "Został zielony STATUS? Gotowe.",
+      "tekstOd": 46.3,
+      "tekstDo": 47.99,
+      "od": 46.0,
+      "do": 48.5
+    },
+    {
+      "tekst": "Dioda dalej miga? Czujnik taśmy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 48.8,
+      "tekstDo": 55.33,
+      "od": 48.5,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

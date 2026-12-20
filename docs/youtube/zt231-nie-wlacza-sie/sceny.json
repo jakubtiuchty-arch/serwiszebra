@@ -1,0 +1,64 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 nie włącza się, a ekran jest czarny?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.19,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Zacznij od prądu. Z tyłu drukarki jest przełącznik. Kreska znaczy: włączona. Kółko znaczy: wyłączona.",
+      "tekstOd": 4.8,
+      "tekstDo": 11.09,
+      "od": 4.5,
+      "do": 11.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z obu stron. Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.",
+      "tekstOd": 11.8,
+      "tekstDo": 18.13,
+      "od": 11.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Sprawdź samo gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.",
+      "tekstOd": 18.8,
+      "tekstDo": 23.42,
+      "od": 18.5,
+      "do": 24.0
+    },
+    {
+      "tekst": "Masz listwę albo przedłużacz? Omiń je i podłącz drukarkę prosto do ściany.",
+      "tekstOd": 24.3,
+      "tekstDo": 28.29,
+      "od": 24.0,
+      "do": 28.5
+    },
+    {
+      "tekst": "Włącz drukarkę. Zapalają się diody, a po chwili ekran? Gotowe.",
+      "tekstOd": 28.8,
+      "tekstDo": 32.53,
+      "od": 28.5,
+      "do": 33.0
+    },
+    {
+      "tekst": "Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna.",
+      "tekstOd": 33.3,
+      "tekstDo": 38.98,
+      "od": 33.0,
+      "do": 39.5
+    },
+    {
+      "tekst": "Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 39.8,
+      "tekstDo": 46.58,
+      "od": 39.5,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

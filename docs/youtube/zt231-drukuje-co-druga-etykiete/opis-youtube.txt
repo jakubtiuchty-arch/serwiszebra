@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT231 pomija co drugą etykietę albo drukuje na przerwie? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Co zrobić po kolei:
+1. Wejdź w Menu → Print → Sensors.
+2. Sprawdź Label Type. Ma pasować do etykiet. Etykiety z przerwami to Gap/Notch.
+3. Wybierz Manual Calibration i Start Calibration. Ekran prowadzi krok po kroku.
+4. Kiedy drukarka mierzy przerwę, w czujniku ma leżeć sam podkład, bez etykiety.
+5. Potem wsuń z powrotem etykietę. Od teraz drukarka widzi różnicę.
+
+Wydruk dalej się przesuwa?
+1. Wyczyść wałek. Brudny się ślizga.
+2. Sprawdź etykiety. Przerwa między nimi musi mieć od 2 do 4 mm.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego drukarka pomija etykiety
+0:16 Manual Calibration krok po kroku
+0:32 Brudny wałek i przerwa między etykietami
+0:44 Drukarka dalej pomija etykiety
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

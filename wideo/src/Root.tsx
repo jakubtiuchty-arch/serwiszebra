@@ -8,8 +8,9 @@ import { Tc22Produkt } from './tc22/Tc22Produkt'
 import { Hc100Film } from './hc100/Film'
 import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
-import { KADRY, KADRY111, Zt111Proba, Zt231Proba } from './zt231/Proba'
+import { KADRY, KADRY111, KADRYO, KADRYT, Zt111Proba, Zt231Ekrany, Zt231Opcje, Zt231Proba, Zt231Tyl } from './zt231/Proba'
 import { Zt231Film } from './zt231/Film'
+import { SERIA } from './zt231/Seria'
 import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
 import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
 import { Zt231Docisk } from './zt231/Docisk'
@@ -160,8 +161,15 @@ export const Root: React.FC = () => (
     <Composition id="ZT231-Kreski" component={Zt231Kreski} durationInFrames={Math.round(zt231Kreski.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt231Kreski, slowa: zt231KreskiSlowa, katalog: 'zt231-kreski', probki: 20, skala: 1 }} />
     {/* Zebra ZT111, czerwona dioda: co znaczą diody panelu. Render z --gl=angle */}
     <Composition id="ZT111-Dioda" component={Zt111Dioda} durationInFrames={Math.round(zt111.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt111, slowa: zt111Slowa, katalog: 'zt111-dioda', probki: 20, skala: 1 }} />
+    {/* ZT231 i ZT111, jedna usterka = jeden film (id = folder w docs/youtube). Render z --gl=angle */}
+    {SERIA.map(({ id, film, dane, slowa }) => (
+      <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
+    ))}
     {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
     <Composition id="ZT231-Model" component={Zt231Proba} durationInFrames={KADRY.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
+    <Composition id="ZT231-Tyl" component={Zt231Tyl} durationInFrames={KADRYT.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
+    <Composition id="ZT231-Opcje" component={Zt231Opcje} durationInFrames={KADRYO.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
+    <Composition id="ZT231-Ekrany" component={Zt231Ekrany} durationInFrames={1} fps={60} width={1920} height={1080} />
     <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )

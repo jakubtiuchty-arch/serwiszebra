@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT111 z gilotyną świeci na czerwono i nie tnie etykiet? Jeśli świeci tylko czerwony STATUS, ostrze zatrzymało się na drodze etykiet.
+
+⚠️ Zanim zaczniesz, wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre. Nie dotykaj go palcami.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę i wyjmij kabel z gniazdka.
+2. Otwórz pokrywę i wyjmij etykiety z gilotyny.
+3. Odkręć śrubę i wysuń osłonę do góry. Nie widać całego ostrza? Pokręć pokrętłem silnika gilotyny, aż się wysunie.
+4. Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną.
+5. Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj.
+6. Załóż osłonę i dokręć śrubę.
+7. Podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.
+
+STATUS jest zielony? Czyść gilotynę co 2–3 rolki etykiet.
+
+Czerwona dioda wraca? Gilotyna wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Sam czerwony STATUS: gilotyna stoi
+0:10 Wyłącz drukarkę i zdejmij osłonę
+0:22 Czyszczenie ostrzy i olej silikonowy
+0:42 Czerwona dioda wraca
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

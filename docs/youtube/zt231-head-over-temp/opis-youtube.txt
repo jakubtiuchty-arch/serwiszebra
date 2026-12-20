@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT231 stanęła w połowie pracy i świeci na żółto? Na ekranie jest „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+Co zrobić po kolei:
+1. Poczekaj. Kiedy głowica ostygnie, drukarka sama ruszy dalej.
+2. Zostaw wolne miejsce z każdej strony drukarki. Nic pod nią nie wkładaj.
+3. Sprawdź temperaturę w pomieszczeniu. Może być najwyżej 40 stopni.
+4. Zwolnij drukowanie: Menu → Print → Print Quality → Print Speed. Wybierz mniejszą liczbę.
+5. Sprawdź Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.
+
+STATUS znowu jest zielony? Drukuj dalej.
+
+⚠️ Nie dotykaj gorącej głowicy. Może poparzyć.
+
+Komunikat wraca, chociaż głowica jest chłodna? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Over Temp
+0:10 Przerwa na ostygnięcie i miejsce wokół drukarki
+0:25 Print Speed i Darkness
+0:40 Komunikat wraca przy chłodnej głowicy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

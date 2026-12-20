@@ -1,0 +1,33 @@
+Czy w twojej drukarce Zebra ZT111 miga czerwona dioda, chociaż taśma barwiąca jest w środku? Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.
+
+Co zrobić po kolei:
+1. Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+2. Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.
+3. Nawiń taśmę na gilzę i zrób kilka obrotów.
+4. Opuść dźwignię, aż się zablokuje.
+
+Dioda dalej miga? Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Zostaw w czujniku sam podkład i odsuń taśmę na bok. Zamknij głowicę i naciśnij PAUSE.
+3. Wsuń etykietę i taśmę na miejsce. Zamknij głowicę i naciśnij PAUSE.
+
+SUPPLIES miga na żółto? Drukarka ma ustawiony druk bez taśmy, a taśma jest założona. Wyjmij ją.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy przeciągasz pod nią taśmę.
+
+Dioda dalej miga? Czujnik taśmy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 SUPPLIES miga na czerwono: brak taśmy
+0:12 Jak założyć taśmę barwiącą
+0:26 Kalibracja przyciskami PAUSE i CANCEL
+0:40 SUPPLIES miga na żółto
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

@@ -1,0 +1,25 @@
+Czy twój komputer nie widzi drukarki Zebra ZT111? Najpierw sprawdź samą drukarkę. Przytrzymaj FEED i CANCEL przez 2 sekundy. Jeśli wyszła etykieta z ustawieniami, drukarka jest sprawna.
+
+Co zrobić po kolei:
+1. Wciśnij kabel USB z obu stron. Podłącz go prosto do komputera, bez rozgałęziacza.
+2. Jeśli Windows pokazuje nieznane urządzenie, zainstaluj sterownik Zebry. Potem podłącz drukarkę jeszcze raz.
+3. Wyślij etykietę i patrz na diodę DATA.
+4. Jeśli DATA nie miga, dane nie docierają. Sprawdź, czy w sterowniku jest wybrany dobry port.
+5. Jeśli DATA miga, a nic się nie drukuje, sterownik nie pasuje do drukarki. Wybierz ZT111, w wersji ZPL.
+
+Drukarka nie działa z żadnym komputerem? Gniazdo albo płyta główna mogą być uszkodzone. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Test samej drukarki
+0:11 Kabel USB i sterownik
+0:24 Dioda DATA, port i wersja ZPL
+0:40 Nie działa z żadnym komputerem
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

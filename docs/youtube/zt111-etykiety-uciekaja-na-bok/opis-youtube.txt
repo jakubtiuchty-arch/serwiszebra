@@ -1,0 +1,27 @@
+Czy etykiety w twojej drukarce Zebra ZT111 uciekają na bok? Najpierw ustaw prowadnicę, potem docisk głowicy.
+
+Co zrobić po kolei:
+1. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+2. Odrywaj etykietę w dół i w lewo. Szarpnięcie w prawo przesuwa cały pas.
+3. Jeśli etykiety dalej uciekają, wyrównaj docisk głowicy dwoma żółtymi pokrętłami.
+4. Po każdej zmianie wydrukuj kilka etykiet i sprawdź krawędź.
+
+Które pokrętło przekręcić:
+• etykiety jadą w lewo – zwiększ docisk na zewnętrznym o jedną pozycję
+• etykiety jadą w prawo – zwiększ docisk na wewnętrznym (przy ściance) o jedną pozycję
+
+Nic nie pomaga? Głowica albo wałek mogą być krzywo zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Jak ustawić prowadnicę i odrywać etykiety
+0:15 Etykiety jadą w lewo albo w prawo: docisk
+0:34 Nic nie pomaga
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

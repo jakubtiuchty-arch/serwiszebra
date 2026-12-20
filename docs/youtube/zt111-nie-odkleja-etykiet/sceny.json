@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 nie odkleja etykiet od podkładu?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.48,
+      "od": 0.0,
+      "do": 4.0
+    },
+    {
+      "tekst": "W trybie odklejania podkład zawija się do tyłu, a etykieta wychodzi sama. Wystarczy trochę kleju, żeby to stanęło.",
+      "tekstOd": 4.3,
+      "tekstDo": 9.99,
+      "od": 4.0,
+      "do": 10.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "tekstOd": 10.8,
+      "tekstDo": 14.15,
+      "od": 10.5,
+      "do": 14.5
+    },
+    {
+      "tekst": "Naciśnij w dół dźwignię odklejania. Otworzy się klapka z wałkiem.",
+      "tekstOd": 14.8,
+      "tekstDo": 18.04,
+      "od": 14.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Wyjmij podkład i wyczyść wałek patyczkiem z alkoholem izopropylowym. Obracaj go ręką.",
+      "tekstOd": 18.8,
+      "tekstDo": 23.42,
+      "od": 18.5,
+      "do": 24.0
+    },
+    {
+      "tekst": "Zetrzyj klej z listwy. Rób to lekko, bo mocny nacisk ją wygnie.",
+      "tekstOd": 24.3,
+      "tekstDo": 27.8,
+      "od": 24.0,
+      "do": 28.0
+    },
+    {
+      "tekst": "Odklej etykiety z pół metra podkładu i przełóż go za klapką. Zamknij ją dźwignią, tylko prawą ręką.",
+      "tekstOd": 28.3,
+      "tekstDo": 33.83,
+      "od": 28.0,
+      "do": 34.5
+    },
+    {
+      "tekst": "Etykieta sama się odkleja? Gotowe.",
+      "tekstOd": 34.8,
+      "tekstDo": 36.83,
+      "od": 34.5,
+      "do": 37.5
+    },
+    {
+      "tekst": "Dalej nic? Moduł odklejania albo jego czujnik wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 37.8,
+      "tekstDo": 45.33,
+      "od": 37.5,
+      "do": 50.5
+    }
+  ],
+  "koniec": 50.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

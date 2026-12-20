@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 PACZKA=$1; CEL=$2; ID=$3; NAZWA=$4
 mkdir -p out "$CEL"
 SUR="out/$NAZWA-surowy.mp4"
-npx remotion render "$PACZKA" "$ID" "$SUR" --gl=angle --concurrency=5 --crf=16 --color-space=bt709 --log=error
+npx remotion render "$PACZKA" "$ID" "$SUR" --gl=angle --concurrency="${WATKI:-5}" --crf=16 --color-space=bt709 --log=error
 L=$(ffmpeg -hide_banner -nostats -i "$SUR" -af ebur128=framelog=quiet -f null - 2>&1 | awk '/I:/{v=$2} END{print v}')
 WZM=$(python3 -c "print(round(-14-($L),2))")
 # ogranicznik zabiera trochę głośności, więc drugi pomiar koryguje wzmocnienie

@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy skaner nie czyta kodów z twojej drukarki Zebra ZT111?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.52,
+      "od": 0.0,
+      "do": 4.0
+    },
+    {
+      "tekst": "Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny.",
+      "tekstOd": 4.3,
+      "tekstDo": 9.2,
+      "od": 4.0,
+      "do": 9.5
+    },
+    {
+      "tekst": "Kreski są poszarpane i mają dziury? Druk jest za jasny.",
+      "tekstOd": 9.8,
+      "tekstDo": 13.0,
+      "od": 9.5,
+      "do": 13.5
+    },
+    {
+      "tekst": "Najlepsze ustawienie pokaże ci sama drukarka. Wyłącz ją, przytrzymaj FEED i włącz.",
+      "tekstOd": 13.8,
+      "tekstDo": 18.26,
+      "od": 13.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Wydrukuje serię etykiet, od jasnych do ciemnych. Zeskanuj je i wybierz najlepszą.",
+      "tekstOd": 18.8,
+      "tekstDo": 23.22,
+      "od": 18.5,
+      "do": 23.5
+    },
+    {
+      "tekst": "Na etykiecie jest poprawka temperatury, na przykład plus dwa. Wpisz ją w ustawieniach sterownika.",
+      "tekstOd": 23.8,
+      "tekstDo": 28.55,
+      "od": 23.5,
+      "do": 29.0
+    },
+    {
+      "tekst": "Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.",
+      "tekstOd": 29.3,
+      "tekstDo": 32.99,
+      "od": 29.0,
+      "do": 33.5
+    },
+    {
+      "tekst": "Skaner pika? Gotowe.",
+      "tekstOd": 33.8,
+      "tekstDo": 35.29,
+      "od": 33.5,
+      "do": 35.5
+    },
+    {
+      "tekst": "Kod dalej się nie skanuje? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 35.8,
+      "tekstDo": 42.33,
+      "od": 35.5,
+      "do": 47.5
+    }
+  ],
+  "koniec": 47.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

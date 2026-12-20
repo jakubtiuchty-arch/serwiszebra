@@ -1,0 +1,32 @@
+Czy twoja Zebra ZT111 nie widzi etykiet, chociaż rolka jest w środku? Poznasz to po dwóch czerwonych diodach: STATUS i SUPPLIES świecą bez przerwy. Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez czujnik.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Wsuń etykiety w szczelinę czujnika, do samego końca.
+3. Dosuń prowadnicę. Ma tylko dotykać krawędzi etykiet.
+4. Wydmuchaj kurz z czujnika sprężonym powietrzem.
+
+Diody dalej świecą? Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Wsuń w czujnik sam podkład, zamknij głowicę i naciśnij PAUSE.
+3. Wsuń w czujnik etykietę, zamknij głowicę i naciśnij PAUSE.
+4. Naciśnij PAUSE trzeci raz, żeby włączyć drukowanie.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy wkładasz pod nią etykiety.
+
+Diody wracają? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dwie czerwone diody: STATUS i SUPPLIES
+0:13 Etykiety w czujniku, prowadnica i kurz
+0:27 Kalibracja czujnika
+0:42 Czerwone diody wracają
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

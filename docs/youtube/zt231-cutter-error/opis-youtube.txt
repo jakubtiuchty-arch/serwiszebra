@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”? Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz.
+
+⚠️ Zanim zaczniesz, wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre. Nie dotykaj go palcami.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę i wyjmij kabel z gniazdka.
+2. Otwórz pokrywę i wyjmij etykiety z gilotyny.
+3. Odkręć śrubę i wysuń osłonę do góry. Nie widać całego ostrza? Pokręć pokrętłem silnika gilotyny, aż się wysunie.
+4. Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną.
+5. Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj.
+6. Załóż osłonę i dokręć śrubę.
+7. Podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.
+
+Komunikat zniknął? Czyść gilotynę co 2–3 rolki etykiet.
+
+Błąd wraca? Gilotyna wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Cutter Error
+0:15 Osłona gilotyny i czyszczenie ostrzy
+0:25 Olej silikonowy i składanie
+0:41 Cutter Error wraca
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

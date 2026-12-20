@@ -1,0 +1,27 @@
+Czy twoja Zebra ZT111 nie włącza się i nie świeci żadna dioda? Zacznij od prądu.
+
+Co sprawdzić po kolei:
+1. Sprawdź przełącznik z tyłu drukarki. Kreska znaczy: włączona. Kółko znaczy: wyłączona.
+2. Wyłącz drukarkę i wyjmij kabel z obu stron.
+3. Wciśnij kabel do końca: najpierw w drukarkę, potem w gniazdko.
+4. Sprawdź gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+5. Jeśli masz listwę albo przedłużacz, omiń je. Podłącz drukarkę prosto do ściany.
+6. Włącz drukarkę. Diody powinny zaświecić na żółto, a po 2 sekundach ma zostać zielony STATUS.
+
+⚠️ Nie otwieraj elektroniki. W środku jest wysokie napięcie.
+
+Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Kreska i kółko na przełączniku
+0:11 Kabel zasilający, gniazdko i listwa
+0:34 Diody dalej nie świecą
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

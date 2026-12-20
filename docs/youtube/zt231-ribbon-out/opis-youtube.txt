@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku? Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.
+
+Co zrobić po kolei:
+1. Otwórz głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+2. Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.
+3. Nawiń taśmę na gilzę i zrób kilka obrotów.
+4. Opuść dźwignię, aż się zablokuje.
+5. Jeśli komunikat zostaje, skalibruj drukarkę: Menu → Print → Sensors → Manual Calibration. Dalej prowadzi ekran.
+
+Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.
+
+Widzisz „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy przeciągasz pod nią taśmę.
+
+„Ribbon Out” wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Ribbon Out
+0:10 Jak założyć taśmę barwiącą
+0:24 Kalibracja i druk bez taśmy
+0:37 Ribbon In i powracający Ribbon Out
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

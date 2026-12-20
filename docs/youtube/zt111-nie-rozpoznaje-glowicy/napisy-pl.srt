@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:03,780
+Czy w twojej drukarce Zebra ZT111 STATUS miga na czerwono?
+
+2
+00:00:04,800 --> 00:00:07,350
+Drukarka nie może odczytać, jaka głowica jest w środku.
+
+3
+00:00:08,300 --> 00:00:11,260
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+4
+00:00:12,300 --> 00:00:15,517
+A może świecą na czerwono trzy diody: STATUS, PAUSE i DATA?
+
+5
+00:00:15,567 --> 00:00:17,400
+Wtedy głowica nie jest oryginalna.
+
+6
+00:00:18,300 --> 00:00:21,810
+Potrzebna jest głowica Zebry, w wersji 203 albo 300 dpi.
+
+7
+00:00:21,860 --> 00:00:23,400
+Weź taką samą, jaka była.
+
+8
+00:00:24,300 --> 00:00:25,602
+Głowica jest oryginalna?
+
+9
+00:00:25,652 --> 00:00:28,080
+Winny bywa jej kabel: luźny albo uszkodzony.
+
+10
+00:00:28,800 --> 00:00:30,954
+Głowicę i kabel wymienisz w serwisie.
+
+11
+00:00:31,004 --> 00:00:32,978
+Zgłoś drukarkę na serwis-zebry.pl.
+
+12
+00:00:33,028 --> 00:00:34,110
+Link masz w opisie.

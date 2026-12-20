@@ -1,0 +1,57 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT111 STATUS miga na czerwono?",
+      "tekstOd": 0.0,
+      "tekstDo": 3.83,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Drukarka nie może odczytać, jaka głowica jest w środku.",
+      "tekstOd": 4.8,
+      "tekstDo": 7.4,
+      "od": 4.5,
+      "do": 8.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
+      "tekstOd": 8.3,
+      "tekstDo": 11.31,
+      "od": 8.0,
+      "do": 12.0
+    },
+    {
+      "tekst": "A może świecą na czerwono trzy diody: STATUS, PAUSE i DATA? Wtedy głowica nie jest oryginalna.",
+      "tekstOd": 12.3,
+      "tekstDo": 17.45,
+      "od": 12.0,
+      "do": 18.0
+    },
+    {
+      "tekst": "Potrzebna jest głowica Zebry, w wersji 203 albo 300 dpi. Weź taką samą, jaka była.",
+      "tekstOd": 18.3,
+      "tekstDo": 23.45,
+      "od": 18.0,
+      "do": 24.0
+    },
+    {
+      "tekst": "Głowica jest oryginalna? Winny bywa jej kabel: luźny albo uszkodzony.",
+      "tekstOd": 24.3,
+      "tekstDo": 28.13,
+      "od": 24.0,
+      "do": 28.5
+    },
+    {
+      "tekst": "Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 28.8,
+      "tekstDo": 34.16,
+      "od": 28.5,
+      "do": 39.5
+    }
+  ],
+  "koniec": 39.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

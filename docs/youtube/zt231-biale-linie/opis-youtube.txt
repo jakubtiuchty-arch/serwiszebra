@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT231 zostawia na etykietach białe linie? Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje. Czasem jest tylko brudny.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę. Wyjmij taśmę i etykiety.
+2. Dotknij metalowej ramy drukarki.
+3. Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy, od końca do końca.
+4. Wyczyść też wałek. Obracaj go przy tym ręką.
+5. Poczekaj, aż alkohol odparuje.
+6. Zrób test: wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Drukarka wydrukuje 15 etykiet.
+
+Linia zniknęła? Czyść głowicę przy każdej nowej rolce taśmy.
+
+⚠️ Zanim zaczniesz czyścić głowicę, dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę. Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd biała linia na etykiecie
+0:15 Czyszczenie głowicy i wałka
+0:29 Test: 15 etykiet
+0:39 Linia zawsze w tym samym miejscu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

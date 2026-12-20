@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT231 z gilotyną pokazuje „Cutter Error”?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.06,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz.",
+      "tekstOd": 4.8,
+      "tekstDo": 8.63,
+      "od": 4.5,
+      "do": 9.0
+    },
+    {
+      "tekst": "Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.",
+      "tekstOd": 9.3,
+      "tekstDo": 14.36,
+      "od": 9.0,
+      "do": 15.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i wysuń osłonę do góry.",
+      "tekstOd": 15.3,
+      "tekstDo": 19.95,
+      "od": 15.0,
+      "do": 20.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym zetrzyj klej z obu ostrzy. Poczekaj, aż wyschną.",
+      "tekstOd": 20.8,
+      "tekstDo": 25.23,
+      "od": 20.5,
+      "do": 25.5
+    },
+    {
+      "tekst": "Nałóż na ostrza cienką warstwę oleju silikonowego. Nadmiar zetrzyj.",
+      "tekstOd": 25.8,
+      "tekstDo": 29.45,
+      "od": 25.5,
+      "do": 30.0
+    },
+    {
+      "tekst": "Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.",
+      "tekstOd": 30.3,
+      "tekstDo": 35.56,
+      "od": 30.0,
+      "do": 36.0
+    },
+    {
+      "tekst": "Komunikat zniknął? Gotowe. Czyść gilotynę co dwie, trzy rolki etykiet.",
+      "tekstOd": 36.3,
+      "tekstDo": 40.33,
+      "od": 36.0,
+      "do": 41.0
+    },
+    {
+      "tekst": "Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 41.3,
+      "tekstDo": 47.34,
+      "od": 41.0,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

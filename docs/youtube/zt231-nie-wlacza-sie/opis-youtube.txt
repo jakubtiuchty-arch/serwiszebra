@@ -1,0 +1,27 @@
+Czy twoja Zebra ZT231 nie włącza się, a ekran jest czarny? Zacznij od prądu.
+
+Co zrobić po kolei:
+1. Sprawdź przełącznik z tyłu drukarki. Kreska znaczy: włączona. Kółko znaczy: wyłączona.
+2. Wyłącz drukarkę i wyjmij kabel z obu stron.
+3. Wciśnij kabel do końca: najpierw w drukarkę, potem w gniazdko.
+4. Sprawdź gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+5. Jeśli masz listwę albo przedłużacz, omiń je. Podłącz drukarkę prosto do ściany.
+6. Włącz drukarkę. Powinny zapalić się diody, a po chwili ekran.
+
+⚠️ Nie otwieraj elektroniki. W środku jest wysokie napięcie.
+
+Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT231 i ZT231R:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Przełącznik z tyłu drukarki
+0:11 Kabel, gniazdko i listwa
+0:33 Ekran dalej jest czarny
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT231 #drukarkaetykiet

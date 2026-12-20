@@ -1,0 +1,71 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT111 wysuwa etykiety, ale wszystkie są puste?",
+      "tekstOd": 0.0,
+      "tekstDo": 4.22,
+      "od": 0.0,
+      "do": 4.5
+    },
+    {
+      "tekst": "Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.",
+      "tekstOd": 4.8,
+      "tekstDo": 10.89,
+      "od": 4.5,
+      "do": 11.5
+    },
+    {
+      "tekst": "Wyszła etykieta pełna tekstu? Drukarka jest sprawna. Szukaj błędu w komputerze, w sterowniku albo w projekcie etykiety.",
+      "tekstOd": 11.8,
+      "tekstDo": 18.0,
+      "od": 11.5,
+      "do": 18.5
+    },
+    {
+      "tekst": "Test też jest pusty? Sprawdź, czy etykiety potrzebują taśmy barwiącej. Zadrap jedną paznokciem.",
+      "tekstOd": 18.8,
+      "tekstDo": 23.91,
+      "od": 18.5,
+      "do": 24.5
+    },
+    {
+      "tekst": "Została ciemna kreska? To etykieta termiczna, drukuje bez taśmy.",
+      "tekstOd": 24.8,
+      "tekstDo": 28.3,
+      "od": 24.5,
+      "do": 28.5
+    },
+    {
+      "tekst": "Nie ma kreski? Załóż taśmę. Barwiąca strona musi dotykać etykiety.",
+      "tekstOd": 28.8,
+      "tekstDo": 32.53,
+      "od": 28.5,
+      "do": 33.0
+    },
+    {
+      "tekst": "Przeciągnij ją pod głowicą, nawiń na gilzę i opuść dźwignię, aż się zablokuje.",
+      "tekstOd": 33.3,
+      "tekstDo": 37.41,
+      "od": 33.0,
+      "do": 38.0
+    },
+    {
+      "tekst": "Tekst jest na etykiecie? Gotowe.",
+      "tekstOd": 38.3,
+      "tekstDo": 40.09,
+      "od": 38.0,
+      "do": 40.5
+    },
+    {
+      "tekst": "Dalej pusto? Głowica albo jej kabel mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "tekstOd": 40.8,
+      "tekstDo": 47.75,
+      "od": 40.5,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "lektor": "lektor.mp3",
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14.0
+}

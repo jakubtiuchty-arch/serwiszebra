@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT111 nie odkleja etykiet od podkładu? W trybie odklejania podkład zawija się do tyłu, a etykieta wychodzi sama. Wystarczy trochę kleju, żeby to stanęło.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Naciśnij w dół dźwignię odklejania. Otworzy się klapka z wałkiem.
+3. Wyjmij podkład.
+4. Wyczyść wałek patyczkiem z alkoholem izopropylowym. Obracaj go przy tym ręką.
+5. Lekko zetrzyj klej z listwy. Mocny nacisk ją wygnie.
+6. Odklej etykiety z pół metra podkładu i przełóż go za klapką.
+7. Zamknij klapkę dźwignią, tylko prawą ręką.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Dalej nic? Moduł odklejania albo jego czujnik wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Jak działa odklejanie etykiet
+0:10 Klapka i czyszczenie wałka
+0:24 Listwa i zakładanie podkładu
+0:37 Etykiety dalej się nie odklejają
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

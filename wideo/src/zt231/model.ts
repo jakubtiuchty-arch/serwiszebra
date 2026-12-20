@@ -8,6 +8,9 @@ import { EK_H, EK_W, klucz, rysujEkran, type StanEkranu } from './ekrany'
 // Model Zebry ZT231 w centymetrach: x w prawo, y w górę, z do przodu (wyjście etykiet). Wymiary 279 × 241 × 432 mm z instrukcji,
 // tor etykiet z przekroju „Media Path” (ZT231/ZT211/ZT111), wygląd ze zdjęć producenta w sklepie (zt231_1..3).
 
+import type { Dodatki } from './dodatki'
+import type { Opcje } from './opcje'
+
 export const X0 = -12.05
 export const X1 = 12.05
 export const SCIANA = -4.6 // wewnętrzna ścianka komory etykiet
@@ -16,6 +19,8 @@ export const SZER = 10.4 // podkład; etykieta 100 mm
 export const ET_X = -3.35 // wewnętrzna krawędź dosuniętej taśmy (tył szczeliny czujnika)
 export const SKOK = 5.4 // etykieta 51 mm + przerwa 3 mm
 export const CZUJ = { y: 10.34, z: 7.5, kat: 0.217, x: -2.2 } // wiązka 11 mm od wewnętrznej krawędzi
+export const PASEK_X = -7.5 // na lewo od tej linii tył drukarki to płaski pasek ze złączami
+export const TYL_PASKA = -20.2 // płaszczyzna paska ze złączami
 export const CZERWONY = '#FF2A1F'
 export const ZIELONY = '#2ECF5B'
 /** pokrętła docisku: [wewnętrzne przy ściance, zewnętrzne przy dźwigni] */
@@ -27,8 +32,8 @@ export const POKR: { x: number; y: number; z: number }[] = [
 const lerpL = (a: number, b: number, x: number) => a + (b - a) * x
 export const DZIALKA = (44 * Math.PI) / 180
 
-const zP = (y: number) => 21.6 - 1.25 * ((y - 13) / 13.2) ** 2 // wypukły przód
-const zT = (y: number) => -21.6 + 1.3 * ((y - 14) / 13) ** 2 // tył
+export const zP = (y: number) => 21.6 - 1.25 * ((y - 13) / 13.2) ** 2 // wypukły przód
+export const zT = (y: number) => -21.6 + 1.3 * ((y - 14) / 13) ** 2 // tył
 const gladko = (a: number, b: number, x: number) => {
   const t = Math.max(0, Math.min(1, (x - a) / (b - a)))
   return t * t * (3 - 2 * t)
@@ -36,7 +41,7 @@ const gladko = (a: number, b: number, x: number) => {
 
 // ───────────────────────── geometria pomocnicza ─────────────────────────
 
-const wygladz = (g0: THREE.BufferGeometry, kat = 0.5) => {
+export const wygladz = (g0: THREE.BufferGeometry, kat = 0.5) => {
   const g = g0.index ? g0.toNonIndexed() : g0
   g.deleteAttribute('normal')
   g.deleteAttribute('uv')
@@ -44,7 +49,7 @@ const wygladz = (g0: THREE.BufferGeometry, kat = 0.5) => {
 }
 type Cz = { x: [number, number]; y: [number, number]; r: [number, number, number, number]; z: (x: number, y: number) => number; tyl: number; nx?: number; ny?: number; zn?: 1 | -1; kat?: number }
 /** Wypukła skorupa od przodu: powierzchnia z(x, y) z zaokrąglonymi krawędziami (lewa, prawa, dół, góra), boki idą do płaszczyzny „tyl”. */
-const czolo = ({ x, y, r, z, tyl, nx = 8, ny = 24, zn = 1, kat = 0.42 }: Cz) => {
+export const czolo = ({ x, y, r, z, tyl, nx = 8, ny = 24, zn = 1, kat = 0.42 }: Cz) => {
   const os = (a: number, b: number, ra: number, rb: number, n: number) => {
     const w: { c: number; o: number; e: number; R: number }[] = []
     const K = 8
@@ -86,7 +91,7 @@ const czolo = ({ x, y, r, z, tyl, nx = 8, ny = 24, zn = 1, kat = 0.42 }: Cz) => 
   return wygladz(g, kat)
 }
 /** Bryła z zarysu bocznego (punkty [z, y]) wyciągnięta wzdłuż x. */
-const boczna = (pts: [number, number][], x0: number, x1: number, faza = 0.08, dziury: [number, number][][] = [], kat = 0.35) => {
+export const boczna = (pts: [number, number][], x0: number, x1: number, faza = 0.08, dziury: [number, number][][] = [], kat = 0.35) => {
   const s = new THREE.Shape(pts.map(([z, y]) => new THREE.Vector2(-z, y)))
   for (const d of dziury) s.holes.push(new THREE.Path(d.map(([z, y]) => new THREE.Vector2(-z, y))))
   const g = new THREE.ExtrudeGeometry(s, { depth: x1 - x0 - 2 * faza, bevelEnabled: faza > 0, bevelThickness: faza, bevelSize: faza, bevelOffset: -faza, bevelSegments: 3, curveSegments: 16 })
@@ -96,7 +101,7 @@ const boczna = (pts: [number, number][], x0: number, x1: number, faza = 0.08, dz
   return wygladz(g, kat)
 }
 /** zaokrąglony prostokąt jako lista punktów (z, y) */
-const prostokat = (z0: number, y0: number, z1: number, y1: number, r: number, n = 8): [number, number][] => {
+export const prostokat = (z0: number, y0: number, z1: number, y1: number, r: number, n = 8): [number, number][] => {
   const w: [number, number][] = []
   for (const [cz, cy, a] of [
     [z1 - r, y1 - r, 0],
@@ -111,7 +116,7 @@ const prostokat = (z0: number, y0: number, z1: number, y1: number, r: number, n 
   return w
 }
 /** wielokąt z zaokrąglonymi rogami */
-const zaokr = (pts: [number, number, number?][], n = 8): [number, number][] => {
+export const zaokr = (pts: [number, number, number?][], n = 8): [number, number][] => {
   const w: [number, number][] = []
   pts.forEach(([z, y, r = 0], i) => {
     if (!r) return void w.push([z, y])
@@ -131,7 +136,7 @@ const zaokr = (pts: [number, number, number?][], n = 8): [number, number][] => {
   })
   return w
 }
-const walec = (r: number, x0: number, x1: number, y: number, z: number, seg = 48, faza = 0.06) => {
+export const walec = (r: number, x0: number, x1: number, y: number, z: number, seg = 48, faza = 0.06) => {
   const L = x1 - x0
   const p = [
     [0, 0],
@@ -146,13 +151,13 @@ const walec = (r: number, x0: number, x1: number, y: number, z: number, seg = 48
   g.translate(x0, y, z)
   return g
 }
-const plotno = (w: number, h: number) => {
+export const plotno = (w: number, h: number) => {
   const k = document.createElement('canvas')
   k.width = w
   k.height = h
   return k
 }
-const tekstura = (k: HTMLCanvasElement, powt = false) => {
+export const tekstura = (k: HTMLCanvasElement, powt = false) => {
   const t = new THREE.CanvasTexture(k)
   t.colorSpace = THREE.SRGBColorSpace
   t.anisotropy = 16
@@ -609,6 +614,8 @@ export class Drukarka {
   gilza = new THREE.Group() // pusta gilza i to, co się na nią nawinęło
   private zwoje: THREE.Group[] = []
   koncowki: THREE.Group[] = [] // wysuwane końcówki trzpieni: tylny, przedni
+  /** płyty za ścianką; widoczne tylko razem z obudową */
+  elektronika = new THREE.Group()
   mech = new THREE.Group() // rama, wałek, listwa, napinacz
   napinacz = new THREE.Group()
   walek = new THREE.Group() // gumowy wałek dociskowy, początek układu w połowie jego długości
@@ -625,6 +632,12 @@ export class Drukarka {
   private osad: THREE.Mesh[] = []
   private glinaMat: { m: THREE.MeshStandardMaterial; k: THREE.Color; r: number }[] = []
   napis: THREE.Mesh[] = [] // wielkie słowa stojące za drukarką
+  private hasla = new Map<string, { m: THREE.Mesh; w: number; h: number; dy: number; szer: number }>() // słowa o dowolnej treści
+  poZeruj: (() => void)[] = [] // co jeszcze wyzerować przed klatką (dodatki)
+  op!: Opcje // gilotyna, odklejanie, RFID, monitor (opcje.ts)
+  dod!: Dodatki // tył ze złączami, kable, gniazdko, router (dodatki.ts)
+  /** materiały obudowy dla części dokładanych w dodatki.ts */
+  mat!: Record<'jasny' | 'grafit' | 'panel' | 'czarny' | 'sczern' | 'ramaM' | 'szaryM' | 'zloty', THREE.MeshPhysicalMaterial> & Record<'guma' | 'metal' | 'stal', THREE.MeshStandardMaterial>
   planszeEk: THREE.Mesh[] = [] // ekrany wyjęte z drukarki
   kola: { g: THREE.Group; tlo: THREE.MeshBasicMaterial; ik: THREE.MeshBasicMaterial; nz: THREE.MeshBasicMaterial; nm: THREE.Mesh }[] = [] // pięć diod panelu jako wielkie koła za drukarką
   ekran!: THREE.Mesh
@@ -656,6 +669,7 @@ export class Drukarka {
     this.glinaMat = [jasny, grafit, panel, czarny, sczern, ramaM, szaryM, guma].map((m) => ({ m, k: m.color.clone(), r: m.roughness }))
     const metal = new THREE.MeshStandardMaterial({ color: '#F1F4F5', metalness: 0.9, roughness: 0.22, envMapIntensity: 2.1 })
     const stal = new THREE.MeshStandardMaterial({ color: '#B4BABF', metalness: 0.85, roughness: 0.34, envMapIntensity: 1.5 })
+    this.mat = { jasny, grafit, panel, czarny, sczern, ramaM, szaryM, zloty, guma, metal, stal }
     const siatka = (g: THREE.BufferGeometry, m: THREE.Material, rodzic: THREE.Object3D, cien = true) => {
       const s = new THREE.Mesh(g, m)
       s.castShadow = cien
@@ -1000,7 +1014,7 @@ export class Drukarka {
     }
 
     // ── lewy bok z połową wierzchu (jeden arkusz blachy)
-    const arkusz = (zn: 1 | -1, xs: number, yd: number) => {
+    const arkusz = (zn: 1 | -1, xs: number, yd: number, z0 = Z0 + 0.03, z1 = Z1 - 0.03) => {
       const s = new THREE.Shape()
       const X = X1
       const g = 0.16
@@ -1012,8 +1026,8 @@ export class Drukarka {
       s.lineTo(X - R, 27.4 - g)
       s.absarc(X - R, 27.4 - R, R - g, Math.PI / 2, 0, true)
       s.lineTo(X - g, yd)
-      const e = new THREE.ExtrudeGeometry(s, { depth: Z1 - Z0 - 0.06, bevelEnabled: false, curveSegments: 14 })
-      e.translate(0, 0, Z0 + 0.03)
+      const e = new THREE.ExtrudeGeometry(s, { depth: z1 - z0, bevelEnabled: false, curveSegments: 14 })
+      e.translate(0, 0, z0)
       if (zn < 0) {
         e.scale(-1, 1, 1)
         const n = e.index ? e : e
@@ -1027,6 +1041,7 @@ export class Drukarka {
       return wygladz(e, 0.4)
     }
     siatka(arkusz(-1, 0.0, 1.3), jasny, lewa)
+    siatka(arkusz(-1, 0.12 - PASEK_X, 1.3, TYL_PASKA, Z0 + 0.03), jasny, lewa) // ten sam arkusz sięga paska ze złączami
     if (z111) siatka(new THREE.BoxGeometry(0.02, 0.05, Z1 - Z0 - 0.1), czarny, lewa, false).position.set(X0 - 0.004, 26.25, (Z0 + Z1) / 2)
     for (const z of [16.6, 6.2, -2.4, -10.8]) {
       const s = siatka(walec(0.34, -0.14, 0.06, 0, 0, 20, 0.04), stal, lewa)
@@ -1137,7 +1152,7 @@ export class Drukarka {
         const n = siatka(new THREE.CylinderGeometry(1.15, 1.0, 1.25, 32), guma, spod)
         n.position.set(x, 0.62, z)
       }
-    siatka(czolo({ x: [X0, 0.05], y: [1.3, 27.4], r: [R, 0.05, 0.4, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, tyl)
+    siatka(czolo({ x: [PASEK_X, 0.05], y: [1.3, 27.4], r: [0.3, 0.05, 0.4, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, tyl)
 
     // ── ścianka komory, szyna zawiasów, elektronika za ścianką
     siatka(boczna([[-19.6, 1.5], [Z1, 1.5], [Z1, 27.1], [-19.6, 25.6]], SCIANA - 0.16, SCIANA, 0), sczern, sciana)
@@ -1152,14 +1167,15 @@ export class Drukarka {
     ])
       siatka(walec(0.3, SCIANA, SCIANA + 0.22, y, z, 6, 0.02), stal, sciana)
     {
-      siatka(boczna([[-10, 4], [14, 4], [14, 18], [-10, 18]], -8.2, -8.0, 0), plast('#1F5A43', 0.5, 0.3), sciana)
+      sciana.add(this.elektronika)
+      siatka(boczna([[-10, 4], [14, 4], [14, 18], [-10, 18]], -8.2, -8.0, 0), plast('#1F5A43', 0.5, 0.3), this.elektronika)
       for (const [z, y, a, b] of [
         [8, 13, 3.2, 3.2],
         [1, 8, 2.4, 1.6],
         [-5, 14, 2, 4],
       ])
-        siatka(boczna(prostokat(z - a / 2, y - b / 2, z + a / 2, y + b / 2, 0.1), -8.6, -8.2, 0.04), czarny, sciana)
-      siatka(boczna(prostokat(-11, 19, 3, 25, 0.2), -9.6, -6, 0.1), stal, sciana)
+        siatka(boczna(prostokat(z - a / 2, y - b / 2, z + a / 2, y + b / 2, 0.1), -8.6, -8.2, 0.04), czarny, this.elektronika)
+      siatka(boczna(prostokat(-11, 19, 3, 25, 0.2), -9.6, -6, 0.1), stal, this.elektronika)
     }
 
     // ── mechanizm
@@ -1967,6 +1983,7 @@ export class Drukarka {
   }
   obudowa(widac: boolean) {
     for (const c of Object.keys(this.czesci) as Czesc[]) this.czesci[c].visible = widac
+    this.elektronika.visible = false // prawdziwego wyglądu płyty i zasilacza nie znamy, więc nigdy ich nie pokazujemy
   }
   zeruj() {
     this.g.position.set(0, 0, 0)
@@ -2025,9 +2042,11 @@ export class Drukarka {
     this.koncowka(1, 0)
     this.glowica.scale.setScalar(1)
     this.napis.forEach((n) => (n.visible = false))
+    this.hasla.forEach((n) => (n.m.visible = false))
     this.kola.forEach((n) => (n.g.visible = false))
     this.blona.g.position.set(0, 0, 0)
     this.planszeEk.forEach((n) => (n.visible = false))
+    this.poZeruj.forEach((f) => f())
   }
   /** wielkie koło nr i (dioda z panelu): środek, promień w cm, obrót do kamery, kolor koła i ikony, kolor nazwy pod spodem (null = bez nazwy) */
   kolo(i: number, poz: [number, number, number], r: number, obrY: number, o: { kolor: string; ik?: string; ikKr?: number; nazwa?: string | null; nzKr?: number; kryc?: number; rn?: number }) {
@@ -2050,6 +2069,62 @@ export class Drukarka {
   }
   wcisnij(i: number, x: number) {
     this.przyciski[i].position.z = this.przyciski[i].userData.z - 0.26 * x
+  }
+  private noweHaslo(tx: string) {
+    const R = 800
+    const M = 70
+    const ustaw = (c: CanvasRenderingContext2D) => {
+      c.fillStyle = '#FFFFFF'
+      c.textAlign = 'left'
+      c.textBaseline = 'alphabetic'
+      c.font = `800 ${R}px InterHC, Inter, Arial, sans-serif`
+      c.letterSpacing = '-20px'
+    }
+    const c0 = plotno(8, 8).getContext('2d')!
+    ustaw(c0)
+    // litery stawiane po kolei z kerningiem czcionki; para o zbyt małym świetle dostaje poprawkę
+    const ODSTEP: Record<string, number> = { GŁ: 40, ŁO: 8, '11': 26, OP: 8, RO: 8, CO: 6, DR: 6 }
+    const szer = (x: string) => c0.measureText(x).width
+    let dod = 0
+    const L = [...tx].map((l, i) => {
+      if (i) dod += ODSTEP[tx[i - 1] + l] ?? 0
+      return { l, x: szer(tx.slice(0, i + 1)) - szer(l) + dod }
+    })
+    const m0 = c0.measureText(tx)
+    const pier = c0.measureText(tx[0]).actualBoundingBoxLeft
+    const ost = L[L.length - 1]
+    const cap = c0.measureText('H').actualBoundingBoxAscent
+    const gora = Math.ceil(m0.actualBoundingBoxAscent) + M
+    const ink = pier + ost.x + c0.measureText(ost.l).actualBoundingBoxRight
+    const k = plotno(Math.ceil(ink) + 2 * M, gora + Math.ceil(Math.max(0, m0.actualBoundingBoxDescent)) + M)
+    const c = k.getContext('2d')!
+    ustaw(c)
+    for (const { l, x } of L) c.fillText(l, M + pier + x, gora)
+    for (const [x, y, w, h] of [[0, 0, k.width, 2], [0, k.height - 2, k.width, 2], [0, 0, 2, k.height], [k.width - 2, 0, 2, k.height]])
+      if (c.getImageData(x, y, w, h).data.some((v, i) => i % 4 === 3 && v > 0)) throw new Error(`Napis „${tx}” wychodzi poza płótno`)
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tekstura(k), transparent: true, toneMapped: false, depthWrite: false }))
+    m.renderOrder = -2
+    this.g.add(m)
+    // w jednostkach wysokości wersalików: wymiary płótna i przesunięcie środka wersalików względem środka płótna
+    const q = { m, w: k.width / cap, h: k.height / cap, dy: (gora - cap / 2 - k.height / 2) / cap, szer: ink / cap }
+    this.hasla.set(tx, q)
+    return q
+  }
+  /** szerokość hasła w wysokościach wersalików */
+  szerHasla(tx: string) {
+    return (this.hasla.get(tx) ?? this.noweHaslo(tx)).szer
+  }
+  /** wielkie słowo o dowolnej treści: poz = środek wersalików, h = ich wysokość w cm, obrY = obrót do kamery */
+  haslo(tx: string, poz: [number, number, number], h: number, obrY: number, kolor: string, kryc = 1) {
+    const q = this.hasla.get(tx) ?? this.noweHaslo(tx)
+    const mt = q.m.material as THREE.MeshBasicMaterial
+    q.m.visible = kryc > 0.003
+    q.m.position.set(poz[0], poz[1] + q.dy * h, poz[2])
+    q.m.scale.set(q.w * h, q.h * h, 1)
+    q.m.rotation.set(0, obrY, 0)
+    mt.color.set(kolor)
+    mt.opacity = kryc
+    return q.m
   }
   /** wielkie słowo stojące na podłodze, zwrócone do kamery */
   slowo(i: number, poz: [number, number, number], wys: number, obrY: number, kolor: string, kryc = 1) {

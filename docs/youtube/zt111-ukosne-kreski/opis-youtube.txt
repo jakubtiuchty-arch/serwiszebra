@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT111 zostawia na etykietach cienkie, ukośne kreski? To marszczy się taśma barwiąca (kalka). Każda zmarszczka odbija się na etykiecie.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.
+2. Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.
+3. Wyciągnij końcówki obu trzpieni, aż klikną. Przy wąskiej taśmie wciśnij obie. Obie ustaw zawsze tak samo.
+4. W ustawieniach sterownika wybierz najniższą temperaturę, przy której druk jest wyraźny.
+5. Dosuń prowadnicę do krawędzi etykiet.
+6. Wyrównaj docisk głowicy.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy przeciągasz pod nią taśmę.
+
+Taśma dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd ukośne kreski na wydruku
+0:10 Taśma od nowa: gładka i napięta
+0:28 Temperatura druku, prowadnica i docisk
+0:43 Taśma dalej się marszczy
+
+Film dotyczy ZT111 z drukiem termotransferowym (z taśmą barwiącą). Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

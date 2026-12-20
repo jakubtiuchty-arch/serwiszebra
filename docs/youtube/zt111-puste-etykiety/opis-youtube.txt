@@ -1,0 +1,36 @@
+Czy twoja Zebra ZT111 wysuwa etykiety, ale wszystkie są puste? Zrób test bez komputera. Pokaże, gdzie szukać błędu.
+
+Test bez komputera:
+1. Wyłącz drukarkę.
+2. Przytrzymaj CANCEL i włącz ją.
+3. Puść CANCEL, kiedy zgaśnie pierwsza dioda.
+
+Wyszła etykieta pełna tekstu? Drukarka jest sprawna. Szukaj błędu w komputerze, w sterowniku albo w projekcie etykiety.
+
+Test też jest pusty? Zadrap etykietę paznokciem:
+• została ciemna kreska – to etykieta termiczna, drukuje bez taśmy
+• nie ma kreski – załóż taśmę barwiącą
+
+Jak założyć taśmę:
+1. Ustaw taśmę tak, żeby barwiąca strona dotykała etykiety.
+2. Przeciągnij ją pod głowicą i nawiń na gilzę.
+3. Opuść dźwignię, aż się zablokuje.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy przeciągasz pod nią taśmę.
+
+Dalej pusto? Głowica albo jej kabel mogą być uszkodzone. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT111:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Test bez komputera
+0:18 Czy etykieta potrzebuje taśmy
+0:28 Jak założyć taśmę barwiącą
+0:40 Etykiety dalej są puste
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT111 #drukarkaetykiet

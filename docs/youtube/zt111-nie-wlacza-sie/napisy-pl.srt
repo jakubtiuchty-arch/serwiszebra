@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,010
+Czy twoja Zebra ZT111 nie włącza się i nie świeci żadna dioda?
+
+2
+00:00:04,800 --> 00:00:05,852
+Zacznij od prądu.
+
+3
+00:00:05,902 --> 00:00:07,990
+Z tyłu drukarki jest przełącznik.
+
+4
+00:00:08,040 --> 00:00:09,545
+Kreska znaczy: włączona.
+
+5
+00:00:09,595 --> 00:00:11,100
+Kółko znaczy: wyłączona.
+
+6
+00:00:11,800 --> 00:00:14,201
+Wyłącz drukarkę i wyjmij kabel z obu stron.
+
+7
+00:00:14,251 --> 00:00:18,020
+Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+
+8
+00:00:18,800 --> 00:00:19,895
+Sprawdź samo gniazdko.
+
+9
+00:00:19,945 --> 00:00:23,070
+Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+
+10
+00:00:23,800 --> 00:00:25,371
+Masz listwę albo przedłużacz?
+
+11
+00:00:25,421 --> 00:00:27,830
+Omiń je i podłącz drukarkę prosto do ściany.
+
+12
+00:00:28,800 --> 00:00:29,588
+Włącz drukarkę.
+
+13
+00:00:29,638 --> 00:00:33,329
+Diody świecą na żółto, a po dwóch sekundach zostaje zielony STATUS?
+
+14
+00:00:33,379 --> 00:00:33,720
+Gotowe.
+
+15
+00:00:34,300 --> 00:00:34,818
+Dalej nic?
+
+16
+00:00:34,868 --> 00:00:37,149
+W środku mógł poluzować się kabel panelu.
+
+17
+00:00:37,199 --> 00:00:39,820
+Mógł też zepsuć się zasilacz albo płyta główna.
+
+18
+00:00:40,800 --> 00:00:44,345
+Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+19
+00:00:44,395 --> 00:00:46,382
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,432 --> 00:00:47,520
+Link masz w opisie.

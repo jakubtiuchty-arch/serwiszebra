@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,760
+Czy twoja Zebra ZT111 świeci naraz na czerwono i na żółto?
+
+2
+00:00:04,800 --> 00:00:08,162
+Czerwony STATUS i żółta PAUSE znaczą: głowica jest otwarta.
+
+3
+00:00:08,212 --> 00:00:10,880
+Dopóki nie zamknie się do końca, drukarka stoi.
+
+4
+00:00:11,800 --> 00:00:14,219
+Otwórz pokrywę i podnieś głowicę dźwignią.
+
+5
+00:00:14,269 --> 00:00:15,630
+Uważaj, może być gorąca.
+
+6
+00:00:16,300 --> 00:00:18,175
+Sprawdź, czy nic pod nią nie leży.
+
+7
+00:00:18,225 --> 00:00:20,440
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+8
+00:00:21,300 --> 00:00:23,826
+Teraz opuść dźwignię mocno, do samego końca.
+
+9
+00:00:23,876 --> 00:00:24,880
+Ma się zablokować.
+
+10
+00:00:25,800 --> 00:00:26,918
+STATUS jest zielony?
+
+11
+00:00:26,968 --> 00:00:28,670
+Naciśnij PAUSE i drukuj dalej.
+
+12
+00:00:29,300 --> 00:00:30,294
+Diody dalej świecą?
+
+13
+00:00:30,344 --> 00:00:31,778
+Obejrzyj zaczep na dźwigni.
+
+14
+00:00:31,828 --> 00:00:34,580
+To on wchodzi w czujnik i mówi drukarce: zamknięte.
+
+15
+00:00:35,300 --> 00:00:37,909
+Zaczep jest pęknięty albo czujnik nie działa?
+
+16
+00:00:37,959 --> 00:00:39,209
+To naprawa w serwisie.
+
+17
+00:00:39,259 --> 00:00:41,217
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:41,267 --> 00:00:42,340
+Link masz w opisie.
