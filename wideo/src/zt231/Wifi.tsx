@@ -148,7 +148,7 @@ const Logowanie: React.FC<{ t: number; a: number; b: number; doo: number; x: num
 // ───────────────────────── film ─────────────────────────
 
 /** antena na złączu z tyłu; luz = ile obrotów brakuje do końca gwintu */
-const antena = (d: Drukarka, luz = 0) => {
+export const antena = (d: Drukarka, luz = 0) => {
   const A = d.op.antenaWifi
   A.visible = true
   A.position.set(ANT[0], ANT[1], ANT[2] - 0.22 * luz)

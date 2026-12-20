@@ -46,3 +46,5 @@ Zebra ZT111 nie tnie etykiet? Czyszczenie gilotyny
 zebra zt111 gilotyna, zebra zt111 nie tnie etykiet, zebra zt111 obcinak, zebra zt111 cutter, zebra zt111 czyszczenie gilotyny, zebra zt111 czerwony status, zablokowana gilotyna zebra
 
 Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny i niedociętej etykiety).

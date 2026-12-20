@@ -43,4 +43,4 @@ Nowe części, tylko w pliku filmu: paczki, pola etykiety, wtyczka USB typu A, g
 
 `tytul.txt`. Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie kabla USB wysuniętego z gniazda).

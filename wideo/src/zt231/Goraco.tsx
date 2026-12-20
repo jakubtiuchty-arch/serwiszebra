@@ -129,7 +129,7 @@ const cieplo = (d: Drukarka, h: number, o: { pom?: number; zim?: string; gor?: s
   u.uL.value.set(h, linia)
 }
 /** jak gorący jest pasek grzejny (0..1) */
-const pasek = (d: Drukarka, q: number) => {
+export const pasek = (d: Drukarka, q: number) => {
   const { zar, zarG } = dodane(d)
   zarG.visible = q > 0.05
   zar.uniforms.q.value = q

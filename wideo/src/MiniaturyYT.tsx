@@ -28,6 +28,7 @@ const LEWO = 34
 const SWIATLO = 0.034 // odstęp między literami (em): bez niego Ł, Ą, D, A sklejają się
 const GORA = 182 // od tej wysokości zaczynają się napisy
 const DOL = 686
+const DOL_OGONEK = 700 // najniższy punkt ogonka, gdy Ą lub Ę stoi w ostatniej linii
 const PRZERWA = 26
 const PRZERWA_OGONEK = 23 // po linii z Ą, Ę: odstęp liczony od końca ogonka
 
@@ -52,9 +53,10 @@ export const MiniaturaYT: React.FC<MiniaturaYTProps> = ({ film, model, linie, sz
   const odstep = (l: (typeof L)[number]) => (l.pod > 4 ? PRZERWA_OGONEK : PRZERWA)
   const stale = L.slice(0, -1).reduce((s, l) => s + odstep(l), 0)
   const ruch = L.reduce((s, l, i) => s + l.h + (i ? l.nad : l.nad * 0.8) + (i < L.length - 1 ? l.pod : 0), 0)
-  const k = Math.min(1.42, (DOL - GORA - stale) / ruch)
+  const ogonek = L[L.length - 1].pod
+  const k = Math.min(1.42, (DOL - GORA - stale) / ruch, (DOL_OGONEK - GORA - stale) / (ruch + ogonek))
   const wys = ruch * k + stale
-  let y = GORA + (DOL - GORA - wys) / 2
+  let y = GORA + Math.max(0, Math.min((DOL - GORA - wys) / 2, DOL_OGONEK - ogonek * k - GORA - wys))
   const P = L.map((l, i) => {
     y += (i ? l.nad : l.nad * 0.8) * k + l.h * k
     const baza = y
@@ -114,4 +116,36 @@ export const MINIATURY_YT: MiniaturaYTProps[] = [
   { film: 'zt231-head-open', model: 'ZEBRA ZT231', linie: ['BŁĄD', 'HEAD OPEN', 'GŁOWICA OTWARTA'], szer: [550, 585, 600], akcent: [1], kolor: '#FF6A00', bialyObrys: true, trojkat: true, przesun: 78 },
   { film: 'zt231-docisk', model: 'ZEBRA ZT231', linie: ['BLADY WYDRUK', 'Z JEDNEJ', 'STRONY'], szer: [625, 600, 575], akcent: [1, 2], kolor: '#FFD21A', przesun: 115 },
   { film: 'zt111-dioda', model: 'ZEBRA ZT111', linie: ['CZERWONA', 'DIODA', 'BRAK WYDRUKU'], szer: [610, 470, 610], akcent: [0], kolor: '#FF1F1F', bialyObrys: true, przesun: 70 },
+  { film: 'zt231-biale-linie', model: 'ZEBRA ZT231', linie: ['BIAŁE', 'LINIE', 'NA WYDRUKU'], szer: [560, 470, 540], akcent: [1], kolor: '#14C8FF', przesun: 75 },
+  { film: 'zt231-brak-sieci', model: 'ZEBRA ZT231', linie: ['BRAK', 'SIECI', 'IP 0.0.0.0'], szer: [520, 480, 560], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, przesun: 40 },
+  { film: 'zt231-cutter-error', model: 'ZEBRA ZT231', linie: ['BŁĄD', 'CUTTER ERROR', 'GILOTYNA'], szer: [560, 620, 560], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 105 },
+  { film: 'zt231-drukuje-co-druga-etykiete', model: 'ZEBRA ZT231', linie: ['DRUKUJE', 'CO DRUGĄ', 'ETYKIETĘ'], szer: [560, 600, 580], akcent: [1], kolor: '#FFD21A', przesun: 85 },
+  { film: 'zt231-etykiety-uciekaja-na-bok', model: 'ZEBRA ZT231', linie: ['ETYKIETY', 'SCHODZĄ', 'NA BOK'], szer: [560, 580, 540], akcent: [1, 2], kolor: '#FF6A00', bialyObrys: true, przesun: 85 },
+  { film: 'zt231-head-over-temp', model: 'ZEBRA ZT231', linie: ['BŁĄD', 'HEAD OVER TEMP', 'GŁOWICA PRZEGRZANA'], szer: [540, 630, 620], akcent: [1], kolor: '#FF6A00', bialyObrys: true, trojkat: true, przesun: 125 },
+  { film: 'zt231-kody-sie-nie-skanuja', model: 'ZEBRA ZT231', linie: ['NIECZYTELNY', 'KOD', 'KRESKOWY'], szer: [600, 400, 570], akcent: [0], kolor: '#FF1F1F', bialyObrys: true, przesun: 75 },
+  { film: 'zt231-nie-podaje-etykiet', model: 'ZEBRA ZT231', linie: ['BŁĄD', 'PAPER JAM', 'ZACIĘTA ETYKIETA'], szer: [560, 610, 620], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 105 },
+  { film: 'zt231-nie-rozpoznaje-glowicy', model: 'ZEBRA ZT231', linie: ['BŁĄD HEAD', 'IDENTIFICATION', 'FAILED'], szer: [610, 615, 500], akcent: [1, 2], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 112 },
+  { film: 'zt231-nie-wlacza-sie', model: 'ZEBRA ZT231', linie: ['NIE', 'WŁĄCZA SIĘ', 'BRAK ZASILANIA'], szer: [400, 610, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, przesun: 24 },
+  { film: 'zt231-ribbon-out', model: 'ZEBRA ZT231', linie: ['BŁĄD', 'RIBBON OUT', 'CZUJNIK TAŚMY'], szer: [540, 580, 585], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 180 },
+  { film: 'zt231-wifi', model: 'ZEBRA ZT231', linie: ['BRAK', 'WI-FI', 'DIODA NETWORK'], szer: [520, 500, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true },
+  { film: 'zt231r-rfid-void', model: 'ZEBRA ZT231R', linie: ['BŁĄD RFID', 'VOID', 'NA ETYKIECIE'], szer: [600, 470, 570], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 42 },
+  { film: 'zt111-biale-linie', model: 'ZEBRA ZT111', linie: ['BIAŁE', 'LINIE', 'NA WYDRUKU'], szer: [560, 470, 560], akcent: [1], kolor: '#14C8FF', przesun: 168 },
+  { film: 'zt111-blado-z-jednej-strony', model: 'ZEBRA ZT111', linie: ['BLADY WYDRUK', 'Z JEDNEJ', 'STRONY'], szer: [625, 600, 575], akcent: [1, 2], kolor: '#FFD21A', przesun: 112 },
+  { film: 'zt111-brak-sieci', model: 'ZEBRA ZT111', linie: ['BRAK', 'SIECI', 'KABEL ETHERNET'], szer: [520, 480, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true },
+  { film: 'zt111-drukuje-co-druga-etykiete', model: 'ZEBRA ZT111', linie: ['WYDRUK', 'NA PRZERWIE', 'KALIBRACJA'], szer: [530, 600, 550], akcent: [1], kolor: '#FFD21A', przesun: 112 },
+  { film: 'zt111-etykiety-uciekaja-na-bok', model: 'ZEBRA ZT111', linie: ['ETYKIETY', 'SCHODZĄ', 'NA BOK'], szer: [560, 580, 450], akcent: [1, 2], kolor: '#FF6A00', bialyObrys: true, przesun: 270 },
+  { film: 'zt111-gilotyna', model: 'ZEBRA ZT111', linie: ['BŁĄD', 'GILOTYNY', 'BRAK CIĘCIA'], szer: [560, 600, 600], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 112 },
+  { film: 'zt111-glowica-otwarta', model: 'ZEBRA ZT111', linie: ['BŁĄD', 'GŁOWICA', 'OTWARTA'], szer: [550, 590, 590], akcent: [1, 2], kolor: '#FF6A00', bialyObrys: true, trojkat: true, przesun: 60 },
+  { film: 'zt111-kody-sie-nie-skanuja', model: 'ZEBRA ZT111', linie: ['NIECZYTELNY', 'KOD', 'KRESKOWY'], szer: [590, 400, 570], akcent: [0], kolor: '#FF1F1F', bialyObrys: true, przesun: 34 },
+  { film: 'zt111-komputer-nie-widzi-drukarki', model: 'ZEBRA ZT111', linie: ['BRAK', 'POŁĄCZENIA', 'PORT USB'], szer: [480, 600, 490], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, przesun: 60 },
+  { film: 'zt111-nie-odkleja-etykiet', model: 'ZEBRA ZT111', linie: ['NIE', 'ODKLEJA', 'ETYKIET'], szer: [400, 590, 570], akcent: [0, 1], kolor: '#FF6A00', bialyObrys: true, przesun: 95 },
+  { film: 'zt111-nie-podaje-etykiet', model: 'ZEBRA ZT111', linie: ['NIE', 'PODAJE', 'ETYKIET'], szer: [400, 560, 560], akcent: [0, 1], kolor: '#FF1F1F', bialyObrys: true, przesun: 155 },
+  { film: 'zt111-nie-rozpoznaje-glowicy', model: 'ZEBRA ZT111', linie: ['BŁĄD', 'GŁOWICA', 'NIEROZPOZNANA'], szer: [550, 600, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true },
+  { film: 'zt111-nie-widzi-etykiet', model: 'ZEBRA ZT111', linie: ['NIE WYKRYWA', 'ETYKIET', 'CZUJNIK'], szer: [620, 580, 490], akcent: [0, 1], kolor: '#FF1F1F', bialyObrys: true, przesun: 90 },
+  { film: 'zt111-nie-widzi-tasmy', model: 'ZEBRA ZT111', linie: ['NIE WYKRYWA', 'TAŚMY', 'CZUJNIK'], szer: [620, 540, 540], akcent: [0, 1], kolor: '#FF1F1F', bialyObrys: true, przesun: 125 },
+  { film: 'zt111-nie-wlacza-sie', model: 'ZEBRA ZT111', linie: ['NIE', 'WŁĄCZA SIĘ', 'BRAK ZASILANIA'], szer: [400, 610, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true },
+  { film: 'zt111-puste-etykiety', model: 'ZEBRA ZT111', linie: ['PUSTE', 'ETYKIETY', 'BRAK NADRUKU'], szer: [520, 570, 555], akcent: [0], kolor: '#FF1F1F', bialyObrys: true, przesun: 172 },
+  { film: 'zt111-ukosne-kreski', model: 'ZEBRA ZT111', linie: ['UKOŚNE', 'KRESKI', 'NA WYDRUKU'], szer: [590, 590, 560], akcent: [1], kolor: '#14C8FF', przesun: 65 },
+  { film: 'zt111-wifi', model: 'ZEBRA ZT111', linie: ['BRAK', 'WI-FI', 'DIODA NETWORK'], szer: [440, 490, 600], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, przesun: 176 },
+  { film: 'zt111-zolta-dioda', model: 'ZEBRA ZT111', linie: ['ŻÓŁTA DIODA', 'STATUS', 'GŁOWICA PRZEGRZANA'], szer: [620, 540, 620], akcent: [0], kolor: '#FFD21A' },
 ]

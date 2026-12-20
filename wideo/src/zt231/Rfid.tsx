@@ -72,7 +72,7 @@ const wlasne = (d: Drukarka): Wlasne => {
 const srodek = (p: number, n: number) => p - SKOK * (n + 3.5)
 /** jedna etykieta VOID wystaje z drukarki, następne są jeszcze puste */
 const P2 = 4 * SKOK + 0.1
-const etVoid = (d: Drukarka) => {
+export const etVoid = (d: Drukarka) => {
   wlasne(d)
   d.etykiety({ posuw: P2, wystaje: SKOK + 0.1, druk: VOID })
   d.tasma.ustaw(-DROGA - 2, 0.1, tor, ET_X, P2, 'puste')

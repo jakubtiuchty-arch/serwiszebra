@@ -38,3 +38,5 @@
 ## Do sprawdzenia
 
 - czujnik odklejania jest tylko wymieniony w napisie, nie wskazany na modelu (jego miejsca nie ma w naszych materiałach).
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie modułu odklejania, etykiety zostają na podkładzie).

@@ -46,4 +46,4 @@ Kreski, obrys etykiety i wykres sygnału to grafika objaśniająca, nie część
 
 Zebra ZT231 pomija co drugą etykietę? Kalibracja czujnika
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie taśmy etykiet, co druga jest pusta).

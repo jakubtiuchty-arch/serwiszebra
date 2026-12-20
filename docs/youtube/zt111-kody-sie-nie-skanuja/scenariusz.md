@@ -47,3 +47,5 @@ Obraz w scenach:
 - puste miejsce po bokach kodu: ponad 3 mm.
 
 Uproszczenie w obrazie: wysokie kreski w locie są umowne (na etykiecie druk jest płaski); etykiety próby pokazują tylko numer poprawki, bez pozostałych danych, które drukuje drukarka; liczby Darkness są przykładowe.
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiety z rozlanym kodem kreskowym).

@@ -49,4 +49,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt111 nie włącza się, zebra zt111 nie świeci, zebra zt111 brak zasilania, zebra zt111 nie uruchamia się, zebra zt111 zasilacz, zebra zt111 płyta główna, zebra zt111 przełącznik zasilania
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie przełącznika i wtyczki zasilania).

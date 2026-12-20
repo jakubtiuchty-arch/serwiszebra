@@ -47,3 +47,5 @@ Cutter Error w Zebrze ZT231: jak odblokować gilotynę
 zebra zt231 cutter error, zebra zt231 gilotyna, zebra zt231 obcinak, cutter error zebra, zt231 czyszczenie gilotyny, zebra zt231 nie tnie etykiet, zablokowana gilotyna drukarki etykiet
 
 Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny zabrudzonego klejem).

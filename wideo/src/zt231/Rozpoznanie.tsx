@@ -29,7 +29,7 @@ const EX: V3 = [0, 15, 4]
 type Stan = { poz: V3; ry?: number; rx?: number }
 const kw = (s: Stan) => new THREE.Quaternion().setFromEuler(new THREE.Euler(s.rx ?? 0, s.ry ?? 0, 0, 'YXZ'))
 /** ustawia sam zespół głowicy: środek w poz, obrót ry (wokół pionu) i rx (przechył) */
-const postaw = (d: Drukarka, s: Stan) => {
+export const postaw = (d: Drukarka, s: Stan) => {
   const q = kw(s)
   d.glowica.quaternion.copy(q)
   d.glowica.position.set(...s.poz).sub(SRODEK.clone().applyQuaternion(q))

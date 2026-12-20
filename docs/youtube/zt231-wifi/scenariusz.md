@@ -53,4 +53,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt231 wifi, zebra zt231 nie łączy się z wifi, zebra zt231 wi-fi konfiguracja, zebra zt231 essid, zebra zt231 reset network, zebra zt231 dioda network, zebra zt231 hasło wifi, drukarka etykiet wifi nie łączy
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie anteny Wi-Fi z tyłu drukarki).

@@ -49,3 +49,5 @@ Obraz w scenach:
 - linie, które po czyszczeniu zostają w tym samym miejscu, oznaczają spalone punkty: głowica do wymiany.
 
 Uproszczenie w obrazie: punkty głowicy pokazane schematycznie (w rzeczywistości 8 na milimetr przy 203 dpi i 12 przy 300 dpi).
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie listwy głowicy ze spalonym punktem).

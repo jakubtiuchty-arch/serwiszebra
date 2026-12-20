@@ -47,3 +47,5 @@ Obraz w scenach:
 - zakresy na ekranie ZT231: Print Speed 2–14, Darkness 0–30; używać najniższej temperatury, która daje dobry druk.
 
 Uproszczenie w obrazie: kolorowe warstwy na pasku grzejnym i w tle są umownym obrazem temperatury; kartony i ściana to proste bryły.
+
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie panelu z żółtą diodą STATUS).

@@ -175,7 +175,7 @@ const etykieta = (): Etykieta => {
 
 type Dodane = { et: Etykieta[]; las: { value: THREE.Vector4 } }
 const DODANE = new WeakMap<Drukarka, Dodane>()
-const dodane = (d: Drukarka): Dodane => {
+export const dodane = (d: Drukarka): Dodane => {
   const j = DODANE.get(d)
   if (j) return j
   const et = Array.from({ length: 9 }, etykieta)
@@ -212,7 +212,7 @@ const dodane = (d: Drukarka): Dodane => {
 }
 const M4 = new THREE.Matrix4()
 /** ustawia i-tą etykietę */
-const kod = (d: Drukarka, i: number, s: Stan) => {
+export const kod = (d: Drukarka, i: number, s: Stan) => {
   const { poz = [0, 60, 0], sk = 1, grub = 0, grubT = grub * 1.5, moc = 1, wys = 0.008, las = null, lasX = [-4.75, 4.75], szer = KOD_W, braki = 0, pola = 0, tx = ['PALETA 0417', 'A12'] } = s
   const e = dodane(d).et[i]
   e.g.visible = true

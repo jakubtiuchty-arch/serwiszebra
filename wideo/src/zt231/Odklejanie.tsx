@@ -191,7 +191,7 @@ const wlasne = (d: Drukarka): Wlasne => {
  * Drukarka w trybie odklejania. p = ile cm taśmy przeszło (etykieta nr n zaczyna wychodzić przy p = n × SKOK),
  * odkl(n, a) = 0..1, jak bardzo odkleiła się etykieta n, gdy wystaje o a cm; lot2(n, a) = odlot gotowej etykiety w cm.
  */
-const tryb = (d: Drukarka, p: number, odkl: (n: number, a: number) => number, o: { klapka?: number; doo?: number; leci?: (n: number, a: number) => number; przekroj?: boolean } = {}) => {
+export const tryb = (d: Drukarka, p: number, odkl: (n: number, a: number) => number, o: { klapka?: number; doo?: number; leci?: (n: number, a: number) => number; przekroj?: boolean } = {}) => {
   const { klapka = 0, doo = 46, leci, przekroj } = o
   const [dol, K] = przekroj ? [T_PRZ, K_PRZ] : zaKlapka(klapka)
   const w = wlasne(d)

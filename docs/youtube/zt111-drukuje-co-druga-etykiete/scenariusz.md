@@ -46,4 +46,4 @@ Kreski, obrys etykiety i wykres sygnału to grafika objaśniająca, nie część
 
 Zebra ZT111 drukuje na przerwie między etykietami. Kalibracja
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiet z nadrukiem na przerwie).

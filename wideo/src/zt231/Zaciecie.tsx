@@ -31,7 +31,7 @@ const ZWOJE = 5 * Math.PI
 const LUZ = 1.5
 const DL = dlZw(ZWOJE) + LUZ
 /** etykieta na wałku: w = ile radianów jeszcze owija wałek, precz = o ile cm odjechała po odwinięciu */
-const nawinieta = (d: Drukarka, w: number, precz = 0) => {
+export const nawinieta = (d: Drukarka, w: number, precz = 0) => {
   const obr = SCHODZI + ZWOJE - w // obrót wałka razem z początkiem etykiety
   const L = dlZw(w)
   const r1 = R0 + 2 * P4 * w
@@ -53,7 +53,7 @@ const nawinieta = (d: Drukarka, w: number, precz = 0) => {
 /** od tego miejsca pas ma gęstą siatkę, żeby harmonijka miała ostre fałdy */
 const FALDY = -9
 /** pas od rolki do miejsca s1, z harmonijką o wysokości h przed głowicą */
-const pas = (d: Drukarka, s1: number, posuw: number, h = 0, gora: 'puste' | 'kod' = 'puste') => {
+export const pas = (d: Drukarka, s1: number, posuw: number, h = 0, gora: 'puste' | 'kod' = 'puste') => {
   d.tasma.g.visible = d.wydruk.g.visible = false
   d.tasmy[1].ustaw(-DROGA - 2, Math.min(FALDY, s1), (s) => tor(s, 1), ET_X, posuw, gora)
   d.tasmy[2].ustaw(FALDY, Math.max(FALDY, s1), (s) => tor(s, 1), ET_X, posuw, gora, h > 0.004 ? { fala: harm(h) } : {})
@@ -72,7 +72,7 @@ const harm = (h: number) => (x: number, s: number) => {
 
 const RAMA = new WeakMap<Drukarka, THREE.Object3D[]>()
 /** chowa boczną ramę z łożyskiem, żeby z boku było widać wałek i etykietę */
-const bezRamy = (d: Drukarka) => {
+export const bezRamy = (d: Drukarka) => {
   let r = RAMA.get(d)
   if (!r) {
     r = d.mech.children.filter((m) => {

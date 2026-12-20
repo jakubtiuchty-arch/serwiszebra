@@ -47,4 +47,4 @@ Zebra ZT111: STATUS miga na czerwono. Problem z głowicą
 
 **Tagi:** zebra zt111 status miga na czerwono, zebra zt111 miga czerwona dioda, zebra zt111 nie rozpoznaje głowicy, zebra zt111 głowica 203 dpi, zebra zt111 głowica 300 dpi, zebra zt111 wymiana głowicy, oryginalna głowica zebra zt111
 
-**YouTube:** nieopublikowany. Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie wtyczki kabla głowicy). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.

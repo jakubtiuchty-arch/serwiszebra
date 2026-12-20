@@ -86,7 +86,7 @@ const RZEDY: Record<'codruga' | 'przerwa' | 'slizg', (number | null)[]> = {
   slizg: [0, 0.3, 0.7, 1.2, 1.8, 2.4, 3, 3.6],
 }
 /** etykiety wychodzące z drukarki z własnym nadrukiem */
-const pasek = (d: Drukarka, r: keyof typeof RZEDY, posuw: number, wystaje: number, ugiecie: number) => {
+export const pasek = (d: Drukarka, r: keyof typeof RZEDY, posuw: number, wystaje: number, ugiecie: number) => {
   d.etykiety({ posuw, wystaje, druk: 'puste', ugiecie })
   d.wydruk.g.visible = false
   wlasnaTasma(d, r, (x) => RZEDY[r].map((v) => (v === null ? null : przesuniety(x, v)))).ustaw(-1.75, Math.max(-1.75, wystaje), (s) => tor(s, ugiecie), ET_X, posuw, 'druk')

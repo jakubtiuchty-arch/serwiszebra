@@ -38,7 +38,7 @@ const OLEJ = '#F3E9CF'
 
 type Wlasne = { olej: THREE.Mesh; mokre: THREE.Mesh; kropla: THREE.Mesh; rolki: THREE.Group[]; szyba: (kryc: number) => void }
 const WL = new WeakMap<Drukarka, Wlasne>()
-const wlasne = (d: Drukarka): Wlasne => {
+export const wlasne = (d: Drukarka): Wlasne => {
   const jest = WL.get(d)
   if (jest) return jest
   const warstwa = (kolor: string, z: number) => {

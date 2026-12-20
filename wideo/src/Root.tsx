@@ -175,8 +175,8 @@ export const Root: React.FC = () => (
     {MINIATURY_YT.map((m) => (
       <Still key={m.film} id={`miniatura-${m.film}`} component={MiniaturaYT} width={1280} height={720} defaultProps={m} />
     ))}
-    <Composition id="ZT231-Miniatury" component={Miniatury} durationInFrames={MIN231.length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT231' as const, probki: 48, skala: 4 / 3 }} />
-    <Composition id="ZT111-Miniatury" component={Miniatury} durationInFrames={MIN111.length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT111' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT231-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN231).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT231' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT111-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN111).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT111' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )

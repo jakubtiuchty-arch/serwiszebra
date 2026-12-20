@@ -6,8 +6,5 @@ cd "$(dirname "$0")/.."
 P=$(mktemp -d)
 npx remotion bundle --out-dir "$P" --log=error > /dev/null
 F=("$@"); [ ${#F[@]} -eq 0 ] && F=($(cd ../docs/youtube && ls -d */miniatura-tlo.jpg | xargs -n1 dirname))
-for f in "${F[@]}"; do
-  npx remotion still "$P" "miniatura-$f" "../docs/youtube/$f/miniatura.jpg" --image-format=jpeg --jpeg-quality=93 --log=error
-  echo "$f"
-done
+printf '%s\n' "${F[@]}" | xargs -P 4 -I{} sh -c 'npx remotion still "$0" "miniatura-{}" "../docs/youtube/{}/miniatura.jpg" --image-format=jpeg --jpeg-quality=93 --log=error && echo "{}"' "$P"
 rm -rf "$P"

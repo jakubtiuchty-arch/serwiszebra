@@ -101,14 +101,14 @@ const rysujEtykiete = (pelna: boolean) => {
   c.fillRect(L, 4.35 * SK, R - L, 0.5 * SK)
   return tekstura(kn, true)
 }
-const nadruk = (t: Tasma, tx: THREE.Texture) => {
+export const nadruk = (t: Tasma, tx: THREE.Texture) => {
   ;(t as unknown as { matG: THREE.MeshStandardMaterial }).matG.map = tx
 }
 
 const ILE = 119
 type Dodane = { et: THREE.Texture; czarna: THREE.Texture; linie: { value: THREE.Vector4 }[]; rzad: THREE.InstancedMesh; brud: THREE.Mesh; film: THREE.Mesh; wegiel: THREE.Mesh }
 const DODANE = new WeakMap<Drukarka, Dodane>()
-const dodane = (d: Drukarka): Dodane => {
+export const dodane = (d: Drukarka): Dodane => {
   const j = DODANE.get(d)
   if (j) return j
   // brak druku w jednej kolumnie: w shaderze etykiety czerń wzdłuż linii zamienia się w papier
@@ -170,7 +170,7 @@ const ZAR = new THREE.Color('#FF9424')
 const ZIMNY = new THREE.Color('#6B4527')
 const MARTWY = new THREE.Color('#15181B')
 /** rząd punktów: moc(x) = jak mocno grzeje punkt w miejscu x (cm); ten z linii nie grzeje, dopóki chory */
-const punkty = (d: Drukarka, moc: (x: number) => number, chory = true) => {
+export const punkty = (d: Drukarka, moc: (x: number) => number, chory = true) => {
   const { rzad } = dodane(d)
   rzad.visible = true
   const c = new THREE.Color()

@@ -49,4 +49,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt231 nie włącza się, zebra zt231 czarny ekran, zebra zt231 nie uruchamia się, zebra zt231 brak zasilania, zebra zt231 zasilacz, zebra zt231 płyta główna, drukarka zebra nie działa
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie przełącznika i wyjętego kabla zasilania).

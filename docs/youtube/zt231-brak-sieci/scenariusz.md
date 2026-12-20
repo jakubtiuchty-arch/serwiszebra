@@ -52,4 +52,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt231 brak sieci, zebra zt231 adres ip, zebra zt231 0.0.0.0, zebra zt231 network, zt231 reset network, zt231 stały adres ip, zebra zt231 dioda network, zebra zt231 protected mode, drukarka zebra nie łączy się z siecią
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie kabla sieciowego wysuniętego z gniazda Ethernet).

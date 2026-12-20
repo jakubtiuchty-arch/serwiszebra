@@ -50,4 +50,4 @@ Head Identification Failed: Zebra ZT231 nie rozpoznaje głowicy
 
 **Tagi:** head identification failed, zebra zt231 head identification failed, zebra zt231 nie rozpoznaje głowicy, zebra zt231 głowica 203 dpi, zebra zt231 głowica 300 dpi, head under temp, head thermistor fault, zebra zt231 wymiana głowicy, oryginalna głowica zebra
 
-**YouTube:** nieopublikowany. Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie głowicy drukującej). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
