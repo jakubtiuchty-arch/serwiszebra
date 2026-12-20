@@ -41,4 +41,4 @@
 
 `tytul.txt`. Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie taśmy barwiącej przy czujniku).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/2OLhlsPdWdg, miniatura: `miniatura.jpg` (zbliżenie taśmy barwiącej przy czujniku).

@@ -48,4 +48,4 @@ zebra zt231 cutter error, zebra zt231 gilotyna, zebra zt231 obcinak, cutter erro
 
 Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny zabrudzonego klejem).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/QitT0IlyasA, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny zabrudzonego klejem).

@@ -48,4 +48,4 @@ Obraz w scenach:
 
 Uproszczenie w obrazie: wysokie kreski w locie są umowne (na etykiecie druk jest płaski); etykiety próby pokazują tylko numer poprawki, bez pozostałych danych, które drukuje drukarka; liczby Darkness są przykładowe.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiety z wyblakłym kodem kreskowym).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/CTo13xxgCAI, miniatura: `miniatura.jpg` (zbliżenie etykiety z wyblakłym kodem kreskowym).

@@ -42,4 +42,4 @@ Wydruk testu ma nazwy i kolejność ustawień z tabeli „Configuration Report L
 
 Zebra ZT111 drukuje puste etykiety. Drukarka czy komputer?
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie pustych etykiet wychodzących z drukarki).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/9y8Q0CE8Kow, miniatura: `miniatura.jpg` (zbliżenie pustych etykiet wychodzących z drukarki).

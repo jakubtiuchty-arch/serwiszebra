@@ -53,4 +53,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt111 wifi, zebra zt111 nie łączy się z wifi, zebra zt111 konfiguracja wifi, zebra zt111 essid, zebra zt111 network miga, zebra zt111 hasło wifi, zebra zt111 antena, drukarka zebra nie łączy się z wi-fi
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie panelu z czerwoną diodą NETWORK).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/K5W20UkfDig, miniatura: `miniatura.jpg` (zbliżenie panelu z czerwoną diodą NETWORK).

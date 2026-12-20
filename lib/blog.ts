@@ -32164,11 +32164,167 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
     excerpt: 'Kompletny przewodnik serwisowy dla drukarki przemysłowej Zebra ZT231 i ZT231R (RFID). Diagnostyka 5 diod LED, schematy naprawcze krok po kroku, kalibracja czujników, regulacja docisku głowicy, diagnostyka sieci. Cennik napraw ZT231. Bezpłatna diagnostyka przy zleceniu naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarki przemysłowej Zebra ZT231 ZT231R RFID - profesjonalna diagnostyka i naprawa z wymianą głowicy, kalibracją sensorów i naprawą sieci',
+    filmy: [
+    {
+      youtubeId: '1EoeSp42liQ',
+      tytul: 'Zebra ZT231 nie włącza się, ekran jest czarny. Co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 nie włącza się, a ekran jest czarny. Co sprawdzić po kolei: przełącznik, kabel z obu stron, gniazdko i listwę. Kiedy to już zasilacz, kabel panelu albo płyta główna.',
+      kadr: '/wideo/zt231-nie-wlacza-sie.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT231 nie włącza się, co sprawdzić po kolei (0:53).',
+    },
+    {
+      youtubeId: 'CHpF1vZdysk',
+      tytul: 'Paper Jam w Zebrze ZT231: etykieta owinęła się na wałku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 nie podaje etykiet albo pokazuje „Paper Jam”. Jak sprawdzić podawanie przyciskiem FEED, odwinąć etykietę z wałka, zetrzeć klej i założyć etykiety od nowa.',
+      kadr: '/wideo/zt231-nie-podaje-etykiet.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Paper Jam” w Zebrze ZT231, etykieta owinęła się na wałku (0:54).',
+    },
+    {
+      youtubeId: 'B1CS9Kv97tI',
+      tytul: 'Zebra ZT231 „Media Out”, a etykiety są w środku? Sprawdź czujnik i zrób kalibrację',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 świeci na czerwono i pokazuje „Media Out”, chociaż rolka jest w środku. Jak włożyć etykiety w szczelinę czujnika, ustawić prowadnicę, oczyścić czujnik, wybrać rodzaj etykiet (Label Type) i zrobić kalibrację ręczną z ekranu.',
+      kadr: '/wideo/zt231-media-out.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Media Out” w Zebrze ZT231, chociaż etykiety są w środku (0:50).',
+    },
+    {
+      youtubeId: 's7_JT560CGA',
+      tytul: 'Ribbon Out w Zebrze ZT231, chociaż taśma jest w środku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku. Jak założyć rolkę i gilzę do samej ścianki, przeciągnąć taśmę przez czujnik, skalibrować drukarkę i kiedy zmienić Print Type na Direct Thermal.',
+      kadr: '/wideo/zt231-ribbon-out.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Ribbon Out” w Zebrze ZT231, chociaż taśma jest w środku (1:00).',
+    },
+    {
+      youtubeId: '_Zlkg0byih0',
+      tytul: 'Zebra ZT231 pokazuje Head Open, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 pokazuje „Head Open”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą, jak mocno opuścić dźwignię i gdzie jest zaczep, który wchodzi w czujnik.',
+      kadr: '/wideo/zt231-head-open.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Head Open” w Zebrze ZT231, chociaż głowica jest zamknięta (0:49).',
+    },
+    {
+      youtubeId: 'eXKSTFo9tr8',
+      tytul: 'Head Over Temp w Zebrze ZT231: drukarka staje w połowie pracy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 staje w połowie pracy i pokazuje „Head Over Temp”. Ile miejsca zostawić wokół drukarki, jaka może być temperatura w pomieszczeniu i jak ustawić Print Speed oraz Darkness.',
+      kadr: '/wideo/zt231-head-over-temp.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Head Over Temp” w Zebrze ZT231, głowica jest za gorąca (0:53).',
+    },
+    {
+      youtubeId: '-oMxm2Msak4',
+      tytul: 'Head Identification Failed: Zebra ZT231 nie rozpoznaje głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 pokazuje „Head Identification Failed” i nie rozpoznaje głowicy. Co zrobić po wymianie głowicy, jak sprawdzić wersję 203 albo 300 dpi i jakie błędy daje luźny kabel.',
+      kadr: '/wideo/zt231-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Head Identification Failed”, Zebra ZT231 nie rozpoznaje głowicy (0:50).',
+    },
+    {
+      youtubeId: 'QitT0IlyasA',
+      tytul: 'Cutter Error w Zebrze ZT231: jak odblokować gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 z gilotyną pokazuje „Cutter Error”. Jak bezpiecznie odblokować ostrze: odłączenie od prądu, zdjęcie osłony, czyszczenie obu ostrzy, olej silikonowy i ponowne uruchomienie.',
+      kadr: '/wideo/zt231-cutter-error.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: „Cutter Error” w Zebrze ZT231, jak odblokować gilotynę (0:54).',
+    },
+    {
+      youtubeId: '2me_pH8gJpQ',
+      tytul: 'Zebra ZT231: białe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek alkoholem izopropylowym, zrobić test przyciskiem PAUSE i rozpoznać, czy punkt głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/zt231-biale-linie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: białe linie na etykietach z Zebry ZT231, głowica brudna czy spalona (0:54).',
+    },
+    {
+      youtubeId: 'CTo13xxgCAI',
+      tytul: 'Kody kreskowe z Zebry ZT231 się nie skanują? Ustaw Darkness',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z drukarki Zebra ZT231. Jak po kreskach poznać, że druk jest za ciemny albo za jasny, ustawić Darkness i Print Speed oraz ile pustego miejsca zostawić wokół kodu.',
+      kadr: '/wideo/zt231-kody-sie-nie-skanuja.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: kody kreskowe z Zebry ZT231 się nie skanują, ustawienie Darkness (0:49).',
+    },
+    {
+      youtubeId: 'y64broOCtYs',
+      tytul: 'Zebra ZT231 drukuje blado z jednej strony? Ustaw docisk głowicy dwoma pokrętłami',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 drukuje blado z jednej strony etykiety. Które pokrętło docisku jest które, ustawienia na start dla etykiet 25, 51, 76 i od 89 mm oraz jak poprawić druk blady po lewej albo po prawej.',
+      kadr: '/wideo/zt231-docisk.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT231, ustawienia dwóch pokręteł (0:55).',
+    },
+    {
+      youtubeId: 'gArYB3VR7VI',
+      tytul: 'Etykiety uciekają na bok w Zebrze ZT231: prowadnica i docisk',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w drukarce Zebra ZT231 uciekają na bok. Jak ustawić prowadnicę, w którą stronę odrywać etykietę i które pokrętło docisku zwiększyć, gdy etykiety jadą w lewo albo w prawo.',
+      kadr: '/wideo/zt231-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: etykiety uciekają na bok w Zebrze ZT231, prowadnica i docisk (0:48).',
+    },
+    {
+      youtubeId: 'rbK9idXY3io',
+      tytul: 'Zebra ZT231 zostawia ukośne kreski na etykietach? Marszczy się taśma barwiąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 zostawia na etykietach cienkie, ukośne kreski, bo marszczy się taśma barwiąca. Jak założyć taśmę od nowa, ustawić napięcie na obu trzpieniach, dobrać Darkness, prowadnicę i docisk głowicy.',
+      kadr: '/wideo/zt231-kreski.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: ukośne kreski na etykietach z Zebry ZT231, marszczy się taśma barwiąca (0:56).',
+    },
+    {
+      youtubeId: 'yvwduAWSvhs',
+      tytul: 'Zebra ZT231 pomija co drugą etykietę? Kalibracja czujnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 pomija co drugą etykietę albo drukuje na przerwie. Kalibracja ręczna z ekranu krok po kroku: Label Type, Manual Calibration, sam podkład w czujniku, a potem etykieta.',
+      kadr: '/wideo/zt231-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT231 pomija co drugą etykietę, kalibracja ręczna z ekranu (0:56).',
+    },
+    {
+      youtubeId: 'GS_LtKlWaas',
+      tytul: 'Zebra ZT231 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 nie ma sieci i pokazuje adres IP 0.0.0.0. Co znaczy zgaszona i czerwona dioda NETWORK, jak sprawdzić kabel i port, zrobić Reset Network i wpisać stały adres.',
+      kadr: '/wideo/zt231-brak-sieci.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT231 nie ma sieci i pokazuje adres IP 0.0.0.0 (0:58).',
+    },
+    {
+      youtubeId: 'kdZZLiCzcyg',
+      tytul: 'Zebra ZT231 nie łączy się z Wi-Fi? Sprawdź kolor diody NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231 nie łączy się z Wi-Fi. Co znaczy dioda NETWORK, która miga na czerwono, żółto albo zielono, jak sprawdzić nazwę sieci (ESSID), hasło i antenę i dlaczego na końcu trzeba wybrać Reset Network.',
+      kadr: '/wideo/zt231-wifi.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT231 nie łączy się z Wi-Fi, kolory diody NETWORK (0:54).',
+    },
+    {
+      youtubeId: 'M2BpJZ5DjU0',
+      tytul: 'Zebra ZT231R drukuje VOID na każdej etykiecie. Kalibracja RFID',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231R drukuje „VOID” na każdej etykiecie, bo nie zapisuje chipa RFID. Jakie etykiety wybrać (Gen 2), jak skalibrować drukarkę, uruchomić RFID Calibrate i sprawdzić wynik w RFID Test.',
+      kadr: '/wideo/zt231r-rfid-void.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT231R drukuje VOID na etykietach, kalibracja RFID (0:57).',
+    },
+    ],
     author: {
       name: 'Krzysztof Wójcik',
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-08',
+    updatedAt: '2026-12-20', // 17 filmów o usterkach ZT231 i ZT231R
     readingTime: 22,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -32252,6 +32408,8 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
 
 **Zebra ZT231** to przemysłowa drukarka etykiet z kolorowym wyświetlaczem dotykowym, następca popularnego modelu ZT230. Wariant **ZT231R** oferuje dodatkowo kodowanie tagów **RFID UHF**. Ten przewodnik serwisowy — oparty na oficjalnej instrukcji serwisowej Zebra (P1127978-01EN) — pomoże Ci zdiagnozować i naprawić najczęstsze problemy.
 
+Pod opisami usterek są krótkie filmy. Wszystkie znajdziesz też na [playliście o Zebrze ZT231 i ZT231R](https://www.youtube.com/playlist?list=PLZpT6dgPT2zY).
+
 ---
 
 ## Diagnostyka diod LED — 5 wskaźników
@@ -32313,6 +32471,8 @@ DRUKARKA NIE WŁĄCZA SIĘ
 └─ NIE → Wymień płytę główną MLB (P1123335-020)
 \`\`\`
 
+{{film:1EoeSp42liQ}}
+
 ### 2. Drukarka nie podaje etykiet (Label Will Not Feed)
 
 \`\`\`
@@ -32334,6 +32494,8 @@ DRUKARKA NIE PODAJE ETYKIET
 │     │           Wymień MLB (P1123335-020)
 │     └─────────── Wymień zasilacz (P1123335-022)
 \`\`\`
+
+{{film:CHpF1vZdysk}}
 
 ### 3. Uporczywy błąd MEDIA OUT
 
@@ -32359,6 +32521,8 @@ UPORCZYWY BŁĄD MEDIA OUT
 │
 └─ NIE → Wymień płytę główną MLB (P1123335-020) i skalibruj
 \`\`\`
+
+{{film:B1CS9Kv97tI}}
 
 ### 4. Uporczywy błąd RIBBON IN/OUT
 
@@ -32386,6 +32550,8 @@ UPORCZYWY BŁĄD RIBBON IN/OUT
 └─ NIE → Wymień MLB (P1123335-020) i skalibruj
 \`\`\`
 
+{{film:s7_JT560CGA}}
+
 ### 5. Błąd HEAD OPEN (głowica otwarta)
 
 \`\`\`
@@ -32404,6 +32570,8 @@ BŁĄD OTWARCIA GŁOWICY (HEAD OPEN)
 │
 └─ Wymień płytę główną MLB (P1123335-020)
 \`\`\`
+
+{{film:_Zlkg0byih0}}
 
 ### 6. Błędy głowicy drukującej
 
@@ -32426,6 +32594,14 @@ BŁĄD GŁOWICY
 └─ NIE → Wymień płytę główną MLB (P1123335-020)
 \`\`\`
 
+**Head Over Temp:** głowica jest za gorąca i drukarka robi przerwę.
+
+{{film:eXKSTFo9tr8}}
+
+**Head Identification Failed:** drukarka nie rozpoznaje głowicy.
+
+{{film:-oMxm2Msak4}}
+
 ### 7. Błąd gilotyny (Cutter Error)
 
 \`\`\`
@@ -32445,6 +32621,8 @@ BŁĄD GILOTYNY (CUTTER)
 │
 └─ NIE → Wymień moduł gilotyny (P1123335-041)
 \`\`\`
+
+{{film:QitT0IlyasA}}
 
 ---
 
@@ -32472,6 +32650,10 @@ ZT231 posiada wbudowany kreator druku, który automatycznie konfiguruje i testuj
 | **Wydruk zbyt ciemny** | Za wysoka temperatura (darkness) | Zmniejsz darkness w ustawieniach |
 | **Etykieta przesunięta** | Brak kalibracji po zmianie mediów | Wykonaj kalibrację (Auto Cal lub Manual) |
 
+**Białe linie na etykietach:** najpierw wyczyść głowicę, potem sprawdź, czy linia zniknęła.
+
+{{film:2me_pH8gJpQ}}
+
 ### Ocena jakości kodów kreskowych
 
 | Wygląd | Diagnoza |
@@ -32481,6 +32663,10 @@ ZT231 posiada wbudowany kreator druku, który automatycznie konfiguruje i testuj
 | **In-spec** — równe kreski, czyste spacje | Idealny wydruk |
 | **Lekko jasne** — kody OK, drobne znaki nieostre | Akceptowalne dla większości zastosowań |
 | **Zbyt jasne** — niekompletne kreski, nieczytelne | Zwiększ darkness lub zmniejsz prędkość |
+
+**Skaner nie czyta kodów:** porównaj kreski z tabelą i ustaw Darkness.
+
+{{film:CTo13xxgCAI}}
 
 ---
 
@@ -32508,6 +32694,14 @@ ZT231 posiada **dwa pokrętła regulacji docisku** głowicy: **wewnętrzne** (in
 
 > **Zasada:** Używaj najniższego docisku dającego dobrą jakość druku. Zbyt silny docisk przyspiesza zużycie głowicy.
 
+**Druk blady z jednej strony:** które pokrętło jest które i od czego zacząć.
+
+{{film:y64broOCtYs}}
+
+**Etykiety uciekają na bok:** najpierw prowadnica, potem docisk.
+
+{{film:gArYB3VR7VI}}
+
 ### Regulacja pozycji wałka dociskowego
 
 Jeśli wydruk jest nierówny mimo prawidłowego docisku:
@@ -32532,6 +32726,10 @@ Wciśnij zaślepki szpul do wewnątrz aż klikną. Stosuj gdy:
 - Taśma powoduje zarysowania na początku rolki
 - Normalne napięcie powoduje zatrzymanie taśmy na końcu rolki
 - Używasz wąskiej taśmy i masz problemy z marszczeniem
+
+**Ukośne kreski na etykietach:** to znak, że taśma się marszczy.
+
+{{film:rbK9idXY3io}}
 
 ---
 
@@ -32573,6 +32771,10 @@ Ustala progi mediów bez regulacji czułości sensorów. Szybsza metoda przy dro
 15. Zamknij głowicę → **PAUSE** aby wznowić druk
 
 > **Anulowanie:** W dowolnym kroku przytrzymaj **CANCEL** na panelu sterowania.
+
+**Drukarka pomija co drugą etykietę albo drukuje na przerwie:** kalibracja ręczna na filmie.
+
+{{film:yvwduAWSvhs}}
 
 ### Profil czujników — interpretacja
 
@@ -32620,6 +32822,8 @@ BŁĄD ETHERNET
    Menu > Networks > Print: Network Info
 \`\`\`
 
+{{film:GS_LtKlWaas}}
+
 ### Problemy z WiFi (serwer druku bezprzewodowy)
 
 \`\`\`
@@ -32646,6 +32850,8 @@ BŁĄD WIFI
    adres IP (DHCP vs. static)
 \`\`\`
 
+{{film:kdZZLiCzcyg}}
+
 ---
 
 ## RFID — diagnostyka i rozwiązywanie problemów ZT231R
@@ -32660,6 +32866,10 @@ Model **ZT231R** posiada wbudowany moduł RFID UHF do kodowania tagów na etykie
 | Odczyt nieudany po zakodowaniu | Niezgodny typ tagu | Użyj tagów UHF Gen2 kompatybilnych z ZT231R |
 | Etykiety RFID unieważnione (void) | Za dużo błędów kodowania | Sprawdź ustawienia powtórzeń RFID w menu drukarki |
 | Brak komunikacji z modułem | Kabel RFID | Sprawdź kable elektroniki (P1123335-028) |
+
+**VOID na każdej etykiecie:** drukarka nie zapisała chipa.
+
+{{film:M2BpJZ5DjU0}}
 
 ### Części zamienne RFID (dotyczy tylko ZT231R)
 
@@ -33001,12 +33211,194 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
     excerpt: 'Kompletny przewodnik serwisowy drukarki przemysłowej Zebra ZT111. Diagnostyka 5 diod LED, 9 schematów naprawczych krok po kroku, kalibracja czujników, regulacja docisku głowicy, konserwacja i części zamienne. Cennik napraw ZT111, diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarki przemysłowej Zebra ZT111 — profesjonalna diagnostyka i naprawa z wymianą głowicy, kalibracją czujników i konserwacją',
+    filmy: [
+    {
+      youtubeId: 'FLHzIUPf6FE',
+      tytul: 'Zebra ZT111 świeci na czerwono i nie drukuje? Co znaczą diody',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie drukuje i świeci na czerwono. Jak po drugiej zapalonej diodzie poznać brak etykiet, brak taśmy albo otwartą głowicę oraz jak skalibrować drukarkę przyciskami PAUSE i CANCEL.',
+      kadr: '/wideo/zt111-dioda.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: czerwona dioda w Zebrze ZT111, co znaczą STATUS, SUPPLIES i PAUSE (1:01).',
+    },
+    {
+      youtubeId: 'IXG6TicpRZw',
+      tytul: 'Zebra ZT111 świeci na czerwono i na żółto: głowica jest otwarta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 świeci na czerwono i na żółto, bo głowica jest otwarta. Co wyjąć spod głowicy, jak mocno opuścić dźwignię i gdzie jest zaczep, który wchodzi w czujnik.',
+      kadr: '/wideo/zt111-glowica-otwarta.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: otwarta głowica w Zebrze ZT111, STATUS na czerwono i PAUSE na żółto (0:48).',
+    },
+    {
+      youtubeId: 'e3aTBmwfPtQ',
+      tytul: 'Zebra ZT111 staje i świeci na żółto: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 staje i świeci na żółto, bo głowica jest za gorąca. Ile miejsca zostawić wokół drukarki, jaka może być temperatura w pomieszczeniu, gdzie zwolnić drukowanie i co znaczy żółty STATUS, który miga.',
+      kadr: '/wideo/zt111-zolta-dioda.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: żółty STATUS w Zebrze ZT111, głowica jest za gorąca (0:53).',
+    },
+    {
+      youtubeId: 'OpWwWsQjO38',
+      tytul: 'Zebra ZT111: STATUS miga na czerwono. Problem z głowicą',
+      opis: 'Animowany poradnik serwis-zebry.pl: W drukarce Zebra ZT111 STATUS miga na czerwono, bo drukarka nie odczytuje głowicy. Co znaczą trzy czerwone diody, jak sprawdzić wersję 203 albo 300 dpi i kiedy winny jest kabel.',
+      kadr: '/wideo/zt111-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT41S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: STATUS miga na czerwono w Zebrze ZT111, problem z głowicą (0:41).',
+    },
+    {
+      youtubeId: 'rXfJKsxtggw',
+      tytul: 'Zebra ZT111 nie włącza się i nie świeci żadna dioda',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie włącza się i nie świeci żadna dioda. Co sprawdzić po kolei: przełącznik, kabel z obu stron, gniazdko i listwę. Kiedy to już zasilacz, kabel panelu albo płyta główna.',
+      kadr: '/wideo/zt111-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie włącza się, co sprawdzić po kolei (0:54).',
+    },
+    {
+      youtubeId: '9y8Q0CE8Kow',
+      tytul: 'Zebra ZT111 drukuje puste etykiety. Drukarka czy komputer?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 wysuwa puste etykiety. Test bez komputera przyciskiem CANCEL, który pokazuje, czy błąd jest w drukarce, czy w komputerze, oraz jak poznać etykietę termiczną i założyć taśmę barwiącą.',
+      kadr: '/wideo/zt111-puste-etykiety.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: puste etykiety z Zebry ZT111, test bez komputera (0:54).',
+    },
+    {
+      youtubeId: 'BTDPhR_qLZw',
+      tytul: 'Zebra ZT111 nie widzi etykiet: świecą STATUS i SUPPLIES',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie widzi etykiet: STATUS i SUPPLIES świecą na czerwono bez przerwy. Jak wsunąć etykiety w czujnik, ustawić prowadnicę, usunąć kurz i zrobić kalibrację przyciskami.',
+      kadr: '/wideo/zt111-nie-widzi-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie widzi etykiet, świecą STATUS i SUPPLIES (0:56).',
+    },
+    {
+      youtubeId: 'w5yKsqpJC0s',
+      tytul: 'Zebra ZT111 nie podaje etykiet, chociaż wałek się kręci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie podaje etykiet, chociaż wałek się kręci. Jak sprawdzić podawanie przyciskiem FEED, odwinąć etykietę z wałka, zetrzeć klej i założyć etykiety od nowa.',
+      kadr: '/wideo/zt111-nie-podaje-etykiet.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie podaje etykiet, etykieta owinęła się na wałku (0:52).',
+    },
+    {
+      youtubeId: 'vRyAlvlsqqk',
+      tytul: 'Biała linia na każdej etykiecie z Zebry ZT111? Wyczyść głowicę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek alkoholem izopropylowym, zrobić test przyciskiem PAUSE i rozpoznać spalony punkt głowicy.',
+      kadr: '/wideo/zt111-biale-linie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: białe linie na etykietach z Zebry ZT111, czyszczenie głowicy (0:54).',
+    },
+    {
+      youtubeId: 'kG--OJ2ikpw',
+      tytul: 'Skaner nie czyta kodów z Zebry ZT111? Druk za ciemny lub za jasny',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z drukarki Zebra ZT111. Jak po kreskach poznać, że druk jest za ciemny albo za jasny, wydrukować serię testową przyciskiem FEED i wpisać poprawkę temperatury w sterowniku.',
+      kadr: '/wideo/zt111-kody-sie-nie-skanuja.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: skaner nie czyta kodów z Zebry ZT111, test przyciskiem FEED (0:49).',
+    },
+    {
+      youtubeId: 'uSkv01mafhs',
+      tytul: 'Zebra ZT111 nie tnie etykiet? Czyszczenie gilotyny',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 z gilotyną świeci na czerwono i nie tnie etykiet. Jak bezpiecznie wyczyścić ostrza: odłączenie od prądu, zdjęcie osłony, alkohol izopropylowy, olej silikonowy i ponowne uruchomienie.',
+      kadr: '/wideo/zt111-gilotyna.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie tnie etykiet, czyszczenie gilotyny (0:55).',
+    },
+    {
+      youtubeId: 'yLkuLz5e940',
+      tytul: 'Zebra ZT111 nie odkleja etykiet od podkładu. Co wyczyścić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie odkleja etykiet od podkładu. Jak otworzyć klapkę odklejaka, wyczyścić wałek i listwę, przełożyć podkład i zamknąć klapkę.',
+      kadr: '/wideo/zt111-nie-odkleja-etykiet.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie odkleja etykiet od podkładu, co wyczyścić (0:51).',
+    },
+    {
+      youtubeId: 'Ub_bOPA2Vic',
+      tytul: 'Komputer nie widzi drukarki Zebra ZT111? Kabel USB i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZT111. Jak sprawdzić samą drukarkę, kabel USB i sterownik oraz co mówi dioda DATA, gdy wysyłasz etykietę.',
+      kadr: '/wideo/zt111-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: komputer nie widzi drukarki Zebra ZT111, kabel USB i sterownik (0:56).',
+    },
+    {
+      youtubeId: '2OLhlsPdWdg',
+      tytul: 'Zebra ZT111 nie widzi taśmy barwiącej: SUPPLIES miga na czerwono',
+      opis: 'Animowany poradnik serwis-zebry.pl: W drukarce Zebra ZT111 SUPPLIES miga na czerwono, chociaż taśma barwiąca jest w środku. Jak założyć rolkę i gilzę, przeciągnąć taśmę przez czujnik, zrobić kalibrację i co znaczy SUPPLIES migająca na żółto.',
+      kadr: '/wideo/zt111-nie-widzi-tasmy.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 nie widzi taśmy barwiącej, SUPPLIES miga na czerwono (1:01).',
+    },
+    {
+      youtubeId: 'FNxWtbURPvU',
+      tytul: 'Zebry ZT111 nie widać w sieci? Reset sieci i wydruk adresu IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Drukarki Zebra ZT111 nie widać w sieci. Co znaczy zgaszona i czerwona dioda NETWORK, jak sprawdzić kabel i port, zresetować ustawienia sieci i wydrukować adres IP przyciskami.',
+      kadr: '/wideo/zt111-brak-sieci.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebry ZT111 nie widać w sieci, reset i wydruk adresu IP (0:56).',
+    },
+    {
+      youtubeId: 'K5W20UkfDig',
+      tytul: 'Zebra ZT111 bez Wi-Fi: co znaczy migająca dioda NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 nie łączy się z Wi-Fi. Co znaczy dioda NETWORK, która miga na czerwono, żółto albo zielono, jak sprawdzić nazwę sieci (ESSID), hasło i antenę i jak zmienić ustawienia z komputera.',
+      kadr: '/wideo/zt111-wifi.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 bez Wi-Fi, co znaczy migająca dioda NETWORK (0:54).',
+    },
+    {
+      youtubeId: 'jE2GddnXq-w',
+      tytul: 'Zebra ZT111 drukuje na przerwie między etykietami. Kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 pomija co drugą etykietę albo drukuje na przerwie między etykietami. Kalibracja przyciskami PAUSE i CANCEL krok po kroku, czyszczenie wałka i wymagana przerwa między etykietami.',
+      kadr: '/wideo/zt111-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: Zebra ZT111 drukuje na przerwie między etykietami, kalibracja przyciskami (0:56).',
+    },
+    {
+      youtubeId: 'dpN-6Me3dKc',
+      tytul: 'Zebra ZT111: etykiety jadą w lewo albo w prawo. Co ustawić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w drukarce Zebra ZT111 jadą w lewo albo w prawo. Jak ustawić prowadnicę, w którą stronę odrywać etykietę i które pokrętło docisku zwiększyć.',
+      kadr: '/wideo/zt111-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: etykiety jadą w lewo albo w prawo w Zebrze ZT111, prowadnica i docisk (0:48).',
+    },
+    {
+      youtubeId: 'z1OoFyh2lJE',
+      tytul: 'Blady wydruk po lewej albo po prawej stronie w Zebrze ZT111',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 drukuje blado z jednej strony etykiety. Które pokrętło docisku jest które, jak je ustawić na start dla szerokich i wąskich etykiet i co zrobić, gdy blado jest po lewej albo po prawej.',
+      kadr: '/wideo/zt111-blado-z-jednej-strony.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT111, gdy druk jest blady z jednej strony (0:57).',
+    },
+    {
+      youtubeId: 'xKFd-mGvT08',
+      tytul: 'Taśma marszczy się w Zebrze ZT111 i zostawia ukośne kreski',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT111 zostawia na etykietach cienkie, ukośne kreski, bo marszczy się taśma barwiąca. Jak założyć taśmę od nowa, ustawić końcówki obu trzpieni, temperaturę druku w sterowniku, prowadnicę i docisk.',
+      kadr: '/wideo/zt111-ukosne-kreski.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-20T18:00:00+01:00',
+      podpis: 'Film: ukośne kreski na etykietach z Zebry ZT111, marszczy się taśma barwiąca (0:57).',
+    },
+    ],
     author: {
       name: 'Krzysztof Wójcik',
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-08',
-    updatedAt: '2026-12-20', // diagnostyka w cenie naprawy; prędkości, napięcie taśmy i przyciski według instrukcji Zebry
+    updatedAt: '2026-12-20', // diagnostyka w cenie naprawy; prędkości, napięcie taśmy i przyciski według instrukcji Zebry; 20 filmów o usterkach
     readingTime: 20,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -33094,6 +33486,8 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
 
 **Zebra ZT111** to ekonomiczna drukarka przemysłowa z rodziny ZT100 Series — następca popularnego modelu **ZT220**. Mimo przystępnej ceny oferuje ten sam mechanizm druku co droższa ZT231, rozdzielczość **203 lub 300 dpi** i prędkość do **254 mm/s (10 cali/s)** w wersji 203 dpi oraz do **152 mm/s (6 cali/s)** w wersji 300 dpi. Panel sterowania to **3 przyciski fizyczne** (PAUSE, FEED, CANCEL) oraz **5 diod LED** — bez wyświetlacza LCD.
 
+Pod opisami usterek są krótkie filmy. Wszystkie znajdziesz też na [playliście o Zebrze ZT111](https://www.youtube.com/playlist?list=PLdayyLOF9BRA).
+
 ---
 
 ## Panel sterowania — 3 przyciski i 5 diod LED
@@ -33142,6 +33536,22 @@ Nad przyciskami znajduje się **5 diod LED**: STATUS, PAUSE, DATA, SUPPLIES i NE
 | 🔴 Migająca czerwona | — | 🛑 Nie można odczytać rozdzielczości głowicy |
 | 🔴 Czerwona | PAUSE 🔴 + DATA 🔴 | 🛑 Zainstalowano nieoryginalną głowicę — wymień na oryginalną Zebra |
 
+**Czerwona dioda i brak wydruku:** co mówi druga zapalona dioda.
+
+{{film:FLHzIUPf6FE}}
+
+**STATUS na czerwono i PAUSE na żółto:** głowica jest otwarta.
+
+{{film:IXG6TicpRZw}}
+
+**STATUS na żółto:** głowica jest za gorąca.
+
+{{film:e3aTBmwfPtQ}}
+
+**STATUS miga na czerwono:** drukarka nie może odczytać, jaka to głowica.
+
+{{film:OpWwWsQjO38}}
+
 ### Dioda PAUSE
 
 | Stan | Znaczenie |
@@ -33181,6 +33591,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 5. Wymień **kable elektroniki** (P/N P1123335-028)
 6. Wymień **płytę główną MLB** (P/N P1123335-021)
 
+{{film:rXfJKsxtggw}}
+
 ### Schemat 2: Drukarka nie drukuje lub drukuje puste etykiety
 
 1. Sprawdź, czy media są **prawidłowo załadowane** i przechodzą przez czujnik mediów
@@ -33191,6 +33603,18 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 6. Sprawdź ustawienie **typu mediów** (ciągłe vs z przerwami vs z czarną linią)
 7. Wymień **czujnik mediów** (P/N P1123335-030) jeśli profil nie pokazuje żadnych zmian
 8. Wymień **głowicę drukującą** jeśli etykieta konfiguracyjna ma białe linie
+
+**Puste etykiety:** test bez komputera.
+
+{{film:9y8Q0CE8Kow}}
+
+**Drukarka nie widzi etykiet:** STATUS i SUPPLIES świecą na czerwono.
+
+{{film:BTDPhR_qLZw}}
+
+**Wałek się kręci, a etykieta stoi:** coś blokuje jej drogę.
+
+{{film:w5yKsqpJC0s}}
 
 ### Schemat 3: Słaba jakość wydruku
 
@@ -33203,6 +33627,14 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 7. Wykonaj test **PAUSE** (PAUSE przy włączaniu) — sprawdź wydruk pod kątem brakujących linii
 8. Jeśli brakuje linii — wymień **głowicę drukującą** (P/N P1123335-012 dla 203 dpi / P1123335-013 dla 300 dpi)
 
+**Białe linie na etykietach:** czyszczenie głowicy krok po kroku.
+
+{{film:vRyAlvlsqqk}}
+
+**Skaner nie czyta kodów:** druk jest za ciemny albo za jasny.
+
+{{film:kG--OJ2ikpw}}
+
 ### Schemat 4: Problemy z gilotyną (opcja Cutter)
 
 1. Sprawdź, czy media są prawidłowo poprowadzone przez moduł gilotyny
@@ -33211,6 +33643,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 4. **Nasmaruj** ostrze olejem silikonowym lub PTFE
 5. Sprawdź, czy gilotyna jest odpowiednio zamocowana (**śruba mocująca** i podkładka)
 6. Wymień **moduł gilotyny** (P/N P1123335-041) jeśli nadal nie tnie prawidłowo
+
+{{film:uSkv01mafhs}}
 
 ### Schemat 5: Problemy z odrywaniem/odklejaniem (opcja Peel)
 
@@ -33221,6 +33655,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 5. Sprawdź **czujnik etykiety** (Take Label Sensor) — jeśli nie wykrywa pobrania etykiety
 6. Wymień **czujnik etykiety** (P/N P1123335-033) lub **moduł odklejania** (P/N P1123335-042)
 
+{{film:yLkuLz5e940}}
+
 ### Schemat 6: Problemy z komunikacją (host → drukarka)
 
 1. Sprawdź **kable połączeniowe** (USB, RS-232, Ethernet)
@@ -33230,6 +33666,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 5. Sprawdź, czy drukarka nie jest w **trybie pauzy**
 6. Wymień **kabel komunikacyjny** lub wypróbuj **inny port/interfejs**
 
+{{film:Ub_bOPA2Vic}}
+
 ### Schemat 7: Problemy z taśmą (ribbon)
 
 1. Sprawdź, czy taśma jest **prawidłowo załadowana** — strona powleczona tuszem musi być skierowana do etykiet
@@ -33238,6 +33676,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 4. Sprawdź **czujnik taśmy** (Ribbon Sensor) — wydrukuj profil czujnika (\`~JG\`) i zweryfikuj odczyty
 5. Jeśli czujnik taśmy nie wykrywa taśmy mimo jej obecności — **wyczyść czujnik taśmy** dmuchnięciem sprężonym powietrzem
 6. Wymień **czujnik taśmy** (P/N P1123335-031) jeśli problem się powtarza
+
+{{film:2OLhlsPdWdg}}
 
 ### Schemat 8: Błędy sieci Ethernet
 
@@ -33249,6 +33689,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 6. Sprawdź, czy adres IP nie jest w konflikcie z innym urządzeniem w sieci
 7. Wymień **kartę Ethernet** (P/N P1123335-035) jeśli dioda NETWORK nie reaguje
 
+{{film:FNxWtbURPvU}}
+
 ### Schemat 9: Błędy sieci WiFi (opcjonalny moduł bezprzewodowy)
 
 1. Sprawdź, czy drukarka rozpoznaje **moduł WiFi** — dioda NETWORK powinna migać po włączeniu
@@ -33257,6 +33699,8 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 4. **Zresetuj konfigurację WiFi** — przywróć ustawienia domyślne modułu i skonfiguruj ponownie sieć bezprzewodową
 5. Sprawdź **siłę sygnału** — NETWORK migająca zielona = słaby sygnał, przenieś drukarkę bliżej punktu dostępowego
 6. Jeśli moduł WiFi nie łączy się po rekonfiguracji — wymień **moduł WiFi** (P/N P1083320-037A/B/C w zależności od regionu)
+
+{{film:K5W20UkfDig}}
 
 ---
 
@@ -33293,6 +33737,10 @@ Ustaw parametr **POWER UP ACTION** lub **HEAD CLOSE ACTION** na jedną z opcji:
 14. Naciśnij **PAUSE** ponownie — drukarka wznawia pracę
 15. Naciśnij **FEED** — sprawdź czy etykieta podaje się na właściwą pozycję
 
+**Drukarka pomija co drugą etykietę albo drukuje na przerwie:** ta sama kalibracja na filmie.
+
+{{film:jE2GddnXq-w}}
+
 ---
 
 ## Regulacja docisku głowicy
@@ -33320,6 +33768,14 @@ ZT111 (podobnie jak ZT231) posiada **dwa pokrętła regulacji docisku** — wewn
 - Wydruk za jasny **po lewej stronie** → zwiększ **wewnętrzne** pokrętło
 - Wydruk za jasny **po prawej stronie** → zwiększ **zewnętrzne** pokrętło
 
+**Etykiety jadą w lewo albo w prawo:** najpierw prowadnica, potem docisk.
+
+{{film:dpN-6Me3dKc}}
+
+**Druk blady z jednej strony:** które pokrętło jest które i od czego zacząć.
+
+{{film:z1OoFyh2lJE}}
+
 ---
 
 ## Regulacja napięcia taśmy
@@ -33334,6 +33790,10 @@ Napięcie taśmy ustawia się ręcznie, **końcówkami szpul** — nie ma na to 
 **Obie szpule muszą mieć to samo ustawienie.**
 
 > 💡 Taśma się marszczy? Najpierw załóż ją jeszcze raz, potem sprawdź temperaturę druku (darkness) i [docisk głowicy](#regulacja-docisku-glowicy). Instrukcja Zebry wskazuje te przyczyny, a nie samo napięcie.
+
+**Ukośne kreski na etykietach:** to znak, że taśma się marszczy.
+
+{{film:xKFd-mGvT08}}
 
 ---
 

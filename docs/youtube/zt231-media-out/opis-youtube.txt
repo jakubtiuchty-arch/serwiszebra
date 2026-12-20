@@ -6,7 +6,7 @@ Co zrobić po kolei:
 3. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
 4. Wydmuchaj kurz z czujnika sprężonym powietrzem albo usuń go miękkim pędzelkiem.
 5. Na ekranie drukarki sprawdź rodzaj etykiet (Label Type): ciągłe (Continuous), z przerwami (Gap/Notch) albo z czarnym znacznikiem (Mark).
-6. Zrób kalibrację ręczną: Print > Sensors > Manual Calibration. Drukarka pokaże kolejne kroki.
+6. Zrób kalibrację ręczną: Print → Sensors → Manual Calibration. Drukarka pokaże kolejne kroki.
 7. Naciśnij PAUSE i drukuj.
 
 ⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.

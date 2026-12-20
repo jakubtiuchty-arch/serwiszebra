@@ -53,4 +53,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt111 nie widać w sieci, zebra zt111 adres ip, zebra zt111 reset sieci, zebra zt111 network, zebra zt111 dioda network, jak sprawdzić ip drukarki zebra, zebra zt111 protected mode, zebra zt111 konfiguracja sieci
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie gniazda Ethernet i wyjętego kabla).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/FNxWtbURPvU, miniatura: `miniatura.jpg` (zbliżenie gniazda Ethernet i wyjętego kabla).

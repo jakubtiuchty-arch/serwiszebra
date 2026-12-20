@@ -49,4 +49,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 **Tagi:** zebra zt231, zebra zt231 blady wydruk, zebra drukuje blado, zebra blady druk z jednej strony, docisk głowicy zebra, regulacja docisku głowicy zt231, zt231 ustawienie głowicy, drukarka etykiet blady wydruk, nierówny wydruk etykiet, zt231r, serwis drukarek zebra, naprawa zebra zt231
 
 **Poprawka napisów:** 19.12.2026 Jakub: „Napis bardzo słabo wyszedł. Popraw i zwracaj na to uwagę” (ucięta „1” w „ZT231”). W tym filmie „BLADO” ma czytelne „B”, a „RÓWNO” jest mniej zasłonięte.
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie pokręteł docisku i bladej etykiety).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/y64broOCtYs, miniatura: `miniatura.jpg` (zbliżenie pokręteł docisku i bladej etykiety).

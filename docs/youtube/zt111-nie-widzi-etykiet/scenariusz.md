@@ -42,4 +42,4 @@
 
 `tytul.txt`. Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie czujnika, wiązka obok etykiet).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/BTDPhR_qLZw, miniatura: `miniatura.jpg` (zbliżenie czujnika, wiązka obok etykiet).

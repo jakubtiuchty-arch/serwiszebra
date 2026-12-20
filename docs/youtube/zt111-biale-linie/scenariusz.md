@@ -50,4 +50,4 @@ Obraz w scenach:
 
 Uproszczenie w obrazie: punkty głowicy pokazane schematycznie (w rzeczywistości 8 na milimetr przy 203 dpi i 12 przy 300 dpi).
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie listwy głowicy ze spalonym punktem).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/vRyAlvlsqqk, miniatura: `miniatura.jpg` (zbliżenie listwy głowicy ze spalonym punktem).

@@ -42,4 +42,4 @@
 
 `tytul.txt`. Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie pokręteł docisku i etykiety bladej z jednej strony).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/z1OoFyh2lJE, miniatura: `miniatura.jpg` (zbliżenie pokręteł docisku i etykiety bladej z jednej strony).

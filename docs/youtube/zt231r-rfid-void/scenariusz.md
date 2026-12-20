@@ -41,4 +41,4 @@
 - lista pozycji w menu RFID to nazwy ustawień drukarek Zebra, bez wartości; kolejność warto porównać z prawdziwą ZT231R,
 - ekran pokazuje ikony zwykłej ZT231; model drukarki nie ma napisu ZT231R.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiety z nadrukiem VOID).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/M2BpJZ5DjU0, miniatura: `miniatura.jpg` (zbliżenie etykiety z nadrukiem VOID).

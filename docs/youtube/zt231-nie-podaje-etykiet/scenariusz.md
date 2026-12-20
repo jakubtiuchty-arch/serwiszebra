@@ -52,4 +52,4 @@ Paper Jam w Zebrze ZT231: etykieta owinęła się na wałku
 
 **Tagi:** zebra zt231 paper jam, zebra zt231 nie podaje etykiet, zebra zt231 etykieta owinęła się na wałku, zebra zt231 zacięcie etykiet, zebra zt231 feed, zt231 czyszczenie wałka, paper jam zebra
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiety owiniętej na wałku). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/CHpF1vZdysk, miniatura: `miniatura.jpg` (zbliżenie etykiety owiniętej na wałku). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.

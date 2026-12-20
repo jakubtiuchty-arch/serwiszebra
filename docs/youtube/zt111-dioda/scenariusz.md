@@ -45,4 +45,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt111, zebra zt111 czerwona dioda, zebra zt111 nie drukuje, zt111 status czerwony, zt111 supplies, zt111 kalibracja, zebra zt111 kalibracja etykiet, diody zebra zt111, drukarka etykiet świeci na czerwono, serwis drukarek zebra, naprawa zebra zt111
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie panelu z diodami).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/FLHzIUPf6FE, miniatura: `miniatura.jpg` (zbliżenie panelu z diodami).

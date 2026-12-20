@@ -47,4 +47,4 @@ zebra zt111 gilotyna, zebra zt111 nie tnie etykiet, zebra zt111 obcinak, zebra z
 
 Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny i niedociętej etykiety).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/uSkv01mafhs, miniatura: `miniatura.jpg` (zbliżenie ostrza gilotyny i niedociętej etykiety).

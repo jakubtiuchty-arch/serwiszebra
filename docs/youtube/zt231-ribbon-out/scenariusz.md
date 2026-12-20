@@ -42,4 +42,4 @@
 
 `tytul.txt`. Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie taśmy barwiącej odsuniętej od ściany drukarki).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/s7_JT560CGA, miniatura: `miniatura.jpg` (zbliżenie taśmy barwiącej odsuniętej od ściany drukarki).

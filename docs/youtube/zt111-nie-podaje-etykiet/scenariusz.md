@@ -50,4 +50,4 @@ Zebra ZT111 nie podaje etykiet, chociaż wałek się kręci
 
 **Tagi:** zebra zt111 nie podaje etykiet, zebra zt111 etykieta na wałku, zebra zt111 zacięte etykiety, zebra zt111 feed nie działa, zebra zt111 czyszczenie wałka, zebra zt111 wałek, jak założyć etykiety zebra zt111
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie etykiet zgniecionych w harmonijkę). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/w5yKsqpJC0s, miniatura: `miniatura.jpg` (zbliżenie etykiet zgniecionych w harmonijkę). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.

@@ -48,4 +48,4 @@ Obraz w scenach:
 
 Uproszczenie w obrazie: kolorowe warstwy na pasku grzejnym i w tle są umownym obrazem temperatury; kartony i ściana to proste bryły.
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie rozgrzanej listwy głowicy).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/eXKSTFo9tr8, miniatura: `miniatura.jpg` (zbliżenie rozgrzanej listwy głowicy).

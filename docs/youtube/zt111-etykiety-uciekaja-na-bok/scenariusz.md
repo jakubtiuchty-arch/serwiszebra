@@ -44,4 +44,4 @@ W filmie odchylenie pasa i przekrzywienie głowicy oraz wałka są większe niż
 
 Etykiety uciekają na bok w Zebrze ZT111? Prowadnica i docisk głowicy
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie krzywo idących etykiet i prowadnika).
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/dpN-6Me3dKc, miniatura: `miniatura.jpg` (zbliżenie krzywo idących etykiet i prowadnika).

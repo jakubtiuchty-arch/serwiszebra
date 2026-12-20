@@ -48,4 +48,4 @@ Zebra ZT111 świeci na czerwono i na żółto: głowica jest otwarta
 
 **Tagi:** zebra zt111 głowica otwarta, zebra zt111 status pause, zebra zt111 czerwona i żółta dioda, zebra zt111 head open, zebra zt111 dźwignia głowicy, zebra zt111 nie drukuje, zebra zt111 diody
 
-**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie podniesionej głowicy nad etykietami). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** opublikowany 20.12.2026: https://youtu.be/IXG6TicpRZw, miniatura: `miniatura.jpg` (zbliżenie podniesionej głowicy nad etykietami). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
