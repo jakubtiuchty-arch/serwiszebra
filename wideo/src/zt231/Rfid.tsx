@@ -218,10 +218,11 @@ const rfid = (B: Budowa): Koniec => {
       const q = (x: number, s: number) => naEkran(c, punkt(s, x))
       const [a1, a2, b1, b2] = [q(ET_X + 0.7, s0 + 2.1), q(ET_X + SZER - 0.7, s0 - 2.1), q(ET_X + SZER - 0.7, s0 + 2.1), q(ET_X + 0.7, s0 - 2.1)]
       const li = (a: [number, number], b: [number, number], u: number) => `M${a[0]} ${a[1]}L${lerp(a[0], b[0], u)} ${lerp(a[1], b[1], u)}`
-      return (
+      const ile = 1 - k(t, c3 - 0.2, c3 - 0.02, IN) // kreski cofają się, zanim wejdzie następna scena
+      return ile < 0.01 ? null : (
         <svg width={W} height={HH} style={{ position: 'absolute', left: 0, top: 0 }}>
-          <path d={li(a1, a2, k(t, nud - 0.06, nud + 0.1, OUT))} stroke={CZERW} strokeWidth={26} strokeLinecap="round" />
-          {t > nud + 0.06 && <path d={li(b1, b2, k(t, nud + 0.06, nud + 0.22, OUT))} stroke={CZERW} strokeWidth={26} strokeLinecap="round" />}
+          <path d={li(a1, a2, ile * k(t, nud - 0.06, nud + 0.1, OUT))} stroke={CZERW} strokeWidth={26} strokeLinecap="round" />
+          {t > nud + 0.06 && <path d={li(b1, b2, ile * k(t, nud + 0.06, nud + 0.22, OUT))} stroke={CZERW} strokeWidth={26} strokeLinecap="round" />}
         </svg>
       )
     },
