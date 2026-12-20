@@ -37,11 +37,6 @@ Nowe w modelu 3D: wersja ZT111 (bez ekranu, inny panel, zawiasy i korpus według
 - sam czerwony STATUS = błąd gilotyny (opcja), migający czerwony STATUS = drukarka nie odczytuje rozdzielczości głowicy, STATUS + PAUSE + DATA na czerwono = nieoryginalna głowica,
 - kalibracja ręczna: PAUSE + CANCEL przez 2 s, w czujniku sam podkład, zamknąć głowicę, PAUSE; etykieta z powrotem, zamknąć głowicę, PAUSE; jeszcze raz PAUSE, żeby drukować.
 
-## Do poprawy w serwisie (poza filmem)
-
-- wpis o ZT111 pisze „bezpłatna diagnostyka”, a zasada to „nic za darmo”,
-- polska instrukcja ZT111 na stronie (`lib/polish-manuals.ts`) tłumaczy czerwony STATUS jako „otwarta głowica” i podaje inną kombinację przycisków.
-
 ## Tytuł
 
 Zebra ZT111 świeci na czerwono i nie drukuje? Co znaczą diody
@@ -50,4 +45,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 
 **Tagi:** zebra zt111, zebra zt111 czerwona dioda, zebra zt111 nie drukuje, zt111 status czerwony, zt111 supplies, zt111 kalibracja, zebra zt111 kalibracja etykiet, diody zebra zt111, drukarka etykiet świeci na czerwono, serwis drukarek zebra, naprawa zebra zt111
 
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie panelu z diodami).
