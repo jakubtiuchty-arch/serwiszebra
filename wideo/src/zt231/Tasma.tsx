@@ -247,8 +247,11 @@ const tasma = (B: Budowa): Koniec => {
       const tr = trzymaj(t, HOLD, PUSC)
       d.wcisnij(0, Math.max(tr, wcis(t, K.n1), wcis(t, K.n2)))
       d.wcisnij(2, tr)
-      const b = t < HOLD ? bl(t) : 0
-      return { kadr: c, ust: t < HOLD ? czerwono({ ...cien(c), tlo: miesz('#3A0C0A', CZERW, b), kluczSila: lerp(0.5, 1.9, b), niebo: lerp(0.6, 1.5, b), otoczenie: lerp(0.28, 0.5, b) }) : jasno(cien(c)) }
+      // przytrzymanie może zacząć się w ciemnej połowie migania, więc jasne tło rozświetla się, a nie przeskakuje w jednej klatce
+      const j = k(t, HOLD - 0.1, HOLD + 0.2)
+      const b = bl(Math.min(t, HOLD - 0.1))
+      const L = (c0: number, c1: number, cj: number) => lerp(lerp(c0, c1, b), cj, j)
+      return { kadr: c, ust: czerwono({ ...cien(c), tlo: miesz(miesz('#3A0C0A', CZERW, b), TLO, j), cien: lerp(0.5, 0.36, j), kluczSila: L(0.5, 1.9, 1.7), niebo: L(0.6, 1.5, 1.5), otoczenie: L(0.28, 0.5, 0.5) }) }
     }
     B.ujecie({ od: s6, poza: poza6 })
     B.ujecie({ od: prz - 0.1, krag: { p: H.GUZ(1), dl: 0.36 }, poza: poza6 })

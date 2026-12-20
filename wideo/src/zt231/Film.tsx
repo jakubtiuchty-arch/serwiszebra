@@ -393,13 +393,16 @@ const film = (T: Tf, dane: Dane) => {
           if (n > 15) continue
           const u = n - p
           const a = Math.abs(u)
+          const kryc = clamp01(3.3 - a) * k(we, 0, 0.3)
+          if (kryc <= 0.003) continue
+          // karty biorą plansze, których nie zajmuje odlatujący ekran; inaczej znikałby w jednej klatce
           d.plansza(
-            j,
+            (j + et.length) % 7,
             n === 15 ? { e: 'koniec' } : { e: 'krok', n },
             [u * 15.5 * (1 - 0.06 * a), PLAN[1], -9 * Math.min(1, a) - 4 * a + lerp(-40, 0, we)],
             [0, -0.55 * Math.max(-1, Math.min(1, u)), 0],
             1.15,
-            clamp01(3.3 - a) * k(we, 0, 0.3)
+            kryc
           )
         }
       }

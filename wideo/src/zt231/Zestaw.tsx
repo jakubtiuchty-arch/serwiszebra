@@ -393,7 +393,10 @@ export const lotMenu = (B: Budowa, P: Plansza[], doo: number, o: { tlo?: string;
           if (n > 15) continue
           const u = n - p
           const a = Math.abs(u)
-          d.plansza(j, n === 15 ? { e: 'koniec' } : { e: 'krok', n }, [u * 15.5 * (1 - 0.06 * a), Y, -9 * Math.min(1, a) - 4 * a + lerp(-40, 0, we)], [0, -0.55 * Math.max(-1, Math.min(1, u)), 0], 1.15, clamp01(3.3 - a) * k(we, 0, 0.3))
+          const kryc = clamp01(3.3 - a) * k(we, 0, 0.3)
+          if (kryc <= 0.003) continue
+          // karty biorą plansze, których nie zajmuje odlatujący ekran; inaczej znikałby w jednej klatce
+          d.plansza((j + P.length) % 7, n === 15 ? { e: 'koniec' } : { e: 'krok', n }, [u * 15.5 * (1 - 0.06 * a), Y, -9 * Math.min(1, a) - 4 * a + lerp(-40, 0, we)], [0, -0.55 * Math.max(-1, Math.min(1, u)), 0], 1.15, kryc)
         }
       }
       const K: Kl[] = [
