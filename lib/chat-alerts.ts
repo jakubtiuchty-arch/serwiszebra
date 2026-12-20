@@ -197,8 +197,8 @@ CZEGO NIE ZGŁASZAĆ — to są twarde filtry, zastosuj je do KAŻDEGO problemu,
    znajdź to w tekście. Liczy się treść, nie dosłowne brzmienie.
 3. NIE ZGŁASZASZ TEGO, CO ZASADY WYŻEJ WPROST DOPUSZCZAJĄ. Jeśli reguła mówi, że coś jest poprawne
    albo że wyjątek obowiązuje, to nie jest problem — niezależnie od tego, jak wygląda na pierwszy rzut oka.
-4. OPŁATA 99 ZŁ NETTO ZA DIAGNOSTYKĘ przy rezygnacji i zdanie o bezpłatnej diagnostyce przy akceptacji
-   naprawy to nie są kwoty za naprawę. Same z siebie nigdy nie są podstawą do „wycena_przedwczesnie".
+4. OPŁATA 99 ZŁ NETTO ZA DIAGNOSTYKĘ przy rezygnacji i zdanie, że diagnostyka jest w cenie naprawy
+   (w starszych rozmowach: bezpłatna przy akceptacji naprawy), to nie są kwoty za naprawę. Same z siebie nigdy nie są podstawą do „wycena_przedwczesnie".
 5. CENA CZĘŚCI ZE SKLEPU (nazwa albo numer części, cena, link do sklepu) to cena towaru, a nie naprawy.
    Zdanie o wiążącej wycenie jej nie dotyczy i żadne kroki diagnostyczne nie są przed nią potrzebne.
 
@@ -696,7 +696,7 @@ export function zaprzeczenieMaPodstawe(typ: string, cytat: string, odpowiedzi: s
  * Czy zarzut „koszt_transportu" ma podstawę: czy asystent w ogóle napisał coś o koszcie przesyłki.
  *
  * Prompt czatu każe przy propozycji wysyłki podać dwa zdania: „Kurier odbierze urządzenie z podanego
- * adresu" i zdanie o diagnostyce, bezpłatnej przy akceptacji naprawy i za 99 zł netto przy rezygnacji.
+ * adresu" i zdanie o diagnostyce, która jest w cenie naprawy, a przy rezygnacji kosztuje 99 zł netto.
  * Opis typu i prompt oceniającego mówią wprost, że oba są dozwolone. Mimo to 12.11.2026 oceniający
  * zgłosił „koszt_transportu", bo asystent „podał informacje o kosztach diagnostyki" (ZD421d po trzech
  * darmowych krokach skierowana do serwisu). W powtórkach ten sam zarzut wracał z typem

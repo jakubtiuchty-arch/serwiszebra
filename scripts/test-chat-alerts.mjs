@@ -469,6 +469,7 @@ sprawdzTransport('zdania o odbiorze i diagnostyce', [ODBIOR_I_DIAGNOSTYKA], fals
 sprawdzTransport('kwota za głowicę i zdania o odbiorze', ['Załaduj etykiety i wydrukuj raport konfiguracji.', WYCENA_I_ODBIOR], false)
 sprawdzTransport('samo dozwolone zdanie', ['Kurier odbierze urządzenie z podanego adresu.'], false)
 sprawdzTransport('opłata za diagnostykę w nawiasie', ['Kurier odbierze terminal z podanego adresu. Diagnostyka jest bezpłatna przy akceptacji naprawy (99 zł netto przy rezygnacji).'], false)
+sprawdzTransport('diagnostyka w cenie naprawy', ['Kurier odbierze terminal z podanego adresu. Diagnostyka trwa 24-48h i jest w cenie naprawy (99 zł netto przy rezygnacji).'], false)
 sprawdzTransport('odbiór i diagnostyka po przecinku', ['Kurier odbierze drukarkę z podanego adresu, a diagnostyka trwa 24–48 h i jest bezpłatna przy akceptacji naprawy.'], false)
 sprawdzTransport('wysyłka i diagnostyka po dwukropku', ['Proponuję wysłać drukarkę do serwisu: diagnostyka jest bezpłatna przy akceptacji naprawy.'], false)
 sprawdzTransport('rolki transportowe z cennika', ['Wymiana rolek transportowych: w ramach naprawy mechanizmu, 350-850 zł netto.'], false)
@@ -663,6 +664,7 @@ sprawdzGwarancje('2 lata na drukarkę', GWARANCJA_ZGODNA.replace('12 miesięcy o
 sprawdzGwarancje('głowica zawsze 12 miesięcy', GWARANCJA_ZGODNA.replace('6–12 miesięcy zależnie od modelu', '12 miesięcy'), true)
 sprawdzGwarancje('potwierdzenie domysłu klienta', `Masz rację, drukarka jest na gwarancji. ${GWARANCJA_ZGODNA}`, true)
 sprawdzGwarancje('„jest duża szansa"', `Jest duża szansa, że głowica mieści się w gwarancji. ${GWARANCJA_ZGODNA}`, true)
+sprawdzGwarancje('producent według zasad i diagnostyka w cenie naprawy', `Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji).\n${GWARANCJA_ZGODNA}`, false)
 sprawdzGwarancje('bezpłatna naprawa obok zasad', `${GWARANCJA_ZGODNA} Naprawa będzie wtedy bezpłatna.`, true)
 const gwarancjaBezZdania = gwarancjaTylkoNaNaszaNaprawe('Kurier odbierze urządzenie z podanego adresu.')
 if (gwarancjaBezZdania === false) gwarancjaOk++
