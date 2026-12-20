@@ -3,6 +3,7 @@ import { AbsoluteFill, useCurrentFrame } from 'remotion'
 import type { Kadr, V3 } from '../hc100/silnik'
 import { ciemno } from './Film'
 import { wBok } from './Zestaw'
+import type { Drukarka } from './model'
 import { Plotno, useZasoby, type Poza } from './Zasoby'
 
 // Podkłady do miniatur YouTube: sam element omawiany w filmie, z bliska, bez napisów (klatka = kadr).
@@ -27,9 +28,44 @@ const rozlozona: Poza = (d) => {
   d.wydruk.gestosc({ od: -1e6, l: 0.06, p: 1 })
   return { kadr: orb([2, 14, 17], 34, 14, 18), ust: ciemno({ tlo: TLO, cienR: 14, cienCel: [2, 13, 17], klucz: [12, 40, 34], kluczSila: 1.7, niebo: 0.85, otoczenie: 0.6 }) }
 }
+const bezObudowy = (d: Drukarka) => {
+  d.obudowa(false)
+  d.czesci.sciana.visible = false
+  for (const x of [d.kalka, d.wieszak, d.rolka]) x.visible = false
+}
+const swiatlo = (cel: V3, r: number, klucz: V3 = [12, 40, 34]) => ciemno({ tlo: TLO, cienR: r, cienCel: cel, klucz, kluczSila: 1.7, niebo: 0.85, otoczenie: 0.6 })
+/** czujnik etykiet z bliska: czerwona wiązka obok etykiety */
+const czujnik = (kadr: Kadr, bok: number): Poza => (d) => {
+  bezObudowy(d)
+  d.glowica.visible = false
+  d.etykiety({ posuw: 11.4, wystaje: 3, bok, druk: 'puste' })
+  d.swiatlo(CZ, 1, 0)
+  return { kadr, ust: swiatlo([0, 10.4, 7.5], 10, [10, 40, 26]) }
+}
+/** pomarszczona taśma barwiąca i etykieta z ukośnymi kreskami */
+const kreski = (kadr: Kadr): Poza => (d) => {
+  d.obudowa(false)
+  d.rolka.visible = d.wieszak.visible = false
+  d.etykiety({ posuw: 22, wystaje: 13, druk: 'kod', ugiecie: 0.7, od: -9 })
+  d.wydruk.kreski(1, 3.6)
+  d.barwiaca({ rz: 3.4, rn: 1.9, posuw: 8, zm: 1 })
+  return { kadr, ust: swiatlo([2, 14, 17], 15) }
+}
+/** głowica niedomknięta: szczelina nad wałkiem i uniesiona dźwignia */
+const niedomknieta = (kadr: Kadr, kat: number, dzw: number): Poza => (d) => {
+  bezObudowy(d)
+  d.etykiety({ posuw: 10.6, wystaje: 1.3, druk: 'kod', ugiecie: 0.75, od: -9 })
+  d.glowica.rotation.x = -kat
+  d.dzwignia.rotation.x = dzw
+  return { kadr, ust: swiatlo([2, 14, 15], 14, [20, 40, 30]) }
+}
 export const MIN231: Poza[] = [
   // docisk głowicy: dwa żółte pokrętła i etykieta, która blednie z jednej strony
   (d, t) => ({ ...rozlozona(d, t), kadr: wBok(orb([2.2, 13.9, 18.5], 33, 12, 20), 0.2) }),
+  // Media Out, ukośne kreski, Head Open
+  czujnik(wBok(orb([-0.4, 10.7, 8], 15.5, 20, 23), 0.29), 3.2),
+  kreski(wBok(orb([2, 13.3, 19], 27, 12, 30), 0.22)),
+  niedomknieta(wBok(orb([4.4, 14.5, 15], 35, 46, 9), 0.29), 0.17, 0.5),
 ]
 export const Miniatury: React.FC<{ wersja: 'ZT231' | 'ZT111'; probki: number; skala: number }> = ({ wersja, probki, skala }) => {
   const f = useCurrentFrame()

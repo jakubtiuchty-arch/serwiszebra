@@ -47,4 +47,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 **Ocena:** 19.12.2026 Jakub: „No jest mega!!! Dawaj następny.” Styl przyjęty dla kolejnych filmów.
 **Ponowny render:** 19.12.2026 na prośbę Jakuba, z dokładnymi pokrętłami docisku z filmu `zt231-docisk`; reszta bez zmian.
 **Poprawka napisów:** 19.12.2026 Jakub: „Napis bardzo słabo wyszedł. Popraw i zwracaj na to uwagę” (ucięta „1” w „ZT231”). W tym filmie „ZT231” i „MEDIA OUT” są teraz całe i mniej zasłonięte przez drukarkę.
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie czujnika etykiet, wiązka obok taśmy).

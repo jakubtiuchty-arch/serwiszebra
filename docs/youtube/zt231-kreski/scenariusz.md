@@ -51,4 +51,4 @@ Opis: `opis-youtube.txt`. Napisy: `napisy-pl.srt`.
 **Tagi:** zebra zt231, zebra zt231 kreski na wydruku, ukośne kreski na etykietach, zebra marszczy się taśma, taśma barwiąca zebra, kalka zebra marszczy się, jak założyć taśmę zebra zt231, zebra zt231 ribbon, napięcie taśmy zt231, zt231 darkness, zt231r, serwis drukarek zebra, naprawa zebra zt231
 
 **Poprawka napisów:** 19.12.2026 Jakub: „Napis bardzo słabo wyszedł. Popraw i zwracaj na to uwagę” (ucięta „1” w „ZT231”). „ZT231” jest całe i wyżej, w „GŁADKO” litery „G” i „Ł” już się nie stykają.
-**YouTube:** nieopublikowany, miniatury jeszcze nie ma.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie pomarszczonej taśmy barwiącej i kodu z ukośnymi kreskami).

@@ -49,4 +49,4 @@ Zebra ZT231 pokazuje Head Open, chociaż głowica jest zamknięta
 
 **Tagi:** zebra zt231 head open, zebra head open, zebra zt231 głowica otwarta, zt231 dźwignia głowicy, zebra zt231 czujnik głowicy, head open po polsku, zebra zt231 nie drukuje
 
-**YouTube:** nieopublikowany. Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
+**YouTube:** nieopublikowany, miniatura: `miniatura.jpg` (zbliżenie głowicy ze szczeliną nad etykietą). Tytuł i tagi: `tytul.txt`, opis: `opis-youtube.txt`, napisy: `napisy-pl.srt`.
