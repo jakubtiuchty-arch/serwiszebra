@@ -1,5 +1,5 @@
 import React from 'react'
-import { Composition } from 'remotion'
+import { Composition, Still } from 'remotion'
 import { Film, type FilmProps } from './Film'
 import { Tc201Film, TC201_CZAS, TC201_FPS } from './tc201/Tc201Film'
 import { Tc201Reklama } from './tc201/Tc201Reklama'
@@ -10,6 +10,7 @@ import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
 import { KADRY, KADRY111, KADRYO, KADRYT, Zt111Proba, Zt231Ekrany, Zt231Opcje, Zt231Proba, Zt231Tyl } from './zt231/Proba'
 import { MIN111, MIN231, Miniatury } from './zt231/Miniatury'
+import { MINIATURY_YT, MiniaturaYT } from './MiniaturyYT'
 import { Zt231Film } from './zt231/Film'
 import { SERIA } from './zt231/Seria'
 import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
@@ -171,6 +172,9 @@ export const Root: React.FC = () => (
     <Composition id="ZT231-Tyl" component={Zt231Tyl} durationInFrames={KADRYT.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
     <Composition id="ZT231-Opcje" component={Zt231Opcje} durationInFrames={KADRYO.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
     <Composition id="ZT231-Ekrany" component={Zt231Ekrany} durationInFrames={1} fps={60} width={1920} height={1080} />
+    {MINIATURY_YT.map((m) => (
+      <Still key={m.film} id={`miniatura-${m.film}`} component={MiniaturaYT} width={1280} height={720} defaultProps={m} />
+    ))}
     <Composition id="ZT231-Miniatury" component={Miniatury} durationInFrames={MIN231.length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT231' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Miniatury" component={Miniatury} durationInFrames={MIN111.length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT111' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
