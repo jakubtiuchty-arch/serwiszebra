@@ -32998,7 +32998,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
   {
     slug: 'serwis-drukarki-zebra-zt111-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZT111 — diagnostyka, naprawa i kalibracja [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy drukarki przemysłowej Zebra ZT111. Diagnostyka 5 diod LED, 9 schematów naprawczych krok po kroku, kalibracja czujników, regulacja docisku głowicy, konserwacja i części zamienne. Cennik napraw ZT111. Bezpłatna diagnostyka przy zleceniu naprawy.',
+    excerpt: 'Kompletny przewodnik serwisowy drukarki przemysłowej Zebra ZT111. Diagnostyka 5 diod LED, 9 schematów naprawczych krok po kroku, kalibracja czujników, regulacja docisku głowicy, konserwacja i części zamienne. Cennik napraw ZT111, diagnostyka w cenie naprawy.',
     coverImage: '/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarki przemysłowej Zebra ZT111 — profesjonalna diagnostyka i naprawa z wymianą głowicy, kalibracją czujników i konserwacją',
     author: {
@@ -33006,6 +33006,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-08',
+    updatedAt: '2026-12-20', // diagnostyka w cenie naprawy; prędkości, napięcie taśmy i przyciski według instrukcji Zebry
     readingTime: 20,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -33013,7 +33014,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
     tags: ['ZT111', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT111', 'diagnostyka', 'drukarka etykiet', 'ZT220', 'kalibracja', 'etykiety logistyczne', 'Ethernet', 'WiFi', 'ZPL', 'ZT100 Series'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT111 — diagnostyka, naprawa i kalibracja [2026]',
-      metaDescription: 'Zebra ZT111 nie drukuje? Diody LED, kalibracja czujników, błędy MEDIA OUT, RIBBON OUT, HEAD OPEN. Cennik napraw. Bezpłatna diagnostyka przy zleceniu naprawy.',
+      metaDescription: 'Zebra ZT111 nie drukuje? Diody LED, kalibracja czujników, błędy MEDIA OUT, RIBBON OUT, HEAD OPEN. Cennik napraw, diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zt111', 'serwis zebra zt111', 'naprawa zebra zt111', 'naprawa zt111',
         'naprawa drukarki przemysłowej zebra', 'serwis zt111',
@@ -33049,7 +33050,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
       faqSchema: [
         {
           question: 'Drukarka Zebra ZT111 nie włącza się — co zrobić?',
-          answer: 'Sprawdź podłączenie do zasilania i pozycję włącznika. Jeśli drukarka nie reaguje: zweryfikuj kabel zasilający, upewnij się, że panel sterowania jest poprawnie podłączony, sprawdź zasilacz (P/N P1123335-023) i kable elektroniki (P/N P1123335-028). Jeśli to nie pomoże — konieczna jest wymiana zasilacza lub płyty głównej (MLB P/N P1123335-021). Diagnostyka w serwisie (bezpłatna przy zleceniu naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
+          answer: 'Sprawdź podłączenie do zasilania i pozycję włącznika. Jeśli drukarka nie reaguje: zweryfikuj kabel zasilający, upewnij się, że panel sterowania jest poprawnie podłączony, sprawdź zasilacz (P/N P1123335-023) i kable elektroniki (P/N P1123335-028). Jeśli to nie pomoże — konieczna jest wymiana zasilacza lub płyty głównej (MLB P/N P1123335-021). Diagnostyka w serwisie (w cenie naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
         },
         {
           question: 'Co oznaczają diody STATUS i SUPPLIES na drukarce Zebra ZT111?',
@@ -33061,7 +33062,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT111?',
-          answer: 'Cennik napraw ZT111: diagnostyka — bezpłatna przy zleceniu naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 700 zł, naprawa gilotyny — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Cennik napraw ZT111: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1450 zł, wymiana głowicy 300 dpi — od 1910 zł, naprawa płyty głównej — od 700 zł, naprawa gilotyny — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT111 do ustawień fabrycznych?',
@@ -33073,7 +33074,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
         },
         {
           question: 'Czym różni się Zebra ZT111 od ZT231?',
-          answer: 'ZT111 to podstawowy model z rodziny ZT: panel sterowania z 3 przyciskami i 5 diodami LED (bez wyświetlacza LCD ani ekranu dotykowego), plastikowa obudowa, brak obsługi RFID i brak interfejsu aplikatora. ZT231 ma kolorowy ekran dotykowy, metalową obudowę, opcję RFID (ZT231R), interfejs aplikatora i zdalne zarządzanie Link-OS. Oba modele mają identyczny mechanizm druku, głowice i prędkość drukowania.'
+          answer: 'ZT111 to podstawowy model z rodziny ZT: panel sterowania z 3 przyciskami i 5 diodami LED (bez wyświetlacza LCD ani ekranu dotykowego), plastikowa obudowa, brak obsługi RFID i brak interfejsu aplikatora. ZT231 ma kolorowy ekran dotykowy, metalową obudowę, opcję RFID (ZT231R), interfejs aplikatora i zdalne zarządzanie Link-OS. Mechanizm druku i głowice są identyczne, ale ZT231 drukuje szybciej: do 305 mm/s przy 203 dpi i do 203 mm/s przy 300 dpi, a ZT111 odpowiednio do 254 i 152 mm/s.'
         },
         {
           question: 'Jak wyczyścić głowicę drukującą w Zebra ZT111?',
@@ -33091,7 +33092,7 @@ Drukarka musi mieć kartę WiFi (P1083320-037x). Konfiguracja: **Menu** > **Netw
     },
     content: `> **🎯 Szybka odpowiedź:** Drukarka **Zebra ZT111** nie drukuje? Sprawdź **5 diod LED** (STATUS, PAUSE, DATA, SUPPLIES, NETWORK) — czerwona STATUS + czerwona SUPPLIES = **brak mediów**, czerwona STATUS + migająca SUPPLIES = **brak taśmy**. Wykonaj kalibrację: przytrzymaj **PAUSE + CANCEL** przez 2 sekundy. Jeśli to nie pomoże — [wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz).
 
-**Zebra ZT111** to ekonomiczna drukarka przemysłowa z rodziny ZT100 Series — następca popularnego modelu **ZT220**. Mimo przystępnej ceny oferuje ten sam mechanizm druku co droższa ZT231, rozdzielczość **203 lub 300 dpi** i prędkość do **254 mm/s (10 cali/s)**. Panel sterowania to **3 przyciski fizyczne** (PAUSE, FEED, CANCEL) oraz **5 diod LED** — bez wyświetlacza LCD.
+**Zebra ZT111** to ekonomiczna drukarka przemysłowa z rodziny ZT100 Series — następca popularnego modelu **ZT220**. Mimo przystępnej ceny oferuje ten sam mechanizm druku co droższa ZT231, rozdzielczość **203 lub 300 dpi** i prędkość do **254 mm/s (10 cali/s)** w wersji 203 dpi oraz do **152 mm/s (6 cali/s)** w wersji 300 dpi. Panel sterowania to **3 przyciski fizyczne** (PAUSE, FEED, CANCEL) oraz **5 diod LED** — bez wyświetlacza LCD.
 
 ---
 
@@ -33116,6 +33117,8 @@ Nad przyciskami znajduje się **5 diod LED**: STATUS, PAUSE, DATA, SUPPLIES i NE
 | **FEED** (przytrzymaj przy włączaniu) | Włączanie drukarki | Test FEED (ocena jakości kodów kreskowych) |
 | **FEED + PAUSE** (przytrzymaj przy włączaniu) | Włączanie drukarki | **Reset do ustawień fabrycznych** |
 | **CANCEL + PAUSE** (przytrzymaj przy włączaniu) | Włączanie drukarki | **Reset ustawień sieci** |
+| **FEED + CANCEL** (przytrzymaj przy włączaniu) | Włączanie drukarki | Wydruk profilu czujnika |
+| **FEED + CANCEL** (przytrzymaj 2 sek.) | Drukarka gotowa do pracy | Wydruk etykiety konfiguracyjnej + etykiety sieci |
 | **PAUSE + CANCEL** (przytrzymaj 2 sek.) | Drukarka włączona | **Ręczna kalibracja czujników** |
 
 > ⚠️ **Uwaga:** ZT111 nie ma wyświetlacza — wszystkie ustawienia zaawansowane konfiguruje się przez **komendy ZPL**, **stronę WWW drukarki** (jeśli jest podłączona do sieci) lub **Zebra Setup Utilities**.
@@ -33134,7 +33137,7 @@ Nad przyciskami znajduje się **5 diod LED**: STATUS, PAUSE, DATA, SUPPLIES i NE
 | 🔴 Czerwona ciągła | SUPPLIES 🔴 czerwona ciągła | 🛑 **Brak mediów (MEDIA OUT)** — załaduj etykiety |
 | 🔴 Czerwona ciągła | SUPPLIES 🔴 migająca czerwona | 🛑 **Brak taśmy (RIBBON OUT)** — załaduj taśmę |
 | 🔴 Czerwona ciągła | PAUSE 🟡 żółta ciągła | 🛑 **Głowica otwarta (HEAD OPEN)** — zamknij głowicę |
-| 🔴 Czerwona ciągła | Sama | 🛑 **Błąd gilotyny** — ostrze w ścieżce mediów |
+| 🔴 Czerwona ciągła | Pozostałe zgaszone | 🛑 **Błąd gilotyny** — ostrze w ścieżce mediów (nie dotykaj go palcami) |
 | 🟡 Żółta ciągła | SUPPLIES 🟡 migająca żółta | ⚠️ Tryb DT, ale taśma załadowana — wyjmij taśmę lub zmień tryb |
 | 🔴 Migająca czerwona | — | 🛑 Nie można odczytać rozdzielczości głowicy |
 | 🔴 Czerwona | PAUSE 🔴 + DATA 🔴 | 🛑 Zainstalowano nieoryginalną głowicę — wymień na oryginalną Zebra |
@@ -33231,7 +33234,7 @@ Poniższe procedury diagnostyczne prowadzą przez systematyczną eliminację prz
 
 1. Sprawdź, czy taśma jest **prawidłowo załadowana** — strona powleczona tuszem musi być skierowana do etykiet
 2. Sprawdź, czy taśma jest nawinięta na właściwą szpulę (Supply vs Take-Up)
-3. Sprawdź **napięcie taśmy** — za małe powoduje fałdy, za duże może rwać taśmę
+3. Sprawdź **napięcie taśmy** — końcówki obu szpul muszą być w tym samym położeniu: wysunięte (napięcie normalne) albo wciśnięte (niskie)
 4. Sprawdź **czujnik taśmy** (Ribbon Sensor) — wydrukuj profil czujnika (\`~JG\`) i zweryfikuj odczyty
 5. Jeśli czujnik taśmy nie wykrywa taśmy mimo jej obecności — **wyczyść czujnik taśmy** dmuchnięciem sprężonym powietrzem
 6. Wymień **czujnik taśmy** (P/N P1123335-031) jeśli problem się powtarza
@@ -33321,14 +33324,16 @@ ZT111 (podobnie jak ZT231) posiada **dwa pokrętła regulacji docisku** — wewn
 
 ## Regulacja napięcia taśmy
 
-Nieprawidłowe napięcie taśmy powoduje fałdy na wydruku lub zrywanie taśmy.
+Napięcie taśmy ustawia się ręcznie, **końcówkami szpul** — nie ma na to pokrętła ani komendy. Każda szpula (podająca i odbiorcza) ma dwa położenia:
 
-Ustawienia dostępne przez komendy ZPL lub stronę WWW drukarki — zakres regulacji pozwala dostosować napięcie do szerokości i typu taśmy.
+| Napięcie | Jak ustawić | Kiedy |
+|----------|-------------|-------|
+| **Normalne** | Mocno wyciągnij końcówkę szpuli, aż wskoczy z kliknięciem | W większości przypadków |
+| **Niskie** | Mocno wciśnij końcówkę szpuli, aż wskoczy z kliknięciem | Wąska taśma, smugi na początku rolki albo taśma, która staje pod koniec rolki |
 
-**Wskazówki:**
-- Zbyt małe napięcie → taśma marszczy się, pojawiają się pionowe fałdy na wydruku
-- Zbyt duże napięcie → taśma może się rwać lub przesuwać na szpuli
-- Po zmianie taśmy na inną szerokość — sprawdź napięcie
+**Obie szpule muszą mieć to samo ustawienie.**
+
+> 💡 Taśma się marszczy? Najpierw załóż ją jeszcze raz, potem sprawdź temperaturę druku (darkness) i [docisk głowicy](#regulacja-docisku-glowicy). Instrukcja Zebry wskazuje te przyczyny, a nie samo napięcie.
 
 ---
 
@@ -33434,7 +33439,7 @@ Wyjście z testu: przytrzymaj **CANCEL**.
 
 ### Profil czujnika
 
-Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
+Profil odczytów czujników drukuje komenda ZPL \`~JG\` albo przytrzymanie **FEED + CANCEL** przy włączaniu drukarki. Pozwala zweryfikować:
 - Czy czujnik **wykrywa przerwy** między etykietami (powinny być widoczne szpilki na profilu)
 - Czy **czujnik taśmy** prawidłowo wykrywa taśmę
 - Czy progi detekcji są ustawione prawidłowo
@@ -33452,7 +33457,8 @@ Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
 | **Obsługa RFID** | ❌ Niedostępna | ✅ Opcjonalna (ZT231R) |
 | **Interfejs aplikatora** | ❌ Niedostępny | ✅ Opcjonalny |
 | **Liner Take-Up (LTU)** | ❌ Niedostępny | ✅ Opcjonalny |
-| **Prędkość druku (203 dpi)** | Do 254 mm/s (10 ips) | Do 254 mm/s (10 ips) |
+| **Prędkość druku (203 dpi)** | Do 254 mm/s (10 ips) | Do 305 mm/s (12 ips) |
+| **Prędkość druku (300 dpi)** | Do 152 mm/s (6 ips) | Do 203 mm/s (8 ips) |
 | **Rozdzielczość** | 203 lub 300 dpi | 203 lub 300 dpi |
 | **Głowica drukująca** | Identyczna (E3 Element Energy Equalizer) | Identyczna |
 | **Mechanizm druku** | Identyczny | Identyczny |
@@ -33461,7 +33467,7 @@ Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
 | **Cena orientacyjna** | ~1 400–1 950 zł netto | ~2 500–3 500 zł netto |
 | **Następca modelu** | ZT220 | ZT230 |
 
-**Podsumowanie:** ZT111 oferuje **identyczny mechanizm druku** jak ZT231 — tę samą głowicę, prędkość i rozdzielczość. Różnica to przede wszystkim panel sterowania (przyciski zamiast ekranu dotykowego), plastikowa obudowa i brak opcji RFID/aplikatora. Dla firm, które nie potrzebują ekranu dotykowego i zdalnego zarządzania — **ZT111 to najlepsza wartość w ofercie Zebra**.
+**Podsumowanie:** ZT111 ma **ten sam mechanizm druku** co ZT231 — tę samą głowicę i rozdzielczość. Różnice to przede wszystkim panel sterowania (przyciski zamiast ekranu dotykowego), niższa prędkość druku, plastikowa obudowa i brak opcji RFID/aplikatora. Dla firm, które nie potrzebują ekranu dotykowego i zdalnego zarządzania — **ZT111 to najlepsza wartość w ofercie Zebra**.
 
 ---
 
@@ -33553,7 +33559,7 @@ Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
 
 | Usługa | Cena od |
 |--------|---------|
-| **Diagnostyka** | bezpłatna przy zleceniu naprawy* |
+| **Diagnostyka** | w cenie naprawy* |
 | Czyszczenie i konserwacja | 200 zł |
 | [Wymiana głowicy drukującej 203 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 450 zł |
 | [Wymiana głowicy drukującej 300 dpi](/sklep/glowice/drukarki-przemyslowe) | 1 910 zł |
@@ -33570,7 +33576,7 @@ Komenda ZPL \`~JG\` drukuje profil odczytów czujników. Pozwala zweryfikować:
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
-> 📞 **Diagnostyka** — [wyślij zgłoszenie przez formularz](https://www.serwis-zebry.pl/#formularz) lub zadzwoń. Diagnostyka jest bezpłatna przy zleceniu naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu.
+> 📞 **Diagnostyka** — [wyślij zgłoszenie przez formularz](https://www.serwis-zebry.pl/#formularz) lub zadzwoń. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu.
 
 ---
 
@@ -33586,7 +33592,7 @@ Tak. Głowice drukujące są **identyczne** w modelach ZT111, ZT211 i ZT231 — 
 Wydrukuj etykietę konfiguracyjną: wyłącz drukarkę, przytrzymaj CANCEL, włącz drukarkę. Na wydruku znajdziesz pozycję FIRMWARE VERSION.
 
 **Czy ZT111 obsługuje WiFi i Bluetooth?**
-Tak, ale jako opcje dodatkowe. Dostępny jest moduł WiFi 802.11ac (P/N P1083320-037x) z obsługą Bluetooth BLE.
+Bluetooth Low Energy jest w standardzie, obok USB, RS-232 i Ethernetu. WiFi wymaga dodatkowego modułu 802.11ac (P/N P1083320-037x).
 
 **Czy ZT111 ma wyświetlacz LCD?**
 Nie. ZT111 ma **wyłącznie** 3 przyciski fizyczne (PAUSE, FEED, CANCEL) i 5 diod LED. Konfiguracja odbywa się przez komendy ZPL, stronę WWW drukarki lub oprogramowanie Zebra Setup Utilities.

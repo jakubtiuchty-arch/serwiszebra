@@ -6998,7 +6998,7 @@ Drukarka automatycznie wykrywa srebrną folię odbijającą na końcu ribbonu Ze
   'zt111': {
     model: 'ZT111',
     title: 'Zebra ZT111 – Instrukcja obsługi po Polsku',
-    lastUpdated: '2026-01-07',
+    lastUpdated: '2026-12-20',
     sourceDocument: 'Zebra ZT111 User Guide',
     keywords: [
       'zebra zt111 instrukcja',
@@ -7071,14 +7071,16 @@ Zebra ZT111 to **kompaktowa drukarka przemysłowa** zaprojektowana do pracy w wy
 ### Złącza (w zależności od konfiguracji)
 
 - USB 2.0 (standard)
-- Ethernet 10/100 (RJ-45) – opcja
-- Wi-Fi 802.11ac + Bluetooth – opcja
-- RS-232 Serial – opcja
+- RS-232 Serial (standard)
+- Ethernet 10/100 (RJ-45) – standard
+- Bluetooth Low Energy (standard)
+- USB Host (standard)
+- Wi-Fi 802.11ac – opcja
 
 ### Cechy charakterystyczne
 
 - **Kompaktowa konstrukcja przemysłowa**
-- **Metalowa obudowa**
+- **Metalowa rama** i obudowa z tworzywa
 - Kolorowe punkty dotykowe (złote) ułatwiające obsługę
 - Prosty panel sterowania z **5 wskaźnikami LED** i **3 przyciskami**
 - Obsługa języków **ZPL i EPL**
@@ -7223,13 +7225,32 @@ Drukarka ZT111 posiada prosty panel z **5 wskaźnikami LED** i **3 przyciskami**
 
 ### Znaczenie kolorów wskaźników
 
-| STATUS | PAUSE | DATA | SUPPLIES | NETWORK | Znaczenie |
-|--------|-------|------|----------|---------|-----------|
-| Zielony | Wyłączony | Wyłączony | Wyłączony | - | Drukarka gotowa |
-| Zielony | Żółty | - | - | - | Drukarka wstrzymana |
-| - | - | Zielony | - | - | Transfer danych |
-| Czerwony | - | - | Czerwony | - | Brak materiału |
-| Czerwony | - | - | - | - | Otwarta głowica |
+Czerwony **STATUS** mówi tylko, że drukarka stoi. Przyczynę pokazuje druga dioda:
+
+| STATUS | Druga dioda | Znaczenie |
+|--------|-------------|-----------|
+| Zielony | - | Drukarka gotowa |
+| - | PAUSE żółta | Drukarka wstrzymana |
+| **Czerwony** | **SUPPLIES czerwona** | Brak etykiet |
+| **Czerwony** | **SUPPLIES miga na czerwono** | Brak taśmy (ribbonu) |
+| **Czerwony** | **PAUSE żółta** | Otwarta głowica |
+| **Czerwony** | Żadna | Błąd obcinacza – ostrze stoi w torze etykiet (nie dotykaj go palcami) |
+| **Czerwony** | **PAUSE i DATA czerwone** | Głowica nie jest oryginalną częścią Zebry |
+| Miga na czerwono | - | Drukarka nie odczytuje rozdzielczości głowicy |
+| Żółty | - | Głowica przegrzana – poczekaj, aż ostygnie |
+| Żółty | SUPPLIES miga na żółto | Tryb Direct Thermal, a w drukarce jest ribbon |
+| Miga na żółto | - | Głowica za zimna albo przegrzana płyta główna lub zasilacz |
+
+### Dioda NETWORK
+
+| NETWORK | Ethernet | Wi-Fi (opcja) |
+|---------|----------|---------------|
+| Zgaszona | Brak połączenia | - |
+| Zielona | Połączenie 100 Base-T | Połączono, silny sygnał |
+| Miga na zielono | - | Połączono, słaby sygnał |
+| Żółta | Połączenie 10 Base-T | - |
+| Miga na czerwono, potem na żółto | - | Łączenie z siecią, potem uwierzytelnianie |
+| Czerwona | Błąd – brak połączenia z siecią | Błąd – brak połączenia z siecią |
 `
       },
       {
@@ -7256,10 +7277,14 @@ Drukarka może kalibrować czujniki sama po włączeniu albo po zamknięciu gło
 ### Druk testowy (etykieta konfiguracji)
 
 1. Wyłącz drukarkę
-2. Naciśnij i przytrzymaj **FEED + CANCEL**
-3. Włącz drukarkę trzymając oba przyciski
-4. Zwolnij gdy pierwszy wskaźnik zgaśnie
+2. Naciśnij i przytrzymaj **CANCEL**
+3. Włącz drukarkę, trzymając przycisk
+4. Zwolnij, gdy zgaśnie pierwszy wskaźnik
 5. Drukarka wydrukuje etykietę konfiguracji i etykietę sieci
+
+Przy włączonej, gotowej drukarce te same etykiety wydrukujesz, przytrzymując **FEED + CANCEL** przez **2 sekundy**.
+
+> **FEED + CANCEL** przytrzymane **przy włączaniu** drukuje co innego: profil czujnika.
 
 ### Weryfikacja
 
@@ -7322,18 +7347,22 @@ Przed podłączeniem drukarki zainstaluj sterowniki ze strony [serwis-zebry.pl/s
 
 Docisk głowicy wpływa na jakość druku. Drukarka ma **dwa pokrętła regulacji docisku** na belce dociskowej:
 
-- **Równomierny docisk:** oba pokrętła na tej samej wartości
-- **Nierównomierny druk:** dostosuj pokrętło po stronie z gorszą jakością
+- **Skala:** od 1 do 4, co pół
+- **Etykiety od 89 mm szerokości:** oba pokrętła na 2
+- **Węższe etykiety:** większa wartość na pokrętle wewnętrznym, np. 2,5 i 1,5 przy 76 mm albo 3 i 1 przy 51 mm
+- **Za blado po lewej stronie:** pokrętło wewnętrzne o jedną pozycję w górę
+- **Za blado po prawej stronie:** pokrętło zewnętrzne o jedną pozycję w górę
 
 > **Uwaga:** Zwiększaj docisk stopniowo. Zbyt wysoki docisk może uszkodzić głowicę.
 
 ### Regulacja naprężenia ribbonu
 
-Jeśli ribbon marszczy się lub źle nawija:
+Naprężenie ustawia się końcówkami obu szpul ribbonu (podającej i odbiorczej):
 
-1. Znajdź pokrętło regulacji naprężenia ribbonu
-2. Obróć w kierunku **"+"** aby **zwiększyć** naprężenie
-3. Obróć w kierunku **"-"** aby **zmniejszyć** naprężenie
+- **Normalne:** mocno wyciągnij końcówkę szpuli, aż wskoczy z kliknięciem. To ustawienie pasuje w większości przypadków.
+- **Niskie:** mocno wciśnij końcówkę szpuli, aż wskoczy z kliknięciem. Używaj tylko w razie potrzeby: przy wąskim ribbonie, smugach na początku rolki albo gdy ribbon staje pod koniec rolki.
+
+> **Ważne:** Obie szpule muszą mieć to samo ustawienie.
 
 ### Test jakości kodów kreskowych
 
@@ -7408,7 +7437,8 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
 | | Zbyt niska prędkość | Zwiększ prędkość |
 | **Puste obszary (void)** | Brudna głowica | Wyczyść głowicę |
 | | Uszkodzone elementy głowicy | Wymień głowicę |
-| **Marszczenie ribbonu** | Zbyt niskie naprężenie | Zwiększ naprężenie ribbonu |
+| **Marszczenie ribbonu** | Źle założony ribbon | Załóż ribbon jeszcze raz |
+| | Nieodpowiednia ciemność druku | Wykonaj test jakości kodów i ustaw **Darkness** |
 | | Nierówny docisk | Wyreguluj docisk głowicy |
 
 > Blady wydruk? [Blady wydruk - przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
@@ -7454,8 +7484,8 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
 | Parametr | Wartość |
 |----------|---------|
 | **Max szerokość** | **114 mm (4.5")** |
-| Min szerokość | 25.4 mm (1") |
-| **Max średnica rolki** | **203 mm (8.0")** |
+| Min szerokość | 19 mm (0.75") |
+| **Max średnica rolki** | **203 mm (8.0")** na rdzeniu 76 mm, 152 mm (6.0") na rdzeniu 25 mm |
 | Rdzeń wewnętrzny | 25.4 mm (1") lub 76.2 mm (3") |
 
 ### Ribbon (taśma termotransferowa)
@@ -7470,17 +7500,18 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
 ### Łączność
 
 - USB 2.0 (standardowo)
-- Ethernet 10/100 (opcja)
+- RS-232 Serial (standardowo)
+- Ethernet 10/100 (standardowo)
+- Bluetooth Low Energy (standardowo)
+- USB Host (standardowo)
 - WiFi 802.11ac (opcja)
-- Bluetooth (opcja)
-- RS-232 Serial (opcja)
 
 ### Porównanie ZT111 vs drukarki desktop
 
 | Cecha | ZT111 | ZD421/ZD621 |
 |-------|-------|-------------|
 | Klasa | **Przemysłowa kompaktowa** | Desktop |
-| Obudowa | **Metalowa** | Plastikowa |
+| Obudowa | **Metalowa rama, obudowa z tworzywa** | Plastikowa |
 | Max średnica rolki | **203 mm (8")** | 127 mm (5") |
 | Długość ribbonu | **do 450 m** | do 74-300 m |
 | Prędkość (203 dpi) | **do 254 mm/s** | do 203 mm/s |
@@ -7502,7 +7533,7 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
         content: `
 ### Co to jest drukarka przemysłowa Zebra ZT111?
 
-**Odpowiedź:** Zebra ZT111 to **drukarka przemysłowa** z metalową obudową, przeznaczona do intensywnej pracy w trudnych warunkach. Oferuje wysoką wydajność i niezawodność. Dostępna w wersjach 203 dpi i 300 dpi.
+**Odpowiedź:** Zebra ZT111 to **drukarka przemysłowa** z metalową ramą, przeznaczona do intensywnej pracy w trudnych warunkach. Oferuje wysoką wydajność i niezawodność. Dostępna w wersjach 203 dpi i 300 dpi.
 
 ### Jak skalibrować drukarkę Zebra ZT111?
 
@@ -7514,15 +7545,15 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
 
 ### Jaka jest maksymalna prędkość druku drukarki Zebra ZT111?
 
-**Odpowiedź:** Maksymalna prędkość druku Zebra ZT111 wynosi **254 mm/s (10 cali/s)** dla wersji 203 dpi oraz **203 mm/s (8 cali/s)** dla wersji 300 dpi.
+**Odpowiedź:** Maksymalna prędkość druku Zebra ZT111 wynosi **254 mm/s (10 cali/s)** dla wersji 203 dpi oraz **152 mm/s (6 cali/s)** dla wersji 300 dpi.
 
 ### Jakie etykiety pasują do drukarki Zebra ZT111?
 
-**Odpowiedź:** ZT111 obsługuje etykiety o szerokości do **104 mm (4 cale)** i średnicy rolki do **203 mm (8 cali)**. Obsługuje materiały rolkowe i składane (fanfold).
+**Odpowiedź:** ZT111 obsługuje materiał o szerokości od **19 do 114 mm** (razem z podkładem), a drukuje na szerokości do **104 mm**. Rolka może mieć średnicę do **203 mm (8 cali)** na rdzeniu 76 mm. Obsługuje materiały rolkowe i składane (fanfold).
 
 ### Czy drukarka Zebra ZT111 może pracować jako Direct Thermal?
 
-**Odpowiedź:** **Tak.** ZT111 obsługuje oba tryby: Thermal Transfer (z ribbonem) i Direct Thermal (bez ribbonu). Tryb można zmienić przez menu lub komendą ZPL.
+**Odpowiedź:** **Tak.** ZT111 obsługuje oba tryby: Thermal Transfer (z ribbonem) i Direct Thermal (bez ribbonu). Tryb zmienisz w sterowniku, na stronie WWW drukarki lub komendą ZPL (^MT).
 
 ### Jak wyczyścić głowicę drukarki Zebra ZT111?
 
@@ -7530,7 +7561,7 @@ Drukarka może wydrukować serie etykiet testowych z różnymi ustawieniami ciem
 
 ### Jaka jest różnica między ZT111 a ZD621t?
 
-**Odpowiedź:** **ZT111** to drukarka **przemysłowa** z metalową obudową, szybsza (254 mm/s vs 203 mm/s), do intensywnej pracy. **ZD621t** to drukarka **biurkowa** (desktop), bardziej kompaktowa.
+**Odpowiedź:** **ZT111** to drukarka **przemysłowa** z metalową ramą, szybsza (254 mm/s vs 203 mm/s), do intensywnej pracy. **ZD621t** to drukarka **biurkowa** (desktop), bardziej kompaktowa.
 `
       }
     ]
