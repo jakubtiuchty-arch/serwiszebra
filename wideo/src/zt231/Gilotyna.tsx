@@ -413,11 +413,11 @@ const gilotyna = (B: Budowa): Koniec => {
     return [lerp(px, 1560, u), lerp(py, 800, u)]
   }
   polciecia(B, ALARM, ALARM + 0.35, CIECIE3, pBc, P1, TLO)
-  for (const c of [0.5, 1.0]) B.dz('ciecie', c, 0.8)
+  for (const c of [0.5, 1.0]) B.dz('ciecie', c, 0.3)
   B.dz('druk', 0.02, 0.35, { dl: 1.4 })
-  B.dz('uderzenie', ZAM, 0.9)
+  B.dz('uderzenie', ZAM, 0.5)
   B.dz('druk', ZAM, 0.35, { dl: 0.42 })
-  for (const c of C2) B.dz('ciecie', c, 0.7)
+  for (const c of C2) B.dz('ciecie', c, 0.25)
   B.dz('klik', ALARM, 0.9)
   B.dz('prasa', ALARM, 0.7)
   B.dz('uderzenie', ALARM + 0.24, 1)

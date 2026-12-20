@@ -178,7 +178,7 @@ const rfid = (B: Budowa): Koniec => {
   B.ujecie({ od: CZ, krag: { p: punkt(2.6), dl: 0.25 }, poza: p1c })
   B.dz('szum', 0.1, 0.35)
   C1.forEach((c) => { B.dz('druk', c, 0.3, { dl: 0.3 }); B.dz('oderwij', c + 0.02, c > CZ ? 0.2 : 0.35) })
-  B.dz('uderzenie', CZ + 0.24, 0.95)
+  B.dz('uderzenie', CZ + 0.24, 0.35)
 
   // ═════ 2. Pasmo staje na etykiecie: chip bez zapisu ═════
   const nie2 = T(2, 'nie')

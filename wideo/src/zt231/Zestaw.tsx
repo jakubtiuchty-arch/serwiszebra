@@ -595,6 +595,13 @@ const Obrys: React.FC<{ z: Ramka; t: number; kadr: Kadr; H: Sprzet }> = ({ z: { 
 
 // ───────────────────────── komponent ─────────────────────────
 
+/** efekty cichną pod lektorem tak jak muzyka, żeby każde słowo było wyraźne */
+const glosnoscEfektow = (t: number, dane: Dane) => {
+  let g = 1
+  for (const s of dane.sceny) g = Math.min(g, lerp(1, 0.55, Math.min(k(t, s.tekstOd - 0.12, s.tekstOd), 1 - k(t, s.tekstDo, s.tekstDo + 0.2))))
+  return g
+}
+
 /** Składa film z choreografii. Warstwy: ostatnia scena na liście U leży na wierzchu. */
 export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.FC<Zt231Props> => {
   const H = sprzet(wersja)
@@ -621,7 +628,7 @@ export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.F
         <Audio src={staticFile(`${katalog}/muzyka.mp3`)} volume={(f) => glosnoscMuzyki(f / fps, dane)} />
         {B.D.map((d, j) => {
           if (ATAK[d.p] === undefined) throw new Error(`${katalog}: nieznany dźwięk „${d.p}”`)
-          return <Dz key={j} plik={`${d.p}.mp3`} t={d.t} atak={ATAK[d.p]} kat={ZRODLO[d.p] ?? 'opaski-efekty/'} g={d.g} fps={fps} dl={d.dl} tempo={d.tempo} />
+          return <Dz key={j} plik={`${d.p}.mp3`} t={d.t} atak={ATAK[d.p]} kat={ZRODLO[d.p] ?? 'opaski-efekty/'} g={d.g} fps={fps} dl={d.dl} tempo={d.tempo} gl={(x) => glosnoscEfektow(x, dane)} />
         })}
       </>
     )

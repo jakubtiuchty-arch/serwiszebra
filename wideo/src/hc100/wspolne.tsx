@@ -114,12 +114,12 @@ export const Napis: React.FC<{ l: Linia; t: number }> = ({ l, t }) => {
 // ───────────────────────── dźwięk ─────────────────────────
 
 /** atak = gdzie w pliku jest uderzenie; ma trafić dokładnie w chwilę t */
-export const Dz: React.FC<{ plik: string; t: number; atak: number; g: number; fps: number; dl?: number; od?: number; tempo?: number; kat?: string }> = ({ plik, t, atak, g, fps, dl, od = 0, tempo = 1, kat = KAT + 'dzwieki/' }) => {
+export const Dz: React.FC<{ plik: string; t: number; atak: number; g: number; fps: number; dl?: number; od?: number; tempo?: number; kat?: string; gl?: (t: number) => number }> = ({ plik, t, atak, g, fps, dl, od = 0, tempo = 1, kat = KAT + 'dzwieki/', gl }) => {
   const start = t - (atak - od) / tempo
   const przyciecie = Math.max(0, -start) + 0
   return (
     <Sequence from={Math.round(Math.max(0, start) * fps)} durationInFrames={dl ? Math.round(dl * fps) : undefined} layout="none">
-      <Audio src={staticFile(kat + plik)} startFrom={Math.round((od + przyciecie) * fps)} volume={g} playbackRate={tempo} />
+      <Audio src={staticFile(kat + plik)} startFrom={Math.round((od + przyciecie) * fps)} volume={gl ? (f) => g * gl(Math.max(0, start) + f / fps) : g} playbackRate={tempo} />
     </Sequence>
   )
 }

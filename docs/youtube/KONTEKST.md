@@ -221,6 +221,7 @@ po prawej przyciski. Wzór: `short-kalibracja-nie-pomaga/plansze/plansze.html`. 
 - **„Dioda”, nie „lampka”** (Jakub 29.11) — w lektorze i na planszach; „lampka” najwyżej w tagach i frazach SEO.
 - **Znaczenia diod i przycisków sprawdzać z instrukcją Zebry** (docs.zebra.com, tabela „Status Light Descriptions”, „Feed Button Modes”), nie tylko z wpisem (29.11, film o diodzie GK420: wpis i scenariusz miały zły dekoder).
 - **Każdy scenariusz sprawdzać z treścią strony** (wpis `kalibracja-drukarki-zebra-poradnik-krok-po-kroku` w `lib/blog.ts`, instrukcje w `lib/polish-manuals.ts`) — lektor AI powtórzy każdy błąd.
+  - Efekty dźwiękowe cichną pod lektorem tak jak muzyka (`glosnoscEfektow` w `wideo/src/zt231/Zestaw.tsx`), a muzyka nie wraca po ciszy dokładnie na angielską nazwę.
 
 ## 5. Otwarte sprawy
 

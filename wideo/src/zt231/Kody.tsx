@@ -759,7 +759,7 @@ const kody = (B: Budowa): Koniec => {
       return { kadr: c, ust: zalane(ZIEL, cien(c)) }
     },
   })
-  B.dz('skaner', PIK, 1)
+  B.dz('skaner', PIK, 0.65)
   B.dz('uderzenie', ZI + 0.3, 0.9)
   B.dz('druk', ZI + 0.1, 0.35, { dl: s9 - ZI - 0.2 })
 
