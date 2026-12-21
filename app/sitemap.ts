@@ -70,7 +70,7 @@ const STRONY_STATYCZNE: Array<[string, string, Czestosc, number]> = [
   ['/faq', '2026-02-08', 'monthly', 0.7],
   ['/sterowniki', '2026-08-28', 'monthly', 0.8],
   ['/podglad-zpl', '2026-11-29', 'monthly', 0.8],
-  ['/poradniki-wideo', '2026-12-20', 'monthly', 0.9],
+  ['/poradniki-wideo', '2026-12-21', 'monthly', 0.9],
   ['/instrukcje', '2026-01-07', 'weekly', 0.9],
 ]
 

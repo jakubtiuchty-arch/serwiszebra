@@ -8166,12 +8166,302 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
     title: 'Serwis drukarki Zebra ZT411/ZT421 - diagnostyka i naprawa przemysłowa',
     excerpt: 'Kompletny przewodnik po serwisie drukarek przemysłowych Zebra ZT411 i ZT421. Diagnostyka wyświetlacza i LED, najczęstsze usterki, konserwacja, cennik napraw. Drukarka 4" i 6".',
     coverImage: '/blog/serwis-drukarki-zebra-zt411-zt421.jpeg',
+    filmy: [
+    {
+      youtubeId: 'pfS4NHNONZc',
+      tytul: 'Zebra ZT411 pokazuje Media Out, chociaż etykiety są założone',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 pokazuje „Media Out”, chociaż etykiety są założone. Jak znaleźć światło ruchomego czujnika etykiet, przesunąć go żółtym suwakiem nad przerwę albo otwór i zrobić kalibrację ręczną z ekranu (Manual Calibration).',
+      kadr: '/wideo/zt411-media-out.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Media Out” w Zebrze ZT411, chociaż etykiety są założone (0:52).',
+    },
+    {
+      youtubeId: '6RETWgG5aTY',
+      tytul: 'Zebra ZT421 pokazuje Media Out, chociaż etykiety są założone',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 pokazuje „Media Out”, chociaż etykiety są założone. Jak znaleźć światło ruchomego czujnika etykiet, przesunąć go żółtym suwakiem nad przerwę albo otwór i zrobić kalibrację ręczną z ekranu (Manual Calibration).',
+      kadr: '/wideo/zt421-media-out.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Media Out” w Zebrze ZT421, chociaż etykiety są założone (0:52).',
+    },
+    {
+      youtubeId: 'YEygXFdeoR8',
+      tytul: 'Zebra ZT411 pokazuje Ribbon Out, chociaż taśma jest założona',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku. Jak wsunąć rolkę i gilzę do samej ścianki, przeciągnąć taśmę tuż przy ściance, gdzie widzi ją czujnik, i kiedy zmienić Print Type na Direct Thermal.',
+      kadr: '/wideo/zt411-ribbon-out.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Ribbon Out” w Zebrze ZT411, chociaż taśma jest założona (0:59).',
+    },
+    {
+      youtubeId: 'StXkLX5JSC0',
+      tytul: 'Zebra ZT421 pokazuje Ribbon Out, chociaż taśma jest założona',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku. Jak wsunąć rolkę i gilzę do samej ścianki, przeciągnąć taśmę tuż przy ściance, gdzie widzi ją czujnik, i kiedy zmienić Print Type na Direct Thermal.',
+      kadr: '/wideo/zt421-ribbon-out.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Ribbon Out” w Zebrze ZT421, chociaż taśma jest założona (1:01).',
+    },
+    {
+      youtubeId: 'VBuQRhtwe_k',
+      tytul: 'Zebra ZT411 drukuje blado z jednej strony: ustaw docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 drukuje blado z jednej strony etykiety. Które żółte pokrętło docisku jest które, ustawienia na start według szerokości etykiet i jak poprawić druk blady po lewej albo po prawej.',
+      kadr: '/wideo/zt411-docisk.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT411, ustawienia dwóch pokręteł (0:57).',
+    },
+    {
+      youtubeId: 'oa39JO3YqHw',
+      tytul: 'Zebra ZT421 drukuje blado z jednej strony: ustaw docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 drukuje blado z jednej strony etykiety. Które żółte pokrętło docisku jest które, ustawienia na start według szerokości etykiet i jak poprawić druk blady po lewej albo po prawej.',
+      kadr: '/wideo/zt421-docisk.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT421, ustawienia dwóch pokręteł (0:58).',
+    },
+    {
+      youtubeId: 'SkkbiWzS95Q',
+      tytul: 'Zebra ZT411 staje i pokazuje Head Over Temp: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 staje w połowie pracy i pokazuje „Head Over Temp”. Dlaczego głowica jest za gorąca, gdzie postawić drukarkę i jak ustawić prędkość i temperaturę druku.',
+      kadr: '/wideo/zt411-head-over-temp.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Over Temp” w Zebrze ZT411, głowica jest za gorąca (0:56).',
+    },
+    {
+      youtubeId: 'hDG7_k0Rm3o',
+      tytul: 'Zebra ZT421 staje i pokazuje Head Over Temp: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 staje w połowie pracy i pokazuje „Head Over Temp”. Dlaczego głowica jest za gorąca, gdzie postawić drukarkę i jak ustawić prędkość i temperaturę druku.',
+      kadr: '/wideo/zt421-head-over-temp.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Over Temp” w Zebrze ZT421, głowica jest za gorąca (0:56).',
+    },
+    {
+      youtubeId: '0vI2Dkohpbg',
+      tytul: 'Cutter Error w Zebrze ZT411: jak odblokować gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 z gilotyną pokazuje „Cutter Error”. Jak bezpiecznie zdjąć osłonę, zetrzeć klej z ostrza, nasmarować je olejem silikonowym i odblokować gilotynę.',
+      kadr: '/wideo/zt411-cutter-error.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Cutter Error” w Zebrze ZT411, odblokowanie gilotyny (0:54).',
+    },
+    {
+      youtubeId: 'q-bZcUADp1I',
+      tytul: 'Cutter Error w Zebrze ZT421: jak odblokować gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 z gilotyną pokazuje „Cutter Error”. Jak bezpiecznie zdjąć osłonę, zetrzeć klej z ostrza, nasmarować je olejem silikonowym i odblokować gilotynę.',
+      kadr: '/wideo/zt421-cutter-error.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Cutter Error” w Zebrze ZT421, odblokowanie gilotyny (0:55).',
+    },
+    {
+      youtubeId: 'Zo20vXuELIw',
+      tytul: 'Zebra ZT411: białe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek alkoholem izopropylowym, zrobić wydruk testowy i poznać, kiedy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt411-biale-linie.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: białe linie w Zebrze ZT411, czyszczenie głowicy (0:55).',
+    },
+    {
+      youtubeId: 'bv5FV7hTKcY',
+      tytul: 'Zebra ZT421: białe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek alkoholem izopropylowym, zrobić wydruk testowy i poznać, kiedy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt421-biale-linie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: białe linie w Zebrze ZT421, czyszczenie głowicy (0:54).',
+    },
+    {
+      youtubeId: 'JA6yYZaQwxE',
+      tytul: 'Zebra ZT411 pokazuje Head Open, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 pokazuje „Head Open”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą i jak opuścić dźwignię do samego końca, żeby drukarka zobaczyła zamkniętą głowicę.',
+      kadr: '/wideo/zt411-head-open.jpg',
+      czas: 'PT47S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Open” w Zebrze ZT411, chociaż głowica jest zamknięta (0:47).',
+    },
+    {
+      youtubeId: 'tLunkqTuujI',
+      tytul: 'Zebra ZT421 pokazuje Head Open, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 pokazuje „Head Open”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą i jak opuścić dźwignię do samego końca, żeby drukarka zobaczyła zamkniętą głowicę.',
+      kadr: '/wideo/zt421-head-open.jpg',
+      czas: 'PT47S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Open” w Zebrze ZT421, chociaż głowica jest zamknięta (0:47).',
+    },
+    {
+      youtubeId: '9byQizPGgi0',
+      tytul: 'Zebra ZT411 nie włącza się i ma czarny ekran: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 nie włącza się, a ekran jest czarny. Co sprawdzić po kolei: przełącznik z tyłu, kabel z obu stron, gniazdko i listwę. Kiedy to już kabel panelu, zasilacz albo płyta główna.',
+      kadr: '/wideo/zt411-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT411 nie włącza się, co sprawdzić po kolei (0:54).',
+    },
+    {
+      youtubeId: '3mn7-a6vcY0',
+      tytul: 'Zebra ZT421 nie włącza się i ma czarny ekran: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 nie włącza się, a ekran jest czarny. Co sprawdzić po kolei: przełącznik z tyłu, kabel z obu stron, gniazdko i listwę. Kiedy to już kabel panelu, zasilacz albo płyta główna.',
+      kadr: '/wideo/zt421-nie-wlacza-sie.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT421 nie włącza się, co sprawdzić po kolei (0:53).',
+    },
+    {
+      youtubeId: 'b_4cqi_exok',
+      tytul: 'Zebra ZT411 nie podaje etykiet albo pokazuje Paper Jam',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 nie podaje etykiet albo pokazuje „Paper Jam”. Jak sprawdzić podawanie przyciskiem FEED, odwinąć etykietę z wałka, zetrzeć klej i założyć etykiety od nowa.',
+      kadr: '/wideo/zt411-nie-podaje-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Paper Jam” w Zebrze ZT411, etykieta owinęła się na wałku (0:55).',
+    },
+    {
+      youtubeId: 'gtsFZVxHSIY',
+      tytul: 'Zebra ZT421 nie podaje etykiet albo pokazuje Paper Jam',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 nie podaje etykiet albo pokazuje „Paper Jam”. Jak sprawdzić podawanie przyciskiem FEED, odwinąć etykietę z wałka, zetrzeć klej i założyć etykiety od nowa.',
+      kadr: '/wideo/zt421-nie-podaje-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Paper Jam” w Zebrze ZT421, etykieta owinęła się na wałku (0:55).',
+    },
+    {
+      youtubeId: 'X0_WzLmDgc4',
+      tytul: 'Zebra ZT411 zostawia ukośne kreski na etykietach: marszczy się taśma',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 zostawia na etykietach cienkie, ukośne kreski, bo marszczy się taśma barwiąca. Jak założyć taśmę od nowa, ustawić temperaturę druku, docisk i prowadnicę.',
+      kadr: '/wideo/zt411-kreski.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: ukośne kreski w Zebrze ZT411, marszczy się taśma (0:57).',
+    },
+    {
+      youtubeId: '9K1c7tx2UmM',
+      tytul: 'Zebra ZT421 zostawia ukośne kreski na etykietach: marszczy się taśma',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 zostawia na etykietach cienkie, ukośne kreski, bo marszczy się taśma barwiąca. Jak założyć taśmę od nowa, ustawić temperaturę druku, docisk i prowadnicę.',
+      kadr: '/wideo/zt421-kreski.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: ukośne kreski w Zebrze ZT421, marszczy się taśma (0:58).',
+    },
+    {
+      youtubeId: 'EE7tyAMQoz4',
+      tytul: 'Skaner nie czyta kodów z Zebry ZT411: ustaw Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z drukarki Zebra ZT411. Jak po wyglądzie kresek poznać druk za ciemny albo za jasny, ustawić Darkness i Print Speed i zostawić wolne miejsce wokół kodu.',
+      kadr: '/wideo/zt411-kody-sie-nie-skanuja.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: skaner nie czyta kodów z Zebry ZT411, ustawienie Darkness (0:51).',
+    },
+    {
+      youtubeId: 'IglLk3zsALw',
+      tytul: 'Skaner nie czyta kodów z Zebry ZT421: ustaw Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z drukarki Zebra ZT421. Jak po wyglądzie kresek poznać druk za ciemny albo za jasny, ustawić Darkness i Print Speed i zostawić wolne miejsce wokół kodu.',
+      kadr: '/wideo/zt421-kody-sie-nie-skanuja.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: skaner nie czyta kodów z Zebry ZT421, ustawienie Darkness (0:50).',
+    },
+    {
+      youtubeId: 'zYWlWcl4grU',
+      tytul: 'Zebra ZT411 pomija co drugą etykietę? Kalibracja czujnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 pomija co drugą etykietę albo drukuje na przerwie. Jak sprawdzić Label Type, zrobić kalibrację ręczną (Manual Calibration) i co jeszcze przesuwa wydruk.',
+      kadr: '/wideo/zt411-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT411 pomija co drugą etykietę, kalibracja czujnika (0:58).',
+    },
+    {
+      youtubeId: '7PejUNg_8PI',
+      tytul: 'Zebra ZT421 pomija co drugą etykietę? Kalibracja czujnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 pomija co drugą etykietę albo drukuje na przerwie. Jak sprawdzić Label Type, zrobić kalibrację ręczną (Manual Calibration) i co jeszcze przesuwa wydruk.',
+      kadr: '/wideo/zt421-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT421 pomija co drugą etykietę, kalibracja czujnika (0:58).',
+    },
+    {
+      youtubeId: 'Zs0CRq25l6w',
+      tytul: 'Etykiety uciekają na bok w Zebrze ZT411: prowadnica i docisk',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w drukarce Zebra ZT411 uciekają na bok. Jak ustawić prowadnicę, w którą stronę odrywać etykiety i które pokrętło docisku przekręcić, gdy pas jedzie w lewo albo w prawo.',
+      kadr: '/wideo/zt411-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: etykiety uciekają na bok w Zebrze ZT411 (0:49).',
+    },
+    {
+      youtubeId: '1dIWW_f-LUM',
+      tytul: 'Etykiety uciekają na bok w Zebrze ZT421: prowadnica i docisk',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w drukarce Zebra ZT421 uciekają na bok. Jak ustawić prowadnicę, w którą stronę odrywać etykiety i które pokrętło docisku przekręcić, gdy pas jedzie w lewo albo w prawo.',
+      kadr: '/wideo/zt421-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: etykiety uciekają na bok w Zebrze ZT421 (0:49).',
+    },
+    {
+      youtubeId: '8r6n4qv-zMM',
+      tytul: 'Zebra ZT411 pokazuje Head Identification Failed: nie rozpoznaje głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 pokazuje „Head Identification Failed”, czyli nie rozpoznaje głowicy. Co zrobić po wymianie głowicy, jaka rozdzielczość jest potrzebna i kiedy winny jest kabel głowicy.',
+      kadr: '/wideo/zt411-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Identification Failed” w Zebrze ZT411 (0:53).',
+    },
+    {
+      youtubeId: 'PViJUXKToXw',
+      tytul: 'Zebra ZT421 pokazuje Head Identification Failed: nie rozpoznaje głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 pokazuje „Head Identification Failed”, czyli nie rozpoznaje głowicy. Co zrobić po wymianie głowicy, jaka rozdzielczość jest potrzebna i kiedy winny jest kabel głowicy.',
+      kadr: '/wideo/zt421-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: „Head Identification Failed” w Zebrze ZT421 (0:52).',
+    },
+    {
+      youtubeId: 'jy_PAEFURhQ',
+      tytul: 'Zebra ZT411 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 nie ma sieci i zamiast adresu pokazuje same zera. Co znaczy dioda NETWORK, jak sprawdzić kabel i port, zresetować sieć (Reset Network) i ustawić stały adres.',
+      kadr: '/wideo/zt411-brak-sieci.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT411 nie ma sieci, adres IP 0.0.0.0 (0:59).',
+    },
+    {
+      youtubeId: 'xzKGYgwTZ-I',
+      tytul: 'Zebra ZT421 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 nie ma sieci i zamiast adresu pokazuje same zera. Co znaczy dioda NETWORK, jak sprawdzić kabel i port, zresetować sieć (Reset Network) i ustawić stały adres.',
+      kadr: '/wideo/zt421-brak-sieci.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT421 nie ma sieci, adres IP 0.0.0.0 (1:01).',
+    },
+    {
+      youtubeId: 'TXTyqCdXfSE',
+      tytul: 'Zebra ZT411 bez Wi-Fi: co znaczy migająca dioda NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 nie łączy się z Wi-Fi. Co znaczy czerwone, żółte i zielone miganie diody NETWORK, co sprawdzić na każdym etapie i po co Reset Network.',
+      kadr: '/wideo/zt411-wifi.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT411 bez Wi-Fi, co znaczy dioda NETWORK (0:55).',
+    },
+    {
+      youtubeId: 'qsiEjx1GLsY',
+      tytul: 'Zebra ZT421 bez Wi-Fi: co znaczy migająca dioda NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 nie łączy się z Wi-Fi. Co znaczy czerwone, żółte i zielone miganie diody NETWORK, co sprawdzić na każdym etapie i po co Reset Network.',
+      kadr: '/wideo/zt421-wifi.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-21T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT421 bez Wi-Fi, co znaczy dioda NETWORK (0:54).',
+    },
+    ],
     author: {
       name: 'Zespół TAKMA',
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-01-29',
-    updatedAt: '2026-02-01', // Aktualizacja SEO: linki zewnętrzne, HowTo schema
+    updatedAt: '2026-12-21', // 32 filmy o usterkach ZT411 i ZT421, 10 nowych usterek we wpisie
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -8279,6 +8569,9 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 | Białe linie | - | ❌ Serwis | 2010-6030 zł |
 | Nie włącza się | - | ❌ Serwis | 350-1540 zł |
 
+
+Pod opisami usterek są krótkie filmy, osobno dla ZT411 i ZT421. Wszystkie znajdziesz też na playlistach [Zebra ZT411: usterki i naprawa](https://www.youtube.com/playlist?list=PLB-yQHwXZqdI) i [Zebra ZT421: usterki i naprawa](https://www.youtube.com/playlist?list=PLOADOgCdpKEc).
+
 ---
 
 ## O drukarkach Zebra ZT411 i ZT421
@@ -8380,6 +8673,14 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 
 📖 [Kalibracja drukarki Zebra - szczegółowy poradnik](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
 
+**Zebra ZT411:**
+
+{{film:pfS4NHNONZc}}
+
+**Zebra ZT421:**
+
+{{film:6RETWgG5aTY}}
+
 ---
 
 ### 2. Błąd "RIBBON OUT" mimo załadowanego ribbonu
@@ -8400,6 +8701,14 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 4. **Wyczyść sensor ribbonu** sprężonym powietrzem
 
 📖 **[Błąd Ribbon Out - szczegółowy poradnik rozwiązania](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)**
+
+**Zebra ZT411:**
+
+{{film:YEygXFdeoR8}}
+
+**Zebra ZT421:**
+
+{{film:StXkLX5JSC0}}
 
 ---
 
@@ -8429,6 +8738,14 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 
 📖 [Jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra)
 
+**Zebra ZT411:**
+
+{{film:VBuQRhtwe_k}}
+
+**Zebra ZT421** (ZT421 drukuje szersze etykiety, więc pokrętła ustawia się inaczej niż w tabeli):
+
+{{film:oa39JO3YqHw}}
+
 ---
 
 ### 4. Przegrzanie głowicy (HEAD OVER TEMP)
@@ -8439,6 +8756,14 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 2. **Obniż Darkness** - zbyt wysoka wartość powoduje przegrzanie
 3. **Zwiększ prędkość druku** - szybszy druk = mniej ciepła
 4. **Sprawdź wentylację** - nie blokuj otworów wentylacyjnych
+
+**Zebra ZT411:**
+
+{{film:SkkbiWzS95Q}}
+
+**Zebra ZT421:**
+
+{{film:hDG7_k0Rm3o}}
 
 ---
 
@@ -8457,6 +8782,14 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 
 > **⚠️ Ostrzeżenie:** Ostrze obcinacza jest OSTRE! Nie dotykaj palcami.
 
+**Zebra ZT411:**
+
+{{film:0vI2Dkohpbg}}
+
+**Zebra ZT421:**
+
+{{film:q-bZcUADp1I}}
+
 ---
 
 ### 6. Białe pionowe linie na wydruku
@@ -8472,6 +8805,243 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 > 🔧 **[Zgłoś drukarkę do wymiany głowicy →](/#formularz)**
 
 📖 **[Wymiana głowicy drukarki Zebra - kiedy konieczna i ile kosztuje?](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)**
+
+**Zebra ZT411:**
+
+{{film:Zo20vXuELIw}}
+
+**Zebra ZT421:**
+
+{{film:bv5FV7hTKcY}}
+
+---
+
+### 7. Komunikat HEAD OPEN mimo zamkniętej głowicy
+
+Drukarka uważa, że głowica jest otwarta. Dopóki nie zamknie się do końca, nie drukuje.
+
+**Rozwiązanie:**
+
+1. Otwórz pokrywę i podnieś głowicę dźwignią.
+2. Sprawdź, czy pod głowicą nic nie leży. Wyjmij pogięte etykiety i wygładź taśmę.
+3. Opuść dźwignię mocno, do samego końca, aż się zablokuje.
+4. Naciśnij **PAUSE** i drukuj dalej.
+
+Komunikat nie znika? Drukarka nie widzi zamkniętej głowicy. Winny bywa zamek głowicy albo czujnik, a to już naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:JA6yYZaQwxE}}
+
+**Zebra ZT421:**
+
+{{film:tLunkqTuujI}}
+
+---
+
+### 8. Drukarka nie włącza się (czarny ekran)
+
+**Rozwiązanie (sprawdź po kolei):**
+
+1. **Przełącznik z tyłu drukarki:** kreska (|) oznacza włączoną, kółko (O) wyłączoną.
+2. **Kabel zasilający:** wyłącz drukarkę, wyjmij kabel z obu stron i wciśnij go do końca, najpierw w drukarkę, potem w gniazdko.
+3. **Gniazdko:** podłącz do niego urządzenie, które na pewno działa, na przykład lampkę.
+4. **Listwa i przedłużacz:** omiń je i podłącz drukarkę prosto do ściany.
+
+Dalej nic? W środku mógł poluzować się kabel panelu, mógł też zepsuć się zasilacz albo płyta główna. Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:9byQizPGgi0}}
+
+**Zebra ZT421:**
+
+{{film:3mn7-a6vcY0}}
+
+---
+
+### 9. Drukarka nie podaje etykiet (PAPER JAM)
+
+Naciśnij **FEED**. Drukarka powinna wysunąć jedną pustą etykietę. Jeśli wałek się kręci, a etykieta stoi, coś blokuje jej drogę.
+
+**Rozwiązanie:**
+
+1. Otwórz pokrywę i podnieś głowicę.
+2. Etykieta owinęła się na wałku? Odwiń ją powoli palcami, bez noży i śrubokrętów.
+3. Zetrzyj klej patyczkiem z alkoholem izopropylowym, obracając przy tym wałek ręką.
+4. Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+5. Zamknij głowicę i naciśnij **FEED**.
+
+Wałek w ogóle się nie kręci? Przyczyną jest silnik, koła zębate albo elektronika. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:b_4cqi_exok}}
+
+**Zebra ZT421:**
+
+{{film:gtsFZVxHSIY}}
+
+---
+
+### 10. Ukośne kreski na etykietach (marszczy się taśma)
+
+Cienkie, ukośne kreski to zmarszczki taśmy barwiącej odbite na etykiecie.
+
+**Rozwiązanie:**
+
+1. Załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.
+2. Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.
+3. Ustaw najniższy **Darkness**, przy którym druk jest wyraźny, i zmniejsz prędkość druku.
+4. Zmniejsz docisk głowicy do najniższego, przy którym druk jest równy.
+5. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+
+Taśma dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:X0_WzLmDgc4}}
+
+**Zebra ZT421:**
+
+{{film:9K1c7tx2UmM}}
+
+---
+
+### 11. Skaner nie czyta kodów kreskowych
+
+Obejrzyj etykietę z bliska. Grube kreski i zalane litery oznaczają za ciemny druk. Poszarpane kreski z dziurami oznaczają za jasny.
+
+**Rozwiązanie:**
+
+1. Wejdź w **Menu > Print > Print Quality > Darkness**.
+2. Zmieniaj wartość po trochu i po każdej zmianie drukuj etykietę.
+3. Zostaw najniższą wartość, przy której kreski są czarne i równe.
+4. Dalej nieostro? Zmniejsz **Print Speed** w tym samym menu.
+5. Zostaw wokół kodu wolne miejsce, ponad 3 mm z każdej strony.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:EE7tyAMQoz4}}
+
+**Zebra ZT421:**
+
+{{film:IglLk3zsALw}}
+
+---
+
+### 12. Drukarka pomija co drugą etykietę albo drukuje na przerwie
+
+Drukarka nie wie, gdzie kończy się etykieta, i trzeba jej to pokazać.
+
+**Rozwiązanie:**
+
+1. Sprawdź **Menu > Print > Print Quality > Label Type**. Etykiety z przerwami to **Gap/Notch**.
+2. Wybierz **Menu > Print > Sensors > Manual Calibration > Start Calibration** i wykonaj kroki z ekranu.
+3. Gdy drukarka mierzy przerwę, w czujniku ma leżeć sam podkład, bez etykiety.
+4. Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga, i sprawdź, czy przerwa między etykietami ma od 2 do 4 mm.
+
+Drukarka dalej pomija etykiety? Czujnik może być uszkodzony. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:zYWlWcl4grU}}
+
+**Zebra ZT421:**
+
+{{film:7PejUNg_8PI}}
+
+---
+
+### 13. Etykiety uciekają na bok
+
+**Rozwiązanie:**
+
+1. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+2. Odrywaj etykietę w dół i w lewo. Szarpnięcie w prawo przesuwa cały pas.
+3. Etykiety dalej uciekają? Wyrównaj docisk głowicy dwoma żółtymi pokrętłami:
+   - etykiety jadą w lewo: zwiększ docisk na zewnętrznym pokrętle o jedną pozycję,
+   - etykiety jadą w prawo: zwiększ docisk na wewnętrznym pokrętle (przy ściance) o jedną pozycję.
+4. Po każdej zmianie wydrukuj kilka etykiet i sprawdź krawędź.
+
+Nic nie pomaga? Głowica albo wałek mogą być krzywo zamontowane. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:Zs0CRq25l6w}}
+
+**Zebra ZT421:**
+
+{{film:1dIWW_f-LUM}}
+
+---
+
+### 14. HEAD IDENTIFICATION FAILED: drukarka nie rozpoznaje głowicy
+
+**Rozwiązanie:**
+
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją ponownie.
+2. Komunikat wraca? Sprawdź, czy głowica była ostatnio wymieniana. Potrzebna jest oryginalna głowica Zebra w tej samej rozdzielczości co poprzednia: w ZT411 203, 300 albo 600 dpi, w ZT421 203 albo 300 dpi.
+3. Głowica jest oryginalna? Winny bywa jej kabel. Luźny albo uszkodzony kabel daje też komunikaty **HEAD UNDER TEMP** i **HEAD THERMISTOR FAULT**.
+
+Bez komunikatu, ale dioda **STATUS** miga na czerwono? Drukarka nie może odczytać, jaka to głowica. Głowicę i jej kabel wymienia serwis.
+
+**Zebra ZT411:**
+
+{{film:8r6n4qv-zMM}}
+
+**Zebra ZT421:**
+
+{{film:PViJUXKToXw}}
+
+---
+
+### 15. Brak połączenia z siecią (adres 0.0.0.0)
+
+Adres drukarki sprawdzisz na ekranie, w zakładce **Printer Info**. Same zera oznaczają, że drukarka nie dostała adresu.
+
+**Dioda NETWORK nie świeci:** drukarka nie wykrywa kabla.
+1. Wciśnij kabel do końca w gniazdo z tyłu drukarki i w router.
+2. Spróbuj innego kabla i innego portu.
+
+**Dioda NETWORK świeci na czerwono:** kabel jest podłączony, ale sieć nie odpowiada.
+1. Wybierz **Connection > Networks > Reset Network**.
+2. Potrzebujesz stałego adresu? Ustaw **Wired IP Protocol** na **Permanent**, wpisz adres i jeszcze raz wybierz **Reset Network**.
+
+Nie możesz zmienić ustawień? Nowsze drukarki mają tryb chroniony i najpierw trzeba w nich ustawić hasło. Dalej same zera? Karta sieciowa może być uszkodzona. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:jy_PAEFURhQ}}
+
+**Zebra ZT421:**
+
+{{film:xzKGYgwTZ-I}}
+
+---
+
+### 16. Drukarka nie łączy się z Wi-Fi
+
+Dioda **NETWORK** pokazuje, na którym etapie drukarka utknęła.
+
+| Dioda NETWORK | Znaczenie | Co zrobić? |
+|---------------|-----------|------------|
+| Miga na czerwono | Drukarka szuka sieci | Sprawdź nazwę sieci (ESSID) co do litery |
+| Miga na żółto | Sieć znaleziona, logowanie się nie udaje | Sprawdź hasło i rodzaj zabezpieczeń |
+| Miga na zielono | Połączenie jest, ale sygnał jest słaby | Przysuń drukarkę bliżej routera i dokręć antenę |
+| Świeci na zielono | Połączenie działa | Wszystko OK ✅ |
+
+Po każdej zmianie wybierz **Connection > Networks > Reset Network**, inaczej drukarka nie użyje nowych ustawień. Dioda świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. To naprawa w serwisie.
+
+**Zebra ZT411:**
+
+{{film:TXTyqCdXfSE}}
+
+**Zebra ZT421:**
+
+{{film:qsiEjx1GLsY}}
 
 ---
 
