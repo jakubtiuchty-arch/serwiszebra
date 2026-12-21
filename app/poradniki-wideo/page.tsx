@@ -607,9 +607,9 @@ const videos: Video[] = [
     id: '83',
     title: 'Zebra ZT231R drukuje VOID na każdej etykiecie. Kalibracja RFID',
     description: 'Zebra ZT231R drukuje „VOID” na każdej etykiecie, bo nie zapisuje chipa RFID. Jakie etykiety wybrać (Gen 2), jak skalibrować drukarkę, uruchomić RFID Calibrate i sprawdzić wynik w RFID Test.',
-    youtubeId: 'M2BpJZ5DjU0',
+    youtubeId: 'hZ0JlZRQGaw',
     thumbnail: '/wideo/zt231r-rfid-void.jpg',
-    duration: '0:57',
+    duration: '0:59',
     category: 'drukarki',
     tags: ['ZT231R', 'RFID', 'VOID', 'RFID Calibrate', 'Gen 2'],
     dodano: '2026-12-20'

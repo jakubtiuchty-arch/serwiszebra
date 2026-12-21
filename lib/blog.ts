@@ -32920,13 +32920,13 @@ Zebra ZD220 jest najczęściej używana do druku etykiet kurierskich. Oto szybka
       podpis: 'Film: Zebra ZT231 nie łączy się z Wi-Fi, kolory diody NETWORK (0:54).',
     },
     {
-      youtubeId: 'M2BpJZ5DjU0',
+      youtubeId: 'hZ0JlZRQGaw',
       tytul: 'Zebra ZT231R drukuje VOID na każdej etykiecie. Kalibracja RFID',
       opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT231R drukuje „VOID” na każdej etykiecie, bo nie zapisuje chipa RFID. Jakie etykiety wybrać (Gen 2), jak skalibrować drukarkę, uruchomić RFID Calibrate i sprawdzić wynik w RFID Test.',
       kadr: '/wideo/zt231r-rfid-void.jpg',
-      czas: 'PT57S',
-      dodano: '2026-12-20T18:00:00+01:00',
-      podpis: 'Film: Zebra ZT231R drukuje VOID na etykietach, kalibracja RFID (0:57).',
+      czas: 'PT59S',
+      dodano: '2026-12-21T14:00:00+01:00',
+      podpis: 'Film: Zebra ZT231R drukuje VOID na etykietach, kalibracja RFID (0:59).',
     },
     ],
     author: {
@@ -33479,7 +33479,7 @@ Model **ZT231R** posiada wbudowany moduł RFID UHF do kodowania tagów na etykie
 
 **VOID na każdej etykiecie:** drukarka nie zapisała chipa.
 
-{{film:M2BpJZ5DjU0}}
+{{film:hZ0JlZRQGaw}}
 
 ### Części zamienne RFID (dotyczy tylko ZT231R)
 

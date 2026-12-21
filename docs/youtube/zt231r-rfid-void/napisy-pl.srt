@@ -1,75 +1,75 @@
 1
-00:00:00,000 --> 00:00:05,176
+00:00:00,000 --> 00:00:05,258
 Czy twoja Zebra ZT231R drukuje napis „VOID” na każdej etykiecie?
 
 2
-00:00:05,800 --> 00:00:09,666
+00:00:06,300 --> 00:00:10,626
 To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.
 
 3
-00:00:10,300 --> 00:00:11,491
+00:00:11,300 --> 00:00:12,470
 Najpierw etykiety.
 
 4
-00:00:11,541 --> 00:00:14,800
+00:00:12,520 --> 00:00:15,722
 W każdej musi być chip RFID w standardzie Gen 2.
 
 5
-00:00:15,800 --> 00:00:19,924
+00:00:16,300 --> 00:00:20,794
 Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.
 
 6
-00:00:20,800 --> 00:00:22,215
+00:00:21,800 --> 00:00:23,320
 Teraz kalibracja RFID.
 
 7
-00:00:22,265 --> 00:00:25,412
+00:00:23,370 --> 00:00:26,744
 Naciśnij FEED, niech wysunie się jedna etykieta.
 
 8
-00:00:25,462 --> 00:00:26,477
+00:00:26,794 --> 00:00:27,886
 Nie odrywaj jej.
 
 9
-00:00:27,300 --> 00:00:29,565
+00:00:28,800 --> 00:00:31,214
 Wejdź w menu RFID i wybierz RFID Calibrate.
 
 10
-00:00:29,615 --> 00:00:32,904
+00:00:31,264 --> 00:00:34,766
 Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.
 
 11
-00:00:33,800 --> 00:00:35,875
+00:00:35,800 --> 00:00:38,034
 Sprawdź wynik w RFID Test.
 
 12
-00:00:35,925 --> 00:00:37,591
+00:00:38,084 --> 00:00:39,879
 Odczyt OK i zapis OK?
 
 13
-00:00:37,641 --> 00:00:38,163
+00:00:39,929 --> 00:00:40,494
 Gotowe.
 
 14
-00:00:38,800 --> 00:00:39,892
+00:00:41,300 --> 00:00:42,497
 Napis dalej jest?
 
 15
-00:00:39,942 --> 00:00:43,588
+00:00:42,547 --> 00:00:46,530
 Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.
 
 16
-00:00:44,300 --> 00:00:45,101
+00:00:47,300 --> 00:00:48,116
 Nie pomogło?
 
 17
-00:00:45,151 --> 00:00:46,945
+00:00:48,166 --> 00:00:49,993
 Moduł RFID wymaga naprawy.
 
 18
-00:00:46,995 --> 00:00:49,357
+00:00:50,043 --> 00:00:52,447
 Zgłoś drukarkę na serwis-zebry.pl.
 
 19
-00:00:49,407 --> 00:00:50,705
+00:00:52,497 --> 00:00:53,818
 Link masz w opisie.
