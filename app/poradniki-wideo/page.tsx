@@ -392,6 +392,28 @@ const videos: Video[] = [
     dodano: '2026-12-21'
   },
   {
+    id: '136',
+    title: 'Zebra ZT411 RFID drukuje VOID na każdej etykiecie. Kalibracja RFID',
+    description: 'Zebra ZT411 RFID drukuje „VOID” na każdej etykiecie. Jak sprawdzić etykiety RFID Gen 2, skalibrować etykiety, uruchomić kalibrację RFID (RFID Calibrate) i sprawdzić odczyt i zapis w RFID Test.',
+    youtubeId: 'uaFP19GvGnE',
+    thumbnail: '/wideo/zt411-rfid-void.jpg',
+    duration: '0:58',
+    category: 'drukarki',
+    tags: ['ZT411', 'RFID', 'VOID', 'RFID Calibrate', 'etykiety RFID'],
+    dodano: '2026-12-21'
+  },
+  {
+    id: '137',
+    title: 'Zebra ZT421 RFID drukuje VOID na każdej etykiecie. Kalibracja RFID',
+    description: 'Zebra ZT421 RFID drukuje „VOID” na każdej etykiecie. Jak sprawdzić etykiety RFID Gen 2, skalibrować etykiety, uruchomić kalibrację RFID (RFID Calibrate) i sprawdzić odczyt i zapis w RFID Test.',
+    youtubeId: '5M5PmAQ9h0o',
+    thumbnail: '/wideo/zt421-rfid-void.jpg',
+    duration: '0:57',
+    category: 'drukarki',
+    tags: ['ZT421', 'RFID', 'VOID', 'RFID Calibrate', 'etykiety RFID'],
+    dodano: '2026-12-21'
+  },
+  {
     id: '67',
     title: 'Zebra ZT231 „Media Out”, a etykiety są w środku? Sprawdź czujnik i zrób kalibrację',
     description: 'Zebra ZT231 świeci na czerwono i pokazuje „Media Out”, chociaż rolka jest w środku. Jak włożyć etykiety w szczelinę czujnika, ustawić prowadnicę, oczyścić czujnik, wybrać rodzaj etykiet (Label Type) i zrobić kalibrację ręczną z ekranu.',

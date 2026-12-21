@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT411 RFID drukuje „VOID” na każdej etykiecie? To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.
+
+Co zrobić po kolei:
+1. Sprawdź etykiety. W każdej musi być chip RFID w standardzie Gen 2.
+2. Skalibruj etykiety: Menu → Print → Sensors → Manual Calibration.
+3. Naciśnij FEED, żeby wysunęła się jedna etykieta. Nie odrywaj jej.
+4. Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.
+5. Sprawdź wynik w RFID Test. Odczyt i zapis mają być OK.
+
+Dalej „VOID”? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.
+
+Nie pomogło? Moduł RFID wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy VOID na etykiecie
+0:11 Etykiety Gen 2 i kalibracja etykiet
+0:21 RFID Calibrate
+0:35 RFID Test i inne czytniki
+0:46 VOID dalej się drukuje
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #RFID #drukarkaetykiet

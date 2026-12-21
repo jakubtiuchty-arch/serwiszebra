@@ -180,4 +180,6 @@ export const MINIATURY_YT: MiniaturaYTProps[] = [
   { film: 'zt421-nie-wlacza-sie', model: 'ZEBRA ZT421', linie: ['NIE', 'WŁĄCZA SIĘ', 'BRAK ZASILANIA'], szer: [400, 610, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true },
   { film: 'zt421-ribbon-out', model: 'ZEBRA ZT421', linie: ['BŁĄD', 'RIBBON OUT', 'CZUJNIK TAŚMY'], szer: [540, 580, 585], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 109 },
   { film: 'zt421-wifi', model: 'ZEBRA ZT421', linie: ['BRAK', 'WI-FI', 'DIODA NETWORK'], szer: [520, 500, 610], akcent: [1], kolor: '#FF1F1F', bialyObrys: true },
+  { film: 'zt411-rfid-void', model: 'ZEBRA ZT411', linie: ['BŁĄD RFID', 'VOID', 'NA ETYKIECIE'], szer: [600, 470, 570], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 60 },
+  { film: 'zt421-rfid-void', model: 'ZEBRA ZT421', linie: ['BŁĄD RFID', 'VOID', 'NA ETYKIECIE'], szer: [580, 450, 550], akcent: [1], kolor: '#FF1F1F', bialyObrys: true, trojkat: true, przesun: 150 },
 ]

@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 RFID drukuje napis „VOID” na każdej etykiecie?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.28,
+          5.94
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.932,
+      "do": 6.5
+    },
+    {
+      "tekst": "To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.952,
+      "do": 11.5
+    },
+    {
+      "tekst": "Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.176,
+      "do": 16.5
+    },
+    {
+      "tekst": "Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.016,
+      "do": 21.5
+    },
+    {
+      "tekst": "Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 27.568,
+      "do": 28.0
+    },
+    {
+      "tekst": "Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 33.884,
+      "do": 34.5
+    },
+    {
+      "tekst": "Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.216,
+      "do": 39.5
+    },
+    {
+      "tekst": "Napis dalej jest? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 44.696,
+      "do": 45.0
+    },
+    {
+      "tekst": "Nie pomogło? Moduł RFID wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 51.764,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

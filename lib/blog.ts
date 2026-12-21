@@ -8455,13 +8455,31 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
       dodano: '2026-12-21T10:00:00+01:00',
       podpis: 'Film: Zebra ZT421 bez Wi-Fi, co znaczy dioda NETWORK (0:54).',
     },
+    {
+      youtubeId: 'uaFP19GvGnE',
+      tytul: 'Zebra ZT411 RFID drukuje VOID na każdej etykiecie. Kalibracja RFID',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT411 RFID drukuje „VOID” na każdej etykiecie. Jak sprawdzić etykiety RFID Gen 2, skalibrować etykiety, uruchomić kalibrację RFID (RFID Calibrate) i sprawdzić odczyt i zapis w RFID Test.',
+      kadr: '/wideo/zt411-rfid-void.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-21T13:00:00+01:00',
+      podpis: 'Film: „VOID” na etykietach w Zebrze ZT411 RFID, kalibracja RFID (0:58).',
+    },
+    {
+      youtubeId: '5M5PmAQ9h0o',
+      tytul: 'Zebra ZT421 RFID drukuje VOID na każdej etykiecie. Kalibracja RFID',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT421 RFID drukuje „VOID” na każdej etykiecie. Jak sprawdzić etykiety RFID Gen 2, skalibrować etykiety, uruchomić kalibrację RFID (RFID Calibrate) i sprawdzić odczyt i zapis w RFID Test.',
+      kadr: '/wideo/zt421-rfid-void.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-21T13:00:00+01:00',
+      podpis: 'Film: „VOID” na etykietach w Zebrze ZT421 RFID, kalibracja RFID (0:57).',
+    },
     ],
     author: {
       name: 'Zespół TAKMA',
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-01-29',
-    updatedAt: '2026-12-21', // 32 filmy o usterkach ZT411 i ZT421, 10 nowych usterek we wpisie
+    updatedAt: '2026-12-21', // 34 filmy o usterkach ZT411 i ZT421 (w tym RFID), 11 nowych usterek we wpisie
     readingTime: 15,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -9042,6 +9060,28 @@ Po każdej zmianie wybierz **Connection > Networks > Reset Network**, inaczej dr
 **Zebra ZT421:**
 
 {{film:qsiEjx1GLsY}}
+
+---
+
+### 17. Drukarka RFID drukuje „VOID” na etykietach
+
+Dotyczy wersji **ZT411 RFID** i **ZT421 RFID** (moduł UHF do etykiet EPC Gen 2). Napis **VOID** na etykiecie oznacza, że drukarka nie zapisała chipa i oznaczyła etykietę jako nieudaną.
+
+1. **Etykiety:** w każdej musi być chip RFID w standardzie Gen 2. Drukarka obsługuje tylko takie etykiety.
+2. **Kalibracja etykiet:** **Menu > Print > Sensors > Manual Calibration**.
+3. **Kalibracja RFID:** naciśnij **FEED**, żeby wysunęła się jedna etykieta, i jej nie odrywaj. Potem **Menu > RFID > RFID Calibrate**. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną, i dobierze antenę oraz moc.
+4. **Test:** **RFID > RFID Test** odczytuje i zapisuje chip bez przesuwania etykiety. Odczyt i zapis OK? Gotowe ✅
+5. **VOID dalej się drukuje?** Zamknij pokrywę i odsuń od drukarki inne czytniki RFID i źródła fal radiowych.
+
+Nie pomogło? Czytnik RFID albo jego połączenie wymaga naprawy w serwisie.
+
+**Zebra ZT411 RFID:**
+
+{{film:uaFP19GvGnE}}
+
+**Zebra ZT421 RFID:**
+
+{{film:5M5PmAQ9h0o}}
 
 ---
 

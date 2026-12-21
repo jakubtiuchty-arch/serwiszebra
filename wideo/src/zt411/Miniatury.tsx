@@ -334,6 +334,37 @@ const etykietaLinie = (d: Drukarka) => {
   LINIE.set(d, t)
   return t
 }
+/** etykieta RFID z samym nadrukiem VOID (drukarka nie zapisała chipa), jak w zt231/Rfid.tsx */
+const VOIDT = new WeakMap<Drukarka, THREE.Texture>()
+const etykietaVoid = (d: Drukarka) => {
+  const jest = VOIDT.get(d)
+  if (jest) return jest
+  const SK = 150
+  const [W, HH] = [d.SZ * SK, SKOK * SK]
+  const kn = plotno(W, HH)
+  const c = kn.getContext('2d')!
+  c.fillStyle = PODKLAD
+  c.fillRect(0, 0, W, HH)
+  const m = 0.2 * SK
+  c.save()
+  c.shadowColor = 'rgba(70,50,10,.45)'
+  c.shadowBlur = 5
+  c.fillStyle = PAPIER
+  c.beginPath()
+  c.roundRect(m, 0.15 * SK, W - 2 * m, HH - 0.3 * SK, 0.16 * SK)
+  c.fill()
+  c.restore()
+  c.fillStyle = '#15171A'
+  c.textAlign = 'center'
+  c.font = '800 100px InterHC, Inter, Arial, sans-serif'
+  const f = Math.min(0.62 * HH, (100 * 0.7 * (W - 2 * m)) / c.measureText('VOID').width)
+  c.font = `800 ${f}px InterHC, Inter, Arial, sans-serif`
+  const mm = c.measureText('VOID')
+  c.fillText('VOID', W / 2, HH / 2 + (mm.actualBoundingBoxAscent - mm.actualBoundingBoxDescent) / 2)
+  const t = tekstura(kn, true)
+  VOIDT.set(d, t)
+  return t
+}
 const nadruk = (t: Wstega, tx: THREE.Texture) => {
   ;(t as unknown as { matG: THREE.MeshStandardMaterial }).matG.map = tx
 }
@@ -632,6 +663,14 @@ const T: Record<string, Poza> = {
     d.barwiaca({ posuw: 8, zm: 1 })
     const x = sr(d)
     return { kadr: wBok(orb([x, 16, 19], d.z421 ? 31 : 27, 12, 30), 0.22), ust: swiatlo([x, 15, 19], 15) }
+  },
+  // RFID: etykiety z nadrukiem VOID wychodzą spod głowicy (jak miniatura ZT231R)
+  'rfid-void': (d) => {
+    bezObudowy(d)
+    d.etykiety({ posuw: 2 * SKOK + 10.6, wystaje: 2 * SKOK + 3, ugiecie: 0.5, od: -9 })
+    nadruk(d.wydruk, etykietaVoid(d))
+    const x = sr(d)
+    return { kadr: wBok(orb([x + (d.z421 ? 1.4 : 0.3), 14.2, 22.5], d.z421 ? 30.5 : 22, 10, 26), 0.25), ust: swiatlo([x, 14, 21], 15, [10, 44, 40]) }
   },
 }
 

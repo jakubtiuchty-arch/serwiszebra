@@ -64,36 +64,42 @@ import s19 from '../../../docs/youtube/zt411-nie-wlacza-sie/slowa.json'
 import { Zt421NieWlaczaSie } from './Prad'
 import d20 from '../../../docs/youtube/zt421-nie-wlacza-sie/sceny.json'
 import s20 from '../../../docs/youtube/zt421-nie-wlacza-sie/slowa.json'
+import { Zt411RfidVoid } from './Rfid'
+import d21 from '../../../docs/youtube/zt411-rfid-void/sceny.json'
+import s21 from '../../../docs/youtube/zt411-rfid-void/slowa.json'
+import { Zt421RfidVoid } from './Rfid'
+import d22 from '../../../docs/youtube/zt421-rfid-void/sceny.json'
+import s22 from '../../../docs/youtube/zt421-rfid-void/slowa.json'
 import { Zt411NieRozpoznajeGlowicy } from './Rozpoznanie'
-import d21 from '../../../docs/youtube/zt411-nie-rozpoznaje-glowicy/sceny.json'
-import s21 from '../../../docs/youtube/zt411-nie-rozpoznaje-glowicy/slowa.json'
+import d23 from '../../../docs/youtube/zt411-nie-rozpoznaje-glowicy/sceny.json'
+import s23 from '../../../docs/youtube/zt411-nie-rozpoznaje-glowicy/slowa.json'
 import { Zt421NieRozpoznajeGlowicy } from './Rozpoznanie'
-import d22 from '../../../docs/youtube/zt421-nie-rozpoznaje-glowicy/sceny.json'
-import s22 from '../../../docs/youtube/zt421-nie-rozpoznaje-glowicy/slowa.json'
+import d24 from '../../../docs/youtube/zt421-nie-rozpoznaje-glowicy/sceny.json'
+import s24 from '../../../docs/youtube/zt421-nie-rozpoznaje-glowicy/slowa.json'
 import { Zt411BrakSieci } from './Siec'
-import d23 from '../../../docs/youtube/zt411-brak-sieci/sceny.json'
-import s23 from '../../../docs/youtube/zt411-brak-sieci/slowa.json'
+import d25 from '../../../docs/youtube/zt411-brak-sieci/sceny.json'
+import s25 from '../../../docs/youtube/zt411-brak-sieci/slowa.json'
 import { Zt421BrakSieci } from './Siec'
-import d24 from '../../../docs/youtube/zt421-brak-sieci/sceny.json'
-import s24 from '../../../docs/youtube/zt421-brak-sieci/slowa.json'
+import d26 from '../../../docs/youtube/zt421-brak-sieci/sceny.json'
+import s26 from '../../../docs/youtube/zt421-brak-sieci/slowa.json'
 import { Zt411RibbonOut } from './Tasma'
-import d25 from '../../../docs/youtube/zt411-ribbon-out/sceny.json'
-import s25 from '../../../docs/youtube/zt411-ribbon-out/slowa.json'
+import d27 from '../../../docs/youtube/zt411-ribbon-out/sceny.json'
+import s27 from '../../../docs/youtube/zt411-ribbon-out/slowa.json'
 import { Zt421RibbonOut } from './Tasma'
-import d26 from '../../../docs/youtube/zt421-ribbon-out/sceny.json'
-import s26 from '../../../docs/youtube/zt421-ribbon-out/slowa.json'
+import d28 from '../../../docs/youtube/zt421-ribbon-out/sceny.json'
+import s28 from '../../../docs/youtube/zt421-ribbon-out/slowa.json'
 import { Zt411Wifi } from './Wifi'
-import d27 from '../../../docs/youtube/zt411-wifi/sceny.json'
-import s27 from '../../../docs/youtube/zt411-wifi/slowa.json'
+import d29 from '../../../docs/youtube/zt411-wifi/sceny.json'
+import s29 from '../../../docs/youtube/zt411-wifi/slowa.json'
 import { Zt421Wifi } from './Wifi'
-import d28 from '../../../docs/youtube/zt421-wifi/sceny.json'
-import s28 from '../../../docs/youtube/zt421-wifi/slowa.json'
+import d30 from '../../../docs/youtube/zt421-wifi/sceny.json'
+import s30 from '../../../docs/youtube/zt421-wifi/slowa.json'
 import { Zt411NiePodajeEtykiet } from './Zaciecie'
-import d29 from '../../../docs/youtube/zt411-nie-podaje-etykiet/sceny.json'
-import s29 from '../../../docs/youtube/zt411-nie-podaje-etykiet/slowa.json'
+import d31 from '../../../docs/youtube/zt411-nie-podaje-etykiet/sceny.json'
+import s31 from '../../../docs/youtube/zt411-nie-podaje-etykiet/slowa.json'
 import { Zt421NiePodajeEtykiet } from './Zaciecie'
-import d30 from '../../../docs/youtube/zt421-nie-podaje-etykiet/sceny.json'
-import s30 from '../../../docs/youtube/zt421-nie-podaje-etykiet/slowa.json'
+import d32 from '../../../docs/youtube/zt421-nie-podaje-etykiet/sceny.json'
+import s32 from '../../../docs/youtube/zt421-nie-podaje-etykiet/slowa.json'
 
 export const SERIA: { id: string; film: React.FC<Zt231Props>; dane: Dane; slowa: Slowa }[] = [
   { id: 'zt411-etykiety-uciekaja-na-bok', film: Zt411EtykietyUciekajaNaBok, dane: d0 as Dane, slowa: s0 as Slowa },
@@ -117,14 +123,16 @@ export const SERIA: { id: string; film: React.FC<Zt231Props>; dane: Dane; slowa:
   { id: 'zt421-head-open', film: Zt421HeadOpen, dane: d18 as Dane, slowa: s18 as Slowa },
   { id: 'zt411-nie-wlacza-sie', film: Zt411NieWlaczaSie, dane: d19 as Dane, slowa: s19 as Slowa },
   { id: 'zt421-nie-wlacza-sie', film: Zt421NieWlaczaSie, dane: d20 as Dane, slowa: s20 as Slowa },
-  { id: 'zt411-nie-rozpoznaje-glowicy', film: Zt411NieRozpoznajeGlowicy, dane: d21 as Dane, slowa: s21 as Slowa },
-  { id: 'zt421-nie-rozpoznaje-glowicy', film: Zt421NieRozpoznajeGlowicy, dane: d22 as Dane, slowa: s22 as Slowa },
-  { id: 'zt411-brak-sieci', film: Zt411BrakSieci, dane: d23 as Dane, slowa: s23 as Slowa },
-  { id: 'zt421-brak-sieci', film: Zt421BrakSieci, dane: d24 as Dane, slowa: s24 as Slowa },
-  { id: 'zt411-ribbon-out', film: Zt411RibbonOut, dane: d25 as Dane, slowa: s25 as Slowa },
-  { id: 'zt421-ribbon-out', film: Zt421RibbonOut, dane: d26 as Dane, slowa: s26 as Slowa },
-  { id: 'zt411-wifi', film: Zt411Wifi, dane: d27 as Dane, slowa: s27 as Slowa },
-  { id: 'zt421-wifi', film: Zt421Wifi, dane: d28 as Dane, slowa: s28 as Slowa },
-  { id: 'zt411-nie-podaje-etykiet', film: Zt411NiePodajeEtykiet, dane: d29 as Dane, slowa: s29 as Slowa },
-  { id: 'zt421-nie-podaje-etykiet', film: Zt421NiePodajeEtykiet, dane: d30 as Dane, slowa: s30 as Slowa },
+  { id: 'zt411-rfid-void', film: Zt411RfidVoid, dane: d21 as Dane, slowa: s21 as Slowa },
+  { id: 'zt421-rfid-void', film: Zt421RfidVoid, dane: d22 as Dane, slowa: s22 as Slowa },
+  { id: 'zt411-nie-rozpoznaje-glowicy', film: Zt411NieRozpoznajeGlowicy, dane: d23 as Dane, slowa: s23 as Slowa },
+  { id: 'zt421-nie-rozpoznaje-glowicy', film: Zt421NieRozpoznajeGlowicy, dane: d24 as Dane, slowa: s24 as Slowa },
+  { id: 'zt411-brak-sieci', film: Zt411BrakSieci, dane: d25 as Dane, slowa: s25 as Slowa },
+  { id: 'zt421-brak-sieci', film: Zt421BrakSieci, dane: d26 as Dane, slowa: s26 as Slowa },
+  { id: 'zt411-ribbon-out', film: Zt411RibbonOut, dane: d27 as Dane, slowa: s27 as Slowa },
+  { id: 'zt421-ribbon-out', film: Zt421RibbonOut, dane: d28 as Dane, slowa: s28 as Slowa },
+  { id: 'zt411-wifi', film: Zt411Wifi, dane: d29 as Dane, slowa: s29 as Slowa },
+  { id: 'zt421-wifi', film: Zt421Wifi, dane: d30 as Dane, slowa: s30 as Slowa },
+  { id: 'zt411-nie-podaje-etykiet', film: Zt411NiePodajeEtykiet, dane: d31 as Dane, slowa: s31 as Slowa },
+  { id: 'zt421-nie-podaje-etykiet', film: Zt421NiePodajeEtykiet, dane: d32 as Dane, slowa: s32 as Slowa },
 ]

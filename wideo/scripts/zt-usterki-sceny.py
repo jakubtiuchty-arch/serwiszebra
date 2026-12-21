@@ -578,6 +578,20 @@ def zt4x1(m: str) -> dict[str, list]:
             'Taśma jest gładka, a etykieta czysta? Gotowe.',
             f'Dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. {KON}',
         ],
+        # RFID (Jakub 21.12.2026: „Tak, RFID”): ten sam przebieg co zaakceptowany zt231r-rfid-void; fakty z rozdziałów
+        # „RFID Issues” i „RFID Menu” instrukcji ZT411/ZT421 (tylko Gen 2, RFID Calibrate po kalibracji etykiet i wysunięciu
+        # jednej etykiety, RFID Test, zamknięta pokrywa i z dala od innych czytników, uszkodzony czytnik = serwis)
+        f'{s}-rfid-void': [
+            (f'Czy twoja Zebra {m} RFID drukuje napis „VOID” na każdej etykiecie?', f'Czy twoja Zebra {m} RFID drukuje napis: {{Void}}, na każdej etykiecie?'),
+            'To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.',
+            ('Najpierw etykiety. W każdej musi być chip RFID w standardzie Gen 2.', 'Najpierw etykiety. W każdej musi być chip RFID w standardzie drugiej generacji.'),
+            ('Potem kalibracja etykiet: Menu, Print, Sensors, Manual Calibration.', 'Potem kalibracja etykiet: menu, druk, czujniki, ręczna kalibracja.'),
+            ('Teraz kalibracja RFID. Naciśnij FEED, niech wysunie się jedna etykieta. Nie odrywaj jej.', 'Teraz kalibracja RFID. Naciśnij przycisk wysuwu, niech wysunie się jedna etykieta. Nie odrywaj jej.'),
+            ('Wejdź w menu RFID i wybierz RFID Calibrate. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.', 'Wejdź w menu RFID i wybierz kalibrację. Drukarka sama znajdzie miejsce, w którym chip leży nad anteną.'),
+            ('Sprawdź wynik w RFID Test. Odczyt OK i zapis OK? Gotowe.', 'Sprawdź wynik w teście RFID. Odczyt okej i zapis okej? Gotowe.'),
+            'Napis dalej jest? Zamknij pokrywę i odsuń od drukarki inne czytniki RFID.',
+            f'Nie pomogło? Moduł RFID wymaga naprawy. {KON}',
+        ],
     }
 
 
