@@ -457,7 +457,7 @@ const OSK: [number, number] = [19.5, 7.6]
 export const TOR_PODKLADU: [number, number][] = zaokr([[18.4, 12.32], [19.14, 12.26, 0.12], [19.02, 10.4, 1.2], [18.85, 8.2, 1.5], [18.95, 5.9, 1.6], [20.6, 4.6, 1.6], [24.5, 3.6]], 10)
 
 /** zwykłe okno z listą ustawień na jasnym pulpicie; bez naśladowania konkretnego programu */
-const oknoPC = (s: StanPC) => {
+export const oknoPC = (s: StanPC) => {
   const k = plotno(1840, 1080)
   const c = k.getContext('2d')!
   const F = (w: number, r: number) => `${w} ${r}px InterHC, Inter, Arial, sans-serif`

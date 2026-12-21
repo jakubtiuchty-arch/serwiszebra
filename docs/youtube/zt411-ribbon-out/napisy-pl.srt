@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:03,499
+Czy twoja Zebra ZT411 pokazuje komunikat „Ribbon Out”,
+
+2
+00:00:03,549 --> 00:00:05,930
+chociaż taśma barwiąca jest w środku?
+
+3
+00:00:06,800 --> 00:00:08,513
+Ten komunikat znaczy: brak taśmy.
+
+4
+00:00:08,563 --> 00:00:10,222
+Czujnik po prostu jej nie widzi.
+
+5
+00:00:10,800 --> 00:00:12,636
+Otwórz pokrywę i podnieś głowicę.
+
+6
+00:00:12,686 --> 00:00:15,950
+Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+
+7
+00:00:16,800 --> 00:00:19,295
+Przeciągnij taśmę pod głowicą, tuż przy ściance.
+
+8
+00:00:19,345 --> 00:00:20,726
+Tylko tam widzi ją czujnik.
+
+9
+00:00:21,300 --> 00:00:25,514
+Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
+
+10
+00:00:26,300 --> 00:00:27,390
+Komunikat zostaje?
+
+11
+00:00:27,440 --> 00:00:31,251
+Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration.
+
+12
+00:00:31,301 --> 00:00:32,834
+Dalej prowadzi cię ekran.
+
+13
+00:00:33,800 --> 00:00:35,953
+Masz etykiety termiczne i drukujesz bez taśmy?
+
+14
+00:00:36,003 --> 00:00:37,630
+Zmień Print Type na Direct Thermal.
+
+15
+00:00:38,300 --> 00:00:39,828
+A komunikat „Ribbon In”?
+
+16
+00:00:39,878 --> 00:00:43,773
+To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona.
+
+17
+00:00:43,823 --> 00:00:44,430
+Wyjmij ją.
+
+18
+00:00:45,300 --> 00:00:46,655
+STATUS świeci na zielono?
+
+19
+00:00:46,705 --> 00:00:47,554
+Możesz drukować.
+
+20
+00:00:48,300 --> 00:00:49,719
+Komunikat dalej wraca?
+
+21
+00:00:49,769 --> 00:00:51,989
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:52,039 --> 00:00:53,258
+Link masz w opisie.

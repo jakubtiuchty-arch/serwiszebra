@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,766
+Czy twoja Zebra ZT411 zostawia na etykietach białe linie?
+
+2
+00:00:04,800 --> 00:00:07,176
+Głowica drukuje rzędem setek małych punktów.
+
+3
+00:00:07,226 --> 00:00:09,326
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:10,300 --> 00:00:11,708
+Czasem jest tylko brudny.
+
+5
+00:00:11,758 --> 00:00:15,266
+Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.
+
+6
+00:00:16,300 --> 00:00:18,046
+Dotknij metalowej ramy drukarki.
+
+7
+00:00:18,096 --> 00:00:20,122
+Ładunek z rąk może uszkodzić głowicę.
+
+8
+00:00:20,800 --> 00:00:24,958
+Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.
+
+9
+00:00:25,800 --> 00:00:27,910
+Wyczyść też wałek i obracaj go ręką.
+
+10
+00:00:27,960 --> 00:00:29,710
+Poczekaj, aż alkohol odparuje.
+
+11
+00:00:30,300 --> 00:00:30,919
+Teraz test.
+
+12
+00:00:30,969 --> 00:00:33,718
+Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją.
+
+13
+00:00:33,768 --> 00:00:35,482
+Wydrukuje piętnaście etykiet.
+
+14
+00:00:36,300 --> 00:00:37,139
+Linia zniknęła?
+
+15
+00:00:37,189 --> 00:00:37,554
+Gotowe.
+
+16
+00:00:37,604 --> 00:00:40,162
+Czyść głowicę przy każdej nowej rolce taśmy.
+
+17
+00:00:40,800 --> 00:00:42,978
+Linia jest zawsze w tym samym miejscu?
+
+18
+00:00:43,028 --> 00:00:45,851
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+19
+00:00:45,901 --> 00:00:47,844
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,894 --> 00:00:48,958
+Link masz w opisie.

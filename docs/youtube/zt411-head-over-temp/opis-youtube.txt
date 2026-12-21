@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT411 stanęła w połowie pracy i świeci na żółto? Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+Co zrobić po kolei:
+1. Poczekaj. Kiedy głowica ostygnie, drukarka sama ruszy dalej.
+2. Zostaw wolne miejsce z każdej strony drukarki. Nic pod nią nie wkładaj.
+3. Sprawdź temperaturę w pomieszczeniu. Może być najwyżej 40 stopni.
+4. Zwolnij drukowanie: Menu → Print → Print Quality → Print Speed, mniejsza liczba.
+5. Sprawdź Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.
+
+STATUS znowu jest zielony? Drukuj dalej.
+
+⚠️ Nie dotykaj głowicy, bo może poparzyć.
+
+Komunikat wraca, chociaż głowica jest chłodna? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Żółta dioda i Head Over Temp
+0:17 Miejsce wokół drukarki
+0:27 Print Speed i Darkness
+0:43 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

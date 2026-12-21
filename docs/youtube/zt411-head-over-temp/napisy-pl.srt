@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,294
+Czy twoja Zebra ZT411 stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:07,717
+Na ekranie jest komunikat „Head Over Temp”.
+
+3
+00:00:07,767 --> 00:00:10,814
+Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+4
+00:00:11,800 --> 00:00:14,451
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:14,501 --> 00:00:16,766
+Kiedy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:17,800 --> 00:00:18,636
+Komunikat wraca?
+
+7
+00:00:18,686 --> 00:00:19,910
+Daj drukarce powietrze.
+
+8
+00:00:19,960 --> 00:00:23,398
+Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.
+
+9
+00:00:24,300 --> 00:00:26,786
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+10
+00:00:27,800 --> 00:00:29,346
+Potem zwolnij drukowanie.
+
+11
+00:00:29,396 --> 00:00:34,070
+Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.
+
+12
+00:00:34,800 --> 00:00:37,302
+Sprawdź też Darkness, czyli temperaturę druku.
+
+13
+00:00:37,352 --> 00:00:39,910
+Ustaw najniższą, przy której druk jest wyraźny.
+
+14
+00:00:40,800 --> 00:00:42,195
+STATUS znowu jest zielony?
+
+15
+00:00:42,245 --> 00:00:42,918
+Drukuj dalej.
+
+16
+00:00:43,800 --> 00:00:46,601
+Komunikat wraca, chociaż głowica jest chłodna?
+
+17
+00:00:46,651 --> 00:00:48,708
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:48,758 --> 00:00:49,886
+Link masz w opisie.

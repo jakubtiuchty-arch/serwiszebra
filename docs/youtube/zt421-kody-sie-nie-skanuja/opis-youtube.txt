@@ -1,0 +1,25 @@
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT421? Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny. Kreski są poszarpane i mają dziury? Druk jest za jasny.
+
+Co zrobić po kolei:
+1. Wejdź w Menu → Print → Print Quality → Darkness.
+2. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.
+3. Zostaw najniższą liczbę, przy której kreski są czarne i równe.
+4. Dalej nieostro? Zwolnij drukowanie. Print Speed jest w tym samym menu.
+5. Zostaw puste miejsce wokół kodu: ponad 3 mm z każdej strony.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Za ciemno czy za jasno
+0:14 Darkness krok po kroku
+0:25 Print Speed i miejsce wokół kodu
+0:37 Zużyta głowica
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT421 #drukarkaetykiet

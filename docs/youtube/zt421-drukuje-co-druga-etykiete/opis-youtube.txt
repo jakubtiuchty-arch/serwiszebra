@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT421 pomija co drugą etykietę albo drukuje na przerwie? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Co zrobić po kolei:
+1. Wejdź w Menu → Print → Print Quality i sprawdź Label Type. Ma pasować do etykiet. Etykiety z przerwami to Gap/Notch.
+2. Wejdź w Menu → Print → Sensors i wybierz Manual Calibration, a potem Start Calibration. Ekran prowadzi krok po kroku.
+3. Kiedy drukarka mierzy przerwę, w czujniku ma leżeć sam podkład, bez etykiety.
+4. Potem wraca etykieta. Od teraz drukarka widzi różnicę.
+
+Wydruk dalej się przesuwa?
+1. Wyczyść wałek. Brudny się ślizga.
+2. Sprawdź etykiety. Przerwa między nimi musi mieć od 2 do 4 mm.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego drukarka pomija etykiety i Label Type: Gap/Notch
+0:17 Manual Calibration krok po kroku
+0:33 Brudny wałek i przerwa między etykietami
+0:45 Drukarka dalej pomija etykiety
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT421 #drukarkaetykiet

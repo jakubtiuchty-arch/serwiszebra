@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 zostawia na etykietach cienkie, ukośne kreski?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.84,
+      "do": 5.5
+    },
+    {
+      "tekst": "To marszczy się taśma barwiąca. Każda zmarszczka odbija się na etykiecie.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.944,
+      "do": 10.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 16.328,
+      "do": 17.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 22.908,
+      "do": 23.5
+    },
+    {
+      "tekst": "Teraz temperatura druku. Ustaw najniższą, przy której druk jest wyraźny, i zwolnij drukowanie.",
+      "od": 23.5,
+      "tekstOd": 23.8,
+      "tekstDo": 29.064,
+      "do": 29.5
+    },
+    {
+      "tekst": "Docisk głowicy też zmniejsz do najniższego, przy którym druk jest równy.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 33.408,
+      "do": 34.0
+    },
+    {
+      "tekst": "Etykiety nie mogą jeździć na boki. Dosuń prowadnicę tak, żeby tylko dotykała ich krawędzi.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 39.348,
+      "do": 40.0
+    },
+    {
+      "tekst": "Taśma jest gładka, a etykieta czysta? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 43.052,
+      "do": 43.5
+    },
+    {
+      "tekst": "Dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 51.792,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

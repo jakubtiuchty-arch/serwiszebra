@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 pokazuje komunikat „Media Out”, a etykiety są założone?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.24,
+          5.1
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.588,
+      "do": 6.0
+    },
+    {
+      "tekst": "W tej drukarce czujnik etykiet się przesuwa. Gdy stoi obok etykiet, drukarka ich nie widzi.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.092,
+      "do": 11.5
+    },
+    {
+      "tekst": "Otwórz pokrywę, podnieś głowicę i wyjmij taśmę barwiącą.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 14.976,
+      "do": 15.5
+    },
+    {
+      "tekst": "Znajdź zielone światło czujnika. Ma padać na etykiety i przechodzić tylko przez przerwę między nimi.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.944,
+      "do": 21.5
+    },
+    {
+      "tekst": "Jeśli świeci obok, przesuń czujnik żółtym suwakiem.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 24.64,
+      "do": 25.0
+    },
+    {
+      "tekst": "Przy etykietach z otworem ustaw światło dokładnie na otworze.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 28.564,
+      "do": 29.0
+    },
+    {
+      "tekst": "Załóż taśmę, zamknij głowicę i pokrywę. Na ekranie wybierz Print, Sensors i Manual Calibration.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 35.156,
+      "do": 35.5
+    },
+    {
+      "tekst": "Naciśnij PAUSE. Niebieski ekran oznacza, że drukarka jest gotowa.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 39.272,
+      "do": 39.5
+    },
+    {
+      "tekst": "Komunikat wraca? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 46.16,
+      "do": 51.5
+    }
+  ],
+  "koniec": 51.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

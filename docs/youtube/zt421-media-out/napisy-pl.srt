@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:05,538
+Czy twoja Zebra ZT421 pokazuje komunikat „Media Out”, a etykiety są założone?
+
+2
+00:00:06,300 --> 00:00:08,593
+W tej drukarce czujnik etykiet się przesuwa.
+
+3
+00:00:08,643 --> 00:00:11,042
+Gdy stoi obok etykiet, drukarka ich nie widzi.
+
+4
+00:00:11,800 --> 00:00:14,926
+Otwórz pokrywę, podnieś głowicę i wyjmij taśmę barwiącą.
+
+5
+00:00:15,800 --> 00:00:17,413
+Znajdź zielone światło czujnika.
+
+6
+00:00:17,463 --> 00:00:20,894
+Ma padać na etykiety i przechodzić tylko przez przerwę między nimi.
+
+7
+00:00:21,800 --> 00:00:24,590
+Jeśli świeci obok, przesuń czujnik żółtym suwakiem.
+
+8
+00:00:25,300 --> 00:00:28,514
+Przy etykietach z otworem ustaw światło dokładnie na otworze.
+
+9
+00:00:29,300 --> 00:00:31,680
+Załóż taśmę, zamknij głowicę i pokrywę.
+
+10
+00:00:31,730 --> 00:00:35,106
+Na ekranie wybierz Print, Sensors i Manual Calibration.
+
+11
+00:00:35,800 --> 00:00:36,564
+Naciśnij PAUSE.
+
+12
+00:00:36,614 --> 00:00:39,222
+Niebieski ekran oznacza, że drukarka jest gotowa.
+
+13
+00:00:39,800 --> 00:00:40,799
+Komunikat wraca?
+
+14
+00:00:40,849 --> 00:00:42,635
+Czujnik może być uszkodzony.
+
+15
+00:00:42,685 --> 00:00:44,864
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:44,914 --> 00:00:46,110
+Link masz w opisie.

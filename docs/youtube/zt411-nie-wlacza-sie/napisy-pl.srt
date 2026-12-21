@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,166
+Czy twoja Zebra ZT411 nie włącza się, a ekran jest czarny?
+
+2
+00:00:04,800 --> 00:00:05,882
+Zacznij od prądu.
+
+3
+00:00:05,932 --> 00:00:08,081
+Z tyłu drukarki jest przełącznik.
+
+4
+00:00:08,131 --> 00:00:09,679
+Kreska znaczy: włączona.
+
+5
+00:00:09,729 --> 00:00:11,278
+Kółko znaczy: wyłączona.
+
+6
+00:00:12,300 --> 00:00:14,774
+Wyłącz drukarkę i wyjmij kabel z obu stron.
+
+7
+00:00:14,824 --> 00:00:18,706
+Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+
+8
+00:00:19,300 --> 00:00:20,465
+Sprawdź samo gniazdko.
+
+9
+00:00:20,515 --> 00:00:23,834
+Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+
+10
+00:00:24,800 --> 00:00:26,403
+Masz listwę albo przedłużacz?
+
+11
+00:00:26,453 --> 00:00:28,910
+Omiń je i podłącz drukarkę prosto do ściany.
+
+12
+00:00:29,800 --> 00:00:30,724
+Włącz drukarkę.
+
+13
+00:00:30,774 --> 00:00:33,191
+Zapalają się diody, a po chwili ekran?
+
+14
+00:00:33,241 --> 00:00:33,646
+Gotowe.
+
+15
+00:00:34,300 --> 00:00:34,836
+Dalej nic?
+
+16
+00:00:34,886 --> 00:00:37,239
+W środku mógł poluzować się kabel panelu.
+
+17
+00:00:37,289 --> 00:00:39,994
+Mógł też zepsuć się zasilacz albo płyta główna.
+
+18
+00:00:40,800 --> 00:00:44,416
+Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+19
+00:00:44,466 --> 00:00:46,493
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,543 --> 00:00:47,654
+Link masz w opisie.

@@ -391,6 +391,200 @@ FILMY: dict[str, list] = {
 }
 
 
+def zt4x1(m: str) -> dict[str, list]:
+    """Seria ZT411 i ZT421 (zlecenie Jakuba, 20.12.2026: „Robimy osobne na ZT411 i osobne dla ZT421”).
+
+    Fakty z ZT411/ZT421 User Guide (docs.zebra.com/us/en/printers/industrial/zt411-zt421-ug): diody jak w ZT231, docisk z tabeli
+    „Adjust the Printhead Pressure” (dla każdego modelu inna), menu Print > Print Quality > Label Type, test PAUSE (15 etykiet),
+    czyszczenie gilotyny po każdej rolce, odrywanie w dół i w lewo. ZT411 nie ma regulacji naciągu taśmy (końcówek trzpieni).
+    """
+    s = m.lower()
+    z421 = m == 'ZT421'
+    dpi = ('Są dwie wersje: 203 i 300 dpi.', 'Są dwie wersje: dwieście trzy i trzysta dpi.') if z421 else ('Są trzy wersje: 203, 300 i 600 dpi.', 'Są trzy wersje: dwieście trzy, trzysta i sześćset dpi.')
+    szer, waska = ('Trzynaście centymetrów i więcej? Ustaw oba na dwa i pół.', 'cztery i jeden') if z421 else ('Dziewięć centymetrów i więcej? Ustaw oba na dwa.', 'trzy i jeden')
+    return {
+        f'{s}-media-out': [
+            (f'Czy twoja Zebra {m} pokazuje komunikat „Media Out”, a etykiety są założone?', f'Czy twoja Zebra {m} pokazuje komunikat: {{Media Out}}, a etykiety są założone?'),
+            'W tej drukarce czujnik etykiet się przesuwa. Gdy stoi obok etykiet, drukarka ich nie widzi.',
+            'Otwórz pokrywę, podnieś głowicę i wyjmij taśmę barwiącą.',
+            'Znajdź zielone światło czujnika. Ma padać na etykiety i przechodzić tylko przez przerwę między nimi.',
+            'Jeśli świeci obok, przesuń czujnik żółtym suwakiem.',
+            'Przy etykietach z otworem ustaw światło dokładnie na otworze.',
+            ('Załóż taśmę, zamknij głowicę i pokrywę. Na ekranie wybierz Print, Sensors i Manual Calibration.', 'Załóż taśmę, zamknij głowicę i pokrywę. Na ekranie wybierz druk, czujniki i ręczną kalibrację.'),
+            ('Naciśnij PAUSE. Niebieski ekran oznacza, że drukarka jest gotowa.', 'Naciśnij pauzę. Niebieski ekran oznacza, że drukarka jest gotowa.'),
+            f'Komunikat wraca? Czujnik może być uszkodzony. {KON}',
+        ],
+        f'{s}-ribbon-out': [
+            (f'Czy twoja Zebra {m} pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku?', f'Czy twoja Zebra {m} pokazuje komunikat: {{Ribbon Out}}, chociaż taśma barwiąca jest w środku?'),
+            'Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.',
+            'Otwórz pokrywę i podnieś głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.',
+            'Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.',
+            'Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.',
+            ('Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.', 'Komunikat zostaje? Skalibruj drukarkę: menu, druk, czujniki, ręczna kalibracja. Dalej prowadzi cię ekran.'),
+            ('Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.', 'Masz etykiety termiczne i drukujesz bez taśmy? Zmień rodzaj druku na termiczny.'),
+            ('A komunikat „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.', 'A komunikat: {Ribbon In}? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.'),
+            ('STATUS świeci na zielono? Możesz drukować.', 'Status świeci na zielono? Możesz drukować.'),
+            f'Komunikat dalej wraca? {KON}',
+        ],
+        f'{s}-head-open': [
+            (f'Czy twoja Zebra {m} pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta?', f'Czy twoja Zebra {m} pokazuje komunikat: {{Head Open}}, chociaż głowica jest zamknięta?'),
+            'Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.',
+            'Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca.',
+            'Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.',
+            'Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować.',
+            ('Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.', 'Komunikat zniknął? Naciśnij pauzę i drukuj dalej.'),
+            'Komunikat nie znika? Drukarka nie widzi zamkniętej głowicy. Winny bywa jej zamek albo czujnik.',
+            f'To naprawa w serwisie. {KON}',
+        ],
+        f'{s}-nie-wlacza-sie': [
+            f'Czy twoja Zebra {m} nie włącza się, a ekran jest czarny?',
+            'Zacznij od prądu. Z tyłu drukarki jest przełącznik. Kreska znaczy: włączona. Kółko znaczy: wyłączona.',
+            'Wyłącz drukarkę i wyjmij kabel z obu stron. Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.',
+            'Sprawdź samo gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.',
+            'Masz listwę albo przedłużacz? Omiń je i podłącz drukarkę prosto do ściany.',
+            'Włącz drukarkę. Zapalają się diody, a po chwili ekran? Gotowe.',
+            'Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna.',
+            f'Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. {KON}',
+        ],
+        f'{s}-nie-podaje-etykiet': [
+            (f'Czy twoja Zebra {m} nie podaje etykiet albo pokazuje komunikat „Paper Jam”?', f'Czy twoja Zebra {m} nie podaje etykiet albo pokazuje komunikat: {{Paper Jam}}?'),
+            ('Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.', 'Naciśnij przycisk wysuwu. Drukarka powinna wysunąć jedną pustą etykietę.'),
+            'Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.',
+            'Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.',
+            'Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.',
+            'Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.',
+            ('Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.', 'Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij przycisk wysuwu.'),
+            'Etykieta wychodzi równo? Gotowe.',
+            f'Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. {KON}',
+        ],
+        f'{s}-head-over-temp': [
+            f'Czy twoja Zebra {m} stanęła w połowie pracy i świeci na żółto?',
+            ('Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.', 'Na ekranie jest komunikat: {Head Over Temp}. Głowica jest za gorąca, więc drukarka zrobiła przerwę.'),
+            'Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej.',
+            'Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.',
+            'W pomieszczeniu może być najwyżej czterdzieści stopni.',
+            ('Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.', 'Potem zwolnij drukowanie. Wejdź w menu, druk, jakość druku, prędkość druku i wybierz mniejszą liczbę.'),
+            ('Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.', 'Sprawdź też zaczernienie, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.'),
+            ('STATUS znowu jest zielony? Drukuj dalej.', 'Status znowu jest zielony? Drukuj dalej.'),
+            f'Komunikat wraca, chociaż głowica jest chłodna? {KON}',
+        ],
+        f'{s}-nie-rozpoznaje-glowicy': [
+            (f'Czy twoja Zebra {m} pokazuje komunikat „Head Identification Failed”?', f'Czy twoja Zebra {m} pokazuje komunikat: {{Head Identification Failed}}?'),
+            'Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.',
+            'Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.',
+            'Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.',
+            (f'{dpi[0]} Weź taką samą, jaka była.', f'{dpi[1]} Weź taką samą, jaka była.'),
+            ('Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.', 'Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: {Head Under Temp}, albo: {Head Thermistor Fault}.'),
+            ('Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.', 'Nie ma komunikatu, ale status miga na czerwono? Drukarka nie może odczytać, jaka to głowica.'),
+            f'Głowicę i kabel wymienisz w serwisie. {KON}',
+        ],
+        f'{s}-cutter-error': [
+            (f'Czy twoja Zebra {m} z gilotyną pokazuje komunikat „Cutter Error”?', f'Czy twoja Zebra {m} z gilotyną pokazuje komunikat: {{Cutter Error}}?'),
+            'Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz.',
+            'Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.',
+            'Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.',
+            'Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza. Poczekaj, aż wyschnie.',
+            'Nałóż na ostrze cienką warstwę oleju silikonowego. Nadmiar zetrzyj.',
+            'Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.',
+            'Komunikat zniknął? Gotowe. Czyść gilotynę po każdej rolce etykiet.',
+            f'Błąd wraca? Gilotyna wymaga naprawy. {KON}',
+        ],
+        f'{s}-kody-sie-nie-skanuja': [
+            f'Czy skaner nie czyta kodów z twojej drukarki Zebra {m}?',
+            'Obejrzyj etykietę z bliska. Kreski są grube, a litery zalane? Druk jest za ciemny.',
+            'Kreski są poszarpane i mają dziury? Druk jest za jasny.',
+            ('Wejdź w Menu, Print, Print Quality, Darkness. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.', 'Wejdź w menu, druk, jakość druku, zaczernienie. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.'),
+            'Zostaw najniższą liczbę, przy której kreski są czarne i równe.',
+            ('Dalej nieostro? Zwolnij drukowanie. Print Speed jest w tym samym menu.', 'Dalej nieostro? Zwolnij drukowanie. Prędkość druku jest w tym samym menu.'),
+            'Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.',
+            'Skaner pika? Gotowe.',
+            f'Kod dalej się nie skanuje? Głowica może być zużyta. {KON}',
+        ],
+        f'{s}-biale-linie': [
+            f'Czy twoja Zebra {m} zostawia na etykietach białe linie?',
+            'Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje.',
+            'Czasem jest tylko brudny. Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.',
+            'Dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę.',
+            'Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.',
+            'Wyczyść też wałek i obracaj go ręką. Poczekaj, aż alkohol odparuje.',
+            ('Teraz test. Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Wydrukuje piętnaście etykiet.', 'Teraz test. Wyłącz drukarkę, przytrzymaj pauzę i włącz ją. Wydrukuje piętnaście etykiet.'),
+            'Linia zniknęła? Gotowe. Czyść głowicę przy każdej nowej rolce taśmy.',
+            f'Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. {KON}',
+        ],
+        f'{s}-etykiety-uciekaja-na-bok': [
+            f'Czy etykiety w twojej drukarce Zebra {m} uciekają na bok?',
+            'Najpierw prowadnica. Dosuń ją tak, żeby tylko dotykała krawędzi etykiet.',
+            'Potem odrywanie. Ciągnij etykietę w dół i w lewo. Szarpnięcie w prawo przesuwa cały pas.',
+            'Dalej uciekają? Wyrównaj docisk głowicy dwoma żółtymi pokrętłami.',
+            'Etykiety jadą w lewo? Zwiększ docisk na zewnętrznym pokrętle o jeden.',
+            'Jadą w prawo? Zwiększ docisk na wewnętrznym, tym przy ściance.',
+            'Po każdej zmianie wydrukuj kilka etykiet i sprawdź krawędź.',
+            'Etykiety idą prosto? Gotowe.',
+            f'Nic nie pomaga? Głowica albo wałek mogą być krzywo zamontowane. {KON}',
+        ],
+        f'{s}-drukuje-co-druga-etykiete': [
+            f'Czy twoja Zebra {m} pomija co drugą etykietę albo drukuje na przerwie?',
+            'Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.',
+            ('Wejdź w Menu, Print, Print Quality. Label Type ma pasować do etykiet. Te z przerwami to Gap/Notch.', 'Wejdź w menu, druk, jakość druku. Rodzaj etykiet ma pasować do tych, które masz. Te z przerwami to: {Gap Notch}.'),
+            ('Teraz w Sensors wybierz Manual Calibration i Start Calibration. Ekran poprowadzi cię krok po kroku.', 'Teraz w czujnikach wybierz ręczną kalibrację i start. Ekran poprowadzi cię krok po kroku.'),
+            'Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety. Drukarka mierzy przerwę.',
+            'Potem wraca etykieta. Od teraz drukarka widzi różnicę i wie, gdzie zacząć.',
+            'Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.',
+            'Sprawdź też etykiety. Przerwa między nimi musi mieć od dwóch do czterech milimetrów.',
+            'Każda etykieta trafia w swoje miejsce? Gotowe.',
+            f'Dalej pomija? Czujnik może być uszkodzony. {KON}',
+        ],
+        f'{s}-brak-sieci': [
+            f'Czy twoja Zebra {m} nie ma sieci, a zamiast adresu pokazuje same zera?',
+            ('Adres sprawdzisz na ekranie, w zakładce Printer Info. Same zera znaczą: drukarka nie dostała adresu.', 'Adres sprawdzisz na ekranie, w zakładce z informacjami o drukarce. Same zera znaczą: drukarka nie dostała adresu.'),
+            ('Spójrz na diodę NETWORK. Nie świeci? Drukarka nie czuje kabla.', 'Spójrz na diodę sieci. Nie świeci? Drukarka nie czuje kabla.'),
+            'Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.',
+            ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network.', 'Dioda sieci świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz połączenie, sieci i reset sieci.'),
+            ('Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.', 'Potrzebujesz stałego adresu? Ustaw protokół sieci na stały, wpisz adres i znowu zrób reset sieci.'),
+            'Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.',
+            ('NETWORK świeci na zielono i jest adres? Gotowe.', 'Dioda sieci świeci na zielono i jest adres? Gotowe.'),
+            f'Dalej same zera? Karta sieciowa może być uszkodzona. {KON}',
+        ],
+        f'{s}-wifi': [
+            f'Czy twoja Zebra {m} nie łączy się z Wi-Fi?',
+            ('Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.', 'Popatrz na diodę sieci. Pokazuje, na którym etapie drukarka utknęła.'),
+            ('Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci (ESSID). Musi się zgadzać co do litery.', 'Miga na czerwono? Szuka sieci. Sprawdź nazwę sieci. Musi się zgadzać co do litery.'),
+            'Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.',
+            'Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.',
+            ('Po każdej zmianie wybierz Connection, Networks, Reset Network. Bez tego nic się nie zmieni.', 'Po każdej zmianie wybierz połączenie, sieci i reset sieci. Bez tego nic się nie zmieni.'),
+            'Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.',
+            'Dioda świeci na zielono i już nie miga? Gotowe.',
+            f'Świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. {KON}',
+        ],
+        f'{s}-docisk': [
+            f'Czy twoja Zebra {m} drukuje blado z jednej strony etykiety?',
+            'To znak, że głowica dociska nierówno. Z jednej strony mocniej, z drugiej słabiej.',
+            'Otwórz pokrywę. Docisk ustawiasz dwoma żółtymi pokrętłami. Wewnętrzne jest przy ściance, a zewnętrzne bliżej ciebie.',
+            f'Zacznij od szerokości etykiet. {szer}',
+            f'Im węższe etykiety, tym wyżej wewnętrzne, a niżej zewnętrzne. Przy pięciu centymetrach ustaw {waska}.',
+            'Teraz wydrukuj etykietę. Blado po lewej? Przekręć wewnętrzne o jedną pozycję wyżej. Blado po prawej? Zewnętrzne.',
+            'Nie dokręcaj na zapas. Zbyt mocny docisk szybciej zużywa głowicę.',
+            'Druk jest równy od brzegu do brzegu? Gotowe.',
+            f'Dalej blado? Wyczyść głowicę. Jeśli to nie pomoże, {KON[0].lower()}{KON[1:]}',
+        ],
+        f'{s}-kreski': [
+            f'Czy twoja Zebra {m} zostawia na etykietach cienkie, ukośne kreski?',
+            'To marszczy się taśma barwiąca. Każda zmarszczka odbija się na etykiecie.',
+            'Otwórz pokrywę i załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.',
+            'Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.',
+            'Teraz temperatura druku. Ustaw najniższą, przy której druk jest wyraźny, i zwolnij drukowanie.',
+            'Docisk głowicy też zmniejsz do najniższego, przy którym druk jest równy.',
+            'Etykiety nie mogą jeździć na boki. Dosuń prowadnicę tak, żeby tylko dotykała ich krawędzi.',
+            'Taśma jest gładka, a etykieta czysta? Gotowe.',
+            f'Dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. {KON}',
+        ],
+    }
+
+
+FILMY.update(zt4x1('ZT421'))
+FILMY.update({k: v for k, v in zt4x1('ZT411').items() if k != 'zt411-media-out'})  # Media Out ZT411 jest już gotowy
+
+
 def teksty(slug: str) -> list[tuple[str, str]]:
     return [(s, s) if isinstance(s, str) else s for s in FILMY[slug]]
 

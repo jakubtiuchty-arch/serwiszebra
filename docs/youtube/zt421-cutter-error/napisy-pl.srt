@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,056
+Czy twoja Zebra ZT421 z gilotyną pokazuje komunikat „Cutter Error”?
+
+2
+00:00:05,800 --> 00:00:07,904
+Ostrze zatrzymało się na drodze etykiet.
+
+3
+00:00:07,954 --> 00:00:09,734
+Drukarka czeka, aż je odblokujesz.
+
+4
+00:00:10,300 --> 00:00:13,260
+Najpierw wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+5
+00:00:13,310 --> 00:00:15,738
+Ostrze jest ostre, nie dotykaj go palcami.
+
+6
+00:00:16,300 --> 00:00:18,952
+Otwórz pokrywę i wyjmij etykiety z gilotyny.
+
+7
+00:00:19,002 --> 00:00:20,794
+Odkręć śrubę i zdejmij osłonę.
+
+8
+00:00:21,800 --> 00:00:24,850
+Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza.
+
+9
+00:00:24,900 --> 00:00:26,006
+Poczekaj, aż wyschnie.
+
+10
+00:00:26,800 --> 00:00:29,695
+Nałóż na ostrze cienką warstwę oleju silikonowego.
+
+11
+00:00:29,745 --> 00:00:30,638
+Nadmiar zetrzyj.
+
+12
+00:00:31,300 --> 00:00:34,935
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+13
+00:00:34,985 --> 00:00:36,746
+Ostrze samo wróci na miejsce.
+
+14
+00:00:37,300 --> 00:00:38,389
+Komunikat zniknął?
+
+15
+00:00:38,439 --> 00:00:38,831
+Gotowe.
+
+16
+00:00:38,881 --> 00:00:41,298
+Czyść gilotynę po każdej rolce etykiet.
+
+17
+00:00:42,300 --> 00:00:43,035
+Błąd wraca?
+
+18
+00:00:43,085 --> 00:00:44,748
+Gilotyna wymaga naprawy.
+
+19
+00:00:44,798 --> 00:00:47,174
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,224 --> 00:00:48,530
+Link masz w opisie.

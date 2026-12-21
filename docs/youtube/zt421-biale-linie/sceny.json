@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 zostawia na etykietach białe linie?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.096,
+      "do": 4.5
+    },
+    {
+      "tekst": "Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.28,
+      "do": 9.5
+    },
+    {
+      "tekst": "Czasem jest tylko brudny. Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 14.784,
+      "do": 15.0
+    },
+    {
+      "tekst": "Dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 19.084,
+      "do": 19.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 23.968,
+      "do": 24.5
+    },
+    {
+      "tekst": "Wyczyść też wałek i obracaj go ręką. Poczekaj, aż alkohol odparuje.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 28.712,
+      "do": 29.0
+    },
+    {
+      "tekst": "Teraz test. Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Wydrukuje piętnaście etykiet.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 34.58,
+      "do": 35.0
+    },
+    {
+      "tekst": "Linia zniknęła? Gotowe. Czyść głowicę przy każdej nowej rolce taśmy.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 39.148,
+      "do": 39.5
+    },
+    {
+      "tekst": "Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 48.28,
+      "do": 53.5
+    }
+  ],
+  "koniec": 53.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

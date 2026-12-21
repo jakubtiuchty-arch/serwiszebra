@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT411 drukuje blado z jednej strony etykiety? To znak, że głowica dociska nierówno. Docisk ustawiasz dwoma żółtymi pokrętłami: wewnętrzne jest przy ściance, a zewnętrzne bliżej ciebie.
+
+Ustawienie pokręteł według szerokości etykiet:
+• 9 cm i więcej – oba na 2
+• 5 cm – wewnętrzne na 3, zewnętrzne na 1
+
+Co zrobić po kolei:
+1. Ustaw pokrętła według szerokości etykiet.
+2. Wydrukuj etykietę.
+3. Blado po lewej? Przekręć wewnętrzne o jedną pozycję wyżej.
+4. Blado po prawej? Przekręć zewnętrzne o jedną pozycję wyżej.
+
+Nie dokręcaj na zapas. Zbyt mocny docisk szybciej zużywa głowicę.
+
+Dalej blado? Wyczyść głowicę. Jeśli to nie pomoże, to już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Blado z jednej strony: dwa żółte pokrętła
+0:16 Ustawienie według szerokości etykiet
+0:28 Blado po lewej czy po prawej
+0:43 Dalej blado
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

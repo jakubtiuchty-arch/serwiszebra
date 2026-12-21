@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT411 pokazuje komunikat „Head Identification Failed”? Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+2. Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.
+3. Są trzy wersje: 203, 300 i 600 dpi. Weź taką samą, jaka była.
+
+Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” albo „Head Thermistor Fault”.
+Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.
+
+Głowicę i kabel wymienisz w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Identification Failed
+0:10 Restart i oryginalna głowica
+0:26 Kabel głowicy i STATUS migający na czerwono
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

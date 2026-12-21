@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,278
+Czy twoja Zebra ZT421 drukuje blado z jednej strony etykiety?
+
+2
+00:00:05,300 --> 00:00:07,259
+To znak, że głowica dociska nierówno.
+
+3
+00:00:07,309 --> 00:00:09,594
+Z jednej strony mocniej, z drugiej słabiej.
+
+4
+00:00:10,300 --> 00:00:11,083
+Otwórz pokrywę.
+
+5
+00:00:11,133 --> 00:00:13,414
+Docisk ustawiasz dwoma żółtymi pokrętłami.
+
+6
+00:00:13,464 --> 00:00:16,578
+Wewnętrzne jest przy ściance, a zewnętrzne bliżej ciebie.
+
+7
+00:00:17,300 --> 00:00:18,958
+Zacznij od szerokości etykiet.
+
+8
+00:00:19,008 --> 00:00:20,780
+Trzynaście centymetrów i więcej?
+
+9
+00:00:20,830 --> 00:00:22,090
+Ustaw oba na dwa i pół.
+
+10
+00:00:22,800 --> 00:00:26,202
+Im węższe etykiety, tym wyżej wewnętrzne, a niżej zewnętrzne.
+
+11
+00:00:26,252 --> 00:00:28,806
+Przy pięciu centymetrach ustaw cztery i jeden.
+
+12
+00:00:29,800 --> 00:00:31,284
+Teraz wydrukuj etykietę.
+
+13
+00:00:31,334 --> 00:00:32,243
+Blado po lewej?
+
+14
+00:00:32,293 --> 00:00:34,928
+Przekręć wewnętrzne o jedną pozycję wyżej.
+
+15
+00:00:34,978 --> 00:00:35,951
+Blado po prawej?
+
+16
+00:00:36,001 --> 00:00:36,654
+Zewnętrzne.
+
+17
+00:00:37,300 --> 00:00:38,548
+Nie dokręcaj na zapas.
+
+18
+00:00:38,598 --> 00:00:41,026
+Zbyt mocny docisk szybciej zużywa głowicę.
+
+19
+00:00:41,800 --> 00:00:43,960
+Druk jest równy od brzegu do brzegu?
+
+20
+00:00:44,010 --> 00:00:44,390
+Gotowe.
+
+21
+00:00:45,300 --> 00:00:46,032
+Dalej blado?
+
+22
+00:00:46,082 --> 00:00:47,075
+Wyczyść głowicę.
+
+23
+00:00:47,125 --> 00:00:50,660
+Jeśli to nie pomoże, zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:50,710 --> 00:00:51,898
+Link masz w opisie.

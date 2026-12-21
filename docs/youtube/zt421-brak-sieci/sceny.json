@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 nie ma sieci, a zamiast adresu pokazuje same zera?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.096,
+      "do": 5.5
+    },
+    {
+      "tekst": "Adres sprawdzisz na ekranie, w zakładce Printer Info. Same zera znaczą: drukarka nie dostała adresu.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 12.192,
+      "do": 12.5
+    },
+    {
+      "tekst": "Spójrz na diodę NETWORK. Nie świeci? Drukarka nie czuje kabla.",
+      "od": 12.5,
+      "tekstOd": 12.8,
+      "tekstDo": 16.416,
+      "do": 17.0
+    },
+    {
+      "tekst": "Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 23.372,
+      "do": 24.0
+    },
+    {
+      "tekst": "NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Wybierz Connection, Networks, Reset Network.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 30.748,
+      "do": 31.0
+    },
+    {
+      "tekst": "Potrzebujesz stałego adresu? Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 36.812,
+      "do": 37.5
+    },
+    {
+      "tekst": "Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 43.016,
+      "do": 43.5
+    },
+    {
+      "tekst": "NETWORK świeci na zielono i jest adres? Gotowe.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 46.832,
+      "do": 47.5
+    },
+    {
+      "tekst": "Dalej same zera? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.5,
+      "tekstOd": 47.8,
+      "tekstDo": 54.6,
+      "do": 60.0
+    }
+  ],
+  "koniec": 60.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

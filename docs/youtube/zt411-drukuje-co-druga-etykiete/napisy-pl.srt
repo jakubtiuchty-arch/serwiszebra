@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,790
+Czy twoja Zebra ZT411 pomija co drugą etykietę albo drukuje na przerwie?
+
+2
+00:00:05,800 --> 00:00:07,937
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,987 --> 00:00:09,030
+Trzeba jej to pokazać.
+
+4
+00:00:09,800 --> 00:00:12,250
+Wejdź w Menu, Print, Print Quality.
+
+5
+00:00:12,300 --> 00:00:14,608
+Label Type ma pasować do etykiet.
+
+6
+00:00:14,658 --> 00:00:16,608
+Te z przerwami to Gap/Notch.
+
+7
+00:00:17,300 --> 00:00:20,217
+Teraz w Sensors wybierz Manual Calibration i Start Calibration.
+
+8
+00:00:20,267 --> 00:00:21,866
+Ekran poprowadzi cię krok po kroku.
+
+9
+00:00:22,800 --> 00:00:26,427
+Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety.
+
+10
+00:00:26,477 --> 00:00:27,806
+Drukarka mierzy przerwę.
+
+11
+00:00:28,800 --> 00:00:29,958
+Potem wraca etykieta.
+
+12
+00:00:30,008 --> 00:00:32,950
+Od teraz drukarka widzi różnicę i wie, gdzie zacząć.
+
+13
+00:00:33,800 --> 00:00:35,146
+Wydruk dalej się przesuwa?
+
+14
+00:00:35,196 --> 00:00:37,078
+Wyczyść wałek, bo brudny się ślizga.
+
+15
+00:00:37,800 --> 00:00:38,782
+Sprawdź też etykiety.
+
+16
+00:00:38,832 --> 00:00:41,830
+Przerwa między nimi musi mieć od dwóch do czterech milimetrów.
+
+17
+00:00:42,800 --> 00:00:44,878
+Każda etykieta trafia w swoje miejsce?
+
+18
+00:00:44,928 --> 00:00:45,270
+Gotowe.
+
+19
+00:00:46,300 --> 00:00:47,088
+Dalej pomija?
+
+20
+00:00:47,138 --> 00:00:48,891
+Czujnik może być uszkodzony.
+
+21
+00:00:48,941 --> 00:00:51,082
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:51,132 --> 00:00:52,306
+Link masz w opisie.

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,378
+Czy twoja Zebra ZT411 pokazuje komunikat „Head Identification Failed”?
+
+2
+00:00:06,300 --> 00:00:08,096
+Drukarka nie rozpoznaje głowicy.
+
+3
+00:00:08,146 --> 00:00:10,058
+Uważa, że to nie jest część Zebry.
+
+4
+00:00:10,800 --> 00:00:14,054
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+5
+00:00:14,800 --> 00:00:15,613
+Komunikat wraca?
+
+6
+00:00:15,663 --> 00:00:18,040
+Sprawdź, czy ktoś ostatnio wymieniał głowicę.
+
+7
+00:00:18,090 --> 00:00:20,198
+Potrzebna jest oryginalna głowica Zebry.
+
+8
+00:00:20,800 --> 00:00:23,802
+Są trzy wersje: 203, 300 i 600 dpi.
+
+9
+00:00:23,852 --> 00:00:25,982
+Weź taką samą, jaka była.
+
+10
+00:00:26,800 --> 00:00:28,249
+Głowica jest oryginalna?
+
+11
+00:00:28,299 --> 00:00:29,810
+Winny bywa też jej kabel.
+
+12
+00:00:29,860 --> 00:00:34,868
+Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.
+
+13
+00:00:35,800 --> 00:00:38,229
+Nie ma komunikatu, ale STATUS miga na czerwono?
+
+14
+00:00:38,279 --> 00:00:40,550
+Drukarka nie może odczytać, jaka to głowica.
+
+15
+00:00:41,300 --> 00:00:43,539
+Głowicę i kabel wymienisz w serwisie.
+
+16
+00:00:43,589 --> 00:00:45,643
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:45,693 --> 00:00:46,818
+Link masz w opisie.

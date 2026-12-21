@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,894
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT421?
+
+2
+00:00:04,800 --> 00:00:06,411
+Obejrzyj etykietę z bliska.
+
+3
+00:00:06,461 --> 00:00:08,440
+Kreski są grube, a litery zalane?
+
+4
+00:00:08,490 --> 00:00:09,670
+Druk jest za ciemny.
+
+5
+00:00:10,300 --> 00:00:12,309
+Kreski są poszarpane i mają dziury?
+
+6
+00:00:12,359 --> 00:00:13,426
+Druk jest za jasny.
+
+7
+00:00:14,300 --> 00:00:16,932
+Wejdź w Menu, Print, Print Quality, Darkness.
+
+8
+00:00:16,982 --> 00:00:20,746
+Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.
+
+9
+00:00:21,300 --> 00:00:24,402
+Zostaw najniższą liczbę, przy której kreski są czarne i równe.
+
+10
+00:00:25,300 --> 00:00:26,139
+Dalej nieostro?
+
+11
+00:00:26,189 --> 00:00:27,266
+Zwolnij drukowanie.
+
+12
+00:00:27,316 --> 00:00:29,282
+Print Speed jest w tym samym menu.
+
+13
+00:00:30,300 --> 00:00:34,050
+Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
+
+14
+00:00:34,800 --> 00:00:35,750
+Skaner pika?
+
+15
+00:00:35,800 --> 00:00:36,334
+Gotowe.
+
+16
+00:00:37,300 --> 00:00:38,898
+Kod dalej się nie skanuje?
+
+17
+00:00:38,948 --> 00:00:40,419
+Głowica może być zużyta.
+
+18
+00:00:40,469 --> 00:00:42,574
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:42,624 --> 00:00:43,778
+Link masz w opisie.

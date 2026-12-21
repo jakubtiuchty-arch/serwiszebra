@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          6.08,
+          6.77
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.554,
+      "do": 6.0
+    },
+    {
+      "tekst": "Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.74,
+      "do": 11.0
+    },
+    {
+      "tekst": "Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.7,
+      "do": 15.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 18.948,
+      "do": 19.5
+    },
+    {
+      "tekst": "Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 25.168,
+      "do": 25.5
+    },
+    {
+      "tekst": "Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.048,
+      "do": 30.5
+    },
+    {
+      "tekst": "Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek. Zamknij głowicę i naciśnij FEED.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 37.496,
+      "do": 38.0
+    },
+    {
+      "tekst": "Etykieta wychodzi równo? Gotowe.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 40.396,
+      "do": 41.0
+    },
+    {
+      "tekst": "Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 48.892,
+      "do": 54.0
+    }
+  ],
+  "koniec": 54.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

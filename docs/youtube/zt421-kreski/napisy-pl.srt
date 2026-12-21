@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,790
+Czy twoja Zebra ZT421 zostawia na etykietach cienkie, ukośne kreski?
+
+2
+00:00:05,800 --> 00:00:07,534
+To marszczy się taśma barwiąca.
+
+3
+00:00:07,584 --> 00:00:09,894
+Każda zmarszczka odbija się na etykiecie.
+
+4
+00:00:10,800 --> 00:00:12,998
+Otwórz pokrywę i załóż taśmę od nowa.
+
+5
+00:00:13,048 --> 00:00:16,278
+Rolkę i pustą gilzę wsuń na trzpienie do samego końca.
+
+6
+00:00:17,300 --> 00:00:20,141
+Przeciągnij taśmę pod głowicą i nawiń ją na gilzę.
+
+7
+00:00:20,191 --> 00:00:22,858
+Zrób kilka obrotów, aż będzie gładka i napięta.
+
+8
+00:00:23,800 --> 00:00:25,108
+Teraz temperatura druku.
+
+9
+00:00:25,158 --> 00:00:29,014
+Ustaw najniższą, przy której druk jest wyraźny, i zwolnij drukowanie.
+
+10
+00:00:29,800 --> 00:00:33,358
+Docisk głowicy też zmniejsz do najniższego, przy którym druk jest równy.
+
+11
+00:00:34,300 --> 00:00:36,178
+Etykiety nie mogą jeździć na boki.
+
+12
+00:00:36,228 --> 00:00:39,298
+Dosuń prowadnicę tak, żeby tylko dotykała ich krawędzi.
+
+13
+00:00:40,300 --> 00:00:42,564
+Taśma jest gładka, a etykieta czysta?
+
+14
+00:00:42,614 --> 00:00:43,002
+Gotowe.
+
+15
+00:00:43,800 --> 00:00:44,955
+Dalej się marszczy?
+
+16
+00:00:45,005 --> 00:00:48,380
+Głowica albo wałek dociskowy mogą być źle zamontowane.
+
+17
+00:00:48,430 --> 00:00:50,537
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:50,587 --> 00:00:51,742
+Link masz w opisie.

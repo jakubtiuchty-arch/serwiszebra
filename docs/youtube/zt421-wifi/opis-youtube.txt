@@ -1,0 +1,27 @@
+Czy twoja Zebra ZT421 nie łączy się z Wi-Fi? Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.
+
+Co znaczy dioda NETWORK:
+1. Miga na czerwono – drukarka szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery.
+2. Miga na żółto – drukarka znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.
+3. Miga na zielono – drukarka jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.
+4. Świeci na zielono i nie miga – połączenie działa.
+
+Po każdej zmianie wybierz Connection → Networks → Reset Network. Bez tego nic się nie zmieni.
+
+Ustawienia są zablokowane? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.
+
+NETWORK świeci na czerwono bez przerwy? Moduł Wi-Fi może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda NETWORK miga na czerwono, żółto albo zielono
+0:26 Reset Network i tryb chroniony
+0:40 Czerwona dioda NETWORK bez przerwy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT421 #drukarkaetykiet

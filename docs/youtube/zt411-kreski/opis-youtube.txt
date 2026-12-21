@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT411 zostawia na etykietach cienkie, ukośne kreski? To marszczy się taśma barwiąca. Każda zmarszczka odbija się na etykiecie.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i załóż taśmę od nowa. Rolkę i pustą gilzę wsuń na trzpienie do samego końca.
+2. Przeciągnij taśmę pod głowicą i nawiń ją na gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.
+3. Ustaw najniższą temperaturę druku (Darkness), przy której druk jest wyraźny, i zwolnij drukowanie.
+4. Zmniejsz docisk głowicy do najniższego, przy którym druk jest równy.
+5. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+
+Dalej się marszczy? Głowica albo wałek dociskowy mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd ukośne kreski i taśma założona od nowa
+0:22 Temperatura, prędkość i docisk
+0:32 Prowadnica etykiet
+0:42 Dalej się marszczy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT411 drukuje blado z jednej strony etykiety?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.2,
+      "do": 4.5
+    },
+    {
+      "tekst": "To znak, że głowica dociska nierówno. Z jednej strony mocniej, z drugiej słabiej.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.032,
+      "do": 9.5
+    },
+    {
+      "tekst": "Otwórz pokrywę. Docisk ustawiasz dwoma żółtymi pokrętłami. Wewnętrzne jest przy ściance, a zewnętrzne bliżej ciebie.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 16.288,
+      "do": 16.5
+    },
+    {
+      "tekst": "Zacznij od szerokości etykiet. Dziewięć centymetrów i więcej? Ustaw oba na dwa.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.264,
+      "do": 21.5
+    },
+    {
+      "tekst": "Im węższe etykiety, tym wyżej wewnętrzne, a niżej zewnętrzne. Przy pięciu centymetrach ustaw trzy i jeden.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 27.928,
+      "do": 28.5
+    },
+    {
+      "tekst": "Teraz wydrukuj etykietę. Blado po lewej? Przekręć wewnętrzne o jedną pozycję wyżej. Blado po prawej? Zewnętrzne.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 35.728,
+      "do": 36.0
+    },
+    {
+      "tekst": "Nie dokręcaj na zapas. Zbyt mocny docisk szybciej zużywa głowicę.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 39.756,
+      "do": 40.0
+    },
+    {
+      "tekst": "Druk jest równy od brzegu do brzegu? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 42.86,
+      "do": 43.5
+    },
+    {
+      "tekst": "Dalej blado? Wyczyść głowicę. Jeśli to nie pomoże, zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 50.52,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

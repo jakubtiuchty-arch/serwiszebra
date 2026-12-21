@@ -1,0 +1,69 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT411 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.04,
+          5.02
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.676,
+      "do": 6.0
+    },
+    {
+      "tekst": "Ten komunikat znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.284,
+      "do": 11.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę dźwignią. Uważaj, może być gorąca.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.12,
+      "do": 16.5
+    },
+    {
+      "tekst": "Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 20.976,
+      "do": 21.5
+    },
+    {
+      "tekst": "Teraz opuść dźwignię mocno, do samego końca. Ma się zablokować.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.424,
+      "do": 26.0
+    },
+    {
+      "tekst": "Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 29.22,
+      "do": 29.5
+    },
+    {
+      "tekst": "Komunikat nie znika? Drukarka nie widzi zamkniętej głowicy. Winny bywa jej zamek albo czujnik.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 34.944,
+      "do": 35.5
+    },
+    {
+      "tekst": "To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.632,
+      "do": 46.0
+    }
+  ],
+  "koniec": 46.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

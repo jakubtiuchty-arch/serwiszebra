@@ -1,0 +1,89 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT421 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.24,
+          5.42
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 6.228,
+      "do": 6.5
+    },
+    {
+      "tekst": "Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.696,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Rolkę i pustą gilzę wsuń na trzpienie aż do samej ścianki.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 16.628,
+      "do": 17.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.692,
+      "do": 22.0
+    },
+    {
+      "tekst": "Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 26.884,
+      "do": 27.5
+    },
+    {
+      "tekst": "Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 34.256,
+      "do": 34.5
+    },
+    {
+      "tekst": "Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 38.808,
+      "do": 39.5
+    },
+    {
+      "tekst": "A komunikat „Ribbon In”? To odwrotna sytuacja: tryb bez taśmy, a taśma jest założona. Wyjmij ją.",
+      "od": 39.5,
+      "wolno": [
+        [
+          1.04,
+          2.1
+        ]
+      ],
+      "tekstOd": 39.8,
+      "tekstDo": 46.452,
+      "do": 47.0
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "od": 47.0,
+      "tekstOd": 47.3,
+      "tekstDo": 49.7,
+      "do": 50.0
+    },
+    {
+      "tekst": "Komunikat dalej wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 50.0,
+      "tekstOd": 50.3,
+      "tekstDo": 55.196,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

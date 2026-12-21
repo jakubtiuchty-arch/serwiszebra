@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,652
+Czy twoja Zebra ZT421 pokazuje komunikat „Head Open”,
+
+2
+00:00:03,702 --> 00:00:05,818
+chociaż głowica jest zamknięta?
+
+3
+00:00:06,800 --> 00:00:09,131
+Ten komunikat znaczy: głowica jest otwarta.
+
+4
+00:00:09,181 --> 00:00:11,734
+Dopóki nie zamknie się do końca, drukarka stoi.
+
+5
+00:00:12,300 --> 00:00:14,678
+Otwórz pokrywę i podnieś głowicę dźwignią.
+
+6
+00:00:14,728 --> 00:00:16,066
+Uważaj, może być gorąca.
+
+7
+00:00:16,800 --> 00:00:18,595
+Sprawdź, czy nic pod nią nie leży.
+
+8
+00:00:18,645 --> 00:00:20,766
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+9
+00:00:21,800 --> 00:00:24,288
+Teraz opuść dźwignię mocno, do samego końca.
+
+10
+00:00:24,338 --> 00:00:25,326
+Ma się zablokować.
+
+11
+00:00:26,300 --> 00:00:27,336
+Komunikat zniknął?
+
+12
+00:00:27,386 --> 00:00:29,146
+Naciśnij PAUSE i drukuj dalej.
+
+13
+00:00:29,800 --> 00:00:30,908
+Komunikat nie znika?
+
+14
+00:00:30,958 --> 00:00:33,109
+Drukarka nie widzi zamkniętej głowicy.
+
+15
+00:00:33,159 --> 00:00:35,078
+Winny bywa jej zamek albo czujnik.
+
+16
+00:00:35,800 --> 00:00:37,146
+To naprawa w serwisie.
+
+17
+00:00:37,196 --> 00:00:39,304
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:39,354 --> 00:00:40,510
+Link masz w opisie.

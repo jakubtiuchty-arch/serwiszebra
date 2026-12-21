@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,504
+Czy twoja Zebra ZT421 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?
+
+2
+00:00:06,300 --> 00:00:07,286
+Naciśnij FEED.
+
+3
+00:00:07,336 --> 00:00:10,690
+Drukarka powinna wysunąć jedną pustą etykietę.
+
+4
+00:00:11,300 --> 00:00:13,290
+Wałek się kręci, a etykieta stoi?
+
+5
+00:00:13,340 --> 00:00:14,650
+Coś blokuje jej drogę.
+
+6
+00:00:15,300 --> 00:00:17,362
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:17,412 --> 00:00:18,898
+Uważaj, może być gorąca.
+
+8
+00:00:19,800 --> 00:00:21,690
+Etykieta owinęła się na wałku?
+
+9
+00:00:21,740 --> 00:00:23,242
+Odwiń ją powoli palcami.
+
+10
+00:00:23,292 --> 00:00:25,118
+Żadnych noży ani śrubokrętów.
+
+11
+00:00:25,800 --> 00:00:28,582
+Potem zetrzyj klej patyczkiem z alkoholem izopropylowym.
+
+12
+00:00:28,632 --> 00:00:29,998
+Obracaj przy tym wałek ręką.
+
+13
+00:00:30,800 --> 00:00:35,345
+Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+
+14
+00:00:35,395 --> 00:00:37,446
+Zamknij głowicę i naciśnij FEED.
+
+15
+00:00:38,300 --> 00:00:39,873
+Etykieta wychodzi równo?
+
+16
+00:00:39,923 --> 00:00:40,346
+Gotowe.
+
+17
+00:00:41,300 --> 00:00:43,007
+Wałek w ogóle się nie kręci?
+
+18
+00:00:43,057 --> 00:00:45,517
+To silnik, koła zębate albo elektronika.
+
+19
+00:00:45,567 --> 00:00:47,650
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,700 --> 00:00:48,842
+Link masz w opisie.

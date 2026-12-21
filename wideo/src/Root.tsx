@@ -10,11 +10,16 @@ import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
 import { KADRY, KADRY111, KADRYO, KADRYT, Zt111Proba, Zt231Ekrany, Zt231Opcje, Zt231Proba, Zt231Tyl } from './zt231/Proba'
 import { MIN111, MIN231, Miniatury } from './zt231/Miniatury'
+import { MIN411, MIN421, Miniatury as Miniatury411 } from './zt411/Miniatury'
 import { MINIATURY_YT, MiniaturaYT } from './MiniaturyYT'
 import { Zt231Film } from './zt231/Film'
 import { SERIA } from './zt231/Seria'
+import { SERIA as SERIA411 } from './zt411/Seria'
 import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
 import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
+import { Zt411MediaOut } from './zt411/Film'
+import zt411 from '../../docs/youtube/zt411-media-out/sceny.json'
+import zt411Slowa from '../../docs/youtube/zt411-media-out/slowa.json'
 import { Zt231Docisk } from './zt231/Docisk'
 import zt231Docisk from '../../docs/youtube/zt231-docisk/sceny.json'
 import zt231DociskSlowa from '../../docs/youtube/zt231-docisk/slowa.json'
@@ -167,6 +172,12 @@ export const Root: React.FC = () => (
     {SERIA.map(({ id, film, dane, slowa }) => (
       <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
     ))}
+    {/* Seria „jedna usterka = jeden film” na ZT411 i ZT421 (src/zt411/Seria.ts generuje ZT_KAT=zt411 node scripts/zt-seria.mjs) */}
+    {SERIA411.map(({ id, film, dane, slowa }) => (
+      <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
+    ))}
+    {/* Zebra ZT411, „Media Out”: film próbny w stylu „świat w ekranie drukarki”. Render z --gl=angle */}
+    <Composition id="ZT411-Media-Out" component={Zt411MediaOut} durationInFrames={Math.round(zt411.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt411, slowa: zt411Slowa, katalog: 'zt411-media-out', probki: 28, skala: 1 }} />
     {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
     <Composition id="ZT231-Model" component={Zt231Proba} durationInFrames={KADRY.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
     <Composition id="ZT231-Tyl" component={Zt231Tyl} durationInFrames={KADRYT.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
@@ -177,6 +188,8 @@ export const Root: React.FC = () => (
     ))}
     <Composition id="ZT231-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN231).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT231' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN111).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT111' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT411-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN411).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT411' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT421-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN421).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT421' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )

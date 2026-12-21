@@ -1,0 +1,26 @@
+Czy twoja Zebra ZT411 nie włącza się, a ekran jest czarny? Zacznij od prądu.
+
+Co zrobić po kolei:
+1. Sprawdź przełącznik z tyłu drukarki. Kreska (|) znaczy: włączona. Kółko (O) znaczy: wyłączona.
+2. Wyłącz drukarkę i wyjmij kabel z obu stron. Wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+3. Sprawdź gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+4. Omiń listwę i przedłużacz. Podłącz drukarkę prosto do ściany.
+5. Włącz drukarkę. Zapalają się diody, a po chwili ekran? Gotowe.
+
+Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna.
+
+⚠️ Nie otwieraj elektroniki. W środku jest wysokie napięcie. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czarny ekran i przełącznik z tyłu: kreska i kółko
+0:12 Kabel, gniazdko i listwa
+0:34 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

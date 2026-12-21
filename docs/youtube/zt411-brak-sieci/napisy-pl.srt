@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,726
+Czy twoja Zebra ZT411 nie ma sieci, a zamiast adresu pokazuje same zera?
+
+2
+00:00:05,300 --> 00:00:08,681
+Adres sprawdzisz na ekranie, w zakładce Printer Info.
+
+3
+00:00:08,731 --> 00:00:11,658
+Same zera znaczą: drukarka nie dostała adresu.
+
+4
+00:00:12,300 --> 00:00:13,693
+Spójrz na diodę NETWORK.
+
+5
+00:00:13,743 --> 00:00:14,355
+Nie świeci?
+
+6
+00:00:14,405 --> 00:00:15,858
+Drukarka nie czuje kabla.
+
+7
+00:00:16,800 --> 00:00:20,472
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+8
+00:00:20,522 --> 00:00:22,798
+Spróbuj też innego kabla i innego portu.
+
+9
+00:00:23,800 --> 00:00:25,337
+NETWORK świeci na czerwono?
+
+10
+00:00:25,387 --> 00:00:27,395
+Kabel jest, ale sieć nie odpowiada.
+
+11
+00:00:27,445 --> 00:00:29,982
+Wybierz Connection, Networks, Reset Network.
+
+12
+00:00:30,800 --> 00:00:32,205
+Potrzebujesz stałego adresu?
+
+13
+00:00:32,255 --> 00:00:36,206
+Ustaw Wired IP Protocol na Permanent, wpisz adres i znowu zrób Reset Network.
+
+14
+00:00:36,800 --> 00:00:37,979
+Nie możesz nic zmienić?
+
+15
+00:00:38,029 --> 00:00:39,902
+Nowsze drukarki mają tryb chroniony.
+
+16
+00:00:39,952 --> 00:00:41,878
+Najpierw trzeba ustawić w nich hasło.
+
+17
+00:00:42,800 --> 00:00:45,280
+NETWORK świeci na zielono i jest adres?
+
+18
+00:00:45,330 --> 00:00:45,734
+Gotowe.
+
+19
+00:00:46,300 --> 00:00:47,270
+Dalej same zera?
+
+20
+00:00:47,320 --> 00:00:49,502
+Karta sieciowa może być uszkodzona.
+
+21
+00:00:49,552 --> 00:00:51,670
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:51,720 --> 00:00:52,882
+Link masz w opisie.

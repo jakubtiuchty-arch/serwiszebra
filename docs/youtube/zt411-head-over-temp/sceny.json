@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT411 stanęła w połowie pracy i świeci na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.344,
+      "do": 5.0
+    },
+    {
+      "tekst": "Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc drukarka zrobiła przerwę.",
+      "od": 5.0,
+      "wolno": [
+        [
+          1.84,
+          2.98
+        ]
+      ],
+      "tekstOd": 5.3,
+      "tekstDo": 10.864,
+      "do": 11.5
+    },
+    {
+      "tekst": "Poczekaj i nie dotykaj głowicy, bo może poparzyć. Kiedy ostygnie, drukarka sama ruszy dalej.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.816,
+      "do": 17.5
+    },
+    {
+      "tekst": "Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce z każdej strony i nic pod nią nie wkładaj.",
+      "od": 17.5,
+      "tekstOd": 17.8,
+      "tekstDo": 23.448,
+      "do": 24.0
+    },
+    {
+      "tekst": "W pomieszczeniu może być najwyżej czterdzieści stopni.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 26.836,
+      "do": 27.5
+    },
+    {
+      "tekst": "Potem zwolnij drukowanie. Wejdź w Menu, Print, Print Quality, Print Speed i wybierz mniejszą liczbę.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 34.12,
+      "do": 34.5
+    },
+    {
+      "tekst": "Sprawdź też Darkness, czyli temperaturę druku. Ustaw najniższą, przy której druk jest wyraźny.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.96,
+      "do": 40.5
+    },
+    {
+      "tekst": "STATUS znowu jest zielony? Drukuj dalej.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 42.968,
+      "do": 43.5
+    },
+    {
+      "tekst": "Komunikat wraca, chociaż głowica jest chłodna? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 49.936,
+      "do": 55.0
+    }
+  ],
+  "koniec": 55.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

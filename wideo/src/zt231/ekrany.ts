@@ -704,3 +704,6 @@ export const rysujEkran = (c: C, s: StanEkranu) => {
   }
   c.restore()
 }
+
+// klocki ekranu używane też przez ZT411
+export { prost, tekst, zebatka, siec, drukarka, fala, folder, strzalka, dom, serce, kalIkona, dolneMenu, naglowek, karty, zakladki }

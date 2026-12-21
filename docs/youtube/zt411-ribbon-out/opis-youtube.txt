@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT411 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku? Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Rolkę taśmy i pustą gilzę wsuń na trzpienie aż do samej ścianki.
+3. Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.
+4. Nawiń taśmę na gilzę, zrób kilka obrotów i opuść dźwignię, aż się zablokuje.
+5. Komunikat zostaje? Wybierz Menu → Print → Sensors → Manual Calibration i wykonaj kroki z ekranu.
+
+Drukujesz na etykietach termicznych bez taśmy? Zmień Print Type na Direct Thermal.
+Komunikat „Ribbon In” to odwrotna sytuacja: drukarka jest w trybie bez taśmy, a taśma jest założona. Wyjmij ją.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat dalej wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Ribbon Out
+0:10 Taśma na trzpieniach i pod głowicą
+0:26 Manual Calibration, Direct Thermal i Ribbon In
+0:48 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

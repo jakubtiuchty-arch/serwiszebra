@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT411 z gilotyną pokazuje „Cutter Error”? Ostrze zatrzymało się na drodze etykiet. Drukarka czeka, aż je odblokujesz.
+
+⚠️ Zanim zaczniesz, wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre. Nie dotykaj go palcami.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę i wyjmij kabel z gniazdka.
+2. Otwórz pokrywę i wyjmij etykiety z gilotyny.
+3. Odkręć śrubę i zdejmij osłonę.
+4. Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza. Poczekaj, aż wyschnie.
+5. Nałóż na ostrze cienką warstwę oleju silikonowego. Nadmiar zetrzyj.
+6. Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.
+
+Komunikat zniknął? Czyść gilotynę po każdej rolce etykiet.
+
+Błąd wraca? Gilotyna wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Cutter Error
+0:10 Wyłącz drukarkę i zdejmij osłonę
+0:21 Czyszczenie i olej silikonowy
+0:41 Cutter Error wraca
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

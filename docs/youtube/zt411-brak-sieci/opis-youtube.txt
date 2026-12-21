@@ -1,0 +1,32 @@
+Czy twoja Zebra ZT411 nie ma sieci, a zamiast adresu pokazuje same zera? To znaczy, że drukarka nie dostała adresu. Adres sprawdzisz na ekranie, w zakładce Printer Info.
+
+Dioda NETWORK nie świeci – drukarka nie czuje kabla:
+1. Wciśnij kabel do końca w gniazdo z tyłu drukarki i w router.
+2. Spróbuj innego kabla.
+3. Spróbuj innego portu.
+
+Dioda NETWORK świeci na czerwono – kabel jest, ale sieć nie odpowiada:
+1. Wybierz Connection → Networks → Reset Network.
+2. Jeśli potrzebujesz stałego adresu, ustaw Wired IP Protocol na Permanent i wpisz adres.
+3. Po wpisaniu adresu jeszcze raz wybierz Reset Network.
+
+Nie możesz nic zmienić? Nowsze drukarki mają tryb chroniony. Najpierw trzeba ustawić w nich hasło.
+
+NETWORK świeci na zielono i jest adres? Gotowe.
+
+Dalej same zera? Karta sieciowa może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Same zera zamiast adresu IP
+0:12 NETWORK nie świeci: kabel i port
+0:23 NETWORK na czerwono: Reset Network i stały adres
+0:36 Tryb chroniony i dalej same zera
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

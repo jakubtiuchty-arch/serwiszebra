@@ -1,0 +1,79 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT411 pokazuje komunikat „Head Identification Failed”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.16,
+          6.26
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.428,
+      "do": 6.0
+    },
+    {
+      "tekst": "Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.108,
+      "do": 10.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 14.104,
+      "do": 14.5
+    },
+    {
+      "tekst": "Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 20.248,
+      "do": 20.5
+    },
+    {
+      "tekst": "Są trzy wersje: 203, 300 i 600 dpi. Weź taką samą, jaka była.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 26.032,
+      "do": 26.5
+    },
+    {
+      "tekst": "Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.",
+      "od": 26.5,
+      "wolno": [
+        [
+          6.06,
+          7.36
+        ],
+        [
+          7.86,
+          9.43
+        ]
+      ],
+      "tekstOd": 26.8,
+      "tekstDo": 34.918,
+      "do": 35.5
+    },
+    {
+      "tekst": "Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.6,
+      "do": 41.0
+    },
+    {
+      "tekst": "Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 46.868,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

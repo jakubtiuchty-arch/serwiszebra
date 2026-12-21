@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT411 pokazuje czerwony ekran z komunikatem „Media Out”, chociaż etykiety są założone? W tej drukarce czujnik etykiet można przesuwać. Gdy stoi obok etykiet, drukarka ich nie widzi i zgłasza ich brak.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Wyjmij taśmę barwiącą, żeby odsłonić czujnik.
+3. Znajdź zielone światło czujnika. Ma padać na etykiety i przechodzić tylko przez przerwę między nimi.
+4. Jeśli świeci obok etykiet, przesuń czujnik żółtym suwakiem.
+5. Przy etykietach z otworem ustaw światło dokładnie na otworze.
+6. Załóż taśmę barwiącą, zamknij głowicę i pokrywę.
+7. Na ekranie drukarki wybierz Menu → Print → Sensors → Manual Calibration → Start Calibration i wykonaj kroki z ekranu.
+8. Naciśnij PAUSE. Niebieski ekran oznacza, że drukarka jest gotowa.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Jeśli „Media Out” dalej wraca, czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Media Out, a etykiety są założone
+0:11 Jak znaleźć światło czujnika
+0:21 Żółty suwak i ręczna kalibracja
+0:39 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT411 #drukarkaetykiet

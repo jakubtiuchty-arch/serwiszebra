@@ -1,0 +1,27 @@
+Czy twoja Zebra ZT421 nie podaje etykiet albo pokazuje komunikat „Paper Jam”? Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę. Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.
+3. Zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.
+4. Załóż etykiety od nowa: z rolki przez czujnik, pod głowicą i na wałek.
+5. Zamknij głowicę i naciśnij FEED. Etykieta wychodzi równo? Gotowe.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT411 i ZT421:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt411-zt421-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Paper Jam i test przyciskiem FEED
+0:15 Etykieta owinięta na wałku
+0:30 Zakładanie etykiet od nowa
+0:41 Wałek się nie kręci
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT421 #drukarkaetykiet
