@@ -1139,12 +1139,12 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 | 1 | Pęknięty/niereagujący ekran | ⭐⭐⭐⭐⭐ | ❌ Serwis | 600-1200 zł |
 | 2 | Skaner nie działa | ⭐⭐⭐⭐⭐ | ✅/❌ | 0-1100 zł |
 | 3 | Bateria szybko się rozładowuje | ⭐⭐⭐⭐ | ✅/❌ | 0-450 zł |
-| 4 | WiFi / Bluetooth rozłącza się | ⭐⭐⭐⭐ | ✅ Tak | Bezpłatnie |
+| 4 | WiFi / Bluetooth rozłącza się | ⭐⭐⭐⭐ | ✅ Tak | Zrobisz sam |
 | 5 | Boot loop / zawieszenie na logo | ⭐⭐⭐ | ✅/❌ | 0-800 zł |
 | 6 | Klawiatura MC nie działa | ⭐⭐⭐ | ✅/❌ | 0-500 zł |
-| 7 | Błędy aktualizacji Android | ⭐⭐⭐ | ✅ Tak | Bezpłatnie |
+| 7 | Błędy aktualizacji Android | ⭐⭐⭐ | ✅ Tak | Zrobisz sam |
 | 8 | Terminal nie ładuje się | ⭐⭐ | ✅/❌ | 0-400 zł |
-| 9 | Problemy z DataWedge | ⭐⭐ | ✅ Tak | Bezpłatnie |
+| 9 | Problemy z DataWedge | ⭐⭐ | ✅ Tak | Zrobisz sam |
 | 10 | Uszkodzenia po upadku | ⭐⭐ | ❌ Serwis | 300-1500 zł |
 
 ---
@@ -1214,7 +1214,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 - Uszkodzony moduł SE4710/SE4750/SE55/SE58 wymaga wymiany
 
 ### Koszt naprawy:
-- Softwarowe (DataWedge): **bezpłatnie** (zrobisz sam)
+- Softwarowe (DataWedge): **zrobisz sam**
 - Wymiana modułu skanera: **500-1100 zł** netto
 
 📖 **Szczegółowy poradnik:** [Skaner w terminalu Zebra nie działa — diagnostyka](/blog/skaner-terminala-zebra-nie-dziala-diagnostyka-naprawa) | [Konfiguracja DataWedge](/blog/datawedge-konfiguracja-terminal-zebra)
@@ -1283,7 +1283,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 2. **Usuń sparowane urządzenie** i sparuj ponownie
 3. Dla ring skanerów RS5100/RS6100 — użyj **NFC Tap-to-Pair** (przyłóż skaner do terminala)
 
-### Koszt: BEZPŁATNIE (konfiguracja)
+### Koszt: zrobisz sam (konfiguracja)
 
 📖 **Szczegółowy poradnik:** [Problemy z WiFi i Bluetooth w terminalu Zebra](/blog/problemy-wifi-bluetooth-terminal-zebra)
 
@@ -1317,7 +1317,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 - Problem z pamięcią Flash lub płytą główną
 
 ### Koszt:
-- Reset softwarowy: **bezpłatnie**
+- Reset softwarowy: **zrobisz sam**
 - Naprawa płyty głównej: **400-800 zł** netto
 
 📖 **Szczegółowy poradnik:** [Terminal Zebra nie włącza się — Fastboot i Boot Loop](/blog/zebra-terminal-nie-wlacza-sie-fastboot-boot-loop) | [Reset fabryczny — Factory vs Enterprise](/blog/reset-fabryczny-terminal-zebra-factory-enterprise)
@@ -1349,7 +1349,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 ### Koszt naprawy:
 | Element | Koszt |
 |---------|-------|
-| Czyszczenie klawiatury | Bezpłatnie (sam) |
+| Czyszczenie klawiatury | Zrobisz sam |
 | Wymiana klawiatury (29/38/47 klawiszy) | 300-500 zł netto |
 
 [MC3400](/sklep/terminale-mobilne/zebra-mc3400) ma **3 warianty klawiatury**: 29-key (numeryczna), 38-key (funkcyjna), 47-key (alfanumeryczna). Upewnij się, że zamawiasz właściwy typ.
@@ -1377,7 +1377,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 - TC22: skaner skanuje podwójnie → naprawiony w 13-34-23.00-TN-U00
 - MC3300: touchscreen po Android 14 → naprawiony w kolejnym patchu LifeGuard
 
-### Koszt: BEZPŁATNIE
+### Koszt: zrobisz sam (aktualizacja)
 
 📖 **Szczegółowy poradnik:** [Aktualizacja Android 14 — TC52, TC72, MC3300](/blog/aktualizacja-zebra-android-14-tc52-tc72-mc3300-mc9300) | [Aktualizacja Android 14 — MC3400, TC53e](/blog/aktualizacja-zebra-android-14-mc3400-mc9400-tc53e-wt5400)
 
@@ -1400,7 +1400,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 6. Spróbuj **innej baterii** — stara bateria może nie przyjmować ładowania
 
 ### Koszt:
-- Czyszczenie styków: **bezpłatnie**
+- Czyszczenie styków: **zrobisz sam**
 - Wymiana portu ładowania: **200-400 zł** netto
 - Wymiana baterii: **150-450 zł** netto
 
@@ -1426,7 +1426,7 @@ Masz flotę tabletów Zebra albo planujesz zakup ET401? [Skontaktuj się z nami]
 3. Jeśli aplikacja wymaga **Intent Output** zamiast Keystroke — skonfiguruj Intent
 4. Po aktualizacji: **Profile0** (profil domyślny) może nadpisać Twoje ustawienia
 
-### Koszt: BEZPŁATNIE
+### Koszt: zrobisz sam (konfiguracja)
 
 📖 **Szczegółowy poradnik:** [DataWedge — konfiguracja skanera krok po kroku](/blog/datawedge-konfiguracja-terminal-zebra)
 
@@ -1460,7 +1460,7 @@ Uszkodzenia mechaniczne **zawsze wymagają serwisu**. Nie próbuj klejić obudow
 
 ## Podsumowanie — co naprawisz sam, a co wymaga serwisu?
 
-### Naprawisz samodzielnie (bezpłatnie):
+### Naprawisz samodzielnie:
 - ✅ Konfiguracja DataWedge (skaner nie wysyła danych)
 - ✅ Czyszczenie okienka skanera i styków ładowania
 - ✅ Przełączanie trybu dotyku (rękawiczki)
@@ -7775,7 +7775,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
         },
         {
           question: 'Ile kosztuje naprawa najczęstszych awarii drukarki Zebra?',
-          answer: 'Orientacyjne koszty netto: wymiana głowicy 520-6030 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz za darmo samodzielnie.'
+          answer: 'Orientacyjne koszty netto: wymiana głowicy 520-6030 zł (zależnie od modelu), naprawa mechanizmu 180-650 zł, wymiana wałka 120-390 zł, naprawa płyty głównej 350-1540 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Wiele problemów rozwiążesz samodzielnie.'
         },
         {
           question: 'Kiedy drukarkę Zebra oddać do serwisu?',
@@ -7799,14 +7799,14 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 | # | Awaria | Częstość | Sam naprawisz? | Koszt serwisu |
 |---|--------|----------|----------------|---------------|
 | 1 | Zużyta głowica (białe linie) | ⭐⭐⭐⭐⭐ | ❌ Serwis | 520-6030 zł |
-| 2 | Błąd kalibracji / Media Out | ⭐⭐⭐⭐⭐ | ✅ Tak | Bezpłatnie |
-| 3 | Ribbon Out / problemy z ribbonem | ⭐⭐⭐⭐ | ✅ Tak | Bezpłatnie |
+| 2 | Błąd kalibracji / Media Out | ⭐⭐⭐⭐⭐ | ✅ Tak | Zrobisz sam |
+| 3 | Ribbon Out / problemy z ribbonem | ⭐⭐⭐⭐ | ✅ Tak | Zrobisz sam |
 | 4 | Blady wydruk | ⭐⭐⭐⭐ | ✅/❌ | 0-500 zł |
 | 5 | Zacięcia etykiet | ⭐⭐⭐ | ✅/❌ | 0-400 zł |
-| 6 | Drukarka nie łączy się | ⭐⭐⭐ | ✅ Tak | Bezpłatnie |
+| 6 | Drukarka nie łączy się | ⭐⭐⭐ | ✅ Tak | Zrobisz sam |
 | 7 | Czerwona dioda / błędy LED | ⭐⭐⭐ | ✅ Tak | Zależy |
 | 8 | Drukarka się nie włącza | ⭐⭐ | ❌ Serwis | 150-800 zł |
-| 9 | Smugi/zabrudzenia na wydruku | ⭐⭐ | ✅ Tak | Bezpłatnie |
+| 9 | Smugi/zabrudzenia na wydruku | ⭐⭐ | ✅ Tak | Zrobisz sam |
 | 10 | Hałas / dziwne dźwięki | ⭐ | ❌ Serwis | 200-600 zł |
 
 ---
@@ -7853,7 +7853,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 
 📖 **Szczegółowy poradnik:** [Kalibracja drukarki Zebra krok po kroku](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
 
-### Koszt: BEZPŁATNIE (zrobisz sam)
+### Koszt: zrobisz sam
 
 ---
 
@@ -7874,7 +7874,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 4. Upewnij się że ribbon jest **kompatybilny** z etykietami (wax/wax-resin/resin)
 5. Sprawdź tryb druku: **termotransferowy vs termiczny bezpośredni**
 
-### Koszt: BEZPŁATNIE (zrobisz sam)
+### Koszt: zrobisz sam
 
 ---
 
@@ -7957,7 +7957,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 
 📖 **Szczegółowy poradnik:** [Konfiguracja drukarki Zebra przez Ethernet](/blog/konfiguracja-drukarki-zebra-ethernet-siec)
 
-### Koszt: BEZPŁATNIE (zrobisz sam)
+### Koszt: zrobisz sam
 
 ---
 
@@ -7976,7 +7976,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 
 📖 **Szczegółowy poradnik:** [Kody błędów ZD420/ZD421 - diagnostyka LED](/blog/kody-bledow-zebra-zd420-zd421-diody-led)
 
-### Koszt: Zazwyczaj BEZPŁATNIE (zrobisz sam)
+### Koszt: zazwyczaj zrobisz sam
 
 ---
 
@@ -8021,7 +8021,7 @@ Gdy koszt naprawy zbliża się do ceny nowego urządzenia, doradzamy wymianę. N
 4. Sprawdź **napięcie ribbona**
 5. Użyj **kart czyszczących Zebra**
 
-### Koszt: BEZPŁATNIE (zrobisz sam)
+### Koszt: zrobisz sam
 
 ---
 
@@ -8107,7 +8107,7 @@ Jeśli czyszczenie nie pomaga po 2-3 próbach → wymiana głowicy.
 ### Ile kosztuje naprawa najczęstszych awarii?
 
 Orientacyjne koszty (netto):
-- **Kalibracja, czyszczenie**: bezpłatnie (sam)
+- **Kalibracja, czyszczenie**: zrobisz sam
 - **Wymiana głowicy biurkowej**: 520-1140 zł
 - **Wymiana głowicy przemysłowej**: 2010-6030 zł
 - **Naprawa mechanizmu**: 180-650 zł
@@ -8270,10 +8270,10 @@ Nowe modele serii ZD i ZT z cenami netto znajdziesz w kategorii [drukarki etykie
 
 | Problem | Komunikat | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
-| Brak etykiet | PAPER OUT | ✅ Tak | Bezpłatnie |
-| Brak ribbonu | RIBBON OUT | ✅ Tak | Bezpłatnie |
-| Otwarta pokrywa | HEAD OPEN | ✅ Tak | Bezpłatnie |
-| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Bezpłatnie |
+| Brak etykiet | PAPER OUT | ✅ Tak | Zrobisz sam |
+| Brak ribbonu | RIBBON OUT | ✅ Tak | Zrobisz sam |
+| Otwarta pokrywa | HEAD OPEN | ✅ Tak | Zrobisz sam |
+| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Zrobisz sam |
 | Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-400 zł |
 | Blady wydruk | - | ✅/❌ | 0-2100 zł |
 | Białe linie | - | ❌ Serwis | 2010-6030 zł |
@@ -21237,7 +21237,7 @@ Serwisujemy enkodery w: ZC100, ZC300, ZC350, ZXP Series 1, 3, 7, 8, 9.
   {
     slug: 'zebra-cardstudio-projektowanie-kart-poradnik',
     title: 'Zebra CardStudio – jak projektować karty identyfikacyjne krok po kroku',
-    excerpt: 'Darmowy poradnik CardStudio 2.0: od instalacji, przez projektowanie pierwszej karty, po połączenie z bazą danych i kodowanie. Tutorial dla początkujących użytkowników drukarek Zebra.',
+    excerpt: 'Poradnik CardStudio 2.0: od instalacji, przez projektowanie pierwszej karty, po połączenie z bazą danych i kodowanie. Tutorial dla początkujących użytkowników drukarek Zebra.',
     coverImage: '/blog/zebra-cardstudio-projektowanie-kart.jpeg',
     author: {
       name: 'Zespół TAKMA',
@@ -21251,7 +21251,7 @@ Serwisujemy enkodery w: ZC100, ZC300, ZC350, ZXP Series 1, 3, 7, 8, 9.
     tags: ['CardStudio', 'projektowanie kart', 'identyfikatory', 'Zebra software', 'karty pracownicze', 'baza danych', 'kody kreskowe', 'zdjęcia na karty', 'szablony kart'],
     seo: {
       metaTitle: 'Zebra CardStudio 2.0 – poradnik projektowania kart [Tutorial 2025]',
-      metaDescription: 'Jak używać Zebra CardStudio? Darmowy tutorial: instalacja, pierwszy projekt, szablony, zdjęcia, kody kreskowe, baza danych. Poradnik krok po kroku dla początkujących.',
+      metaDescription: 'Jak używać Zebra CardStudio? Tutorial: instalacja, pierwszy projekt, szablony, zdjęcia, kody kreskowe, baza danych. Poradnik krok po kroku dla początkujących.',
       keywords: [
         'zebra cardstudio tutorial',
         'cardstudio 2.0 poradnik',
@@ -30394,8 +30394,8 @@ Wydruk zbyt jasny, kody kreskowe nie skanują się.
 
 | Przyczyna | Rozwiązanie | Koszt |
 |-----------|-------------|-------|
-| Zabrudzona głowica | Wyczyść IPA 90% | Bezpłatnie |
-| Zbyt niska temperatura | Zwiększ Darkness | Bezpłatnie |
+| Zabrudzona głowica | Wyczyść IPA 90% | Zrobisz sam |
+| Zbyt niska temperatura | Zwiększ Darkness | Zrobisz sam |
 | Zużyta głowica | Wymiana w serwisie | 510-590 zł |
 | Niewłaściwe etykiety | Użyj oryginalnych Zebra | - |
 | Zasilacz 70W w GX | Wymień na 100W | 150-200 zł |
@@ -31268,12 +31268,12 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
 
 | Alert / Problem | Przyczyna | Sam naprawisz? | Koszt serwisu |
 |-----------------|-----------|----------------|---------------|
-| MEDIA OUT | Brak/niewykryte etykiety | ✅ SmartCal | Bezpłatnie |
-| RIBBON OUT | Brak/koniec ribbona | ✅ Wymień ribbon | Bezpłatnie |
-| RIBBON IN | Ribbon w trybie DT | ✅ Usuń ribbon | Bezpłatnie |
-| HEAD OPEN | Otwarta pokrywa | ✅ Zamknij | Bezpłatnie |
-| PRINTHEAD OVER TEMP | Przegrzanie głowicy | ✅ Poczekaj | Bezpłatnie |
-| PRINTHEAD UNDER TEMP | Za zimna głowica | ✅ Rozgrzej | Bezpłatnie |
+| MEDIA OUT | Brak/niewykryte etykiety | ✅ SmartCal | Zrobisz sam |
+| RIBBON OUT | Brak/koniec ribbona | ✅ Wymień ribbon | Zrobisz sam |
+| RIBBON IN | Ribbon w trybie DT | ✅ Usuń ribbon | Zrobisz sam |
+| HEAD OPEN | Otwarta pokrywa | ✅ Zamknij | Zrobisz sam |
+| PRINTHEAD OVER TEMP | Przegrzanie głowicy | ✅ Poczekaj | Zrobisz sam |
+| PRINTHEAD UNDER TEMP | Za zimna głowica | ✅ Rozgrzej | Zrobisz sam |
 | PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 570-1140 zł |
 | CUT ERROR | Zablokowana gilotyna | ❌ Serwis | 200-400 zł |
 | OUT OF MEMORY | Pełna pamięć | ✅/❌ | 0-150 zł |
@@ -31546,7 +31546,7 @@ Open Printer Tools → Action → Load printer defaults
 
 ## Kiedy naprawiasz sam, a kiedy serwis?
 
-### ✅ Napraw sam (bezpłatnie):
+### ✅ Napraw sam:
 
 - **MEDIA OUT** → SmartCal (PAUSE + CANCEL)
 - **RIBBON OUT** → Sprawdź ładowanie ribbona
@@ -31675,16 +31675,16 @@ Open Printer Tools → Action → Load printer defaults
 
 | Problem / Dioda LED | Przyczyna | Sam naprawisz? | Koszt serwisu |
 |----------------------|-----------|----------------|---------------|
-| STATUS miga czerwono (MEDIA OUT) | Brak/niewykryte etykiety | ✅ SmartCal | Bezpłatnie |
-| STATUS miga czerwono (RIBBON OUT) | Brak ribbona (ZD220t) | ✅ Wymień ribbon | Bezpłatnie |
-| STATUS miga czerwono (HEAD OPEN) | Otwarta pokrywa | ✅ Zamknij pokrywę | Bezpłatnie |
-| STATUS miga pomarańczowo | Przegrzanie głowicy | ✅ Poczekaj | Bezpłatnie |
-| Puste etykiety | Zła strona materiału/brudna głowica | ✅ Obróć/wyczyść | Bezpłatnie |
-| Blady wydruk | Niska ciemność/brudna głowica | ✅ Wyczyść/ustaw | Bezpłatnie |
+| STATUS miga czerwono (MEDIA OUT) | Brak/niewykryte etykiety | ✅ SmartCal | Zrobisz sam |
+| STATUS miga czerwono (RIBBON OUT) | Brak ribbona (ZD220t) | ✅ Wymień ribbon | Zrobisz sam |
+| STATUS miga czerwono (HEAD OPEN) | Otwarta pokrywa | ✅ Zamknij pokrywę | Zrobisz sam |
+| STATUS miga pomarańczowo | Przegrzanie głowicy | ✅ Poczekaj | Zrobisz sam |
+| Puste etykiety | Zła strona materiału/brudna głowica | ✅ Obróć/wyczyść | Zrobisz sam |
+| Blady wydruk | Niska ciemność/brudna głowica | ✅ Wyczyść/ustaw | Zrobisz sam |
 | PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 550-580 zł |
 | CUT ERROR (z gilotyna) | Zablokowana gilotyna | ❌ Serwis | 180-350 zł |
 | Białe pionowe linie | Uszkodzone elementy głowicy | ❌ Serwis | 550-580 zł |
-| Drukuje co drugą etykietę | Błędna kalibracja | ✅ SmartCal | Bezpłatnie |
+| Drukuje co drugą etykietę | Błędna kalibracja | ✅ SmartCal | Zrobisz sam |
 | Zniekształcony wydruk | Zły czujnik/brudny wałek | ✅/❌ | 0-180 zł |
 | Drukarka się zawiesza | Uszkodzony firmware/pamięć | ❌ Serwis | 100-300 zł |
 
@@ -32084,7 +32084,7 @@ Zebra ZD220 nie ma wyświetlacza — komunikuje się **jedną diodą LED STATUS*
 
 ## Kiedy naprawisz sam, a kiedy serwis?
 
-### ✅ Napraw sam (bezpłatnie):
+### ✅ Napraw sam:
 
 - **MEDIA OUT** → Kalibracja SmartCal (przy gotowej drukarce przytrzymaj FEED, puść po serii dwóch mignięć)
 - **RIBBON OUT** → Sprawdź ribbon — wymień lub popraw załadowanie
@@ -39105,11 +39105,11 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
 
 | Problem | Komunikat | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
-| Brak etykiet | PAPER OUT | ✅ Kalibracja | Bezpłatnie |
-| Brak ribbonu | RIBBON OUT | ✅ Załaduj | Bezpłatnie |
-| Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Bezpłatnie |
-| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Bezpłatnie |
-| Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Bezpłatnie |
+| Brak etykiet | PAPER OUT | ✅ Kalibracja | Zrobisz sam |
+| Brak ribbonu | RIBBON OUT | ✅ Załaduj | Zrobisz sam |
+| Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Zrobisz sam |
+| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Zrobisz sam |
+| Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Zrobisz sam |
 | Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-450 zł |
 | Blady wydruk | — | ✅/❌ | 0-2200 zł |
 | Białe linie | — | ❌ Serwis | 1950-2800 zł |
@@ -39716,11 +39716,11 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
 
 | Problem | Komunikat | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
-| Fałszywy brak ribbonu | RIBBON OUT | ✅ Załaduj prawidłowo | Bezpłatnie |
-| Brak etykiet | PAPER OUT | ✅ Kalibracja | Bezpłatnie |
-| Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Bezpłatnie |
-| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Bezpłatnie |
-| Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Bezpłatnie |
+| Fałszywy brak ribbonu | RIBBON OUT | ✅ Załaduj prawidłowo | Zrobisz sam |
+| Brak etykiet | PAPER OUT | ✅ Kalibracja | Zrobisz sam |
+| Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Zrobisz sam |
+| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Zrobisz sam |
+| Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Zrobisz sam |
 | Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-400 zł |
 | Blady wydruk | — | ✅/❌ | 0-1900 zł |
 | Białe linie | — | ❌ Serwis | 1400-1900 zł |
