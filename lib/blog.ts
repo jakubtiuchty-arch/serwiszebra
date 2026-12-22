@@ -39613,6 +39613,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-03-01',
+    updatedAt: '2026-12-22', // 34 filmy o usterkach ZT610 i ZT620, menu ekranu dotykowego, dociski, HEAD OPEN, HEAD UNDER TEMP, OUT OF MEMORY, PAPER JAM, HEAD IDENTIFICATION FAILED
     readingTime: 18,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -39630,11 +39631,14 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
         'naprawa zt610', 'naprawa zt620',
         'zebra zt610 nie drukuje',
         'zebra zt620 nie drukuje',
+        'zebra zt610 media out',
         'zebra zt610 paper out',
         'zebra zt610 ribbon out',
         'zebra zt610 head open',
         'zebra zt610 head over temp',
+        'zebra zt610 cutter error',
         'zebra zt610 cutter jam',
+        'zebra zt620 media out',
         'zebra zt620 paper out',
         'zebra zt620 ribbon out',
         'zebra zt620 blady wydruk',
@@ -39691,8 +39695,8 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
           answer: 'Zgodnie z oficjalną instrukcją Zebra: czyść głowicę, wałek dociskowy i czujniki co każdą rolkę ribbonu lub materiału Direct Thermal. Używaj alkoholu izopropylowego 99,7% i patyczków bezpyłowych. Czekaj 2 minuty na wyschnięcie. Regularne czyszczenie wydłuża żywotność głowicy 2-3x.'
         },
         {
-          question: 'Drukarka ZT610 pokazuje PAPER OUT mimo załadowanych etykiet — co robić?',
-          answer: 'PAPER OUT mimo etykiet to problem z czujnikami. Rozwiązanie: 1) Skalibruj czujniki: TOOLS > MEDIA/RIBBON CAL, 2) Sprawdź pozycję ruchomego czujnika — przesuń go nad przerwę/znacznik na materiale, 3) Sprawdź MEDIA TYPE (GAP/NOTCH, MARK, CONTINUOUS), 4) Wyczyść czujnik sprężonym powietrzem.'
+          question: 'Drukarka ZT610 pokazuje MEDIA OUT mimo załadowanych etykiet — co robić?',
+          answer: 'MEDIA OUT mimo etykiet to problem z czujnikami. Rozwiązanie: 1) Skalibruj czujniki: TOOLS > MEDIA/RIBBON CAL, 2) Sprawdź pozycję ruchomego czujnika — przesuń go nad przerwę/znacznik na materiale, 3) Sprawdź MEDIA TYPE (GAP/NOTCH, MARK, CONTINUOUS), 4) Wyczyść czujnik sprężonym powietrzem.'
         },
         {
           question: 'Jaka jest żywotność głowicy w drukarce ZT610/ZT620?',
@@ -39708,21 +39712,329 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
         }
       ]
     },
+    filmy: [
+    {
+      youtubeId: '9-NgOu5nBA0',
+      tytul: 'Zebra ZT610 pokazuje Media Out, chociaż etykiety są założone',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Media Out”, chociaż etykiety są założone. Jak poprowadzić etykiety przez czujnik, ustawić złotym pokrętłem zielone światło nad etykietami i zrobić kalibrację.',
+      kadr: '/wideo/zt610-media-out.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Media Out” w Zebrze ZT610, chociaż etykiety są założone (0:57).',
+    },
+    {
+      youtubeId: 'tM5Mc93Wq-M',
+      tytul: 'Zebra ZT610 pokazuje Ribbon Out, chociaż taśma jest założona',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku. Jak założyć taśmę, sprawdzić, czy etykiety nie zasłaniają czujnika taśmy, i zrobić kalibrację.',
+      kadr: '/wideo/zt610-ribbon-out.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Ribbon Out” w Zebrze ZT610, chociaż taśma jest założona (0:57).',
+    },
+    {
+      youtubeId: 'xo3vhKYXyB0',
+      tytul: 'Zebra ZT610 pokazuje Head Open, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Head Open”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą, jak obrócić dźwignię do samego końca i kiedy winny jest czujnik zamknięcia głowicy.',
+      kadr: '/wideo/zt610-head-open.jpg',
+      czas: 'PT45S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Open” w Zebrze ZT610, chociaż głowica jest zamknięta (0:45).',
+    },
+    {
+      youtubeId: 'jnUisrXTbWc',
+      tytul: 'Zebra ZT610 drukuje blado: czyszczenie głowicy, Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 drukuje blado. Jak wyczyścić głowicę i wałek, podnieść Darkness, zwolnić Print Speed i sprawdzić Print Type.',
+      kadr: '/wideo/zt610-blady-wydruk.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: blady wydruk w Zebrze ZT610, czyszczenie głowicy i Darkness (0:57).',
+    },
+    {
+      youtubeId: 'Be44LTKBKxc',
+      tytul: 'Zebra ZT610: etykiety uciekają na bok, druk jaśniejszy z jednej strony. Ustaw docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w Zebrze ZT610 uciekają na bok albo druk jest jaśniejszy z jednej strony. Jak dosunąć prowadnicę, rozstawić dwa dociski głowicy i który z nich zwiększyć.',
+      kadr: '/wideo/zt610-docisk.jpg',
+      czas: 'PT1M3S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT610, który docisk zwiększyć (1:03).',
+    },
+    {
+      youtubeId: 'nz3npv_yTGI',
+      tytul: 'Zebra ZT610 marszczy taśmę i zostawia szare skośne kreski na etykietach',
+      opis: 'Animowany poradnik serwis-zebry.pl: Taśma barwiąca w Zebrze ZT610 się marszczy, a na etykietach są szare skośne kreski. Jak założyć taśmę od nowa i który docisk zmienić, zależnie od kierunku zmarszczek.',
+      kadr: '/wideo/zt610-marszczenie-tasmy.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: marszczenie taśmy barwiącej w Zebrze ZT610 (0:57).',
+    },
+    {
+      youtubeId: 'WPJsY3MqU4E',
+      tytul: 'Zebra ZT610: białe pionowe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 zostawia na etykietach białe pionowe linie. Jak wyczyścić głowicę i wałek, zrobić test z przyciskiem PAUSE i poznać, kiedy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt610-biale-linie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: białe linie w Zebrze ZT610, głowica brudna czy spalona (0:54).',
+    },
+    {
+      youtubeId: 'VKJ676Rlqac',
+      tytul: 'Zebra ZT610 staje i pokazuje Head Over Temp: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 staje w połowie pracy i pokazuje „Head Over Temp”. Dlaczego głowica jest za gorąca, gdzie postawić drukarkę i jak ustawić Print Speed i Darkness.',
+      kadr: '/wideo/zt610-head-over-temp.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Over Temp” w Zebrze ZT610, głowica jest za gorąca (0:51).',
+    },
+    {
+      youtubeId: 'rMH7mzP2C38',
+      tytul: 'Zebra ZT610 pokazuje Head Under Temp: głowica jest za zimna. STATUS miga na żółto',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Head Under Temp”, a STATUS miga na żółto. Kiedy wystarczy drukować dalej, jakiej temperatury potrzebuje drukarka i co znaczy „Thermistor Fault”.',
+      kadr: '/wideo/zt610-head-under-temp.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Under Temp” w Zebrze ZT610, głowica jest za zimna (0:48).',
+    },
+    {
+      youtubeId: '000wxnrN3ao',
+      tytul: 'Cutter Error w Zebrze ZT610: jak odblokować i wyczyścić gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 z gilotyną pokazuje „Cutter Error”. Jak bezpiecznie zdjąć osłonę, wyczyścić ostrze alkoholem izopropylowym, nałożyć olej silikonowy i odblokować gilotynę.',
+      kadr: '/wideo/zt610-cutter-error.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Cutter Error” w Zebrze ZT610, odblokowanie gilotyny (0:54).',
+    },
+    {
+      youtubeId: '1BqtRo4j7ww',
+      tytul: 'Zebra ZT610 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 nie ma sieci i pokazuje adres 0.0.0.0. Co mówi dioda NETWORK, jak sprawdzić kabel, DHCP i stały adres i co zmienia tryb chroniony.',
+      kadr: '/wideo/zt610-brak-sieci.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: brak sieci w Zebrze ZT610, adres 0.0.0.0 (0:57).',
+    },
+    {
+      youtubeId: 'E2D0J5RlOkc',
+      tytul: 'Zebra ZT610 pokazuje Out of Memory: ustaw Label Width',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Out of Memory”. Jak ustawić Label Width na szerokość etykiety, odchudzić projekt i sprawdzić, gdzie program zapisuje dane.',
+      kadr: '/wideo/zt610-out-of-memory.jpg',
+      czas: 'PT45S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Out of Memory” w Zebrze ZT610, ustawienie Label Width (0:45).',
+    },
+    {
+      youtubeId: 'TX9QiWxc0oU',
+      tytul: 'Zebra ZT610 nie włącza się i ma czarny ekran: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 nie włącza się i ma czarny ekran. Jak sprawdzić przełącznik z tyłu, kabel zasilania i gniazdko, co zrobić, gdy świecą wszystkie diody, i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/zt610-nie-wlacza-sie.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT610 nie włącza się, przełącznik, kabel i gniazdko (0:59).',
+    },
+    {
+      youtubeId: 'ymV3YGjPe3s',
+      tytul: 'Zebra ZT610 nie podaje etykiet albo pokazuje Paper Jam',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 nie podaje etykiet albo pokazuje „Paper Jam”. Jak odwinąć etykietę z wałka, wyczyścić klej alkoholem izopropylowym i założyć etykiety od nowa.',
+      kadr: '/wideo/zt610-nie-podaje-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Paper Jam” w Zebrze ZT610, etykieta owinięta na wałku (0:55).',
+    },
+    {
+      youtubeId: 'qxlIfrzFWGY',
+      tytul: 'Skaner nie czyta kodów z Zebry ZT610: ustaw Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z Zebry ZT610. Jak rozpoznać za ciemny i za jasny druk, ustawić Darkness i Print Speed i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/zt610-kody-sie-nie-skanuja.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: nieczytelne kody z Zebry ZT610, Darkness i Print Speed (0:49).',
+    },
+    {
+      youtubeId: 'Uijfl9-k1m0',
+      tytul: 'Zebra ZT610 pomija co drugą etykietę: kalibracja czujnika i Label Type',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pomija co drugą etykietę albo drukuje na przerwie. Jak wybrać Label Type i zrobić Manual Calibration, żeby drukarka zmierzyła przerwę między etykietami.',
+      kadr: '/wideo/zt610-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT610 pomija co drugą etykietę, kalibracja czujnika (0:57).',
+    },
+    {
+      youtubeId: 'ef6Kwu2zIUo',
+      tytul: 'Zebra ZT610 pokazuje Head Identification Failed: nie rozpoznaje głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT610 pokazuje „Head Identification Failed”. Dlaczego drukarka nie rozpoznaje głowicy, jaką wersję głowicy wybrać i co znaczy migająca na czerwono dioda STATUS.',
+      kadr: '/wideo/zt610-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Identification Failed” w Zebrze ZT610, nierozpoznana głowica (0:53).',
+    },
+    {
+      youtubeId: 'nC9wzOWGvCk',
+      tytul: 'Zebra ZT620 pokazuje Media Out, chociaż etykiety są założone',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Media Out”, chociaż etykiety są założone. Jak poprowadzić etykiety przez czujnik, ustawić złotym pokrętłem zielone światło nad etykietami i zrobić kalibrację.',
+      kadr: '/wideo/zt620-media-out.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Media Out” w Zebrze ZT620, chociaż etykiety są założone (0:57).',
+    },
+    {
+      youtubeId: 'LjZ5FgIbqxk',
+      tytul: 'Zebra ZT620 pokazuje Ribbon Out, chociaż taśma jest założona',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Ribbon Out”, chociaż taśma barwiąca jest w środku. Jak założyć taśmę, sprawdzić, czy etykiety nie zasłaniają czujnika taśmy, i zrobić kalibrację.',
+      kadr: '/wideo/zt620-ribbon-out.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Ribbon Out” w Zebrze ZT620, chociaż taśma jest założona (0:56).',
+    },
+    {
+      youtubeId: 'J4ZsIi8J2hM',
+      tytul: 'Zebra ZT620 pokazuje Head Open, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Head Open”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą, jak obrócić dźwignię do samego końca i kiedy winny jest czujnik zamknięcia głowicy.',
+      kadr: '/wideo/zt620-head-open.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Open” w Zebrze ZT620, chociaż głowica jest zamknięta (0:44).',
+    },
+    {
+      youtubeId: 'lR5S12oL1T0',
+      tytul: 'Zebra ZT620 drukuje blado: czyszczenie głowicy, Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 drukuje blado. Jak wyczyścić głowicę i wałek, podnieść Darkness, zwolnić Print Speed i sprawdzić Print Type.',
+      kadr: '/wideo/zt620-blady-wydruk.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: blady wydruk w Zebrze ZT620, czyszczenie głowicy i Darkness (0:57).',
+    },
+    {
+      youtubeId: 'e-1VJULseyE',
+      tytul: 'Zebra ZT620: etykiety uciekają na bok, druk jaśniejszy z jednej strony. Ustaw docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w Zebrze ZT620 uciekają na bok albo druk jest jaśniejszy z jednej strony. Jak dosunąć prowadnicę, rozstawić dwa dociski głowicy i który z nich zwiększyć.',
+      kadr: '/wideo/zt620-docisk.jpg',
+      czas: 'PT1M3S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT620, który docisk zwiększyć (1:03).',
+    },
+    {
+      youtubeId: 'u3UO767WQOE',
+      tytul: 'Zebra ZT620 marszczy taśmę i zostawia szare skośne kreski na etykietach',
+      opis: 'Animowany poradnik serwis-zebry.pl: Taśma barwiąca w Zebrze ZT620 się marszczy, a na etykietach są szare skośne kreski. Jak założyć taśmę od nowa i który docisk zmienić, zależnie od kierunku zmarszczek.',
+      kadr: '/wideo/zt620-marszczenie-tasmy.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: marszczenie taśmy barwiącej w Zebrze ZT620 (0:57).',
+    },
+    {
+      youtubeId: 'qztAx7CpoCs',
+      tytul: 'Zebra ZT620: białe pionowe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 zostawia na etykietach białe pionowe linie. Jak wyczyścić głowicę i wałek, zrobić test z przyciskiem PAUSE i poznać, kiedy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt620-biale-linie.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: białe linie w Zebrze ZT620, głowica brudna czy spalona (0:56).',
+    },
+    {
+      youtubeId: 'eCwi1bWf044',
+      tytul: 'Zebra ZT620 staje i pokazuje Head Over Temp: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 staje w połowie pracy i pokazuje „Head Over Temp”. Dlaczego głowica jest za gorąca, gdzie postawić drukarkę i jak ustawić Print Speed i Darkness.',
+      kadr: '/wideo/zt620-head-over-temp.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Over Temp” w Zebrze ZT620, głowica jest za gorąca (0:52).',
+    },
+    {
+      youtubeId: '8nPx45HzCMo',
+      tytul: 'Zebra ZT620 pokazuje Head Under Temp: głowica jest za zimna. STATUS miga na żółto',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Head Under Temp”, a STATUS miga na żółto. Kiedy wystarczy drukować dalej, jakiej temperatury potrzebuje drukarka i co znaczy „Thermistor Fault”.',
+      kadr: '/wideo/zt620-head-under-temp.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Under Temp” w Zebrze ZT620, głowica jest za zimna (0:49).',
+    },
+    {
+      youtubeId: 'q7y1eOLOITc',
+      tytul: 'Cutter Error w Zebrze ZT620: jak odblokować i wyczyścić gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 z gilotyną pokazuje „Cutter Error”. Jak bezpiecznie zdjąć osłonę, wyczyścić ostrze alkoholem izopropylowym, nałożyć olej silikonowy i odblokować gilotynę.',
+      kadr: '/wideo/zt620-cutter-error.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Cutter Error” w Zebrze ZT620, odblokowanie gilotyny (0:53).',
+    },
+    {
+      youtubeId: 'otcB9kA3a0s',
+      tytul: 'Zebra ZT620 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 nie ma sieci i pokazuje adres 0.0.0.0. Co mówi dioda NETWORK, jak sprawdzić kabel, DHCP i stały adres i co zmienia tryb chroniony.',
+      kadr: '/wideo/zt620-brak-sieci.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: brak sieci w Zebrze ZT620, adres 0.0.0.0 (0:57).',
+    },
+    {
+      youtubeId: '8VXuz1Lgt_s',
+      tytul: 'Zebra ZT620 pokazuje Out of Memory: ustaw Label Width',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Out of Memory”. Jak ustawić Label Width na szerokość etykiety, odchudzić projekt i sprawdzić, gdzie program zapisuje dane.',
+      kadr: '/wideo/zt620-out-of-memory.jpg',
+      czas: 'PT45S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Out of Memory” w Zebrze ZT620, ustawienie Label Width (0:45).',
+    },
+    {
+      youtubeId: 'VgtIqME7V-A',
+      tytul: 'Zebra ZT620 nie włącza się i ma czarny ekran: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 nie włącza się i ma czarny ekran. Jak sprawdzić przełącznik z tyłu, kabel zasilania i gniazdko, co zrobić, gdy świecą wszystkie diody, i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/zt620-nie-wlacza-sie.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT620 nie włącza się, przełącznik, kabel i gniazdko (0:58).',
+    },
+    {
+      youtubeId: 'sIff78aUIo0',
+      tytul: 'Zebra ZT620 nie podaje etykiet albo pokazuje Paper Jam',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 nie podaje etykiet albo pokazuje „Paper Jam”. Jak odwinąć etykietę z wałka, wyczyścić klej alkoholem izopropylowym i założyć etykiety od nowa.',
+      kadr: '/wideo/zt620-nie-podaje-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Paper Jam” w Zebrze ZT620, etykieta owinięta na wałku (0:55).',
+    },
+    {
+      youtubeId: 'Sdjze-4amK8',
+      tytul: 'Skaner nie czyta kodów z Zebry ZT620: ustaw Darkness i Print Speed',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z Zebry ZT620. Jak rozpoznać za ciemny i za jasny druk, ustawić Darkness i Print Speed i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/zt620-kody-sie-nie-skanuja.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: nieczytelne kody z Zebry ZT620, Darkness i Print Speed (0:50).',
+    },
+    {
+      youtubeId: '4K9AduunO9A',
+      tytul: 'Zebra ZT620 pomija co drugą etykietę: kalibracja czujnika i Label Type',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pomija co drugą etykietę albo drukuje na przerwie. Jak wybrać Label Type i zrobić Manual Calibration, żeby drukarka zmierzyła przerwę między etykietami.',
+      kadr: '/wideo/zt620-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT620 pomija co drugą etykietę, kalibracja czujnika (0:57).',
+    },
+    {
+      youtubeId: 'DsMoh1gnOaU',
+      tytul: 'Zebra ZT620 pokazuje Head Identification Failed: nie rozpoznaje głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT620 pokazuje „Head Identification Failed”. Dlaczego drukarka nie rozpoznaje głowicy, jaką wersję głowicy wybrać i co znaczy migająca na czerwono dioda STATUS.',
+      kadr: '/wideo/zt620-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „Head Identification Failed” w Zebrze ZT620, nierozpoznana głowica (0:53).',
+    },
+    ],
     content: `
-> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **PAPER OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **3420 zł** (głowica 600dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** Drukarki **Zebra ZT610** (4") i **ZT620** (6") to przemysłowe maszyny klasy premium — następcy legendarnej serii Xi4. Metalowa konstrukcja, oświetlenie ścieżki mediów i ribbonu, 5 diod LED. Najczęstsze problemy: **MEDIA OUT** (kalibracja czujników), **RIBBON OUT** (ładowanie), **blady wydruk** (głowica/Darkness), **marszczenie ribbonu** (docisk). Koszt naprawy: od **350 zł** (mechanizm) do **3420 zł** (głowica 600dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT610/ZT620 w pigułce
 
 | Problem | Komunikat | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
-| Brak etykiet | PAPER OUT | ✅ Kalibracja | Zrobisz sam |
+| Brak etykiet | MEDIA OUT | ✅ Kalibracja | Zrobisz sam |
 | Brak ribbonu | RIBBON OUT | ✅ Załaduj | Zrobisz sam |
 | Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Zrobisz sam |
 | Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Zrobisz sam |
 | Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Zrobisz sam |
-| Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-450 zł |
+| Zacięcie obcinacza | CUTTER ERROR | ✅/❌ | 0-450 zł |
 | Blady wydruk | — | ✅/❌ | 0-2200 zł |
-| Białe linie | — | ❌ Serwis | 1950-2800 zł |
+| Białe linie | — | ✅/❌ Czyszczenie, potem serwis | 1950-2800 zł |
 | Marszczenie ribbonu | — | ✅/❌ | 0-400 zł |
 | Nie włącza się | — | ❌ Serwis | 400-1600 zł |
 
@@ -39730,7 +40042,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
 
 ## O drukarkach Zebra ZT610 i ZT620
 
-**[Zebra ZT610](https://www.takma.com.pl/produkt/zebra-zt610)** i **[ZT620](https://www.takma.com.pl/produkt/zebra-zt620)** to drukarki przemysłowe klasy premium z **metalową obudową**, wyświetlaczem **LCD** i unikalnym **oświetleniem ścieżki mediów i ribbonu**. Następcy legendarnej serii Xi4, zaprojektowane do najbardziej wymagających środowisk produkcyjnych i logistycznych.
+**[Zebra ZT610](https://www.takma.com.pl/produkt/zebra-zt610)** i **[ZT620](https://www.takma.com.pl/produkt/zebra-zt620)** to drukarki przemysłowe klasy premium z **metalową obudową**, wyświetlaczem **LCD** (nowsze egzemplarze mają **kolorowy ekran dotykowy**) i unikalnym **oświetleniem ścieżki mediów i ribbonu**. Następcy legendarnej serii Xi4, zaprojektowane do najbardziej wymagających środowisk produkcyjnych i logistycznych.
 
 ### Różnice między ZT610 a ZT620
 
@@ -39744,7 +40056,7 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
 | Długość ribbonu | do 450 m | do 450 m |
 | Maks. szerokość materiału | 114 mm (4,5") | 178 mm (7") |
 | Waga | 22,7-29,4 kg | 22,7-29,4 kg |
-| Wyświetlacz | LCD + przyciski | LCD + przyciski |
+| Wyświetlacz | LCD z przyciskami lub kolorowy ekran dotykowy | LCD z przyciskami lub kolorowy ekran dotykowy |
 | Zastosowanie | Etykiety standardowe | **Duże etykiety, palety** |
 
 > **Ważne:** ZT610 ma opcję rozdzielczości **600 dpi** — idealna do bardzo małych kodów i farmacji. ZT620 to drukarka **6-calowa** do dużych etykiet wysyłkowych i oznaczeń palet.
@@ -39791,6 +40103,22 @@ Objawy hardware: skaner nie wchodzi w discoverable po resecie, LED nigdy nie mig
 | **SUPPLIES** | 🔴 Czerwony | Problem z materiałami (etykiety/ribbon) |
 | **NETWORK** | 🟢 Zielony | Połączenie sieciowe aktywne |
 
+### Dwa wyświetlacze: LCD i kolorowy ekran dotykowy
+
+ZT610 i ZT620 mają starszy wyświetlacz **LCD z przyciskami** albo nowszy, **kolorowy ekran dotykowy**. Drukarka jest ta sama, inaczej wygląda tylko menu:
+
+| Ustawienie | LCD | Ekran dotykowy |
+|------------|-----|----------------|
+| Zaczernienie | SETTINGS > DARKNESS | Print > Print Quality > Darkness |
+| Prędkość druku | SETTINGS > PRINT SPEED | Print > Print Quality > Print Speed |
+| Druk z ribbonem lub bez | SETTINGS > PRINT METHOD | Print > Print Quality > Print Type |
+| Szerokość druku | SETTINGS > PRINT WIDTH | Print > Print Quality > Label Width |
+| Rodzaj etykiet | SETTINGS > MEDIA TYPE | Print > Print Quality > Label Type |
+| Kalibracja | TOOLS > MEDIA/RIBBON CAL | Print > Sensors > Manual Calibration |
+| Adres IP po kablu | NETWORK > WIRED IP PROTOCOL | Connection > Wired > Wired IP Protocol |
+
+Filmy w tym poradniku pokazują wersję z ekranem dotykowym.
+
 ### Wyświetlacz LCD
 
 Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware** i **adres IP**. To pierwsza informacja diagnostyczna — sprawdź ją zanim zadzwonisz do serwisu.
@@ -39807,19 +40135,21 @@ Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware**
 
 | Komunikat | Przyczyna | Rozwiązanie |
 |-----------|-----------|-------------|
-| **PAPER OUT** | Brak etykiet lub błąd czujnika | Załaduj etykiety lub skalibruj czujniki |
+| **MEDIA OUT** | Brak etykiet lub błąd czujnika | Załaduj etykiety lub skalibruj czujniki |
 | **RIBBON OUT** | Brak ribbonu lub źle załadowany | Sprawdź orientację i ścieżkę ribbonu |
 | **HEAD OPEN** | Otwarta pokrywa / głowica | Zamknij dźwignię głowicy |
-| **HEAD OVER TEMP** | Przegrzanie głowicy | Poczekaj 5-10 min, obniż Darkness |
-| **HEAD UNDER TEMP** | Za niska temperatura | Przenieś w cieplejsze miejsce (min. 5°C) |
-| **CUTTER JAM** | Zacięcie w obcinaczu | Usuń zacięty materiał |
-| **OUT OF MEMORY** | Brak pamięci | Zmniejsz format lub wyczyść pamięć E: |
+| **HEAD OVER TEMP** | Przegrzanie głowicy | Poczekaj, aż ostygnie (druk sam ruszy), zwolnij druk, obniż Darkness |
+| **HEAD UNDER TEMP** | Za niska temperatura | Drukuj dalej. Komunikat zostaje: przenieś w cieplejsze miejsce (min. 5°C z ribbonem) |
+| **CUTTER ERROR** | Ostrze obcinacza stanęło na drodze etykiet | Wyłącz drukarkę, odłącz kabel, usuń materiał i wyczyść ostrze |
+| **OUT OF MEMORY** | Brak pamięci | Ustaw szerokość druku na szerokość etykiety, zmniejsz format |
 
 ---
 
 ## Najczęstsze problemy ZT610/ZT620
 
-### 1. Błąd "PAPER OUT" mimo załadowanych etykiet
+Pod opisami usterek są krótkie filmy, osobno dla ZT610 i ZT620. Wszystkie znajdziesz też na playlistach [Zebra ZT610: usterki i naprawa](https://www.youtube.com/playlist?list=PLJqhRRQi4D-g) i [Zebra ZT620: usterki i naprawa](https://www.youtube.com/playlist?list=PLAGHypFtySuo).
+
+### 1. Błąd "MEDIA OUT" mimo załadowanych etykiet
 
 **Najczęstszy problem** — drukarka nie rozpoznaje etykiet. Przyczyna: rozregulowane czujniki lub zła pozycja ruchomego sensora.
 
@@ -39851,6 +40181,10 @@ Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware**
 
 > **Wskazówka:** W ZT610/ZT620 czujnik mediów jest **ruchomy** — to przewaga nad biurkowymi modelami. Jeśli etykiety mają nacięcia z boku, przesuń czujnik nad te nacięcia.
 
+{{film:9-NgOu5nBA0}}
+
+{{film:nC9wzOWGvCk}}
+
 [Kalibracja drukarki Zebra — szczegółowy poradnik](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
 
 ---
@@ -39860,8 +40194,8 @@ Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware**
 **Rozwiązanie:**
 
 1. **Sprawdź orientację ribbonu:**
-   - Strona **matowa (barwiąca)** musi być skierowana do materiału/głowicy
-   - Test: Przyklej kawałek etykiety do zewnętrznej strony rolki — jeśli farba przylgnie, ribbon jest powlekany na zewnątrz (standard dla ZT610/ZT620)
+   - ZT610/ZT620 wymagają ribbonu z farbą **na zewnątrz rolki**
+   - Test: przyklej kawałek etykiety do zewnętrznej strony rolki. Jeśli farba przylgnie, ribbon jest właściwy
 
 2. **Sprawdź ścieżkę ribbonu:**
    - Ribbon z dolnego wrzeciona (podającego) → pod głowicą → na górne wrzeciono (odbiorcze)
@@ -39871,10 +40205,14 @@ Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware**
 3. **Ribbon musi być szerszy niż materiał** — chroni to głowicę przed zużyciem
 
 4. **Sprawdź tryb druku:**
-   - **SETTINGS > PRINT METHOD** → **THERMAL TRANS** (dla ribbonu)
-   - Jeśli ustawiony jest DIRECT THERMAL — drukarka ignoruje ribbon
+   - **SETTINGS > PRINT METHOD** → **THERMAL TRANS** (druk z ribbonem)
+   - Drukujesz bez ribbonu, na etykietach termicznych? Ustaw **DIRECT THERMAL**, inaczej drukarka czeka na ribbon
 
 5. **Wyczyść czujnik ribbonu** sprężonym powietrzem
+
+{{film:tM5Mc93Wq-M}}
+
+{{film:LjZ5FgIbqxk}}
 
 [Błąd Ribbon Out — szczegółowy poradnik rozwiązania](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
 
@@ -39890,28 +40228,25 @@ Wyświetlacz w stanie bezczynności (Idle Display) pokazuje **wersję firmware**
 | 2 | Zwiększ Darkness (SETTINGS > DARKNESS, zakres 0-30) | ✅ Tak |
 | 3 | Zmniejsz prędkość druku (SETTINGS > PRINT SPEED) | ✅ Tak |
 | 4 | Sprawdź typ ribbona (wax/wax-resin/resin) — musi pasować do materiału | ✅ Tak |
-| 5 | Sprawdź regulację docisku głowicy (toggle + pokrętła) | ✅ Tak |
+| 5 | Sprawdź regulację docisku głowicy (dwa dociski nad głowicą) | ✅ Tak |
 | 6 | Wymień głowicę | ❌ Serwis |
+
+{{film:jnUisrXTbWc}}
+
+{{film:lR5S12oL1T0}}
 
 [Blady wydruk — przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
 
-### Regulacja docisku głowicy w ZT610
+### Regulacja docisku głowicy w ZT610 i ZT620
 
-ZT610/ZT620 mają **dwa mechanizmy regulacji** docisku:
+Nad głowicą są **dwa dociski**: wewnętrzny (przy ściance) i zewnętrzny.
 
-**1. Toggle Position** — pozycja punktu docisku (przód/tył):
-- Odkręć nakrętkę blokującą
-- Przesuń toggle do przodu lub tyłu
-- Dokręć nakrętkę
+1. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet
+2. Obróć dźwignię głowicy do góry
+3. Rozstaw dociski **2,5 cm od brzegów etykiet**. Etykiety węższe niż 40 mm: wewnętrzny docisk na środku etykiety, zewnętrzny bez nacisku
+4. Zwiększ właściwy docisk (lista niżej): poluzuj górną nakrętkę i obróć dolną w prawo, a potem przytrzymaj dolną i dokręć górną
 
-**2. Printhead Pressure** — siła docisku (pokrętła):
-
-| Szerokość materiału | Pokrętło wewnętrzne | Pokrętło zewnętrzne |
-|--------------------|---------------------|---------------------|
-| 25 mm (1") | 4 | 1 |
-| 51 mm (2") | 3 | 1 |
-| 76 mm (3") | 2,5 | 1,5 |
-| ≥ 89 mm (3,5"+) | 2 | 2 |
+Docisk ma być najmniejszy, przy którym druk jest wyraźny. Za mocny zużywa głowicę.
 
 **Diagnostyka nierównego druku:**
 - Materiał przesuwa się w **lewo** → zwiększ docisk **zewnętrzny**
@@ -39919,7 +40254,11 @@ ZT610/ZT620 mają **dwa mechanizmy regulacji** docisku:
 - Zbyt jasny druk z **lewej** → zwiększ docisk **wewnętrzny**
 - Zbyt jasny druk z **prawej** → zwiększ docisk **zewnętrzny**
 
-> **ZT620 — uwaga:** Przy szerokim materiale 6" prawidłowa regulacja docisku jest szczególnie ważna. Zrównoważ oba pokrętła.
+> **ZT620 — uwaga:** Przy szerokim materiale 6" prawidłowa regulacja docisku jest szczególnie ważna. Ustaw oba dociski.
+
+{{film:Be44LTKBKxc}}
+
+{{film:e-1VJULseyE}}
 
 [Jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra)
 
@@ -39935,9 +40274,15 @@ Problem typowy dla drukarek przemysłowych — ribbon marszczy się pod głowic�
 |-----------|-------------|
 | Zbyt luźny ribbon | Naprężyj ribbon na górnym wrzecionie — obróć w kierunku nawijania |
 | Ribbon nierówno załadowany | Wyjmij i załaduj ponownie — ribbon musi być z tyłu pod głowicą |
-| Niewłaściwy docisk | Wyrównaj pokrętła docisku (patrz tabela wyżej) |
+| Zmarszczki od lewego dołu do prawej góry | Zwiększ docisk zewnętrzny albo zmniejsz wewnętrzny |
+| Zmarszczki od lewej góry do prawego dołu | Zwiększ docisk wewnętrzny albo zmniejsz zewnętrzny |
 | Ribbon za wąski | Ribbon musi być szerszy niż drukowany materiał |
-| Toggle w złej pozycji | Przesuń toggle do przodu lub tyłu i przetestuj |
+| Zmarszczki na środku | Przesuń oba dociski bliżej środka etykiety |
+| Za gorąca głowica | Obniż Darkness (SETTINGS > DARKNESS) |
+
+{{film:nz3npv_yTGI}}
+
+{{film:u3UO767WQOE}}
 
 ---
 
@@ -39945,24 +40290,28 @@ Problem typowy dla drukarek przemysłowych — ribbon marszczy się pod głowic�
 
 **Rozwiązanie:**
 
-1. **Poczekaj 5-10 minut** na ostygnięcie
+1. **Poczekaj, aż głowica ostygnie.** Drukarka sama wznowi druk. Nie dotykaj głowicy, bo może poparzyć
 2. **Obniż Darkness** (SETTINGS > DARKNESS) — zbyt wysoka wartość to główna przyczyna
-3. **Zwiększ prędkość druku** — szybszy druk = mniej ciepła na punkt
+3. **Zwolnij druk** (SETTINGS > PRINT SPEED, mniejsza liczba)
 4. **Sprawdź wentylację** — nie blokuj otworów, nie kładź nic na drukarce
 5. **Temperatura otoczenia** — warunki pracy: 5-40°C (TT), 0-40°C (DT)
 
 > **Uwaga:** Nie stawiaj drukarki na materiałach tłumiących (np. pianka) — ogranicza to przepływ powietrza i prowadzi do przegrzania.
 
+{{film:VKJ676Rlqac}}
+
+{{film:eCwi1bWf044}}
+
 ---
 
-### 6. Zacięcie obcinacza (CUTTER JAM)
+### 6. Zacięcie obcinacza (CUTTER ERROR)
 
 **Rozwiązanie (z oficjalnej instrukcji Zebra):**
 
 1. **Wyłącz drukarkę i odłącz zasilanie!**
-2. Zdejmij osłonę obcinacza (2 śruby)
-3. Odsłoń ostrze V
-4. Usuń zacięty materiał
+2. Usuń zacięty materiał
+3. Odkręć śrubę i zdejmij osłonę obcinacza
+4. Odsłoń ostrze V
 5. **Wyczyść ostrze** wacikiem z alkoholem izopropylowym 99,7%
 6. **Po wyschnięciu nasmaruj** olejem silikonowym lub PTFE
 7. Usuń nadmiar oleju
@@ -39971,18 +40320,26 @@ Problem typowy dla drukarek przemysłowych — ribbon marszczy się pod głowic�
 
 > **Ostrzeżenie:** Ostrze obcinacza jest OSTRE! Nie dotykaj palcami. Wyłącz drukarkę PRZED czyszczeniem.
 
+{{film:000wxnrN3ao}}
+
+{{film:q7y1eOLOITc}}
+
 ---
 
 ### 7. Białe pionowe linie na wydruku
 
-Białe linie to **uszkodzone elementy grzewcze głowicy** — wymaga wymiany.
+Biała linia to punkt głowicy, który nie grzeje. Czasem jest tylko brudny, dlatego zacznij od czyszczenia. Puste pasy zostawia też pomarszczony ribbon.
 
-**Przed wymianą spróbuj:**
+**Przed wymianą głowicy:**
 1. Wyczyść głowicę alkoholem IPA 99,7%
 2. Powtórz czyszczenie 2-3 razy
 3. Poczekaj 2 minuty na wyschnięcie
 
-Jeśli linie pozostają → **wymiana głowicy w serwisie**.
+Linie pozostają zawsze w tym samym miejscu → **wymiana głowicy w serwisie**.
+
+{{film:WPJsY3MqU4E}}
+
+{{film:qztAx7CpoCs}}
 
 > [Zgłoś drukarkę do wymiany głowicy →](/#formularz)
 
@@ -40011,7 +40368,156 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 | Primary Network | NETWORK > PRIMARY NETWORK | WIRED |
 | Reset Network | NETWORK > RESET NETWORK | — |
 
+**Drukarka pokazuje 0.0.0.0?** Nie dostała adresu. Dioda NETWORK nie świeci: sprawdź kabel z obu stron. Świeci na czerwono: sprawdź protokół IP i ustaw DHCP albo stały adres.
+
+> **Tryb chroniony:** drukarki kupione od sierpnia 2025 roku wymagają hasła do zmiany ustawień sieci.
+
+{{film:1BqtRo4j7ww}}
+
+{{film:otcB9kA3a0s}}
+
 [Konfiguracja drukarki Zebra Ethernet — poradnik](/blog/konfiguracja-drukarki-zebra-ethernet-siec)
+
+---
+
+### 9. Komunikat HEAD OPEN mimo zamkniętej głowicy
+
+STATUS świeci na czerwono, a PAUSE na żółto. Drukarka uważa, że głowica jest otwarta.
+
+1. Podnieś drzwi komory i obróć dźwignię do góry. Uważaj, głowica może być gorąca
+2. Sprawdź, czy nic nie leży pod głowicą. Wyjmij pogięte etykiety i wygładź ribbon
+3. Obróć dźwignię w dół, do samego końca. Ma zablokować głowicę
+4. Naciśnij **PAUSE** i drukuj dalej
+
+Komunikat nie znika? Nie działa czujnik zamknięcia głowicy. Wymienisz go w serwisie.
+
+{{film:xo3vhKYXyB0}}
+
+{{film:J4ZsIi8J2hM}}
+
+---
+
+### 10. Za zimna głowica (HEAD UNDER TEMP)
+
+**STATUS miga na żółto:** drukuj dalej, głowica nagrzeje się w trakcie pracy. Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce. Z ribbonem potrzebuje co najmniej 5°C, bez ribbonu 0°C.
+
+**Na ekranie jest też „Thermistor Fault”:** winny jest kabel głowicy albo jej czujnik temperatury. Nie dotykaj głowicy, może być bardzo gorąca. To naprawa w serwisie.
+
+{{film:rMH7mzP2C38}}
+
+{{film:8nPx45HzCMo}}
+
+---
+
+### 11. Brak pamięci (OUT OF MEMORY)
+
+Ekran mówi, czego drukarka nie zmieściła: grafiki, formatu albo czcionki.
+
+1. Ustaw szerokość druku na szerokość etykiety. Domyślnie obejmuje całą głowicę i zajmuje pamięć. Na LCD to **SETTINGS > PRINT WIDTH**, na ekranie dotykowym **Print > Print Quality > Label Width**
+2. Odchudź projekt: mniej dużych grafik i czcionek
+3. Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie
+4. Wyślij etykietę jeszcze raz
+
+{{film:E2D0J5RlOkc}}
+
+{{film:8VXuz1Lgt_s}}
+
+---
+
+### 12. Drukarka nie włącza się (czarny ekran)
+
+1. Sprawdź przełącznik z tyłu drukarki. Kreska znaczy: włączona, kółko: wyłączona
+2. Wyłącz drukarkę i wyjmij kabel z obu stron. Wciśnij go do końca: najpierw w drukarkę, potem w gniazdko
+3. Podłącz do gniazdka coś, co na pewno działa, na przykład lampkę
+4. Omiń listwę i przedłużacz. Podłącz drukarkę prosto do ściany
+
+**Świecą wszystkie diody, a ekran jest pusty?** Wyłącz drukarkę i włącz ją jeszcze raz.
+
+Dalej nic? Mógł poluzować się kabel panelu, zepsuć się zasilacz albo płyta główna. To naprawa w serwisie.
+
+> **Ostrzeżenie:** Nie otwieraj elektroniki. W środku jest wysokie napięcie.
+
+{{film:TX9QiWxc0oU}}
+
+{{film:VgtIqME7V-A}}
+
+---
+
+### 13. Drukarka nie podaje etykiet (PAPER JAM)
+
+Naciśnij **FEED**. Drukarka powinna wysunąć jedną pustą etykietę. Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.
+
+1. Podnieś drzwi komory i obróć dźwignię do góry. Uważaj, głowica może być gorąca
+2. Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Nie używaj noża ani śrubokręta
+3. Zetrzyj klej patyczkiem z alkoholem izopropylowym 99,7%. Obracaj wałek ręką i poczekaj, aż alkohol odparuje
+4. Załóż etykiety od nowa: z rolki pod napinaczem, przez czujnik i pod głowicą
+5. Obróć dźwignię w dół i naciśnij **FEED**
+
+Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę do serwisu.
+
+{{film:ymV3YGjPe3s}}
+
+{{film:sIff78aUIo0}}
+
+---
+
+### 14. Skaner nie czyta kodów kreskowych
+
+Obejrzyj etykietę z bliska:
+
+| Co widzisz | Przyczyna | Co zrobić |
+|------------|-----------|-----------|
+| Grube kreski, zalane litery | Druk za ciemny | Zmniejsz Darkness |
+| Poszarpane kreski, dziury | Druk za jasny | Zwiększ Darkness |
+
+1. Zmieniaj zaczernienie po trochu i po każdej zmianie wydrukuj etykietę. Na LCD to **SETTINGS > DARKNESS**, na ekranie dotykowym **Print > Print Quality > Darkness**
+2. Zostaw najniższą liczbę, przy której kreski są czarne i równe
+3. Dalej nieostro? Zwolnij druk (**Print Speed**)
+4. Zostaw puste miejsce wokół kodu: ponad 3 mm z każdej strony
+
+Kod dalej się nie skanuje? Głowica może być zużyta.
+
+{{film:qxlIfrzFWGY}}
+
+{{film:Sdjze-4amK8}}
+
+---
+
+### 15. Drukarka pomija co drugą etykietę albo drukuje na przerwie
+
+Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+1. Wybierz właściwy rodzaj etykiet. Na LCD to **SETTINGS > MEDIA TYPE**, na ekranie dotykowym **Print > Print Quality > Label Type**. Etykiety z przerwami to **GAP/NOTCH**
+2. Zrób ręczną kalibrację: **TOOLS > MEDIA/RIBBON CAL** albo **Print > Sensors > Manual Calibration**
+3. W czasie pomiaru w czujniku ma leżeć **sam podkład, bez etykiety**. Potem wraca etykieta
+4. Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga
+5. Sprawdź przerwy między etykietami. Mają mieć **od 2 do 4 mm**
+
+Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę do serwisu.
+
+{{film:Uijfl9-k1m0}}
+
+{{film:4K9AduunO9A}}
+
+---
+
+### 16. HEAD IDENTIFICATION FAILED: drukarka nie rozpoznaje głowicy
+
+Diody STATUS, PAUSE i DATA świecą na czerwono.
+
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz
+2. Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest **oryginalna głowica Zebry**
+3. Głowica musi być w tej samej wersji co poprzednia. ZT610: 203, 300 albo 600 dpi. ZT620: 203 albo 300 dpi
+
+**Głowica jest oryginalna?** Winny bywa jej kabel. Luźny albo uszkodzony daje też błędy HEAD UNDER TEMP albo THERMISTOR FAULT.
+
+**Nie ma komunikatu, ale STATUS miga na czerwono?** Drukarka nie może odczytać, jaka to głowica.
+
+Głowicę i kabel wymienisz w serwisie.
+
+{{film:ef6Kwu2zIUo}}
+
+{{film:DsMoh1gnOaU}}
 
 ---
 
@@ -40048,7 +40554,7 @@ Jeśli linie pozostają → **wymiana głowicy w serwisie**.
 ### Czyszczenie i smarowanie obcinacza
 
 1. **Wyłącz drukarkę i odłącz zasilanie!**
-2. Zdejmij osłonę obcinacza (2 śruby)
+2. Odkręć śrubę i zdejmij osłonę obcinacza
 3. Wyczyść ostrze V wacikiem z alkoholem
 4. Po wyschnięciu nasmaruj olejem silikonowym lub PTFE
 5. Usuń nadmiar oleju
@@ -40140,7 +40646,7 @@ Przesuń paznokciem po powierzchni materiału:
 | **Generacja** | Starsza (Xi4 następca) | Starsza (Xi4 następca) | Nowsza (ZT410 następca) | Nowsza (ZT420 następca) |
 | Szerokość druku | 104 mm (4") | 168 mm (6") | 104 mm (4") | 168 mm (6") |
 | Rozdzielczości | 203, 300, 600 dpi | 203, 300 dpi | 203, 300, 600 dpi | 203, 300 dpi |
-| Wyświetlacz | LCD + przyciski | LCD + przyciski | **Dotykowy 4,3"** | **Dotykowy 4,3"** |
+| Wyświetlacz | LCD lub dotykowy | LCD lub dotykowy | **Dotykowy 4,3"** | **Dotykowy 4,3"** |
 | Maks. prędkość | 356 mm/s | 305 mm/s | 356 mm/s | 305 mm/s |
 | Oświetlenie ścieżek | **Tak (3 strefy)** | **Tak (3 strefy)** | Nie | Nie |
 | Konstrukcja | Metalowa premium | Metalowa premium | Metalowa | Metalowa |
