@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,598
+Czy twoja Zebra ZT510 stanęła w połowie pracy, a STATUS świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:08,385
+Na ekranie jest komunikat „PRINT HEAD OVERTEMP”.
+
+3
+00:00:08,435 --> 00:00:11,062
+Głowica jest za gorąca, więc druk stanął.
+
+4
+00:00:11,800 --> 00:00:14,657
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:14,707 --> 00:00:17,030
+Gdy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:17,800 --> 00:00:18,677
+Komunikat wraca?
+
+7
+00:00:18,727 --> 00:00:20,011
+Daj drukarce powietrze.
+
+8
+00:00:20,061 --> 00:00:23,894
+Zostaw wolne miejsce dookoła i nie podkładaj pod nią nic miękkiego.
+
+9
+00:00:24,800 --> 00:00:27,558
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+10
+00:00:28,300 --> 00:00:29,445
+Potem zwolnij druk.
+
+11
+00:00:29,495 --> 00:00:32,906
+W SETTINGS wybierz PRINT SPEED i ustaw mniejszą liczbę.
+
+12
+00:00:33,800 --> 00:00:35,008
+Sprawdź też DARKNESS.
+
+13
+00:00:35,058 --> 00:00:37,822
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+14
+00:00:38,800 --> 00:00:40,467
+STATUS znowu jest zielony?
+
+15
+00:00:40,517 --> 00:00:41,326
+Drukuj dalej.
+
+16
+00:00:42,300 --> 00:00:45,049
+Komunikat wraca, chociaż głowica jest chłodna?
+
+17
+00:00:45,099 --> 00:00:47,118
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:47,168 --> 00:00:48,274
+Link masz w opisie.

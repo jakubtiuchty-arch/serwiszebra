@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT510 z gilotyną pokazuje komunikat „CUT ERROR”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.52,
+          5.35
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 4.446,
+      "do": 5.0
+    },
+    {
+      "tekst": "Ostrze stanęło na drodze etykiet. STATUS świeci na czerwono, PAUSE na żółto.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 9.516,
+      "do": 10.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 14.948,
+      "do": 15.5
+    },
+    {
+      "tekst": "Podnieś pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.16,
+      "do": 20.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą. Poczekaj, aż wyschnie.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 26.248,
+      "do": 26.5
+    },
+    {
+      "tekst": "Potem nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 32.272,
+      "do": 32.5
+    },
+    {
+      "tekst": "Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 36.648,
+      "do": 37.0
+    },
+    {
+      "tekst": "Komunikat zniknął? Gotowe.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 39.38,
+      "do": 40.0
+    },
+    {
+      "tekst": "Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 46.268,
+      "do": 51.5
+    }
+  ],
+  "koniec": 51.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

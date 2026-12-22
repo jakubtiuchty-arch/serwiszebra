@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:04,096
+Czy twoja Zebra ZT510 pokazuje komunikat „OUT OF MEMORY”?
+
+2
+00:00:04,800 --> 00:00:06,336
+Drukarce zabrakło pamięci.
+
+3
+00:00:06,386 --> 00:00:11,094
+Drugi wiersz ekranu mówi, czego nie zmieściła: grafiki, formatu albo czcionki.
+
+4
+00:00:11,800 --> 00:00:14,715
+Najczęściej szerokość druku obejmuje całą głowicę.
+
+5
+00:00:14,765 --> 00:00:18,214
+Wejdź w SETTINGS i ustaw PRINT WIDTH na szerokość etykiety.
+
+6
+00:00:18,800 --> 00:00:22,166
+Odchudź też projekt etykiety: mniej dużych grafik i czcionek.
+
+7
+00:00:22,800 --> 00:00:26,529
+Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma,
+
+8
+00:00:26,579 --> 00:00:27,638
+na przykład na karcie.
+
+9
+00:00:28,300 --> 00:00:29,979
+Wyślij etykietę jeszcze raz.
+
+10
+00:00:30,029 --> 00:00:31,090
+Komunikat zniknął?
+
+11
+00:00:31,140 --> 00:00:31,522
+Gotowe.
+
+12
+00:00:32,300 --> 00:00:33,367
+Komunikat wraca?
+
+13
+00:00:33,417 --> 00:00:35,740
+Zgłoś drukarkę na serwis-zebry.pl.
+
+14
+00:00:35,790 --> 00:00:37,066
+Link masz w opisie.

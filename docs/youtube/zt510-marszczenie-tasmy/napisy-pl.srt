@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,281
+Czy taśma barwiąca w twojej Zebrze ZT510 się marszczy,
+
+2
+00:00:03,331 --> 00:00:05,686
+a na etykietach są szare skośne kreski?
+
+3
+00:00:06,300 --> 00:00:08,554
+Najczęściej taśma jest źle założona.
+
+4
+00:00:08,604 --> 00:00:11,178
+Podnieś pokrywę i obróć dźwignię do góry.
+
+5
+00:00:11,800 --> 00:00:15,550
+Taśma ma być szersza niż etykiety, a farba ma być na zewnątrz rolki.
+
+6
+00:00:16,300 --> 00:00:20,538
+Wyrównaj segmenty trzpienia i wsuń rolkę do samego końca, aż do ścianki.
+
+7
+00:00:21,300 --> 00:00:25,799
+Przeprowadź taśmę pod głowicą, nad górną rolką i nawiń na trzpień nawijający.
+
+8
+00:00:25,849 --> 00:00:26,922
+Zrób kilka obrotów.
+
+9
+00:00:27,800 --> 00:00:29,581
+Taśma nie ma papierowego początku?
+
+10
+00:00:29,631 --> 00:00:33,350
+Doklej do niej pasek podkładu, od dziesięciu do piętnastu centymetrów.
+
+11
+00:00:34,300 --> 00:00:35,497
+Dalej się marszczy?
+
+12
+00:00:35,547 --> 00:00:37,204
+Obniż DARKNESS w SETTINGS.
+
+13
+00:00:37,254 --> 00:00:39,370
+Za gorąca głowica marszczy taśmę.
+
+14
+00:00:40,300 --> 00:00:41,919
+Sprawdź też dociski głowicy.
+
+15
+00:00:41,969 --> 00:00:45,554
+Mają naciskać równo, a prowadnica ma trzymać etykiety ciasno.
+
+16
+00:00:46,300 --> 00:00:47,707
+Taśma jest gładka?
+
+17
+00:00:47,757 --> 00:00:48,274
+Gotowe.
+
+18
+00:00:49,300 --> 00:00:50,476
+Dalej się marszczy?
+
+19
+00:00:50,526 --> 00:00:53,317
+Głowica albo wałek mogą być źle zamontowane.
+
+20
+00:00:53,367 --> 00:00:55,512
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:55,562 --> 00:00:56,738
+Link masz w opisie.

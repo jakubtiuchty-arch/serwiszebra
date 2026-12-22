@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT510 pokazuje komunikat „HEAD COLD”, a STATUS miga na żółto? Głowica jest za zimna. Najczęściej w pomieszczeniu jest po prostu za chłodno.
+
+STATUS miga na żółto:
+1. Drukuj dalej. Głowica nagrzeje się w trakcie pracy, a komunikat zniknie.
+2. Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce.
+3. Z taśmą barwiącą potrzebuje co najmniej 5 stopni. Bez taśmy, na etykietach termicznych, wystarczy 0 stopni.
+
+STATUS świeci na żółto bez migania, a ekran pokazuje „HEAD COLD” albo „THERMISTOR”? Winny jest kabel głowicy albo jej czujnik temperatury. To już naprawa w serwisie.
+
+⚠️ Nie dotykaj wtedy głowicy. Może być bardzo gorąca.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy HEAD COLD
+0:10 Drukuj dalej albo przenieś drukarkę
+0:24 STATUS świeci bez migania: THERMISTOR
+0:35 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

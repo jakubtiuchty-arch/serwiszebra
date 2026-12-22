@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,502
+Czy twoja Zebra ZT510 nie ma sieci, a zamiast adresu pokazuje same zera?
+
+2
+00:00:05,300 --> 00:00:08,104
+Adres widać na ekranie, pod wersją oprogramowania.
+
+3
+00:00:08,154 --> 00:00:10,730
+Same zera znaczą: drukarka nie dostała adresu.
+
+4
+00:00:11,300 --> 00:00:12,655
+Spójrz na diodę NETWORK.
+
+5
+00:00:12,705 --> 00:00:13,299
+Nie świeci?
+
+6
+00:00:13,349 --> 00:00:14,762
+Drukarka nie widzi kabla.
+
+7
+00:00:15,800 --> 00:00:19,294
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+8
+00:00:19,344 --> 00:00:20,678
+Spróbuj też innego kabla.
+
+9
+00:00:21,300 --> 00:00:22,861
+NETWORK świeci na czerwono?
+
+10
+00:00:22,911 --> 00:00:24,770
+Kabel jest, ale sieć nie działa.
+
+11
+00:00:25,800 --> 00:00:28,429
+W menu NETWORK sprawdź WIRED IP PROTOCOL.
+
+12
+00:00:28,479 --> 00:00:29,670
+Zwykle ma być DHCP.
+
+13
+00:00:30,300 --> 00:00:31,848
+Potrzebujesz stałego adresu?
+
+14
+00:00:31,898 --> 00:00:34,874
+Ustaw PERMANENT, wpisz adres i wybierz RESET NETWORK.
+
+15
+00:00:35,800 --> 00:00:37,161
+Nie możesz nic zmienić?
+
+16
+00:00:37,211 --> 00:00:40,781
+Drukarki kupione od sierpnia 2025 roku mają tryb chroniony.
+
+17
+00:00:40,831 --> 00:00:42,070
+Potrzebne jest hasło.
+
+18
+00:00:42,800 --> 00:00:44,200
+Sieć dalej nie działa?
+
+19
+00:00:44,250 --> 00:00:46,442
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,492 --> 00:00:47,694
+Link masz w opisie.

@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,396
+Czy twoja Zebra ZT510 z gilotyną pokazuje komunikat „CUT ERROR”?
+
+2
+00:00:05,300 --> 00:00:07,105
+Ostrze stanęło na drodze etykiet.
+
+3
+00:00:07,155 --> 00:00:09,466
+STATUS świeci na czerwono, PAUSE na żółto.
+
+4
+00:00:10,300 --> 00:00:12,574
+Wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+5
+00:00:12,624 --> 00:00:14,898
+Ostrze jest ostre, nie dotykaj go palcami.
+
+6
+00:00:15,800 --> 00:00:18,366
+Podnieś pokrywę i wyjmij etykiety z gilotyny.
+
+7
+00:00:18,416 --> 00:00:20,110
+Odkręć śrubę i zdejmij osłonę.
+
+8
+00:00:20,800 --> 00:00:24,975
+Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą.
+
+9
+00:00:25,025 --> 00:00:26,198
+Poczekaj, aż wyschnie.
+
+10
+00:00:26,800 --> 00:00:29,267
+Potem nałóż cienką warstwę oleju silikonowego.
+
+11
+00:00:29,317 --> 00:00:32,222
+Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.
+
+12
+00:00:32,800 --> 00:00:36,598
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+13
+00:00:37,300 --> 00:00:38,748
+Komunikat zniknął?
+
+14
+00:00:38,798 --> 00:00:39,330
+Gotowe.
+
+15
+00:00:40,300 --> 00:00:40,996
+Błąd wraca?
+
+16
+00:00:41,046 --> 00:00:42,624
+Gilotyna wymaga naprawy.
+
+17
+00:00:42,674 --> 00:00:44,929
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:44,979 --> 00:00:46,218
+Link masz w opisie.

@@ -1,0 +1,79 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT510 pokazuje komunikat „HEAD COLD”, a STATUS miga na żółto?",
+      "od": 0.0,
+      "wolno": [
+        [
+          3.8,
+          4.66
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.14,
+      "do": 5.5
+    },
+    {
+      "tekst": "Głowica jest za zimna. Najczęściej w pomieszczeniu jest po prostu za chłodno.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.552,
+      "do": 10.0
+    },
+    {
+      "tekst": "Drukuj dalej. Głowica nagrzeje się w trakcie pracy, a komunikat zniknie.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 13.82,
+      "do": 14.5
+    },
+    {
+      "tekst": "Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce. Z taśmą barwiącą potrzebuje co najmniej pięciu stopni.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 20.288,
+      "do": 20.5
+    },
+    {
+      "tekst": "Bez taśmy, na etykietach termicznych, wystarczy zero stopni.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 23.768,
+      "do": 24.0
+    },
+    {
+      "tekst": "STATUS świeci na żółto bez migania, a ekran pokazuje „HEAD COLD” albo „THERMISTOR”?",
+      "od": 24.0,
+      "wolno": [
+        [
+          3.44,
+          4.3
+        ],
+        [
+          4.96,
+          5.67
+        ]
+      ],
+      "tekstOd": 24.3,
+      "tekstDo": 29.15,
+      "do": 29.5
+    },
+    {
+      "tekst": "Winny jest kabel głowicy albo jej czujnik temperatury. Nie dotykaj głowicy, może być bardzo gorąca.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 35.048,
+      "do": 35.5
+    },
+    {
+      "tekst": "To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.608,
+      "do": 46.0
+    }
+  ],
+  "koniec": 46.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

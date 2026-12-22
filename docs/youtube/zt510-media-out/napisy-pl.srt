@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,314
+Czy twoja Zebra ZT510 pokazuje komunikat „MEDIA OUT”, a etykiety są założone?
+
+2
+00:00:06,300 --> 00:00:07,874
+Drukarka nie widzi etykiet.
+
+3
+00:00:07,924 --> 00:00:11,362
+Zwykle czujnik stoi obok nich albo etykiety idą złą drogą.
+
+4
+00:00:12,300 --> 00:00:16,026
+Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.
+
+5
+00:00:16,800 --> 00:00:19,139
+Etykiety prowadź dołem: pod rolką napinacza,
+
+6
+00:00:19,189 --> 00:00:21,582
+pod rolką prowadzącą i pod górnym czujnikiem.
+
+7
+00:00:22,300 --> 00:00:24,571
+Oko czujnika jest tuż pod łbem jego śruby.
+
+8
+00:00:24,621 --> 00:00:27,114
+Przesuń czujnik tak, żeby stał nad etykietami.
+
+9
+00:00:27,800 --> 00:00:28,871
+Etykiety z otworem?
+
+10
+00:00:28,921 --> 00:00:30,760
+Ustaw oko dokładnie nad otworem.
+
+11
+00:00:30,810 --> 00:00:33,062
+Dolną część czujnika przesuń pod górną.
+
+12
+00:00:33,800 --> 00:00:38,751
+Załóż taśmę, opuść dźwignię i przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+13
+00:00:38,801 --> 00:00:39,870
+Ruszy kalibracja.
+
+14
+00:00:40,800 --> 00:00:43,143
+Sprawdź też w SETTINGS pozycję MEDIA TYPE.
+
+15
+00:00:43,193 --> 00:00:45,080
+Etykiety z przerwami to GAP/NOTCH.
+
+16
+00:00:45,800 --> 00:00:47,140
+STATUS świeci na zielono?
+
+17
+00:00:47,190 --> 00:00:48,030
+Możesz drukować.
+
+18
+00:00:48,800 --> 00:00:49,770
+Komunikat wraca?
+
+19
+00:00:49,820 --> 00:00:51,555
+Czujnik może być uszkodzony.
+
+20
+00:00:51,605 --> 00:00:53,723
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:53,773 --> 00:00:54,934
+Link masz w opisie.

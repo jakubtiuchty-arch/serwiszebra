@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT510 stanęła w połowie pracy, a STATUS świeci na żółto? Na ekranie jest komunikat „PRINT HEAD OVERTEMP”. Głowica jest za gorąca, więc druk stanął.
+
+Co zrobić po kolei:
+1. Poczekaj. Kiedy głowica ostygnie, drukarka sama ruszy dalej.
+2. Zostaw wolne miejsce dookoła drukarki i nie podkładaj pod nią nic miękkiego.
+3. Sprawdź temperaturę w pomieszczeniu. Może być najwyżej 40 stopni.
+4. Zwolnij druk: SETTINGS → PRINT SPEED, mniejsza liczba.
+5. Sprawdź DARKNESS. Ustaw najniższe, przy którym druk jest wyraźny.
+
+STATUS znowu jest zielony? Drukuj dalej.
+
+⚠️ Nie dotykaj głowicy, bo może poparzyć.
+
+Komunikat wraca, chociaż głowica jest chłodna? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Żółta dioda i PRINT HEAD OVERTEMP
+0:17 Powietrze dookoła i temperatura
+0:28 PRINT SPEED i DARKNESS
+0:42 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

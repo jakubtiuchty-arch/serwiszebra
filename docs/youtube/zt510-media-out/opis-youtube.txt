@@ -1,0 +1,32 @@
+Czy twoja Zebra ZT510 pokazuje komunikat „MEDIA OUT”, a etykiety są założone? Drukarka ich nie widzi. Zwykle czujnik stoi obok etykiet albo etykiety idą złą drogą.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.
+2. Etykiety prowadź dołem: pod rolką napinacza, pod rolką prowadzącą i pod górnym czujnikiem.
+3. Przesuń górny czujnik tak, żeby jego oko stało nad etykietami. Oko jest tuż pod łbem śruby czujnika.
+4. Etykiety z otworem? Ustaw oko dokładnie nad otworem.
+5. Dolną część czujnika przesuń pod górną.
+6. Załóż taśmę, opuść dźwignię i przytrzymaj PAUSE i CANCEL przez 2 sekundy. Ruszy kalibracja.
+7. W SETTINGS sprawdź MEDIA TYPE. Etykiety z przerwami to GAP/NOTCH.
+
+STATUS świeci na zielono? Możesz drukować.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat wraca? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 MEDIA OUT, a etykiety są założone
+0:12 Którędy prowadzić etykiety
+0:22 Czujnik etykiet nad etykietami
+0:33 Kalibracja i MEDIA TYPE
+0:48 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

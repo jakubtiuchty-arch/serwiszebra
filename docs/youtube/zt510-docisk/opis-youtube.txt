@@ -1,0 +1,35 @@
+Czy w twojej Zebrze ZT510 etykiety uciekają na bok albo jedna strona druku jest jaśniejsza? Zacznij od prowadnicy, potem ustaw docisk głowicy. Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.
+
+Co zrobić po kolei:
+1. Dosuń prowadnicę do etykiet i dokręć śrubę.
+2. Obróć dźwignię do góry, rozstaw dociski równo na szerokości etykiet i dokręć ich nakrętki.
+3. Zwiększ docisk po właściwej stronie (lista niżej).
+4. Zablokuj ustawienie górną nakrętką i wydrukuj kilka etykiet.
+
+Który docisk zwiększyć:
+• etykiety jadą w lewo – zewnętrzny
+• etykiety jadą w prawo – wewnętrzny
+• druk jaśniejszy po lewej – wewnętrzny
+• druk jaśniejszy po prawej – zewnętrzny
+
+Ustaw najmniejszy docisk, przy którym druk jest wyraźny. Za mocny szybciej zużywa głowicę.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Nic nie pomaga? Głowica albo wałek mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Prowadnica etykiet
+0:10 Dwa dociski głowicy
+0:22 Który docisk zwiększyć
+0:34 Blokada nakrętką i wydruk próbny
+0:47 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

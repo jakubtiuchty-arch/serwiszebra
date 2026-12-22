@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy taśma barwiąca w twojej Zebrze ZT510 się marszczy, a na etykietach są szare skośne kreski?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.736,
+      "do": 6.0
+    },
+    {
+      "tekst": "Najczęściej taśma jest źle założona. Podnieś pokrywę i obróć dźwignię do góry.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.228,
+      "do": 11.5
+    },
+    {
+      "tekst": "Taśma ma być szersza niż etykiety, a farba ma być na zewnątrz rolki.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.6,
+      "do": 16.0
+    },
+    {
+      "tekst": "Wyrównaj segmenty trzpienia i wsuń rolkę do samego końca, aż do ścianki.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.588,
+      "do": 21.0
+    },
+    {
+      "tekst": "Przeprowadź taśmę pod głowicą, nad górną rolką i nawiń na trzpień nawijający. Zrób kilka obrotów.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 26.972,
+      "do": 27.5
+    },
+    {
+      "tekst": "Taśma nie ma papierowego początku? Doklej do niej pasek podkładu, od dziesięciu do piętnastu centymetrów.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 33.4,
+      "do": 34.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Obniż DARKNESS w SETTINGS. Za gorąca głowica marszczy taśmę.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 39.42,
+      "do": 40.0
+    },
+    {
+      "tekst": "Sprawdź też dociski głowicy. Mają naciskać równo, a prowadnica ma trzymać etykiety ciasno.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 45.604,
+      "do": 46.0
+    },
+    {
+      "tekst": "Taśma jest gładka? Gotowe.",
+      "od": 46.0,
+      "tekstOd": 46.3,
+      "tekstDo": 48.324,
+      "do": 49.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 49.0,
+      "tekstOd": 49.3,
+      "tekstDo": 56.788,
+      "do": 62.0
+    }
+  ],
+  "koniec": 62.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

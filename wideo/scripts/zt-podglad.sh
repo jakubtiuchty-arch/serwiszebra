@@ -1,7 +1,7 @@
 #!/bin/bash
 # Paczka podglądu jednego tematu serii ZT231/ZT111 (np. Tasma): tylko filmy z tego pliku i lekki katalog plików, więc błąd w innym temacie nie przeszkadza.
 # Użycie: zt-podglad.sh <plik bez .tsx> <katalog roboczy>  →  drukuje ścieżkę paczki do zmiennej SERWIS
-# Seria ZT411/ZT421: zt-podglad.sh zt411/<plik> <katalog roboczy>  (paczka i katalog plików nazywają się wtedy zt411-<plik>)
+# Seria ZT411/ZT421: zt-podglad.sh zt411/<plik> <katalog roboczy>  (paczka i katalog plików nazywają się wtedy zt411-<plik>); seria ZT510: zt510/<plik>
 set -e
 cd "$(dirname "$0")/.."
 T=$1; R=$2

@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT510 pokazuje komunikat „RIBBON OUT”, chociaż taśma barwiąca jest w środku? W tym modelu najczęściej winne są etykiety założone górą: zasłaniają wtedy czujnik taśmy i drukarka zgłasza fałszywy brak taśmy.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę i obróć dźwignię głowicy do góry.
+2. Etykiety prowadź dołem: pod rolką napinacza, pod rolką prowadzącą i pod górnym czujnikiem, potem pod głowicą i na wałek.
+3. Taśmę barwiącą przeprowadź pod głowicą aż do ścianki – tylko tam widzi ją czujnik.
+4. Dosuń prowadnicę do etykiet, dokręć śrubę i opuść dźwignię, aż zablokuje głowicę.
+5. Komunikat zostaje? Przytrzymaj PAUSE i CANCEL przez 2 sekundy. Ruszy kalibracja, a ekran poprowadzi cię dalej.
+
+Drukujesz bez taśmy, na etykietach termicznych? W SETTINGS ustaw PRINT METHOD na DIRECT THERMAL.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat dalej wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego RIBBON OUT, skoro taśma jest
+0:11 Etykiety dołem, taśma przy ściance
+0:41 Kalibracja i DIRECT THERMAL
+0:51 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

@@ -1,0 +1,34 @@
+Czy twoja Zebra ZT510 drukuje blado, a kody ledwo widać? Zacznij od czyszczenia głowicy i wałka, a dopiero potem zmieniaj ustawienia.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę oraz etykiety.
+2. Dotknij metalowej ramy. Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy.
+3. Wyczyść wałek, obracając go ręką. Poczekaj, aż alkohol odparuje.
+4. Dalej blado? W SETTINGS podnieś DARKNESS o kilka kroków. Skala ma od 0 do 30.
+5. Zwolnij druk: PRINT SPEED w tym samym menu.
+
+Test, który pokaże najlepsze ustawienia:
+1. Wyłącz drukarkę.
+2. Przytrzymaj FEED i włącz ją.
+3. Puść FEED, gdy zgaśnie pierwsza dioda.
+4. Wybierz najostrzejszą etykietę i ustaw jej wartości.
+
+⚠️ Zanim zaczniesz czyścić głowicę, dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę. Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej blado? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Blady wydruk: od czego zacząć
+0:10 Czyszczenie głowicy i wałka
+0:21 DARKNESS i PRINT SPEED
+0:31 Test z przyciskiem FEED
+0:45 Zużyta głowica
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

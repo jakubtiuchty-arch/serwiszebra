@@ -1,0 +1,23 @@
+Czy twoja Zebra ZT510 pokazuje komunikat „OUT OF MEMORY”? Drukarce zabrakło pamięci. Drugi wiersz ekranu mówi, czego nie zmieściła: grafiki, formatu albo czcionki.
+
+Co zrobić po kolei:
+1. W SETTINGS ustaw PRINT WIDTH na szerokość etykiety. Najczęściej szerokość druku obejmuje całą głowicę.
+2. Odchudź projekt etykiety: mniej dużych grafik i czcionek.
+3. Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie.
+4. Wyślij etykietę jeszcze raz.
+
+Komunikat wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy OUT OF MEMORY
+0:11 PRINT WIDTH na szerokość etykiety
+0:22 Dane w pamięci i ponowny wydruk
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT510 nie ma sieci, a zamiast adresu pokazuje same zera? Drukarka nie dostała adresu. Adres widać na ekranie, pod wersją oprogramowania.
+
+Dioda NETWORK nie świeci – drukarka nie widzi kabla:
+1. Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+2. Spróbuj innego kabla.
+
+Dioda NETWORK świeci na czerwono – kabel jest, ale sieć nie działa:
+1. W menu NETWORK sprawdź WIRED IP PROTOCOL. Zwykle ma być DHCP.
+2. Potrzebujesz stałego adresu? Ustaw PERMANENT, wpisz adres, maskę podsieci i bramę, a na koniec wybierz RESET NETWORK.
+
+Nie możesz nic zmienić? Drukarki kupione od sierpnia 2025 roku mają tryb chroniony. Potrzebne jest hasło.
+
+Sieć dalej nie działa? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Same zera zamiast adresu IP
+0:11 NETWORK nie świeci: kabel
+0:21 NETWORK na czerwono: DHCP i stały adres
+0:35 Tryb chroniony i kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet

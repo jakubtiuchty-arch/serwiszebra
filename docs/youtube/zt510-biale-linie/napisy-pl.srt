@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,102
+Czy twoja Zebra ZT510 zostawia na etykietach białe pionowe linie?
+
+2
+00:00:04,800 --> 00:00:07,125
+Głowica drukuje rzędem setek małych punktów.
+
+3
+00:00:07,175 --> 00:00:09,230
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:09,800 --> 00:00:11,183
+Czasem jest tylko brudny.
+
+5
+00:00:11,233 --> 00:00:14,910
+Podnieś pokrywę, obróć dźwignię do góry, wyjmij taśmę i etykiety.
+
+6
+00:00:15,800 --> 00:00:17,587
+Dotknij metalowej ramy drukarki.
+
+7
+00:00:17,637 --> 00:00:19,710
+Ładunek z rąk może uszkodzić głowicę.
+
+8
+00:00:20,300 --> 00:00:24,678
+Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.
+
+9
+00:00:24,728 --> 00:00:25,674
+Wyczyść też wałek.
+
+10
+00:00:26,300 --> 00:00:27,884
+Obejrzyj też taśmę barwiącą.
+
+11
+00:00:27,934 --> 00:00:29,810
+Pomarszczona zostawia puste pasy.
+
+12
+00:00:30,800 --> 00:00:31,402
+Teraz test.
+
+13
+00:00:31,452 --> 00:00:34,129
+Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją.
+
+14
+00:00:34,179 --> 00:00:36,086
+Puść, gdy zgaśnie pierwsza dioda.
+
+15
+00:00:36,800 --> 00:00:37,650
+Linia zniknęła?
+
+16
+00:00:37,700 --> 00:00:38,070
+Gotowe.
+
+17
+00:00:38,120 --> 00:00:40,710
+Czyść głowicę przy każdej nowej rolce taśmy.
+
+18
+00:00:41,300 --> 00:00:43,519
+Linia jest zawsze w tym samym miejscu?
+
+19
+00:00:43,569 --> 00:00:46,445
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+20
+00:00:46,495 --> 00:00:48,475
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,525 --> 00:00:49,610
+Link masz w opisie.

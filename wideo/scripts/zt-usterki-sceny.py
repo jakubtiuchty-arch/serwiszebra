@@ -595,6 +595,171 @@ def zt4x1(m: str) -> dict[str, list]:
     }
 
 
+def zt510() -> dict[str, list]:
+    """Seria ZT510 (zlecenie Jakuba, 21.12.2026: „lecimy z następnym”, wpis serwis-drukarki-zebra-zt510-diagnostyka-naprawa).
+
+    Fakty z ZT510 Industrial Printer User Guide (zebra.com, zt510-ug-en.pdf): ekran LCD z komunikatami wielkimi literami
+    („ALERT / RIBBON OUT”, STATUS czerwony + SUPPLIES miga na żółto), etykiety pod rolką napinacza (media dancer assembly),
+    pod rolką prowadzącą i pod górnym czujnikiem – założone górą zasłaniają czujnik taśmy i dają fałszywy RIBBON OUT (s. 49, 184);
+    taśma pod głowicą aż do ścianki (s. 191); kalibracja: PAUSE + CANCEL przez 2 s (s. 137); PRINT METHOD w SETTINGS (s. 95).
+    """
+    return {
+        'zt510-ribbon-out': [
+            ('Czy twoja Zebra ZT510 pokazuje komunikat „RIBBON OUT”, chociaż taśma barwiąca jest w środku?', 'Czy twoja Zebra ZT510 pokazuje komunikat: {Ribbon Out}, chociaż taśma barwiąca jest w środku?'),
+            'W tym modelu najczęściej winne są etykiety założone górą. Zasłaniają wtedy czujnik taśmy.',
+            'Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.',
+            'Etykiety prowadź dołem: pod rolką napinacza, pod rolką prowadzącą i pod górnym czujnikiem.',
+            'Taśma barwiąca też idzie pod głowicą, aż do ścianki. Tylko tam widzi ją czujnik.',
+            'Dosuń prowadnicę do etykiet, dokręć śrubę i opuść dźwignię, aż zablokuje głowicę.',
+            ('Komunikat zostaje? Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Ruszy kalibracja, a ekran powie, co dalej.', 'Komunikat zostaje? Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy. Ruszy kalibracja, a ekran powie, co dalej.'),
+            ('Drukujesz bez taśmy, na etykietach termicznych? W SETTINGS ustaw PRINT METHOD na DIRECT THERMAL.', 'Drukujesz bez taśmy, na etykietach termicznych? W ustawieniach zmień metodę druku na termiczną.'),
+            ('STATUS świeci na zielono? Możesz drukować.', 'Status świeci na zielono? Możesz drukować.'),
+            f'Komunikat dalej wraca? {KON}',
+        ],
+        # s. 184 (MEDIA OUT: STATUS + SUPPLIES czerwone), s. 146–148 (górny czujnik: oko pod łbem śruby, przesuw w szczelinie;
+        # dolny pod tylną rolką, ma stać pod górnym; otwór/nacięcie – czujnik nad nim), s. 109 (PAUSE + CANCEL 2 s), s. 95 (MEDIA TYPE)
+        'zt510-media-out': [
+            ('Czy twoja Zebra ZT510 pokazuje komunikat „MEDIA OUT”, a etykiety są założone?', 'Czy twoja Zebra ZT510 pokazuje komunikat: {Media Out}, a etykiety są założone?'),
+            'Drukarka nie widzi etykiet. Zwykle czujnik stoi obok nich albo etykiety idą złą drogą.',
+            'Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.',
+            'Etykiety prowadź dołem: pod rolką napinacza, pod rolką prowadzącą i pod górnym czujnikiem.',
+            'Oko czujnika jest tuż pod łbem jego śruby. Przesuń czujnik tak, żeby stał nad etykietami.',
+            'Etykiety z otworem? Ustaw oko dokładnie nad otworem. Dolną część czujnika przesuń pod górną.',
+            ('Załóż taśmę, opuść dźwignię i przytrzymaj PAUSE i CANCEL przez dwie sekundy. Ruszy kalibracja.', 'Załóż taśmę, opuść dźwignię i przytrzymaj przyciski pauzy i anulowania przez dwie sekundy. Ruszy kalibracja.'),
+            ('Sprawdź też w SETTINGS pozycję MEDIA TYPE. Etykiety z przerwami to GAP/NOTCH.', 'Sprawdź też w ustawieniach rodzaj etykiet. Etykiety z przerwami to: {Gap Notch}.'),
+            ('STATUS świeci na zielono? Możesz drukować.', 'Status świeci na zielono? Możesz drukować.'),
+            f'Komunikat wraca? Czujnik może być uszkodzony. {KON}',
+        ],
+        # s. 183 (HEAD OPEN / CLOSE HEAD: STATUS czerwony + PAUSE żółty; zamknij do końca, inaczej czujnik → serwis)
+        'zt510-head-open': [
+            ('Czy twoja Zebra ZT510 pokazuje komunikat „HEAD OPEN”, chociaż głowica jest zamknięta?', 'Czy twoja Zebra ZT510 pokazuje komunikat: {Head Open}, chociaż głowica jest zamknięta?'),
+            ('Ten komunikat znaczy: głowica jest otwarta. STATUS świeci na czerwono, PAUSE na żółto.', 'Ten komunikat znaczy: głowica jest otwarta. Status świeci na czerwono, pauza na żółto.'),
+            'Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.',
+            'Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.',
+            'Teraz obróć dźwignię w dół, do samego końca. Ma zablokować głowicę.',
+            ('Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.', 'Komunikat zniknął? Naciśnij pauzę i drukuj dalej.'),
+            'Komunikat nie znika? Nie działa czujnik zamknięcia głowicy.',
+            f'Czujnik wymienisz w serwisie. {KON}',
+        ],
+        # s. 157–159 (czyszczenie: ESD, brązowy pasek, IPA 99,7%, wałek), s. 94 (DARKNESS 0–30, PRINT SPEED), s. 177 (FEED Self Test)
+        'zt510-blady-wydruk': [
+            'Czy twoja Zebra ZT510 drukuje blado, a kody ledwo widać?',
+            'Zacznij od głowicy. Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę oraz etykiety.',
+            'Dotknij metalowej ramy. Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy.',
+            'Wyczyść też wałek, obracając go ręką. Poczekaj, aż alkohol odparuje.',
+            ('Dalej blado? Wejdź w SETTINGS i podnieś DARKNESS o kilka kroków. Skala ma od zera do trzydziestu.', 'Dalej blado? Wejdź w ustawienia i podnieś zaczernienie o kilka kroków. Skala ma od zera do trzydziestu.'),
+            ('Zwolnij też druk. PRINT SPEED jest w tym samym menu.', 'Zwolnij też druk. Prędkość druku jest w tym samym menu.'),
+            ('Najlepsze ustawienia pokaże test. Wyłącz drukarkę, przytrzymaj FEED i włącz ją. Puść, gdy zgaśnie pierwsza dioda.', 'Najlepsze ustawienia pokaże test. Wyłącz drukarkę, przytrzymaj przycisk wysuwu i włącz ją. Puść, gdy zgaśnie pierwsza dioda.'),
+            'Drukarka wydrukuje etykiety z różnym zaczernieniem i prędkością. Wybierz najostrzejszą i ustaw jej wartości.',
+            f'Dalej blado? Głowica może być zużyta. {KON}',
+        ],
+        # s. 143–146 (dociski: wewnętrzny/zewnętrzny, nakrętka blokująca, 30 mm, tabela: w lewo/w prawo, jaśniej z lewej/prawej),
+        # s. 191 (etykiety „chodzą” na boki → prowadnica ciasno)
+        'zt510-docisk': [
+            'Czy w twojej Zebrze ZT510 etykiety uciekają na bok albo jedna strona druku jest jaśniejsza?',
+            'Najpierw prowadnica. Dosuń ją do etykiet i dokręć śrubę.',
+            'Dalej to samo? Ustaw docisk głowicy. Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.',
+            'Obróć dźwignię do góry. Rozstaw dociski równo na szerokości etykiet i dokręć ich nakrętki.',
+            'Etykiety jadą w lewo? Zwiększ docisk zewnętrzny. Jadą w prawo? Zwiększ wewnętrzny.',
+            'Druk jest jaśniejszy po lewej? Zwiększ wewnętrzny. Po prawej? Zwiększ zewnętrzny.',
+            'Ustawienie zablokuj górną nakrętką i wydrukuj kilka etykiet.',
+            'Docisk ma być najmniejszy, przy którym druk jest wyraźny. Za mocny zużywa głowicę.',
+            'Etykiety idą prosto, a druk jest równy? Gotowe.',
+            f'Nic nie pomaga? Głowica albo wałek mogą być źle zamontowane. {KON}',
+        ],
+        # s. 189 (szare skośne kreski = pomarszczona taśma), s. 191 (przyczyny), s. 74–77 (zakładanie: szersza od etykiet,
+        # farba na zewnątrz, segmenty trzpienia, do końca; początek 100–150 mm), s. 155 (taśma co najmniej tak szeroka jak etykiety)
+        'zt510-marszczenie-tasmy': [
+            'Czy taśma barwiąca w twojej Zebrze ZT510 się marszczy, a na etykietach są szare skośne kreski?',
+            'Najczęściej taśma jest źle założona. Podnieś pokrywę i obróć dźwignię do góry.',
+            'Taśma ma być szersza niż etykiety, a farba ma być na zewnątrz rolki.',
+            'Wyrównaj segmenty trzpienia i wsuń rolkę do samego końca, aż do ścianki.',
+            'Przeprowadź taśmę pod głowicą, nad górną rolką i nawiń na trzpień nawijający. Zrób kilka obrotów.',
+            'Taśma nie ma papierowego początku? Doklej do niej pasek podkładu, od dziesięciu do piętnastu centymetrów.',
+            ('Dalej się marszczy? Obniż DARKNESS w SETTINGS. Za gorąca głowica marszczy taśmę.', 'Dalej się marszczy? Obniż zaczernienie w ustawieniach. Za gorąca głowica marszczy taśmę.'),
+            'Sprawdź też dociski głowicy. Mają naciskać równo, a prowadnica ma trzymać etykiety ciasno.',
+            'Taśma jest gładka? Gotowe.',
+            f'Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. {KON}',
+        ],
+        # s. 186 (PRINT HEAD OVERTEMP / PRINTING HALTED, STATUS żółty, sama rusza po ostygnięciu; miejsce, wolniejszy druk),
+        # s. 21 (wolne miejsce dookoła, nic miękkiego pod i za drukarką; 5–40 °C), s. 155 (najniższy DARKNESS)
+        'zt510-head-over-temp': [
+            ('Czy twoja Zebra ZT510 stanęła w połowie pracy, a STATUS świeci na żółto?', 'Czy twoja Zebra ZT510 stanęła w połowie pracy, a status świeci na żółto?'),
+            ('Na ekranie jest komunikat „PRINT HEAD OVERTEMP”. Głowica jest za gorąca, więc druk stanął.', 'Na ekranie jest komunikat: {Print Head Overtemp}. Głowica jest za gorąca, więc druk stanął.'),
+            'Poczekaj i nie dotykaj głowicy, bo może poparzyć. Gdy ostygnie, drukarka sama ruszy dalej.',
+            'Komunikat wraca? Daj drukarce powietrze. Zostaw wolne miejsce dookoła i nie podkładaj pod nią nic miękkiego.',
+            'W pomieszczeniu może być najwyżej czterdzieści stopni.',
+            ('Potem zwolnij druk. W SETTINGS wybierz PRINT SPEED i ustaw mniejszą liczbę.', 'Potem zwolnij druk. W ustawieniach wybierz prędkość druku i ustaw mniejszą liczbę.'),
+            ('Sprawdź też DARKNESS. Ustaw najniższe, przy którym druk jest wyraźny.', 'Sprawdź też zaczernienie. Ustaw najniższe, przy którym druk jest wyraźny.'),
+            ('STATUS znowu jest zielony? Drukuj dalej.', 'Status znowu jest zielony? Drukuj dalej.'),
+            f'Komunikat wraca, chociaż głowica jest chłodna? {KON}',
+        ],
+        # s. 186 (HEAD COLD: STATUS miga na żółto = głowica blisko dolnej granicy, drukuj dalej, za zimno → cieplej;
+        # STATUS stały żółty + HEAD COLD / THERMISTOR = kabel albo termistor → serwis), s. 21 (TT 5–40 °C, DT 0–40 °C)
+        'zt510-head-cold': [
+            ('Czy twoja Zebra ZT510 pokazuje komunikat „HEAD COLD”, a STATUS miga na żółto?', 'Czy twoja Zebra ZT510 pokazuje komunikat: {Head Cold}, a status miga na żółto?'),
+            'Głowica jest za zimna. Najczęściej w pomieszczeniu jest po prostu za chłodno.',
+            'Drukuj dalej. Głowica nagrzeje się w trakcie pracy, a komunikat zniknie.',
+            'Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce. Z taśmą barwiącą potrzebuje co najmniej pięciu stopni.',
+            'Bez taśmy, na etykietach termicznych, wystarczy zero stopni.',
+            ('STATUS świeci na żółto bez migania, a ekran pokazuje „HEAD COLD” albo „THERMISTOR”?', 'Status świeci na żółto bez migania, a ekran pokazuje: {Head Cold}, albo: {Thermistor}?'),
+            'Winny jest kabel głowicy albo jej czujnik temperatury. Nie dotykaj głowicy, może być bardzo gorąca.',
+            f'To naprawa w serwisie. {KON}',
+        ],
+        # s. 187 (CUT ERROR: STATUS czerwony + PAUSE żółty), s. 161–167 (wyłącz i odłącz, wyjmij etykiety z noża, śruba i podkładka
+        # osłony, IPA, olej silikonowy lub PTFE, nadmiar zetrzeć – nie na głowicę ani wałek, osłona z powrotem)
+        'zt510-cut-error': [
+            ('Czy twoja Zebra ZT510 z gilotyną pokazuje komunikat „CUT ERROR”?', 'Czy twoja Zebra ZT510 z gilotyną pokazuje komunikat: {Cut Error}?'),
+            ('Ostrze stanęło na drodze etykiet. STATUS świeci na czerwono, PAUSE na żółto.', 'Ostrze stanęło na drodze etykiet. Status świeci na czerwono, pauza na żółto.'),
+            'Wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.',
+            'Podnieś pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.',
+            'Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą. Poczekaj, aż wyschnie.',
+            'Potem nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.',
+            'Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.',
+            'Komunikat zniknął? Gotowe.',
+            f'Błąd wraca? Gilotyna wymaga naprawy. {KON}',
+        ],
+        # s. 189 (długie pasy bez druku: uszkodzony element albo pomarszczona taśma), s. 157–159 (czyszczenie), s. 116 (PRINT LINE:
+        # PAUSE przy włączaniu, puść gdy zgaśnie pierwsza dioda), s. 155 (głowica po każdej rolce taśmy)
+        'zt510-biale-linie': [
+            'Czy twoja Zebra ZT510 zostawia na etykietach białe pionowe linie?',
+            'Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje.',
+            'Czasem jest tylko brudny. Podnieś pokrywę, obróć dźwignię do góry, wyjmij taśmę i etykiety.',
+            'Dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę.',
+            'Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca. Wyczyść też wałek.',
+            'Obejrzyj też taśmę barwiącą. Pomarszczona zostawia puste pasy.',
+            ('Teraz test. Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Puść, gdy zgaśnie pierwsza dioda.', 'Teraz test. Wyłącz drukarkę, przytrzymaj pauzę i włącz ją. Puść, gdy zgaśnie pierwsza dioda.'),
+            'Linia zniknęła? Gotowe. Czyść głowicę przy każdej nowej rolce taśmy.',
+            f'Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. {KON}',
+        ],
+        # s. 16 (ekran bezczynności: wersja i adres), s. 182 (NETWORK przewodowy: nie świeci = brak łącza, czerwony = błąd),
+        # s. 119 (WIRED IP PROTOCOL, PERMANENT), s. 125 (RESET NETWORK), s. 192 (kabel, protokół, Protected Mode – EMEA od 1.08.2025)
+        'zt510-brak-sieci': [
+            'Czy twoja Zebra ZT510 nie ma sieci, a zamiast adresu pokazuje same zera?',
+            'Adres widać na ekranie, pod wersją oprogramowania. Same zera znaczą: drukarka nie dostała adresu.',
+            ('Spójrz na diodę NETWORK. Nie świeci? Drukarka nie widzi kabla.', 'Spójrz na diodę sieci. Nie świeci? Drukarka nie widzi kabla.'),
+            'Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla.',
+            ('NETWORK świeci na czerwono? Kabel jest, ale sieć nie działa.', 'Dioda sieci świeci na czerwono? Kabel jest, ale sieć nie działa.'),
+            ('W menu NETWORK sprawdź WIRED IP PROTOCOL. Zwykle ma być DHCP.', 'W menu sieci sprawdź protokół adresu. Zwykle ma być DHCP.'),
+            ('Potrzebujesz stałego adresu? Ustaw PERMANENT, wpisz adres i wybierz RESET NETWORK.', 'Potrzebujesz stałego adresu? Ustaw adres stały, wpisz go i wybierz reset sieci.'),
+            ('Nie możesz nic zmienić? Drukarki kupione od sierpnia 2025 roku mają tryb chroniony. Potrzebne jest hasło.', 'Nie możesz nic zmienić? Drukarki kupione od sierpnia dwa tysiące dwudziestego piątego roku mają tryb chroniony. Potrzebne jest hasło.'),
+            f'Sieć dalej nie działa? {KON}',
+        ],
+        # s. 187 (OUT OF MEMORY + drugi wiersz STORING GRAPHIC/FORMAT/BITMAP/FONT; PRINT WIDTH = szerokość etykiety,
+        # mniejszy format, dane nie do nieistniejącej pamięci), s. 97 (PRINT WIDTH w SETTINGS)
+        'zt510-out-of-memory': [
+            ('Czy twoja Zebra ZT510 pokazuje komunikat „OUT OF MEMORY”?', 'Czy twoja Zebra ZT510 pokazuje komunikat: {Out Of Memory}?'),
+            'Drukarce zabrakło pamięci. Drugi wiersz ekranu mówi, czego nie zmieściła: grafiki, formatu albo czcionki.',
+            ('Najczęściej szerokość druku obejmuje całą głowicę. Wejdź w SETTINGS i ustaw PRINT WIDTH na szerokość etykiety.', 'Najczęściej szerokość druku obejmuje całą głowicę. Wejdź w ustawienia i ustaw szerokość druku na szerokość etykiety.'),
+            'Odchudź też projekt etykiety: mniej dużych grafik i czcionek.',
+            'Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie.',
+            'Wyślij etykietę jeszcze raz. Komunikat zniknął? Gotowe.',
+            f'Komunikat wraca? {KON}',
+        ],
+    }
+
+
+FILMY.update(zt510())
 FILMY.update(zt4x1('ZT421'))
 FILMY.update({k: v for k, v in zt4x1('ZT411').items() if k != 'zt411-media-out'})  # Media Out ZT411 jest już gotowy
 

@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:04,760
+Czy w twojej Zebrze ZT510 etykiety uciekają na bok albo jedna strona druku jest
+
+2
+00:00:04,810 --> 00:00:05,430
+jaśniejsza?
+
+3
+00:00:06,300 --> 00:00:07,521
+Najpierw prowadnica.
+
+4
+00:00:07,571 --> 00:00:09,746
+Dosuń ją do etykiet i dokręć śrubę.
+
+5
+00:00:10,300 --> 00:00:11,149
+Dalej to samo?
+
+6
+00:00:11,199 --> 00:00:12,498
+Ustaw docisk głowicy.
+
+7
+00:00:12,548 --> 00:00:16,674
+Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.
+
+8
+00:00:17,300 --> 00:00:18,524
+Obróć dźwignię do góry.
+
+9
+00:00:18,574 --> 00:00:22,178
+Rozstaw dociski równo na szerokości etykiet i dokręć ich nakrętki.
+
+10
+00:00:22,800 --> 00:00:24,096
+Etykiety jadą w lewo?
+
+11
+00:00:24,146 --> 00:00:25,763
+Zwiększ docisk zewnętrzny.
+
+12
+00:00:25,813 --> 00:00:26,596
+Jadą w prawo?
+
+13
+00:00:26,646 --> 00:00:27,814
+Zwiększ wewnętrzny.
+
+14
+00:00:28,800 --> 00:00:30,504
+Druk jest jaśniejszy po lewej?
+
+15
+00:00:30,554 --> 00:00:31,615
+Zwiększ wewnętrzny.
+
+16
+00:00:31,665 --> 00:00:32,199
+Po prawej?
+
+17
+00:00:32,249 --> 00:00:33,310
+Zwiększ zewnętrzny.
+
+18
+00:00:34,300 --> 00:00:37,674
+Ustawienie zablokuj górną nakrętką i wydrukuj kilka etykiet.
+
+19
+00:00:38,300 --> 00:00:41,515
+Docisk ma być najmniejszy, przy którym druk jest wyraźny.
+
+20
+00:00:41,565 --> 00:00:42,890
+Za mocny zużywa głowicę.
+
+21
+00:00:43,800 --> 00:00:46,043
+Etykiety idą prosto, a druk jest równy?
+
+22
+00:00:46,093 --> 00:00:46,454
+Gotowe.
+
+23
+00:00:47,300 --> 00:00:48,231
+Nic nie pomaga?
+
+24
+00:00:48,281 --> 00:00:51,110
+Głowica albo wałek mogą być źle zamontowane.
+
+25
+00:00:51,160 --> 00:00:53,335
+Zgłoś drukarkę na serwis-zebry.pl.
+
+26
+00:00:53,385 --> 00:00:54,578
+Link masz w opisie.

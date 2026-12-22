@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,038
+Czy twoja Zebra ZT510 drukuje blado, a kody ledwo widać?
+
+2
+00:00:04,800 --> 00:00:05,869
+Zacznij od głowicy.
+
+3
+00:00:05,919 --> 00:00:09,934
+Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę oraz etykiety.
+
+4
+00:00:10,800 --> 00:00:12,019
+Dotknij metalowej ramy.
+
+5
+00:00:12,069 --> 00:00:16,158
+Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy.
+
+6
+00:00:16,800 --> 00:00:18,924
+Wyczyść też wałek, obracając go ręką.
+
+7
+00:00:18,974 --> 00:00:20,686
+Poczekaj, aż alkohol odparuje.
+
+8
+00:00:21,300 --> 00:00:21,969
+Dalej blado?
+
+9
+00:00:22,019 --> 00:00:25,027
+Wejdź w SETTINGS i podnieś DARKNESS o kilka kroków.
+
+10
+00:00:25,077 --> 00:00:26,946
+Skala ma od zera do trzydziestu.
+
+11
+00:00:27,800 --> 00:00:28,763
+Zwolnij też druk.
+
+12
+00:00:28,813 --> 00:00:30,790
+PRINT SPEED jest w tym samym menu.
+
+13
+00:00:31,800 --> 00:00:33,784
+Najlepsze ustawienia pokaże test.
+
+14
+00:00:33,834 --> 00:00:36,556
+Wyłącz drukarkę, przytrzymaj FEED i włącz ją.
+
+15
+00:00:36,606 --> 00:00:38,590
+Puść, gdy zgaśnie pierwsza dioda.
+
+16
+00:00:39,300 --> 00:00:42,499
+Drukarka wydrukuje etykiety z różnym zaczernieniem i prędkością.
+
+17
+00:00:42,549 --> 00:00:44,682
+Wybierz najostrzejszą i ustaw jej wartości.
+
+18
+00:00:45,300 --> 00:00:46,084
+Dalej blado?
+
+19
+00:00:46,134 --> 00:00:47,751
+Głowica może być zużyta.
+
+20
+00:00:47,801 --> 00:00:50,114
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,164 --> 00:00:51,434
+Link masz w opisie.

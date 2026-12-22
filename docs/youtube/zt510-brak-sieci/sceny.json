@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT510 nie ma sieci, a zamiast adresu pokazuje same zera?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.552,
+      "do": 5.0
+    },
+    {
+      "tekst": "Adres widać na ekranie, pod wersją oprogramowania. Same zera znaczą: drukarka nie dostała adresu.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 10.78,
+      "do": 11.0
+    },
+    {
+      "tekst": "Spójrz na diodę NETWORK. Nie świeci? Drukarka nie widzi kabla.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.812,
+      "do": 15.5
+    },
+    {
+      "tekst": "Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.728,
+      "do": 21.0
+    },
+    {
+      "tekst": "NETWORK świeci na czerwono? Kabel jest, ale sieć nie działa.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 24.82,
+      "do": 25.5
+    },
+    {
+      "tekst": "W menu NETWORK sprawdź WIRED IP PROTOCOL. Zwykle ma być DHCP.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 29.72,
+      "do": 30.0
+    },
+    {
+      "tekst": "Potrzebujesz stałego adresu? Ustaw PERMANENT, wpisz adres i wybierz RESET NETWORK.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 34.924,
+      "do": 35.5
+    },
+    {
+      "tekst": "Nie możesz nic zmienić? Drukarki kupione od sierpnia 2025 roku mają tryb chroniony. Potrzebne jest hasło.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 42.12,
+      "do": 42.5
+    },
+    {
+      "tekst": "Sieć dalej nie działa? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.5,
+      "tekstOd": 42.8,
+      "tekstDo": 47.744,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT510 pokazuje komunikat „RIBBON OUT”, chociaż taśma barwiąca jest w środku?",
+      "od": 0.0,
+      "wolno": [
+        [
+          3.8,
+          4.86
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.756,
+      "do": 6.0
+    },
+    {
+      "tekst": "W tym modelu najczęściej winne są etykiety założone górą. Zasłaniają wtedy czujnik taśmy.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.068,
+      "do": 11.5
+    },
+    {
+      "tekst": "Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.056,
+      "do": 16.5
+    },
+    {
+      "tekst": "Etykiety prowadź dołem: pod rolką napinacza, pod rolką prowadzącą i pod górnym czujnikiem.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.832,
+      "do": 22.5
+    },
+    {
+      "tekst": "Taśma barwiąca też idzie pod głowicą, aż do ścianki. Tylko tam widzi ją czujnik.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 27.608,
+      "do": 28.0
+    },
+    {
+      "tekst": "Dosuń prowadnicę do etykiet, dokręć śrubę i opuść dźwignię, aż zablokuje głowicę.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 33.38,
+      "do": 34.0
+    },
+    {
+      "tekst": "Komunikat zostaje? Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Ruszy kalibracja, a ekran powie, co dalej.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 41.004,
+      "do": 41.5
+    },
+    {
+      "tekst": "Drukujesz bez taśmy, na etykietach termicznych? W SETTINGS ustaw PRINT METHOD na DIRECT THERMAL.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 46.864,
+      "do": 47.5
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "od": 47.5,
+      "tekstOd": 47.8,
+      "tekstDo": 50.48,
+      "do": 51.0
+    },
+    {
+      "tekst": "Komunikat dalej wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 51.0,
+      "tekstOd": 51.3,
+      "tekstDo": 56.236,
+      "do": 61.5
+    }
+  ],
+  "koniec": 61.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

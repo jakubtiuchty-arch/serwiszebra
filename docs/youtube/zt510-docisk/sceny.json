@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej Zebrze ZT510 etykiety uciekają na bok albo jedna strona druku jest jaśniejsza?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.48,
+      "do": 6.0
+    },
+    {
+      "tekst": "Najpierw prowadnica. Dosuń ją do etykiet i dokręć śrubę.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 9.796,
+      "do": 10.0
+    },
+    {
+      "tekst": "Dalej to samo? Ustaw docisk głowicy. Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 16.724,
+      "do": 17.0
+    },
+    {
+      "tekst": "Obróć dźwignię do góry. Rozstaw dociski równo na szerokości etykiet i dokręć ich nakrętki.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 22.228,
+      "do": 22.5
+    },
+    {
+      "tekst": "Etykiety jadą w lewo? Zwiększ docisk zewnętrzny. Jadą w prawo? Zwiększ wewnętrzny.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 27.864,
+      "do": 28.5
+    },
+    {
+      "tekst": "Druk jest jaśniejszy po lewej? Zwiększ wewnętrzny. Po prawej? Zwiększ zewnętrzny.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 33.36,
+      "do": 34.0
+    },
+    {
+      "tekst": "Ustawienie zablokuj górną nakrętką i wydrukuj kilka etykiet.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.724,
+      "do": 38.0
+    },
+    {
+      "tekst": "Docisk ma być najmniejszy, przy którym druk jest wyraźny. Za mocny zużywa głowicę.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 42.94,
+      "do": 43.5
+    },
+    {
+      "tekst": "Etykiety idą prosto, a druk jest równy? Gotowe.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 46.504,
+      "do": 47.0
+    },
+    {
+      "tekst": "Nic nie pomaga? Głowica albo wałek mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.0,
+      "tekstOd": 47.3,
+      "tekstDo": 54.628,
+      "do": 60.0
+    }
+  ],
+  "koniec": 60.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

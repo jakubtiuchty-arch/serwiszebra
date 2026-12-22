@@ -1,0 +1,30 @@
+Czy taśma barwiąca w twojej Zebrze ZT510 się marszczy, a na etykietach są szare skośne kreski? Najczęściej taśma jest źle założona.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę i obróć dźwignię do góry.
+2. Sprawdź taśmę. Ma być szersza niż etykiety, z farbą na zewnątrz rolki.
+3. Wyrównaj segmenty trzpienia i wsuń rolkę do samego końca, aż do ścianki.
+4. Przeprowadź taśmę pod głowicą, nad górną rolką i nawiń na trzpień nawijający. Zrób kilka obrotów.
+5. Taśma nie ma papierowego początku? Doklej do niej pasek podkładu, 10–15 cm.
+6. Dalej się marszczy? Obniż DARKNESS w SETTINGS.
+7. Sprawdź dociski głowicy. Mają naciskać równo, a prowadnica ma trzymać etykiety ciasno.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT510:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt510-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd szare skośne kreski
+0:11 Jaka taśma i jak ją wsunąć
+0:21 Droga taśmy pod głowicą
+0:34 DARKNESS, dociski i prowadnica
+0:49 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT510 #drukarkaetykiet
