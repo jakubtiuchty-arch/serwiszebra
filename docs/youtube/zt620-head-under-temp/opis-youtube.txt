@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT620 pokazuje komunikat „Head Under Temp”, a STATUS miga na żółto? Głowica jest za zimna. Najczęściej w pomieszczeniu jest po prostu za chłodno.
+
+Co zrobić po kolei:
+1. Drukuj dalej. Głowica nagrzeje się w trakcie pracy, a komunikat zniknie.
+2. Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce.
+3. Z taśmą barwiącą potrzebuje co najmniej 5 stopni. Bez taśmy, na etykietach termicznych, wystarczy 0 stopni.
+
+Ekran pokazuje na zmianę „Head Under Temp” i „Head Thermistor Fault”? Winny jest kabel głowicy albo jej czujnik temperatury. To już naprawa w serwisie.
+
+⚠️ Nie dotykaj wtedy głowicy. Może być bardzo gorąca.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Under Temp
+0:11 Drukuj dalej albo przenieś drukarkę
+0:26 Na zmianę z Head Thermistor Fault
+0:38 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

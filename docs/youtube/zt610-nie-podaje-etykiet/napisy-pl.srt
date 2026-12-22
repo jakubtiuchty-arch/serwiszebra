@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,300
+Czy twoja Zebra ZT610 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?
+
+2
+00:00:06,300 --> 00:00:07,213
+Naciśnij FEED.
+
+3
+00:00:07,263 --> 00:00:10,378
+Drukarka powinna wysunąć jedną pustą etykietę.
+
+4
+00:00:11,300 --> 00:00:13,237
+Wałek się kręci, a etykieta stoi?
+
+5
+00:00:13,287 --> 00:00:14,562
+Coś blokuje jej drogę.
+
+6
+00:00:15,300 --> 00:00:17,586
+Podnieś pokrywę i obróć dźwignię do góry.
+
+7
+00:00:17,636 --> 00:00:19,410
+Uważaj, głowica może być gorąca.
+
+8
+00:00:20,300 --> 00:00:22,245
+Etykieta owinęła się na wałku?
+
+9
+00:00:22,295 --> 00:00:23,841
+Odwiń ją powoli palcami.
+
+10
+00:00:23,891 --> 00:00:25,770
+Żadnych noży ani śrubokrętów.
+
+11
+00:00:26,800 --> 00:00:29,907
+Potem zetrzyj klej patyczkiem z alkoholem izopropylowym.
+
+12
+00:00:29,957 --> 00:00:31,486
+Obracaj przy tym wałek ręką.
+
+13
+00:00:32,300 --> 00:00:36,974
+Załóż etykiety od nowa: z rolki pod napinaczem, przez czujnik i pod głowicą.
+
+14
+00:00:37,024 --> 00:00:39,274
+Obróć dźwignię w dół i naciśnij FEED.
+
+15
+00:00:40,300 --> 00:00:41,625
+Etykieta wychodzi równo?
+
+16
+00:00:41,675 --> 00:00:42,026
+Gotowe.
+
+17
+00:00:42,800 --> 00:00:44,503
+Wałek w ogóle się nie kręci?
+
+18
+00:00:44,553 --> 00:00:47,008
+To silnik, koła zębate albo elektronika.
+
+19
+00:00:47,058 --> 00:00:49,136
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:49,186 --> 00:00:50,326
+Link masz w opisie.

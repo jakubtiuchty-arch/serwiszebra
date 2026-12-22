@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:05,041
+Czy w twojej Zebrze ZT620 etykiety uciekają na bok albo jedna strona druku jest
+
+2
+00:00:05,091 --> 00:00:05,750
+jaśniejsza?
+
+3
+00:00:06,300 --> 00:00:07,467
+Najpierw prowadnica.
+
+4
+00:00:07,517 --> 00:00:10,570
+Dosuń ją tak, żeby tylko dotykała krawędzi etykiet.
+
+5
+00:00:11,300 --> 00:00:12,170
+Dalej to samo?
+
+6
+00:00:12,220 --> 00:00:13,549
+Ustaw docisk głowicy.
+
+7
+00:00:13,599 --> 00:00:17,818
+Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.
+
+8
+00:00:18,800 --> 00:00:19,996
+Obróć dźwignię do góry.
+
+9
+00:00:20,046 --> 00:00:24,222
+Rozstaw dociski dwa i pół centymetra od brzegów etykiet i dokręć ich nakrętki.
+
+10
+00:00:24,800 --> 00:00:26,081
+Etykiety jadą w lewo?
+
+11
+00:00:26,131 --> 00:00:27,729
+Zwiększ docisk zewnętrzny.
+
+12
+00:00:27,779 --> 00:00:28,554
+Jadą w prawo?
+
+13
+00:00:28,604 --> 00:00:29,758
+Zwiększ wewnętrzny.
+
+14
+00:00:30,800 --> 00:00:32,602
+Druk jest jaśniejszy po lewej?
+
+15
+00:00:32,652 --> 00:00:33,775
+Zwiększ wewnętrzny.
+
+16
+00:00:33,825 --> 00:00:34,393
+Po prawej?
+
+17
+00:00:34,443 --> 00:00:35,566
+Zwiększ zewnętrzny.
+
+18
+00:00:36,300 --> 00:00:38,984
+Poluzuj górną nakrętkę i obróć dolną w prawo.
+
+19
+00:00:39,034 --> 00:00:41,354
+Potem przytrzymaj dolną i dokręć górną.
+
+20
+00:00:42,300 --> 00:00:45,453
+Docisk ma być najmniejszy, przy którym druk jest wyraźny.
+
+21
+00:00:45,503 --> 00:00:46,802
+Za mocny zużywa głowicę.
+
+22
+00:00:47,800 --> 00:00:50,056
+Etykiety idą prosto, a druk jest równy?
+
+23
+00:00:50,106 --> 00:00:50,470
+Gotowe.
+
+24
+00:00:51,300 --> 00:00:52,211
+Nic nie pomaga?
+
+25
+00:00:52,261 --> 00:00:55,030
+Głowica albo wałek mogą być źle zamontowane.
+
+26
+00:00:55,080 --> 00:00:57,209
+Zgłoś drukarkę na serwis-zebry.pl.
+
+27
+00:00:57,259 --> 00:00:58,426
+Link masz w opisie.

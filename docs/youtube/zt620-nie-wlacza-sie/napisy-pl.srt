@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,022
+Czy twoja Zebra ZT620 nie włącza się, a ekran jest czarny?
+
+2
+00:00:04,800 --> 00:00:05,880
+Zacznij od prądu.
+
+3
+00:00:05,930 --> 00:00:08,072
+Z tyłu drukarki jest przełącznik.
+
+4
+00:00:08,122 --> 00:00:09,667
+Kreska znaczy: włączona.
+
+5
+00:00:09,717 --> 00:00:11,262
+Kółko znaczy: wyłączona.
+
+6
+00:00:12,300 --> 00:00:14,696
+Wyłącz drukarkę i wyjmij kabel z obu stron.
+
+7
+00:00:14,746 --> 00:00:18,506
+Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+
+8
+00:00:19,300 --> 00:00:20,459
+Sprawdź samo gniazdko.
+
+9
+00:00:20,509 --> 00:00:23,810
+Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+
+10
+00:00:24,800 --> 00:00:26,364
+Masz listwę albo przedłużacz?
+
+11
+00:00:26,414 --> 00:00:28,814
+Omiń je i podłącz drukarkę prosto do ściany.
+
+12
+00:00:29,800 --> 00:00:30,694
+Włącz drukarkę.
+
+13
+00:00:30,744 --> 00:00:33,085
+Zapalają się diody, a po chwili ekran?
+
+14
+00:00:33,135 --> 00:00:33,526
+Gotowe.
+
+15
+00:00:34,300 --> 00:00:36,645
+Świecą wszystkie diody, a ekran jest pusty?
+
+16
+00:00:36,695 --> 00:00:38,818
+Wyłącz drukarkę i włącz ją jeszcze raz.
+
+17
+00:00:39,800 --> 00:00:40,333
+Dalej nic?
+
+18
+00:00:40,383 --> 00:00:42,723
+W środku mógł poluzować się kabel panelu.
+
+19
+00:00:42,773 --> 00:00:45,462
+Mógł też zepsuć się zasilacz albo płyta główna.
+
+20
+00:00:46,300 --> 00:00:49,937
+Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+21
+00:00:49,987 --> 00:00:52,026
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:52,076 --> 00:00:53,194
+Link masz w opisie.

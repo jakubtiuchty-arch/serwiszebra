@@ -1,0 +1,27 @@
+Czy twoja Zebra ZT610 pokazuje komunikat „Head Identification Failed”? Drukarka nie rozpoznaje głowicy. Diody STATUS, PAUSE i DATA świecą wtedy na czerwono.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+2. Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Potrzebna jest oryginalna głowica Zebry.
+3. Weź taką samą wersję, jaka była. Zebra ZT610 ma trzy wersje: 203, 300 i 600 dpi.
+
+Głowica jest oryginalna? Winny bywa też jej kabel. Luźny albo uszkodzony daje błędy „Head Under Temp” albo „Head Thermistor Fault”.
+
+Nie ma komunikatu, ale STATUS miga na czerwono? Drukarka nie może odczytać, jaka to głowica.
+
+Głowicę i kabel wymienisz w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Identification Failed
+0:12 Uruchom drukarkę ponownie
+0:22 Ta sama wersja głowicy i jej kabel
+0:37 STATUS miga na czerwono. Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT610 #drukarkaetykiet

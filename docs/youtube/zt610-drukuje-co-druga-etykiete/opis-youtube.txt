@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT610 pomija co drugą etykietę albo drukuje na przerwie? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Co zrobić po kolei:
+1. W Menu → Print → Print Quality → Label Type wybierz rodzaj etykiet. Etykiety z przerwami to Gap/Notch.
+2. Zrób ręczną kalibrację: Menu → Print → Sensors → Manual Calibration → Start Calibration. Ekran poprowadzi cię krok po kroku.
+3. W czasie pomiaru w czujniku ma leżeć sam podkład, bez etykiety. Potem wraca etykieta.
+4. Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.
+5. Sprawdź przerwy między etykietami. Mają mieć od 2 do 4 mm.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd pominięte etykiety. Label Type
+0:16 Manual Calibration krok po kroku
+0:28 Po kalibracji: wałek i przerwy
+0:42 Każda etykieta na miejscu. Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT610 #drukarkaetykiet

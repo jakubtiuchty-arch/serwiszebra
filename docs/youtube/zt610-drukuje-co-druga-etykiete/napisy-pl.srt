@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,614
+Czy twoja Zebra ZT610 pomija co drugą etykietę albo drukuje na przerwie?
+
+2
+00:00:05,300 --> 00:00:07,421
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,471 --> 00:00:08,506
+Trzeba jej to pokazać.
+
+4
+00:00:09,300 --> 00:00:11,698
+Wejdź w Menu, Print, Print Quality.
+
+5
+00:00:11,748 --> 00:00:14,006
+Label Type ma pasować do etykiet.
+
+6
+00:00:14,056 --> 00:00:15,964
+Te z przerwami to Gap/Notch.
+
+7
+00:00:16,800 --> 00:00:19,666
+Teraz w Sensors wybierz Manual Calibration i Start Calibration.
+
+8
+00:00:19,716 --> 00:00:21,286
+Ekran poprowadzi cię krok po kroku.
+
+9
+00:00:22,300 --> 00:00:25,921
+Najważniejsza chwila: w czujniku leży sam podkład, bez etykiety.
+
+10
+00:00:25,971 --> 00:00:27,298
+Drukarka mierzy przerwę.
+
+11
+00:00:28,300 --> 00:00:29,444
+Potem wraca etykieta.
+
+12
+00:00:29,494 --> 00:00:32,402
+Od teraz drukarka widzi różnicę i wie, gdzie zacząć.
+
+13
+00:00:33,300 --> 00:00:34,666
+Wydruk dalej się przesuwa?
+
+14
+00:00:34,716 --> 00:00:36,626
+Wyczyść wałek, bo brudny się ślizga.
+
+15
+00:00:37,300 --> 00:00:38,325
+Sprawdź też etykiety.
+
+16
+00:00:38,375 --> 00:00:41,498
+Przerwa między nimi musi mieć od dwóch do czterech milimetrów.
+
+17
+00:00:42,300 --> 00:00:44,392
+Każda etykieta trafia w swoje miejsce?
+
+18
+00:00:44,442 --> 00:00:44,786
+Gotowe.
+
+19
+00:00:45,800 --> 00:00:46,580
+Dalej pomija?
+
+20
+00:00:46,630 --> 00:00:48,367
+Czujnik może być uszkodzony.
+
+21
+00:00:48,417 --> 00:00:50,537
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:50,587 --> 00:00:51,750
+Link masz w opisie.

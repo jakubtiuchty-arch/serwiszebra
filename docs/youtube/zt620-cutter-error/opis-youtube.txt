@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT620 z gilotyną pokazuje komunikat „Cutter Error”? Ostrze stanęło na drodze etykiet, a STATUS świeci na czerwono.
+
+⚠️ Zanim zaczniesz, wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre. Nie dotykaj go palcami.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę i wyjmij kabel z gniazdka.
+2. Podnieś pokrywę i wyjmij etykiety z gilotyny.
+3. Odkręć śrubę i zdejmij osłonę.
+4. Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą. Poczekaj, aż wyschnie.
+5. Nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.
+6. Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.
+
+Błąd wraca? Gilotyna wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Cutter Error: najpierw wyłącz drukarkę
+0:15 Osłona i czyszczenie ostrza
+0:27 Olej silikonowy i składanie
+0:42 Cutter Error wraca
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

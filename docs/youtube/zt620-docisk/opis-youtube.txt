@@ -1,0 +1,35 @@
+Czy w twojej Zebrze ZT620 etykiety uciekają na bok albo jedna strona druku jest jaśniejsza? Zacznij od prowadnicy, potem ustaw docisk głowicy. Nad głowicą są dwa dociski: wewnętrzny przy ściance i zewnętrzny.
+
+Co zrobić po kolei:
+1. Dosuń prowadnicę tak, żeby tylko dotykała krawędzi etykiet.
+2. Obróć dźwignię do góry, rozstaw dociski 2,5 cm od brzegów etykiet i dokręć ich nakrętki.
+3. Zwiększ docisk po właściwej stronie (lista niżej).
+4. Jak zwiększyć docisk: poluzuj górną nakrętkę i obróć dolną w prawo. Potem przytrzymaj dolną i dokręć górną.
+
+Który docisk zwiększyć:
+• etykiety jadą w lewo – zewnętrzny
+• etykiety jadą w prawo – wewnętrzny
+• druk jaśniejszy po lewej – wewnętrzny
+• druk jaśniejszy po prawej – zewnętrzny
+
+Ustaw najmniejszy docisk, przy którym druk jest wyraźny. Za mocny zużywa głowicę.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Nic nie pomaga? Głowica albo wałek mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Prowadnica etykiet
+0:11 Dwa dociski głowicy
+0:24 Który docisk zwiększyć
+0:36 Nakrętki i najmniejszy docisk
+0:51 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

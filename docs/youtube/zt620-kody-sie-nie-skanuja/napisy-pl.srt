@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,766
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT620?
+
+2
+00:00:04,800 --> 00:00:06,375
+Obejrzyj etykietę z bliska.
+
+3
+00:00:06,425 --> 00:00:08,362
+Kreski są grube, a litery zalane?
+
+4
+00:00:08,412 --> 00:00:09,566
+Druk jest za ciemny.
+
+5
+00:00:10,300 --> 00:00:12,277
+Kreski są poszarpane i mają dziury?
+
+6
+00:00:12,327 --> 00:00:13,378
+Druk jest za jasny.
+
+7
+00:00:14,300 --> 00:00:16,968
+Wejdź w Menu, Print, Print Quality, Darkness.
+
+8
+00:00:17,018 --> 00:00:20,834
+Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.
+
+9
+00:00:21,800 --> 00:00:24,854
+Zostaw najniższą liczbę, przy której kreski są czarne i równe.
+
+10
+00:00:25,800 --> 00:00:26,726
+Dalej nieostro?
+
+11
+00:00:26,776 --> 00:00:27,962
+Zwolnij drukowanie.
+
+12
+00:00:28,012 --> 00:00:30,174
+Print Speed jest w tym samym menu.
+
+13
+00:00:30,800 --> 00:00:34,838
+Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
+
+14
+00:00:35,800 --> 00:00:36,715
+Skaner pika?
+
+15
+00:00:36,765 --> 00:00:37,278
+Gotowe.
+
+16
+00:00:38,300 --> 00:00:39,884
+Kod dalej się nie skanuje?
+
+17
+00:00:39,934 --> 00:00:41,392
+Głowica może być zużyta.
+
+18
+00:00:41,442 --> 00:00:43,528
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:43,578 --> 00:00:44,722
+Link masz w opisie.

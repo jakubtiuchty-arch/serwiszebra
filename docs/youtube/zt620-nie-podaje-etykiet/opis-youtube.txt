@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT620 nie podaje etykiet albo pokazuje komunikat „Paper Jam”? Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.
+
+Co zrobić po kolei:
+1. Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.
+2. Podnieś pokrywę i obróć dźwignię do góry.
+3. Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Nie używaj noża ani śrubokręta.
+4. Zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj wałek ręką i poczekaj, aż alkohol odparuje.
+5. Załóż etykiety od nowa: z rolki pod napinaczem, przez czujnik i pod głowicą.
+6. Obróć dźwignię w dół i naciśnij FEED.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Paper Jam i test przyciskiem FEED
+0:15 Etykieta owinięta na wałku
+0:26 Czyszczenie wałka i zakładanie etykiet
+0:39 Etykiety wychodzą równo. Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

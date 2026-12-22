@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 nie podaje etykiet albo pokazuje komunikat „Paper Jam”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.6,
+          6.47
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.35,
+      "do": 6.0
+    },
+    {
+      "tekst": "Naciśnij FEED. Drukarka powinna wysunąć jedną pustą etykietę.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.428,
+      "do": 11.0
+    },
+    {
+      "tekst": "Wałek się kręci, a etykieta stoi? Coś blokuje jej drogę.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.612,
+      "do": 15.0
+    },
+    {
+      "tekst": "Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 19.46,
+      "do": 20.0
+    },
+    {
+      "tekst": "Etykieta owinęła się na wałku? Odwiń ją powoli palcami. Żadnych noży ani śrubokrętów.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 25.82,
+      "do": 26.5
+    },
+    {
+      "tekst": "Potem zetrzyj klej patyczkiem z alkoholem izopropylowym. Obracaj przy tym wałek ręką.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 31.536,
+      "do": 32.0
+    },
+    {
+      "tekst": "Załóż etykiety od nowa: z rolki pod napinaczem, przez czujnik i pod głowicą. Obróć dźwignię w dół i naciśnij FEED.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 39.324,
+      "do": 40.0
+    },
+    {
+      "tekst": "Etykieta wychodzi równo? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 42.076,
+      "do": 42.5
+    },
+    {
+      "tekst": "Wałek w ogóle się nie kręci? To silnik, koła zębate albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.5,
+      "tekstOd": 42.8,
+      "tekstDo": 50.376,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,25 @@
+Czy twoja Zebra ZT620 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta? Ten komunikat znaczy: głowica jest otwarta. STATUS świeci wtedy na czerwono, a PAUSE na żółto.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę i obróć dźwignię do góry.
+2. Sprawdź, czy nic nie leży pod głowicą. Wyjmij pogięte etykiety i wygładź taśmę.
+3. Obróć dźwignię w dół, do samego końca. Ma zablokować głowicę.
+4. Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat nie znika? Nie działa czujnik zamknięcia głowicy. Wymienisz go w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Head Open
+0:12 Co blokuje głowicę i jak ją zamknąć
+0:30 Czujnik zamknięcia głowicy
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

@@ -1,0 +1,24 @@
+Czy twoja Zebra ZT620 pokazuje komunikat „Out of Memory”? Drukarce zabrakło pamięci. Ekran mówi, czego nie zapisała: grafiki, formatu albo czcionki.
+
+Co zrobić po kolei:
+1. W Menu → Print → Print Quality → Label Width wpisz szerokość swojej etykiety.
+2. Odchudź projekt etykiety: mniej dużych grafik i czcionek.
+3. Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie.
+4. Wyślij etykietę jeszcze raz.
+
+Komunikat wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy Out of Memory
+0:10 Label Width na szerokość etykiety
+0:21 Grafiki i dane w pamięci
+0:34 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

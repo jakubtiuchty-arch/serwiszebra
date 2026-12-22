@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,864
+Czy twoja Zebra ZT620 z gilotyną pokazuje komunikat „Cutter Error”?
+
+2
+00:00:05,800 --> 00:00:09,094
+Ostrze stanęło na drodze etykiet, a STATUS świeci na czerwono.
+
+3
+00:00:09,800 --> 00:00:12,210
+Wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+4
+00:00:12,260 --> 00:00:14,670
+Ostrze jest ostre, nie dotykaj go palcami.
+
+5
+00:00:15,300 --> 00:00:18,125
+Podnieś pokrywę i wyjmij etykiety z gilotyny.
+
+6
+00:00:18,175 --> 00:00:20,042
+Odkręć śrubę i zdejmij osłonę.
+
+7
+00:00:20,800 --> 00:00:25,049
+Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą.
+
+8
+00:00:25,099 --> 00:00:26,294
+Poczekaj, aż wyschnie.
+
+9
+00:00:27,300 --> 00:00:29,826
+Potem nałóż cienką warstwę oleju silikonowego.
+
+10
+00:00:29,876 --> 00:00:32,850
+Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.
+
+11
+00:00:33,800 --> 00:00:37,301
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+12
+00:00:37,351 --> 00:00:39,046
+Ostrze samo wróci na miejsce.
+
+13
+00:00:39,800 --> 00:00:40,931
+Komunikat zniknął?
+
+14
+00:00:40,981 --> 00:00:41,390
+Gotowe.
+
+15
+00:00:42,300 --> 00:00:43,023
+Błąd wraca?
+
+16
+00:00:43,073 --> 00:00:44,710
+Gilotyna wymaga naprawy.
+
+17
+00:00:44,760 --> 00:00:47,099
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:47,149 --> 00:00:48,434
+Link masz w opisie.

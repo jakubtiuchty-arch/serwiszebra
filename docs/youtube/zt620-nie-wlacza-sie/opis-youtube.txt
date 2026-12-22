@@ -1,0 +1,30 @@
+Czy twoja Zebra ZT620 nie włącza się, a ekran jest czarny? Zacznij od prądu: przełącznik, kabel i gniazdko sprawdzisz bez narzędzi.
+
+Co zrobić po kolei:
+1. Znajdź przełącznik z tyłu drukarki. Kreska znaczy: włączona, kółko: wyłączona.
+2. Wyłącz drukarkę i wyjmij kabel z obu stron. Wciśnij go do końca: najpierw w drukarkę, potem w gniazdko.
+3. Sprawdź gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+4. Omiń listwę i przedłużacz. Podłącz drukarkę prosto do ściany.
+5. Włącz drukarkę. Zapalają się diody, a po chwili ekran.
+
+Świecą wszystkie diody, a ekran jest pusty? Wyłącz drukarkę i włącz ją jeszcze raz.
+
+⚠️ Nie otwieraj elektroniki. W środku jest wysokie napięcie.
+
+Dalej nic? W środku mógł poluzować się kabel panelu. Mógł też zepsuć się zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czarny ekran i przełącznik z tyłu
+0:12 Kabel z obu stron i gniazdko
+0:24 Bez listwy, prosto do ściany
+0:34 Świecą wszystkie diody, ekran jest pusty
+0:46 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

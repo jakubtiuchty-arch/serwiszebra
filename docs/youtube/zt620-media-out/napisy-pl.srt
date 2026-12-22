@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,482
+Czy twoja Zebra ZT620 pokazuje komunikat „Media Out”, a etykiety są założone?
+
+2
+00:00:06,300 --> 00:00:07,884
+Drukarka nie widzi etykiet.
+
+3
+00:00:07,934 --> 00:00:10,850
+Zwykle idą złą drogą albo czujnik stoi obok nich.
+
+4
+00:00:11,800 --> 00:00:15,326
+Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.
+
+5
+00:00:16,300 --> 00:00:20,120
+Etykiety prowadź z rolki pod napinaczem, przez czujnik i pod głowicą.
+
+6
+00:00:20,170 --> 00:00:21,746
+Dosuń prowadnicę do krawędzi.
+
+7
+00:00:22,300 --> 00:00:24,085
+Znajdź zielone światło czujnika.
+
+8
+00:00:24,135 --> 00:00:25,289
+Ma padać na etykiety.
+
+9
+00:00:25,339 --> 00:00:27,354
+Czujnik przesuwasz złotym pokrętłem.
+
+10
+00:00:28,300 --> 00:00:29,320
+Etykiety z otworem?
+
+11
+00:00:29,370 --> 00:00:31,290
+Ustaw światło dokładnie na otworze.
+
+12
+00:00:32,300 --> 00:00:34,051
+Załóż taśmę i opuść dźwignię.
+
+13
+00:00:34,101 --> 00:00:37,466
+Na ekranie wybierz Print, Sensors i Manual Calibration.
+
+14
+00:00:38,300 --> 00:00:39,765
+Sprawdź też Label Type.
+
+15
+00:00:39,815 --> 00:00:42,004
+Etykiety z przerwami to Gap/Notch.
+
+16
+00:00:42,800 --> 00:00:44,072
+STATUS świeci na zielono?
+
+17
+00:00:44,122 --> 00:00:44,918
+Możesz drukować.
+
+18
+00:00:45,800 --> 00:00:46,794
+Komunikat wraca?
+
+19
+00:00:46,844 --> 00:00:48,620
+Czujnik może być uszkodzony.
+
+20
+00:00:48,670 --> 00:00:50,838
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,888 --> 00:00:52,078
+Link masz w opisie.

@@ -1,0 +1,31 @@
+Czy twoja Zebra ZT620 pokazuje komunikat „Media Out”, a etykiety są założone? Drukarka ich nie widzi. Zwykle etykiety idą złą drogą albo czujnik stoi obok nich.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.
+2. Etykiety prowadź z rolki pod napinaczem, przez czujnik i pod głowicą. Dosuń prowadnicę do krawędzi.
+3. Znajdź zielone światło czujnika. Ma padać na etykiety. Czujnik przesuwasz złotym pokrętłem.
+4. Etykiety z otworem? Ustaw światło dokładnie na otworze.
+5. Załóż taśmę, opuść dźwignię i zrób kalibrację: Menu → Print → Sensors → Manual Calibration.
+6. W Menu → Print → Print Quality → Label Type sprawdź rodzaj etykiet. Etykiety z przerwami to Gap/Notch.
+
+STATUS świeci na zielono? Możesz drukować.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat wraca? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Media Out, a etykiety są założone
+0:11 Którędy prowadzić etykiety
+0:22 Zielone światło czujnika
+0:32 Kalibracja i rodzaj etykiet
+0:45 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

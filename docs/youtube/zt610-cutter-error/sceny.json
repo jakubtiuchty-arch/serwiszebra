@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 z gilotyną pokazuje komunikat „Cutter Error”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.88,
+          5.89
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 4.914,
+      "do": 5.5
+    },
+    {
+      "tekst": "Ostrze stanęło na drodze etykiet, a STATUS świeci na czerwono.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.2,
+      "do": 9.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 14.44,
+      "do": 15.0
+    },
+    {
+      "tekst": "Podnieś pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 19.668,
+      "do": 20.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj ostrze i górną krawędź tnącą. Poczekaj, aż wyschnie.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 25.508,
+      "do": 26.0
+    },
+    {
+      "tekst": "Potem nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj, żeby nie trafił na głowicę ani wałek.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 31.964,
+      "do": 32.5
+    },
+    {
+      "tekst": "Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 38.544,
+      "do": 39.0
+    },
+    {
+      "tekst": "Komunikat zniknął? Gotowe.",
+      "od": 39.0,
+      "tekstOd": 39.3,
+      "tekstDo": 41.316,
+      "do": 42.0
+    },
+    {
+      "tekst": "Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 48.572,
+      "do": 54.0
+    }
+  ],
+  "koniec": 54.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

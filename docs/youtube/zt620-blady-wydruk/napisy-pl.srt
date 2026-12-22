@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,278
+Czy twoja Zebra ZT620 drukuje blado, a kody ledwo widać?
+
+2
+00:00:05,300 --> 00:00:06,395
+Zacznij od głowicy.
+
+3
+00:00:06,445 --> 00:00:10,554
+Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę oraz etykiety.
+
+4
+00:00:11,300 --> 00:00:12,497
+Dotknij metalowej ramy.
+
+5
+00:00:12,547 --> 00:00:16,562
+Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy.
+
+6
+00:00:17,300 --> 00:00:19,410
+Wyczyść też wałek, obracając go ręką.
+
+7
+00:00:19,460 --> 00:00:21,162
+Poczekaj, aż alkohol odparuje.
+
+8
+00:00:21,800 --> 00:00:22,528
+Dalej blado?
+
+9
+00:00:22,578 --> 00:00:27,131
+Wybierz Print, Print Quality, Darkness i podnieś liczbę o kilka kroków.
+
+10
+00:00:27,181 --> 00:00:29,206
+Skala ma od zera do trzydziestu.
+
+11
+00:00:29,800 --> 00:00:30,771
+Zwolnij też druk.
+
+12
+00:00:30,821 --> 00:00:32,814
+Print Speed jest w tym samym menu.
+
+13
+00:00:33,800 --> 00:00:35,246
+Sprawdź również Print Type.
+
+14
+00:00:35,296 --> 00:00:38,958
+Z taśmą barwiącą ma być Thermal Transfer, bez taśmy Direct Thermal.
+
+15
+00:00:39,800 --> 00:00:41,094
+Kreski są czarne i równe?
+
+16
+00:00:41,144 --> 00:00:41,470
+Gotowe.
+
+17
+00:00:41,520 --> 00:00:44,750
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+18
+00:00:45,300 --> 00:00:46,095
+Dalej blado?
+
+19
+00:00:46,145 --> 00:00:47,784
+Głowica może być zużyta.
+
+20
+00:00:47,834 --> 00:00:50,177
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,227 --> 00:00:51,514
+Link masz w opisie.

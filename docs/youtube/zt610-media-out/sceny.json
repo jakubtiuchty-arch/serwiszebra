@@ -1,0 +1,89 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 pokazuje komunikat „Media Out”, a etykiety są założone?",
+      "od": 0.0,
+      "wolno": [
+        [
+          3.92,
+          4.94
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.46,
+      "do": 6.0
+    },
+    {
+      "tekst": "Drukarka nie widzi etykiet. Zwykle idą złą drogą albo czujnik stoi obok nich.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.676,
+      "do": 11.0
+    },
+    {
+      "tekst": "Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.812,
+      "do": 15.5
+    },
+    {
+      "tekst": "Etykiety prowadź z rolki pod napinaczem, przez czujnik i pod głowicą. Dosuń prowadnicę do krawędzi.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 21.208,
+      "do": 21.5
+    },
+    {
+      "tekst": "Znajdź zielone światło czujnika. Ma padać na etykiety. Czujnik przesuwasz złotym pokrętłem.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.896,
+      "do": 27.5
+    },
+    {
+      "tekst": "Etykiety z otworem? Ustaw światło dokładnie na otworze.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 30.824,
+      "do": 31.5
+    },
+    {
+      "tekst": "Załóż taśmę i opuść dźwignię. Na ekranie wybierz Print, Sensors i Manual Calibration.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.952,
+      "do": 37.5
+    },
+    {
+      "tekst": "Sprawdź też Label Type. Etykiety z przerwami to Gap/Notch.",
+      "od": 37.5,
+      "wolno": [
+        [
+          3.72,
+          4.57
+        ]
+      ],
+      "tekstOd": 37.8,
+      "tekstDo": 41.626,
+      "do": 42.0
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 44.636,
+      "do": 45.0
+    },
+    {
+      "tekst": "Komunikat wraca? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 51.556,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

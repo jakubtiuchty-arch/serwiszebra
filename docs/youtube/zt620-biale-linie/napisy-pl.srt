@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,294
+Czy twoja Zebra ZT620 zostawia na etykietach białe pionowe linie?
+
+2
+00:00:05,300 --> 00:00:07,667
+Głowica drukuje rzędem setek małych punktów.
+
+3
+00:00:07,717 --> 00:00:09,810
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:10,800 --> 00:00:12,194
+Czasem jest tylko brudny.
+
+5
+00:00:12,244 --> 00:00:15,950
+Podnieś pokrywę, obróć dźwignię do góry, wyjmij taśmę i etykiety.
+
+6
+00:00:16,800 --> 00:00:18,516
+Dotknij metalowej ramy drukarki.
+
+7
+00:00:18,566 --> 00:00:20,558
+Ładunek z rąk może uszkodzić głowicę.
+
+8
+00:00:21,300 --> 00:00:25,671
+Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.
+
+9
+00:00:25,721 --> 00:00:26,666
+Wyczyść też wałek.
+
+10
+00:00:27,300 --> 00:00:28,866
+Obejrzyj też taśmę barwiącą.
+
+11
+00:00:28,916 --> 00:00:30,770
+Pomarszczona zostawia puste pasy.
+
+12
+00:00:31,800 --> 00:00:32,414
+Teraz test.
+
+13
+00:00:32,464 --> 00:00:35,191
+Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją.
+
+14
+00:00:35,241 --> 00:00:36,942
+Wydrukuje piętnaście etykiet.
+
+15
+00:00:37,800 --> 00:00:38,668
+Linia zniknęła?
+
+16
+00:00:38,718 --> 00:00:39,097
+Gotowe.
+
+17
+00:00:39,147 --> 00:00:41,790
+Czyść głowicę przy każdej nowej rolce taśmy.
+
+18
+00:00:42,800 --> 00:00:45,023
+Linia jest zawsze w tym samym miejscu?
+
+19
+00:00:45,073 --> 00:00:47,955
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+20
+00:00:48,005 --> 00:00:49,989
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,039 --> 00:00:51,126
+Link masz w opisie.

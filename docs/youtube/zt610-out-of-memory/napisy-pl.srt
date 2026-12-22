@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:04,160
+Czy twoja Zebra ZT610 pokazuje komunikat „Out of Memory”?
+
+2
+00:00:04,800 --> 00:00:06,349
+Drukarce zabrakło pamięci.
+
+3
+00:00:06,399 --> 00:00:10,222
+Ekran mówi, czego nie zapisała: grafiki, formatu albo czcionki.
+
+4
+00:00:10,800 --> 00:00:12,055
+Sprawdź szerokość druku.
+
+5
+00:00:12,105 --> 00:00:15,318
+Fabrycznie obejmuje całą głowicę i zajmuje pamięć na próżno.
+
+6
+00:00:16,300 --> 00:00:21,082
+Wybierz Print, Print Quality, Label Width i wpisz szerokość swojej etykiety.
+
+7
+00:00:21,800 --> 00:00:24,974
+Odchudź też projekt etykiety: mniej dużych grafik i czcionek.
+
+8
+00:00:25,800 --> 00:00:29,245
+Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma,
+
+9
+00:00:29,295 --> 00:00:30,270
+na przykład na karcie.
+
+10
+00:00:31,300 --> 00:00:32,932
+Wyślij etykietę jeszcze raz.
+
+11
+00:00:32,982 --> 00:00:34,013
+Komunikat zniknął?
+
+12
+00:00:34,063 --> 00:00:34,434
+Gotowe.
+
+13
+00:00:35,300 --> 00:00:36,332
+Komunikat wraca?
+
+14
+00:00:36,382 --> 00:00:38,630
+Zgłoś drukarkę na serwis-zebry.pl.
+
+15
+00:00:38,680 --> 00:00:39,914
+Link masz w opisie.

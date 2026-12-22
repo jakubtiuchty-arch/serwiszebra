@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,614
+Czy twoja Zebra ZT610 stanęła w połowie pracy, a STATUS świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:07,881
+Na ekranie jest komunikat „Head Over Temp”.
+
+3
+00:00:07,931 --> 00:00:10,390
+Głowica jest za gorąca, więc druk stanął.
+
+4
+00:00:11,300 --> 00:00:14,047
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:14,097 --> 00:00:16,330
+Gdy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:17,300 --> 00:00:18,130
+Komunikat wraca?
+
+7
+00:00:18,180 --> 00:00:19,396
+Daj drukarce powietrze.
+
+8
+00:00:19,446 --> 00:00:23,082
+Zostaw wolne miejsce dookoła i nie podkładaj pod nią nic miękkiego.
+
+9
+00:00:23,800 --> 00:00:26,118
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+10
+00:00:26,800 --> 00:00:27,961
+Potem zwolnij druk.
+
+11
+00:00:28,011 --> 00:00:32,166
+Wybierz Print, Print Quality, Print Speed i ustaw mniejszą liczbę.
+
+12
+00:00:32,800 --> 00:00:33,899
+Sprawdź też Darkness.
+
+13
+00:00:33,949 --> 00:00:36,470
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+14
+00:00:37,300 --> 00:00:38,631
+STATUS znowu jest zielony?
+
+15
+00:00:38,681 --> 00:00:39,322
+Drukuj dalej.
+
+16
+00:00:40,300 --> 00:00:43,016
+Komunikat wraca, chociaż głowica jest chłodna?
+
+17
+00:00:43,066 --> 00:00:45,060
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:45,110 --> 00:00:46,202
+Link masz w opisie.

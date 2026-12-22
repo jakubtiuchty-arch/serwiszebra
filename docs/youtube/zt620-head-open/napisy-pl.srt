@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:03,491
+Czy twoja Zebra ZT620 pokazuje komunikat „Head Open”,
+
+2
+00:00:03,541 --> 00:00:05,562
+chociaż głowica jest zamknięta?
+
+3
+00:00:06,300 --> 00:00:08,852
+Ten komunikat znaczy: głowica jest otwarta.
+
+4
+00:00:08,902 --> 00:00:11,394
+STATUS świeci na czerwono, PAUSE na żółto.
+
+5
+00:00:12,300 --> 00:00:14,667
+Podnieś pokrywę i obróć dźwignię do góry.
+
+6
+00:00:14,717 --> 00:00:16,554
+Uważaj, głowica może być gorąca.
+
+7
+00:00:17,300 --> 00:00:19,176
+Sprawdź, czy nic pod nią nie leży.
+
+8
+00:00:19,226 --> 00:00:21,442
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+9
+00:00:22,300 --> 00:00:24,741
+Teraz obróć dźwignię w dół, do samego końca.
+
+10
+00:00:24,791 --> 00:00:25,986
+Ma zablokować głowicę.
+
+11
+00:00:26,800 --> 00:00:27,818
+Komunikat zniknął?
+
+12
+00:00:27,868 --> 00:00:29,598
+Naciśnij PAUSE i drukuj dalej.
+
+13
+00:00:30,300 --> 00:00:31,273
+Komunikat nie znika?
+
+14
+00:00:31,323 --> 00:00:33,218
+Nie działa czujnik zamknięcia głowicy.
+
+15
+00:00:33,800 --> 00:00:35,578
+Czujnik wymienisz w serwisie.
+
+16
+00:00:35,628 --> 00:00:37,721
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:37,771 --> 00:00:38,918
+Link masz w opisie.

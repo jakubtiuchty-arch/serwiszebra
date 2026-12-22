@@ -2,10 +2,11 @@
 // Wystarczy, że plik tematu eksportuje komponent o nazwie ze sluga (zt231-ribbon-out -> Zt231RibbonOut). Użycie: node scripts/zt-seria.mjs
 // ZT_KAT=zt411: to samo dla serii ZT411/ZT421 (src/zt411, eksporty Zt411…/Zt421…, foldery zt411-…/zt421-…, plik src/zt411/Seria.ts)
 // ZT_KAT=zt510: seria ZT510 (src/zt510, eksporty Zt510…, foldery zt510-…, plik src/zt510/Seria.ts)
+// ZT_KAT=zt610: seria ZT610/ZT620 (src/zt610, eksporty Zt610…/Zt620…, foldery zt610-…/zt620-…, plik src/zt610/Seria.ts)
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 const KAT = process.env.ZT_KAT || 'zt231'
-const Z4 = KAT === 'zt411' || KAT === 'zt510' // seria na zestawie ZT411 (Film z ../zt231)
-const WZOR = KAT === 'zt510' ? [/export const (Zt510\w+) = utworzFilm\(/g, /^zt510-/] : Z4 ? [/export const (Zt4[12]1\w+) = utworzFilm\(/g, /^zt4[12]1-/] : [/export const (Zt(?:231r?|111)\w+) = utworzFilm\(/g, /^zt(231r?|111)-/]
+const Z4 = KAT === 'zt411' || KAT === 'zt510' || KAT === 'zt610' // seria na zestawie ZT411 (Film z ../zt231)
+const WZOR = KAT === 'zt610' ? [/export const (Zt6[12]0\w+) = utworzFilm\(/g, /^zt6[12]0-/] : KAT === 'zt510' ? [/export const (Zt510\w+) = utworzFilm\(/g, /^zt510-/] : Z4 ? [/export const (Zt4[12]1\w+) = utworzFilm\(/g, /^zt4[12]1-/] : [/export const (Zt(?:231r?|111)\w+) = utworzFilm\(/g, /^zt(231r?|111)-/]
 const kat = new URL(`../src/${KAT}/`, import.meta.url)
 const docs = new URL('../../docs/youtube/', import.meta.url)
 const naz = (s) => s.split('-').map((x) => x[0].toUpperCase() + x.slice(1)).join('')

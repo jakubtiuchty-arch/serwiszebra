@@ -1,0 +1,69 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 pokazuje komunikat „Out of Memory”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.0,
+          5.01
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 4.21,
+      "do": 4.5
+    },
+    {
+      "tekst": "Drukarce zabrakło pamięci. Ekran mówi, czego nie zapisała: grafiki, formatu albo czcionki.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 10.272,
+      "do": 10.5
+    },
+    {
+      "tekst": "Sprawdź szerokość druku. Fabrycznie obejmuje całą głowicę i zajmuje pamięć na próżno.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 15.368,
+      "do": 16.0
+    },
+    {
+      "tekst": "Wybierz Print, Print Quality, Label Width i wpisz szerokość swojej etykiety.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 21.132,
+      "do": 21.5
+    },
+    {
+      "tekst": "Odchudź też projekt etykiety: mniej dużych grafik i czcionek.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.024,
+      "do": 25.5
+    },
+    {
+      "tekst": "Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.32,
+      "do": 31.0
+    },
+    {
+      "tekst": "Wyślij etykietę jeszcze raz. Komunikat zniknął? Gotowe.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 34.484,
+      "do": 35.0
+    },
+    {
+      "tekst": "Komunikat wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 39.964,
+      "do": 45.0
+    }
+  ],
+  "koniec": 45.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

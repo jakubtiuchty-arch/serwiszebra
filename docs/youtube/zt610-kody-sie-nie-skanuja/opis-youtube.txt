@@ -1,0 +1,26 @@
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT610? Obejrzyj etykietę z bliska. Grube kreski i zalane litery to za ciemny druk. Poszarpane kreski i dziury to za jasny.
+
+Co zrobić po kolei:
+1. Wejdź w Menu → Print → Print Quality → Darkness. Zmieniaj liczbę po trochu i po każdej zmianie wydrukuj etykietę.
+2. Zostaw najniższą liczbę, przy której kreski są czarne i równe.
+3. Dalej nieostro? Zwolnij druk: Print Speed w tym samym menu.
+4. Zostaw puste miejsce wokół kodu: ponad 3 mm z każdej strony.
+
+Skaner pika? Gotowe.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Za ciemny czy za jasny druk
+0:14 Darkness: najniższa dobra liczba
+0:25 Print Speed i puste miejsce wokół kodu
+0:35 Kod się skanuje. Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT610 #drukarkaetykiet

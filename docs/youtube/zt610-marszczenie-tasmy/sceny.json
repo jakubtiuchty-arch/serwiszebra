@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy taśma barwiąca w twojej Zebrze ZT610 się marszczy, a na etykietach są szare skośne kreski?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.8,
+      "do": 6.0
+    },
+    {
+      "tekst": "Najpierw załóż taśmę od nowa. Podnieś pokrywę i obróć dźwignię do góry.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.628,
+      "do": 11.0
+    },
+    {
+      "tekst": "Taśma ma być szersza niż etykiety, a farba ma być na zewnątrz rolki.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.084,
+      "do": 15.5
+    },
+    {
+      "tekst": "Wsuń rolkę aż do ścianki. Przeprowadź taśmę pod głowicą i nawiń na drugi trzpień. Zrób kilka obrotów.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 21.528,
+      "do": 22.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Zobacz, w którą stronę biegną zmarszczki.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 25.356,
+      "do": 26.0
+    },
+    {
+      "tekst": "Od lewego dołu do prawej góry? Zwiększ docisk zewnętrzny. Od lewej góry do prawego dołu? Wewnętrzny.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 32.356,
+      "do": 33.0
+    },
+    {
+      "tekst": "Zmarszczki są w środku? Przesuń oba dociski bliżej środka etykiety.",
+      "od": 33.0,
+      "tekstOd": 33.3,
+      "tekstDo": 37.004,
+      "do": 37.5
+    },
+    {
+      "tekst": "Obniż też Darkness. Za wysokie zaczernienie może przepalić taśmę.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 41.08,
+      "do": 41.5
+    },
+    {
+      "tekst": "Taśma jest gładka? Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 43.432,
+      "do": 44.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 51.692,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

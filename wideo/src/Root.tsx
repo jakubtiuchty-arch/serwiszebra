@@ -17,6 +17,8 @@ import { SERIA } from './zt231/Seria'
 import { SERIA as SERIA411 } from './zt411/Seria'
 import { SERIA as SERIA510 } from './zt510/Seria'
 import { MIN510, Miniatury as Miniatury510 } from './zt510/Miniatury'
+import { SERIA as SERIA610 } from './zt610/Seria'
+import { MIN as MIN610, MiniaturyZT610, MiniaturyZT620 } from './zt610/Miniatury'
 import zt231 from '../../docs/youtube/zt231-media-out/sceny.json'
 import zt231Slowa from '../../docs/youtube/zt231-media-out/slowa.json'
 import { Zt411MediaOut } from './zt411/Film'
@@ -182,6 +184,10 @@ export const Root: React.FC = () => (
     {SERIA510.map(({ id, film, dane, slowa }) => (
       <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
     ))}
+    {/* Seria „jedna usterka = jeden film” na ZT610 i ZT620 (src/zt610/Seria.ts generuje ZT_KAT=zt610 node scripts/zt-seria.mjs) */}
+    {SERIA610.map(({ id, film, dane, slowa }) => (
+      <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
+    ))}
     {/* Zebra ZT411, „Media Out”: film próbny w stylu „świat w ekranie drukarki”. Render z --gl=angle */}
     <Composition id="ZT411-Media-Out" component={Zt411MediaOut} durationInFrames={Math.round(zt411.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane: zt411, slowa: zt411Slowa, katalog: 'zt411-media-out', probki: 28, skala: 1 }} />
     {/* Serwis Zebra ZT231: stanowisko do oglądania modelu 3D (klatka = kadr) */}
@@ -197,6 +203,8 @@ export const Root: React.FC = () => (
     <Composition id="ZT411-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN411).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT411' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT421-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN421).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT421' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT510-Miniatury" component={Miniatury510} durationInFrames={Object.keys(MIN510).length} fps={60} width={1920} height={1080} defaultProps={{ probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT610-Miniatury" component={MiniaturyZT610} durationInFrames={Object.keys(MIN610.ZT610).length} fps={60} width={1920} height={1080} defaultProps={{ probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT620-Miniatury" component={MiniaturyZT620} durationInFrames={Object.keys(MIN610.ZT620).length} fps={60} width={1920} height={1080} defaultProps={{ probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Model" component={Zt111Proba} durationInFrames={KADRY111.length} fps={60} width={1920} height={1080} defaultProps={{ probki: 20, skala: 1 }} />
   </>
 )

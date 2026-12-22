@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT620 drukuje blado, a kody ledwo widać?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.328,
+      "do": 5.0
+    },
+    {
+      "tekst": "Zacznij od głowicy. Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę oraz etykiety.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 10.604,
+      "do": 11.0
+    },
+    {
+      "tekst": "Dotknij metalowej ramy. Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek głowicy.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 16.612,
+      "do": 17.0
+    },
+    {
+      "tekst": "Wyczyść też wałek, obracając go ręką. Poczekaj, aż alkohol odparuje.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.212,
+      "do": 21.5
+    },
+    {
+      "tekst": "Dalej blado? Wybierz Print, Print Quality, Darkness i podnieś liczbę o kilka kroków. Skala ma od zera do trzydziestu.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 29.256,
+      "do": 29.5
+    },
+    {
+      "tekst": "Zwolnij też druk. Print Speed jest w tym samym menu.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 32.864,
+      "do": 33.5
+    },
+    {
+      "tekst": "Sprawdź również Print Type. Z taśmą barwiącą ma być Thermal Transfer, bez taśmy Direct Thermal.",
+      "od": 33.5,
+      "tekstOd": 33.8,
+      "tekstDo": 39.008,
+      "do": 39.5
+    },
+    {
+      "tekst": "Kreski są czarne i równe? Gotowe. Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 44.8,
+      "do": 45.0
+    },
+    {
+      "tekst": "Dalej blado? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 51.564,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

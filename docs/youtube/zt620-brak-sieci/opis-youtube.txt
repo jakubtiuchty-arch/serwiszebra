@@ -1,0 +1,28 @@
+Czy twoja Zebra ZT620 nie ma sieci, a zamiast adresu pokazuje same zera? Drukarka nie dostała adresu. Adres widać na ekranie, w zakładce Printer Info.
+
+Dioda NETWORK nie świeci – drukarka nie widzi kabla:
+1. Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+2. Spróbuj innego kabla.
+
+Dioda NETWORK świeci na czerwono – kabel jest, ale sieć nie działa:
+1. W Menu → Connection → Wired sprawdź Wired IP Protocol. Zwykle ma być DHCP.
+2. Potrzebujesz stałego adresu? Ustaw Permanent, wpisz adres, maskę podsieci i bramę, a na koniec zrób Reset Network w Connection → Networks.
+
+Nie możesz nic zmienić? Drukarki kupione od sierpnia 2025 roku mają tryb chroniony. Potrzebne jest hasło.
+
+Sieć dalej nie działa? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Same zera zamiast adresu IP
+0:12 NETWORK nie świeci: kabel
+0:23 NETWORK na czerwono: DHCP i stały adres
+0:39 Tryb chroniony i kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

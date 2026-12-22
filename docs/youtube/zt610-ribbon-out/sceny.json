@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku?",
+      "od": 0.0,
+      "wolno": [
+        [
+          3.96,
+          5.1
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.964,
+      "do": 6.5
+    },
+    {
+      "tekst": "Sprawdź najpierw etykiety. Założone górą zasłaniają czujnik taśmy.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.808,
+      "do": 11.5
+    },
+    {
+      "tekst": "Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.968,
+      "do": 16.5
+    },
+    {
+      "tekst": "Etykiety prowadź dołem: pod napinaczem, przez czujnik etykiet i pod głowicą.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 20.928,
+      "do": 21.5
+    },
+    {
+      "tekst": "Taśma barwiąca też idzie pod głowicą, aż do ścianki. Tylko tam widzi ją czujnik.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.288,
+      "do": 26.5
+    },
+    {
+      "tekst": "Dosuń prowadnicę do etykiet i opuść dźwignię, aż zablokuje głowicę.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 30.76,
+      "do": 31.0
+    },
+    {
+      "tekst": "Komunikat zostaje? Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration. Dalej prowadzi cię ekran.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 38.132,
+      "do": 38.5
+    },
+    {
+      "tekst": "Masz etykiety termiczne i drukujesz bez taśmy? Zmień Print Type na Direct Thermal.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 43.168,
+      "do": 43.5
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 46.2,
+      "do": 46.5
+    },
+    {
+      "tekst": "Komunikat dalej wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 46.5,
+      "tekstOd": 46.8,
+      "tekstDo": 51.68,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

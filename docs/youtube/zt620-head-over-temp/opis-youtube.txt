@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT620 stanęła w połowie pracy, a STATUS świeci na żółto? Na ekranie jest komunikat „Head Over Temp”. Głowica jest za gorąca, więc druk stanął.
+
+Co zrobić po kolei:
+1. Poczekaj. Gdy głowica ostygnie, drukarka sama ruszy dalej.
+2. Zostaw wolne miejsce dookoła drukarki i nie podkładaj pod nią nic miękkiego.
+3. Sprawdź temperaturę w pomieszczeniu. Może być najwyżej 40 stopni.
+4. Zwolnij druk: Menu → Print → Print Quality → Print Speed, mniejsza liczba.
+5. Sprawdź Darkness. Ustaw najniższe, przy którym druk jest wyraźny.
+
+STATUS znowu jest zielony? Drukuj dalej.
+
+⚠️ Nie dotykaj głowicy, bo może poparzyć.
+
+Komunikat wraca, chociaż głowica jest chłodna? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Żółta dioda i Head Over Temp
+0:11 Poczekaj i daj drukarce powietrze
+0:27 Print Speed i Darkness
+0:40 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

@@ -1,0 +1,29 @@
+Czy twoja Zebra ZT620 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku? Najczęściej winne są etykiety założone górą: zasłaniają wtedy czujnik taśmy i drukarka zgłasza fałszywy brak taśmy.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę i obróć dźwignię głowicy do góry.
+2. Etykiety prowadź dołem: pod napinaczem, przez czujnik etykiet i pod głowicą.
+3. Taśmę barwiącą przeprowadź pod głowicą, jak najbliżej ścianki.
+4. Dosuń prowadnicę do etykiet i opuść dźwignię, aż zablokuje głowicę.
+5. Komunikat zostaje? Zrób ręczną kalibrację: Menu → Print → Sensors → Manual Calibration. Ekran poprowadzi cię dalej.
+
+Drukujesz bez taśmy, na etykietach termicznych? W Menu → Print → Print Quality → Print Type wybierz Direct Thermal.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Komunikat dalej wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego Ribbon Out, skoro taśma jest
+0:11 Etykiety dołem, taśma przy ściance
+0:30 Ręczna kalibracja i druk bez taśmy
+0:46 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT620 #drukarkaetykiet

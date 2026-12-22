@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,790
+Czy twoja Zebra ZT610 nie ma sieci, a zamiast adresu pokazuje same zera?
+
+2
+00:00:05,800 --> 00:00:09,215
+Adres sprawdzisz na ekranie, w zakładce Printer Info.
+
+3
+00:00:09,265 --> 00:00:12,222
+Same zera znaczą: drukarka nie dostała adresu.
+
+4
+00:00:12,800 --> 00:00:14,219
+Spójrz na diodę NETWORK.
+
+5
+00:00:14,269 --> 00:00:14,892
+Nie świeci?
+
+6
+00:00:14,942 --> 00:00:16,422
+Drukarka nie widzi kabla.
+
+7
+00:00:17,300 --> 00:00:20,955
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+8
+00:00:21,005 --> 00:00:22,402
+Spróbuj też innego kabla.
+
+9
+00:00:23,300 --> 00:00:24,835
+NETWORK świeci na czerwono?
+
+10
+00:00:24,885 --> 00:00:26,714
+Kabel jest, ale sieć nie działa.
+
+11
+00:00:27,300 --> 00:00:31,126
+Wybierz Connection, Wired i sprawdź Wired IP Protocol.
+
+12
+00:00:31,176 --> 00:00:32,490
+Zwykle ma być DHCP.
+
+13
+00:00:33,300 --> 00:00:34,936
+Potrzebujesz stałego adresu?
+
+14
+00:00:34,986 --> 00:00:36,743
+Ustaw Permanent i wpisz adres.
+
+15
+00:00:36,793 --> 00:00:38,490
+Na koniec zrób Reset Network.
+
+16
+00:00:39,300 --> 00:00:40,724
+Nie możesz nic zmienić?
+
+17
+00:00:40,774 --> 00:00:44,504
+Drukarki kupione od sierpnia 2025 roku mają tryb chroniony.
+
+18
+00:00:44,554 --> 00:00:45,850
+Potrzebne jest hasło.
+
+19
+00:00:46,800 --> 00:00:48,203
+Sieć dalej nie działa?
+
+20
+00:00:48,253 --> 00:00:50,447
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,497 --> 00:00:51,702
+Link masz w opisie.

@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:05,818
+Czy twoja Zebra ZT610 pokazuje komunikat „Head Under Temp”, a STATUS miga na żółto?
+
+2
+00:00:06,800 --> 00:00:07,864
+Głowica jest za zimna.
+
+3
+00:00:07,914 --> 00:00:10,598
+Najczęściej w pomieszczeniu jest po prostu za chłodno.
+
+4
+00:00:11,300 --> 00:00:11,915
+Drukuj dalej.
+
+5
+00:00:11,965 --> 00:00:14,882
+Głowica nagrzeje się w trakcie pracy, a komunikat zniknie.
+
+6
+00:00:15,800 --> 00:00:16,679
+Komunikat zostaje?
+
+7
+00:00:16,729 --> 00:00:18,691
+Przenieś drukarkę w cieplejsze miejsce.
+
+8
+00:00:18,741 --> 00:00:21,478
+Z taśmą barwiącą potrzebuje co najmniej pięciu stopni.
+
+9
+00:00:22,300 --> 00:00:25,530
+Bez taśmy, na etykietach termicznych, wystarczy zero stopni.
+
+10
+00:00:26,300 --> 00:00:30,922
+Ekran pokazuje na zmianę „Head Under Temp” i „Head Thermistor Fault”?
+
+11
+00:00:31,800 --> 00:00:34,756
+Winny jest kabel głowicy albo jej czujnik temperatury.
+
+12
+00:00:34,806 --> 00:00:37,206
+Nie dotykaj głowicy, może być bardzo gorąca.
+
+13
+00:00:37,800 --> 00:00:39,198
+To naprawa w serwisie.
+
+14
+00:00:39,248 --> 00:00:41,436
+Zgłoś drukarkę na serwis-zebry.pl.
+
+15
+00:00:41,486 --> 00:00:42,686
+Link masz w opisie.

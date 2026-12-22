@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,551
+Czy twoja Zebra ZT620 pokazuje komunikat „Ribbon Out”,
+
+2
+00:00:03,601 --> 00:00:06,018
+chociaż taśma barwiąca jest w środku?
+
+3
+00:00:06,800 --> 00:00:08,200
+Sprawdź najpierw etykiety.
+
+4
+00:00:08,250 --> 00:00:10,374
+Założone górą zasłaniają czujnik taśmy.
+
+5
+00:00:11,300 --> 00:00:13,586
+Podnieś pokrywę i obróć dźwignię do góry.
+
+6
+00:00:13,636 --> 00:00:15,410
+Uważaj, głowica może być gorąca.
+
+7
+00:00:16,300 --> 00:00:20,466
+Etykiety prowadź dołem: pod napinaczem, przez czujnik etykiet i pod głowicą.
+
+8
+00:00:21,300 --> 00:00:24,009
+Taśma barwiąca też idzie pod głowicą, aż do ścianki.
+
+9
+00:00:24,059 --> 00:00:25,442
+Tylko tam widzi ją czujnik.
+
+10
+00:00:26,300 --> 00:00:29,986
+Dosuń prowadnicę do etykiet i opuść dźwignię, aż zablokuje głowicę.
+
+11
+00:00:30,800 --> 00:00:31,883
+Komunikat zostaje?
+
+12
+00:00:31,933 --> 00:00:35,721
+Skalibruj drukarkę: Menu, Print, Sensors, Manual Calibration.
+
+13
+00:00:35,771 --> 00:00:37,294
+Dalej prowadzi cię ekran.
+
+14
+00:00:38,300 --> 00:00:40,631
+Masz etykiety termiczne i drukujesz bez taśmy?
+
+15
+00:00:40,681 --> 00:00:42,442
+Zmień Print Type na Direct Thermal.
+
+16
+00:00:43,300 --> 00:00:44,645
+STATUS świeci na zielono?
+
+17
+00:00:44,695 --> 00:00:45,538
+Możesz drukować.
+
+18
+00:00:46,300 --> 00:00:47,700
+Komunikat dalej wraca?
+
+19
+00:00:47,750 --> 00:00:49,942
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:49,992 --> 00:00:51,194
+Link masz w opisie.

@@ -1,0 +1,33 @@
+Czy taśma barwiąca w twojej Zebrze ZT610 się marszczy, a na etykietach są szare skośne kreski? Najpierw załóż taśmę od nowa, potem ustaw dociski głowicy.
+
+Co zrobić po kolei:
+1. Podnieś pokrywę i obróć dźwignię do góry.
+2. Sprawdź taśmę. Ma być szersza niż etykiety, z farbą na zewnątrz rolki.
+3. Wsuń rolkę aż do ścianki, przeprowadź taśmę pod głowicą i nawiń na drugi trzpień. Zrób kilka obrotów.
+4. Dalej się marszczy? Zobacz, w którą stronę biegną zmarszczki, i zmień docisk (lista niżej).
+5. Obniż zaczernienie: Menu → Print → Print Quality → Darkness. Za wysokie może przepalić taśmę.
+
+Co mówią zmarszczki:
+• od lewego dołu do prawej góry – zwiększ docisk zewnętrzny
+• od lewej góry do prawego dołu – zwiększ docisk wewnętrzny
+• w środku – przesuń oba dociski bliżej środka etykiety
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy podnosisz ją dźwignią.
+
+Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT610 i ZT620:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt610-zt620-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd szare skośne kreski
+0:11 Jaka taśma i jak ją założyć
+0:22 Kierunek zmarszczek i dociski
+0:33 Zmarszczki w środku i zaczernienie
+0:44 Kiedy do serwisu
+
+Film pokazuje wersję z kolorowym ekranem dotykowym. Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT610 #drukarkaetykiet

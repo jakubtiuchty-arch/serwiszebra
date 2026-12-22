@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,252
+Czy twoja Zebra ZT620 pokazuje komunikat „Head Identification Failed”?
+
+2
+00:00:06,300 --> 00:00:08,459
+Drukarka nie rozpoznaje głowicy.
+
+3
+00:00:08,509 --> 00:00:11,634
+Diody STATUS, PAUSE i DATA świecą na czerwono.
+
+4
+00:00:12,300 --> 00:00:15,482
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+5
+00:00:16,300 --> 00:00:17,123
+Komunikat wraca?
+
+6
+00:00:17,173 --> 00:00:19,579
+Sprawdź, czy ktoś ostatnio wymieniał głowicę.
+
+7
+00:00:19,629 --> 00:00:21,762
+Potrzebna jest oryginalna głowica Zebry.
+
+8
+00:00:22,800 --> 00:00:25,329
+Są dwie wersje: 203 i 300 dpi.
+
+9
+00:00:25,379 --> 00:00:27,478
+Weź taką samą, jaka była.
+
+10
+00:00:28,300 --> 00:00:29,726
+Głowica jest oryginalna?
+
+11
+00:00:29,776 --> 00:00:31,263
+Winny bywa też jej kabel.
+
+12
+00:00:31,313 --> 00:00:36,244
+Luźny albo uszkodzony daje błędy: „Head Under Temp” albo „Head Thermistor Fault”.
+
+13
+00:00:36,800 --> 00:00:39,188
+Nie ma komunikatu, ale STATUS miga na czerwono?
+
+14
+00:00:39,238 --> 00:00:41,470
+Drukarka nie może odczytać, jaka to głowica.
+
+15
+00:00:42,300 --> 00:00:44,579
+Głowicę i kabel wymienisz w serwisie.
+
+16
+00:00:44,629 --> 00:00:46,718
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:46,768 --> 00:00:47,914
+Link masz w opisie.

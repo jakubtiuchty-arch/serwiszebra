@@ -1,0 +1,89 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT620 pokazuje komunikat „Media Out”, a etykiety są założone?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.04,
+          4.94
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.532,
+      "do": 6.0
+    },
+    {
+      "tekst": "Drukarka nie widzi etykiet. Zwykle idą złą drogą albo czujnik stoi obok nich.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.9,
+      "do": 11.5
+    },
+    {
+      "tekst": "Podnieś pokrywę, obróć dźwignię do góry i wyjmij taśmę barwiącą.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.376,
+      "do": 16.0
+    },
+    {
+      "tekst": "Etykiety prowadź z rolki pod napinaczem, przez czujnik i pod głowicą. Dosuń prowadnicę do krawędzi.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 21.796,
+      "do": 22.0
+    },
+    {
+      "tekst": "Znajdź zielone światło czujnika. Ma padać na etykiety. Czujnik przesuwasz złotym pokrętłem.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 27.404,
+      "do": 28.0
+    },
+    {
+      "tekst": "Etykiety z otworem? Ustaw światło dokładnie na otworze.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 31.34,
+      "do": 32.0
+    },
+    {
+      "tekst": "Załóż taśmę i opuść dźwignię. Na ekranie wybierz Print, Sensors i Manual Calibration.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 37.516,
+      "do": 38.0
+    },
+    {
+      "tekst": "Sprawdź też Label Type. Etykiety z przerwami to Gap/Notch.",
+      "od": 38.0,
+      "wolno": [
+        [
+          3.63,
+          4.48
+        ]
+      ],
+      "tekstOd": 38.3,
+      "tekstDo": 42.054,
+      "do": 42.5
+    },
+    {
+      "tekst": "STATUS świeci na zielono? Możesz drukować.",
+      "od": 42.5,
+      "tekstOd": 42.8,
+      "tekstDo": 44.968,
+      "do": 45.5
+    },
+    {
+      "tekst": "Komunikat wraca? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 52.128,
+      "do": 57.5
+    }
+  ],
+  "koniec": 57.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

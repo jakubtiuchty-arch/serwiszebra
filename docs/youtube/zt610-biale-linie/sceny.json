@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT610 zostawia na etykietach białe pionowe linie?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.288,
+      "do": 4.5
+    },
+    {
+      "tekst": "Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.52,
+      "do": 10.0
+    },
+    {
+      "tekst": "Czasem jest tylko brudny. Podnieś pokrywę, obróć dźwignię do góry, wyjmij taśmę i etykiety.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 15.396,
+      "do": 16.0
+    },
+    {
+      "tekst": "Dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.092,
+      "do": 20.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca. Wyczyść też wałek.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 26.168,
+      "do": 26.5
+    },
+    {
+      "tekst": "Obejrzyj też taśmę barwiącą. Pomarszczona zostawia puste pasy.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 30.216,
+      "do": 30.5
+    },
+    {
+      "tekst": "Teraz test. Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją. Wydrukuje piętnaście etykiet.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 35.8,
+      "do": 36.0
+    },
+    {
+      "tekst": "Linia zniknęła? Gotowe. Czyść głowicę przy każdej nowej rolce taśmy.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 40.18,
+      "do": 40.5
+    },
+    {
+      "tekst": "Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 49.104,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

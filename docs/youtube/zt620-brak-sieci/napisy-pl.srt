@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,878
+Czy twoja Zebra ZT620 nie ma sieci, a zamiast adresu pokazuje same zera?
+
+2
+00:00:05,800 --> 00:00:09,129
+Adres sprawdzisz na ekranie, w zakładce Printer Info.
+
+3
+00:00:09,179 --> 00:00:12,062
+Same zera znaczą: drukarka nie dostała adresu.
+
+4
+00:00:12,800 --> 00:00:14,235
+Spójrz na diodę NETWORK.
+
+5
+00:00:14,285 --> 00:00:14,915
+Nie świeci?
+
+6
+00:00:14,965 --> 00:00:16,462
+Drukarka nie widzi kabla.
+
+7
+00:00:17,300 --> 00:00:20,886
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+8
+00:00:20,936 --> 00:00:22,306
+Spróbuj też innego kabla.
+
+9
+00:00:23,300 --> 00:00:24,861
+NETWORK świeci na czerwono?
+
+10
+00:00:24,911 --> 00:00:26,770
+Kabel jest, ale sieć nie działa.
+
+11
+00:00:27,800 --> 00:00:31,650
+Wybierz Connection, Wired i sprawdź Wired IP Protocol.
+
+12
+00:00:31,700 --> 00:00:33,022
+Zwykle ma być DHCP.
+
+13
+00:00:33,800 --> 00:00:35,418
+Potrzebujesz stałego adresu?
+
+14
+00:00:35,468 --> 00:00:37,206
+Ustaw Permanent i wpisz adres.
+
+15
+00:00:37,256 --> 00:00:38,934
+Na koniec zrób Reset Network.
+
+16
+00:00:39,800 --> 00:00:41,209
+Nie możesz nic zmienić?
+
+17
+00:00:41,259 --> 00:00:44,953
+Drukarki kupione od sierpnia 2025 roku mają tryb chroniony.
+
+18
+00:00:45,003 --> 00:00:46,286
+Potrzebne jest hasło.
+
+19
+00:00:47,300 --> 00:00:48,670
+Sieć dalej nie działa?
+
+20
+00:00:48,720 --> 00:00:50,864
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,914 --> 00:00:52,090
+Link masz w opisie.
