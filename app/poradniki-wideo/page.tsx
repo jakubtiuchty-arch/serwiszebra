@@ -37,6 +37,140 @@ interface Video {
 // Filmy poradnikowe - prawdziwe materiały serwisowe
 const videos: Video[] = [
   {
+    id: '138',
+    title: 'Zebra ZT510 pokazuje MEDIA OUT, chociaż etykiety są założone',
+    description: 'Zebra ZT510 pokazuje „MEDIA OUT”, chociaż etykiety są założone. Jak poprowadzić etykiety dołem, ustawić oko czujnika nad etykietami, uruchomić kalibrację przyciskami PAUSE i CANCEL i wybrać właściwy MEDIA TYPE.',
+    youtubeId: 'r26xfkkc2lA',
+    thumbnail: '/wideo/zt510-media-out.jpg',
+    duration: '1:00',
+    category: 'drukarki',
+    tags: ['ZT510', 'MEDIA OUT', 'czujnik etykiet', 'kalibracja', 'GAP/NOTCH'],
+    dodano: '2026-12-22',
+    featured: true
+  },
+  // Usterki ZT510: jeden film na usterkę
+  {
+    id: '139',
+    title: 'Zebra ZT510 pokazuje RIBBON OUT, chociaż taśma jest założona',
+    description: 'Zebra ZT510 pokazuje „RIBBON OUT”, chociaż taśma barwiąca jest w środku. Dlaczego etykiety założone górą zasłaniają czujnik taśmy, jak poprowadzić je dołem i jak uruchomić kalibrację przyciskami PAUSE i CANCEL.',
+    youtubeId: '-ub8FBuU6jE',
+    thumbnail: '/wideo/zt510-ribbon-out.jpg',
+    duration: '1:01',
+    category: 'drukarki',
+    tags: ['ZT510', 'RIBBON OUT', 'taśma barwiąca', 'czujnik taśmy', 'DIRECT THERMAL'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '140',
+    title: 'Zebra ZT510 pokazuje HEAD OPEN, chociaż głowica jest zamknięta',
+    description: 'Zebra ZT510 pokazuje „HEAD OPEN”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą, jak obrócić dźwignię do samego końca i kiedy winny jest czujnik zamknięcia głowicy.',
+    youtubeId: 'tnz4gB2ex9k',
+    thumbnail: '/wideo/zt510-head-open.jpg',
+    duration: '0:44',
+    category: 'drukarki',
+    tags: ['ZT510', 'HEAD OPEN', 'głowica', 'dźwignia głowicy'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '141',
+    title: 'Zebra ZT510 drukuje blado: czyszczenie głowicy, DARKNESS i test FEED',
+    description: 'Zebra ZT510 drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę i wałek, podnieść DARKNESS, zwolnić druk (PRINT SPEED) i testem z przyciskiem FEED znaleźć najlepsze ustawienia.',
+    youtubeId: 'Z_EVM169jq0',
+    thumbnail: '/wideo/zt510-blady-wydruk.jpg',
+    duration: '0:56',
+    category: 'drukarki',
+    tags: ['ZT510', 'blady wydruk', 'czyszczenie głowicy', 'DARKNESS', 'test FEED'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '142',
+    title: 'Zebra ZT510: etykiety uciekają na bok, druk jaśniejszy z jednej strony. Ustaw docisk głowicy',
+    description: 'W Zebrze ZT510 etykiety uciekają na bok albo druk jest jaśniejszy z jednej strony. Jak ustawić prowadnicę i dwa dociski głowicy, wewnętrzny i zewnętrzny, i który z nich zwiększyć.',
+    youtubeId: 'Jzv4heIY7vY',
+    thumbnail: '/wideo/zt510-docisk.jpg',
+    duration: '1:00',
+    category: 'drukarki',
+    tags: ['ZT510', 'docisk głowicy', 'blady druk z jednej strony', 'prowadnica etykiet'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '143',
+    title: 'Zebra ZT510 marszczy taśmę i zostawia szare skośne kreski na etykietach',
+    description: 'Zebra ZT510 marszczy taśmę barwiącą i zostawia na etykietach szare skośne kreski. Jak założyć taśmę do samej ścianki i nawinąć ją na trzpień, kiedy obniżyć DARKNESS i jak sprawdzić dociski.',
+    youtubeId: 'vnGUfdNrt70',
+    thumbnail: '/wideo/zt510-marszczenie-tasmy.jpg',
+    duration: '1:02',
+    category: 'drukarki',
+    tags: ['ZT510', 'marszczenie taśmy', 'skośne kreski', 'taśma barwiąca', 'DARKNESS'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '144',
+    title: 'Zebra ZT510: białe pionowe linie na etykietach. Głowica brudna czy spalona?',
+    description: 'Zebra ZT510 zostawia na etykietach białe pionowe linie. Jak wyczyścić głowicę i wałek alkoholem izopropylowym, zrobić test z przyciskiem PAUSE i sprawdzić, czy głowica jest tylko brudna, czy spalona.',
+    youtubeId: 'QBsf8j8OoCQ',
+    thumbnail: '/wideo/zt510-biale-linie.jpg',
+    duration: '0:55',
+    category: 'drukarki',
+    tags: ['ZT510', 'białe linie', 'czyszczenie głowicy', 'spalony punkt głowicy', 'test PAUSE'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '145',
+    title: 'Zebra ZT510 staje i pokazuje PRINT HEAD OVERTEMP: głowica jest za gorąca',
+    description: 'Zebra ZT510 staje w połowie pracy i pokazuje „PRINT HEAD OVERTEMP”. Dlaczego trzeba poczekać, jak zapewnić drukarce przewiew i jak zmniejszyć PRINT SPEED oraz DARKNESS, żeby głowica się nie przegrzewała.',
+    youtubeId: '3YvAFVzNyts',
+    thumbnail: '/wideo/zt510-head-over-temp.jpg',
+    duration: '0:53',
+    category: 'drukarki',
+    tags: ['ZT510', 'PRINT HEAD OVERTEMP', 'przegrzana głowica', 'PRINT SPEED', 'DARKNESS'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '146',
+    title: 'Zebra ZT510 pokazuje HEAD COLD: głowica jest za zimna. STATUS miga na żółto',
+    description: 'Zebra ZT510 pokazuje „HEAD COLD”, a STATUS miga na żółto. Jakiej temperatury potrzebuje drukarka, kiedy można drukować dalej i co znaczy żółta dioda bez migania albo napis „THERMISTOR”.',
+    youtubeId: 'E7-9jUSkw-U',
+    thumbnail: '/wideo/zt510-head-cold.jpg',
+    duration: '0:46',
+    category: 'drukarki',
+    tags: ['ZT510', 'HEAD COLD', 'zimna głowica', 'THERMISTOR', 'dioda STATUS'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '147',
+    title: 'CUT ERROR w Zebrze ZT510: jak odblokować i wyczyścić gilotynę',
+    description: 'Zebra ZT510 z gilotyną pokazuje „CUT ERROR”. Jak bezpiecznie odłączyć drukarkę, wyjąć zacięte etykiety, zdjąć osłonę, wyczyścić ostrze i nałożyć cienką warstwę oleju silikonowego.',
+    youtubeId: 'IGuBpLm31O0',
+    thumbnail: '/wideo/zt510-cut-error.jpg',
+    duration: '0:51',
+    category: 'drukarki',
+    tags: ['ZT510', 'CUT ERROR', 'gilotyna', 'obcinak', 'zacięte etykiety'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '148',
+    title: 'Zebra ZT510 nie ma sieci i pokazuje adres IP 0.0.0.0',
+    description: 'Zebra ZT510 nie ma sieci i zamiast adresu pokazuje same zera. Co znaczy dioda NETWORK, jak sprawdzić kabel i WIRED IP PROTOCOL, ustawić stały adres i co zmienia tryb chroniony w nowych drukarkach.',
+    youtubeId: 'UQbAcwnZ-x8',
+    thumbnail: '/wideo/zt510-brak-sieci.jpg',
+    duration: '0:53',
+    category: 'drukarki',
+    tags: ['ZT510', 'brak sieci', 'Ethernet', 'adres IP', 'RESET NETWORK'],
+    dodano: '2026-12-22'
+  },
+  {
+    id: '149',
+    title: 'Zebra ZT510 pokazuje OUT OF MEMORY: ustaw PRINT WIDTH',
+    description: 'Zebra ZT510 pokazuje „OUT OF MEMORY”. Jak ustawić PRINT WIDTH na szerokość etykiety, odchudzić projekt i sprawdzić, w jakiej pamięci program zapisuje grafiki i czcionki.',
+    youtubeId: 'XPHd9eVdIiI',
+    thumbnail: '/wideo/zt510-out-of-memory.jpg',
+    duration: '0:42',
+    category: 'drukarki',
+    tags: ['ZT510', 'OUT OF MEMORY', 'PRINT WIDTH', 'pamięć drukarki'],
+    dodano: '2026-12-22'
+  },
+  {
     id: '104',
     title: 'Zebra ZT411 pokazuje Media Out, chociaż etykiety są założone',
     description: 'Zebra ZT411 pokazuje „Media Out”, chociaż etykiety są założone. Jak znaleźć światło ruchomego czujnika etykiet, przesunąć go żółtym suwakiem nad przerwę albo otwór i zrobić kalibrację ręczną z ekranu (Manual Calibration).',

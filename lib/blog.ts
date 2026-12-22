@@ -40234,6 +40234,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-03-01',
+    updatedAt: '2026-12-22', // 12 filmów o usterkach ZT510, nazwy komunikatów z ekranu, HEAD OPEN, HEAD COLD, OUT OF MEMORY
     readingTime: 16,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -40247,10 +40248,14 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
         'naprawa zebra zt510',
         'serwis zt510', 'naprawa zt510',
         'zebra zt510 nie drukuje',
+        'zebra zt510 media out',
         'zebra zt510 paper out',
         'zebra zt510 ribbon out',
         'zebra zt510 head open',
+        'zebra zt510 print head overtemp',
         'zebra zt510 head over temp',
+        'zebra zt510 head cold',
+        'zebra zt510 cut error',
         'zebra zt510 cutter jam',
         'zebra zt510 blady wydruk',
         'wymiana głowicy zt510',
@@ -40291,7 +40296,7 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
         },
         {
           question: 'Dlaczego ZT510 pokazuje RIBBON OUT mimo załadowanego ribbonu?',
-          answer: 'Fałszywy RIBBON OUT w ZT510 to częsty problem wynikający z nieprawidłowego przeprowadzenia materiału. Etykiety muszą przejść POD rolkami tancerza i prowadzącą — jeśli przejdą nad nimi, zasłonią czujnik ribbonu. Sprawdź też orientację ribbonu (matowa strona do głowicy) i ustawienie PRINT METHOD na THERMAL TRANS.'
+          answer: 'Fałszywy RIBBON OUT w ZT510 to częsty problem wynikający z nieprawidłowego przeprowadzenia materiału. Etykiety muszą przejść POD rolkami tancerza i prowadzącą — jeśli przejdą nad nimi, zasłonią czujnik ribbonu. Sprawdź też, czy farba jest na zewnątrz rolki ribbonu. Drukujesz bez ribbonu, na etykietach termicznych? Ustaw PRINT METHOD na DIRECT THERMAL.'
         },
         {
           question: 'Jak skalibrować drukarkę Zebra ZT510?',
@@ -40319,19 +40324,129 @@ Skontaktuj się z nami — jako **Autoryzowany Serwis Zebra** oferujemy:
         }
       ]
     },
+    filmy: [
+    {
+      youtubeId: '-ub8FBuU6jE',
+      tytul: 'Zebra ZT510 pokazuje RIBBON OUT, chociaż taśma jest założona',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 pokazuje „RIBBON OUT”, chociaż taśma barwiąca jest w środku. Dlaczego etykiety założone górą zasłaniają czujnik taśmy, jak poprowadzić je dołem i jak zrobić kalibrację PAUSE + CANCEL.',
+      kadr: '/wideo/zt510-ribbon-out.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „RIBBON OUT” w Zebrze ZT510, chociaż taśma jest założona (1:01).',
+    },
+    {
+      youtubeId: 'r26xfkkc2lA',
+      tytul: 'Zebra ZT510 pokazuje MEDIA OUT, chociaż etykiety są założone',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 pokazuje „MEDIA OUT”, chociaż etykiety są założone. Jak poprowadzić etykiety, ustawić górny i dolny czujnik nad etykietami albo nad otworem i zrobić kalibrację PAUSE + CANCEL.',
+      kadr: '/wideo/zt510-media-out.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „MEDIA OUT” w Zebrze ZT510, chociaż etykiety są założone (1:00).',
+    },
+    {
+      youtubeId: 'Z_EVM169jq0',
+      tytul: 'Zebra ZT510 drukuje blado: czyszczenie głowicy, DARKNESS i test FEED',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 drukuje blado. Jak wyczyścić głowicę i wałek, podnieść DARKNESS, zwolnić PRINT SPEED i znaleźć najlepsze ustawienia testem z przyciskiem FEED.',
+      kadr: '/wideo/zt510-blady-wydruk.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: blady wydruk w Zebrze ZT510, czyszczenie, DARKNESS i test FEED (0:56).',
+    },
+    {
+      youtubeId: 'Jzv4heIY7vY',
+      tytul: 'Zebra ZT510: etykiety uciekają na bok, druk jaśniejszy z jednej strony. Ustaw docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w Zebrze ZT510 uciekają na bok albo druk jest jaśniejszy z jednej strony. Jak dosunąć prowadnicę, rozstawić dwa dociski głowicy i który z nich zwiększyć.',
+      kadr: '/wideo/zt510-docisk.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: docisk głowicy w Zebrze ZT510, który docisk zwiększyć (1:00).',
+    },
+    {
+      youtubeId: 'vnGUfdNrt70',
+      tytul: 'Zebra ZT510 marszczy taśmę i zostawia szare skośne kreski na etykietach',
+      opis: 'Animowany poradnik serwis-zebry.pl: Taśma barwiąca w Zebrze ZT510 się marszczy, a na etykietach są szare skośne kreski. Jak założyć taśmę do samej ścianki, poprowadzić ją pod głowicą i ustawić DARKNESS oraz dociski.',
+      kadr: '/wideo/zt510-marszczenie-tasmy.jpg',
+      czas: 'PT1M2S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: marszczenie taśmy barwiącej w Zebrze ZT510 (1:02).',
+    },
+    {
+      youtubeId: '3YvAFVzNyts',
+      tytul: 'Zebra ZT510 staje i pokazuje PRINT HEAD OVERTEMP: głowica jest za gorąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 staje w połowie pracy i pokazuje „PRINT HEAD OVERTEMP”. Dlaczego głowica jest za gorąca, gdzie postawić drukarkę i jak ustawić PRINT SPEED i DARKNESS.',
+      kadr: '/wideo/zt510-head-over-temp.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „PRINT HEAD OVERTEMP” w Zebrze ZT510, głowica jest za gorąca (0:53).',
+    },
+    {
+      youtubeId: 'IGuBpLm31O0',
+      tytul: 'CUT ERROR w Zebrze ZT510: jak odblokować i wyczyścić gilotynę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 z gilotyną pokazuje „CUT ERROR”. Jak bezpiecznie zdjąć osłonę, wyczyścić ostrze alkoholem izopropylowym, nałożyć olej silikonowy i odblokować gilotynę.',
+      kadr: '/wideo/zt510-cut-error.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „CUT ERROR” w Zebrze ZT510, odblokowanie gilotyny (0:51).',
+    },
+    {
+      youtubeId: 'QBsf8j8OoCQ',
+      tytul: 'Zebra ZT510: białe pionowe linie na etykietach. Głowica brudna czy spalona?',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 zostawia na etykietach białe pionowe linie. Jak wyczyścić głowicę i wałek, zrobić test z przyciskiem PAUSE i poznać, kiedy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt510-biale-linie.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: białe linie w Zebrze ZT510, głowica brudna czy spalona (0:55).',
+    },
+    {
+      youtubeId: 'UQbAcwnZ-x8',
+      tytul: 'Zebra ZT510 nie ma sieci i pokazuje adres IP 0.0.0.0',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 nie ma sieci i pokazuje adres 0.0.0.0. Co mówi dioda NETWORK, jak sprawdzić kabel, DHCP i stały adres w menu NETWORK i co zmienia tryb chroniony.',
+      kadr: '/wideo/zt510-brak-sieci.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: brak sieci w Zebrze ZT510, adres 0.0.0.0 (0:53).',
+    },
+    {
+      youtubeId: 'tnz4gB2ex9k',
+      tytul: 'Zebra ZT510 pokazuje HEAD OPEN, chociaż głowica jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 pokazuje „HEAD OPEN”, chociaż głowica jest zamknięta. Co sprawdzić pod głowicą, jak obrócić dźwignię do samego końca i kiedy winny jest czujnik zamknięcia głowicy.',
+      kadr: '/wideo/zt510-head-open.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „HEAD OPEN” w Zebrze ZT510, chociaż głowica jest zamknięta (0:44).',
+    },
+    {
+      youtubeId: 'E7-9jUSkw-U',
+      tytul: 'Zebra ZT510 pokazuje HEAD COLD: głowica jest za zimna. STATUS miga na żółto',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 pokazuje „HEAD COLD”, a STATUS miga na żółto. Kiedy wystarczy drukować dalej, jakiej temperatury potrzebuje drukarka i co znaczy żółta dioda bez migania.',
+      kadr: '/wideo/zt510-head-cold.jpg',
+      czas: 'PT46S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „HEAD COLD” w Zebrze ZT510, głowica jest za zimna (0:46).',
+    },
+    {
+      youtubeId: 'XPHd9eVdIiI',
+      tytul: 'Zebra ZT510 pokazuje OUT OF MEMORY: ustaw PRINT WIDTH',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT510 pokazuje „OUT OF MEMORY”. Jak ustawić PRINT WIDTH na szerokość etykiety, odchudzić projekt i sprawdzić, gdzie program zapisuje dane.',
+      kadr: '/wideo/zt510-out-of-memory.jpg',
+      czas: 'PT42S',
+      dodano: '2026-12-22T10:00:00+01:00',
+      podpis: 'Film: „OUT OF MEMORY” w Zebrze ZT510, ustawienie PRINT WIDTH (0:42).',
+    },
+    ],
     content: `
-> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **PAPER OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **2350 zł** (głowica 300dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **Szybka odpowiedź:** **Zebra ZT510** to przemysłowa drukarka 4-calowa w atrakcyjnej cenie — idealna do magazynów i produkcji. Metalowa konstrukcja, 5 diod LED, wyświetlacz LCD. Najczęstsze problemy: **fałszywy RIBBON OUT** (źle przeprowadzony materiał), **MEDIA OUT** (kalibracja czujników), **blady wydruk** (głowica/Darkness). Koszt naprawy: od **300 zł** (mechanizm) do **2350 zł** (głowica 300dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ## TL;DR — Diagnostyka ZT510 w pigułce
 
 | Problem | Komunikat | Sam naprawisz? | Koszt serwisu |
 |---------|-----------|----------------|---------------|
 | Fałszywy brak ribbonu | RIBBON OUT | ✅ Załaduj prawidłowo | Zrobisz sam |
-| Brak etykiet | PAPER OUT | ✅ Kalibracja | Zrobisz sam |
+| Brak etykiet | MEDIA OUT | ✅ Kalibracja | Zrobisz sam |
 | Otwarta pokrywa | HEAD OPEN | ✅ Zamknij | Zrobisz sam |
-| Przegrzanie | HEAD OVER TEMP | ✅ Poczekaj | Zrobisz sam |
-| Za zimno | HEAD UNDER TEMP | ✅ Ogrzej | Zrobisz sam |
-| Zacięcie obcinacza | CUTTER JAM | ✅/❌ | 0-400 zł |
+| Przegrzanie | PRINT HEAD OVERTEMP | ✅ Poczekaj | Zrobisz sam |
+| Za zimno | HEAD COLD | ✅ Ogrzej | Zrobisz sam |
+| Zacięcie obcinacza | CUT ERROR | ✅/❌ | 0-400 zł |
 | Blady wydruk | — | ✅/❌ | 0-1900 zł |
 | Białe linie | — | ❌ Serwis | 1400-1900 zł |
 | Marszczenie ribbonu | — | ✅/❌ | 0-350 zł |
@@ -40409,17 +40524,19 @@ W stanie bezczynności pokazuje **wersję firmware** i **adres IP**. Nawigacja p
 
 | Komunikat | Przyczyna | Rozwiązanie |
 |-----------|-----------|-------------|
-| **PAPER OUT** | Brak etykiet lub błąd czujnika | Załaduj etykiety lub skalibruj |
+| **MEDIA OUT** | Brak etykiet lub błąd czujnika | Załaduj etykiety lub skalibruj |
 | **RIBBON OUT** | Brak ribbonu lub źle przeprowadzony materiał | Sprawdź ścieżkę materiału i ribbonu |
 | **HEAD OPEN** | Otwarta pokrywa / głowica | Zamknij dźwignię głowicy |
-| **HEAD OVER TEMP** | Przegrzanie głowicy | Poczekaj 5-10 min, obniż Darkness |
-| **HEAD UNDER TEMP** | Za niska temperatura | Przenieś w cieplejsze miejsce (min. 5°C) |
-| **CUTTER JAM** | Zacięcie w obcinaczu | Usuń zacięty materiał |
-| **OUT OF MEMORY** | Brak pamięci | Zmniejsz format lub wyczyść pamięć E: |
+| **PRINT HEAD OVERTEMP** | Przegrzanie głowicy | Poczekaj, aż ostygnie (druk sam ruszy), zwolnij druk, obniż Darkness |
+| **HEAD COLD** | Za niska temperatura | Przenieś w cieplejsze miejsce (min. 5°C) |
+| **CUT ERROR** | Ostrze obcinacza stanęło na drodze etykiet | Wyłącz drukarkę, odłącz kabel, usuń materiał i wyczyść ostrze |
+| **OUT OF MEMORY** | Brak pamięci | Ustaw PRINT WIDTH na szerokość etykiety, zmniejsz format |
 
 ---
 
 ## Najczęstsze problemy ZT510
+
+Pod opisami usterek są krótkie filmy. Wszystkie znajdziesz też na playliście [Zebra ZT510: usterki i naprawa](https://www.youtube.com/playlist?list=PLVhA_FvmtwIU).
 
 ### 1. Fałszywy "RIBBON OUT" — najczęstszy problem ZT510
 
@@ -40441,16 +40558,18 @@ W stanie bezczynności pokazuje **wersję firmware** i **adres IP**. Nawigacja p
 5. Zamknij głowicę
 
 **Inne przyczyny RIBBON OUT:**
-- Ribbon załadowany matową stroną do góry (powinien być do dołu/głowicy)
-- PRINT METHOD ustawiony na DIRECT THERMAL zamiast THERMAL TRANS
+- Ribbon z farbą nawiniętą do środka (ZT510 wymaga ribbonu z farbą na zewnątrz rolki)
+- Drukujesz bez ribbonu, na etykietach termicznych, a PRINT METHOD stoi na THERMAL TRANS (ustaw DIRECT THERMAL)
 - Ribbon za wąski (musi być szerszy niż materiał)
 - Brudny czujnik ribbonu — wyczyść sprężonym powietrzem
+
+{{film:-ub8FBuU6jE}}
 
 [Błąd Ribbon Out — szczegółowy poradnik](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
 
 ---
 
-### 2. Błąd "PAPER OUT" mimo załadowanych etykiet
+### 2. Błąd "MEDIA OUT" mimo załadowanych etykiet
 
 **Rozwiązanie — kalibracja (z oficjalnej instrukcji Zebra):**
 
@@ -40476,6 +40595,8 @@ Przytrzymaj **PAUSE + CANCEL** przez **2 sekundy**
 | Z czarnym znacznikiem | MARK | Refleksyjny |
 | Ciągłe | CONTINUOUS | — |
 
+{{film:r26xfkkc2lA}}
+
 [Kalibracja drukarki Zebra — szczegółowy poradnik](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
 
 ---
@@ -40488,7 +40609,7 @@ Przytrzymaj **PAUSE + CANCEL** przez **2 sekundy**
 | 2 | Zwiększ Darkness (SETTINGS > DARKNESS, zakres 0-30) | ✅ Tak |
 | 3 | Zmniejsz prędkość druku (SETTINGS > PRINT SPEED) | ✅ Tak |
 | 4 | Sprawdź typ ribbona (wax/wax-resin/resin) | ✅ Tak |
-| 5 | Regulacja docisku głowicy (toggle + pokrętła) | ✅ Tak |
+| 5 | Regulacja docisku głowicy (dwa dociski nad głowicą) | ✅ Tak |
 | 6 | Test optymalnej ciemności: przytrzymaj **FEED** podczas włączania | ✅ Tak |
 | 7 | Wymień głowicę | ❌ Serwis |
 
@@ -40498,12 +40619,20 @@ ZT510 ma wbudowaną funkcję testową — przytrzymaj przycisk **FEED** podczas 
 
 > **Wskazówka:** Najciemniejsze ustawienie nie zawsze jest najlepsze — zbyt wysoki Darkness powoduje rozlewanie się kodu kreskowego i przegrzewanie głowicy.
 
+{{film:Z_EVM169jq0}}
+
 ### Regulacja docisku głowicy
 
-ZT510 ma **toggle position** (przód/tył) i **pokrętła docisku** (wewnętrzne/zewnętrzne):
+Nad głowicą są **dwa dociski**: wewnętrzny (przy ściance) i zewnętrzny. Rozstaw je równo na szerokości etykiet, a potem zwiększ właściwy:
 
 - Materiał przesuwa się w **lewo** → zwiększ docisk **zewnętrzny**
 - Materiał przesuwa się w **prawo** → zwiększ docisk **wewnętrzny**
+- Druk jaśniejszy po **lewej** → zwiększ docisk **wewnętrzny**
+- Druk jaśniejszy po **prawej** → zwiększ docisk **zewnętrzny**
+
+Ustawienie zablokuj górną nakrętką. Docisk ma być najmniejszy, przy którym druk jest wyraźny.
+
+{{film:Jzv4heIY7vY}}
 
 [Blady wydruk — przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
 
@@ -40515,28 +40644,33 @@ ZT510 ma **toggle position** (przód/tył) i **pokrętła docisku** (wewnętrzne
 |-----------|-------------|
 | Zbyt luźny ribbon | Naprężyj na górnym wrzecionie — obróć w kierunku nawijania |
 | Ribbon nierówno załadowany | Wyjmij i załaduj ponownie — ribbon z tyłu pod głowicą |
-| Niewłaściwy docisk | Wyrównaj pokrętła docisku |
+| Niewłaściwy docisk | Wyrównaj oba dociski głowicy |
 | Ribbon za wąski | Użyj ribbonu szerszego niż materiał |
-| Toggle w złej pozycji | Przesuń toggle do przodu/tyłu i przetestuj |
+| Dociski źle rozstawione | Rozstaw oba dociski równo na szerokości etykiet |
+| Za gorąca głowica | Obniż Darkness (SETTINGS > DARKNESS) |
 | Brak lidera ribbonu | Przyklej 10-15 cm materiału do końca ribbonu jako lider |
 
 > **Wskazówka z manuala:** Jeśli ribbon nie ma papierowego lidera — oderwij 10-15 cm materiału, odklej etykietę i przyklej pusty podkład do końca ribbonu. To stabilizuje nawinięcie.
 
+{{film:vnGUfdNrt70}}
+
 ---
 
-### 5. Przegrzanie głowicy (HEAD OVER TEMP)
+### 5. Przegrzanie głowicy (PRINT HEAD OVERTEMP)
 
-1. **Poczekaj 5-10 minut** na ostygnięcie
+1. **Poczekaj, aż głowica ostygnie.** Drukarka sama wznowi druk. Nie dotykaj głowicy, bo może poparzyć
 2. **Obniż Darkness** (SETTINGS > DARKNESS)
-3. **Zwiększ prędkość druku** — szybszy druk = mniej ciepła
+3. **Zwolnij druk** (SETTINGS > PRINT SPEED, mniejsza liczba)
 4. **Sprawdź wentylację** — nie kładź niczego na drukarce
 5. **Temperatura otoczenia** — ZT510 pracuje w 5-40°C (TT), 0-40°C (DT)
 
 > **Uwaga z manuala:** Nie stawiaj drukarki na materiałach tłumiących (pianka, tkanina) — ogranicza to przepływ powietrza.
 
+{{film:3YvAFVzNyts}}
+
 ---
 
-### 6. Zacięcie obcinacza (CUTTER JAM)
+### 6. Zacięcie obcinacza (CUT ERROR)
 
 1. **Wyłącz drukarkę i odłącz zasilanie**
 2. Zdejmij osłonę obcinacza
@@ -40547,18 +40681,22 @@ ZT510 ma **toggle position** (przód/tył) i **pokrętła docisku** (wewnętrzne
 
 > **Ostrzeżenie:** Ostrze obcinacza jest OSTRE! Nie dotykaj palcami.
 
+{{film:IGuBpLm31O0}}
+
 ---
 
 ### 7. Białe pionowe linie na wydruku
 
-Białe linie = **uszkodzone elementy grzewcze głowicy**. Wymiana konieczna.
+Biała linia to punkt głowicy, który nie grzeje. Czasem jest tylko brudny, dlatego zacznij od czyszczenia. Puste pasy zostawia też pomarszczony ribbon.
 
-**Przed wymianą:**
+**Przed wymianą głowicy:**
 1. Wyczyść głowicę alkoholem IPA 99,7%
 2. Powtórz 2-3 razy
 3. Poczekaj 2 minuty na wyschnięcie
 
-Linie pozostają → **wymiana głowicy w serwisie**.
+Linie pozostają zawsze w tym samym miejscu → **wymiana głowicy w serwisie**.
+
+{{film:QBsf8j8OoCQ}}
 
 > [Zgłoś drukarkę do wymiany głowicy →](/#formularz)
 
@@ -40592,7 +40730,47 @@ Drukarki ZT510 sprzedawane w regionie EMEA od **1 sierpnia 2025** wymagają konf
 
 > To wymóg europejskiej dyrektywy radiowej (Radio Equipment Directive). Bez hasła drukarka nie pozwoli na konfigurację Wi-Fi.
 
+{{film:UQbAcwnZ-x8}}
+
 [Konfiguracja Ethernet — poradnik](/blog/konfiguracja-drukarki-zebra-ethernet-siec)
+
+---
+
+### 9. Komunikat HEAD OPEN mimo zamkniętej głowicy
+
+STATUS świeci na czerwono, a PAUSE na żółto. Drukarka uważa, że głowica jest otwarta.
+
+1. Podnieś pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca
+2. Sprawdź, czy nic nie leży pod głowicą. Wyjmij pogięte etykiety i wygładź ribbon
+3. Obróć dźwignię w dół, do samego końca. Ma zablokować głowicę
+4. Naciśnij **PAUSE** i drukuj dalej
+
+Komunikat nie znika? Nie działa czujnik zamknięcia głowicy. Wymienisz go w serwisie.
+
+{{film:tnz4gB2ex9k}}
+
+---
+
+### 10. Za zimna głowica (HEAD COLD)
+
+**STATUS miga na żółto:** drukuj dalej, głowica nagrzeje się w trakcie pracy. Komunikat zostaje? Przenieś drukarkę w cieplejsze miejsce. Z ribbonem potrzebuje co najmniej 5°C, bez ribbonu 0°C.
+
+**STATUS świeci na żółto bez migania**, a ekran pokazuje HEAD COLD albo THERMISTOR: winny jest kabel głowicy albo jej czujnik temperatury. Nie dotykaj głowicy, może być bardzo gorąca. To naprawa w serwisie.
+
+{{film:E7-9jUSkw-U}}
+
+---
+
+### 11. Brak pamięci (OUT OF MEMORY)
+
+Drugi wiersz ekranu mówi, czego drukarka nie zmieściła: grafiki, formatu, bitmapy albo czcionki.
+
+1. Ustaw **SETTINGS > PRINT WIDTH** na szerokość etykiety. Domyślnie obejmuje całą głowicę i zajmuje pamięć
+2. Odchudź projekt: mniej dużych grafik i czcionek
+3. Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma, na przykład na karcie
+4. Wyślij etykietę jeszcze raz
+
+{{film:XPHd9eVdIiI}}
 
 ---
 
