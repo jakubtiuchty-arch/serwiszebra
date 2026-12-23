@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT510 pokazuje komunikat „RIBBON OUT”, chociaż taśma barwiąca jest w środku? W tym modelu najczęściej winne są etykiety założone górą: zasłaniają wtedy czujnik taśmy i drukarka zgłasza fałszywy brak taśmy.
 
 Co zrobić po kolei:

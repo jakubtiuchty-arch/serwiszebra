@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twojej drukarki Zebra ZT111 nie widać w sieci? Spójrz na ostatnią diodę, NETWORK.
 
 NETWORK nie świeci – drukarka nie czuje kabla:

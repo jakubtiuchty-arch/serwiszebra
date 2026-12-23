@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT111 nie widzi etykiet, chociaż rolka jest w środku? Poznasz to po dwóch czerwonych diodach: STATUS i SUPPLIES świecą bez przerwy. Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez czujnik.
 
 Co zrobić po kolei:

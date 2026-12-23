@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy w twojej drukarce Zebra ZT111 miga czerwona dioda, chociaż taśma barwiąca jest w środku? Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.
 
 Co zrobić po kolei:

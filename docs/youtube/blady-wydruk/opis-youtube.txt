@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Blady wydruk w drukarce Zebra ma 5 głównych przyczyn: za niskie Darkness albo za wysoką prędkość druku (Speed) w sterowniku ZDesigner, źle dobraną lub odwrotnie założoną taśmę barwiącą (Wax / Wax-Resin / Resin), zabrudzoną głowicę (czyszczenie alkoholem IPA 99%), zużyty wałek dociskowy (platen roller) albo nieoryginalny zasilacz w drukarkach biurkowych (GK420: oryginał 24 V / 60 W, ZD411 / ZD421 / ZD621: 24 V). Skala Darkness w drukarkach Zebra ma zakres 0–30.
 
 🛒 Oryginalne części Zebra w naszym sklepie:

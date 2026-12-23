@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Aby skalibrować drukarkę Zebra GK420d, GK420t, GX420 lub GC420, poczekaj na stałe zielone światło diody, przytrzymaj przycisk FEED i puść go dokładnie po dwóch mignięciach. Uwaga: puszczenie przycisku po 4 mignięciach przywraca ustawienia fabryczne, a 7 mignięć uruchamia pełną kalibrację ręczną dla trudnych etykiet.
 
 📖 Pełny poradnik kalibracji Zebra z tabelą modeli i komendami ZPL:

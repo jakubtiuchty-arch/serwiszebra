@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT510 pokazuje komunikat „MEDIA OUT”, a etykiety są założone? Drukarka ich nie widzi. Zwykle czujnik stoi obok etykiet albo etykiety idą złą drogą.
 
 Co zrobić po kolei:

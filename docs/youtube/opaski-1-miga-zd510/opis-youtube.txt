@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Drukarka opasek Zebra ZD510-HC miga na pomarańczowo i nie drukuje? Gdy miga i pierścień wokół przycisków, i mała dioda nad nim, kłopot jest z kasetą. Najpierw sprawdź, czy są w niej opaski, potem wyczyść złote styki.
 
 Co zrobić po kolei:

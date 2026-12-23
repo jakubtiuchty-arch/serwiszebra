@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT421 pokazuje komunikat „Media Out”, chociaż etykiety są założone? W tej drukarce czujnik etykiet można przesuwać. Gdy stoi obok etykiet, drukarka ich nie widzi i zgłasza ich brak.
 
 Co zrobić po kolei:

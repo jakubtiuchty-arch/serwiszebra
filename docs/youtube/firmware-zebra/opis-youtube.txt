@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Aby zaktualizować firmware drukarki Zebra, sprawdź obecną wersję (etykieta konfiguracyjna albo polecenie ! U1 getvar "appl.name"), pobierz plik firmware dokładnie pod swój model — każda seria ma własną gałąź, np. ZD421/ZD621 – V93, ZD420/ZD620 – V84, ZT411 – V92 — i zapisz ustawienia do pliku w Zebra Setup Utilities. Potem wyślij rozpakowany plik .zpl przez Zebra Setup Utilities (Open Printer Tools → Action → Send file), program ZDownloader, pendrive w porcie USB Host (folder Zebra/appl, system plików FAT) albo przez FTP. W drukarkach kupionych w UE od sierpnia 2025 (Link-OS 7.4.2, tryb chroniony) najpierw zezwól na aktualizację w Zebra Nucleus Connector. Podczas wgrywania nie wyłączaj drukarki, a po restarcie skalibruj czujnik.
 
 📥 Narzędzia i firmware:

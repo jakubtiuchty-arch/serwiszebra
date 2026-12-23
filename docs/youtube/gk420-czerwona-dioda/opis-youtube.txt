@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 W drukarce Zebra GK420d, GK420t, GX420d i GX420t migająca czerwona dioda oznacza, że drukarka się zatrzymała: skończyły się etykiety, w GK420t skończyła się taśma barwiąca albo pokrywa nie jest domknięta. Migająca pomarańczowa to przegrzana głowica, ciągła pomarańczowa dłużej niż ok. 10 s po włączeniu – nieudany test startowy albo błąd pamięci, a sekwencje kolorów (zielona i czerwona na przemian, czerwona-czerwona-zielona) oznaczają naprawę w serwisie. Znaczenia według instrukcji Zebra GK420d / GK420t.
 
 🛒 Oryginalne części do Zebra GK420 w naszym sklepie:

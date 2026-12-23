@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Drukarka Zebra nie drukuje albo drukuje puste etykiety? Oto 7 najczęstszych przyczyn, od najczęstszej: taśma barwiąca (35% przypadków), kalibracja czujnika (25%), głowica (15%), sterowniki (10%), format etykiety (10%), kod ZPL lub aplikacja (3%) oraz zasilanie i kable (2%). Taśma i kalibracja to 60% usterek — sprawdź je najpierw.
 
 🧪 Testowy kod ZPL (wyślij np. z Zebra Setup Utilities):

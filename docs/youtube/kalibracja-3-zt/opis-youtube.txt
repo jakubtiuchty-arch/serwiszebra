@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Aby skalibrować drukarkę Zebra ZT411, ZT421, ZT610 lub ZT620 z ekranem dotykowym, wybierz Menu → Print → Sensors → Manual Calibration → Start Calibration i postępuj według poleceń na ekranie: otwórz głowicę, ustaw etykietę nad czujnikiem, zamknij głowicę i zatwierdzaj kolejne kroki przyciskiem Next. Na koniec naciśnij PAUSE, a potem raz FEED — powinna wysunąć się dokładnie jedna etykieta.
 
 📖 Pełny poradnik kalibracji Zebra z tabelą modeli i komendami ZPL:

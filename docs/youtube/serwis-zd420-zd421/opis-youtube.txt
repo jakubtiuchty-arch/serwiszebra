@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Najczęstsze awarie drukarek Zebra ZD420 i ZD421: drukarka nie widzi etykiet (kalibracja PAUSE + CANCEL 2 s), błąd Ribbon Out mimo założonej taśmy, blady wydruk, pionowe białe linie (zużyta głowica) i czerwona dioda przy otwartej głowicy. Raport konfiguracji: FEED + CANCEL 2 s. Reset do ustawień fabrycznych: PAUSE + FEED przytrzymane przy włączaniu zasilania (ustawienia sieci zostają). Głowice i wałki ZD420 i ZD421 nie są wymienne, a wersje d, t i c mają osobne części. Zebra zakończyła wsparcie serwisowe ZD420 w Europie 29.11.2024.
 
 🔧 AUTORYZOWANY SERWIS DRUKAREK ZEBRA ZD420 / ZD421:

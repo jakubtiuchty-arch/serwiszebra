@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT421 RFID drukuje „VOID” na każdej etykiecie? To znaczy, że drukarka nie zapisała chipa w etykiecie i oznacza ją jako nieudaną.
 
 Co zrobić po kolei:

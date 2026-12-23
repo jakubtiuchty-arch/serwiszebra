@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT510 z gilotyną pokazuje komunikat „CUT ERROR”? Ostrze stanęło na drodze etykiet. STATUS świeci na czerwono, a PAUSE na żółto.
 
 ⚠️ Zanim zaczniesz, wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre. Nie dotykaj go palcami.

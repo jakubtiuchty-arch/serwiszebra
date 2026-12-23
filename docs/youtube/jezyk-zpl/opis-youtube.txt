@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Język ZPL (Zebra Programming Language) pozwala generować etykiety z tekstem, ramkami, kodami kreskowymi (Code 128, Code 39, EAN-13) i QR bezpośrednio z kodu w systemach ERP/WMS. Każda etykieta ZPL zaczyna się od ^XA, kończy ^XZ, a poszczególne pola definiuje się przez ^FO (pozycja w punktach: 203 dpi = 8 pkt/mm), ^A0 (czcionka), ^FD (dane) oraz ^FS (koniec pola).
 
 📖 Pełny poradnik ZPL z gotowymi przykładami do skopiowania (etykieta adresowa, magazynowa, QR, szablony):

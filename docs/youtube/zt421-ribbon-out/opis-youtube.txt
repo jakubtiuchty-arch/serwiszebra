@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT421 pokazuje komunikat „Ribbon Out”, chociaż taśma barwiąca jest w środku? Ten komunikat znaczy: brak taśmy. Czujnik po prostu jej nie widzi.
 
 Co zrobić po kolei:

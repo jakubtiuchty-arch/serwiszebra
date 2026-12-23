@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT111 świeci naraz na czerwono i na żółto? Czerwony STATUS i żółta PAUSE znaczą, że głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.
 
 Co zrobić po kolei:

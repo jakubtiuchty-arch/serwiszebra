@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz skaner do naprawy
+
 Gdy skaner kodów kreskowych Zebra nie skanuje, przyczyną jest najczęściej luźny kabel (4 długie, niskie piknięcia i czerwona dioda to błąd transmisji), brudne okienko, skaner 1D (seria LS i LI) przy kodzie QR, wyłączona symbologia, zły tryb USB zamiast klawiatury (USB Keyboard HID), brak Entera po kodzie, inny układ klawiatury niż w Windows, rozłączający się Bluetooth albo błędna konfiguracja, którą usuwa kod Set Factory Defaults z instrukcji skanera.
 
 🔧 AUTORYZOWANY SERWIS SKANERÓW ZEBRA:

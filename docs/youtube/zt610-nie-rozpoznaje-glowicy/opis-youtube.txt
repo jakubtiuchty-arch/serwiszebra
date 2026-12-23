@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT610 pokazuje komunikat „Head Identification Failed”? Drukarka nie rozpoznaje głowicy. Diody STATUS, PAUSE i DATA świecą wtedy na czerwono.
 
 Co zrobić po kolei:

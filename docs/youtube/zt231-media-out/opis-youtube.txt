@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT231 świeci na czerwono i pokazuje „Media Out”, chociaż rolka jest w środku? Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez czujnik etykiet, dlatego źle włożona taśma wygląda dla niej jak pusta drukarka.
 
 Co zrobić po kolei:

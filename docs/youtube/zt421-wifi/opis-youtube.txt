@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT421 nie łączy się z Wi-Fi? Popatrz na diodę NETWORK. Pokazuje, na którym etapie drukarka utknęła.
 
 Co znaczy dioda NETWORK:

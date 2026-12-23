@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT111 nie drukuje i świeci na czerwono? Czerwony STATUS znaczy tylko: stop. Powód pokazuje druga zapalona dioda.
 
 Co znaczą diody:

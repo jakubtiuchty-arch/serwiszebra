@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Aby zainstalować sterowniki Zebra w Windows 11, pobierz ZDesigner v10 (dla drukarek Link-OS: seria ZD, ZT, ZQ) albo ZDesigner v5 (dla starszych drukarek sprzed Link-OS: GK420d/t, GC420d/t, GX420, GT800, LP 2844, TLP 2844 — v10 ich nie obsługuje). Wypakuj archiwum i uruchom instalator jako administrator, na końcu zostaw włączony kreator instalacji drukarki (Install Printer Driver → USB Port albo Network Port). Jeśli drukarka przestała działać po aktualizacji Windows 11 albo pokazuje „Sterownik jest niedostępny” (Driver unavailable), usuń stare wpisy w Menedżerze urządzeń (Pokaż ukryte urządzenia) i pakiety oem*.inf poleceniem pnputil, a potem zainstaluj sterownik od nowa.
 
 📥 Sterowniki Zebra do pobrania z serwis-zebry.pl:

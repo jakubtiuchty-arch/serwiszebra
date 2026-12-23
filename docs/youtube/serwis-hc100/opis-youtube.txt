@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Siedem najczęstszych usterek drukarki opasek Zebra HC100 w jednym filmie: miga na pomarańczowo, kaseta nie wychodzi, opaska wystaje, wydruk jest blady, początek tekstu ucięty, światło wiruje albo świeci bez przerwy. Stan drukarki pokazuje pierścień wokół przycisków i mała dioda nad nim. Gdy migają oba, kłopot jest z kasetą: sprawdź okienko z boku, potem wyczyść złote styki. Kaseta nie wychodzi? Wyłącz i włącz drukarkę, a w ostateczności przytrzymaj EJECT przez 6 sekund, aż pierścień zacznie migać na żółto. Wszystkie kroki według instrukcji Zebry (HC100 User Guide).
 
 Co znaczą światła HC100:

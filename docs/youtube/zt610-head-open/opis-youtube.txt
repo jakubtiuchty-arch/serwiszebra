@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT610 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta? Ten komunikat znaczy: głowica jest otwarta. STATUS świeci wtedy na czerwono, a PAUSE na żółto.
 
 Co zrobić po kolei:

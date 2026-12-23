@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT510 nie ma sieci, a zamiast adresu pokazuje same zera? Drukarka nie dostała adresu. Adres widać na ekranie, pod wersją oprogramowania.
 
 Dioda NETWORK nie świeci – drukarka nie widzi kabla:

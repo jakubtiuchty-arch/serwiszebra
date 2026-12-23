@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT231 pokazuje „Head Identification Failed”? Drukarka nie rozpoznaje głowicy. Uważa, że to nie jest część Zebry.
 
 Co zrobić po kolei:

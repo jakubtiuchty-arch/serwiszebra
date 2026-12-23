@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Na opasce z drukarki Zebra ZD510-HC brakuje początku tekstu? To nie usterka. Pierwsze 2,5 cm opaski zawsze zostaje puste, bo ten odcinek jest już przed głowicą, a drukarka nie cofa opaski.
 
 Co zmienić w projekcie opaski:

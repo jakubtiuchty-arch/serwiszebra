@@ -1,3 +1,5 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
 Czy twoja Zebra ZT421 pokazuje „Head Open”, chociaż głowica jest zamknięta? Ten komunikat znaczy, że głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.
 
 Co zrobić po kolei:
