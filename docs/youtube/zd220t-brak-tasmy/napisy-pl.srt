@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,499
+Czy w twojej drukarce Zebra ZD220t skończyła się taśma barwiąca,
+
+2
+00:00:04,549 --> 00:00:06,276
+a dioda miga na czerwono?
+
+3
+00:00:07,300 --> 00:00:08,753
+Koniec taśmy jest srebrny.
+
+4
+00:00:08,803 --> 00:00:10,835
+Drukarka go widzi i zatrzymuje druk.
+
+5
+00:00:11,800 --> 00:00:14,181
+Nie wyłączaj jej, bo stracisz zaczęty wydruk.
+
+6
+00:00:14,231 --> 00:00:16,504
+Pociągnij żółte zatrzaski i otwórz pokrywę.
+
+7
+00:00:17,300 --> 00:00:18,765
+Zdejmij pełną rolkę z góry.
+
+8
+00:00:18,815 --> 00:00:21,122
+Na jej miejsce przełóż pustą gilzę z dołu.
+
+9
+00:00:21,800 --> 00:00:23,055
+Nową taśmę załóż na dół.
+
+10
+00:00:23,105 --> 00:00:26,645
+Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.
+
+11
+00:00:27,300 --> 00:00:30,356
+Przeprowadź taśmę przed głowicą i przyklej ją do górnej gilzy.
+
+12
+00:00:31,300 --> 00:00:34,007
+Obróć górne pokrętło do tyłu, aż taśma będzie napięta.
+
+13
+00:00:34,800 --> 00:00:37,644
+Zamknij pokrywę i raz naciśnij przycisk ze strzałką.
+
+14
+00:00:37,694 --> 00:00:39,036
+Drukarka dokończy wydruk.
+
+15
+00:00:39,800 --> 00:00:41,639
+Drukujesz na etykietach termicznych?
+
+16
+00:00:41,689 --> 00:00:44,210
+Wyjmij taśmę i ustaw w sterowniku druk termiczny.
+
+17
+00:00:44,800 --> 00:00:47,077
+Taśma jest nowa, a dioda dalej miga?
+
+18
+00:00:47,127 --> 00:00:48,888
+Czujnik może być uszkodzony.
+
+19
+00:00:48,938 --> 00:00:51,086
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:51,136 --> 00:00:52,314
+Link masz w opisie.

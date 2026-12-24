@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy dioda w twojej drukarce Zebra ZD230t miga dwa razy na czerwono i raz na zielono? To poważny błąd. Głowica jest mocno przegrzana albo zepsuła się głowica lub silnik.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez pięć sekund. Poczekaj, aż dioda zgaśnie.
+2. Daj drukarce ostygnąć.
+3. Włącz ją krótkim naciśnięciem.
+4. Dioda świeci na zielono? Wydrukuj jedną etykietę na próbę.
+5. Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+⚠️ Nie dotykaj głowicy, dopóki nie ostygnie. Może poparzyć.
+
+Te same błyski wracają? Tego nie naprawisz sam. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczy: czerwony, czerwony, zielony
+0:15 Wyłącz drukarkę i daj jej ostygnąć
+0:25 Zielona dioda i próbna etykieta
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230t #drukarkaetykiet

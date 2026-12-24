@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:05,476
+Czy twoja Zebra ZD230t wysuwa etykiety, ale są całkiem puste?
+
+2
+00:00:06,300 --> 00:00:07,625
+Zacznij od taśmy barwiącej.
+
+3
+00:00:07,675 --> 00:00:09,610
+To z niej farba przechodzi na etykietę.
+
+4
+00:00:10,300 --> 00:00:11,060
+Otwórz pokrywę.
+
+5
+00:00:11,110 --> 00:00:12,140
+Taśma się skończyła?
+
+6
+00:00:12,190 --> 00:00:14,679
+Nowa rolka idzie na dół, a pusta gilza na górę.
+
+7
+00:00:15,300 --> 00:00:16,840
+Taśma jest, a druku nie ma?
+
+8
+00:00:16,890 --> 00:00:18,076
+Może leżeć odwrotnie.
+
+9
+00:00:18,126 --> 00:00:20,490
+Farba ma dotykać etykiety, a nie głowicy.
+
+10
+00:00:21,300 --> 00:00:21,842
+Zrób test.
+
+11
+00:00:21,892 --> 00:00:24,567
+Połóż taśmę na kartce i zarysuj ją paznokciem.
+
+12
+00:00:24,617 --> 00:00:26,285
+Ślad zostawia strona z farbą.
+
+13
+00:00:27,300 --> 00:00:28,893
+Sprawdź sterownik w komputerze.
+
+14
+00:00:28,943 --> 00:00:31,331
+Z taśmą barwiącą druk ma być termotransferowy.
+
+15
+00:00:32,300 --> 00:00:33,514
+Masz etykiety termiczne?
+
+16
+00:00:33,564 --> 00:00:35,515
+Wyjmij taśmę i wybierz druk termiczny.
+
+17
+00:00:36,300 --> 00:00:37,907
+Zamknij pokrywę i wydrukuj test.
+
+18
+00:00:37,957 --> 00:00:41,168
+Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.
+
+19
+00:00:41,800 --> 00:00:43,123
+Na etykiecie są napisy?
+
+20
+00:00:43,173 --> 00:00:43,541
+Gotowe.
+
+21
+00:00:44,300 --> 00:00:45,522
+Test też jest pusty?
+
+22
+00:00:45,572 --> 00:00:47,812
+Nie działa głowica albo elektronika.
+
+23
+00:00:47,862 --> 00:00:49,974
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:50,024 --> 00:00:51,183
+Link masz w opisie.

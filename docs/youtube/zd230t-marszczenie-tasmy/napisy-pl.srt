@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,305
+Czy taśma barwiąca w twojej drukarce Zebra ZD230t marszczy się?
+
+2
+00:00:04,355 --> 00:00:07,070
+Na etykietach widać wtedy ukośne kreski.
+
+3
+00:00:07,800 --> 00:00:09,945
+W zmarszczce farba nie dotyka etykiety.
+
+4
+00:00:09,995 --> 00:00:11,465
+Zostaje po niej jasny ślad.
+
+5
+00:00:12,300 --> 00:00:16,751
+Otwórz pokrywę i obróć górne pokrętło do tyłu, aż taśma będzie gładka i napięta.
+
+6
+00:00:17,800 --> 00:00:18,791
+Dalej się marszczy?
+
+7
+00:00:18,841 --> 00:00:21,146
+Wyjmij taśmę i obejrzyj wycięcia w gilzach.
+
+8
+00:00:21,196 --> 00:00:23,009
+Wytarte ślizgają się na trzpieniu.
+
+9
+00:00:23,800 --> 00:00:27,979
+Pusta gilza na górze musi mieć taką samą średnicę w środku jak gilza nowej taśmy.
+
+10
+00:00:28,800 --> 00:00:30,697
+Taśma ma być szersza niż etykiety.
+
+11
+00:00:30,747 --> 00:00:33,103
+Załóż ją prosto: prawa strona, potem lewa.
+
+12
+00:00:33,800 --> 00:00:36,205
+Zamknij pokrywę i naciśnij przycisk ze strzałką.
+
+13
+00:00:36,255 --> 00:00:38,659
+Po dwudziestu centymetrach taśma się wyprostuje.
+
+14
+00:00:39,300 --> 00:00:40,300
+Kreski zniknęły?
+
+15
+00:00:40,350 --> 00:00:40,759
+Gotowe.
+
+16
+00:00:41,800 --> 00:00:42,959
+Dalej się marszczy?
+
+17
+00:00:43,009 --> 00:00:44,932
+Głowica może dociskać nierówno.
+
+18
+00:00:44,982 --> 00:00:47,095
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:47,145 --> 00:00:48,304
+Link masz w opisie.

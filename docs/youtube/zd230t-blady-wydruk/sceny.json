@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD230t drukuje blado, a kody ledwo widać?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.539,
+      "do": 6.0,
+      "wolno": [
+        [
+          1.03,
+          3.807
+        ]
+      ]
+    },
+    {
+      "tekst": "Zacznij od głowicy. Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.708,
+      "do": 11.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz. Potem odczekaj minutę.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.431,
+      "do": 16.0
+    },
+    {
+      "tekst": "Czyść głowicę co pięć rolek etykiet.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 18.245,
+      "do": 18.5
+    },
+    {
+      "tekst": "Dalej blado? W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 23.4,
+      "do": 24.0
+    },
+    {
+      "tekst": "Sprawdź też taśmę barwiącą. Musi pasować do etykiet. Inna farba trzyma się papieru, a inna folii.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 29.607,
+      "do": 30.0
+    },
+    {
+      "tekst": "Obejrzyj zasilacz. Ma być ten, który był z drukarką. Inny może być za słaby.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 34.424,
+      "do": 35.0
+    },
+    {
+      "tekst": "Kreski są czarne i równe? Gotowe. Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 40.154,
+      "do": 40.5
+    },
+    {
+      "tekst": "Dalej blado? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 46.989,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

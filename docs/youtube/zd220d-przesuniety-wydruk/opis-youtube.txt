@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZD220d wydruk przesuwa się i wchodzi na następną etykietę? Winna jest zwykle jedna z trzech rzeczy: rolka, czujnik albo wałek.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i dosuń prowadnice do rolki, ale jej nie ściskaj.
+2. Ustaw czujnik. Przy przerwach między etykietami na środku, przy czarnym znaczniku dokładnie pod nim.
+3. Wyczyść wałek patyczkiem z alkoholem izopropylowym. Brudny się ślizga, a wydruk jest ściśnięty.
+4. Zamknij pokrywę. Skalibruj drukarkę: przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.
+5. Sprawdź rozmiar etykiety w sterowniku. Ma być taki jak na rolce.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej się przesuwa? Wałek może być zużyty. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Trzy przyczyny przesuniętego wydruku
+0:11 Prowadnice i czujnik
+0:21 Czyszczenie wałka i kalibracja
+0:34 Rozmiar etykiety. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD220d #drukarkaetykiet

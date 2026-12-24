@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230d pomija co drugą etykietę? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i znajdź czujnik, mały żółty suwak. Przy etykietach z przerwami ma stać na środku.
+2. Zamknij pokrywę, aż klikną oba zatrzaski.
+3. Skalibruj drukarkę: przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.
+4. Drukarka wysuwa etykiety i mierzy przerwy między nimi.
+5. Sprawdź wysokość etykiety w sterowniku. Ma być taka jak na rolce.
+
+⚠️ Nie trzymaj przycisku dłużej. Po trzech kolejnych mignięciach wracają ustawienia fabryczne.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego drukuje co drugą etykietę. Czujnik na środku
+0:18 Kalibracja przyciskiem ze strzałką
+0:31 Wysokość etykiety w sterowniku. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230d #drukarkaetykiet

@@ -1,0 +1,90 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy komputer nie widzi twojej drukarki Zebra ZD220t, podłączonej kablem USB?",
+      "od": 0.0,
+      "wolno": [
+        [
+          2.47,
+          4.94
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.862,
+      "do": 6.5
+    },
+    {
+      "tekst": "Zacznij od kabla. Wciśnij go do końca z obu stron: w drukarkę i w komputer.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 11.16,
+      "do": 11.5
+    },
+    {
+      "tekst": "Omiń rozgałęziacz i spróbuj innego kabla. Najlepiej krótkiego, do dwóch metrów.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.12,
+      "do": 16.5
+    },
+    {
+      "tekst": "Dalej nic? Winny bywa sterownik. Ważna jest kolejność: najpierw sterownik, potem drukarka.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 22.256,
+      "do": 22.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i odłącz kabel USB.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 25.184,
+      "do": 25.5
+    },
+    {
+      "tekst": "Zainstaluj na komputerze program Zebra Setup Utilities. Znajdziesz go na naszej stronie, w zakładce Sterowniki.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.368,
+      "do": 31.0
+    },
+    {
+      "tekst": "Teraz podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 35.14,
+      "do": 35.5
+    },
+    {
+      "tekst": "Nie ma jej? Kliknij instalację nowej drukarki. Wybierz swój model i port USB.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.552,
+      "do": 41.0
+    },
+    {
+      "tekst": "Wydrukuj etykietę testową. Dioda miga na zielono? Dane dochodzą do drukarki.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 45.572,
+      "do": 46.0
+    },
+    {
+      "tekst": "Etykieta wyszła? Gotowe.",
+      "od": 46.0,
+      "tekstOd": 46.3,
+      "tekstDo": 47.828,
+      "do": 48.5
+    },
+    {
+      "tekst": "Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 48.5,
+      "tekstOd": 48.8,
+      "tekstDo": 55.88,
+      "do": 61.0
+    }
+  ],
+  "koniec": 61.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:05,456
+Czy twoja Zebra ZD230d wysuwa etykiety, ale są całkiem puste?
+
+2
+00:00:06,300 --> 00:00:07,777
+Ta drukarka nie używa farby.
+
+3
+00:00:07,827 --> 00:00:09,849
+Grzeje etykietę, a ona sama ciemnieje.
+
+4
+00:00:09,899 --> 00:00:11,539
+Potrzebuje etykiet termicznych.
+
+5
+00:00:12,300 --> 00:00:12,818
+Zrób test.
+
+6
+00:00:12,868 --> 00:00:15,263
+Szybko i mocno zarysuj etykietę paznokciem.
+
+7
+00:00:16,300 --> 00:00:17,250
+Jest czarny ślad?
+
+8
+00:00:17,300 --> 00:00:18,427
+Etykieta jest dobra.
+
+9
+00:00:18,477 --> 00:00:19,192
+Nie ma śladu?
+
+10
+00:00:19,242 --> 00:00:20,663
+Załóż etykiety termiczne.
+
+11
+00:00:21,300 --> 00:00:22,819
+Ślad jest, a wydruk pusty?
+
+12
+00:00:22,869 --> 00:00:24,448
+Rolka może leżeć odwrotnie.
+
+13
+00:00:24,498 --> 00:00:25,353
+Otwórz pokrywę.
+
+14
+00:00:26,300 --> 00:00:29,027
+Strona do druku ma być na górze, od strony głowicy.
+
+15
+00:00:29,077 --> 00:00:30,715
+Obróć rolkę i załóż ją od nowa.
+
+16
+00:00:31,300 --> 00:00:34,388
+Przetrzyj głowicę patyczkiem z alkoholem, od środka na zewnątrz.
+
+17
+00:00:34,438 --> 00:00:35,172
+Odczekaj minutę.
+
+18
+00:00:35,800 --> 00:00:37,373
+Zamknij pokrywę i wydrukuj test.
+
+19
+00:00:37,423 --> 00:00:40,569
+Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.
+
+20
+00:00:41,300 --> 00:00:42,633
+Na etykiecie są napisy?
+
+21
+00:00:42,683 --> 00:00:43,054
+Gotowe.
+
+22
+00:00:43,800 --> 00:00:45,033
+Test też jest pusty?
+
+23
+00:00:45,083 --> 00:00:47,343
+Nie działa głowica albo elektronika.
+
+24
+00:00:47,393 --> 00:00:49,524
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:49,574 --> 00:00:50,743
+Link masz w opisie.

@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230t jest podłączona kablem do sieci, ale komputery jej nie widzą? Zacznij od dwóch małych diod przy gnieździe z tyłu. Nie świecą? Drukarka nie widzi kabla.
+
+Co zrobić po kolei:
+1. Wciśnij kabel z obu stron, aż kliknie. Spróbuj też innego kabla i innego gniazda w routerze.
+2. Zielona świeci, a żółta miga? Kabel działa.
+3. Sprawdź adres: przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu. Wyjdzie raport z adresem drukarki.
+4. Same zera? Drukarka nie dostała adresu. W programie Zebry ustaw DHCP.
+5. Adres jest? Dodaj pod nim drukarkę w komputerze.
+
+Nie możesz zmienić ustawień? Drukarki kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną. Najpierw ustaw hasło.
+
+Sieć dalej nie działa? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dwie diody przy gnieździe i kabel sieciowy
+0:21 Raport z adresem drukarki, DHCP
+0:33 Hasło, opcje sieciowe i dodanie drukarki
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230t #drukarkaetykiet

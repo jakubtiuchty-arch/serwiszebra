@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD230t jest podłączona kablem do sieci, ale komputery jej nie widzą?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 6.302,
+      "do": 7.0,
+      "wolno": [
+        [
+          1.07,
+          3.54
+        ]
+      ]
+    },
+    {
+      "tekst": "Spójrz na dwie małe diody przy gnieździe z tyłu. Nie świecą? Drukarka nie widzi kabla.",
+      "od": 7.0,
+      "tekstOd": 7.3,
+      "tekstDo": 11.786,
+      "do": 12.0
+    },
+    {
+      "tekst": "Wciśnij kabel z obu stron, aż kliknie. Spróbuj też innego kabla i innego gniazda w routerze.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 17.109,
+      "do": 17.5
+    },
+    {
+      "tekst": "Zielona świeci, a żółta miga? Kabel działa.",
+      "od": 17.5,
+      "tekstOd": 17.8,
+      "tekstDo": 20.434,
+      "do": 21.0
+    },
+    {
+      "tekst": "Teraz adres. Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu. Wyjdzie raport z adresem drukarki.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 27.111,
+      "do": 27.5
+    },
+    {
+      "tekst": "Same zera? Drukarka nie dostała adresu. W programie Zebry ustaw DHCP.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 32.665,
+      "do": 33.0
+    },
+    {
+      "tekst": "Nie możesz zmienić ustawień? Drukarki kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną. Najpierw ustaw hasło.",
+      "od": 33.0,
+      "tekstOd": 33.3,
+      "tekstDo": 41.3,
+      "do": 41.5
+    },
+    {
+      "tekst": "Adres jest? Dodaj pod nim drukarkę w komputerze. Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 44.902,
+      "do": 45.5
+    },
+    {
+      "tekst": "Sieć dalej nie działa? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 50.813,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

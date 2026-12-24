@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:06,324
+Czy twoja Zebra ZD230d jest podłączona kablem do sieci, ale komputery jej nie widzą?
+
+2
+00:00:07,300 --> 00:00:09,813
+Spójrz na dwie małe diody przy gnieździe z tyłu.
+
+3
+00:00:09,863 --> 00:00:10,401
+Nie świecą?
+
+4
+00:00:10,451 --> 00:00:11,736
+Drukarka nie widzi kabla.
+
+5
+00:00:12,300 --> 00:00:14,258
+Wciśnij kabel z obu stron, aż kliknie.
+
+6
+00:00:14,308 --> 00:00:17,059
+Spróbuj też innego kabla i innego gniazda w routerze.
+
+7
+00:00:17,800 --> 00:00:19,569
+Zielona świeci, a żółta miga?
+
+8
+00:00:19,619 --> 00:00:20,384
+Kabel działa.
+
+9
+00:00:21,300 --> 00:00:21,890
+Teraz adres.
+
+10
+00:00:21,940 --> 00:00:25,248
+Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.
+
+11
+00:00:25,298 --> 00:00:27,061
+Wyjdzie raport z adresem drukarki.
+
+12
+00:00:27,800 --> 00:00:28,476
+Same zera?
+
+13
+00:00:28,526 --> 00:00:30,509
+Drukarka nie dostała adresu.
+
+14
+00:00:30,559 --> 00:00:32,615
+W programie Zebry ustaw DHCP.
+
+15
+00:00:33,300 --> 00:00:35,000
+Nie możesz zmienić ustawień?
+
+16
+00:00:35,050 --> 00:00:39,938
+Drukarki kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną.
+
+17
+00:00:39,988 --> 00:00:41,250
+Najpierw ustaw hasło.
+
+18
+00:00:41,800 --> 00:00:42,382
+Adres jest?
+
+19
+00:00:42,432 --> 00:00:44,450
+Dodaj pod nim drukarkę w komputerze.
+
+20
+00:00:44,500 --> 00:00:44,852
+Gotowe.
+
+21
+00:00:45,800 --> 00:00:47,220
+Sieć dalej nie działa?
+
+22
+00:00:47,270 --> 00:00:49,493
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:49,543 --> 00:00:50,763
+Link masz w opisie.

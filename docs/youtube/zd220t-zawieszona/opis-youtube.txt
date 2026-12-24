@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja drukarka Zebra ZD220t świeci na żółto i na nic nie reaguje? Drukarka się zawiesiła.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez pięć sekund, aż zgaśnie.
+2. Nie gaśnie? Wyjmij kabel zasilania, poczekaj chwilę i podłącz go z powrotem.
+3. Włącz drukarkę krótkim naciśnięciem.
+4. Zawiesza się znowu? Przywróć ustawienia fabryczne. Przytrzymaj przycisk ze strzałką. Dioda mignie raz, potem dwa razy, a na końcu trzy razy. Dopiero wtedy puść.
+5. Skalibruj etykiety od nowa, bo to kasuje twoje ustawienia.
+6. Nie pomogło? Wgraj oprogramowanie drukarki jeszcze raz, programem Zebra Setup Utilities. Znajdziesz go na naszej stronie, w zakładce Sterowniki: https://www.serwis-zebry.pl/sterowniki
+Plik oprogramowania musi być do ZD220 i ZD230 (wersja V89).
+
+Dalej się zawiesza? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka nie reaguje: wyłączenie i kabel zasilania
+0:18 Ustawienia fabryczne
+0:32 Oprogramowanie drukarki. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD220t #drukarkaetykiet

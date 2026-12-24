@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,384
+Czy twoja Zebra ZD230d stanęła w połowie pracy i miga na żółto?
+
+2
+00:00:06,300 --> 00:00:07,442
+Głowica jest za gorąca.
+
+3
+00:00:07,492 --> 00:00:09,462
+Drukarka zrobiła przerwę, żeby ostygła.
+
+4
+00:00:10,300 --> 00:00:11,158
+Nic nie wyłączaj.
+
+5
+00:00:11,208 --> 00:00:13,723
+Gdy głowica ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:14,300 --> 00:00:16,460
+Nie dotykaj teraz głowicy, bo może poparzyć.
+
+7
+00:00:17,300 --> 00:00:18,277
+Dzieje się to często?
+
+8
+00:00:18,327 --> 00:00:19,892
+Podziel duże zadania na mniejsze.
+
+9
+00:00:20,800 --> 00:00:21,898
+Odsuń drukarkę od słońca.
+
+10
+00:00:21,948 --> 00:00:24,378
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+11
+00:00:25,300 --> 00:00:29,005
+Zostaw też wolne miejsce dookoła i nie podkładaj pod drukarkę nic miękkiego.
+
+12
+00:00:29,800 --> 00:00:31,012
+Dioda świeci na zielono?
+
+13
+00:00:31,062 --> 00:00:31,696
+Drukuj dalej.
+
+14
+00:00:32,300 --> 00:00:35,342
+Dioda miga dwa razy na czerwono i raz na zielono?
+
+15
+00:00:35,392 --> 00:00:36,226
+To już awaria.
+
+16
+00:00:36,276 --> 00:00:38,371
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:38,421 --> 00:00:39,570
+Link masz w opisie.

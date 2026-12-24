@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD230t z obcinakiem stanęła i miga na czerwono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.441,
+      "do": 6.0,
+      "wolno": [
+        [
+          0.87,
+          3.393
+        ]
+      ]
+    },
+    {
+      "tekst": "Nóż stanął w połowie drogi. Zatrzymała go etykieta, klej albo coś obcego.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.665,
+      "do": 11.0
+    },
+    {
+      "tekst": "Przytrzymaj przycisk zasilania przez pięć sekund. Poczekaj, aż drukarka całkiem się wyłączy.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.718,
+      "do": 16.0
+    },
+    {
+      "tekst": "Włącz ją krótkim naciśnięciem. Nóż sprawdzi, czy droga jest wolna.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 19.701,
+      "do": 20.0
+    },
+    {
+      "tekst": "Nie wkładaj do szczeliny palców, patyczka ani śrubokręta. Alkoholu też nie.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 24.166,
+      "do": 24.5
+    },
+    {
+      "tekst": "Dioda świeci na zielono? Wydrukuj i utnij jedną etykietę na próbę.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 28.421,
+      "do": 29.0
+    },
+    {
+      "tekst": "Nóż ma ciąć w przerwie między etykietami. Gdy tnie przez etykietę, zbiera się na nim klej.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 33.751,
+      "do": 34.0
+    },
+    {
+      "tekst": "Każdy odcinek ma mieć co najmniej dwa i pół centymetra.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 36.966,
+      "do": 37.5
+    },
+    {
+      "tekst": "Błąd wraca? W środku nie ma części, które wymienisz sam. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 44.621,
+      "do": 50.0
+    }
+  ],
+  "koniec": 50.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

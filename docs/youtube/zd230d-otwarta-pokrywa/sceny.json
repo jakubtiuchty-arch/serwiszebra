@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD230d miga na czerwono, chociaż pokrywa jest zamknięta?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.542,
+      "do": 6.0,
+      "wolno": [
+        [
+          0.808,
+          3.24
+        ]
+      ]
+    },
+    {
+      "tekst": "Zatrzaski są dwa, po jednym z każdej strony. Wystarczy, że jeden nie trzyma, i drukarka stoi.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.119,
+      "do": 11.5
+    },
+    {
+      "tekst": "Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz. Mają kliknąć dwa zatrzaski.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.54,
+      "do": 17.0
+    },
+    {
+      "tekst": "Nie klika? Pociągnij żółte zatrzaski do siebie i otwórz pokrywę.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 20.782,
+      "do": 21.0
+    },
+    {
+      "tekst": "Sprawdź rolkę. Może mieć najwyżej 12,7 centymetra średnicy. Większa nie zmieści się pod pokrywą.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 27.446,
+      "do": 28.0
+    },
+    {
+      "tekst": "Zobacz też, czy rolka siedzi między uchwytami, a etykiety leżą płasko.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 31.816,
+      "do": 32.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i jeszcze raz dociśnij oba przednie rogi.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 35.689,
+      "do": 36.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono? Możesz drukować.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 38.427,
+      "do": 39.0
+    },
+    {
+      "tekst": "Dalej miga na czerwono? Zatrzask albo czujnik pokrywy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.0,
+      "tekstOd": 39.3,
+      "tekstDo": 47.234,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

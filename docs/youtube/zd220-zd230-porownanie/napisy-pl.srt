@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:05,246
+Czy nie wiesz, którą drukarkę wybrać: Zebra ZD220 czy ZD230?
+
+2
+00:00:05,800 --> 00:00:09,478
+Modele są cztery, ale różnice tylko dwie: litera i liczba.
+
+3
+00:00:10,300 --> 00:00:12,355
+Litera „d” to druk bez taśmy.
+
+4
+00:00:12,405 --> 00:00:14,024
+Kupujesz same etykiety.
+
+5
+00:00:14,800 --> 00:00:16,264
+Taki wydruk z czasem blednie.
+
+6
+00:00:16,314 --> 00:00:18,614
+Na etykietę kurierską w zupełności wystarczy.
+
+7
+00:00:19,300 --> 00:00:21,639
+Litera „t” to druk z taśmą barwiącą.
+
+8
+00:00:21,689 --> 00:00:23,896
+Nie blednie i trudniej go zetrzeć.
+
+9
+00:00:24,800 --> 00:00:26,950
+Wybierz ją na towar, półki i sprzęt.
+
+10
+00:00:27,800 --> 00:00:28,970
+Teraz liczba.
+
+11
+00:00:29,020 --> 00:00:32,910
+ZD230 drukuje o połowę szybciej niż ZD220.
+
+12
+00:00:33,800 --> 00:00:36,621
+ZD220 podłączysz tylko przez USB.
+
+13
+00:00:36,671 --> 00:00:40,102
+ZD230 może mieć też Ethernet albo Wi-Fi.
+
+14
+00:00:40,800 --> 00:00:41,912
+Może też mieć obcinak.
+
+15
+00:00:41,962 --> 00:00:45,502
+Sieć i obcinak wybierz przy zamówieniu, bo później ich nie dołożysz.
+
+16
+00:00:46,300 --> 00:00:51,488
+A ZD230t mieści taśmę cztery razy dłuższą: 300 metrów.
+
+17
+00:00:52,300 --> 00:00:53,464
+Wysyłasz paczki?
+
+18
+00:00:53,514 --> 00:00:54,374
+Wybierz „d”.
+
+19
+00:00:54,424 --> 00:00:56,574
+Etykiety mają przetrwać lata?
+
+20
+00:00:56,624 --> 00:00:57,484
+Wybierz „t”.
+
+21
+00:00:57,534 --> 00:00:59,608
+Drukujesz dużo albo w sieci?
+
+22
+00:00:59,658 --> 00:01:00,670
+Wybierz ZD230.
+
+23
+00:01:01,300 --> 00:01:04,856
+Wszystkie cztery kupisz w naszym sklepie na serwis-zebry.pl.
+
+24
+00:01:04,906 --> 00:01:06,058
+Linki masz w opisie.

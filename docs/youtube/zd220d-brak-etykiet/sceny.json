@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD220d miga na czerwono, a etykiety są w środku?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.346,
+      "do": 6.0,
+      "wolno": [
+        [
+          0.95,
+          3.4
+        ]
+      ]
+    },
+    {
+      "tekst": "Drukarka ich nie widzi. Winny bywa podkład albo czujnik.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 9.402,
+      "do": 10.0
+    },
+    {
+      "tekst": "Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. Pociągnij dwa żółte zatrzaski i otwórz pokrywę.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 15.277,
+      "do": 15.5
+    },
+    {
+      "tekst": "Czy na podkładzie nie brakuje etykiety? Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.768,
+      "do": 21.0
+    },
+    {
+      "tekst": "Teraz czujnik. To mały żółty suwak pod etykietami. Przy etykietach z przerwami ma stać na środku.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 26.562,
+      "do": 27.0
+    },
+    {
+      "tekst": "Etykiety mają czarny znacznik albo wycięcie? Ustaw czujnik dokładnie pod nim.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 31.512,
+      "do": 32.0
+    },
+    {
+      "tekst": "Przetrzyj czujnik suchym patyczkiem. Dosuń żółte prowadnice do rolki i zamknij pokrywę.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 36.64,
+      "do": 37.0
+    },
+    {
+      "tekst": "Drukarka musi zmierzyć etykiety. Przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 43.574,
+      "do": 44.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono? Możesz drukować.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 46.541,
+      "do": 47.0
+    },
+    {
+      "tekst": "Dalej miga? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.0,
+      "tekstOd": 47.3,
+      "tekstDo": 53.506,
+      "do": 59.0
+    }
+  ],
+  "koniec": 59.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

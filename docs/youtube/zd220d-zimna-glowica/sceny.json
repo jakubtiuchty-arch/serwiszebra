@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD220d stoi w zimnym pomieszczeniu i nie drukuje?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.35,
+      "do": 6.0,
+      "wolno": [
+        [
+          0.94,
+          3.33
+        ]
+      ]
+    },
+    {
+      "tekst": "Głowica może być za zimna. Drukarka potrzebuje co najmniej pięciu stopni.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 9.882,
+      "do": 10.5
+    },
+    {
+      "tekst": "Wyłącz ją. Przytrzymaj przycisk zasilania przez pięć sekund.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 13.723,
+      "do": 14.0
+    },
+    {
+      "tekst": "Przenieś drukarkę w cieplejsze miejsce i zostaw, niech ogrzeje się sama.",
+      "od": 14.0,
+      "tekstOd": 14.3,
+      "tekstDo": 17.497,
+      "do": 18.0
+    },
+    {
+      "tekst": "Nie używaj suszarki ani grzejnika. Przy nagłym ogrzaniu w środku skrapla się woda.",
+      "od": 18.0,
+      "tekstOd": 18.3,
+      "tekstDo": 22.366,
+      "do": 23.0
+    },
+    {
+      "tekst": "Dopiero ciepłą drukarkę włącz krótkim naciśnięciem.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 25.852,
+      "do": 26.5
+    },
+    {
+      "tekst": "Wydruk jest wyraźny? Gotowe.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 28.438,
+      "do": 29.0
+    },
+    {
+      "tekst": "Drukarka jest ciepła, a błąd wraca? Wyłącz ją i włącz jeszcze raz.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 33.037,
+      "do": 33.5
+    },
+    {
+      "tekst": "To nie pomaga? Uszkodzony może być czujnik temperatury w głowicy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 33.5,
+      "tekstOd": 33.8,
+      "tekstDo": 40.885,
+      "do": 46.0
+    }
+  ],
+  "koniec": 46.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

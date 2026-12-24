@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:05,400
+Czy twoja Zebra ZD230t miga na czerwono, a etykiety są w środku?
+
+2
+00:00:06,300 --> 00:00:07,547
+Drukarka ich nie widzi.
+
+3
+00:00:07,597 --> 00:00:09,352
+Winny bywa podkład albo czujnik.
+
+4
+00:00:10,300 --> 00:00:12,815
+Nie wyłączaj drukarki, bo stracisz zaczęty wydruk.
+
+5
+00:00:12,865 --> 00:00:15,227
+Pociągnij dwa żółte zatrzaski i otwórz pokrywę.
+
+6
+00:00:15,800 --> 00:00:17,688
+Czy na podkładzie nie brakuje etykiety?
+
+7
+00:00:17,738 --> 00:00:20,718
+Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.
+
+8
+00:00:21,300 --> 00:00:22,025
+Teraz czujnik.
+
+9
+00:00:22,075 --> 00:00:23,964
+To mały żółty suwak pod etykietami.
+
+10
+00:00:24,014 --> 00:00:26,512
+Przy etykietach z przerwami ma stać na środku.
+
+11
+00:00:27,300 --> 00:00:29,689
+Etykiety mają czarny znacznik albo wycięcie?
+
+12
+00:00:29,739 --> 00:00:31,462
+Ustaw czujnik dokładnie pod nim.
+
+13
+00:00:32,300 --> 00:00:34,067
+Przetrzyj czujnik suchym patyczkiem.
+
+14
+00:00:34,117 --> 00:00:36,590
+Dosuń żółte prowadnice do rolki i zamknij pokrywę.
+
+15
+00:00:37,300 --> 00:00:39,059
+Drukarka musi zmierzyć etykiety.
+
+16
+00:00:39,109 --> 00:00:40,924
+Przytrzymaj przycisk ze strzałką.
+
+17
+00:00:40,974 --> 00:00:42,902
+Dioda mignie raz, a potem dwa razy.
+
+18
+00:00:42,952 --> 00:00:43,524
+Wtedy puść.
+
+19
+00:00:44,300 --> 00:00:45,595
+Dioda świeci na zielono?
+
+20
+00:00:45,645 --> 00:00:46,491
+Możesz drukować.
+
+21
+00:00:47,300 --> 00:00:47,990
+Dalej miga?
+
+22
+00:00:48,040 --> 00:00:49,874
+Czujnik może być uszkodzony.
+
+23
+00:00:49,924 --> 00:00:52,162
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:52,212 --> 00:00:53,440
+Link masz w opisie.

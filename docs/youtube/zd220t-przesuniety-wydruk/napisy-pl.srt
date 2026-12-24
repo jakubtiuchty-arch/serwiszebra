@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,461
+Czy w twojej drukarce Zebra ZD220t wydruk przesuwa się i wchodzi na następną
+
+2
+00:00:05,511 --> 00:00:06,114
+etykietę?
+
+3
+00:00:06,800 --> 00:00:10,879
+Winna jest zwykle jedna z trzech rzeczy: rolka, czujnik albo wałek.
+
+4
+00:00:11,800 --> 00:00:15,103
+Otwórz pokrywę i dosuń prowadnice do rolki, ale jej nie ściskaj.
+
+5
+00:00:15,800 --> 00:00:16,479
+Ustaw czujnik.
+
+6
+00:00:16,529 --> 00:00:18,720
+Przy przerwach między etykietami na środku,
+
+7
+00:00:18,770 --> 00:00:20,856
+przy czarnym znaczniku dokładnie pod nim.
+
+8
+00:00:21,800 --> 00:00:23,743
+Wyczyść wałek patyczkiem z alkoholem.
+
+9
+00:00:23,793 --> 00:00:26,059
+Brudny się ślizga, a wydruk jest ściśnięty.
+
+10
+00:00:26,800 --> 00:00:28,897
+Zamknij pokrywę i skalibruj drukarkę.
+
+11
+00:00:28,947 --> 00:00:30,812
+Przytrzymaj przycisk ze strzałką.
+
+12
+00:00:30,862 --> 00:00:32,844
+Dioda mignie raz, a potem dwa razy.
+
+13
+00:00:32,894 --> 00:00:33,482
+Wtedy puść.
+
+14
+00:00:34,300 --> 00:00:36,365
+Sprawdź też rozmiar etykiety w sterowniku.
+
+15
+00:00:36,415 --> 00:00:37,624
+Ma być taki jak na rolce.
+
+16
+00:00:38,300 --> 00:00:39,732
+Wydruk trafia w etykietę?
+
+17
+00:00:39,782 --> 00:00:40,147
+Gotowe.
+
+18
+00:00:40,800 --> 00:00:42,001
+Dalej się przesuwa?
+
+19
+00:00:42,051 --> 00:00:43,450
+Wałek może być zużyty.
+
+20
+00:00:43,500 --> 00:00:45,689
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:45,739 --> 00:00:46,940
+Link masz w opisie.

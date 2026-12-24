@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230d wysuwa etykiety, ale są całkiem puste? Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje, więc potrzebuje etykiet termicznych.
+
+Co zrobić po kolei:
+1. Szybko i mocno zarysuj etykietę paznokciem. Jest czarny ślad? Etykieta jest dobra. Nie ma śladu? Załóż etykiety termiczne.
+2. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+3. Sprawdź, jak leży rolka. Strona do druku ma być na górze, od strony głowicy.
+4. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz. Odczekaj minutę.
+5. Zamknij pokrywę i wydrukuj test: przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu diody.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie. Zanim zaczniesz ją czyścić, dotknij uziemionej metalowej rzeczy. Ładunek z rąk może uszkodzić głowicę.
+
+Test też jest pusty? Nie działa głowica albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Puste etykiety i test paznokciem
+0:21 Rolka założona odwrotnie
+0:31 Czyszczenie głowicy i wydruk testowy
+0:41 Wynik testu. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230d #drukarkaetykiet

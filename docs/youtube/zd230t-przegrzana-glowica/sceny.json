@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD230t stanęła w połowie pracy i miga na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.222,
+      "do": 5.5,
+      "wolno": [
+        [
+          0.95,
+          3.34
+        ]
+      ]
+    },
+    {
+      "tekst": "Głowica jest za gorąca. Drukarka zrobiła przerwę, żeby ostygła.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.012,
+      "do": 9.5
+    },
+    {
+      "tekst": "Nic nie wyłączaj. Gdy głowica ostygnie, drukarka sama ruszy dalej.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 13.273,
+      "do": 13.5
+    },
+    {
+      "tekst": "Nie dotykaj teraz głowicy, bo może poparzyć.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 16.01,
+      "do": 16.5
+    },
+    {
+      "tekst": "Dzieje się to często? Podziel duże zadania na mniejsze.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 19.442,
+      "do": 20.0
+    },
+    {
+      "tekst": "Odsuń drukarkę od słońca. W pomieszczeniu może być najwyżej czterdzieści stopni.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 23.928,
+      "do": 24.5
+    },
+    {
+      "tekst": "Zostaw też wolne miejsce dookoła i nie podkładaj pod drukarkę nic miękkiego.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 28.555,
+      "do": 29.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono? Drukuj dalej.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 31.247,
+      "do": 31.5
+    },
+    {
+      "tekst": "Dioda miga dwa razy na czerwono i raz na zielono? To już awaria. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 39.104,
+      "do": 44.5
+    }
+  ],
+  "koniec": 44.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

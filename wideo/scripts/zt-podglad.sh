@@ -7,6 +7,8 @@ cd "$(dirname "$0")/.."
 T=$1; R=$2
 export ZT_KAT=zt231; EXTRA=""
 case "$T" in */*) export ZT_KAT=${T%%/*}; T=${T#*/}; EXTRA="zt411-media-out/efekty";; esac
+# okna programów pokazywane na monitorze
+[ "$ZT_KAT" = zd220 ] && EXTRA="$EXTRA zd220-okna"
 N=$T; [ "$ZT_KAT" = zt231 ] || N="$ZT_KAT-$T"
 mkdir -p out/podglad "$R/pub-$N" "$R/paczki"
 node scripts/zt-seria.mjs --podglad "$T" "out/podglad/$N.tsx"

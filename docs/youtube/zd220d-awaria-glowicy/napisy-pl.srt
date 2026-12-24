@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:06,149
+Czy dioda w twojej drukarce Zebra ZD220d miga dwa razy na czerwono i raz na zielono?
+
+2
+00:00:06,800 --> 00:00:07,647
+To poważny błąd.
+
+3
+00:00:07,697 --> 00:00:11,346
+Głowica jest mocno przegrzana albo zepsuła się głowica lub silnik.
+
+4
+00:00:12,300 --> 00:00:13,674
+Drukarka sama już nie ruszy.
+
+5
+00:00:13,724 --> 00:00:14,640
+Trzeba ją wyłączyć.
+
+6
+00:00:15,300 --> 00:00:17,703
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+7
+00:00:17,753 --> 00:00:19,055
+Poczekaj, aż dioda zgaśnie.
+
+8
+00:00:19,800 --> 00:00:22,185
+Daj drukarce ostygnąć i nie dotykaj głowicy.
+
+9
+00:00:22,800 --> 00:00:24,859
+Teraz włącz drukarkę krótkim naciśnięciem.
+
+10
+00:00:25,800 --> 00:00:27,011
+Dioda świeci na zielono?
+
+11
+00:00:27,061 --> 00:00:28,745
+Wydrukuj jedną etykietę na próbę.
+
+12
+00:00:29,300 --> 00:00:32,538
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+13
+00:00:33,300 --> 00:00:34,773
+Te same błyski wracają?
+
+14
+00:00:34,823 --> 00:00:36,296
+Tego nie naprawisz sam.
+
+15
+00:00:36,346 --> 00:00:38,548
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:38,598 --> 00:00:39,806
+Link masz w opisie.

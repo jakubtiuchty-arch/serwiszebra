@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD220d stanęła w połowie pracy i miga na żółto? Głowica jest za gorąca. Drukarka zrobiła przerwę, żeby ostygła.
+
+Co zrobić po kolei:
+1. Nic nie wyłączaj. Gdy głowica ostygnie, drukarka sama ruszy dalej.
+2. Dzieje się to często? Podziel duże zadania na mniejsze.
+3. Odsuń drukarkę od słońca. W pomieszczeniu może być najwyżej 40 stopni.
+4. Zostaw wolne miejsce dookoła i nie podkładaj pod drukarkę nic miękkiego.
+
+Dioda świeci na zielono? Drukuj dalej.
+
+⚠️ Nie dotykaj teraz głowicy, bo może poparzyć.
+
+Dioda miga dwa razy na czerwono i raz na zielono? To już awaria. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Żółta dioda: głowica za gorąca
+0:13 Nie dotykaj głowicy, podziel zadania
+0:24 Miejsce dookoła drukarki i zielona dioda
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD220d #drukarkaetykiet

@@ -193,7 +193,7 @@ const kod = (c: CanvasRenderingContext2D, x: number, y: number, w: number, h: nu
 }
 /** okienko w etykiecie: środek od wewnętrznej krawędzi taśmy i pół wysokości/szerokości */
 export const OTWOR = { x: 2.8, w: 0.42, h: 0.2 }
-const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj, wierzch: boolean, szer = SZER) => {
+export const rysujTasme = (c: CanvasRenderingContext2D, r: Rodzaj, wierzch: boolean, szer = SZER) => {
   const W = szer * SK
   const H = SKOK * SK
   const g = 0.15 * SK

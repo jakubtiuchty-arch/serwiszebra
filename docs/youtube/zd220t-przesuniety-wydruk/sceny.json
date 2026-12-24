@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZD220t wydruk przesuwa się i wchodzi na następną etykietę?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 6.164,
+      "do": 6.5,
+      "wolno": [
+        [
+          1.562,
+          3.78
+        ]
+      ]
+    },
+    {
+      "tekst": "Winna jest zwykle jedna z trzech rzeczy: rolka, czujnik albo wałek.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.929,
+      "do": 11.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i dosuń prowadnice do rolki, ale jej nie ściskaj.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.153,
+      "do": 15.5
+    },
+    {
+      "tekst": "Ustaw czujnik. Przy przerwach między etykietami na środku, przy czarnym znaczniku dokładnie pod nim.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.906,
+      "do": 21.5
+    },
+    {
+      "tekst": "Wyczyść wałek patyczkiem z alkoholem. Brudny się ślizga, a wydruk jest ściśnięty.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.109,
+      "do": 26.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i skalibruj drukarkę. Przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 33.532,
+      "do": 34.0
+    },
+    {
+      "tekst": "Sprawdź też rozmiar etykiety w sterowniku. Ma być taki jak na rolce.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.674,
+      "do": 38.0
+    },
+    {
+      "tekst": "Wydruk trafia w etykietę? Gotowe.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 40.197,
+      "do": 40.5
+    },
+    {
+      "tekst": "Dalej się przesuwa? Wałek może być zużyty. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 46.99,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

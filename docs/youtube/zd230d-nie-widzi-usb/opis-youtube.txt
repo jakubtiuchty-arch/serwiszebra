@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy komputer nie widzi twojej Zebry ZD230d podłączonej kablem USB? Zacznij od kabla, a potem zainstaluj sterownik w dobrej kolejności.
+
+Co zrobić po kolei:
+1. Wciśnij kabel do końca z obu stron: w drukarkę i w komputer.
+2. Omiń rozgałęziacz i spróbuj innego kabla. Najlepiej krótkiego, do dwóch metrów.
+3. Dalej nic? Wyłącz drukarkę i odłącz kabel USB.
+4. Zainstaluj na komputerze program Zebra Setup Utilities. Znajdziesz go na naszej stronie, w zakładce Sterowniki: https://www.serwis-zebry.pl/sterowniki
+5. Podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście w programie.
+6. Nie ma jej na liście? Kliknij Install New Printer (instalacja nowej drukarki), wybierz swój model i port USB.
+7. Wydrukuj etykietę testową: Open Printer Tools, zakładka Print, Print configuration label, przycisk Send. Dioda miga na zielono? Dane dochodzą do drukarki.
+
+Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Kabel USB z obu stron
+0:11 Inny kabel, bez rozgałęziacza
+0:22 Instalacja programu Zebra Setup Utilities
+0:35 Drukarki nie ma na liście
+0:48 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe. Okna Zebra Setup Utilities i sterownika to zrzuty prawdziwych programów z wpisaną nazwą modelu z filmu.
+
+#Zebra #ZD230d #drukarkaetykiet

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,624
+Czy twoja Zebra ZD230t pomija co drugą etykietę?
+
+2
+00:00:05,300 --> 00:00:07,412
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,462 --> 00:00:08,493
+Trzeba jej to pokazać.
+
+4
+00:00:09,300 --> 00:00:12,074
+Otwórz pokrywę i znajdź czujnik, mały żółty suwak.
+
+5
+00:00:12,124 --> 00:00:14,672
+Przy etykietach z przerwami ma stać na środku.
+
+6
+00:00:15,300 --> 00:00:17,550
+Zamknij pokrywę, aż klikną oba zatrzaski.
+
+7
+00:00:18,300 --> 00:00:20,114
+Przytrzymaj przycisk ze strzałką.
+
+8
+00:00:20,164 --> 00:00:22,091
+Dioda mignie raz, a potem dwa razy.
+
+9
+00:00:22,141 --> 00:00:22,712
+Wtedy puść.
+
+10
+00:00:23,300 --> 00:00:25,968
+Drukarka wysuwa etykiety i mierzy przerwy między nimi.
+
+11
+00:00:26,800 --> 00:00:27,637
+Nie trzymaj dłużej.
+
+12
+00:00:27,687 --> 00:00:30,483
+Po trzech kolejnych mignięciach wracają ustawienia fabryczne.
+
+13
+00:00:31,300 --> 00:00:33,478
+Sprawdź też wysokość etykiety w sterowniku.
+
+14
+00:00:33,528 --> 00:00:34,773
+Ma być taka jak na rolce.
+
+15
+00:00:35,800 --> 00:00:37,571
+Każda etykieta jest zadrukowana?
+
+16
+00:00:37,621 --> 00:00:37,969
+Gotowe.
+
+17
+00:00:38,800 --> 00:00:39,596
+Dalej pomija?
+
+18
+00:00:39,646 --> 00:00:41,417
+Czujnik może być uszkodzony.
+
+19
+00:00:41,467 --> 00:00:43,629
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:43,679 --> 00:00:44,865
+Link masz w opisie.

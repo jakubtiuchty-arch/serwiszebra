@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD220d zostawia na etykietach białe linie?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.026,
+      "do": 5.5,
+      "wolno": [
+        [
+          0.93,
+          3.26
+        ]
+      ]
+    },
+    {
+      "tekst": "Głowica drukuje rzędem ponad ośmiuset małych punktów. Biała linia to punkt, który nie grzeje.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 10.588,
+      "do": 11.0
+    },
+    {
+      "tekst": "Czasem jest tylko brudny. Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.534,
+      "do": 16.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj głowicę od środka na zewnątrz.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 19.231,
+      "do": 19.5
+    },
+    {
+      "tekst": "Wyczyść też wałek. Obracaj go i zbieraj klej.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 22.358,
+      "do": 23.0
+    },
+    {
+      "tekst": "Odczekaj minutę, aż alkohol wyschnie.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 25.112,
+      "do": 25.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i wydrukuj test. Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.872,
+      "do": 31.5
+    },
+    {
+      "tekst": "Linia zniknęła? Gotowe. Czyść głowicę co pięć rolek etykiet.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 35.39,
+      "do": 36.0
+    },
+    {
+      "tekst": "Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 44.73,
+      "do": 50.0
+    }
+  ],
+  "koniec": 50.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

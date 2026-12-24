@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,976
+Czy twoja Zebra ZD220d zostawia na etykietach białe linie?
+
+2
+00:00:05,800 --> 00:00:08,508
+Głowica drukuje rzędem ponad ośmiuset małych punktów.
+
+3
+00:00:08,558 --> 00:00:10,538
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:11,300 --> 00:00:12,573
+Czasem jest tylko brudny.
+
+5
+00:00:12,623 --> 00:00:15,484
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+6
+00:00:16,300 --> 00:00:19,181
+Patyczkiem z alkoholem przetrzyj głowicę od środka na zewnątrz.
+
+7
+00:00:19,800 --> 00:00:20,796
+Wyczyść też wałek.
+
+8
+00:00:20,846 --> 00:00:22,308
+Obracaj go i zbieraj klej.
+
+9
+00:00:23,300 --> 00:00:25,062
+Odczekaj minutę, aż alkohol wyschnie.
+
+10
+00:00:25,800 --> 00:00:27,458
+Zamknij pokrywę i wydrukuj test.
+
+11
+00:00:27,508 --> 00:00:30,822
+Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.
+
+12
+00:00:31,800 --> 00:00:32,678
+Linia zniknęła?
+
+13
+00:00:32,728 --> 00:00:33,112
+Gotowe.
+
+14
+00:00:33,162 --> 00:00:35,340
+Czyść głowicę co pięć rolek etykiet.
+
+15
+00:00:36,300 --> 00:00:38,538
+Linia jest zawsze w tym samym miejscu?
+
+16
+00:00:38,588 --> 00:00:41,489
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+17
+00:00:41,539 --> 00:00:43,536
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:43,586 --> 00:00:44,680
+Link masz w opisie.

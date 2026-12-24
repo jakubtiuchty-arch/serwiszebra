@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230t z obcinakiem stanęła i miga na czerwono? Nóż stanął w połowie drogi. Zatrzymała go etykieta, klej albo coś obcego.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez pięć sekund. Poczekaj, aż drukarka całkiem się wyłączy.
+2. Włącz ją krótkim naciśnięciem. Nóż sprawdzi, czy droga jest wolna.
+3. Dioda świeci na zielono? Wydrukuj i utnij jedną etykietę na próbę.
+4. Ustaw cięcie w przerwie między etykietami. Gdy nóż tnie przez etykietę, zbiera się na nim klej.
+5. Pilnuj długości. Każdy odcinek ma mieć co najmniej 2,5 centymetra.
+
+⚠️ Nie wkładaj do szczeliny palców, patyczka ani śrubokręta. Alkoholu też nie.
+
+Błąd wraca? W środku nie ma części, które wymienisz sam. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czerwona dioda i nóż w połowie drogi
+0:11 Bezpieczny restart drukarki
+0:24 Próbne cięcie i miejsce cięcia
+0:37 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230t #drukarkaetykiet

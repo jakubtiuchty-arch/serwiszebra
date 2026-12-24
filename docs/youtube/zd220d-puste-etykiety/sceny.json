@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD220d wysuwa etykiety, ale są całkiem puste?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.442,
+      "do": 6.0,
+      "wolno": [
+        [
+          0.95,
+          3.48
+        ]
+      ]
+    },
+    {
+      "tekst": "Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje. Potrzebuje etykiet termicznych.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.589,
+      "do": 12.0
+    },
+    {
+      "tekst": "Zrób test. Szybko i mocno zarysuj etykietę paznokciem.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 15.313,
+      "do": 16.0
+    },
+    {
+      "tekst": "Jest czarny ślad? Etykieta jest dobra. Nie ma śladu? Załóż etykiety termiczne.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.713,
+      "do": 21.0
+    },
+    {
+      "tekst": "Ślad jest, a wydruk pusty? Rolka może leżeć odwrotnie. Otwórz pokrywę.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 25.403,
+      "do": 26.0
+    },
+    {
+      "tekst": "Strona do druku ma być na górze, od strony głowicy. Obróć rolkę i załóż ją od nowa.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.765,
+      "do": 31.0
+    },
+    {
+      "tekst": "Przetrzyj głowicę patyczkiem z alkoholem, od środka na zewnątrz. Odczekaj minutę.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 35.222,
+      "do": 35.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i wydrukuj test. Przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.619,
+      "do": 41.0
+    },
+    {
+      "tekst": "Na etykiecie są napisy? Gotowe.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 43.104,
+      "do": 43.5
+    },
+    {
+      "tekst": "Test też jest pusty? Nie działa głowica albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 50.801,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

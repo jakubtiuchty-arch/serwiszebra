@@ -11,6 +11,8 @@ for T in "$@"; do
   KAT=zt231; TT=$T; N=$T
   case "$T" in */*) KAT=${T%%/*}; TT=${T#*/}; N="$KAT-$TT";; esac
   for s in $(ZT_KAT=$KAT node scripts/zt-seria.mjs --slugi "$TT"); do
+    # TYLKO='^zd2[23]0t' = tylko filmy o pasujących nazwach
+    if [ -n "${TYLKO:-}" ] && ! grep -Eq "$TYLKO" <<< "$s"; then continue; fi
     ./scripts/zt231-render.sh "$P" "$CEL" "$s" "zebra-$s"
     ./scripts/zt-kontrola.sh "$CEL/zebra-$s.mp4" "$s" "$R/kontrola/$s.jpg" | tee "$R/kontrola/$s.txt"
   done

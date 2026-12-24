@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD220d pomija co drugą etykietę?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.618,
+      "do": 5.0,
+      "wolno": [
+        [
+          0.88,
+          3.49
+        ]
+      ]
+    },
+    {
+      "tekst": "Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.542,
+      "do": 9.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i znajdź czujnik, mały żółty suwak. Przy etykietach z przerwami ma stać na środku.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 14.722,
+      "do": 15.0
+    },
+    {
+      "tekst": "Zamknij pokrywę, aż klikną oba zatrzaski.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 17.6,
+      "do": 18.0
+    },
+    {
+      "tekst": "Przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.",
+      "od": 18.0,
+      "tekstOd": 18.3,
+      "tekstDo": 22.762,
+      "do": 23.0
+    },
+    {
+      "tekst": "Drukarka wysuwa etykiety i mierzy przerwy między nimi.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 26.018,
+      "do": 26.5
+    },
+    {
+      "tekst": "Nie trzymaj dłużej. Po trzech kolejnych mignięciach wracają ustawienia fabryczne.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 30.533,
+      "do": 31.0
+    },
+    {
+      "tekst": "Sprawdź też wysokość etykiety w sterowniku. Ma być taka jak na rolce.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 34.823,
+      "do": 35.5
+    },
+    {
+      "tekst": "Każda etykieta jest zadrukowana? Gotowe.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 38.019,
+      "do": 38.5
+    },
+    {
+      "tekst": "Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 44.915,
+      "do": 50.0
+    }
+  ],
+  "koniec": 50.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

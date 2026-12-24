@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230t miga na czerwono, a etykiety są w środku? Drukarka ich nie widzi. Zwykle na podkładzie brakuje etykiety albo czujnik stoi w złym miejscu.
+
+Co zrobić po kolei:
+1. Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+2. Zobacz, czy na podkładzie nie brakuje etykiety. Przeciągnij go dalej, aż następna etykieta przykryje wałek.
+3. Etykiety z przerwami? Mały żółty czujnik pod etykietami ma stać na środku.
+4. Etykiety z czarnym znacznikiem albo wycięciem? Ustaw czujnik dokładnie pod nim.
+5. Przetrzyj czujnik suchym patyczkiem i dosuń żółte prowadnice do rolki.
+6. Zamknij pokrywę. Skalibruj drukarkę: przytrzymaj przycisk ze strzałką. Dioda mignie raz, a potem dwa razy. Wtedy puść.
+
+Dioda świeci na zielono? Możesz drukować.
+
+Dalej miga na czerwono? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czerwona dioda, a etykiety są w środku
+0:15 Podkład i ustawienie czujnika
+0:32 Czyszczenie czujnika i kalibracja
+0:44 Zielona dioda. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230t #drukarkaetykiet

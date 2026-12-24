@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,544
+Czy twoja Zebra ZD230d drukuje blado, a kody ledwo widać?
+
+2
+00:00:06,300 --> 00:00:07,382
+Zacznij od głowicy.
+
+3
+00:00:07,432 --> 00:00:10,658
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+4
+00:00:11,300 --> 00:00:14,245
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+5
+00:00:14,295 --> 00:00:15,381
+Potem odczekaj minutę.
+
+6
+00:00:16,300 --> 00:00:18,195
+Czyść głowicę co pięć rolek etykiet.
+
+7
+00:00:18,800 --> 00:00:19,384
+Dalej blado?
+
+8
+00:00:19,434 --> 00:00:23,350
+W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.
+
+9
+00:00:24,300 --> 00:00:25,457
+Sprawdź też etykiety.
+
+10
+00:00:25,507 --> 00:00:27,468
+Załóż nową rolkę i porównaj wydruk.
+
+11
+00:00:28,300 --> 00:00:29,253
+Obejrzyj zasilacz.
+
+12
+00:00:29,303 --> 00:00:31,092
+Ma być ten, który był z drukarką.
+
+13
+00:00:31,142 --> 00:00:32,374
+Inny może być za słaby.
+
+14
+00:00:33,300 --> 00:00:34,555
+Kreski są czarne i równe?
+
+15
+00:00:34,605 --> 00:00:34,920
+Gotowe.
+
+16
+00:00:34,970 --> 00:00:38,104
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+17
+00:00:38,800 --> 00:00:39,584
+Dalej blado?
+
+18
+00:00:39,634 --> 00:00:41,253
+Głowica może być zużyta.
+
+19
+00:00:41,303 --> 00:00:43,618
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:43,668 --> 00:00:44,939
+Link masz w opisie.

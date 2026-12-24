@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD230t wysuwa etykiety, ale są całkiem puste? Zacznij od taśmy barwiącej. To z niej farba przechodzi na etykietę.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+2. Taśma się skończyła? Nowa rolka idzie na dół, a pusta gilza na górę.
+3. Taśma jest, a druku nie ma? Może leżeć odwrotnie. Farba ma dotykać etykiety, a nie głowicy.
+4. Połóż taśmę na kartce i zarysuj ją paznokciem. Ślad zostawia strona z farbą.
+5. W sterowniku ustaw druk termotransferowy. Masz etykiety termiczne? Wyjmij taśmę i wybierz druk termiczny.
+6. Zamknij pokrywę i wydrukuj test: przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu diody.
+
+Test też jest pusty? Nie działa głowica albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Puste etykiety i taśma barwiąca
+0:15 Taśma założona odwrotnie
+0:27 Rodzaj druku w sterowniku i wydruk testowy
+0:41 Wynik testu. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD230t #drukarkaetykiet

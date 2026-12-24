@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:05,495
+Czy twoja Zebra ZD220d miga na czerwono, chociaż pokrywa jest zamknięta?
+
+2
+00:00:06,300 --> 00:00:08,555
+Zatrzaski są dwa, po jednym z każdej strony.
+
+3
+00:00:08,605 --> 00:00:11,069
+Wystarczy, że jeden nie trzyma, i drukarka stoi.
+
+4
+00:00:11,800 --> 00:00:15,052
+Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz.
+
+5
+00:00:15,102 --> 00:00:16,490
+Mają kliknąć dwa zatrzaski.
+
+6
+00:00:17,300 --> 00:00:17,803
+Nie klika?
+
+7
+00:00:17,853 --> 00:00:20,732
+Pociągnij żółte zatrzaski do siebie i otwórz pokrywę.
+
+8
+00:00:21,300 --> 00:00:22,165
+Sprawdź rolkę.
+
+9
+00:00:22,215 --> 00:00:25,042
+Może mieć najwyżej 12,7 centymetra średnicy.
+
+10
+00:00:25,092 --> 00:00:27,396
+Większa nie zmieści się pod pokrywą.
+
+11
+00:00:28,300 --> 00:00:31,766
+Zobacz też, czy rolka siedzi między uchwytami, a etykiety leżą płasko.
+
+12
+00:00:32,800 --> 00:00:35,639
+Zamknij pokrywę i jeszcze raz dociśnij oba przednie rogi.
+
+13
+00:00:36,300 --> 00:00:37,526
+Dioda świeci na zielono?
+
+14
+00:00:37,576 --> 00:00:38,376
+Możesz drukować.
+
+15
+00:00:39,300 --> 00:00:40,697
+Dalej miga na czerwono?
+
+16
+00:00:40,747 --> 00:00:43,842
+Zatrzask albo czujnik pokrywy może być uszkodzony.
+
+17
+00:00:43,892 --> 00:00:45,981
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:46,031 --> 00:00:47,176
+Link masz w opisie.

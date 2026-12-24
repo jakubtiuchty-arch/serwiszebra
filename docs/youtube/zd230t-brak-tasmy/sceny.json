@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZD230t skończyła się taśma barwiąca, a dioda miga na czerwono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 6.33,
+      "do": 7.0,
+      "wolno": [
+        [
+          1.47,
+          3.72
+        ]
+      ]
+    },
+    {
+      "tekst": "Koniec taśmy jest srebrny. Drukarka go widzi i zatrzymuje druk.",
+      "od": 7.0,
+      "tekstOd": 7.3,
+      "tekstDo": 10.885,
+      "do": 11.5
+    },
+    {
+      "tekst": "Nie wyłączaj jej, bo stracisz zaczęty wydruk. Pociągnij żółte zatrzaski i otwórz pokrywę.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.554,
+      "do": 17.0
+    },
+    {
+      "tekst": "Zdejmij pełną rolkę z góry. Na jej miejsce przełóż pustą gilzę z dołu.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.172,
+      "do": 21.5
+    },
+    {
+      "tekst": "Nową taśmę załóż na dół. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.695,
+      "do": 27.0
+    },
+    {
+      "tekst": "Przeprowadź taśmę przed głowicą i przyklej ją do górnej gilzy.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 30.406,
+      "do": 31.0
+    },
+    {
+      "tekst": "Obróć górne pokrętło do tyłu, aż taśma będzie napięta.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 34.057,
+      "do": 34.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i raz naciśnij przycisk ze strzałką. Drukarka dokończy wydruk.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.086,
+      "do": 39.5
+    },
+    {
+      "tekst": "Drukujesz na etykietach termicznych? Wyjmij taśmę i ustaw w sterowniku druk termiczny.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 44.26,
+      "do": 44.5
+    },
+    {
+      "tekst": "Taśma jest nowa, a dioda dalej miga? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.5,
+      "tekstOd": 44.8,
+      "tekstDo": 52.356,
+      "do": 57.5
+    }
+  ],
+  "koniec": 57.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

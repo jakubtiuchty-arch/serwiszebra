@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:05,464
+Czy twoja Zebra ZD230d z obcinakiem stanęła i miga na czerwono?
+
+2
+00:00:06,300 --> 00:00:07,887
+Nóż stanął w połowie drogi.
+
+3
+00:00:07,937 --> 00:00:10,615
+Zatrzymała go etykieta, klej albo coś obcego.
+
+4
+00:00:11,300 --> 00:00:13,629
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+5
+00:00:13,679 --> 00:00:15,668
+Poczekaj, aż drukarka całkiem się wyłączy.
+
+6
+00:00:16,300 --> 00:00:17,820
+Włącz ją krótkim naciśnięciem.
+
+7
+00:00:17,870 --> 00:00:19,651
+Nóż sprawdzi, czy droga jest wolna.
+
+8
+00:00:20,300 --> 00:00:23,228
+Nie wkładaj do szczeliny palców, patyczka ani śrubokręta.
+
+9
+00:00:23,278 --> 00:00:24,116
+Alkoholu też nie.
+
+10
+00:00:24,800 --> 00:00:26,087
+Dioda świeci na zielono?
+
+11
+00:00:26,137 --> 00:00:28,371
+Wydrukuj i utnij jedną etykietę na próbę.
+
+12
+00:00:29,300 --> 00:00:31,300
+Nóż ma ciąć w przerwie między etykietami.
+
+13
+00:00:31,350 --> 00:00:33,701
+Gdy tnie przez etykietę, zbiera się na nim klej.
+
+14
+00:00:34,300 --> 00:00:36,916
+Każdy odcinek ma mieć co najmniej dwa i pół centymetra.
+
+15
+00:00:37,800 --> 00:00:38,445
+Błąd wraca?
+
+16
+00:00:38,495 --> 00:00:41,224
+W środku nie ma części, które wymienisz sam.
+
+17
+00:00:41,274 --> 00:00:43,371
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:43,421 --> 00:00:44,571
+Link masz w opisie.

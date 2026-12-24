@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,164
+Czy twoja Zebra ZD220t stoi w zimnym pomieszczeniu i nie drukuje?
+
+2
+00:00:05,800 --> 00:00:07,044
+Głowica może być za zimna.
+
+3
+00:00:07,094 --> 00:00:09,332
+Drukarka potrzebuje co najmniej pięciu stopni.
+
+4
+00:00:10,300 --> 00:00:10,745
+Wyłącz ją.
+
+5
+00:00:10,795 --> 00:00:13,173
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+6
+00:00:13,800 --> 00:00:16,947
+Przenieś drukarkę w cieplejsze miejsce i zostaw, niech ogrzeje się sama.
+
+7
+00:00:17,800 --> 00:00:19,457
+Nie używaj suszarki ani grzejnika.
+
+8
+00:00:19,507 --> 00:00:21,816
+Przy nagłym ogrzaniu w środku skrapla się woda.
+
+9
+00:00:22,800 --> 00:00:25,302
+Dopiero ciepłą drukarkę włącz krótkim naciśnięciem.
+
+10
+00:00:26,300 --> 00:00:27,463
+Wydruk jest wyraźny?
+
+11
+00:00:27,513 --> 00:00:27,888
+Gotowe.
+
+12
+00:00:28,800 --> 00:00:30,762
+Drukarka jest ciepła, a błąd wraca?
+
+13
+00:00:30,812 --> 00:00:32,487
+Wyłącz ją i włącz jeszcze raz.
+
+14
+00:00:33,300 --> 00:00:34,098
+To nie pomaga?
+
+15
+00:00:34,148 --> 00:00:37,126
+Uszkodzony może być czujnik temperatury w głowicy.
+
+16
+00:00:37,176 --> 00:00:39,184
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:39,234 --> 00:00:40,335
+Link masz w opisie.

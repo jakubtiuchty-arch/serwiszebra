@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,419
+Czy twoja drukarka Zebra ZD220t świeci na żółto i na nic nie reaguje?
+
+2
+00:00:06,300 --> 00:00:07,355
+Drukarka się zawiesiła.
+
+3
+00:00:07,405 --> 00:00:10,284
+Przytrzymaj przycisk zasilania przez pięć sekund, aż zgaśnie.
+
+4
+00:00:11,300 --> 00:00:11,831
+Nie gaśnie?
+
+5
+00:00:11,881 --> 00:00:15,213
+Wyjmij kabel zasilania, poczekaj chwilę i podłącz go z powrotem.
+
+6
+00:00:15,800 --> 00:00:17,520
+Włącz drukarkę krótkim naciśnięciem.
+
+7
+00:00:18,300 --> 00:00:19,179
+Zawiesza się znowu?
+
+8
+00:00:19,229 --> 00:00:20,646
+Przywróć ustawienia fabryczne.
+
+9
+00:00:20,696 --> 00:00:22,259
+Przytrzymaj przycisk ze strzałką.
+
+10
+00:00:23,300 --> 00:00:26,357
+Dioda mignie raz, potem dwa razy, a na końcu trzy razy.
+
+11
+00:00:26,407 --> 00:00:27,430
+Dopiero wtedy puść.
+
+12
+00:00:28,300 --> 00:00:31,284
+To kasuje twoje ustawienia, więc potem skalibruj etykiety od nowa.
+
+13
+00:00:32,300 --> 00:00:32,830
+Nie pomogło?
+
+14
+00:00:32,880 --> 00:00:36,166
+Wgraj oprogramowanie drukarki jeszcze raz, programem z naszej strony.
+
+15
+00:00:36,800 --> 00:00:39,209
+Dioda świeci na zielono, a drukarka drukuje?
+
+16
+00:00:39,259 --> 00:00:39,600
+Gotowe.
+
+17
+00:00:40,300 --> 00:00:41,406
+Dalej się zawiesza?
+
+18
+00:00:41,456 --> 00:00:43,413
+Uszkodzona może być płyta główna.
+
+19
+00:00:43,463 --> 00:00:45,480
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:45,530 --> 00:00:46,636
+Link masz w opisie.

@@ -1,0 +1,31 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD220d zostawia na etykietach białe linie? Głowica drukuje rzędem ponad ośmiuset małych punktów. Biała linia to punkt, który nie grzeje. Czasem jest tylko brudny.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+2. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz.
+3. Wyczyść też wałek. Obracaj go i zbieraj klej.
+4. Odczekaj minutę, aż alkohol wyschnie.
+5. Zamknij pokrywę i wydrukuj test: przytrzymaj przycisk ze strzałką i puść po pierwszym mignięciu diody.
+
+Linia zniknęła? Czyść głowicę co pięć rolek etykiet.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie. Zanim zaczniesz ją czyścić, dotknij uziemionej metalowej rzeczy. Ładunek z rąk może uszkodzić głowicę.
+
+Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD220 i ZD230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd białe linie na wydruku
+0:11 Czyszczenie głowicy i wałka
+0:25 Wydruk testowy
+0:36 Spalony punkt: wymiana głowicy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD220d #drukarkaetykiet
