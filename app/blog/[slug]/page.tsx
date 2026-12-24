@@ -120,6 +120,16 @@ export default function BlogPostPage({
   const czesciTresci = post.content.split(ZNACZNIK_FILMU)
   const filmyWTresci = new Set(czesciTresci.filter((_, i) => i % 2 === 1))
   const filmyPodTrescia = (post.filmy ?? []).filter((f) => !filmyWTresci.has(f.youtubeId))
+  // `filmyWKafelkach`: sąsiednie znaczniki (między nimi tylko pusty tekst) tworzą jeden rząd kafelków
+  const sasiadujeZPoprzednim = (i: number) => i >= 3 && czesciTresci[i - 1].trim() === ''
+  const rzadFilmow = (i: number) => {
+    const filmy: NonNullable<typeof post.filmy> = []
+    for (let j = i; j < czesciTresci.length && (j === i || sasiadujeZPoprzednim(j)); j += 2) {
+      const film = post.filmy?.find((f) => f.youtubeId === czesciTresci[j])
+      if (film) filmy.push(film)
+    }
+    return filmy
+  }
 
   const relatedPosts = getRelatedPosts(params.slug, 6)
 
@@ -517,6 +527,22 @@ export default function BlogPostPage({
                 {czesciTresci.map((czesc, i) => {
                   if (i % 2 === 0) {
                     return <div key={i} dangerouslySetInnerHTML={{ __html: parseMarkdown(czesc) }} />
+                  }
+                  if (post.filmyWKafelkach) {
+                    return sasiadujeZPoprzednim(i) ? null : (
+                      <div key={i} className="not-prose my-8 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+                        {rzadFilmow(i).map((film) => (
+                          <WideoWpisu
+                            key={film.youtubeId}
+                            film={film}
+                            priorytet={false}
+                            className=""
+                            kompakt
+                            rozmiary="(min-width: 896px) 224px, (min-width: 768px) 25vw, 50vw"
+                          />
+                        ))}
+                      </div>
+                    )
                   }
                   const film = post.filmy?.find((f) => f.youtubeId === czesc)
                   return film ? (

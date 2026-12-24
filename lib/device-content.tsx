@@ -977,7 +977,7 @@ export const TRESC_KART: Record<string, TrescKarty> = {
     faq: [
       {
         q: 'Czym ZD230d różni się od ZD220d?',
-        a: 'ZD230d drukuje do 152 mm/s zamiast 102 mm/s, czyli o połowę szybciej, i można ją zamówić z Ethernetem albo Wi-Fi — ZD220d ma wyłącznie USB. Dochodzą też fabryczne opcje odklejaka i gilotyny, których w ZD220d nie ma. Reszta parametrów, w tym rozdzielczość 203 dpi i szerokość druku 104 mm, jest taka sama.',
+        a: 'ZD230d drukuje do 152 mm/s zamiast 102 mm/s, czyli o połowę szybciej, i można ją zamówić z Ethernetem albo Wi-Fi — ZD220d ma wyłącznie USB. Dochodzi też fabryczna opcja gilotyny, której w ZD220d nie ma (odklejak można zamówić w obu modelach). Reszta parametrów, w tym rozdzielczość 203 dpi i szerokość druku 104 mm, jest taka sama.',
         href: '/blog/zebra-zd220-vs-zd421-vs-zt411-porownanie',
         link: 'Porównanie biurkowych drukarek Zebra',
       },
@@ -1109,7 +1109,7 @@ export const TRESC_KART: Record<string, TrescKarty> = {
     faq: [
       {
         q: 'Czym ZD230t różni się od ZD220t?',
-        a: 'ZD230t drukuje do 152 mm/s zamiast 102 mm/s i przyjmuje taśmy 300-metrowe, podczas gdy ZD220t obsługuje wyłącznie 74-metrowe. Dochodzą fabryczne wersje z Ethernetem i Wi-Fi oraz opcje odklejaka i gilotyny — ZD220t ma tylko USB. Rozdzielczość 203 dpi i szerokość druku 104 mm są w obu modelach takie same.',
+        a: 'ZD230t drukuje do 152 mm/s zamiast 102 mm/s i przyjmuje taśmy 300-metrowe, podczas gdy ZD220t obsługuje wyłącznie 74-metrowe. Dochodzą fabryczne wersje z Ethernetem i Wi-Fi oraz opcja gilotyny — ZD220t ma tylko USB (odklejak można zamówić w obu modelach). Rozdzielczość 203 dpi i szerokość druku 104 mm są w obu modelach takie same.',
         href: '/blog/zebra-zd220-vs-zd421-vs-zt411-porownanie',
         link: 'Porównanie biurkowych drukarek Zebra',
       },
