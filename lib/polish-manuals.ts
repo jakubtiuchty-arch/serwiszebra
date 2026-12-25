@@ -7870,7 +7870,7 @@ Nawiguj strzałkami między ikonami. Wybrana ikona jest podświetlona (kolory od
 | **CALIBRATE** | Kalibracja czujników |
 | **PRINT QUALITY** | Test jakości druku |
 | **SENSOR PROFILE** | Profil czujników |
-| **FACTORY DEFAULTS** | Przywrócenie ustawień fabrycznych |
+| **LOAD DEFAULTS** | Przywrócenie ustawień: opcja FACTORY to ustawienia fabryczne |
 `
       },
       {
@@ -7938,7 +7938,7 @@ Drukarka może kalibrować czujniki sama po włączeniu albo po zamknięciu gło
 | Czujniki | Co 1 rolkę |
 | Ścieżka materiału/ribbonu | Co 1 rolkę |
 | Dispenser | W razie problemów |
-| Obcinacz | W razie problemów |
+| Obcinacz | Co 2–3 rolki etykiet |
 
 ### Czyszczenie głowicy i wałka
 
@@ -7961,12 +7961,18 @@ Drukarka może kalibrować czujniki sama po włączeniu albo po zamknięciu gło
 
 | Komunikat | Rozwiązanie |
 |-----------|-------------|
-| **PAPER OUT** | Załaduj materiał |
-| **RIBBON OUT** | Załaduj ribbon |
-| **HEAD OPEN** | Zamknij głowicę |
-| **THERMISTOR FAULT** | Błąd głowicy – skontaktuj się z [serwisem](/kontakt) |
-| **HEAD OVER TEMP** | Poczekaj na ostygnięcie |
-| **HEAD UNDER TEMP** | Przenieś w cieplejsze miejsce |
+| **MEDIA OUT / LOAD MEDIA** | Brak etykiet: załaduj materiał, wsuń go w szczelinę czujnika |
+| **ALERT / RIBBON OUT** | Brak ribbonu: załóż go do samej ścianki |
+| **WARNING / RIBBON IN** | Ribbon jest założony, a ustawiony jest druk termiczny: wyjmij go albo zmień PRINT METHOD |
+| **HEAD OPEN / CLOSE HEAD** | Zamknij głowicę |
+| **THERMISTOR / REPLACE PRINTHEAD** | Czujnik temperatury głowicy lub jej kabel – skontaktuj się z [serwisem](/kontakt) |
+| **PRINT HEAD OVERTEMP / PRINTING HALTED** | Głowica jest za gorąca, poczekaj, aż ostygnie |
+| **HEAD COLD / PRINTING HALTED** | Głowica jest za zimna, przenieś drukarkę w cieplejsze miejsce |
+| **PH NOT AUTHENTICATED / REPLACE PRINT HEAD** | Nieoryginalna głowica, potrzebna jest oryginalna |
+| **CUT ERROR** | Wyłącz drukarkę, odłącz zasilanie i wyczyść obcinacz |
+| **OUT OF MEMORY** | Zmniejsz projekt etykiety, sprawdź PRINT WIDTH |
+
+> 📘 **Usterki krok po kroku, z filmami:** [Serwis drukarki Zebra ZT220 i ZT230](/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa)
 
 ### Problemy z jakością druku
 
@@ -8109,11 +8115,11 @@ Zebra ZT220 to drukarka przemysłowa zaprojektowana do pracy w wymagających śr
 
 ### Cechy charakterystyczne
 
-- Metalowa konstrukcja przemysłowa
+- Obudowa z tworzywa
 - Prosty panel sterowania z 5 wskaźnikami LED
 - Kolorowe punkty dotykowe (złote) ułatwiające obsługę
 - Obsługa języków ZPL i ZPL II
-- Opcjonalny obcinacz, dispenser lub nawijak podkładu
+- Opcjonalny obcinacz lub dispenser
 - Obsługa materiałów rolkowych i składanych (fanfold)
 - Czujnik transmisyjny i refleksyjny
 
@@ -8254,14 +8260,20 @@ Po standardowym ładowaniu:
 
 ### Znaczenie wzorców LED
 
-| STATUS | PAUSE | SUPPLIES | Znaczenie |
-|--------|-------|----------|-----------|
-| Zielony | Wył. | Wył. | Drukarka gotowa |
-| Zielony | Żółty | Wył. | Wstrzymana (pauza) |
-| Żółty | Wył. | Wył. | Nagrzewanie |
-| Czerwony | Wył. | Czerwony | Brak materiału/ribbonu |
-| Czerwony | Wył. | Wył. | Otwarta głowica |
-| Mruga czerwony | Mruga | Mruga | Błąd – wymagany serwis |
+| Diody | Znaczenie |
+|-------|-----------|
+| STATUS zielony | Drukarka gotowa |
+| PAUSE żółta | Druk wstrzymany (pauza) |
+| STATUS czerwony, SUPPLIES czerwone | Brak etykiet |
+| STATUS czerwony, SUPPLIES miga na czerwono | Brak ribbonu |
+| STATUS żółty, SUPPLIES miga na żółto | Ribbon założony przy druku termicznym |
+| STATUS czerwony, PAUSE żółta | Otwarta głowica albo zacięty obcinacz |
+| STATUS żółty | Przegrzana głowica albo jej czujnik temperatury |
+| STATUS miga na żółto | Głowica za zimna albo przegrzany zasilacz lub płyta główna |
+| STATUS miga na czerwono | Drukarka nie odczytała rozdzielczości głowicy |
+| STATUS, PAUSE i DATA czerwone | Nieoryginalna głowica |
+
+> 📘 **Usterki krok po kroku, z filmami:** [Serwis drukarki Zebra ZT220 i ZT230](/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa)
 `
       },
       {
@@ -8340,7 +8352,7 @@ Kalibracja ręczna przez przyciski:
 1. Wyłącz drukarkę
 2. Naciśnij i przytrzymaj **CANCEL**
 3. Włącz drukarkę trzymając CANCEL
-4. Zwolnij gdy STATUS zamiga pierwszy raz
+4. Puść przycisk, gdy zgaśnie pierwsza dioda
 `
       },
       {
@@ -8355,7 +8367,7 @@ Kalibracja ręczna przez przyciski:
 | Czujniki | Co 1 rolkę |
 | Ścieżka materiału/ribbonu | Co 1 rolkę |
 | Dispenser (jeśli zainstalowany) | W razie problemów z odklejaniem |
-| Obcinacz (jeśli zainstalowany) | W razie problemów z cięciem |
+| Obcinacz (jeśli zainstalowany) | Co 2–3 rolki etykiet |
 
 ### Czyszczenie głowicy i wałka
 
@@ -8417,15 +8429,15 @@ Kalibracja ręczna przez przyciski:
 
 ### Testy diagnostyczne
 
-**Test FEED (jakość kodów kreskowych):**
+**Test FEED (próba zaczernienia i prędkości):**
 1. Wyłącz drukarkę
 2. Przytrzymaj FEED i włącz drukarkę
-3. Zwolnij gdy STATUS zamiga
+3. Puść przycisk, gdy zgaśnie pierwsza dioda
 
-**Test PAUSE (konfiguracja):**
+**Test PAUSE (jakość głowicy, 15 etykiet):**
 1. Wyłącz drukarkę  
 2. Przytrzymaj PAUSE i włącz drukarkę
-3. Zwolnij gdy STATUS zamiga
+3. Puść przycisk, gdy zgaśnie pierwsza dioda
 
 > Potrzebujesz pomocy? [Skontaktuj się z naszym serwisem](/kontakt)
 
@@ -8437,7 +8449,7 @@ Kalibracja ręczna przez przyciski:
         content: `
 ### Co to jest drukarka Zebra ZT220?
 
-**Odpowiedź:** Zebra ZT220 to **drukarka przemysłowa** z prostym panelem **wskaźników LED** (bez wyświetlacza LCD). Metalowa obudowa zapewnia trwałość w wymagających środowiskach. Konfiguracja odbywa się przez oprogramowanie lub komendy ZPL.
+**Odpowiedź:** Zebra ZT220 to **drukarka przemysłowa** z prostym panelem **wskaźników LED** (bez wyświetlacza LCD). Ma obudowę z tworzywa. Konfiguracja odbywa się przez oprogramowanie lub komendy ZPL.
 
 ### Jak skalibrować drukarkę Zebra ZT220?
 
@@ -8457,11 +8469,11 @@ Kalibracja ręczna przez przyciski:
 
 ### Co oznaczają diody LED na drukarce Zebra ZT220?
 
-**Odpowiedź:** **STATUS** zielony = gotowa, czerwony = błąd. **PAUSE** żółty = wstrzymana. **SUPPLIES** czerwony = brak materiału/ribbonu. **DATA** mruga = transmisja danych. **NETWORK** = stan sieci.
+**Odpowiedź:** **STATUS** zielony = gotowa, żółty = przegrzana głowica, czerwony = błąd. **PAUSE** żółta = wstrzymana. **SUPPLIES** czerwone = brak etykiet, migające na czerwono = brak ribbonu. **DATA** mruga = transmisja danych. **NETWORK** = stan sieci.
 
 ### Jak wydrukować raport konfiguracji na drukarce Zebra ZT220?
 
-**Odpowiedź:** Wyłącz drukarkę. Naciśnij i przytrzymaj **CANCEL**, włącz drukarkę. Zwolnij gdy STATUS zamiga pierwszy raz. Drukarka wydrukuje raport.
+**Odpowiedź:** Wyłącz drukarkę. Naciśnij i przytrzymaj **CANCEL**, włącz drukarkę. Puść przycisk, gdy zgaśnie pierwsza dioda. Drukarka wydrukuje raport.
 
 ### Jaka jest różnica między ZT220 a ZT230?
 

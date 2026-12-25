@@ -35450,7 +35450,7 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
   {
     slug: 'serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZT220/ZT230 — diagnostyka, naprawa i kalibracja [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy drukarek przemysłowych Zebra ZT220 i ZT230. Diagnostyka 5 diod LED (ZT220), komunikaty LCD (ZT230), 8 schematów naprawczych krok po kroku, kalibracja ręczna 14 kroków, regulacja docisku głowicy i napięcia taśmy. Koniec wsparcia 2027 — migracja do ZT111/ZT231. Cennik napraw. Diagnostyka w cenie naprawy.',
+    excerpt: 'Zebra ZT220 lub ZT230 nie drukuje? Znaczenie diod i komunikatów na ekranie, 35 usterek krok po kroku z krótkimi filmami osobno dla ZT220 i ZT230, kalibracja ręczna, docisk głowicy, naciąg taśmy, części zamienne i cennik napraw. Koniec wsparcia Zebry: 31 stycznia 2027 r.',
     coverImage: '/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa.jpeg',
     coverImageAlt: 'Serwis drukarek przemysłowych Zebra ZT220 i ZT230 — profesjonalna diagnostyka LED i LCD, kalibracja czujników, wymiana głowicy i konserwacja',
     author: {
@@ -35458,14 +35458,15 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-08',
-    readingTime: 22,
+    updatedAt: '2026-12-25', // 65 filmów o usterkach ZT220 i ZT230; poprawki: znaczenie diod, komunikaty ZT230, testy, gilotyna, nawijarka, obudowa
+    readingTime: 25,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
     category: 'troubleshooting',
     tags: ['ZT220', 'ZT230', 'ZT200 Series', 'drukarka przemysłowa', 'serwis drukarki zebra', 'naprawa ZT220', 'naprawa ZT230', 'diagnostyka', 'drukarka etykiet', 'kalibracja', 'LCD', 'LED', 'EOL', 'ZT111', 'ZT231'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZT220/ZT230 — diagnostyka, naprawa i kalibracja [2026]',
-      metaDescription: 'Zebra ZT220/ZT230 nie drukuje? Diody LED, błędy MEDIA OUT, RIBBON OUT, HEAD OPEN. Koniec wsparcia 2027. Diagnostyka w cenie naprawy.',
+      metaDescription: 'Zebra ZT220 lub ZT230 nie drukuje? Znaczenie diod i komunikatów, 35 usterek z filmami, kalibracja, części i cennik napraw. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zt220', 'serwis drukarki zebra zt230', 'serwis zebra zt220', 'serwis zebra zt230',
         'naprawa zebra zt220', 'naprawa zebra zt230', 'naprawa zt220', 'naprawa zt230',
@@ -35475,7 +35476,8 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
         'zebra zt220 head open', 'zebra zt230 head open', 'zebra zt220 head over temp', 'zebra zt230 head over temp',
         'zebra zt220 blady wydruk', 'zebra zt230 blady wydruk', 'zebra zt220 puste etykiety',
         'zebra zt220 nie wykrywa etykiet', 'zebra zt230 nie wykrywa etykiet',
-        'zebra zt230 thermistor fault', 'zebra zt230 cutter fault', 'zebra zt230 rewind full',
+        'zebra zt230 thermistor replace printhead', 'zebra zt230 cut error', 'zebra zt230 ribbon in', 'zebra zt230 out of memory',
+        'zebra zt230 ph not authenticated', 'zebra zt230 head cold', 'zebra zt230 print head overtemp', 'zebra zt220 nie włącza się',
         'zebra zt220 migająca dioda', 'zebra zt220 status czerwony', 'zebra zt220 status żółty',
         'zebra zt220 supplies miga', 'zebra zt220 network miga', 'zebra zt220 pause świeci',
         'zebra zt230 komunikaty lcd', 'zebra zt230 wyświetlacz', 'zebra zt230 error messages',
@@ -35508,511 +35510,1410 @@ Tak. Zebra ZT111 zastąpiła model ZT220 w ofercie. Drukarka jest kompatybilna z
       faqSchema: [
         {
           question: 'Drukarka Zebra ZT220 nie drukuje — co zrobić?',
-          answer: 'Sprawdź 5 diod LED na panelu: STATUS (zielona=OK, czerwona=błąd), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy). Wykonaj kalibrację czujników: przytrzymaj PAUSE + CANCEL przez 2 sekundy i postępuj według kolejnych kroków. Jeśli dioda STATUS jest czerwona — otwórz pokrywę i sprawdź czy głowica jest zamknięta, media i taśma załadowane prawidłowo. Diagnostyka w serwisie (w cenie naprawy, 99 zł netto przy rezygnacji): serwis-zebry.pl/#formularz'
+          answer: 'Sprawdź diody na panelu. Czerwony STATUS i czerwone SUPPLIES: brak etykiet. Czerwony STATUS i SUPPLIES migające na czerwono: brak taśmy. Czerwony STATUS i żółta PAUSE: otwarta głowica. Sama żółta PAUSE: druk jest zatrzymany, naciśnij PAUSE. Jeśli etykiety i taśma są na miejscu, zrób kalibrację: przytrzymaj PAUSE + CANCEL przez 2 sekundy.'
         },
         {
           question: 'Co oznaczają diody LED na drukarce Zebra ZT220?',
-          answer: 'ZT220 ma 5 diod: STATUS (zielona=gotowa, zielona migająca=pauza, bursztynowa=przegrzanie głowicy, czerwona=błąd), PAUSE (bursztynowa=pauza aktywna), DATA (zielona=transfer danych lub dane w buforze), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy, bursztynowa ciągła=taśma załadowana w trybie DT), NETWORK (zielona=100Base-T, bursztynowa=10Base-T, czerwona=błąd). Każda kombinacja wskazuje konkretny problem.'
+          answer: 'STATUS: zielony = gotowa, żółty = przegrzana głowica, migający żółty = za zimna głowica, czerwony = błąd, migający czerwony = nierozpoznana głowica. PAUSE: żółta = druk zatrzymany. DATA: miga, gdy drukarka odbiera dane. SUPPLIES: czerwone = brak etykiet, migające na czerwono = brak taśmy, migające na żółto = taśma założona w trybie bez taśmy. NETWORK: zielona = 100 Mb/s, żółta = 10 Mb/s, czerwona = błąd sieci. Trzy czerwone diody (STATUS, PAUSE i DATA) = nieoryginalna głowica.'
         },
         {
-          question: 'Jakie komunikaty wyświetla LCD na drukarce Zebra ZT230?',
-          answer: 'ZT230 wyświetla na LCD: PRINTER READY (gotowa), PRINTER PAUSED (wstrzymana), HEAD OPEN (głowica otwarta), RIBBON OUT (brak taśmy), MEDIA OUT (brak mediów), HEAD ELEMENT BAD (uszkodzona głowica), HEAD OVER TEMP (przegrzanie), THERMISTOR FAULT (awaria termistora), REWIND FULL (pełny nawijak), CUTTER FAULT (awaria gilotyny), OUT OF MEMORY (brak pamięci). Komunikat wskazuje dokładną przyczynę problemu.'
+          question: 'Jakie komunikaty wyświetla ekran drukarki Zebra ZT230?',
+          answer: 'MEDIA OUT / LOAD MEDIA (brak etykiet), ALERT / RIBBON OUT (brak taśmy), WARNING / RIBBON IN (taśma w trybie bez taśmy), HEAD OPEN / CLOSE HEAD (otwarta głowica), PRINT HEAD OVERTEMP / PRINTING HALTED (przegrzana głowica), HEAD COLD (za zimna głowica), THERMISTOR / REPLACE PRINTHEAD (czujnik temperatury głowicy), PH NOT AUTHENTICATED / REPLACE PRINT HEAD (nieoryginalna głowica), CUT ERROR (zacięta gilotyna), OUT OF MEMORY (brak pamięci) i ERROR CONDITION POWER SUPPLY (błąd zasilania).'
         },
         {
-          question: 'Jak skalibrować czujniki w drukarce Zebra ZT220/ZT230?',
-          answer: 'Kalibrację uruchamia się, przytrzymując PAUSE + CANCEL przez 2 sekundy przy drukarce w stanie gotowości (w ZT230 także z menu TOOLS lub SENSORS > MEDIA/RIBBON CAL). Drukarka najpierw mierzy sam podkład, potem etykietę; kolejne kroki zatwierdza się przyciskiem PAUSE. Automatyczną kalibrację po włączeniu lub zamknięciu głowicy włącza ustawienie POWER UP ACTION lub HEAD CLOSE ACTION = CALIBRATE. Kombinacja PAUSE + FEED nie kalibruje drukarki, tylko włącza tryb diagnostyczny.'
+          question: 'Dlaczego w Zebrze ZT220 SUPPLIES miga na czerwono?',
+          answer: 'Migające na czerwono SUPPLIES i czerwony STATUS znaczą, że drukarka nie widzi taśmy barwiącej. Wsuń rolkę i gilzę na trzpienie do samej ścianki, przeciągnij taśmę pod głowicą tuż przy ściance, nawiń ją na gilzę i naciśnij PAUSE. Jeśli drukujesz na etykietach termicznych, bez taśmy, zmień rodzaj druku w sterowniku na termiczny.'
+        },
+        {
+          question: 'Jak skalibrować drukarkę Zebra ZT220 lub ZT230?',
+          answer: 'Przytrzymaj PAUSE + CANCEL przez 2 sekundy, gdy drukarka jest gotowa. Wsuń w czujnik sam podkład, wyjmij taśmę, zamknij głowicę i naciśnij PAUSE. Potem wsuń w czujnik etykietę, załóż taśmę, zamknij głowicę i jeszcze raz naciśnij PAUSE. Na koniec naciśnij FEED: ma wyjść dokładnie jedna etykieta. Kombinacja PAUSE + FEED nie kalibruje drukarki, tylko włącza tryb diagnostyczny.'
+        },
+        {
+          question: 'Dlaczego Zebra ZT220 lub ZT230 zatrzymuje się przy starcie?',
+          answer: 'Częstą przyczyną jest stare oprogramowanie, wersja V72.18.4Z lub wcześniejsza. ZT230 staje wtedy na logo Zebry, a w ZT220 diody świecą i nie gasną. Pomaga wgranie wersji V72.19.6Z lub późniejszej programem ZDownloader, przez kabel USB. Jeśli to nie pomoże, uszkodzona może być płyta główna.'
         },
         {
           question: 'Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?',
-          answer: 'Cennik napraw ZT220/ZT230: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie/konserwacja — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny (ZT230) — od 400 zł, wymiana wałka dociskowego — od 300 zł. Czas realizacji naprawy: standardowo 5–7 dni roboczych; tryb ekspresowy 24–48 h za 299 zł netto po wcześniejszym ustaleniu. Formularz: serwis-zebry.pl/#formularz'
+          answer: 'Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji). Ceny netto: czyszczenie i konserwacja od 200 zł, wymiana głowicy 203 dpi od 1610 zł, wymiana głowicy 300 dpi od 2130 zł, naprawa płyty głównej od 650 zł, naprawa gilotyny od 400 zł, wymiana wałka dociskowego od 300 zł. Standardowa naprawa trwa 5–7 dni roboczych, tryb ekspresowy 24–48 godzin za 299 zł netto po wcześniejszym ustaleniu.'
         },
         {
           question: 'Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?',
-          answer: 'Trzy metody: (1) Klawisze: przytrzymaj FEED + PAUSE podczas włączania drukarki — reset do ustawień fabrycznych. (2) Komenda ZPL: wyślij ^JUF (reset fabryczny) lub ^JUN (reset sieci). (3) Menu LCD (tylko ZT230): Tools > LOAD DEFAULTS > FACTORY DEFAULTS. Reset sieci: przytrzymaj CANCEL + PAUSE podczas włączania drukarki.'
+          answer: 'Wyłącz drukarkę, przytrzymaj FEED + PAUSE, włącz ją i puść przyciski, gdy zgaśnie pierwsza dioda. W ZT230 możesz też wybrać w menu TOOLS > LOAD DEFAULTS > FACTORY. Komenda ZPL to ^JUF. Samą sieć resetuje CANCEL + PAUSE przy włączaniu albo komenda ^JUN. Po resecie zrób kalibrację.'
         },
         {
           question: 'Czym różni się Zebra ZT220 od ZT230?',
-          answer: 'ZT220 ma panel z 3 przyciskami i 5 diodami LED — bez wyświetlacza. ZT230 ma dodatkowy wyświetlacz LCD z komunikatami tekstowymi i menu konfiguracyjne. Oba modele mają identyczny mechanizm druku, te same głowice (203 lub 300 dpi), tę samą prędkość drukowania (152 mm/s) i identyczne porty komunikacyjne. ZT230 ma opcję gilotyny (cutter). Mechanizm druku i części zamienne są wymienne między modelami.'
+          answer: 'ZT220 ma 3 przyciski i 5 diod, bez ekranu, i obudowę z tworzywa. ZT230 ma ekran LCD z komunikatami, klawiaturę, menu i metalową obudowę. Oba modele drukują w 203 lub 300 dpi, z prędkością do 152 mm/s, i mogą mieć gilotynę albo moduł odklejania. Tylko ZT230 ma opcję nawijarki podkładu.'
         },
         {
           question: 'Kiedy kończy się wsparcie dla drukarek Zebra ZT220/ZT230?',
-          answer: 'Seria ZT200 (ZT220, ZT230) została wycofana ze sprzedaży 27 czerwca 2022 r. Wsparcie serwisowe Zebra kończy się 31 stycznia 2027 r. Po tej dacie Zebra nie gwarantuje dostępności części zamiennych ani aktualizacji firmware. Zalecana migracja: ZT220 na ZT111, ZT230 na ZT231. TAKMA serwisuje ZT200 bez ograniczeń czasowych.'
+          answer: 'Sprzedaż zakończyła się 27 czerwca 2022 r., a wsparcie Zebry kończy się 31 stycznia 2027 r. Po tej dacie Zebra nie gwarantuje części ani nowego oprogramowania. TAKMA dalej serwisuje ZT220 i ZT230.'
         },
         {
           question: 'Jak wyczyścić głowicę drukującą w Zebra ZT220/ZT230?',
-          answer: 'Otwórz pokrywę mediów i podnieś dźwignię zamka głowicy. Wyjmij taśmę i media. Użyj zestawu Zebra Preventive Maintenance Kit lub patyczka nasączonego 99,7% alkoholem izopropylowym. Przetrzyj brązowy pasek głowicy od końca do końca. Wyczyść też wałek dociskowy (platen roller) obracając go ręcznie. Częstotliwość: co rolkę etykiet (tryb termiczny bezpośredni) lub co rolkę taśmy (tryb termotransferowy).'
+          answer: 'Wyłącz drukarkę, otwórz pokrywę, podnieś głowicę i poczekaj, aż ostygnie. Wyjmij taśmę i etykiety, dotknij metalowej ramy drukarki. Przetrzyj brązowy pasek głowicy patyczkiem z alkoholem izopropylowym 99,7%, od końca do końca. Wyczyść też wałek, obracając go ręką. Powtarzaj to po każdej rolce taśmy, a przy druku bez taśmy po każdej rolce etykiet.'
         },
         {
-          question: 'Jaki model zastępuje drukarkę Zebra ZT220?',
-          answer: 'Bezpośrednim następcą ZT220 jest Zebra ZT111 z rodziny ZT100 Series. ZT111 ma identyczny uproszczony panel sterowania (3 przyciski + 5 diod LED, bez LCD), ale nowszy mechanizm druku, wyższą prędkość (254 mm/s vs 152 mm/s), lepszą łączność (Bluetooth, WiFi opcjonalnie) i wsparcie Link-OS. ZT230 z LCD zastąpiono modelem ZT231 z kolorowym ekranem dotykowym. Oba nowe modele są kompatybilne z mediami i taśmami ZT200.'
+          question: 'Jaki model zastępuje drukarkę Zebra ZT220 i ZT230?',
+          answer: 'ZT220 zastąpił model ZT111: podobny panel z 5 diodami, druk do 254 mm/s zamiast 152 mm/s. ZT230 zastąpił model ZT231 z kolorowym ekranem dotykowym, opcją RFID i drukiem do 305 mm/s. Oba drukują na tych samych etykietach i taśmach.'
         }
       ]
     },
-    content: `> **🎯 Szybka odpowiedź:** Drukarka **Zebra ZT220** lub **ZT230** nie drukuje? Sprawdź **5 diod LED** na panelu (ZT220) lub komunikat na **wyświetlaczu LCD** (ZT230). Czerwona STATUS + czerwona SUPPLIES = **brak mediów**, czerwona STATUS + migająca bursztynowa SUPPLIES = **brak taśmy**. Wykonaj kalibrację: przytrzymaj **PAUSE + CANCEL** przez 2 sekundy. Jeśli to nie pomoże — [wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz).
+    filmy: [
+    {
+      youtubeId: '8FNEpYZJj18',
+      tytul: 'Zebra ZT220: czerwone diody STATUS i SUPPLIES, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 świeci na czerwono diodami STATUS i SUPPLIES, chociaż etykiety są w środku. Jak wsunąć je w szczelinę czujnika, ustawić prowadnicę, przedmuchać czujnik i zrobić kalibrację przyciskami PAUSE i CANCEL.',
+      kadr: '/wideo/zt220-brak-etykiet.jpg',
+      czas: 'PT1M7S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, czerwone STATUS i SUPPLIES, brak etykiet (1:07).',
+      krotko: 'Zebra ZT220: czerwone STATUS i SUPPLIES, brak etykiet',
+    },
+    {
+      youtubeId: '-fOGn1AubYo',
+      tytul: 'Zebra ZT230: błąd Media Out, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje MEDIA OUT / LOAD MEDIA, chociaż etykiety są w środku. Jak wsunąć je w szczelinę czujnika, ustawić prowadnicę, przedmuchać czujnik i zrobić kalibrację przyciskami PAUSE i CANCEL.',
+      kadr: '/wideo/zt230-brak-etykiet.jpg',
+      czas: 'PT1M9S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Media Out, brak etykiet (1:09).',
+      krotko: 'Zebra ZT230: Media Out, brak etykiet',
+    },
+    {
+      youtubeId: 'mWw1cyI91sQ',
+      tytul: 'Zebra ZT220: SUPPLIES miga na czerwono, brak taśmy barwiącej',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 SUPPLIES miga na czerwono, chociaż taśma barwiąca jest w środku. Jak wsunąć rolkę i gilzę do samej ścianki, przeciągnąć taśmę przez czujnik i skalibrować drukarkę.',
+      kadr: '/wideo/zt220-brak-tasmy.jpg',
+      czas: 'PT1M7S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, SUPPLIES miga na czerwono, brak taśmy (1:07).',
+      krotko: 'Zebra ZT220: SUPPLIES miga na czerwono, brak taśmy',
+    },
+    {
+      youtubeId: 'oureF69_kWc',
+      tytul: 'Zebra ZT230: błąd Ribbon Out, brak taśmy barwiącej',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje ALERT / RIBBON OUT, chociaż taśma barwiąca jest w środku. Jak wsunąć rolkę i gilzę do samej ścianki, przeciągnąć taśmę przez czujnik i skalibrować drukarkę.',
+      kadr: '/wideo/zt230-brak-tasmy.jpg',
+      czas: 'PT1M8S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Ribbon Out, brak taśmy (1:08).',
+      krotko: 'Zebra ZT230: Ribbon Out, brak taśmy',
+    },
+    {
+      youtubeId: 'TfdCZhC1OaY',
+      tytul: 'Zebra ZT220: SUPPLIES miga na żółto, taśma w trybie bez taśmy',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 STATUS świeci, a SUPPLIES miga na żółto: taśma jest założona, a drukarka ma ustawiony druk bez taśmy. Jak sprawdzić etykiety paznokciem i kiedy wyjąć taśmę, a kiedy zmienić rodzaj druku w sterowniku.',
+      kadr: '/wideo/zt220-tasma-w-trybie-bez-tasmy.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, SUPPLIES miga na żółto, taśma w trybie bez taśmy (0:55).',
+      krotko: 'Zebra ZT220: SUPPLIES miga na żółto, taśma w trybie bez taśmy',
+    },
+    {
+      youtubeId: 'l8VtO8zuv6Y',
+      tytul: 'Zebra ZT230: komunikat Ribbon In, taśma w trybie bez taśmy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje WARNING / RIBBON IN: taśma jest założona, a drukarka ma ustawiony druk bez taśmy. Jak sprawdzić etykiety paznokciem i kiedy wyjąć taśmę, a kiedy zmienić PRINT METHOD.',
+      kadr: '/wideo/zt230-tasma-w-trybie-bez-tasmy.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Ribbon In, taśma w trybie bez taśmy (0:57).',
+      krotko: 'Zebra ZT230: Ribbon In, taśma w trybie bez taśmy',
+    },
+    {
+      youtubeId: 'B79fUKC1gRQ',
+      tytul: 'Zebra ZT220: czerwony STATUS i żółta PAUSE, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 świeci na czerwono (STATUS) i na żółto (PAUSE): głowica jest otwarta. Jak sprawdzić, co ją blokuje, i zamknąć dźwignię do samego końca.',
+      kadr: '/wideo/zt220-otwarta-glowica.jpg',
+      czas: 'PT47S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, czerwony STATUS i żółta PAUSE, otwarta głowica (0:47).',
+      krotko: 'Zebra ZT220: czerwony STATUS i żółta PAUSE, otwarta głowica',
+    },
+    {
+      youtubeId: 'c5Qca-w5kzE',
+      tytul: 'Zebra ZT230: błąd Head Open, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje HEAD OPEN / CLOSE HEAD, chociaż głowica wygląda na zamkniętą. Jak sprawdzić, co ją blokuje, i zamknąć dźwignię do samego końca.',
+      kadr: '/wideo/zt230-otwarta-glowica.jpg',
+      czas: 'PT45S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Head Open, otwarta głowica (0:45).',
+      krotko: 'Zebra ZT230: Head Open, otwarta głowica',
+    },
+    {
+      youtubeId: 'fUvDO5Qv6d4',
+      tytul: 'Zebra ZT220: STATUS świeci na żółto, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 staje w połowie pracy, a STATUS świeci na żółto: głowica jest za gorąca. Co zrobić, gdy dzieje się to często: wolne miejsce wokół drukarki, prędkość druku i zaczernienie.',
+      kadr: '/wideo/zt220-przegrzana-glowica.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, STATUS świeci na żółto, przegrzana głowica (0:51).',
+      krotko: 'Zebra ZT220: STATUS świeci na żółto, przegrzana głowica',
+    },
+    {
+      youtubeId: 'X63MdhSsSuA',
+      tytul: 'Zebra ZT230: Print Head Overtemp, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje PRINT HEAD OVERTEMP / PRINTING HALTED: głowica jest za gorąca. Co zrobić, gdy dzieje się to często: wolne miejsce wokół drukarki, prędkość druku i zaczernienie.',
+      kadr: '/wideo/zt230-przegrzana-glowica.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Print Head Overtemp, przegrzana głowica (0:54).',
+      krotko: 'Zebra ZT230: Print Head Overtemp, przegrzana głowica',
+    },
+    {
+      youtubeId: 'DC09-UMI7sI',
+      tytul: 'Zebra ZT220: STATUS miga na żółto, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 STATUS miga na żółto: głowica jest za zimna. Jaka temperatura jest potrzebna w pomieszczeniu i kiedy winny jest przegrzany zasilacz albo płyta główna.',
+      kadr: '/wideo/zt220-zimna-glowica.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, STATUS miga na żółto, za zimna głowica (0:50).',
+      krotko: 'Zebra ZT220: STATUS miga na żółto, za zimna głowica',
+    },
+    {
+      youtubeId: 'MdPLsdvwljo',
+      tytul: 'Zebra ZT230: komunikat Head Cold, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 miga na żółto i pokazuje HEAD COLD: głowica jest za zimna. Jaka temperatura jest potrzebna w pomieszczeniu i kiedy winny jest kabel głowicy albo jej czujnik temperatury.',
+      kadr: '/wideo/zt230-zimna-glowica.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Head Cold, za zimna głowica (0:50).',
+      krotko: 'Zebra ZT230: Head Cold, za zimna głowica',
+    },
+    {
+      youtubeId: 'xlCJ60n8o3Y',
+      tytul: 'Zebra ZT230: komunikat Thermistor, czujnik temperatury głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje THERMISTOR / REPLACE PRINTHEAD na zmianę z HEAD COLD. Co sprawdzić po kolei: restart, kabel głowicy i kiedy trzeba wymienić całą głowicę.',
+      kadr: '/wideo/zt230-czujnik-temperatury-glowicy.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Thermistor, czujnik temperatury głowicy (0:54).',
+      krotko: 'Zebra ZT230: Thermistor, czujnik temperatury głowicy',
+    },
+    {
+      youtubeId: 'hjb31pzXSx0',
+      tytul: 'Zebra ZT220: trzy czerwone diody, nieoryginalna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 świecą naraz trzy czerwone diody: STATUS, PAUSE i DATA. Drukarka nie przyjmuje nieoryginalnej głowicy. Co sprawdzić i jaka głowica jest potrzebna: 203 czy 300 dpi.',
+      kadr: '/wideo/zt220-nieoryginalna-glowica.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, trzy czerwone diody, nieoryginalna głowica (0:49).',
+      krotko: 'Zebra ZT220: trzy czerwone diody, nieoryginalna głowica',
+    },
+    {
+      youtubeId: 'pkcQR79RmAc',
+      tytul: 'Zebra ZT230: PH Not Authenticated, nieoryginalna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje PH NOT AUTHENTICATED / REPLACE PRINT HEAD. Drukarka nie przyjmuje nieoryginalnej głowicy. Co sprawdzić i jaka głowica jest potrzebna: 203 czy 300 dpi.',
+      kadr: '/wideo/zt230-nieoryginalna-glowica.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, PH Not Authenticated, nieoryginalna głowica (0:50).',
+      krotko: 'Zebra ZT230: PH Not Authenticated, nieoryginalna głowica',
+    },
+    {
+      youtubeId: '3aUosGcuNLo',
+      tytul: 'Zebra ZT220: STATUS miga na czerwono, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 STATUS miga na czerwono: drukarka nie odczytała, czy ma głowicę 203, czy 300 dpi. Co sprawdzić: restart, kabel głowicy i jej wersję.',
+      kadr: '/wideo/zt220-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, STATUS miga na czerwono, nierozpoznana głowica (0:50).',
+      krotko: 'Zebra ZT220: STATUS miga na czerwono, nierozpoznana głowica',
+    },
+    {
+      youtubeId: '38otYbelupQ',
+      tytul: 'Zebra ZT230: STATUS miga na czerwono, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT230 STATUS miga na czerwono: drukarka nie odczytała, czy ma głowicę 203, czy 300 dpi. Co sprawdzić: restart, kabel głowicy i jej wersję.',
+      kadr: '/wideo/zt230-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, STATUS miga na czerwono, nierozpoznana głowica (0:50).',
+      krotko: 'Zebra ZT230: STATUS miga na czerwono, nierozpoznana głowica',
+    },
+    {
+      youtubeId: 'J9Ouqo6s_8M',
+      tytul: 'Zebra ZT220 z gilotyną: czerwony STATUS i żółta PAUSE, zacięte ostrze',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 z gilotyną staje i świeci na czerwono i na żółto. Jak bezpiecznie wyczyścić zacięte ostrze z kleju, nasmarować je i uruchomić drukarkę.',
+      kadr: '/wideo/zt220-blad-gilotyny.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, czerwony STATUS i żółta PAUSE, zacięta gilotyna (1:01).',
+      krotko: 'Zebra ZT220: czerwony STATUS i żółta PAUSE, zacięta gilotyna',
+    },
+    {
+      youtubeId: 'YjHcKwLhHJk',
+      tytul: 'Zebra ZT230: Cut Error, zacięta gilotyna',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 z gilotyną pokazuje CUT ERROR. Jak bezpiecznie wyczyścić zacięte ostrze z kleju, nasmarować je i uruchomić drukarkę.',
+      kadr: '/wideo/zt230-blad-gilotyny.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Cut Error, zacięta gilotyna (0:58).',
+      krotko: 'Zebra ZT230: Cut Error, zacięta gilotyna',
+    },
+    {
+      youtubeId: 'JvG-M0piICc',
+      tytul: 'Zebra ZT230: Out Of Memory, brak pamięci drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje OUT OF MEMORY. Co znaczy drugi wiersz komunikatu, jak ustawić szerokość druku (PRINT WIDTH) i odchudzić projekt etykiety.',
+      kadr: '/wideo/zt230-brak-pamieci.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Out Of Memory, brak pamięci (0:53).',
+      krotko: 'Zebra ZT230: Out Of Memory, brak pamięci',
+    },
+    {
+      youtubeId: 'XQEpk47sSS8',
+      tytul: 'Zebra ZT230: Error Condition Power Supply, błąd zasilania',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pokazuje ERROR CONDITION POWER SUPPLY. Co sprawdzić po kolei: odłączenie od prądu, inne gniazdko i kabel, przegrzanie i nowsze oprogramowanie.',
+      kadr: '/wideo/zt230-blad-zasilania.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, Power Supply, błąd zasilania (0:55).',
+      krotko: 'Zebra ZT230: Power Supply, błąd zasilania',
+    },
+    {
+      youtubeId: '049wFoAuMsI',
+      tytul: 'Zebra ZT220 nie włącza się, żadna dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 nie włącza się i nie świeci żadna dioda. Co sprawdzić po kolei: przełącznik, kabel z obu stron, gniazdko i listwę.',
+      kadr: '/wideo/zt220-nie-wlacza-sie.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, nie włącza się (0:53).',
+      krotko: 'Zebra ZT220: nie włącza się',
+    },
+    {
+      youtubeId: 'Kgi3GoW1dFQ',
+      tytul: 'Zebra ZT230 nie włącza się, pusty ekran: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 nie włącza się, a ekran jest pusty. Co sprawdzić po kolei: przełącznik, kabel z obu stron, gniazdko i listwę.',
+      kadr: '/wideo/zt230-nie-wlacza-sie.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, nie włącza się, pusty ekran (0:51).',
+      krotko: 'Zebra ZT230: nie włącza się, pusty ekran',
+    },
+    {
+      youtubeId: 'Mqpjq8eWQH8',
+      tytul: 'Zebra ZT220 zatrzymuje się przy starcie: nowe oprogramowanie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 zatrzymuje się przy starcie, a diody świecą i nie gasną. Winne bywa stare oprogramowanie. Jak wgrać nowsze przez USB, także gdy drukarka nie reaguje.',
+      kadr: '/wideo/zt220-staje-przy-starcie.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, zatrzymuje się przy starcie (0:58).',
+      krotko: 'Zebra ZT220: zatrzymuje się przy starcie',
+    },
+    {
+      youtubeId: 'f60HkqmnYrg',
+      tytul: 'Zebra ZT230 zatrzymuje się na logo Zebry: nowe oprogramowanie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 zatrzymuje się na logo Zebry. Winne bywa stare oprogramowanie. Jak wgrać nowsze przez USB, także gdy drukarka nie reaguje.',
+      kadr: '/wideo/zt230-staje-przy-starcie.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, zatrzymuje się na logo Zebry (1:00).',
+      krotko: 'Zebra ZT230: zatrzymuje się na logo Zebry',
+    },
+    {
+      youtubeId: 'l_CVcHmLQqI',
+      tytul: 'Zebra ZT220 drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę i wałek, podnieść zaczernienie, zmniejszyć prędkość druku i sprawdzić taśmę barwiącą.',
+      kadr: '/wideo/zt220-blady-wydruk.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, blady wydruk (0:57).',
+      krotko: 'Zebra ZT220: blady wydruk',
+    },
+    {
+      youtubeId: 'iRguGz0kwRw',
+      tytul: 'Zebra ZT230 drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę i wałek, podnieść zaczernienie, zmniejszyć prędkość druku i sprawdzić taśmę barwiącą.',
+      kadr: '/wideo/zt230-blady-wydruk.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, blady wydruk (0:58).',
+      krotko: 'Zebra ZT230: blady wydruk',
+    },
+    {
+      youtubeId: 'dKAmr4efHbE',
+      tytul: 'Zebra ZT220 drukuje blado z jednej strony: docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 drukuje blado z jednej strony etykiety. Jak wyrównać docisk głowicy dwoma pokrętłami: wewnętrznym i zewnętrznym.',
+      kadr: '/wideo/zt220-blado-z-jednej-strony.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, blado z jednej strony (0:50).',
+      krotko: 'Zebra ZT220: blado z jednej strony',
+    },
+    {
+      youtubeId: 'YgqPA6xZfBM',
+      tytul: 'Zebra ZT230 drukuje blado z jednej strony: docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 drukuje blado z jednej strony etykiety. Jak wyrównać docisk głowicy dwoma pokrętłami: wewnętrznym i zewnętrznym.',
+      kadr: '/wideo/zt230-blado-z-jednej-strony.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, blado z jednej strony (0:50).',
+      krotko: 'Zebra ZT230: blado z jednej strony',
+    },
+    {
+      youtubeId: 'WE-OsjH85hQ',
+      tytul: 'Zebra ZT220: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, wydrukować test i poznać, czy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt220-biale-linie.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, białe linie na wydruku (0:53).',
+      krotko: 'Zebra ZT220: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'rUe3zOX6Ay8',
+      tytul: 'Zebra ZT230: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, wydrukować test i poznać, czy punkt głowicy jest spalony.',
+      kadr: '/wideo/zt230-biale-linie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, białe linie na wydruku (0:54).',
+      krotko: 'Zebra ZT230: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'J-2AeWZ3Wt4',
+      tytul: 'Zebra ZT220: marszczy się taśma barwiąca, ukośne kreski na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 marszczy się taśma barwiąca, a na etykietach widać ukośne kreski. Jak założyć taśmę od nowa, ustawić naciąg na obu trzpieniach i wyrównać docisk głowicy.',
+      kadr: '/wideo/zt220-marszczenie-tasmy.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, marszczy się taśma (0:59).',
+      krotko: 'Zebra ZT220: marszczy się taśma',
+    },
+    {
+      youtubeId: 'Wm7Py1yHRnQ',
+      tytul: 'Zebra ZT230: marszczy się taśma barwiąca, ukośne kreski na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT230 marszczy się taśma barwiąca, a na etykietach widać ukośne kreski. Jak założyć taśmę od nowa, ustawić naciąg na obu trzpieniach i wyrównać docisk głowicy.',
+      kadr: '/wideo/zt230-marszczenie-tasmy.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, marszczy się taśma (0:59).',
+      krotko: 'Zebra ZT230: marszczy się taśma',
+    },
+    {
+      youtubeId: 'GDL8_ispG8A',
+      tytul: 'Zebra ZT220 zrywa taśmę barwiącą: zaczernienie i czysta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 ciągle zrywa taśmę barwiącą. Jak wyczyścić głowicę, założyć taśmę od nowa, zmniejszyć zaczernienie i sprawdzić, po której stronie jest farba.',
+      kadr: '/wideo/zt220-zrywa-tasme.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, zrywa taśmę (1:00).',
+      krotko: 'Zebra ZT220: zrywa taśmę',
+    },
+    {
+      youtubeId: 'UHwRR_nXYzk',
+      tytul: 'Zebra ZT230 zrywa taśmę barwiącą: zaczernienie i czysta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 ciągle zrywa taśmę barwiącą. Jak wyczyścić głowicę, założyć taśmę od nowa, zmniejszyć zaczernienie i sprawdzić, po której stronie jest farba.',
+      kadr: '/wideo/zt230-zrywa-tasme.jpg',
+      czas: 'PT1M2S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, zrywa taśmę (1:02).',
+      krotko: 'Zebra ZT230: zrywa taśmę',
+    },
+    {
+      youtubeId: '1eDTO2TlWls',
+      tytul: 'Zebra ZT220: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z Zebry ZT220. Jak zrobić próbę zaczernienia przyciskiem FEED, wybrać najlepszą etykietę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/zt220-kody-sie-nie-skanuja.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, kody się nie skanują (0:49).',
+      krotko: 'Zebra ZT220: kody się nie skanują',
+    },
+    {
+      youtubeId: '6O_WMv0lJpI',
+      tytul: 'Zebra ZT230: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów z Zebry ZT230. Jak zrobić próbę zaczernienia przyciskiem FEED, wybrać najlepszą etykietę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/zt230-kody-sie-nie-skanuja.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, kody się nie skanują (0:49).',
+      krotko: 'Zebra ZT230: kody się nie skanują',
+    },
+    {
+      youtubeId: '11SrOqXqoSE',
+      tytul: 'Zebra ZT220: rozmazany wydruk i czarne smugi',
+      opis: 'Animowany poradnik serwis-zebry.pl: Wydruk z Zebry ZT220 rozmazuje się i zostawia czarne smugi. Jak dobrać taśmę do etykiet, wyczyścić głowicę i kiedy zmniejszyć naciąg taśmy.',
+      kadr: '/wideo/zt220-wydruk-sie-rozmazuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, rozmazany wydruk i smugi (0:56).',
+      krotko: 'Zebra ZT220: rozmazany wydruk i smugi',
+    },
+    {
+      youtubeId: 'iXyQV8bTPvU',
+      tytul: 'Zebra ZT230: rozmazany wydruk i czarne smugi',
+      opis: 'Animowany poradnik serwis-zebry.pl: Wydruk z Zebry ZT230 rozmazuje się i zostawia czarne smugi. Jak dobrać taśmę do etykiet, wyczyścić głowicę i kiedy zmniejszyć naciąg taśmy.',
+      kadr: '/wideo/zt230-wydruk-sie-rozmazuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, rozmazany wydruk i smugi (0:56).',
+      krotko: 'Zebra ZT230: rozmazany wydruk i smugi',
+    },
+    {
+      youtubeId: '3pf-I1Ma6pY',
+      tytul: 'Zebra ZT220 pomija co drugą etykietę: kalibracja czujnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 pomija co drugą etykietę albo drukuje na przerwie. Jak skalibrować czujnik przyciskami PAUSE i CANCEL i sprawdzić rodzaj etykiet w ustawieniach.',
+      kadr: '/wideo/zt220-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, pomija co drugą etykietę (0:53).',
+      krotko: 'Zebra ZT220: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: 'aV-B8g8yf_I',
+      tytul: 'Zebra ZT230 pomija co drugą etykietę: kalibracja czujnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 pomija co drugą etykietę albo drukuje na przerwie. Jak skalibrować czujnik przyciskami PAUSE i CANCEL i sprawdzić rodzaj etykiet w ustawieniach.',
+      kadr: '/wideo/zt230-drukuje-co-druga-etykiete.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, pomija co drugą etykietę (0:53).',
+      krotko: 'Zebra ZT230: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: '69LHuyhOv9g',
+      tytul: 'Zebra ZT220: nieudana kalibracja etykiet, co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 po kalibracji dalej gubi etykiety. Co sprawdzić: czujniki, ułożenie etykiet, przerwę od 2 do 4 milimetrów i rodzaj etykiet w ustawieniach.',
+      kadr: '/wideo/zt220-nieudana-kalibracja.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, nieudana kalibracja (1:05).',
+      krotko: 'Zebra ZT220: nieudana kalibracja',
+    },
+    {
+      youtubeId: 'rgYX5Ct_R3Y',
+      tytul: 'Zebra ZT230: nieudana kalibracja etykiet, co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 po kalibracji dalej gubi etykiety. Co sprawdzić: czujniki, ułożenie etykiet, przerwę od 2 do 4 milimetrów i rodzaj etykiet w ustawieniach.',
+      kadr: '/wideo/zt230-nieudana-kalibracja.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, nieudana kalibracja (1:05).',
+      krotko: 'Zebra ZT230: nieudana kalibracja',
+    },
+    {
+      youtubeId: 'q9LXOVj0cpw',
+      tytul: 'Zebra ZT220: etykiety uciekają na bok, prowadnice i docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w Zebrze ZT220 uciekają na bok. Jak ustawić rolkę i prowadnice, a potem docisk głowicy na zewnętrznym i wewnętrznym pokrętle.',
+      kadr: '/wideo/zt220-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, etykiety uciekają na bok (0:49).',
+      krotko: 'Zebra ZT220: etykiety uciekają na bok',
+    },
+    {
+      youtubeId: 'TzdFPh4q-jo',
+      tytul: 'Zebra ZT230: etykiety uciekają na bok, prowadnice i docisk głowicy',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykiety w Zebrze ZT230 uciekają na bok. Jak ustawić rolkę i prowadnice, a potem docisk głowicy na zewnętrznym i wewnętrznym pokrętle.',
+      kadr: '/wideo/zt230-etykiety-uciekaja-na-bok.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, etykiety uciekają na bok (0:49).',
+      krotko: 'Zebra ZT230: etykiety uciekają na bok',
+    },
+    {
+      youtubeId: 'y8yZ-zNVCyo',
+      tytul: 'Zebra ZT220 wysuwa puste etykiety: test drukarki i taśma barwiąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 wysuwa puste etykiety. Jak wydrukować test bez komputera, sprawdzić etykiety paznokciem i poprawnie założyć taśmę barwiącą.',
+      kadr: '/wideo/zt220-puste-etykiety.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, puste etykiety (0:56).',
+      krotko: 'Zebra ZT220: puste etykiety',
+    },
+    {
+      youtubeId: 'xdQ8TSILbNw',
+      tytul: 'Zebra ZT230 wysuwa puste etykiety: test drukarki i taśma barwiąca',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 wysuwa puste etykiety. Jak wydrukować test bez komputera, sprawdzić etykiety paznokciem i poprawnie założyć taśmę barwiącą.',
+      kadr: '/wideo/zt230-puste-etykiety.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, puste etykiety (0:56).',
+      krotko: 'Zebra ZT230: puste etykiety',
+    },
+    {
+      youtubeId: 'akDN4te7Wts',
+      tytul: 'Zebra ZT220 nie drukuje, PAUSE świeci na żółto',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 nie drukuje, a dioda PAUSE świeci na żółto. Jak wznowić druk, skasować stare wydruki i co zrobić, gdy pauza włącza się sama.',
+      kadr: '/wideo/zt220-pauza.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, PAUSE świeci na żółto, nie drukuje (0:51).',
+      krotko: 'Zebra ZT220: PAUSE świeci na żółto, nie drukuje',
+    },
+    {
+      youtubeId: 'qaGbZ4feceE',
+      tytul: 'Zebra ZT230 nie drukuje, PAUSE świeci na żółto',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 nie drukuje, a dioda PAUSE świeci na żółto. Jak wznowić druk, skasować stare wydruki i co zrobić, gdy pauza włącza się sama.',
+      kadr: '/wideo/zt230-pauza.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, PAUSE świeci na żółto, nie drukuje (0:52).',
+      krotko: 'Zebra ZT230: PAUSE świeci na żółto, nie drukuje',
+    },
+    {
+      youtubeId: 'o4NF_U23G9g',
+      tytul: 'Zebra ZT220 nie odkleja etykiet od podkładu: moduł odklejania',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 nie odkleja etykiet od podkładu. Jak otworzyć moduł odklejania, wyczyścić wałek i listwę, przełożyć podkład i sprawdzić tryb druku.',
+      kadr: '/wideo/zt220-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra ZT220: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'KBubqc-eFhE',
+      tytul: 'Zebra ZT230 nie odkleja etykiet od podkładu: moduł odklejania',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 nie odkleja etykiet od podkładu. Jak otworzyć moduł odklejania, wyczyścić wałek i listwę, przełożyć podkład i sprawdzić tryb druku.',
+      kadr: '/wideo/zt230-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra ZT230: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'h5mSFHrjVTw',
+      tytul: 'Zebra ZT220: etykieta odrywa się w złym miejscu, pozycja odrywania',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykieta z Zebry ZT220 odrywa się w złym miejscu. Jak ustawić pozycję odrywania (TEAR OFF), wyczyścić wałek i kiedy zrobić kalibrację.',
+      kadr: '/wideo/zt220-odrywa-w-zlym-miejscu.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, odrywa w złym miejscu (0:53).',
+      krotko: 'Zebra ZT220: odrywa w złym miejscu',
+    },
+    {
+      youtubeId: 'QSU4WQPRDSk',
+      tytul: 'Zebra ZT230: etykieta odrywa się w złym miejscu, pozycja odrywania',
+      opis: 'Animowany poradnik serwis-zebry.pl: Etykieta z Zebry ZT230 odrywa się w złym miejscu. Jak ustawić pozycję odrywania (TEAR OFF), wyczyścić wałek i kiedy zrobić kalibrację.',
+      kadr: '/wideo/zt230-odrywa-w-zlym-miejscu.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, odrywa w złym miejscu (0:55).',
+      krotko: 'Zebra ZT230: odrywa w złym miejscu',
+    },
+    {
+      youtubeId: 'kwXxQjVYmjQ',
+      tytul: 'Zebra ZT220: komputer nie widzi drukarki przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi Zebry ZT220 podłączonej kablem USB. Jak sprawdzić drukarkę bez komputera, podłączyć kabel i zainstalować ją w programie Zebra Setup Utilities.',
+      kadr: '/wideo/zt220-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, komputer nie widzi drukarki (USB) (0:59).',
+      krotko: 'Zebra ZT220: komputer nie widzi drukarki (USB)',
+    },
+    {
+      youtubeId: '6Tucc9TAqUI',
+      tytul: 'Zebra ZT230: komputer nie widzi drukarki przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi Zebry ZT230 podłączonej kablem USB. Jak sprawdzić drukarkę bez komputera, podłączyć kabel i zainstalować ją w programie Zebra Setup Utilities.',
+      kadr: '/wideo/zt230-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, komputer nie widzi drukarki (USB) (0:59).',
+      krotko: 'Zebra ZT230: komputer nie widzi drukarki (USB)',
+    },
+    {
+      youtubeId: 'JT4gHDG8SzQ',
+      tytul: 'Zebra ZT220: drukarki nie widać w sieci, dioda NETWORK i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZT220 nie widać w sieci. Co pokazuje dioda NETWORK, jak sprawdzić adres IP drukarki i ustawić stały adres.',
+      kadr: '/wideo/zt220-brak-sieci.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, drukarki nie widać w sieci (0:57).',
+      krotko: 'Zebra ZT220: drukarki nie widać w sieci',
+    },
+    {
+      youtubeId: 'oVZcCefNEL0',
+      tytul: 'Zebra ZT230: drukarki nie widać w sieci, dioda NETWORK i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZT230 nie widać w sieci. Co pokazuje dioda NETWORK, jak sprawdzić adres IP drukarki i ustawić stały adres.',
+      kadr: '/wideo/zt230-brak-sieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, drukarki nie widać w sieci (0:55).',
+      krotko: 'Zebra ZT230: drukarki nie widać w sieci',
+    },
+    {
+      youtubeId: 'OYTp4-O8n3U',
+      tytul: 'Zebra ZT220 nie łączy się z Wi-Fi: co pokazuje dioda NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 nie łączy się z Wi-Fi. Co znaczą kolory diody NETWORK i jak ustawić nazwę sieci i hasło programem Zebra Setup Utilities.',
+      kadr: '/wideo/zt220-wifi.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, brak połączenia z Wi-Fi (0:52).',
+      krotko: 'Zebra ZT220: brak połączenia z Wi-Fi',
+    },
+    {
+      youtubeId: 'RDF7R1BPToU',
+      tytul: 'Zebra ZT230 nie łączy się z Wi-Fi: co pokazuje dioda NETWORK',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 nie łączy się z Wi-Fi. Co znaczą kolory diody NETWORK i jak ustawić nazwę sieci i hasło programem Zebra Setup Utilities.',
+      kadr: '/wideo/zt230-wifi.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, brak połączenia z Wi-Fi (0:52).',
+      krotko: 'Zebra ZT230: brak połączenia z Wi-Fi',
+    },
+    {
+      youtubeId: '8Nvo1pQCHG4',
+      tytul: 'Zebra ZT220: DATA miga, a drukarka nie drukuje',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT220 miga dioda DATA, a nic się nie drukuje. Jak sprawdzić sterownik ZPL, wyjść z trybu testowego i przywrócić ustawienia fabryczne.',
+      kadr: '/wideo/zt220-miga-data.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, DATA miga, nic się nie drukuje (0:58).',
+      krotko: 'Zebra ZT220: DATA miga, nic się nie drukuje',
+    },
+    {
+      youtubeId: '3WHNbdP8s7Y',
+      tytul: 'Zebra ZT230: DATA miga, a drukarka nie drukuje',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZT230 miga dioda DATA, a nic się nie drukuje. Jak sprawdzić sterownik ZPL, wyjść z trybu testowego i przywrócić ustawienia fabryczne.',
+      kadr: '/wideo/zt230-miga-data.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, DATA miga, nic się nie drukuje (0:58).',
+      krotko: 'Zebra ZT230: DATA miga, nic się nie drukuje',
+    },
+    {
+      youtubeId: 'o2BT8t4tE4o',
+      tytul: 'Zebra ZT220 gubi ustawienia po wyłączeniu: sterownik i oprogramowanie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT220 gubi ustawienia po wyłączeniu. Jak wydrukować etykietę z ustawieniami, sprawdzić sterownik i wersję oprogramowania drukarki.',
+      kadr: '/wideo/zt220-nie-zapisuje-ustawien.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT220, gubi ustawienia (0:55).',
+      krotko: 'Zebra ZT220: gubi ustawienia',
+    },
+    {
+      youtubeId: 'Ur8Q93nQcDc',
+      tytul: 'Zebra ZT230 gubi ustawienia po wyłączeniu: sterownik i oprogramowanie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZT230 gubi ustawienia po wyłączeniu. Jak wydrukować etykietę z ustawieniami, sprawdzić sterownik i wersję oprogramowania drukarki.',
+      kadr: '/wideo/zt230-nie-zapisuje-ustawien.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, gubi ustawienia (0:56).',
+      krotko: 'Zebra ZT230: gubi ustawienia',
+    },
+    {
+      youtubeId: 'No7JM66oggg',
+      tytul: 'Zebra ZT230: zmiana języka na ekranie drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Ekran Zebry ZT230 jest w obcym języku. Jak przejść w menu na ikonę języka, wybrać angielski i co zrobić, gdy język zmienia się po każdym wydruku.',
+      kadr: '/wideo/zt230-obcy-jezyk.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, zmiana języka na ekranie (0:52).',
+      krotko: 'Zebra ZT230: zmiana języka na ekranie',
+    },
+    {
+      youtubeId: 'N-aRkWHovTw',
+      tytul: 'Zebra ZT230: na ekranie brakuje liter, kontrast i wyświetlacz',
+      opis: 'Animowany poradnik serwis-zebry.pl: Na ekranie Zebry ZT230 brakuje liter albo ich fragmentów. Jak zmienić kontrast (LCD CONTRAST) i poznać, że uszkodzony jest wyświetlacz.',
+      kadr: '/wideo/zt230-brakuje-znakow.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-25T10:00:00+01:00',
+      podpis: 'Film: Zebra ZT230, na ekranie brakuje liter (0:49).',
+      krotko: 'Zebra ZT230: na ekranie brakuje liter',
+    },
+    ],
+    filmyWKafelkach: true, // po dwa filmy pod usterką: ZT220 i ZT230
+    content: `> **🎯 Szybka odpowiedź:** Drukarka **Zebra ZT220** lub **ZT230** nie drukuje? W ZT220 sprawdź **5 diod** na panelu, w ZT230 przeczytaj **komunikat na ekranie**. Czerwony STATUS i czerwone SUPPLIES to **brak etykiet** (MEDIA OUT). Czerwony STATUS i SUPPLIES **migające na czerwono** to **brak taśmy** (RIBBON OUT). Czerwony STATUS i żółta PAUSE to **otwarta głowica** (HEAD OPEN). Jeśli materiały są na miejscu, zrób kalibrację: przytrzymaj **PAUSE + CANCEL** przez 2 sekundy. Nie pomogło? [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz).
 
-**Zebra ZT220** i **ZT230** to drukarki przemysłowe z serii ZT200 — jedne z najpopularniejszych modeli w polskich magazynach, centrach logistycznych i zakładach produkcyjnych. **ZT220** ma uproszczony panel z **3 przyciskami i 5 diodami LED** (bez wyświetlacza), natomiast **ZT230** posiada dodatkowy **wyświetlacz LCD** z komunikatami tekstowymi i menu konfiguracyjne.
+**Zebra ZT220** i **ZT230** to drukarki przemysłowe z serii ZT200, które od lat pracują w magazynach, centrach logistycznych i zakładach produkcyjnych. **ZT220** ma prosty panel z **3 przyciskami i 5 diodami**, bez ekranu. **ZT230** ma dodatkowo **ekran LCD** z komunikatami i menu.
 
-**Model ZT220 oraz ZT230 został wycofany ze sprzedaży 27 czerwca 2022 r.**, a wsparcie serwisowe Zebra kończy się **31 stycznia 2027 r.** Mimo statusu EOL (End of Life) drukarki te nadal pracują w tysiącach firm — ten przewodnik pomoże Ci utrzymać je w pełnej sprawności do końca ich życia eksploatacyjnego.
+**Oba modele wycofano ze sprzedaży 27 czerwca 2022 r.**, a wsparcie Zebry kończy się **31 stycznia 2027 r.** Ten poradnik pomoże utrzymać je w ruchu: opisuje 35 usterek i pod każdą ma krótki film.
+
+**Filmy** są osobne dla ZT220 i ZT230, bo ZT220 mówi o usterce diodami, a ZT230 napisem na ekranie. Wszystkie znajdziesz też na playlistach [Zebra ZT220: usterki i naprawa](https://www.youtube.com/playlist?list=PLS2I3M5FBPTA) i [Zebra ZT230: usterki i naprawa](https://www.youtube.com/playlist?list=PLDQE2xHgo_XM).
 
 ---
 
-## Seria ZT200 — ZT220 vs ZT230
+## Seria ZT200: ZT220 a ZT230
 
 | Cecha | **ZT220** | **ZT230** |
 |-------|-----------|-----------|
-| **Panel sterowania** | 3 przyciski + 5 diod LED | 3 przyciski + 5 diod LED + **wyświetlacz LCD** |
-| **Diagnostyka** | Kolory i stany diod LED | Komunikaty tekstowe na LCD + diody LED |
-| **Konfiguracja** | Komendy ZPL / strona WWW | Menu LCD + komendy ZPL / strona WWW |
-| **Rozdzielczość** | 203 dpi | 203 dpi / **300 dpi** |
-| **Prędkość druku** | 152 mm/s (6 cali/s) | 152 mm/s (6 cali/s) |
-| **Gilotyna (cutter)** | Brak | Opcja |
-| **Wewnętrzny nawijak** | Brak | Opcja |
+| **Panel** | 3 przyciski i 5 diod | 5 diod, ekran LCD i klawiatura |
+| **Skąd wiesz, co się stało** | Kolory diod | Komunikat na ekranie i diody |
+| **Ustawienia** | Sterownik, Zebra Setup Utilities, komendy ZPL | Menu na ekranie, sterownik, komendy ZPL |
+| **Obudowa** | Tworzywo | Metal |
+| **Rozdzielczość** | 203 dpi, opcja 300 dpi | 203 dpi, opcja 300 dpi |
+| **Prędkość druku** | do 152 mm/s | do 152 mm/s |
+| **Gilotyna** | Opcja | Opcja |
+| **Moduł odklejania** | Opcja | Opcja |
+| **Nawijarka podkładu** | Brak | Opcja |
 | **Następca** | **ZT111** | **ZT231** |
-| **Mechanizm druku** | Identyczny | Identyczny |
-| **Głowice drukujące** | Wymienne z ZT230 | Wymienne z ZT220 |
 
-> **💡 Wskazówka:** Mimo różnic w panelu sterowania, **mechanizm druku ZT220 i ZT230 jest identyczny**. Wszystkie procedury serwisowe dotyczące głowicy, wałka, mediów i taśmy są takie same dla obu modeli.
+> **💡 Wskazówka:** Mechanizm druku jest w obu modelach taki sam. Czyszczenie głowicy, docisk, naciąg taśmy i kalibracja przyciskami wyglądają identycznie.
 
 ---
 
-## Panel sterowania — 3 przyciski i 5 diod LED
+## Co znaczą diody i komunikaty na ekranie
 
-Oba modele (ZT220 i ZT230) mają **3 przyciski fizyczne** na panelu sterowania:
+Pięć diod: **STATUS**, **PAUSE**, **DATA**, **SUPPLIES** i **NETWORK**. W ZT220 to jedyna informacja o usterce, dlatego liczy się nie tylko kolor, ale też to, czy dioda świeci, czy miga.
 
-| Przycisk | Funkcja | Opis |
-|----------|---------|------|
-| **PAUSE** | Wstrzymanie/wznowienie | Wstrzymuje drukowanie po bieżącej etykiecie. Ponowne naciśnięcie wznawia. |
-| **FEED** | Podanie etykiety | Podaje jedną pustą etykietę. W trybie ciągłym — podaje media o długość jednego formatu. |
-| **CANCEL** | Anulowanie | Anuluje jedno zadanie druku w buforze. Przytrzymanie 2 sekundy — anuluje wszystkie zadania. |
-
-Nad przyciskami znajduje się **5 diod LED**: **STATUS**, **PAUSE**, **DATA**, **SUPPLIES** i **NETWORK**. W modelu ZT230 dodatkowo zamontowany jest **wyświetlacz LCD** wyświetlający komunikaty tekstowe.
-
-### Kluczowe kombinacje przycisków
-
-| Kombinacja | Kiedy | Efekt |
-|------------|-------|-------|
-| **CANCEL** (przytrzymaj przy włączaniu) | Włączanie drukarki | Wydruk etykiety konfiguracyjnej + etykiety sieci |
-| **PAUSE** (przytrzymaj przy włączaniu) | Włączanie drukarki | Test PAUSE (test mechanizmu druku) |
-| **FEED + PAUSE** (przytrzymaj przy włączaniu) | Włączanie drukarki | **Reset do ustawień fabrycznych** |
-| **CANCEL + PAUSE** (przytrzymaj przy włączaniu) | Włączanie drukarki | **Reset ustawień sieci** |
-| **FEED + CANCEL** (przytrzymaj przy włączaniu) | Włączanie drukarki | Wydruk profilu czujnika |
-| **PAUSE + CANCEL** (przytrzymaj 2 sek.) | Drukarka włączona | **Kalibracja czujników** (kroki opisane niżej) |
-| **PAUSE + FEED** (przytrzymaj 2 sek.) | Drukarka włączona | Tryb diagnostyczny (zrzut danych) |
-
----
-
-## Diagnostyka 5 diod LED — ZT220
-
-Panel sterowania ZT220 wyposażony jest w **5 diod LED**. Każda dioda może świecić w różnych kolorach i trybach — kombinacje stanów pozwalają zidentyfikować problem bez podłączania drukarki do komputera.
-
-### Dioda STATUS
-
-| Stan | Kolor | Znaczenie |
-|------|-------|-----------|
-| Świeci ciągłe | 🟢 Zielona | Drukarka **gotowa** — normalny stan pracy |
-| Miga | 🟢 Zielona | Drukarka **wstrzymana** lub w buforze przechowywany jest niekompletny format |
-| Świeci ciągłe | 🟡 Bursztynowa | **Przegrzanie głowicy** (HEAD OVER TEMP) — drukarka czeka na schłodzenie |
-| Świeci ciągłe | 🔴 Czerwona | **Błąd krytyczny**: głowica otwarta / brak mediów / brak taśmy / awaria termistora |
-
-### Dioda PAUSE
-
-| Stan | Kolor | Znaczenie |
-|------|-------|-----------|
-| Świeci ciągłe | 🟡 Bursztynowa | Drukarka jest w trybie **pauzy** — naciśnij PAUSE aby wznowić |
-| Zgaszona | — | Drukarka nie jest wstrzymana |
-
-### Dioda DATA
-
-| Stan | Kolor | Znaczenie |
-|------|-------|-----------|
-| Świeci ciągłe | 🟢 Zielona | W buforze są **dane do wydrukowania** (format zapisany, ale niewydrukowany) |
-| Miga | 🟢 Zielona | **Transfer danych** w toku |
-| Zgaszona | — | Brak danych w buforze |
-
-### Dioda SUPPLIES
-
-| Stan | Kolor | Znaczenie |
-|------|-------|-----------|
-| Świeci ciągłe | 🔴 Czerwona | **MEDIA OUT** — brak mediów (etykiet/papieru) lub media nieprawidłowo załadowane |
-| Miga | 🟡 Bursztynowa | **RIBBON OUT** — brak taśmy termotransferowej lub taśma nieprawidłowo załadowana |
-| Świeci ciągłe | 🟡 Bursztynowa | Taśma załadowana, ale drukarka ustawiona na tryb **termiczny bezpośredni (DT)** — wyjmij taśmę lub zmień tryb na TT |
-| Zgaszona | — | Media i taśma załadowane prawidłowo |
+| Diody | Komunikat na ekranie ZT230 | Co to znaczy |
+|-------|---------------------------|--------------|
+| 🟢 STATUS świeci na zielono | PRINTER READY | Drukarka gotowa |
+| 🟡 PAUSE świeci na żółto | PRINTER PAUSED | Druk zatrzymany, naciśnij PAUSE |
+| 🔴 STATUS i 🔴 SUPPLIES świecą na czerwono | MEDIA OUT / LOAD MEDIA | Brak etykiet |
+| 🔴 STATUS świeci, 🔴 SUPPLIES miga na czerwono | ALERT / RIBBON OUT | Brak taśmy barwiącej |
+| 🟡 STATUS świeci, 🟡 SUPPLIES miga na żółto | WARNING / RIBBON IN | Taśma jest założona, a drukarka ma ustawiony druk bez taśmy |
+| 🔴 STATUS i 🟡 PAUSE | HEAD OPEN / CLOSE HEAD | Otwarta głowica |
+| 🔴 STATUS i 🟡 PAUSE (drukarka z gilotyną) | CUT ERROR | Zacięta gilotyna |
+| 🟡 STATUS świeci na żółto | PRINT HEAD OVERTEMP / PRINTING HALTED | Przegrzana głowica |
+| 🟡 STATUS świeci na żółto | HEAD COLD na zmianę z THERMISTOR / REPLACE PRINTHEAD | Czujnik temperatury głowicy albo jej kabel |
+| 🟡 STATUS miga na żółto | HEAD COLD / PRINTING HALTED | Za zimna głowica. Bez komunikatu: przegrzany zasilacz lub płyta główna |
+| 🔴 STATUS, PAUSE i DATA świecą na czerwono | PH NOT AUTHENTICATED / REPLACE PRINT HEAD | Nieoryginalna głowica |
+| 🔴 STATUS miga na czerwono | brak | Drukarka nie odczytała rozdzielczości głowicy |
+| zależnie od błędu | OUT OF MEMORY / STORING GRAPHIC, FORMAT lub BITMAP | Brak pamięci |
+| zależnie od błędu | ERROR CONDITION POWER SUPPLY | Błąd zasilania |
 
 ### Dioda NETWORK
 
-| Stan | Kolor | Znaczenie |
-|------|-------|-----------|
-| Świeci ciągłe | 🟢 Zielona | Połączenie Ethernet **100Base-T** aktywne |
-| Świeci ciągłe | 🟡 Bursztynowa | Połączenie Ethernet **10Base-T** aktywne |
-| Świeci ciągłe | 🔴 Czerwona | **Błąd sieci** — kabel odłączony lub problem z konfiguracją |
-| Miga | Dowolny | Aktywność sieciowa (transmisja danych) |
-| Zgaszona | — | Brak modułu sieciowego lub brak połączenia |
-
-> **⚠️ Najczęstsza kombinacja błędu:** czerwona STATUS + czerwona SUPPLIES = **MEDIA OUT** (brak mediów). Otwórz pokrywę, sprawdź czy etykiety nie skończyły się i czy są prawidłowo provadzone przez czujnik.
-
----
-
-## Komunikaty wyświetlacza LCD — ZT230
-
-Model **ZT230** wyświetla komunikaty tekstowe na wyświetlaczu LCD, co znacząco ułatwia diagnostykę w porównaniu do ZT220.
-
-| Komunikat LCD | Znaczenie | Rozwiązanie |
-|---------------|-----------|-------------|
-| **PRINTER READY** | Drukarka gotowa do pracy | Stan normalny — brak działań |
-| **PRINTER PAUSED** | Drukarka wstrzymana | Naciśnij **PAUSE** aby wznowić drukowanie |
-| **HEAD OPEN** | Głowica drukująca otwarta | Zamknij głowicę — opuść dźwignię zamka do końca |
-| **RIBBON OUT** | Brak taśmy lub taśma nieprawidłowo załadowana | Załaduj taśmę lub zmień tryb druku na DT (jeśli nie używasz taśmy) |
-| **MEDIA OUT** | Brak mediów | Załaduj etykiety/papier i wykonaj kalibrację |
-| **HEAD ELEMENT BAD** | Uszkodzony element głowicy | Głowica ma przepalone punkty — wymiana głowicy drukującej |
-| **HEAD OVER TEMP** | Przegrzanie głowicy | Poczekaj na schłodzenie. Jeśli powtarza się — zmniejsz ciemność lub prędkość druku |
-| **THERMISTOR FAULT** | Awaria termistora głowicy | Sprawdź kabel danych głowicy. Jeśli kabel OK — **wymiana głowicy** |
-| **REWIND FULL** | Pełny wewnętrzny nawijak | Wyjmij wydrukowane etykiety z nawijaka |
-| **CUTTER FAULT** | Awaria gilotyny | Wyczyść ostrze gilotyny. Jeśli zablokowane — **serwis** |
-| **OUT OF MEMORY** | Brak pamięci | Zmniejsz rozmiar etykiety, usuń niewykorzystane formaty komendą **^ID** |
-
-> **💡 ZT220 vs ZT230 diagnostyka:** Na ZT220 ten sam problem (np. brak mediów) sygnalizowany jest przez **czerwoną diodę SUPPLIES + czerwoną STATUS**. Na ZT230 zobaczysz jednoznaczny komunikat **MEDIA OUT** na wyświetlaczu LCD — jest to znacznie łatwiejsze do zdiagnozowania.
+| Stan | Sieć kablowa | Wi-Fi |
+|------|--------------|-------|
+| Świeci na zielono | Połączenie 100 Mb/s | Połączona, silny sygnał |
+| Miga na zielono | nie dotyczy | Połączona, słaby sygnał |
+| Świeci na żółto | Połączenie 10 Mb/s | nie dotyczy |
+| Miga na żółto | nie dotyczy | Znalazła sieć i loguje się |
+| Miga na czerwono | nie dotyczy | Szuka sieci |
+| Świeci na czerwono | Błąd sieci | Błąd karty Wi-Fi |
+| Nie świeci | Brak połączenia | Brak połączenia |
 
 ---
 
-## 8 schematów naprawczych krok po kroku
+## Przyciski i ich kombinacje
 
-### 1. Drukarka nie drukuje — brak reakcji na zadanie druku
+| Przycisk | Co robi |
+|----------|---------|
+| **PAUSE** | Zatrzymuje druk po bieżącej etykiecie i wznawia go |
+| **FEED** | Wysuwa jedną pustą etykietę |
+| **CANCEL** | W czasie pauzy kasuje jeden wydruk, przytrzymany 2 sekundy kasuje wszystkie |
 
-**Objawy:** Drukarka włączona, diody świecą, ale po wysłaniu zadania nie drukuje.
+| Kombinacja | Kiedy | Efekt |
+|------------|-------|-------|
+| PAUSE + CANCEL (2 sekundy) | Drukarka gotowa | **Kalibracja etykiet i taśmy** |
+| FEED + CANCEL (2 sekundy) | Drukarka gotowa | Etykiety z ustawieniami drukarki i sieci |
+| PAUSE + FEED (2 sekundy) | Drukarka gotowa | Tryb diagnostyczny: wydruk kodu zamiast etykiet |
+| **CANCEL** | Przy włączaniu | Etykiety z ustawieniami drukarki i sieci |
+| **PAUSE** | Przy włączaniu | Test głowicy, 15 etykiet |
+| **FEED** | Przy włączaniu | Próba zaczernienia i prędkości |
+| **FEED + CANCEL** | Przy włączaniu | Profil czujnika etykiet |
+| **FEED + PAUSE** | Przy włączaniu | **Ustawienia fabryczne** |
+| **CANCEL + PAUSE** | Przy włączaniu | **Fabryczne ustawienia sieci** |
 
-1. Sprawdź diodę **PAUSE** — jeśli świeci bursztynowo → naciśnij **PAUSE** aby wznowić
-2. Sprawdź diodę **DATA** — jeśli nie świeci → dane nie docierają do drukarki
-3. Sprawdź połączenie (USB/Ethernet/RS-232) — odłącz i podłącz ponownie kabel
-4. Wydrukuj etykietę konfiguracyjną: przytrzymaj **CANCEL** przy włączaniu drukarki
-5. Jeśli etykieta konfiguracyjna drukuje się prawidłowo → problem z komunikacją (sterownik/port/kabel)
-6. Jeśli etykieta konfiguracyjna nie drukuje się → wykonaj reset fabryczny: **FEED + PAUSE** przy włączaniu
-7. Po resecie wykonaj kalibrację: **PAUSE + CANCEL** przez 2 sekundy
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
-
-### 2. Błąd MEDIA OUT — brak mediów
-
-**Objawy:** ZT220: czerwona STATUS + czerwona SUPPLIES. ZT230: komunikat **MEDIA OUT** na LCD.
-
-1. Otwórz pokrywę mediów i sprawdź czy etykiety się nie skończyły
-2. Jeśli etykiety są załadowane — sprawdź czy przechodzą **nad czujnikiem mediów** (pod głowicą)
-3. Sprawdź pozycję czujnika — suwak czujnika musi być ustawiony na **środku etykiety** (dla mediów z przerwą) lub na **pozycji czarnego znacznika** (black mark)
-4. Wyczyść czujnik mediów sprężonym powietrzem lub patyczkiem z alkoholem izopropylowym
-5. Wykonaj kalibrację: przytrzymaj **PAUSE + CANCEL** przez 2 sekundy (kroki opisane w sekcji o kalibracji)
-6. Jeśli kalibracja nie pomoże — wydrukuj **profil czujnika** i sprawdź odczyty
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
-
-### 3. Błąd RIBBON OUT — brak taśmy
-
-**Objawy:** ZT220: czerwona STATUS + migająca bursztynowa SUPPLIES. ZT230: komunikat **RIBBON OUT** na LCD.
-
-1. Sprawdź czy taśma jest załadowana i prawidłowo nawleczona (strona kolorowa do mediów)
-2. Sprawdź czy taśma nie jest zerwana — jeśli tak, sklej i nawiń ponownie
-3. Sprawdź **czujnik taśmy** — wyczyść patyczkiem z alkoholem izopropylowym
-4. Jeśli nie używasz taśmy (tryb termiczny bezpośredni) — zmień tryb druku na **DT**: komenda ZPL **^MT,D** lub w ustawieniach drukarki
-5. Sprawdź napięcie taśmy — zbyt luźna taśma może powodować fałszywy błąd
-6. Wykonaj kalibrację: **PAUSE + CANCEL** przez 2 sekundy
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
-
-### 4. Błąd HEAD OPEN — głowica otwarta
-
-**Objawy:** ZT220: czerwona STATUS. ZT230: komunikat **HEAD OPEN** na LCD.
-
-1. Upewnij się, że **dźwignia zamka głowicy** jest opuszczona do końca (pozycja zamkniętej kłódki)
-2. Sprawdź czy nic nie blokuje zamknięcia głowicy (resztki etykiety, ciało obce)
-3. Oczyść styki zamka i sprawdź **przełącznik otwarcia głowicy** (micro switch)
-4. Jeśli przełącznik uszkodzony — **wymiana przełącznika w serwisie**
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
-
-### 5. Błąd HEAD OVER TEMP — przegrzanie głowicy
-
-**Objawy:** ZT220: bursztynowa STATUS. ZT230: komunikat **HEAD OVER TEMP** na LCD.
-
-1. **Poczekaj** — drukarka automatycznie wznowi drukowanie po schłodzeniu głowicy
-2. Zmniejsz **ciemność druku (darkness)** — zbyt wysoka wartość powoduje nadmierne nagrzewanie
-3. Zmniejsz **prędkość druku** — wolniejszy druk generuje mniej ciepła
-4. Sprawdź temperaturę otoczenia — ZT200 pracuje do **40°C**
-5. Sprawdź wentylację — nie blokuj otworów wentylacyjnych drukarki
-6. Jeśli problem powtarza się często → **wymiana głowicy** (uszkodzony termistor)
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
-
-### 6. Blady lub nieczytelny wydruk
-
-**Objawy:** Etykiety drukują się, ale wydruk jest blady, nieostry lub częściowo niewidoczny.
-
-1. **Wyczyść głowicę** patyczkiem z 99,7% alkoholem izopropylowym
-2. Sprawdź **ciemność druku** — zwiększ wartość Darkness (komenda ZPL **~SD** lub panel LCD na ZT230)
-3. Sprawdź **prędkość druku** — zbyt wysoka prędkość może powodować blady wydruk
-4. Sprawdź **docisk głowicy** — pokrętła Inside/Outside (skala 1-4)
-5. Sprawdź czy taśma jest kompatybilna z mediami (wax/wax-resin/resin)
-6. Sprawdź czy taśma jest nawleczona stroną kolorową do etykiety
-7. Jeśli blady wydruk pojawia się w jednym miejscu (pionowa biała linia) → **uszkodzona głowica** (przepalony element grzejny)
-
-### 7. Przesunięte etykiety — drukowanie co drugiej
-
-**Objawy:** Wydruk pojawia się na co drugiej etykiecie lub jest przesunięty w pionie.
-
-1. Wykonaj kalibrację: **PAUSE + CANCEL** przez 2 sekundy
-2. Sprawdź ustawienie czujnika mediów — suwak musi być na **środku przerwy między etykietami**
-3. Sprawdź **Media Type** — ustaw prawidłowy typ: Gap/Notch (z przerwą), Black Mark (czarny znacznik), Continuous (ciągłe)
-4. Sprawdź **długość etykiety** w formacie druku — musi odpowiadać rzeczywistej długości etykiety
-5. Sprawdź prowadnice mediów — nie mogą być zbyt ciasne ani zbyt luźne
-6. Jeśli kalibracja nie pomaga, wydrukuj **profil czujnika** i sprawdź odczyty
-
-### 8. Problemy z komunikacją — drukarka nie odpowiada
-
-**Objawy:** Komputer nie widzi drukarki lub wydruki są zniekształcone (losowe znaki zamiast etykiety).
-
-1. Sprawdź diodę **NETWORK** (Ethernet): zielona=100Mbps OK, bursztynowa=10Mbps OK, czerwona=błąd, zgaszona=brak połączenia
-2. **USB:** odłącz i podłącz kabel, sprawdź port USB w menedżerze urządzeń
-3. **Ethernet:** sprawdź kabel sieciowy, zweryfikuj adres IP (wydrukuj etykietę konfiguracji: przytrzymaj **CANCEL** przy włączaniu drukarki)
-4. **RS-232:** sprawdź zgodność parametrów portu szeregowego (baud rate, parity, data bits, stop bits)
-5. Jeśli etykiety drukują się jako zniekształcony tekst → **zmień język drukarki** na ZPL (komenda **^XA^JUS^XZ**)
-6. Zresetuj ustawienia sieci: **CANCEL + PAUSE** przy włączaniu drukarki
-
-> Nie pomogło? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+> „Przy włączaniu” znaczy: wyłącz drukarkę, przytrzymaj przyciski, włącz ją i puść przyciski, gdy zgaśnie pierwsza dioda.
 
 ---
 
-## Kalibracja czujników — 2 metody
+## Drukarka zgłasza błąd
 
-Prawidłowa kalibracja czujników to **najważniejsza czynność serwisowa** dla ZT220/ZT230. Nieprawidłowa kalibracja powoduje błędy MEDIA OUT, drukowanie co drugiej etykiety i przesunięcia wydruku.
+### Brak etykiet (MEDIA OUT), chociaż rolka jest w środku
 
-### Metoda 1: Automatyczna kalibracja (Power Up / Head Close)
+**Objaw:** ZT220: STATUS i SUPPLIES świecą na czerwono. ZT230: **MEDIA OUT / LOAD MEDIA**.
 
-Kalibracja wykonuje się automatycznie po każdym włączeniu drukarki lub zamknięciu głowicy.
+1. Otwórz pokrywę i podnieś głowicę
+2. Wsuń etykiety w szczelinę czujnika, do samego końca, przy ściance
+3. Dosuń prowadnicę: ma tylko dotykać krawędzi etykiet
+4. Wydmuchaj kurz z czujnika sprężonym powietrzem
+5. Zamknij głowicę i naciśnij **PAUSE**
+6. Błąd wraca? Zrób kalibrację: **PAUSE + CANCEL** przez 2 sekundy
 
-1. W ustawieniach drukarki ustaw **POWER UP ACTION = CALIBRATE** (komenda ZPL: **^MFC**)
-2. Ustaw **HEAD CLOSE ACTION = CALIBRATE** (komenda ZPL: **^MF,C**; obie naraz: **^MFC,C**)
-3. Od tej chwili drukarka kalibruje czujniki automatycznie
+Czujnika przerw między etykietami nie przesuwa się, bo jest zamontowany na stałe przy wewnętrznej krawędzi. Przesuwany jest tylko czujnik czarnego znacznika.
 
-Zamiast CALIBRATE można wybrać **SHORT CAL** — drukarka ustawia wtedy tylko progi czujników i mierzy długość etykiety.
+{{film:8FNEpYZJj18}}
 
-### Metoda 2: Kalibracja ręczna (PAUSE + CANCEL)
+{{film:-fOGn1AubYo}}
 
-Wymagana, gdy automatyczna kalibracja nie wystarcza (niestandardowe media, czarne etykiety, przezroczyste podkłady).
+### Brak taśmy barwiącej (RIBBON OUT), chociaż taśma jest założona
 
-1. Przy drukarce w stanie gotowości przytrzymaj **PAUSE + CANCEL** przez **2 sekundy** (w ZT230 możesz też wybrać w menu **TOOLS** lub **SENSORS** pozycję **MEDIA/RIBBON CAL** i **START**)
-2. Diody STATUS i SUPPLIES mrugną raz na żółto, a dioda PAUSE zacznie migać
-3. **Otwórz głowicę** i **wysuń ok. 200 mm mediów** z drukarki
-4. Jeśli to media z przerwą — **odklej etykiety** z wysuniętego fragmentu, zostaw sam podkład (liner)
-5. Wciągnij media tak, aby **między czujnikami był sam podkład**
-6. **Wyjmij taśmę** (jeśli jest używana) i **zamknij głowicę**
-7. Naciśnij **PAUSE** — drukarka mierzy pusty podkład jako punkt odniesienia
-8. Po zakończeniu pomiaru **otwórz głowicę**
-9. Przeciągnij media tak, aby **etykieta znalazła się między czujnikami**
-10. **Załóż z powrotem taśmę** i **zamknij głowicę**
-11. Naciśnij **PAUSE**, aby wznowić drukowanie
-12. Naciśnij **FEED** — jeśli wysuwa się dokładnie jedna etykieta, kalibracja się udała
+**Objaw:** ZT220: STATUS świeci, a SUPPLIES **miga na czerwono**. ZT230: **ALERT / RIBBON OUT**.
 
-> **⚠️ Uwaga:** Kombinacja **PAUSE + FEED** (2 sekundy) nie kalibruje drukarki, tylko włącza tryb diagnostyczny (zrzut danych). Przytrzymanie **PAUSE** przy włączaniu uruchamia test wydruku, a nie kalibrację.
+1. Otwórz pokrywę i podnieś głowicę
+2. Rolkę taśmy i pustą gilzę wsuń na trzpienie, aż do samej ścianki
+3. Przeciągnij taśmę pod głowicą, tuż przy ściance, bo tylko tam widzi ją czujnik
+4. Nawiń taśmę na gilzę i zrób kilka obrotów
+5. Zamknij głowicę i naciśnij **PAUSE**
+6. Błąd wraca? Zrób kalibrację: **PAUSE + CANCEL** przez 2 sekundy
 
-> **⚠️ Kiedy kalibracja ręczna jest niezbędna:** czarne lub kolorowe etykiety, przezroczyste podkłady, bardzo małe etykiety (poniżej 25 mm), media z czarnym znacznikiem (black mark) na nietypowej pozycji.
+Drukujesz na etykietach termicznych, bez taśmy? Zmień rodzaj druku na termiczny: w ZT230 w ustawieniu PRINT METHOD, w ZT220 w sterowniku albo komendą **^MTD**.
+
+{{film:mWw1cyI91sQ}}
+
+{{film:oureF69_kWc}}
+
+### Taśma założona, a drukarka ma druk bez taśmy (RIBBON IN)
+
+**Objaw:** ZT220: STATUS świeci na żółto, a SUPPLIES **miga na żółto**. ZT230: **WARNING / RIBBON IN**.
+
+1. Zarysuj szybko etykietę paznokciem
+2. Została ciemna kreska? To etykiety termiczne. Podnieś głowicę, wyjmij taśmę i naciśnij **PAUSE**
+3. Nie ma kreski? Te etykiety potrzebują taśmy. W ZT230 ustaw PRINT METHOD na THERMAL TRANS, w ZT220 wybierz druk termotransferowy w sterowniku
+
+{{film:TfdCZhC1OaY}}
+
+{{film:l8VtO8zuv6Y}}
+
+### Otwarta głowica (HEAD OPEN)
+
+**Objaw:** ZT220: STATUS świeci na czerwono, a PAUSE na żółto. ZT230: **HEAD OPEN / CLOSE HEAD**.
+
+1. Otwórz pokrywę i obróć dźwignię do góry
+2. Sprawdź, czy nic nie leży pod głowicą: wyjmij pogięte etykiety i wygładź taśmę
+3. Obróć dźwignię w dół, do samego końca
+4. Naciśnij **PAUSE**
+
+Błąd zostaje przy zamkniętej głowicy? Nie działa czujnik jej zamknięcia i trzeba go wymienić.
+
+{{film:B79fUKC1gRQ}}
+
+{{film:c5Qca-w5kzE}}
+
+### Przegrzana głowica (PRINT HEAD OVERTEMP)
+
+**Objaw:** drukarka staje w połowie pracy. ZT220: STATUS świeci na żółto. ZT230: **PRINT HEAD OVERTEMP / PRINTING HALTED**.
+
+1. Poczekaj. Drukarka sama ruszy, gdy głowica ostygnie
+2. Zostaw wolne miejsce z każdej strony i nie podkładaj pod drukarkę nic miękkiego
+3. Sprawdź temperaturę w pomieszczeniu: najwyżej **40°C**
+4. Zmniejsz prędkość druku i zaczernienie
+
+Głowica jest chłodna, a błąd wraca? Winny jest jej czujnik temperatury albo kabel.
+
+{{film:fUvDO5Qv6d4}}
+
+{{film:X63MdhSsSuA}}
+
+### Za zimna głowica (HEAD COLD)
+
+**Objaw:** ZT220: STATUS **miga** na żółto. ZT230: **HEAD COLD**.
+
+1. Drukuj dalej, głowica nagrzeje się w trakcie pracy
+2. Nie pomaga? Przenieś drukarkę w cieplejsze miejsce: z taśmą potrzebuje co najmniej **5°C**, bez taśmy **0°C**
+3. Jest ciepło, a dioda miga? Mógł przegrzać się zasilacz albo płyta główna. Wyłącz drukarkę i daj jej ostygnąć
+
+> **⚠️ Uwaga:** Nie dotykaj głowicy. Mimo tego komunikatu może być bardzo gorąca.
+
+{{film:DC09-UMI7sI}}
+
+{{film:MdPLsdvwljo}}
+
+### Czujnik temperatury głowicy (THERMISTOR) w ZT230
+
+**Objaw:** ekran pokazuje **THERMISTOR / REPLACE PRINTHEAD** na zmianę z **HEAD COLD**. W ZT220 świeci wtedy żółty STATUS, tak samo jak przy przegrzanej głowicy.
+
+1. Wyłącz drukarkę, daj jej ostygnąć i włącz ją jeszcze raz
+2. Komunikat wraca? Sprawdzenia wymaga kabel, który łączy głowicę z drukarką
+3. Jeśli kabel jest dobry, wymienia się całą głowicę, bo czujnik jest jej częścią
+
+{{film:xlCJ60n8o3Y}}
+
+### Nieoryginalna głowica (PH NOT AUTHENTICATED)
+
+**Objaw:** ZT220: STATUS, PAUSE i DATA świecą naraz na czerwono. ZT230: **PH NOT AUTHENTICATED / REPLACE PRINT HEAD**.
+
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz
+2. Błąd wraca po wymianie głowicy? Zamiennik nie zadziała
+3. Potrzebna jest oryginalna głowica Zebry w tej samej wersji: **203 albo 300 dpi**
+
+Głowica jest oryginalna? Winny bywa też jej kabel, luźny albo uszkodzony.
+
+{{film:hjb31pzXSx0}}
+
+{{film:pkcQR79RmAc}}
+
+### Drukarka nie rozpoznaje głowicy: STATUS miga na czerwono
+
+**Objaw:** STATUS **miga** na czerwono. Drukarka nie odczytała, czy ma głowicę 203, czy 300 dpi, więc nie drukuje.
+
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz
+2. Dalej miga? Wystarczy, że wtyczka kabla głowicy jest luźna
+3. Ktoś wymieniał głowicę? Musi być oryginalna i w tej samej wersji co poprzednia
+
+> **⚠️ Uwaga:** Nie wpinaj kabla głowicy przy włączonej drukarce. Zwarcie może uszkodzić głowicę i płytę główną.
+
+{{film:3aUosGcuNLo}}
+
+{{film:38otYbelupQ}}
+
+### Zacięta gilotyna (CUT ERROR)
+
+**Objaw:** ZT220: czerwony STATUS i żółta PAUSE, chociaż głowica jest zamknięta. ZT230: **CUT ERROR**.
+
+1. Wyłącz drukarkę i **wyjmij kabel z gniazdka**
+2. Wyjmij etykiety z gilotyny, odkręć śrubę i zdejmij osłonę
+3. Ostrze się schowało? Obróć śrubę silnika, aż będzie widać je całe
+4. Zetrzyj klej z ostrza patyczkiem z alkoholem izopropylowym i poczekaj, aż wyschnie
+5. Nałóż cienką warstwę oleju silikonowego, nadmiar zetrzyj
+6. Załóż osłonę, podłącz kabel i włącz drukarkę
+
+Gilotynę czyść co dwie, trzy rolki etykiet, wtedy rzadziej się zacina.
+
+{{film:J9Ouqo6s_8M}}
+
+{{film:YjHcKwLhHJk}}
+
+### Brak pamięci (OUT OF MEMORY) w ZT230
+
+**Objaw:** ekran pokazuje **OUT OF MEMORY**, a pod spodem to, czego drukarka nie zapisała: grafikę (GRAPHIC), format (FORMAT) albo obraz etykiety (BITMAP).
+
+1. W menu SETTINGS sprawdź szerokość druku (PRINT WIDTH). W wersji 203 dpi 8 punktów to 1 milimetr
+2. Odchudź projekt etykiety: mniej dużych grafik i czcionek
+3. Usuń z pamięci nieużywane formaty komendą **^ID**
+4. Wyślij etykietę jeszcze raz
+
+{{film:JvG-M0piICc}}
+
+### Błąd zasilania (ERROR CONDITION POWER SUPPLY) w ZT230
+
+1. Wyłącz drukarkę, wyjmij kabel z gniazdka, poczekaj 5 sekund i podłącz go z powrotem
+2. Podłącz drukarkę do innego gniazdka, prosto do ściany, bez listwy i przedłużacza
+3. Spróbuj innego kabla zasilającego
+4. Drukarka jest gorąca? Zostaw wolne miejsce z każdej strony
+5. Wgraj nowsze oprogramowanie programem ZDownloader
+
+> **⚠️ Uwaga:** Nie otwieraj zasilacza, w środku jest wysokie napięcie. Zasilacz wymienia serwis.
+
+{{film:XQEpk47sSS8}}
+
+> Błąd nie znika? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-## Regulacja docisku głowicy drukującej
+## Drukarka nie włącza się albo staje przy starcie
 
-Prawidłowy docisk głowicy jest kluczowy dla jakości wydruku. ZT220/ZT230 mają **dwa pokrętła regulacyjne**: **Inside** (strona wewnętrzna) i **Outside** (strona zewnętrzna).
+### Nie włącza się, diody nie świecą, ekran jest pusty
 
-### Lokalizacja pokręteł
+1. Sprawdź przełącznik z tyłu: kreska znaczy włączona, kółko wyłączona
+2. Wyjmij kabel z obu stron i wciśnij go do końca: najpierw w drukarkę, potem w gniazdko
+3. Podłącz do gniazdka coś, co na pewno działa
+4. Omiń listwę i przedłużacz, spróbuj też innego kabla
 
-Pokrętła znajdują się na **ramie głowicy** — dostępne po otwarciu pokrywy mediów. Pokrętło **Inside** reguluje docisk po stronie wewnętrznej drukarki (bliżej mechanizmu), **Outside** po stronie zewnętrznej.
+Dalej nic? Mógł zepsuć się zasilacz albo płyta główna.
 
-### Skala docisku
+{{film:049wFoAuMsI}}
 
-| Pozycja | Docisk | Zastosowanie |
-|---------|--------|-------------|
-| **1** | Minimalny | Wąskie media (mniej niż 50 mm szerokości) |
-| **2** | Niski | Media o średniej szerokości |
-| **3** | Średni | Standardowe etykiety logistyczne |
-| **4** | Maksymalny | Szerokie media na pełną szerokość głowicy |
+{{film:Kgi3GoW1dFQ}}
 
-### Kiedy regulować docisk
+### Staje przy starcie: logo Zebry na ekranie albo zapalone diody
 
-- **Blady wydruk po jednej stronie** → zwiększ docisk po tej stronie (Inside lub Outside)
-- **Marszczenie taśmy** → zmniejsz docisk — zbyt silny docisk powoduje fałdowanie taśmy
-- **Nierówne zużycie głowicy** → wyrównaj docisk na obu pokrętłach
-- **Po wymianie głowicy** → ustaw oba pokrętła na **pozycję 2** i dostosuj
+**Objaw:** ZT230 zatrzymuje się na logo Zebry, a w ZT220 diody świecą i nie gasną. Winne bywa stare oprogramowanie, wersja **V72.18.4Z lub wcześniejsza**.
 
-> **💡 Wskazówka:** Zacznij od pozycji **2** na obu pokrętłach. Zwiększaj stopniowo o 0,5 do uzyskania równomiernego wydruku na całej szerokości etykiety.
+1. Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz
+2. Ruszyła? Od razu wgraj nowsze oprogramowanie: **V72.19.6Z lub późniejsze**
+3. Nie rusza? Podłącz ją do komputera kablem USB i wyłącz
+4. ZT220: przytrzymaj trzy przyciski i włącz drukarkę, aż STATUS zacznie migać. ZT230: przytrzymaj dwa przyciski pod ekranem, aż pojawi się DOWNLOAD NEW FIRMWARE
+5. Wyślij oprogramowanie programem ZDownloader i nie wyłączaj drukarki, dopóki nie skończy
 
----
+{{film:Mqpjq8eWQH8}}
 
-## Regulacja napięcia taśmy termotransferowej
+{{film:f60HkqmnYrg}}
 
-ZT220/ZT230 mają mechanizm regulacji napięcia taśmy za pomocą **nasadek na trzpieniach** (spindle end caps).
-
-### Jak regulować napięcie
-
-Drukarka posiada **trzpień podawczy** (supply spindle) i **trzpień odbiorczy** (take-up spindle). Na każdym trzpieniu znajduje się **nasadka** (end cap), którą można przesuwać:
-
-| Pozycja nasadki | Napięcie | Kiedy używać |
-|-----------------|----------|-------------|
-| **Wyciągnięta** (pulled out) | **Normalne** | Standardowe taśmy — ustawienie domyślne |
-| **Wciśnięta** (pushed in) | **Niskie** | Wąskie taśmy, taśmy o małej średnicy, problemy z marszczeniem |
-
-### Kiedy zmniejszyć napięcie
-
-- **Taśma się marszczy** → wciśnij nasadki na obu trzpieniach (niskie napięcie)
-- **Taśma się zrywa** → wciśnij nasadki (zmniejsz napięcie) + sprawdź docisk głowicy
-- **Wąska taśma** (mniej niż 50 mm) → niskie napięcie zapobiega marszczeniu
-
-### Kiedy zwiększyć napięcie
-
-- **Taśma się luźno nawija** → wyciągnij nasadki (normalne napięcie)
-- **Taśma się ześlizguje** z trzpienia → normalne napięcie + sprawdź prowadnice
+> Drukarka dalej nie rusza? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-## Harmonogram konserwacji ZT220/ZT230
+## Drukuje, ale źle
 
-Regularna konserwacja wydłuża żywotność drukarki i głowicy. Harmonogram oparty na oficjalnej instrukcji serwisowej Zebra (P/N P1050513-002).
+W ZT230 zaczernienie i prędkość zmienisz w menu SETTINGS (DARKNESS i PRINT SPEED), w ZT220 w sterowniku lub programie Zebra Setup Utilities. Sterowniki i programy są na stronie [sterowniki Zebra](/sterowniki).
 
-| Element | Częstotliwość | Narzędzie |
-|---------|--------------|-----------|
-| **Głowica drukująca** | Co rolkę etykiet (DT) lub co rolkę taśmy (TT) | Patyczek + 99,7% alkohol izopropylowy |
-| **Wałek dociskowy (platen)** | Co rolkę etykiet (DT) lub co rolkę taśmy (TT) | Patyczek + 99,7% alkohol izopropylowy |
-| **Ścieżka mediów** | Co miesiąc | Sprężone powietrze + alkohol izopropylowy |
-| **Czujnik mediów** | Co miesiąc | Sprężone powietrze (ostrożnie!) |
-| **Czujnik taśmy** | Co miesiąc | Sprężone powietrze |
-| **Wnętrze drukarki** | Co 6 miesięcy | Odkurzacz + sprężone powietrze |
-| **Obudowa zewnętrzna** | W razie potrzeby | Wilgotna ściereczka (NIE alkohol na plastik!) |
-| **Gilotyna (ZT230)** | Co 6 miesięcy | Patyczek + alkohol izopropylowy |
+> **⚠️ Uwaga:** Głowica może być gorąca. Przed czyszczeniem poczekaj, aż ostygnie, i dotknij metalowej ramy drukarki, bo ładunek z rąk może ją uszkodzić.
 
-> **⚠️ Uwaga:** Używaj wyłącznie **99,7% alkoholu izopropylowego** lub zestawu **Zebra Preventive Maintenance Kit**. Nie używaj acetonu, rozcieńczalników ani środków ściernych — uszkodzą głowicę!
+### Blady wydruk
+
+1. Wyjmij taśmę i etykiety, przetrzyj brązowy pasek głowicy patyczkiem z alkoholem izopropylowym, od końca do końca
+2. Wyczyść wałek, obracając go ręką, i poczekaj, aż alkohol odparuje
+3. Dalej blado? Podnieś zaczernienie o kilka kroków, skala jest od 0 do 30
+4. Zmniejsz prędkość druku
+5. Sprawdź, czy taśma pasuje do etykiet
+
+Zostaw **najniższe** zaczernienie, przy którym druk jest wyraźny. Wyższe szybciej zużywa głowicę.
+
+{{film:l_CVcHmLQqI}}
+
+{{film:iRguGz0kwRw}}
+
+### Blady wydruk z jednej strony
+
+1. Wydrukuj kilka etykiet i zobacz, z której strony jest jaśniej
+2. Blado po lewej? Przekręć **wewnętrzne** pokrętło docisku (przy ściance) o jedną pozycję wyżej
+3. Blado po prawej? O jedną pozycję wyżej przekręć **zewnętrzne** (przy dźwigni)
+4. Nie pomaga? Wyczyść głowicę i wałek
+
+{{film:dKAmr4efHbE}}
+
+{{film:YgqPA6xZfBM}}
+
+### Białe linie na wydruku
+
+Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje: jest brudny albo spalony.
+
+1. Wyczyść głowicę i wałek alkoholem izopropylowym
+2. Zrób test: wyłącz drukarkę, przytrzymaj **PAUSE** i włącz ją, wydrukuje 15 etykiet
+3. Linia jest zawsze w tym samym miejscu? Punkt jest spalony i trzeba wymienić głowicę
+
+{{film:WE-OsjH85hQ}}
+
+{{film:rUe3zOX6Ay8}}
+
+### Marszczy się taśma barwiąca
+
+**Objaw:** na etykietach widać ukośne, niezadrukowane kreski.
+
+1. Załóż taśmę od nowa, rolkę i gilzę wsuń do samej ścianki. Taśma ma być szersza niż etykiety
+2. Wyciągnij końcówki **obu** trzpieni, aż klikną: naciąg ma być normalny i po obu stronach taki sam
+3. Wyrównaj docisk głowicy dwoma pokrętłami
+4. Zmniejsz zaczernienie
+
+{{film:J-2AeWZ3Wt4}}
+
+{{film:Wm7Py1yHRnQ}}
+
+### Zrywa się taśma barwiąca
+
+Najczęściej taśmę przepala głowica, bo zaczernienie jest za wysokie.
+
+1. Wyjmij zerwaną taśmę i wyczyść głowicę
+2. Załóż taśmę **od nowa** i zrób kilka obrotów gilzą. Nie sklejaj zerwanej taśmy
+3. Zmniejsz zaczernienie o kilka kroków
+4. Sprawdź, po której stronie jest farba: w ZT220 i ZT230 ma być na zewnątrz rolki
+
+{{film:GDL8_ispG8A}}
+
+{{film:UHwRR_nXYzk}}
+
+### Kody kreskowe się nie skanują
+
+Zalane, grube kreski znaczą: za ciemno. Poszarpane kreski z dziurami: za jasno.
+
+1. Wyłącz drukarkę, przytrzymaj **FEED** i włącz ją
+2. Zeskanuj wydrukowane próbki, od jasnych do ciemnych, i wybierz najlepszą
+3. Na etykiecie jest poprawka, na przykład +2. O tyle zmień zaczernienie
+4. Zostaw wokół kodu ponad **3 milimetry** pustego miejsca
+
+{{film:1eDTO2TlWls}}
+
+{{film:6O_WMv0lJpI}}
+
+### Rozmazany wydruk i czarne smugi
+
+1. Druk schodzi pod palcem? Taśma nie pasuje do etykiet: woskowa trzyma się papieru, do folii potrzebna jest żywiczna
+2. Smugi są nawet w pustych miejscach? Wyczyść głowicę i wałek
+3. Smugi są tylko na początku nowej rolki taśmy? Wciśnij końcówki obu trzpieni, aż klikną
+4. Zmniejsz prędkość druku i zaczernienie
+
+{{film:11SrOqXqoSE}}
+
+{{film:iXyQV8bTPvU}}
+
+> Wydruk dalej jest zły? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-## Testy diagnostyczne
+## Kłopot z etykietami i podawaniem
 
-ZT220/ZT230 oferuje kilka wbudowanych testów diagnostycznych uruchamianych kombinacjami przycisków podczas włączania drukarki.
+### Pomija co drugą etykietę albo drukuje na przerwie
 
-### Test CANCEL — etykieta konfiguracyjna
+1. Zrób kalibrację: **PAUSE + CANCEL** przez 2 sekundy
+2. Sprawdź rodzaj etykiet (MEDIA TYPE): z przerwami, z czarnym znacznikiem albo ciągłe
+3. Sprawdź długość etykiety w projekcie, ma się zgadzać z prawdziwą
+4. Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **CANCEL** i **włącz** drukarkę
-3. Trzymaj CANCEL aż **pierwsza dioda zgaśnie**
-4. Drukarka wydrukuje **etykietę konfiguracyjną** z parametrami: firmware, prędkość, ciemność, typ mediów, rozdzielczość, tryb druku, adres IP
+{{film:3pf-I1Ma6pY}}
 
-### Test PAUSE — test mechanizmu druku
+{{film:aV-B8g8yf_I}}
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **PAUSE** i **włącz** drukarkę
-3. Trzymaj PAUSE aż pierwsza dioda zgaśnie
-4. Drukarka drukuje **wzór testowy** — weryfikacja jakości głowicy i mechanizmu
+### Kalibracja się nie udaje
 
-### Test FEED — test jakości głowicy
+1. Wydmuchaj kurz z czujników sprężonym powietrzem
+2. Etykiety mają leżeć w szczelinie czujnika, przy samej ściance
+3. Przerwa między etykietami musi mieć od **2 do 4 milimetrów**
+4. Maksymalna długość etykiety w ustawieniach musi być większa od etykiety z przerwą co najmniej o **25 mm**, inaczej drukarka uzna etykiety za ciągłe
+5. Powtórz kalibrację i naciśnij **FEED**: ma wyjść dokładnie jedna etykieta
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **FEED** i **włącz** drukarkę
-3. Trzymaj FEED aż pierwsza dioda zgaśnie
-4. Drukarka drukuje **wzór testowy FEED** — widoczne uszkodzone elementy grzejne (białe pionowe linie)
+{{film:69LHuyhOv9g}}
 
-### Profil czujnika (Sensor Profile)
+{{film:rgYX5Ct_R3Y}}
 
-Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny do diagnostyki problemów z wykrywaniem etykiet.
+### Etykiety uciekają na bok
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **FEED + CANCEL** i **włącz** drukarkę
-3. Trzymaj przyciski, aż pierwsza dioda zgaśnie
-4. Drukarka wydrukuje **profil czujnika** — wykres z odczytami czujnika (w ZT230 profil wydrukujesz też z menu SENSORS)
-5. Na wykresie powinny być widoczne **wyraźne piki** w miejscach przerw między etykietami
+1. Dosuń rolkę do ścianki, a prowadnice przysuń tak, żeby tylko dotykały etykiet
+2. Etykiety jadą w lewo? Zwiększ docisk na **zewnętrznym** pokrętle o jedną pozycję
+3. Jadą w prawo? Zwiększ docisk na **wewnętrznym**
+4. Docisk jest już mocny? Zamiast zwiększać, zmniejsz go po drugiej stronie
 
-### Etykieta konfiguracji sieci
+{{film:q9LXOVj0cpw}}
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **CANCEL** i **włącz** drukarkę
-3. Trzymaj CANCEL, aż pierwsza dioda zgaśnie — drukarka wydrukuje etykietę konfiguracji i etykietę sieci
-4. Etykieta sieci zawiera: **adres IP**, maskę podsieci, bramę, adres MAC, DHCP/Static, DNS
+{{film:TzdFPh4q-jo}}
 
-> **⚠️ Uwaga:** Kombinacja **CANCEL + PAUSE** przy włączaniu nie drukuje etykiety, tylko przywraca fabryczne ustawienia sieci.
+### Wysuwa puste etykiety
+
+1. Wyłącz drukarkę, przytrzymaj **CANCEL** i włącz ją
+2. Wyszła etykieta pełna tekstu? Drukarka jest sprawna, szukaj błędu w sterowniku albo w projekcie etykiety
+3. Test też jest pusty? Zarysuj etykietę paznokciem. Nie ma ciemnej kreski: załóż taśmę barwiącą
+4. Farba na taśmie ma dotykać etykiety
+
+{{film:y8yZ-zNVCyo}}
+
+{{film:xdQ8TSILbNw}}
+
+### Nie drukuje, a PAUSE świeci na żółto
+
+Drukarka jest zatrzymana, a wydruki czekają w pamięci.
+
+1. Naciśnij **PAUSE**
+2. Dioda nie gaśnie? Dociśnij dźwignię głowicy do samego końca
+3. Nie chcesz starych wydruków? W czasie pauzy przytrzymaj **CANCEL** przez 2 sekundy
+
+Pauza włącza się też sama: po otwarciu głowicy, po kalibracji i po teście wydruku.
+
+{{film:akDN4te7Wts}}
+
+{{film:qaGbZ4feceE}}
+
+### Nie odkleja etykiet od podkładu
+
+Dotyczy drukarek z modułem odklejania.
+
+1. Naciśnij w dół dźwignię odklejania, otworzy się klapka z wałkiem
+2. Wyjmij podkład i wyczyść wałek alkoholem izopropylowym
+3. Lekko zetrzyj klej z listwy, mocny nacisk ją wygnie
+4. Odklej etykiety z pół metra podkładu, przełóż go za klapką i zamknij ją
+5. Sprawdź tryb druku (PRINT MODE): ma być odklejanie (PEEL OFF)
+
+{{film:o4NF_U23G9g}}
+
+{{film:KBubqc-eFhE}}
+
+### Etykieta odrywa się w złym miejscu
+
+1. Znajdź ustawienie pozycji odrywania (TEAR OFF): w ZT230 w menu SETTINGS, w ZT220 w sterowniku
+2. Większa liczba wysuwa etykietę dalej, mniejsza cofa ją do środka
+3. Zmieniaj po trochu i po każdej zmianie wydrukuj etykietę
+4. Za każdym razem staje gdzie indziej? Wyczyść wałek i zrób kalibrację
+
+{{film:h5mSFHrjVTw}}
+
+{{film:QSU4WQPRDSk}}
+
+> Etykiety dalej nie trafiają? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Komputer, sieć i Wi-Fi
+
+### Komputer nie widzi drukarki przez USB
+
+1. Przytrzymaj **FEED + CANCEL** przez 2 sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna
+2. Wciśnij kabel USB z obu stron i podłącz go prosto do komputera, bez rozgałęziacza
+3. Wyłącz drukarkę, odłącz kabel i zainstaluj program **Zebra Setup Utilities**
+4. Podłącz kabel i włącz drukarkę, powinna sama pojawić się na liście
+5. Nie ma jej? Wybierz instalację nowej drukarki, swój model i port USB
+
+{{film:kwXxQjVYmjQ}}
+
+{{film:6Tucc9TAqUI}}
+
+### Drukarki nie widać w sieci
+
+1. NETWORK nie świeci? Wciśnij kabel z obu stron, spróbuj innego kabla i innego portu w routerze
+2. Świeci na czerwono? Sprawdź adres: przytrzymaj **FEED + CANCEL** przez 2 sekundy, adres jest na drugiej etykiecie. ZT230 pokazuje go też na ekranie
+3. Same zera? Przywróć fabryczne ustawienia sieci: przytrzymaj **CANCEL + PAUSE** przy włączaniu
+4. Stały adres ustawisz w ZT230 w menu NETWORK, w ZT220 programem Zebra Setup Utilities
+5. Po zmianie w menu ZT230 wybierz **RESET NETWORK**, bez tego nic się nie zmieni
+
+{{film:JT4gHDG8SzQ}}
+
+{{film:oVZcCefNEL0}}
+
+### Nie łączy się z Wi-Fi
+
+NETWORK pokazuje, na którym etapie drukarka utknęła:
+
+- **miga na czerwono:** szuka sieci, nazwa (ESSID) musi się zgadzać co do litery
+- **miga na żółto:** znalazła sieć, ale nie może się zalogować, sprawdź hasło i rodzaj zabezpieczeń
+- **miga na zielono:** połączona, ale sygnał jest słaby, przysuń ją bliżej routera i dokręć antenę
+- **świeci na zielono:** wszystko działa
+- **świeci na czerwono:** karta Wi-Fi może być uszkodzona
+
+Nazwę sieci i hasło ustawisz programem Zebra Setup Utilities, przez kabel USB.
+
+{{film:OYTp4-O8n3U}}
+
+{{film:RDF7R1BPToU}}
+
+### DATA miga, a drukarka nie drukuje albo drukuje kod
+
+1. Sprawdź sterownik: ma być do modelu ZT220 lub ZT230, w wersji **ZPL**
+2. Wychodzą rzędy liter i cyfr? To tryb diagnostyczny. Wyłącz drukarkę i włącz ją jeszcze raz
+3. Dalej nic? Przywróć ustawienia fabryczne: **FEED + PAUSE** przy włączaniu, a potem zrób kalibrację
+4. Używasz portu szeregowego? Sprawdź, czy prędkość, parzystość i bity są takie same w drukarce i w komputerze
+
+{{film:8Nvo1pQCHG4}}
+
+{{film:3WHNbdP8s7Y}}
+
+> Komputer dalej nie widzi drukarki? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Ustawienia i ekran
+
+### Gubi ustawienia po wyłączeniu
+
+1. Przytrzymaj **FEED + CANCEL** przez 2 sekundy i porównaj wydruk ze swoimi ustawieniami
+2. Zmień zaczernienie i prędkość także w sterowniku i w projekcie etykiety, bo każdy wydruk może nadpisać ustawienia drukarki
+3. Sprawdź na etykiecie numer oprogramowania. Ustawienia gubi wersja **V72.18.4Z lub wcześniejsza**
+4. Wgraj nowsze oprogramowanie programem ZDownloader
+
+Ustawienia wysłane komendami ZPL zapisuje na stałe komenda **^XA^JUS^XZ**.
+
+{{film:o2BT8t4tE4o}}
+
+{{film:Ur8Q93nQcDc}}
+
+### Obcy język na ekranie ZT230
+
+1. Naciśnij lewy przycisk pod ekranem, otworzy się menu z ikonami
+2. Strzałkami przejdź na ikonę języka i naciśnij OK
+3. Przewijaj języki strzałkami w górę i w dół, każdy jest zapisany po swojemu
+4. Polskiego nie ma na liście, najwygodniejszy będzie angielski
+
+Język zmienia się po każdym wydruku? Usuń z projektu etykiety komendę **^KL**.
+
+{{film:No7JM66oggg}}
+
+### Na ekranie ZT230 brakuje liter
+
+1. Naciśnij lewy przycisk pod ekranem i wejdź w **TOOLS**
+2. Zmień kontrast ekranu (LCD CONTRAST), skala jest od 3 do 15
+3. Litery dalej są niepełne? Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz
+4. Brakuje ich zawsze w tym samym miejscu? Uszkodzony jest wyświetlacz
+
+{{film:N-aRkWHovTw}}
+
+> Ekran nie działa? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Kalibracja krok po kroku
+
+Drukarka uczy się przy niej, jak wygląda podkład, a jak etykieta. Zrób ją po każdej zmianie rodzaju etykiet albo taśmy.
+
+### Kalibracja ręczna: PAUSE + CANCEL
+
+1. Gdy drukarka jest gotowa, przytrzymaj **PAUSE + CANCEL** przez **2 sekundy** (w ZT230 możesz też wybrać w menu **MEDIA/RIBBON CAL**)
+2. STATUS i SUPPLIES mrugną raz na żółto, a PAUSE zacznie migać. ZT230 pokaże **LOAD BACKING / REMOVE RIBBON**
+3. Podnieś głowicę, wysuń około 20 cm etykiet i odklej je, żeby został sam podkład
+4. Cofnij podkład tak, żeby to on leżał w czujniku
+5. Wyjmij taśmę barwiącą, zamknij głowicę i naciśnij **PAUSE**
+6. Gdy PAUSE znów zacznie migać (ZT230: **RELOAD ALL**), podnieś głowicę i wsuń w czujnik etykietę
+7. Załóż taśmę, zamknij głowicę i naciśnij **PAUSE**
+8. Naciśnij **FEED**: ma wyjść dokładnie jedna etykieta
+
+> **⚠️ Uwaga:** **PAUSE + FEED** nie kalibruje drukarki, tylko włącza tryb diagnostyczny. Drukarka zamiast etykiet drukuje wtedy rzędy znaków. Żeby z niego wyjść, wyłącz ją i włącz.
+
+### Kalibracja automatyczna
+
+Drukarka może kalibrować się sama po włączeniu i po zamknięciu głowicy. Włącza to ustawienie **POWER UP ACTION** i **HEAD CLOSE ACTION** na **CALIBRATE** (komendą ZPL: **^MFC,C**). Ustawienie **SHORT CAL** sprawdza tylko progi czujników i długość etykiety.
+
+---
+
+## Docisk głowicy
+
+Docisk ustawiasz **dwoma pokrętłami** nad głowicą, w skali od **1 do 4**. **Wewnętrzne** jest przy ściance drukarki, **zewnętrzne** przy dźwigni. Zasada jest jedna: ustaw **najniższy docisk, przy którym druk jest dobry**. Za mocny szybciej zużywa głowicę i wałek.
+
+| Co widzisz | Co zrobić |
+|------------|-----------|
+| Blado po lewej | Wewnętrzne o 1 wyżej |
+| Blado po prawej | Zewnętrzne o 1 wyżej |
+| Etykiety jadą w lewo | Zewnętrzne o 1 wyżej albo wewnętrzne o 1 niżej |
+| Etykiety jadą w prawo | Wewnętrzne o 1 wyżej albo zewnętrzne o 1 niżej |
+| Wąskie etykiety | Zewnętrzne na 1 |
+
+---
+
+## Naciąg taśmy barwiącej
+
+Naciąg zmieniasz **końcówkami dwóch trzpieni**: tego z rolką taśmy i tego z gilzą. Obie końcówki mają stać tak samo.
+
+| Końcówki trzpieni | Naciąg | Kiedy |
+|-------------------|--------|-------|
+| **Wyciągnięte** | Normalny | Zwykła praca, a także gdy taśma się marszczy |
+| **Wciśnięte** | Niski | Wąska taśma, smugi na początku nowej rolki, drukarka staje pod koniec rolki |
+
+---
+
+## Co i kiedy czyścić
+
+| Element | Jak często | Czym |
+|---------|-----------|------|
+| **Głowica i wałek** | Po każdej rolce taśmy, a bez taśmy po każdej rolce etykiet | Patyczek i alkohol izopropylowy 99,7% |
+| **Czujniki etykiet i taśmy** | Po każdej rolce | Sprężone powietrze |
+| **Tor etykiet i taśmy** | Po każdej rolce | Sprężone powietrze, ściereczka z alkoholem |
+| **Gilotyna** | Co 2–3 rolki etykiet | Patyczek z alkoholem, potem cienka warstwa oleju silikonowego |
+| **Listwa odrywania** | Raz w miesiącu | Patyczek z alkoholem |
+| Czujnik odbioru etykiety (moduł odklejania) | Raz na pół roku | Sprężone powietrze |
+| **Obudowa** | W razie potrzeby | Wilgotna ściereczka |
+
+> **⚠️ Uwaga:** Nie używaj acetonu, rozcieńczalników ani niczego ostrego. Uszkodzą głowicę.
+
+---
+
+## Testy wbudowane w drukarkę
+
+Przy każdym teście wyłącz drukarkę, przytrzymaj przycisk, włącz ją i puść przycisk, gdy zgaśnie pierwsza dioda.
+
+- **CANCEL: etykiety z ustawieniami.** Na pierwszej jest numer oprogramowania, prędkość, zaczernienie i rodzaj etykiet, na drugiej adres IP i ustawienia sieci
+- **PAUSE: test głowicy.** 15 etykiet, na których widać, czy głowica drukuje równo na całej szerokości i czy nie ma spalonych punktów
+- **FEED: próba zaczernienia i prędkości.** Kolejne etykiety, od jasnych do ciemnych, przy dwóch prędkościach. Wybierz najlepszą i przepisz poprawkę do ustawień
+- **FEED + CANCEL: profil czujnika.** Wykres, na którym przerwy między etykietami powinny być wyraźnymi szczytami. W ZT230 wydrukujesz go też z menu SENSORS
 
 ---
 
 ## Reset do ustawień fabrycznych
 
-### Metoda 1: Przyciski (ZT220 i ZT230)
+1. **Przyciski (ZT220 i ZT230):** wyłącz drukarkę, przytrzymaj **FEED + PAUSE**, włącz ją i puść, gdy zgaśnie pierwsza dioda
+2. **Menu ZT230:** **TOOLS** → **LOAD DEFAULTS** → **FACTORY**
+3. **Komenda ZPL:** **^XA^JUF^XZ**
 
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **FEED + PAUSE** (jednocześnie oba)
-3. **Włącz** drukarkę trzymając oba przyciski
-4. Trzymaj aż diody zamigają — drukarka resetuje się do **ustawień fabrycznych**
+**Reset samej sieci:** przytrzymaj **CANCEL + PAUSE** przy włączaniu albo wyślij **^XA^JUN^XZ**.
 
-### Metoda 2: Komendy ZPL
-
-| Komenda | Efekt |
-|---------|-------|
-| **^JUF** | Reset do ustawień fabrycznych (wszystkie parametry) |
-| **^JUN** | Reset ustawień sieci (adres IP, DHCP, porty) |
-| **~JR** | Restart drukarki (power cycle) |
-
-### Metoda 3: Menu LCD (tylko ZT230)
-
-1. Naciśnij **strzałkę w prawo** na panelu LCD
-2. Przejdź do **Tools** (Narzędzia)
-3. Wybierz **LOAD DEFAULTS**
-4. Wybierz **FACTORY DEFAULTS** → potwierdź
-
-### Reset sieci (ZT220 i ZT230)
-
-1. **Wyłącz** drukarkę
-2. Przytrzymaj **CANCEL + PAUSE** (jednocześnie oba)
-3. **Włącz** drukarkę trzymając oba przyciski
-4. Trzymaj aż diody zamigają — drukarka resetuje **ustawienia sieci** (IP, maska, brama)
-
-> **⚠️ Uwaga:** Reset fabryczny kasuje **wszystkie ustawienia** — formaty etykiet, parametry druku, konfigurację sieci. Po resecie wykonaj kalibrację i skonfiguruj ponownie adres IP.
+> **⚠️ Uwaga:** Reset kasuje twoje ustawienia druku. Najpierw wydrukuj etykiety z ustawieniami, a po resecie zrób kalibrację.
 
 ---
 
-## Koniec wsparcia — migracja z ZT200
-
-### Kluczowe daty
+## Koniec wsparcia i następcy ZT200
 
 | Data | Zdarzenie |
 |------|-----------|
-| **27 czerwca 2022** | Koniec sprzedaży (End of Sale) — ZT220 i ZT230 wycofane z oferty |
-| **31 stycznia 2027** | Koniec wsparcia serwisowego Zebra (End of Support) — koniec gwarancji części i firmware |
+| **27 czerwca 2022** | Koniec sprzedaży ZT220 i ZT230 |
+| **31 stycznia 2027** | Koniec wsparcia Zebry: części i oprogramowania |
 
-### Zalecane ścieżki migracji
-
-| Model wycofany | Następca | Kluczowe różnice |
+| Model wycofany | Następca | Najważniejsze różnice |
 |---------------|----------|-----------------|
-| **ZT220** | **ZT111** | Szybszy (254 vs 152 mm/s), Bluetooth, Link-OS, ten sam panel LED (3 przyciski + 5 diod) |
-| **ZT230** | **ZT231** | Kolorowy ekran dotykowy zamiast LCD, RFID opcja, Link-OS, szybszy (305 vs 152 mm/s) |
+| **ZT220** | **[ZT111](/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa)** | Szybszy (254 zamiast 152 mm/s), Bluetooth, podobny panel z 5 diodami |
+| **ZT230** | **[ZT231](/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa)** | Kolorowy ekran dotykowy, opcja RFID, szybszy (305 zamiast 152 mm/s) |
 
-### Co oznacza EOL dla Twojej firmy
+- **Do 31 stycznia 2027** Zebra zapewnia części i wsparcie techniczne
+- **Po tej dacie** nie gwarantuje oryginalnych części ani nowego oprogramowania
+- **TAKMA** dalej serwisuje ZT220 i ZT230, mamy zapas części do serii ZT200
 
-- **Do 31 stycznia 2027** — Zebra zapewnia części zamienne i wsparcie techniczne
-- **Po 31 stycznia 2027** — brak gwarancji dostępności oryginalnych części, brak aktualizacji firmware
-- **TAKMA** serwisuje drukarki ZT220/ZT230 **bez ograniczeń czasowych** — posiadamy zapas części zamiennych i doświadczenie z serią ZT200
-
-> **💡 Planuj migrację:** Jeśli Twoje drukarki ZT220/ZT230 mają ponad 5 lat — rozważ stopniową wymianę na ZT111/ZT231. Nowe modele są kompatybilne z Twoimi etykietami i taśmami. [Skontaktuj się z nami](https://www.serwis-zebry.pl/#formularz) po doradztwo w zakresie migracji.
+> **💡 Planujesz wymianę?** ZT111 i ZT231 drukują na tych samych etykietach i taśmach. [Napisz do nas](https://www.serwis-zebry.pl/#formularz), pomożemy dobrać model.
 
 ---
 
-## Katalog części zamiennych ZT220/ZT230
+## Części zamienne ZT220 i ZT230
 
-| Część | Nr katalogowy (P/N) | Kompatybilność |
+| Część | Numer katalogowy | Pasuje do |
 |-------|---------------------|----------------|
 | **Głowica 203 dpi** | P1037974-010 | ZT220, ZT230 |
-| **Głowica 300 dpi** | P1037974-011 | ZT230 |
-| **Wałek dociskowy (platen roller)** | P1058930-080 | ZT220, ZT230 |
-| **Taśma napędowa (drive belt)** | — skontaktuj się z serwisem | ZT220, ZT230 |
-| **Płyta główna (MLB)** | — zależna od konfiguracji | ZT220, ZT230 |
-| **Zasilacz** | — zależny od konfiguracji | ZT220, ZT230 |
-| **Moduł gilotyny (cutter)** | — opcja ZT230 | ZT230 |
-| **Zestaw konserwacyjny** | 47362 (Preventive Maintenance Kit) | ZT220, ZT230 |
+| **Głowica 300 dpi** | P1037974-011 | ZT220, ZT230 |
+| **Wałek dociskowy** | P1058930-080 | ZT220, ZT230 |
+| **Gilotyna** | P1037974-069 | ZT220, ZT230 |
+| **Pasek napędowy** | zapytaj serwis | ZT220, ZT230 |
+| **Płyta główna** | zależy od konfiguracji | ZT220, ZT230 |
+| **Zasilacz** | zależy od konfiguracji | ZT220, ZT230 |
+| **Zestaw do czyszczenia** | 47362 | ZT220, ZT230 |
 
-> **⚠️ Dostępność części:** Ze względu na status EOL, dostępność niektórych części może być ograniczona po styczniu 2027. TAKMA posiada zapas najczęściej potrzebnych komponentów. [Zapytaj o dostępność](https://www.serwis-zebry.pl/#formularz).
+> **⚠️ Dostępność:** Po styczniu 2027 części może być trudniej kupić. Najczęściej potrzebne mamy w zapasie. [Zapytaj o dostępność](https://www.serwis-zebry.pl/#formularz).
 
 ---
 
-## Cennik napraw ZT220/ZT230
+## Cennik napraw ZT220 i ZT230
 
 | Usługa | Cena od (netto) |
 |--------|-----------------|
@@ -36020,18 +36921,18 @@ Wydruk profilu czujnika pokazuje graficznie odczyty czujnika mediów. Przydatny 
 | **Czyszczenie i konserwacja** | 200 zł |
 | **[Wymiana głowicy 203 dpi](/sklep/glowice/drukarki-przemyslowe)** | 1 610 zł |
 | **[Wymiana głowicy 300 dpi](/sklep/glowice/drukarki-przemyslowe)** | 2 130 zł |
-| **Naprawa płyty głównej (MLB)** | 650 zł |
+| **Naprawa płyty głównej** | 650 zł |
 | **[Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-przemyslowe)** | 300 zł |
-| **Naprawa gilotyny (ZT230)** | 400 zł |
+| **Naprawa gilotyny** | 400 zł |
 | **Naprawa zasilacza** | 350 zł |
 | **Naprawa mechanizmu napędu** | 500 zł |
-| **Wymiana wyświetlacza LCD (ZT230)** | 450 zł |
+| **Wymiana wyświetlacza (ZT230)** | 450 zł |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
 Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia.
 
-> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) — odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz), odpowiemy w ciągu 24 godzin. Kurier odbierze drukarkę z podanego adresu. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 
 ---
 
@@ -36039,57 +36940,65 @@ Standardowa naprawa trwa 5–7 dni roboczych. Tryb ekspresowy trwa 24–48 godzi
 
 **Drukarka Zebra ZT220 nie drukuje — co zrobić?**
 
-Sprawdź 5 diod LED na panelu: STATUS (zielona=OK, czerwona=błąd), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy). Wykonaj kalibrację czujników: przytrzymaj PAUSE + CANCEL przez 2 sekundy i postępuj według kolejnych kroków. Jeśli dioda STATUS jest czerwona — otwórz pokrywę i sprawdź czy głowica jest zamknięta, media i taśma załadowane prawidłowo. [Wyślij drukarkę do diagnostyki →](https://www.serwis-zebry.pl/#formularz)
+Sprawdź diody na panelu. Czerwony STATUS i czerwone SUPPLIES: brak etykiet. Czerwony STATUS i SUPPLIES migające na czerwono: brak taśmy. Czerwony STATUS i żółta PAUSE: otwarta głowica. Sama żółta PAUSE: druk jest zatrzymany, naciśnij PAUSE. Jeśli etykiety i taśma są na miejscu, zrób kalibrację: przytrzymaj PAUSE + CANCEL przez 2 sekundy.
 
 **Co oznaczają diody LED na drukarce Zebra ZT220?**
 
-ZT220 ma 5 diod: STATUS (zielona=gotowa, bursztynowa=przegrzanie, czerwona=błąd), PAUSE (bursztynowa=pauza), DATA (zielona=dane w buforze), SUPPLIES (czerwona=brak mediów, bursztynowa migająca=brak taśmy), NETWORK (zielona=100Base-T, bursztynowa=10Base-T, czerwona=błąd).
+STATUS: zielony = gotowa, żółty = przegrzana głowica, migający żółty = za zimna głowica, czerwony = błąd, migający czerwony = nierozpoznana głowica. PAUSE: żółta = druk zatrzymany. DATA: miga, gdy drukarka odbiera dane. SUPPLIES: czerwone = brak etykiet, migające na czerwono = brak taśmy, migające na żółto = taśma założona w trybie bez taśmy. NETWORK: zielona = 100 Mb/s, żółta = 10 Mb/s, czerwona = błąd sieci. Trzy czerwone diody (STATUS, PAUSE i DATA) = nieoryginalna głowica.
 
-**Jakie komunikaty wyświetla LCD na drukarce Zebra ZT230?**
+**Jakie komunikaty wyświetla ekran drukarki Zebra ZT230?**
 
-Najczęstsze komunikaty: PRINTER READY (gotowa), PRINTER PAUSED (wstrzymana), HEAD OPEN (głowica otwarta), RIBBON OUT (brak taśmy), MEDIA OUT (brak mediów), HEAD ELEMENT BAD (uszkodzona głowica), HEAD OVER TEMP (przegrzanie), THERMISTOR FAULT (awaria termistora), CUTTER FAULT (awaria gilotyny).
+MEDIA OUT / LOAD MEDIA (brak etykiet), ALERT / RIBBON OUT (brak taśmy), WARNING / RIBBON IN (taśma w trybie bez taśmy), HEAD OPEN / CLOSE HEAD (otwarta głowica), PRINT HEAD OVERTEMP / PRINTING HALTED (przegrzana głowica), HEAD COLD (za zimna głowica), THERMISTOR / REPLACE PRINTHEAD (czujnik temperatury głowicy), PH NOT AUTHENTICATED / REPLACE PRINT HEAD (nieoryginalna głowica), CUT ERROR (zacięta gilotyna), OUT OF MEMORY (brak pamięci) i ERROR CONDITION POWER SUPPLY (błąd zasilania).
 
-**Jak skalibrować czujniki w drukarce Zebra ZT220/ZT230?**
+**Dlaczego w Zebrze ZT220 SUPPLIES miga na czerwono?**
 
-Kalibrację uruchamia się, przytrzymując **PAUSE + CANCEL** przez 2 sekundy przy drukarce w stanie gotowości (w ZT230 także z menu TOOLS lub SENSORS > MEDIA/RIBBON CAL). Drukarka najpierw mierzy sam podkład, potem etykietę; kolejne kroki zatwierdza się przyciskiem PAUSE. Automatyczną kalibrację po włączeniu lub zamknięciu głowicy włącza ustawienie POWER UP ACTION lub HEAD CLOSE ACTION = CALIBRATE. Kombinacja PAUSE + FEED nie kalibruje drukarki, tylko włącza tryb diagnostyczny.
+Migające na czerwono SUPPLIES i czerwony STATUS znaczą, że drukarka nie widzi taśmy barwiącej. Wsuń rolkę i gilzę na trzpienie do samej ścianki, przeciągnij taśmę pod głowicą tuż przy ściance, nawiń ją na gilzę i naciśnij PAUSE. Jeśli drukujesz na etykietach termicznych, bez taśmy, zmień rodzaj druku w sterowniku na termiczny.
+
+**Jak skalibrować drukarkę Zebra ZT220 lub ZT230?**
+
+Przytrzymaj PAUSE + CANCEL przez 2 sekundy, gdy drukarka jest gotowa. Wsuń w czujnik sam podkład, wyjmij taśmę, zamknij głowicę i naciśnij PAUSE. Potem wsuń w czujnik etykietę, załóż taśmę, zamknij głowicę i jeszcze raz naciśnij PAUSE. Na koniec naciśnij FEED: ma wyjść dokładnie jedna etykieta. Kombinacja PAUSE + FEED nie kalibruje drukarki, tylko włącza tryb diagnostyczny.
+
+**Dlaczego Zebra ZT220 lub ZT230 zatrzymuje się przy starcie?**
+
+Częstą przyczyną jest stare oprogramowanie, wersja V72.18.4Z lub wcześniejsza. ZT230 staje wtedy na logo Zebry, a w ZT220 diody świecą i nie gasną. Pomaga wgranie wersji V72.19.6Z lub późniejszej programem ZDownloader, przez kabel USB. Jeśli to nie pomoże, uszkodzona może być płyta główna.
 
 **Ile kosztuje naprawa drukarki Zebra ZT220/ZT230?**
 
-Cennik: diagnostyka — w cenie naprawy (99 zł netto przy rezygnacji), czyszczenie — od 200 zł, wymiana głowicy 203 dpi — od 1610 zł, wymiana głowicy 300 dpi — od 2130 zł, naprawa płyty głównej — od 650 zł, naprawa gilotyny — od 400 zł, wymiana wałka — od 300 zł. [Formularz serwisowy →](https://www.serwis-zebry.pl/#formularz)
+Diagnostyka jest w cenie naprawy (99 zł netto przy rezygnacji). Ceny netto: czyszczenie i konserwacja od 200 zł, wymiana głowicy 203 dpi od 1610 zł, wymiana głowicy 300 dpi od 2130 zł, naprawa płyty głównej od 650 zł, naprawa gilotyny od 400 zł, wymiana wałka dociskowego od 300 zł. Standardowa naprawa trwa 5–7 dni roboczych, tryb ekspresowy 24–48 godzin za 299 zł netto po wcześniejszym ustaleniu.
 
 **Jak zresetować drukarkę Zebra ZT220/ZT230 do ustawień fabrycznych?**
 
-Trzy metody: (1) Przytrzymaj FEED + PAUSE podczas włączania — reset fabryczny. (2) Wyślij komendę ZPL ^JUF (reset fabryczny) lub ^JUN (reset sieci). (3) Menu LCD na ZT230: Tools > LOAD DEFAULTS > FACTORY DEFAULTS.
+Wyłącz drukarkę, przytrzymaj FEED + PAUSE, włącz ją i puść przyciski, gdy zgaśnie pierwsza dioda. W ZT230 możesz też wybrać w menu TOOLS > LOAD DEFAULTS > FACTORY. Komenda ZPL to ^JUF. Samą sieć resetuje CANCEL + PAUSE przy włączaniu albo komenda ^JUN. Po resecie zrób kalibrację.
 
 **Czym różni się Zebra ZT220 od ZT230?**
 
-ZT220 ma panel z 5 diodami LED bez wyświetlacza — diagnostyka przez kolory diod. ZT230 ma dodatkowy LCD z komunikatami tekstowymi i menu konfiguracyjne. Mechanizm druku, głowice i części zamienne są identyczne. ZT230 ma opcję gilotyny i wewnętrznego nawijaka.
+ZT220 ma 3 przyciski i 5 diod, bez ekranu, i obudowę z tworzywa. ZT230 ma ekran LCD z komunikatami, klawiaturę, menu i metalową obudowę. Oba modele drukują w 203 lub 300 dpi, z prędkością do 152 mm/s, i mogą mieć gilotynę albo moduł odklejania. Tylko ZT230 ma opcję nawijarki podkładu.
 
 **Kiedy kończy się wsparcie dla drukarek Zebra ZT220/ZT230?**
 
-Seria ZT200 wycofana ze sprzedaży 27 czerwca 2022. Wsparcie serwisowe Zebra kończy się 31 stycznia 2027. Po tej dacie brak gwarancji dostępności części. TAKMA serwisuje ZT200 bez ograniczeń czasowych.
+Sprzedaż zakończyła się 27 czerwca 2022 r., a wsparcie Zebry kończy się 31 stycznia 2027 r. Po tej dacie Zebra nie gwarantuje części ani nowego oprogramowania. TAKMA dalej serwisuje ZT220 i ZT230.
 
 **Jak wyczyścić głowicę drukującą w Zebra ZT220/ZT230?**
 
-Otwórz pokrywę, podnieś dźwignię zamka głowicy. Wyjmij taśmę i media. Przetrzyj brązowy pasek głowicy patyczkiem z 99,7% alkoholem izopropylowym. Wyczyść też wałek dociskowy. Częstotliwość: co rolkę etykiet (DT) lub co rolkę taśmy (TT).
+Wyłącz drukarkę, otwórz pokrywę, podnieś głowicę i poczekaj, aż ostygnie. Wyjmij taśmę i etykiety, dotknij metalowej ramy drukarki. Przetrzyj brązowy pasek głowicy patyczkiem z alkoholem izopropylowym 99,7%, od końca do końca. Wyczyść też wałek, obracając go ręką. Powtarzaj to po każdej rolce taśmy, a przy druku bez taśmy po każdej rolce etykiet.
 
-**Jaki model zastępuje drukarkę Zebra ZT220?**
+**Jaki model zastępuje drukarkę Zebra ZT220 i ZT230?**
 
-ZT220 zastąpiono modelem ZT111 (ten sam panel LED bez wyświetlacza, szybszy — 254 vs 152 mm/s). ZT230 zastąpiono modelem ZT231 (kolorowy ekran dotykowy zamiast LCD, opcja RFID). Oba nowe modele są kompatybilne z mediami i taśmami ZT200.
+ZT220 zastąpił model ZT111: podobny panel z 5 diodami, druk do 254 mm/s zamiast 152 mm/s. ZT230 zastąpił model ZT231 z kolorowym ekranem dotykowym, opcją RFID i drukiem do 305 mm/s. Oba drukują na tych samych etykietach i taśmach.
 
 ---
 
 ## Powiązane artykuły
 
-- [Drukarka Zebra nie drukuje — przyczyny i rozwiązania](/blog/drukarka-zebra-nie-drukuje-przyczyny-rozwiazania)
-- [Kalibracja drukarki Zebra — poradnik krok po kroku](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
+- [Drukarka Zebra nie drukuje: przyczyny i rozwiązania](/blog/drukarka-zebra-nie-drukuje-przyczyny-rozwiazania)
+- [Kalibracja drukarki Zebra krok po kroku](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
 - [Serwis drukarki Zebra ZT111](/blog/serwis-drukarki-zebra-zt111-diagnostyka-naprawa)
 - [Serwis drukarki Zebra ZT231/ZT231R](/blog/serwis-drukarki-zebra-zt231-zt231r-diagnostyka-naprawa)
-- [Błąd Ribbon Out — rozwiązanie](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
-- [Sterowniki Zebra dla Windows 11 — instalacja](/blog/sterowniki-zebra-windows-11-instalacja-problemy)
+- [Błąd Ribbon Out: rozwiązanie](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
+- [Sterowniki Zebra dla Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy)
 - [Kontrakty serwisowe Zebra OneCare](/blog/kontrakty-serwisowe-zebra-onecare-przewodnik)
 
-👉 **[Serwis Drukarek Zebra — naprawy, konserwacja, części](/serwis-drukarek-zebra)**
+👉 **[Serwis Drukarek Zebra: naprawy, konserwacja, części](/serwis-drukarek-zebra)**
 `
   },
 

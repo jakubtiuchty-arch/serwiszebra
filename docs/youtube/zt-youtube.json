@@ -864,5 +864,330 @@
     "id": "pXKvmrZN_10",
     "link": "https://youtu.be/pXKvmrZN_10",
     "publikacja": "2026-12-24"
+  },
+  "zt220-brak-etykiet": {
+    "id": "8FNEpYZJj18",
+    "link": "https://youtu.be/8FNEpYZJj18",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-brak-etykiet": {
+    "id": "-fOGn1AubYo",
+    "link": "https://youtu.be/-fOGn1AubYo",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-brak-tasmy": {
+    "id": "mWw1cyI91sQ",
+    "link": "https://youtu.be/mWw1cyI91sQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-brak-tasmy": {
+    "id": "oureF69_kWc",
+    "link": "https://youtu.be/oureF69_kWc",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-tasma-w-trybie-bez-tasmy": {
+    "id": "TfdCZhC1OaY",
+    "link": "https://youtu.be/TfdCZhC1OaY",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-tasma-w-trybie-bez-tasmy": {
+    "id": "l8VtO8zuv6Y",
+    "link": "https://youtu.be/l8VtO8zuv6Y",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-otwarta-glowica": {
+    "id": "B79fUKC1gRQ",
+    "link": "https://youtu.be/B79fUKC1gRQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-otwarta-glowica": {
+    "id": "c5Qca-w5kzE",
+    "link": "https://youtu.be/c5Qca-w5kzE",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-przegrzana-glowica": {
+    "id": "fUvDO5Qv6d4",
+    "link": "https://youtu.be/fUvDO5Qv6d4",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-przegrzana-glowica": {
+    "id": "X63MdhSsSuA",
+    "link": "https://youtu.be/X63MdhSsSuA",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-zimna-glowica": {
+    "id": "DC09-UMI7sI",
+    "link": "https://youtu.be/DC09-UMI7sI",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-zimna-glowica": {
+    "id": "MdPLsdvwljo",
+    "link": "https://youtu.be/MdPLsdvwljo",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-czujnik-temperatury-glowicy": {
+    "id": "xlCJ60n8o3Y",
+    "link": "https://youtu.be/xlCJ60n8o3Y",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nieoryginalna-glowica": {
+    "id": "hjb31pzXSx0",
+    "link": "https://youtu.be/hjb31pzXSx0",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nieoryginalna-glowica": {
+    "id": "pkcQR79RmAc",
+    "link": "https://youtu.be/pkcQR79RmAc",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nie-rozpoznaje-glowicy": {
+    "id": "3aUosGcuNLo",
+    "link": "https://youtu.be/3aUosGcuNLo",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nie-rozpoznaje-glowicy": {
+    "id": "38otYbelupQ",
+    "link": "https://youtu.be/38otYbelupQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-blad-gilotyny": {
+    "id": "J9Ouqo6s_8M",
+    "link": "https://youtu.be/J9Ouqo6s_8M",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-blad-gilotyny": {
+    "id": "YjHcKwLhHJk",
+    "link": "https://youtu.be/YjHcKwLhHJk",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-brak-pamieci": {
+    "id": "JvG-M0piICc",
+    "link": "https://youtu.be/JvG-M0piICc",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-blad-zasilania": {
+    "id": "XQEpk47sSS8",
+    "link": "https://youtu.be/XQEpk47sSS8",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nie-wlacza-sie": {
+    "id": "049wFoAuMsI",
+    "link": "https://youtu.be/049wFoAuMsI",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nie-wlacza-sie": {
+    "id": "Kgi3GoW1dFQ",
+    "link": "https://youtu.be/Kgi3GoW1dFQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-staje-przy-starcie": {
+    "id": "Mqpjq8eWQH8",
+    "link": "https://youtu.be/Mqpjq8eWQH8",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-staje-przy-starcie": {
+    "id": "f60HkqmnYrg",
+    "link": "https://youtu.be/f60HkqmnYrg",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-blady-wydruk": {
+    "id": "l_CVcHmLQqI",
+    "link": "https://youtu.be/l_CVcHmLQqI",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-blady-wydruk": {
+    "id": "iRguGz0kwRw",
+    "link": "https://youtu.be/iRguGz0kwRw",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-blado-z-jednej-strony": {
+    "id": "dKAmr4efHbE",
+    "link": "https://youtu.be/dKAmr4efHbE",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-blado-z-jednej-strony": {
+    "id": "YgqPA6xZfBM",
+    "link": "https://youtu.be/YgqPA6xZfBM",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-biale-linie": {
+    "id": "WE-OsjH85hQ",
+    "link": "https://youtu.be/WE-OsjH85hQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-biale-linie": {
+    "id": "rUe3zOX6Ay8",
+    "link": "https://youtu.be/rUe3zOX6Ay8",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-marszczenie-tasmy": {
+    "id": "J-2AeWZ3Wt4",
+    "link": "https://youtu.be/J-2AeWZ3Wt4",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-marszczenie-tasmy": {
+    "id": "Wm7Py1yHRnQ",
+    "link": "https://youtu.be/Wm7Py1yHRnQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-zrywa-tasme": {
+    "id": "GDL8_ispG8A",
+    "link": "https://youtu.be/GDL8_ispG8A",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-zrywa-tasme": {
+    "id": "UHwRR_nXYzk",
+    "link": "https://youtu.be/UHwRR_nXYzk",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-kody-sie-nie-skanuja": {
+    "id": "1eDTO2TlWls",
+    "link": "https://youtu.be/1eDTO2TlWls",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-kody-sie-nie-skanuja": {
+    "id": "6O_WMv0lJpI",
+    "link": "https://youtu.be/6O_WMv0lJpI",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-wydruk-sie-rozmazuje": {
+    "id": "11SrOqXqoSE",
+    "link": "https://youtu.be/11SrOqXqoSE",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-wydruk-sie-rozmazuje": {
+    "id": "iXyQV8bTPvU",
+    "link": "https://youtu.be/iXyQV8bTPvU",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-drukuje-co-druga-etykiete": {
+    "id": "3pf-I1Ma6pY",
+    "link": "https://youtu.be/3pf-I1Ma6pY",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-drukuje-co-druga-etykiete": {
+    "id": "aV-B8g8yf_I",
+    "link": "https://youtu.be/aV-B8g8yf_I",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nieudana-kalibracja": {
+    "id": "69LHuyhOv9g",
+    "link": "https://youtu.be/69LHuyhOv9g",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nieudana-kalibracja": {
+    "id": "rgYX5Ct_R3Y",
+    "link": "https://youtu.be/rgYX5Ct_R3Y",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-etykiety-uciekaja-na-bok": {
+    "id": "q9LXOVj0cpw",
+    "link": "https://youtu.be/q9LXOVj0cpw",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-etykiety-uciekaja-na-bok": {
+    "id": "TzdFPh4q-jo",
+    "link": "https://youtu.be/TzdFPh4q-jo",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-puste-etykiety": {
+    "id": "y8yZ-zNVCyo",
+    "link": "https://youtu.be/y8yZ-zNVCyo",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-puste-etykiety": {
+    "id": "xdQ8TSILbNw",
+    "link": "https://youtu.be/xdQ8TSILbNw",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-pauza": {
+    "id": "akDN4te7Wts",
+    "link": "https://youtu.be/akDN4te7Wts",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-pauza": {
+    "id": "qaGbZ4feceE",
+    "link": "https://youtu.be/qaGbZ4feceE",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nie-odkleja-etykiet": {
+    "id": "o4NF_U23G9g",
+    "link": "https://youtu.be/o4NF_U23G9g",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nie-odkleja-etykiet": {
+    "id": "KBubqc-eFhE",
+    "link": "https://youtu.be/KBubqc-eFhE",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-odrywa-w-zlym-miejscu": {
+    "id": "h5mSFHrjVTw",
+    "link": "https://youtu.be/h5mSFHrjVTw",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-odrywa-w-zlym-miejscu": {
+    "id": "QSU4WQPRDSk",
+    "link": "https://youtu.be/QSU4WQPRDSk",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-komputer-nie-widzi-drukarki": {
+    "id": "kwXxQjVYmjQ",
+    "link": "https://youtu.be/kwXxQjVYmjQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-komputer-nie-widzi-drukarki": {
+    "id": "6Tucc9TAqUI",
+    "link": "https://youtu.be/6Tucc9TAqUI",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-brak-sieci": {
+    "id": "JT4gHDG8SzQ",
+    "link": "https://youtu.be/JT4gHDG8SzQ",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-brak-sieci": {
+    "id": "oVZcCefNEL0",
+    "link": "https://youtu.be/oVZcCefNEL0",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-wifi": {
+    "id": "OYTp4-O8n3U",
+    "link": "https://youtu.be/OYTp4-O8n3U",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-wifi": {
+    "id": "RDF7R1BPToU",
+    "link": "https://youtu.be/RDF7R1BPToU",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-miga-data": {
+    "id": "8Nvo1pQCHG4",
+    "link": "https://youtu.be/8Nvo1pQCHG4",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-miga-data": {
+    "id": "3WHNbdP8s7Y",
+    "link": "https://youtu.be/3WHNbdP8s7Y",
+    "publikacja": "2026-12-25"
+  },
+  "zt220-nie-zapisuje-ustawien": {
+    "id": "o2BT8t4tE4o",
+    "link": "https://youtu.be/o2BT8t4tE4o",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-nie-zapisuje-ustawien": {
+    "id": "Ur8Q93nQcDc",
+    "link": "https://youtu.be/Ur8Q93nQcDc",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-obcy-jezyk": {
+    "id": "No7JM66oggg",
+    "link": "https://youtu.be/No7JM66oggg",
+    "publikacja": "2026-12-25"
+  },
+  "zt230-brakuje-znakow": {
+    "id": "N-aRkWHovTw",
+    "link": "https://youtu.be/N-aRkWHovTw",
+    "publikacja": "2026-12-25"
   }
 }
