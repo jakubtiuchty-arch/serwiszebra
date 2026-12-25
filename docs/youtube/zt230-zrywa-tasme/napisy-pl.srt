@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,350
+Czy w twojej drukarce Zebra ZT230 ciągle zrywa się taśma barwiąca?
+
+2
+00:00:05,300 --> 00:00:06,950
+Najczęściej przepala ją głowica.
+
+3
+00:00:07,000 --> 00:00:08,490
+Zaczernienie jest za wysokie.
+
+4
+00:00:09,300 --> 00:00:12,578
+Otwórz pokrywę, podnieś głowicę i wyjmij zerwaną taśmę.
+
+5
+00:00:12,628 --> 00:00:14,514
+Uważaj, głowica może być gorąca.
+
+6
+00:00:15,300 --> 00:00:16,915
+Na głowicy zostają resztki taśmy.
+
+7
+00:00:16,965 --> 00:00:20,650
+Przetrzyj ją patyczkiem z alkoholem izopropylowym i poczekaj, aż wyschnie.
+
+8
+00:00:21,300 --> 00:00:22,442
+Załóż taśmę od nowa.
+
+9
+00:00:22,492 --> 00:00:26,258
+Przeciągnij ją pod głowicą, nawiń na gilzę i zrób kilka obrotów.
+
+10
+00:00:27,300 --> 00:00:30,261
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+11
+00:00:30,311 --> 00:00:32,251
+Zmniejsz zaczernienie o kilka kroków.
+
+12
+00:00:32,301 --> 00:00:34,778
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+13
+00:00:35,800 --> 00:00:36,617
+Dalej się zrywa?
+
+14
+00:00:36,667 --> 00:00:39,003
+Sprawdź, po której stronie taśmy jest farba.
+
+15
+00:00:39,053 --> 00:00:40,358
+Ma być na zewnątrz rolki.
+
+16
+00:00:41,300 --> 00:00:43,718
+Przyklej do rolki róg etykiety i oderwij go.
+
+17
+00:00:43,768 --> 00:00:44,896
+Została na nim farba?
+
+18
+00:00:44,946 --> 00:00:45,850
+Taśma jest dobra.
+
+19
+00:00:46,800 --> 00:00:49,171
+Taśma przechodzi cała, a druk jest czysty?
+
+20
+00:00:49,221 --> 00:00:49,574
+Gotowe.
+
+21
+00:00:50,300 --> 00:00:51,285
+Dalej się zrywa?
+
+22
+00:00:51,335 --> 00:00:53,095
+Głowica może być uszkodzona.
+
+23
+00:00:53,145 --> 00:00:55,293
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:55,343 --> 00:00:56,522
+Link masz w opisie.

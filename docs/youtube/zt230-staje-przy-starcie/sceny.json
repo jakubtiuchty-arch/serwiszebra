@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 zatrzymuje się przy starcie i na ekranie zostaje logo Zebry?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.048,
+      "do": 5.5
+    },
+    {
+      "tekst": "Winne bywa stare oprogramowanie drukarki: wersja 72.18.4 albo wcześniejsza.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 11.304,
+      "do": 12.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 15.316,
+      "do": 16.0
+    },
+    {
+      "tekst": "Ruszyła? Nie czekaj, aż stanie znowu. Wgraj nowsze oprogramowanie: 72.19.6 albo późniejsze.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 22.7,
+      "do": 23.0
+    },
+    {
+      "tekst": "Nie rusza wcale? Jest tryb ratunkowy. Podłącz drukarkę do komputera kablem USB i wyłącz ją.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 28.74,
+      "do": 29.0
+    },
+    {
+      "tekst": "Przytrzymaj dwa przyciski pod ekranem i włącz drukarkę. Trzymaj, aż pojawi się „Download New Firmware”.",
+      "od": 29.0,
+      "wolno": [
+        [
+          5.85,
+          7.383
+        ]
+      ],
+      "tekstOd": 29.3,
+      "tekstDo": 35.543,
+      "do": 36.0
+    },
+    {
+      "tekst": "Teraz wyślij nowe oprogramowanie. Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 41.332,
+      "do": 42.0
+    },
+    {
+      "tekst": "Nie wyłączaj drukarki, dopóki nie skończy.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 44.46,
+      "do": 45.0
+    },
+    {
+      "tekst": "Drukarka startuje do końca? Gotowe.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 47.42,
+      "do": 48.0
+    },
+    {
+      "tekst": "Dalej staje? Uszkodzona może być płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 48.0,
+      "tekstOd": 48.3,
+      "tekstDo": 54.572,
+      "do": 60.0
+    }
+  ],
+  "koniec": 60.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,26 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZT220 STATUS miga na czerwono? Drukarka nie może odczytać, jaką ma głowicę: 203 czy 300 dpi. Bez tego nie drukuje.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+2. Dalej miga? Głowicę łączy z drukarką kabel: zasilanie i dane. Wystarczy, że wtyczka jest luźna.
+3. Ktoś wymieniał głowicę? Musi być oryginalna i w tej samej wersji co poprzednia.
+
+⚠️ Nie wpinaj kabla głowicy przy włączonej drukarce. Zwarcie może ją uszkodzić.
+
+Dalej miga? Uszkodzony może być kabel, głowica albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 STATUS miga na czerwono
+0:14 Ponowne włączenie i kabel głowicy
+0:30 Wersja głowicy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

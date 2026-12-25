@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,826
+Czy twoja Zebra ZT230 miga na żółto i pokazuje komunikat „Head Cold”?
+
+2
+00:00:05,800 --> 00:00:06,843
+Głowica jest za zimna.
+
+3
+00:00:06,893 --> 00:00:09,526
+Najczęściej w pomieszczeniu jest po prostu za chłodno.
+
+4
+00:00:10,300 --> 00:00:10,926
+Drukuj dalej.
+
+5
+00:00:10,976 --> 00:00:12,850
+Głowica nagrzeje się w trakcie pracy.
+
+6
+00:00:13,800 --> 00:00:14,665
+Komunikat zostaje?
+
+7
+00:00:14,715 --> 00:00:16,646
+Przenieś drukarkę w cieplejsze miejsce.
+
+8
+00:00:16,696 --> 00:00:19,390
+Z taśmą barwiącą potrzebuje co najmniej pięciu stopni.
+
+9
+00:00:20,300 --> 00:00:23,514
+Bez taśmy, na etykietach termicznych, wystarczy zero stopni.
+
+10
+00:00:24,300 --> 00:00:26,134
+Jest ciepło, a komunikat zostaje?
+
+11
+00:00:26,184 --> 00:00:29,218
+Winny bywa kabel głowicy albo jej czujnik temperatury.
+
+12
+00:00:29,800 --> 00:00:31,197
+Nie dotykaj wtedy głowicy.
+
+13
+00:00:31,247 --> 00:00:33,646
+Mimo tego komunikatu może być bardzo gorąca.
+
+14
+00:00:34,300 --> 00:00:36,419
+STATUS świeci na zielono i nie miga?
+
+15
+00:00:36,469 --> 00:00:37,202
+Drukuj dalej.
+
+16
+00:00:37,800 --> 00:00:38,782
+Komunikat wraca?
+
+17
+00:00:38,832 --> 00:00:41,363
+Głowica albo elektronika wymaga naprawy.
+
+18
+00:00:41,413 --> 00:00:43,556
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:43,606 --> 00:00:44,782
+Link masz w opisie.

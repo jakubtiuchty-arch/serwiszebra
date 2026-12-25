@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 zatrzymuje się przy starcie i na ekranie zostaje logo Zebry? Winne bywa stare oprogramowanie: wersja V72.18.4Z albo wcześniejsza.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz.
+2. Ruszyła? Wgraj nowsze oprogramowanie: V72.19.6Z albo późniejsze.
+3. Nie rusza? Podłącz ją do komputera kablem USB i wyłącz.
+4. Przytrzymaj dwa przyciski pod ekranem i włącz drukarkę. Trzymaj, aż pojawi się DOWNLOAD NEW FIRMWARE.
+5. Wyślij nowe oprogramowanie programem ZDownloader.
+
+⚠️ Nie wyłączaj drukarki, dopóki nie skończy.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej staje? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka staje przy starcie
+0:16 Nowsze oprogramowanie
+0:36 Program ZDownloader
+0:48 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

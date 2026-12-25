@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy wydruk z twojej drukarki Zebra ZT230 rozmazuje się i zostawia czarne smugi? Najpierw potrzyj etykietę palcem.
+
+Co zrobić po kolei:
+1. Druk schodzi pod palcem? Taśma nie pasuje do etykiet. Woskowa trzyma się papieru, do folii potrzebna jest żywiczna.
+2. Smugi są nawet w pustych miejscach? Wyczyść głowicę i wałek patyczkiem z alkoholem izopropylowym.
+3. Smugi są tylko na początku nowej rolki taśmy? Wciśnij końcówki obu trzpieni, aż klikną.
+4. Zwolnij druk i zmniejsz zaczernienie w ustawieniach na ekranie.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie. Zanim zaczniesz ją czyścić, dotknij metalowej ramy drukarki. Ładunek z rąk może uszkodzić głowicę.
+
+Smugi zostają? Głowica albo wałek mogą być zużyte. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Rozmazany wydruk
+0:15 Czyszczenie głowicy i wałka
+0:28 Naciąg taśmy, prędkość i zaczernienie
+0:43 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twojej drukarki Zebra ZT220 nie widać w sieci? Spójrz na ostatnią diodę, NETWORK.
+
+Co zrobić po kolei:
+1. Nie świeci? Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj innego kabla i innego portu.
+2. Świeci na czerwono? Kabel jest, ale sieć nie odpowiada. Przytrzymaj FEED i CANCEL przez 2 sekundy. Adres jest na drugiej etykiecie.
+3. Same zera? Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.
+4. Potrzebujesz stałego adresu? Ustawisz go programem Zebra Setup Utilities, przez kabel USB.
+
+Adres, maskę i bramę poda administrator sieci.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej nic? Karta sieciowa może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda NETWORK
+0:21 Adres drukarki i reset sieci
+0:41 Drukarka w sieci. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

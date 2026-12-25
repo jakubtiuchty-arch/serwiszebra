@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 zatrzymuje się przy starcie, a diody świecą i nie gasną?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.984,
+      "do": 5.5
+    },
+    {
+      "tekst": "Winne bywa stare oprogramowanie drukarki: wersja 72.18.4 albo wcześniejsza.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 11.304,
+      "do": 12.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 15.316,
+      "do": 16.0
+    },
+    {
+      "tekst": "Ruszyła? Nie czekaj, aż stanie znowu. Wgraj nowsze oprogramowanie: 72.19.6 albo późniejsze.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 22.7,
+      "do": 23.0
+    },
+    {
+      "tekst": "Nie rusza wcale? Jest tryb ratunkowy. Podłącz drukarkę do komputera kablem USB i wyłącz ją.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 28.74,
+      "do": 29.0
+    },
+    {
+      "tekst": "Przytrzymaj wszystkie trzy przyciski i włącz drukarkę. Trzymaj, aż STATUS zacznie migać.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 34.268,
+      "do": 34.5
+    },
+    {
+      "tekst": "Teraz wyślij nowe oprogramowanie. Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.832,
+      "do": 40.5
+    },
+    {
+      "tekst": "Nie wyłączaj drukarki, dopóki nie skończy.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 42.96,
+      "do": 43.5
+    },
+    {
+      "tekst": "Drukarka startuje do końca? Gotowe.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 45.92,
+      "do": 46.5
+    },
+    {
+      "tekst": "Dalej staje? Uszkodzona może być płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 46.5,
+      "tekstOd": 46.8,
+      "tekstDo": 53.072,
+      "do": 58.5
+    }
+  ],
+  "koniec": 58.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,870
+Czy w twojej drukarce Zebra ZT220 miga dioda DATA, a nic się nie drukuje?
+
+2
+00:00:05,800 --> 00:00:06,775
+Miga dioda danych.
+
+3
+00:00:06,825 --> 00:00:09,678
+Komputer coś wysyła, ale drukarka tego nie rozumie.
+
+4
+00:00:10,300 --> 00:00:11,719
+Sprawdź sterownik.
+
+5
+00:00:11,769 --> 00:00:14,738
+Ma być do modelu ZT220, w wersji ZPL.
+
+6
+00:00:15,300 --> 00:00:17,730
+Zamiast etykiety wychodzą rzędy liter i cyfr?
+
+7
+00:00:17,780 --> 00:00:18,612
+To tryb testowy.
+
+8
+00:00:18,662 --> 00:00:20,762
+Wyłącz drukarkę i włącz ją jeszcze raz.
+
+9
+00:00:21,800 --> 00:00:25,198
+Ten tryb włącza się, gdy przytrzymasz razem PAUSE i FEED.
+
+10
+00:00:25,800 --> 00:00:26,361
+Dalej nic?
+
+11
+00:00:26,411 --> 00:00:28,193
+Przywróć ustawienia fabryczne.
+
+12
+00:00:28,243 --> 00:00:31,429
+Wyłącz drukarkę, przytrzymaj FEED i PAUSE i włącz ją.
+
+13
+00:00:31,479 --> 00:00:33,566
+Puść, kiedy zgaśnie pierwsza dioda.
+
+14
+00:00:34,300 --> 00:00:37,660
+To kasuje twoje ustawienia, więc skalibruj etykiety od nowa.
+
+15
+00:00:37,710 --> 00:00:40,274
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+16
+00:00:41,300 --> 00:00:43,037
+Wyślij etykietę jeszcze raz.
+
+17
+00:00:43,087 --> 00:00:43,483
+Wyszła?
+
+18
+00:00:43,533 --> 00:00:43,930
+Gotowe.
+
+19
+00:00:44,800 --> 00:00:45,774
+Dalej tylko miga?
+
+20
+00:00:45,824 --> 00:00:49,326
+Błąd jest w projekcie etykiety albo w elektronice drukarki.
+
+21
+00:00:49,376 --> 00:00:51,374
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:51,424 --> 00:00:52,518
+Link masz w opisie.

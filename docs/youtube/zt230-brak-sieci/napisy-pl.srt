@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,494
+Czy twojej drukarki Zebra ZT230 nie widać w sieci?
+
+2
+00:00:04,300 --> 00:00:06,515
+Spójrz na ostatnią diodę, NETWORK.
+
+3
+00:00:06,565 --> 00:00:07,248
+Nie świeci?
+
+4
+00:00:07,298 --> 00:00:08,914
+Drukarka nie czuje kabla.
+
+5
+00:00:09,800 --> 00:00:13,457
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+6
+00:00:13,507 --> 00:00:15,774
+Spróbuj też innego kabla i innego portu.
+
+7
+00:00:16,800 --> 00:00:18,367
+NETWORK świeci na czerwono?
+
+8
+00:00:18,417 --> 00:00:20,462
+Kabel jest, ale sieć nie odpowiada.
+
+9
+00:00:21,300 --> 00:00:21,986
+Sprawdź adres.
+
+10
+00:00:22,036 --> 00:00:24,770
+Ekran pokazuje go na zmianę z numerem oprogramowania.
+
+11
+00:00:25,800 --> 00:00:26,370
+Same zera?
+
+12
+00:00:26,420 --> 00:00:28,107
+Drukarka nie dostała adresu.
+
+13
+00:00:28,157 --> 00:00:31,270
+Wejdź w menu sieci, wybierz adres stały i wpisz go.
+
+14
+00:00:32,300 --> 00:00:35,098
+Adres, maskę i bramę poda ci administrator sieci.
+
+15
+00:00:35,148 --> 00:00:38,586
+Na koniec wybierz reset sieci, bez niego nic się nie zmieni.
+
+16
+00:00:39,300 --> 00:00:42,670
+NETWORK świeci na zielono albo na żółto i jest adres?
+
+17
+00:00:42,720 --> 00:00:43,122
+Gotowe.
+
+18
+00:00:43,800 --> 00:00:44,393
+Dalej nic?
+
+19
+00:00:44,443 --> 00:00:46,645
+Karta sieciowa może być uszkodzona.
+
+20
+00:00:46,695 --> 00:00:48,832
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,882 --> 00:00:50,054
+Link masz w opisie.

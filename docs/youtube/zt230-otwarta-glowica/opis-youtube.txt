@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 pokazuje komunikat HEAD OPEN / CLOSE HEAD, chociaż głowica jest zamknięta? Dopóki nie zamknie się do końca, drukarka stoi.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i obróć dźwignię do góry.
+2. Sprawdź, czy nic nie leży pod głowicą. Wyjmij pogięte etykiety i wygładź taśmę.
+3. Obróć dźwignię w dół, do samego końca. Ma zablokować głowicę.
+4. Naciśnij PAUSE.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Nie pomaga? Nie działa czujnik zamknięcia głowicy. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Głowica nie jest zamknięta
+0:11 Co może leżeć pod głowicą
+0:21 Dźwignia do samego końca
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

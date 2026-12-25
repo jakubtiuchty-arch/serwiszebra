@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,054
+Czy twoja Zebra ZT230 miga na żółto i pokazuje komunikat „Ribbon In”?
+
+2
+00:00:05,800 --> 00:00:09,382
+Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.
+
+3
+00:00:10,300 --> 00:00:13,213
+Możesz drukować dalej, ale sprawdź, jakie masz etykiety.
+
+4
+00:00:13,263 --> 00:00:14,906
+Szybko zarysuj jedną paznokciem.
+
+5
+00:00:15,800 --> 00:00:16,917
+Została ciemna kreska?
+
+6
+00:00:16,967 --> 00:00:18,085
+To etykiety termiczne.
+
+7
+00:00:18,135 --> 00:00:19,358
+Taśma jest niepotrzebna.
+
+8
+00:00:20,300 --> 00:00:22,204
+Otwórz pokrywę i podnieś głowicę.
+
+9
+00:00:22,254 --> 00:00:24,810
+Przetnij taśmę i zsuń obie rolki z trzpieni.
+
+10
+00:00:25,800 --> 00:00:28,902
+Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.
+
+11
+00:00:29,800 --> 00:00:31,050
+Nie ma ciemnej kreski?
+
+12
+00:00:31,100 --> 00:00:32,764
+Te etykiety potrzebują taśmy.
+
+13
+00:00:32,814 --> 00:00:34,478
+Zostaw ją i zmień ustawienie.
+
+14
+00:00:35,300 --> 00:00:38,291
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+15
+00:00:38,341 --> 00:00:40,626
+Znajdź rodzaj druku i wybierz druk z taśmą.
+
+16
+00:00:41,300 --> 00:00:43,774
+Na ekranie jest „Printer Ready”?
+
+17
+00:00:43,824 --> 00:00:44,326
+Gotowe.
+
+18
+00:00:45,300 --> 00:00:46,397
+Komunikat zostaje?
+
+19
+00:00:46,447 --> 00:00:48,562
+Czujnik taśmy może być uszkodzony.
+
+20
+00:00:48,612 --> 00:00:50,728
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,778 --> 00:00:51,938
+Link masz w opisie.

@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZT220 miga dioda DATA, a nic się nie drukuje? Komputer coś wysyła, ale drukarka tego nie rozumie.
+
+Co zrobić po kolei:
+1. Sprawdź sterownik. Ma być do modelu ZT220, w wersji ZPL.
+2. Wychodzą rzędy liter i cyfr? To tryb testowy. Wyłącz drukarkę i włącz ją jeszcze raz.
+3. Dalej nic? Przywróć ustawienia fabryczne: wyłącz drukarkę, przytrzymaj FEED i PAUSE i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.
+4. Skalibruj etykiety od nowa: przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+5. Wyślij etykietę jeszcze raz.
+
+⚠️ Ustawienia fabryczne kasują twoje ustawienia.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej tylko miga? Błąd jest w projekcie etykiety albo w elektronice drukarki. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda DATA miga
+0:10 Sterownik ZPL
+0:25 Ustawienia fabryczne i kalibracja
+0:44 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

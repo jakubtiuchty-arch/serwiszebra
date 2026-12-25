@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 nie drukuje, a dioda PAUSE świeci na żółto? Drukarka jest zatrzymana. Wydruki czekają w środku, ale nic nie wychodzi.
+
+Co zrobić po kolei:
+1. Naciśnij PAUSE. Dioda gaśnie i drukarka rusza dalej.
+2. Dioda nie gaśnie? Otwórz pokrywę i dociśnij dźwignię głowicy do samego końca.
+3. Nie chcesz starych wydruków? W czasie pauzy przytrzymaj CANCEL przez 2 sekundy. Skasujesz wszystkie.
+4. Naciśnij PAUSE, a potem FEED. Powinna wyjść jedna pusta etykieta.
+
+Pauza włącza się też sama: po otwarciu głowicy, po kalibracji i po teście wydruku.
+
+Pauza włącza się bez powodu? Panel albo elektronika mogą być uszkodzone. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda PAUSE świeci na żółto
+0:18 Dioda nie gaśnie
+0:39 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

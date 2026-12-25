@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,670
+Czy w twojej drukarce Zebra ZT220 świeci żółta dioda, a druga miga?
+
+2
+00:00:05,300 --> 00:00:08,882
+Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.
+
+3
+00:00:09,800 --> 00:00:12,713
+Możesz drukować dalej, ale sprawdź, jakie masz etykiety.
+
+4
+00:00:12,763 --> 00:00:14,406
+Szybko zarysuj jedną paznokciem.
+
+5
+00:00:15,300 --> 00:00:16,417
+Została ciemna kreska?
+
+6
+00:00:16,467 --> 00:00:17,585
+To etykiety termiczne.
+
+7
+00:00:17,635 --> 00:00:18,858
+Taśma jest niepotrzebna.
+
+8
+00:00:19,800 --> 00:00:21,704
+Otwórz pokrywę i podnieś głowicę.
+
+9
+00:00:21,754 --> 00:00:24,310
+Przetnij taśmę i zsuń obie rolki z trzpieni.
+
+10
+00:00:25,300 --> 00:00:28,402
+Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.
+
+11
+00:00:29,300 --> 00:00:30,550
+Nie ma ciemnej kreski?
+
+12
+00:00:30,600 --> 00:00:32,264
+Te etykiety potrzebują taśmy.
+
+13
+00:00:32,314 --> 00:00:33,978
+Zostaw ją i zmień ustawienie.
+
+14
+00:00:34,800 --> 00:00:38,647
+Otwórz na komputerze ustawienia sterownika i wybierz druk termotransferowy,
+
+15
+00:00:38,697 --> 00:00:39,374
+czyli z taśmą.
+
+16
+00:00:40,300 --> 00:00:41,984
+Świeci tylko zielony STATUS?
+
+17
+00:00:42,034 --> 00:00:42,418
+Gotowe.
+
+18
+00:00:43,300 --> 00:00:44,714
+Żółta dioda dalej miga?
+
+19
+00:00:44,764 --> 00:00:46,877
+Czujnik taśmy może być uszkodzony.
+
+20
+00:00:46,927 --> 00:00:49,041
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:49,091 --> 00:00:50,250
+Link masz w opisie.

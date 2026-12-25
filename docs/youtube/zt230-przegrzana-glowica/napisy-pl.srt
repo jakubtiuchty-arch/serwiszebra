@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,350
+Czy twoja Zebra ZT230 stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:08,043
+Na ekranie jest komunikat „Print Head Overtemp”.
+
+3
+00:00:08,093 --> 00:00:11,186
+Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+4
+00:00:11,800 --> 00:00:14,503
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:14,553 --> 00:00:16,750
+Gdy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:17,300 --> 00:00:18,354
+Dzieje się to często?
+
+7
+00:00:18,404 --> 00:00:22,562
+Zostaw wolne miejsce z każdej strony i nie podkładaj pod drukarkę nic miękkiego.
+
+8
+00:00:23,300 --> 00:00:25,770
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+9
+00:00:26,800 --> 00:00:27,862
+Potem zwolnij druk.
+
+10
+00:00:27,912 --> 00:00:31,138
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+11
+00:00:31,188 --> 00:00:32,542
+Zmniejsz prędkość druku.
+
+12
+00:00:33,300 --> 00:00:34,660
+Zmniejsz też zaczernienie.
+
+13
+00:00:34,710 --> 00:00:37,210
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+14
+00:00:37,800 --> 00:00:39,307
+STATUS znowu jest zielony?
+
+15
+00:00:39,357 --> 00:00:40,086
+Drukuj dalej.
+
+16
+00:00:40,800 --> 00:00:43,193
+Głowica jest chłodna, a komunikat wraca?
+
+17
+00:00:43,243 --> 00:00:46,002
+Nie działa jej czujnik temperatury albo kabel.
+
+18
+00:00:46,052 --> 00:00:48,078
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:48,128 --> 00:00:49,238
+Link masz w opisie.

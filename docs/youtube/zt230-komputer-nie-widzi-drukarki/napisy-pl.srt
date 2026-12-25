@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:04,958
+Czy komputer nie widzi twojej drukarki Zebra ZT230, podłączonej kablem USB?
+
+2
+00:00:05,800 --> 00:00:07,646
+Najpierw sprawdź samą drukarkę.
+
+3
+00:00:07,696 --> 00:00:10,397
+Przytrzymaj FEED i CANCEL przez dwie sekundy.
+
+4
+00:00:10,447 --> 00:00:12,293
+Wyszła etykieta z ustawieniami?
+
+5
+00:00:12,343 --> 00:00:13,638
+Drukarka jest sprawna.
+
+6
+00:00:14,300 --> 00:00:16,020
+Wciśnij kabel USB z obu stron.
+
+7
+00:00:16,070 --> 00:00:18,970
+Podłącz go prosto do komputera, bez rozgałęziacza.
+
+8
+00:00:19,800 --> 00:00:20,393
+Dalej nic?
+
+9
+00:00:20,443 --> 00:00:21,614
+Brakuje sterownika.
+
+10
+00:00:21,664 --> 00:00:23,606
+Wyłącz drukarkę i odłącz kabel.
+
+11
+00:00:24,300 --> 00:00:26,482
+Zainstaluj na komputerze program Zebra Setup Utilities.
+
+12
+00:00:26,532 --> 00:00:28,714
+Znajdziesz go na naszej stronie, w zakładce Sterowniki.
+
+13
+00:00:29,300 --> 00:00:31,236
+Teraz podłącz kabel i włącz drukarkę.
+
+14
+00:00:31,286 --> 00:00:33,114
+Powinna sama pojawić się na liście.
+
+15
+00:00:33,800 --> 00:00:34,438
+Nie ma jej?
+
+16
+00:00:34,488 --> 00:00:36,563
+Kliknij instalację nowej drukarki.
+
+17
+00:00:36,613 --> 00:00:38,438
+Wybierz swój model i port USB.
+
+18
+00:00:39,300 --> 00:00:40,743
+Wydrukuj etykietę testową.
+
+19
+00:00:40,793 --> 00:00:41,949
+DATA miga na zielono?
+
+20
+00:00:41,999 --> 00:00:43,442
+Dane dochodzą do drukarki.
+
+21
+00:00:44,300 --> 00:00:45,319
+Etykieta wyszła?
+
+22
+00:00:45,369 --> 00:00:45,786
+Gotowe.
+
+23
+00:00:46,800 --> 00:00:48,422
+Komputer dalej jej nie widzi?
+
+24
+00:00:48,472 --> 00:00:50,670
+Uszkodzone może być gniazdo w drukarce.
+
+25
+00:00:50,720 --> 00:00:52,631
+Zgłoś drukarkę na serwis-zebry.pl.
+
+26
+00:00:52,681 --> 00:00:53,726
+Link masz w opisie.

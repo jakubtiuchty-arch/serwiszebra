@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZT220 STATUS świeci na żółto, a SUPPLIES miga na żółto? Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.
+
+Szybko zarysuj etykietę paznokciem i sprawdź, czy została ciemna kreska.
+
+Jest kreska? To etykiety termiczne i taśma jest niepotrzebna. Podnieś głowicę, przetnij taśmę i zsuń obie rolki z trzpieni. Zamknij głowicę i naciśnij PAUSE.
+
+Nie ma kreski? Te etykiety potrzebują taśmy. W sterowniku na komputerze wybierz druk termotransferowy.
+
+Świeci tylko zielony STATUS? Możesz drukować.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Błąd zostaje? Czujnik taśmy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Taśma założona w trybie bez taśmy
+0:10 Próba paznokciem
+0:20 Wyjmowanie taśmy
+0:40 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

@@ -10,6 +10,8 @@ import { EK_H, EK_W, klucz, rysujEkran, type StanEkranu } from './ekrany'
 
 import type { Dodatki } from './dodatki'
 import type { Opcje } from './opcje'
+import { rysujLcd, type StanLcd } from './lcd200'
+import { obudowa200 } from './obudowa200'
 
 export const X0 = -12.05
 export const X1 = 12.05
@@ -342,9 +344,16 @@ const GILZA = 1.5
 const GL_OS: [number, number] = [8.6, 12.75]
 export type TorK = { L: number; druk: number; p: (s: number) => [number, number] }
 const TORY = new Map<string, TorK>()
+/** przednia część toru między głowicą a trzpieniem: w ZT220 i ZT230 drzwi schodzą niżej i głębiej, więc taśma idzie tuż przy osłonie głowicy */
+const PRZOD_KALKI = {
+  ZT231: { rg: [19.0, 21.85], dol: 19.5, li: [[19.62, 14.5, 0.7]] },
+  ZT230: { rg: [19.3, 21.85], dol: 19.0, li: [[18.97, 14.6, 0.5]] },
+  ZT220: { rg: [19.2, 21.85], dol: 19.0, li: [[18.95, 14.5, 0.12], [18.48, 14.98, 0.3]] },
+} as const
 /** tor taśmy barwiącej: rz = promień rolki, rn = promień nawiniętej, kat = uniesienie głowicy (rad). s = 0 zejście z rolki, L = wejście na gilzę */
-export const torKalki = (rz: number, rn: number, kat = 0): TorK => {
-  const kl = `${rz.toFixed(3)}|${rn.toFixed(3)}|${kat.toFixed(4)}`
+export const torKalki = (rz: number, rn: number, kat = 0, wersja: Wersja = 'ZT231'): TorK => {
+  const w = wersja === 'ZT220' || wersja === 'ZT230' ? wersja : 'ZT231'
+  const kl = `${rz.toFixed(3)}|${rn.toFixed(3)}|${kat.toFixed(4)}|${w}`
   const w0 = TORY.get(kl)
   if (w0) return w0
   const obr = ([z, y]: [number, number]): [number, number] => {
@@ -357,12 +366,13 @@ export const torKalki = (rz: number, rn: number, kat = 0): TorK => {
     return Math.atan2(p[1] - c[1], p[0] - c[0]) + zn * Math.acos(r / d)
   }
   const p1: [number, number] = [7.2, 12.62]
-  const rg = obr([19.0, 21.85])
-  const li = obr([19.62, 14.5]) // przed błyszczącą listwą głowicy
+  const F = PRZOD_KALKI[w]
+  const rg = obr([F.rg[0], F.rg[1]])
+  const li = F.li.map(([z, y, r]): [number, number, number] => [...obr([z, y]), r]) // przed błyszczącą listwą głowicy
   const aZ = styczna(TRZ_T, rz, p1, -1)
   const aN = styczna(TRZ_P, rn, rg, 1)
   const naK = (c: [number, number], r: number, a: number): [number, number] => [c[0] + r * Math.cos(a), c[1] + r * Math.sin(a)]
-  const P = zaokr([naK(TRZ_T, rz, aZ), [...p1, 0.8], [9.5, 12.14, 0.8], [17.0, 12.39, 0.6], [19.5, 12.8 + 2 * kat, 0.55], [...li, 0.7], [...rg, 1.7], naK(TRZ_P, rn, aN)], 12)
+  const P = zaokr([naK(TRZ_T, rz, aZ), [...p1, 0.8], [9.5, 12.14, 0.8], [17.0, 12.39, 0.6], [F.dol, (w === 'ZT231' ? 12.8 : 12.62) + 2 * kat, 0.55], ...li, [...rg, 1.7], naK(TRZ_P, rn, aN)], 12)
   const S = [0]
   for (let i = 1; i < P.length; i++) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]))
   const L = S[S.length - 1]
@@ -591,8 +601,8 @@ export class Tasma {
 
 // ───────────────────────── model ─────────────────────────
 
-export type Obrazy = { zebra: HTMLImageElement }
-export type Wersja = 'ZT231' | 'ZT111'
+export type Obrazy = { zebra: HTMLImageElement; zebraDawna?: HTMLImageElement }
+export type Wersja = 'ZT231' | 'ZT111' | 'ZT230' | 'ZT220'
 export type Czesc = 'kolumna' | 'lewa' | 'drzwi' | 'przod' | 'spod' | 'tyl' | 'sciana'
 const IKONY = ['status', 'pause', 'data', 'supplies', 'network'] as const
 export type Ikona = (typeof IKONY)[number]
@@ -622,7 +632,7 @@ export class Drukarka {
   przyciski: THREE.Mesh[] = []
   tasma: Tasma // pusta, do głowicy
   wydruk: Tasma // za głowicą
-  tasmy: Tasma[] = [] // trzy wstęgi do pokazania rodzajów etykiet
+  tasmy: Tasma[] = [] // cztery wstęgi do pokazania rodzajów etykiet
   rurka = new THREE.Group()
   pokretla: THREE.Group[] = [] // docisk głowicy: wewnętrzne, zewnętrzne
   patyczek = new THREE.Group() // czubek z waty = początek układu
@@ -653,12 +663,17 @@ export class Drukarka {
   readonly biale: THREE.MeshPhysicalMaterial
   readonly teks: Record<Rodzaj, THREE.CanvasTexture>
 
+  /** oś zawiasu drzwi */
+  private zaw = new THREE.Vector3(0.05, 27.45, 0)
+
   constructor(obrazy: Obrazy, readonly wersja: Wersja = 'ZT231') {
     const z111 = wersja === 'ZT111'
+    const z220 = wersja === 'ZT220'
+    const z200 = z220 || wersja === 'ZT230' // starsza seria ZT200: własna obudowa (obudowa200.ts), ten sam środek
     const plast = (kolor: string, r = 0.5, cc = 0.1) => new THREE.MeshPhysicalMaterial({ color: kolor, roughness: r, clearcoat: cc, clearcoatRoughness: 0.5, side: THREE.DoubleSide })
-    const jasny = plast(z111 ? '#1F2023' : '#C6CAC9', z111 ? 0.55 : 0.5, z111 ? 0.1 : 0.18)
+    const jasny = plast(z111 ? '#1F2023' : z220 ? '#28292C' : z200 ? '#CBCCCD' : '#C6CAC9', z111 ? 0.55 : z220 ? 0.64 : 0.5, z111 ? 0.1 : z220 ? 0.05 : 0.18)
     this.biale = jasny
-    const grafit = plast(z111 ? '#2D2E32' : '#3F4144', 0.62, 0.06)
+    const grafit = plast(z111 ? '#2D2E32' : z200 ? '#28292C' : '#3F4144', z200 ? 0.64 : 0.62, z200 ? 0.05 : 0.06)
     const panel = plast('#222427', 0.5, 0.1)
     const czarny = plast('#131416', 0.5, 0.15)
     const sczern = plast('#34373B', 0.7, 0)
@@ -712,13 +727,13 @@ export class Drukarka {
     }
 
     // ── kolumna z panelem sterowania
-    front(czolo({ x: [X0, -4.64], y: [1.3, 27.4], r: [z111 ? 0.55 : R, 0.12, 0.3, 0.75],
+    if (!z200) front(czolo({ x: [X0, -4.64], y: [1.3, 27.4], r: [z111 ? 0.55 : R, 0.12, 0.3, 0.75],
         // pod ekranem kieszeń (przód jest wypukły, a tafla płaska); jej brzegi chowają się pod ramką
         z: (x, y) => zP(y) - (z111 ? 0 : 0.4) * gladko(-11.5, -11.32, x) * gladko(-5.15, -5.33, x) * gladko(13.65, 13.9, y) * gladko(24.55, 24.3, y),
         tyl: Z1, nx: 70, ny: 120, kat: z111 ? 1 : 0.42 }), kolumna)
     const plytka = (y0: number, y1: number, h: number, mat: THREE.Material, x0 = -11.6, x1 = -5.05, r = 0.12) => siatka(czolo({ x: [x0, x1], y: [y0, y1], r: [r, r, r, r], z: (_x, y) => zP(y) + h, tyl: 18.8, ny: 14 }), mat, kolumna)
     this.ekMat = new THREE.MeshBasicMaterial({ color: '#FFFFFF', toneMapped: false })
-    if (!z111) {
+    if (!z111 && !z200) {
       plytka(24.95, 26.55, 0.16, panel)
       // ramka ekranu z czterech listew, w środku cofnięta tafla
       plytka(24.2, 24.75, 0.2, panel)
@@ -947,7 +962,7 @@ export class Drukarka {
         c.font = '500 0.42px InterHC, Inter, Arial, sans-serif'
         c.fillText('ZT111', px(-7.84), py(19.57), 1.16)
       }, new THREE.MeshStandardMaterial({ roughness: 0.72, envMapIntensity: 0.5 }), 400)
-    } else {
+    } else if (!z200) {
       nadruk(-11.6, -5.05, 24.95, 26.55, 0.175, (c) => {
         c.fillStyle = '#C9CCCE'
         c.textAlign = 'center'
@@ -995,177 +1010,186 @@ export class Drukarka {
         c.fillText('ZT231', 4.06, 6.2)
       })
     }
-    IKONY.forEach((n, i) => {
-      this.diody[n] = new THREE.MeshBasicMaterial({ color: '#000', opacity: 0, toneMapped: false })
-      nadruk(IX[i] - 0.5, IX[i] + 0.5, IY - 0.52, IY + 0.52, z111 ? 0.07 : 0.19, (c) => ikona(c, n, 0.5, 0.52, z111 ? 0.5 : 0.64, '#FFFFFF'), this.diody[n], z111 ? 420 : 160).renderOrder = 2 // nad szarym nadrukiem
-    })
-    for (const [n, i] of [['status', 0], ['supplies', 3], ['pause', 1]] as [Ikona, number][]) {
-      const sw = new THREE.PointLight('#fff', 0, 5, 2)
-      sw.position.set(IX[i], IY, zP(IY) + 0.8)
-      kolumna.add(sw)
-      this.swDiody[n] = sw
-    }
-    for (let i = 0; i < 3; i++) {
-      const b = siatka(new RoundedBoxGeometry(1.42, z111 ? 0.96 : 1.02, 0.5, 4, 0.16), czarny, kolumna)
-      const y = z111 ? 22.6 : 11.95
-      b.position.set(PRZ[i], y, zP(y) + (z111 ? 0.04 : 0.2))
-      b.userData.z = b.position.z
-      this.przyciski.push(b)
-    }
+    if (z200) {
+      const o = obudowa200({ w: wersja as 'ZT220' | 'ZT230', obrazy, czesci: this.czesci, drzwiDol: this.drzwiDol, ekMat: this.ekMat, logoZebry, mat: { jasny, grafit, panel, czarny, szaryM, stal, metal, guma, blacha: new THREE.MeshStandardMaterial({ color: '#C8CDD0', metalness: 0.78, roughness: 0.36, envMapIntensity: 1.25, side: THREE.DoubleSide }) } })
+      if (o.ekran) this.ekran = o.ekran
+      this.diody = o.diody
+      for (const [n, sw] of o.sw) this.swDiody[n] = sw
+      this.przyciski = o.przyciski
+      this.zaw.copy(o.ZAW)
+    } else {
+      IKONY.forEach((n, i) => {
+        this.diody[n] = new THREE.MeshBasicMaterial({ color: '#000', opacity: 0, toneMapped: false })
+        nadruk(IX[i] - 0.5, IX[i] + 0.5, IY - 0.52, IY + 0.52, z111 ? 0.07 : 0.19, (c) => ikona(c, n, 0.5, 0.52, z111 ? 0.5 : 0.64, '#FFFFFF'), this.diody[n], z111 ? 420 : 160).renderOrder = 2 // nad szarym nadrukiem
+      })
+      for (const [n, i] of [['status', 0], ['supplies', 3], ['pause', 1]] as [Ikona, number][]) {
+        const sw = new THREE.PointLight('#fff', 0, 5, 2)
+        sw.position.set(IX[i], IY, zP(IY) + 0.8)
+        kolumna.add(sw)
+        this.swDiody[n] = sw
+      }
+      for (let i = 0; i < 3; i++) {
+        const b = siatka(new RoundedBoxGeometry(1.42, z111 ? 0.96 : 1.02, 0.5, 4, 0.16), czarny, kolumna)
+        const y = z111 ? 22.6 : 11.95
+        b.position.set(PRZ[i], y, zP(y) + (z111 ? 0.04 : 0.2))
+        b.userData.z = b.position.z
+        this.przyciski.push(b)
+      }
 
-    // ── lewy bok z połową wierzchu (jeden arkusz blachy)
-    const arkusz = (zn: 1 | -1, xs: number, yd: number, z0 = Z0 + 0.03, z1 = Z1 - 0.03) => {
-      const s = new THREE.Shape()
-      const X = X1
-      const g = 0.16
-      s.moveTo(X, yd)
-      s.lineTo(X, 27.4 - R)
-      s.absarc(X - R, 27.4 - R, R, 0, Math.PI / 2, false)
-      s.lineTo(xs, 27.4)
-      s.lineTo(xs, 27.4 - g)
-      s.lineTo(X - R, 27.4 - g)
-      s.absarc(X - R, 27.4 - R, R - g, Math.PI / 2, 0, true)
-      s.lineTo(X - g, yd)
-      const e = new THREE.ExtrudeGeometry(s, { depth: z1 - z0, bevelEnabled: false, curveSegments: 14 })
-      e.translate(0, 0, z0)
-      if (zn < 0) {
-        e.scale(-1, 1, 1)
-        const n = e.index ? e : e
-        const p = n.attributes.position as THREE.BufferAttribute
-        for (let i = 0; i < p.count; i += 3) {
-          const v = [p.getX(i + 1), p.getY(i + 1), p.getZ(i + 1)]
-          p.setXYZ(i + 1, p.getX(i + 2), p.getY(i + 2), p.getZ(i + 2))
-          p.setXYZ(i + 2, v[0], v[1], v[2])
+      // ── lewy bok z połową wierzchu (jeden arkusz blachy)
+      const arkusz = (zn: 1 | -1, xs: number, yd: number, z0 = Z0 + 0.03, z1 = Z1 - 0.03) => {
+        const s = new THREE.Shape()
+        const X = X1
+        const g = 0.16
+        s.moveTo(X, yd)
+        s.lineTo(X, 27.4 - R)
+        s.absarc(X - R, 27.4 - R, R, 0, Math.PI / 2, false)
+        s.lineTo(xs, 27.4)
+        s.lineTo(xs, 27.4 - g)
+        s.lineTo(X - R, 27.4 - g)
+        s.absarc(X - R, 27.4 - R, R - g, Math.PI / 2, 0, true)
+        s.lineTo(X - g, yd)
+        const e = new THREE.ExtrudeGeometry(s, { depth: z1 - z0, bevelEnabled: false, curveSegments: 14 })
+        e.translate(0, 0, z0)
+        if (zn < 0) {
+          e.scale(-1, 1, 1)
+          const n = e.index ? e : e
+          const p = n.attributes.position as THREE.BufferAttribute
+          for (let i = 0; i < p.count; i += 3) {
+            const v = [p.getX(i + 1), p.getY(i + 1), p.getZ(i + 1)]
+            p.setXYZ(i + 1, p.getX(i + 2), p.getY(i + 2), p.getZ(i + 2))
+            p.setXYZ(i + 2, v[0], v[1], v[2])
+          }
+        }
+        return wygladz(e, 0.4)
+      }
+      siatka(arkusz(-1, 0.0, 1.3), jasny, lewa)
+      siatka(arkusz(-1, 0.12 - PASEK_X, 1.3, TYL_PASKA, Z0 + 0.03), jasny, lewa) // ten sam arkusz sięga paska ze złączami
+      if (z111) siatka(new THREE.BoxGeometry(0.02, 0.05, Z1 - Z0 - 0.1), czarny, lewa, false).position.set(X0 - 0.004, 26.25, (Z0 + Z1) / 2)
+      for (const z of [16.6, 6.2, -2.4, -10.8]) {
+        const s = siatka(walec(0.34, -0.14, 0.06, 0, 0, 20, 0.04), stal, lewa)
+        s.position.set(X0 - 0.06, 2.3, z)
+      }
+
+      // ── drzwi: górna część obraca się wokół zawiasu na wierzchu, dolna klapka składa się pod kątem prostym
+      const ZAW = this.zaw
+      drzwi.position.copy(ZAW)
+      const dr = new THREE.Group()
+      dr.position.copy(ZAW).multiplyScalar(-1)
+      drzwi.add(dr)
+      const YS = 14.0
+      siatka(arkusz(1, 0.1, 27.4 - R), jasny, dr)
+      const okno = prostokat(-8.9, 16.4, 15.4, 23.9, 1.3)
+      siatka(boczna([[Z0 + 0.03, YS + 0.05], [Z1 - 0.03, YS + 0.05], [Z1 - 0.03, 27.4 - R], [Z0 + 0.03, 27.4 - R]], X1 - 0.16, X1, 0, [okno]), jasny, dr)
+      const ramka = new THREE.MeshPhysicalMaterial({ color: '#B9C1C5', roughness: 0.18, transparent: true, opacity: 0.5, clearcoat: 1, clearcoatRoughness: 0.1, side: THREE.DoubleSide })
+      siatka(boczna(prostokat(-9.25, 16.05, 15.75, 24.25, 1.6), X1 - 0.06, X1 + 0.14, 0.06, [prostokat(-8.5, 16.8, 15.0, 23.5, 1.0)]), ramka, dr, false)
+      const szyba = new THREE.Mesh(boczna(prostokat(-8.9, 16.4, 15.4, 23.9, 1.3), X1 - 0.05, X1 + 0.0, 0), new THREE.MeshPhysicalMaterial({ color: '#4A5156', roughness: 0.06, transparent: true, opacity: 0.4, clearcoat: 1, clearcoatRoughness: 0.04, depthWrite: false, side: THREE.DoubleSide }))
+      dr.add(szyba)
+      // przód drzwi: płaszczyzna, pod nią skos w głąb nad wylotem etykiet
+      const YC = z111 ? 18.96 : 18.7
+      const zagl = (x: number, y: number) => {
+        // skos kończy się przed prawym policzkiem; załamanie skręca tam łukiem w dół
+        const d = YC - y - 0.9 * gladko(9.2, 10.5, x) ** 2
+        const m = 0.07
+        return 0.5 * m * Math.log(1 + Math.exp(Math.max(-30, Math.min(30, d / m)))) * gladko(10.65, 9.75, x)
+      }
+      front(czolo({ x: [-4.54, X1], y: [15.1, 27.4], r: [0.1, R, 0.1, 0.75], z: (x, y) => zP(y) - zagl(x, y), tyl: Z1, nx: 130, ny: 110, kat: 1 }), dr)
+      siatka(czolo({ x: [10.95, X1], y: [YS + 0.05, 15.12], r: [0.05, R, 0.08, 0.001], z: (_x, y) => zP(y), tyl: Z1 }), grafit, dr)
+      // wytłoczona głowa zebry: cienki relief z maski
+      {
+        const k = plotno(400, 452)
+        const q = k.getContext('2d')!
+        const rel = (dx: number, dy: number, kol: string) => {
+          const t = plotno(191, 216)
+          const z = t.getContext('2d')!
+          z.drawImage(obrazy.zebra, 72, 44, 191, 216, 0, 0, 191, 216)
+          z.globalCompositeOperation = 'source-in'
+          z.fillStyle = kol
+          z.fillRect(0, 0, 191, 216)
+          q.drawImage(t, 8 + dx, 8 + dy, 382, 432)
+        }
+        rel(-3, -4, z111 ? '#4B4D53' : '#6D7176')
+        rel(4, 5, z111 ? '#08080A' : '#25272A')
+        rel(0, 0, z111 ? '#151618' : '#4B4E52')
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(z111 ? 1.95 : 1.75, z111 ? 2.2 : 1.98), new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, roughness: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }))
+        m.position.set(3.3, 22.9, zP(22.9) + 0.02)
+        m.rotation.x = -Math.atan2(zP(22) - zP(24), 2)
+        m.receiveShadow = true
+        dr.add(m)
+      }
+      siatka(czolo({ x: [0.1, X1], y: [YS + 0.05, 27.4], r: [0.05, R, 0.1, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, dr)
+      const zawiasy = (rodzic: THREE.Object3D) => {
+        for (const [a, b] of [
+          [10.9, 16.0],
+          [-9.8, -4.7],
+        ]) {
+          const walek = (r: number, z0: number, z1: number, m: THREE.Material) => {
+            const g = new THREE.CylinderGeometry(r, r, z1 - z0, 40)
+            g.rotateX(Math.PI / 2)
+            siatka(g, m, rodzic).position.set(0.05, z111 ? 27.5 : 27.46, (z0 + z1) / 2)
+          }
+          if (!z111) walek(0.2, a, b, jasny)
+          else {
+            // krótki, gruby zawias: ciemna tuleja, dwie stalowe obrączki i stalowe czoło
+            walek(0.47, a, b, jasny)
+            for (const z of [a + 1.05, b - 1.15]) walek(0.48, z, z + 0.1, stal)
+            walek(0.44, b - 0.02, b + 0.03, stal)
+          }
         }
       }
-      return wygladz(e, 0.4)
-    }
-    siatka(arkusz(-1, 0.0, 1.3), jasny, lewa)
-    siatka(arkusz(-1, 0.12 - PASEK_X, 1.3, TYL_PASKA, Z0 + 0.03), jasny, lewa) // ten sam arkusz sięga paska ze złączami
-    if (z111) siatka(new THREE.BoxGeometry(0.02, 0.05, Z1 - Z0 - 0.1), czarny, lewa, false).position.set(X0 - 0.004, 26.25, (Z0 + Z1) / 2)
-    for (const z of [16.6, 6.2, -2.4, -10.8]) {
-      const s = siatka(walec(0.34, -0.14, 0.06, 0, 0, 20, 0.04), stal, lewa)
-      s.position.set(X0 - 0.06, 2.3, z)
-    }
+      zawiasy(lewa)
+      // dolna klapka
+      this.drzwiDol.position.set(X1 - 0.05, YS, 0)
+      dr.add(this.drzwiDol)
+      const dd = new THREE.Group()
+      dd.position.set(-X1 + 0.05, -YS, 0)
+      this.drzwiDol.add(dd)
+      const trapez = zaokr([[-5.9, 1.1], [10.9, 1.1], [8.0, 4.2, 0.9], [-2.8, 4.2, 0.9]])
+      siatka(boczna([[Z0 + 0.03, 1.3], [-6.1, 1.3], ...trapez.filter(([, y]) => y > 1.4).reverse(), [11.1, 1.3], [Z1 - 0.03, 1.3], [Z1 - 0.03, YS - 0.05], [Z0 + 0.03, YS - 0.05]], X1 - 0.18, X1, 0), jasny, dd)
+      siatka(boczna([[-6.4, 1.35], [11.4, 1.35], [8.4, 4.6], [-3.2, 4.6]], X1 - 0.5, X1 - 0.34, 0), jasny, dd)
+      siatka(czolo({ x: [9.98, X1], y: [1.3, YS - 0.05], r: [0.1, R, 0.3, 0.1], z: (_x, y) => zP(y), tyl: Z1 }), grafit, dd)
+      siatka(boczna([[-19.5, YS - 0.5], [18.4, YS - 0.5], [18.4, YS + 0.5], [-19.5, YS + 0.5]], X1 - 0.5, X1 - 0.24, 0), czarny, dd)
+      siatka(boczna(prostokat(17.6, YS - 0.5, 19.9, YS + 0.5, 0.1), 10.6, X1 - 0.5, 0.03), czarny, dd)
+      siatka(czolo({ x: [0.1, X1], y: [1.3, YS - 0.05], r: [0.05, R, 0.4, 0.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, dd)
 
-    // ── drzwi: górna część obraca się wokół zawiasu na wierzchu, dolna klapka składa się pod kątem prostym
-    const ZAW = new THREE.Vector3(0.05, 27.45, 0)
-    drzwi.position.copy(ZAW)
-    const dr = new THREE.Group()
-    dr.position.copy(ZAW).multiplyScalar(-1)
-    drzwi.add(dr)
-    const YS = 14.0
-    siatka(arkusz(1, 0.1, 27.4 - R), jasny, dr)
-    const okno = prostokat(-8.9, 16.4, 15.4, 23.9, 1.3)
-    siatka(boczna([[Z0 + 0.03, YS + 0.05], [Z1 - 0.03, YS + 0.05], [Z1 - 0.03, 27.4 - R], [Z0 + 0.03, 27.4 - R]], X1 - 0.16, X1, 0, [okno]), jasny, dr)
-    const ramka = new THREE.MeshPhysicalMaterial({ color: '#B9C1C5', roughness: 0.18, transparent: true, opacity: 0.5, clearcoat: 1, clearcoatRoughness: 0.1, side: THREE.DoubleSide })
-    siatka(boczna(prostokat(-9.25, 16.05, 15.75, 24.25, 1.6), X1 - 0.06, X1 + 0.14, 0.06, [prostokat(-8.5, 16.8, 15.0, 23.5, 1.0)]), ramka, dr, false)
-    const szyba = new THREE.Mesh(boczna(prostokat(-8.9, 16.4, 15.4, 23.9, 1.3), X1 - 0.05, X1 + 0.0, 0), new THREE.MeshPhysicalMaterial({ color: '#4A5156', roughness: 0.06, transparent: true, opacity: 0.4, clearcoat: 1, clearcoatRoughness: 0.04, depthWrite: false, side: THREE.DoubleSide }))
-    dr.add(szyba)
-    // przód drzwi: płaszczyzna, pod nią skos w głąb nad wylotem etykiet
-    const YC = z111 ? 18.96 : 18.7
-    const zagl = (x: number, y: number) => {
-      // skos kończy się przed prawym policzkiem; załamanie skręca tam łukiem w dół
-      const d = YC - y - 0.9 * gladko(9.2, 10.5, x) ** 2
-      const m = 0.07
-      return 0.5 * m * Math.log(1 + Math.exp(Math.max(-30, Math.min(30, d / m)))) * gladko(10.65, 9.75, x)
-    }
-    front(czolo({ x: [-4.54, X1], y: [15.1, 27.4], r: [0.1, R, 0.1, 0.75], z: (x, y) => zP(y) - zagl(x, y), tyl: Z1, nx: 130, ny: 110, kat: 1 }), dr)
-    siatka(czolo({ x: [10.95, X1], y: [YS + 0.05, 15.12], r: [0.05, R, 0.08, 0.001], z: (_x, y) => zP(y), tyl: Z1 }), grafit, dr)
-    // wytłoczona głowa zebry: cienki relief z maski
-    {
-      const k = plotno(400, 452)
-      const q = k.getContext('2d')!
-      const rel = (dx: number, dy: number, kol: string) => {
-        const t = plotno(191, 216)
-        const z = t.getContext('2d')!
-        z.drawImage(obrazy.zebra, 72, 44, 191, 216, 0, 0, 191, 216)
-        z.globalCompositeOperation = 'source-in'
-        z.fillStyle = kol
-        z.fillRect(0, 0, 191, 216)
-        q.drawImage(t, 8 + dx, 8 + dy, 382, 432)
+      // ── dolny przód z żebrami
+      const zA = (y: number) => {
+        if (y <= 6.7) return 21.15 - 0.85 * ((6.7 - y) / 5.4) ** 1.6
+        const f = (y - 6.7) / 4.95
+        return 21.15 - 2.15 * (1 - (1 - f) ** 1.75)
       }
-      rel(-3, -4, z111 ? '#4B4D53' : '#6D7176')
-      rel(4, 5, z111 ? '#08080A' : '#25272A')
-      rel(0, 0, z111 ? '#151618' : '#4B4E52')
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(z111 ? 1.95 : 1.75, z111 ? 2.2 : 1.98), new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, roughness: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }))
-      m.position.set(3.3, 22.9, zP(22.9) + 0.02)
-      m.rotation.x = -Math.atan2(zP(22) - zP(24), 2)
-      m.receiveShadow = true
-      dr.add(m)
-    }
-    siatka(czolo({ x: [0.1, X1], y: [YS + 0.05, 27.4], r: [0.05, R, 0.1, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, dr)
-    const zawiasy = (rodzic: THREE.Object3D) => {
-      for (const [a, b] of [
-        [10.9, 16.0],
-        [-9.8, -4.7],
-      ]) {
-        const walek = (r: number, z0: number, z1: number, m: THREE.Material) => {
-          const g = new THREE.CylinderGeometry(r, r, z1 - z0, 40)
-          g.rotateX(Math.PI / 2)
-          siatka(g, m, rodzic).position.set(0.05, z111 ? 27.5 : 27.46, (z0 + z1) / 2)
+      siatka(czolo({ x: [-4.55, 9.97], y: [1.3, 11.65], r: [0.1, 0.1, 0.3, 0.12], z: (_x, y) => zA(y), tyl: 18.2, ny: 62, kat: 0.3 }), grafit, przod)
+      for (let i = 0; i < 7; i++) {
+        const pts: THREE.Vector3[] = []
+        for (let j = 0; j <= 14; j++) {
+          const y = 7.25 + (j / 14) * 4.0
+          pts.push(new THREE.Vector3(-3.35 + i * 1.98 + 0.3 * Math.sin((j / 14) * 1.5), y, zA(y) - 0.02))
         }
-        if (!z111) walek(0.2, a, b, jasny)
-        else {
-          // krótki, gruby zawias: ciemna tuleja, dwie stalowe obrączki i stalowe czoło
-          walek(0.47, a, b, jasny)
-          for (const z of [a + 1.05, b - 1.15]) walek(0.48, z, z + 0.1, stal)
-          walek(0.44, b - 0.02, b + 0.03, stal)
+        siatka(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.085, 8), grafit, przod)
+      }
+
+      // ── spód, nóżki, tył lewej połowy
+      siatka(boczna([[Z0, 1.2], [Z1, 1.2], [Z1, 1.5], [Z0, 1.5]], X0 + 0.2, X1 - 0.3, 0), jasny, spod)
+      for (const x of [-9.6, 9.6])
+        for (const z of [15, -9.6]) {
+          const n = siatka(new THREE.CylinderGeometry(1.15, 1.0, 1.25, 32), guma, spod)
+          n.position.set(x, 0.62, z)
         }
-      }
-    }
-    zawiasy(lewa)
-    // dolna klapka
-    this.drzwiDol.position.set(X1 - 0.05, YS, 0)
-    dr.add(this.drzwiDol)
-    const dd = new THREE.Group()
-    dd.position.set(-X1 + 0.05, -YS, 0)
-    this.drzwiDol.add(dd)
-    const trapez = zaokr([[-5.9, 1.1], [10.9, 1.1], [8.0, 4.2, 0.9], [-2.8, 4.2, 0.9]])
-    siatka(boczna([[Z0 + 0.03, 1.3], [-6.1, 1.3], ...trapez.filter(([, y]) => y > 1.4).reverse(), [11.1, 1.3], [Z1 - 0.03, 1.3], [Z1 - 0.03, YS - 0.05], [Z0 + 0.03, YS - 0.05]], X1 - 0.18, X1, 0), jasny, dd)
-    siatka(boczna([[-6.4, 1.35], [11.4, 1.35], [8.4, 4.6], [-3.2, 4.6]], X1 - 0.5, X1 - 0.34, 0), jasny, dd)
-    siatka(czolo({ x: [9.98, X1], y: [1.3, YS - 0.05], r: [0.1, R, 0.3, 0.1], z: (_x, y) => zP(y), tyl: Z1 }), grafit, dd)
-    siatka(boczna([[-19.5, YS - 0.5], [18.4, YS - 0.5], [18.4, YS + 0.5], [-19.5, YS + 0.5]], X1 - 0.5, X1 - 0.24, 0), czarny, dd)
-    siatka(boczna(prostokat(17.6, YS - 0.5, 19.9, YS + 0.5, 0.1), 10.6, X1 - 0.5, 0.03), czarny, dd)
-    siatka(czolo({ x: [0.1, X1], y: [1.3, YS - 0.05], r: [0.05, R, 0.4, 0.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, dd)
+      siatka(czolo({ x: [PASEK_X, 0.05], y: [1.3, 27.4], r: [0.3, 0.05, 0.4, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, tyl)
 
-    // ── dolny przód z żebrami
-    const zA = (y: number) => {
-      if (y <= 6.7) return 21.15 - 0.85 * ((6.7 - y) / 5.4) ** 1.6
-      const f = (y - 6.7) / 4.95
-      return 21.15 - 2.15 * (1 - (1 - f) ** 1.75)
+      // ── ścianka komory, szyna zawiasów, elektronika za ścianką
+      siatka(boczna([[-19.6, 1.5], [Z1, 1.5], [Z1, 27.1], [-19.6, 25.6]], SCIANA - 0.16, SCIANA, 0), sczern, sciana)
+      siatka(boczna(zaokr([[18.3, 24.6, 0.3], [18.3, 26.9, 0.3], [-12, 26.9, 0.3], [-12, 24.6, 0.3]]), SCIANA, SCIANA + 0.5, 0.08), sczern, sciana)
+      for (const z of [15.3, 13.6, 11.8, -5.6, -7.3, -9.1]) siatka(walec(0.52, SCIANA + 0.45, SCIANA + 0.66, 25.7, z, 24), stal, sciana)
+      for (const [z, y] of [
+        [-1.0, 22.2],
+        [6.2, 6.5],
+        [6.2, 4.0],
+        [-1.8, 2.8],
+        [11.2, 15.8],
+      ])
+        siatka(walec(0.3, SCIANA, SCIANA + 0.22, y, z, 6, 0.02), stal, sciana)
     }
-    siatka(czolo({ x: [-4.55, 9.97], y: [1.3, 11.65], r: [0.1, 0.1, 0.3, 0.12], z: (_x, y) => zA(y), tyl: 18.2, ny: 62, kat: 0.3 }), grafit, przod)
-    for (let i = 0; i < 7; i++) {
-      const pts: THREE.Vector3[] = []
-      for (let j = 0; j <= 14; j++) {
-        const y = 7.25 + (j / 14) * 4.0
-        pts.push(new THREE.Vector3(-3.35 + i * 1.98 + 0.3 * Math.sin((j / 14) * 1.5), y, zA(y) - 0.02))
-      }
-      siatka(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.085, 8), grafit, przod)
-    }
-
-    // ── spód, nóżki, tył lewej połowy
-    siatka(boczna([[Z0, 1.2], [Z1, 1.2], [Z1, 1.5], [Z0, 1.5]], X0 + 0.2, X1 - 0.3, 0), jasny, spod)
-    for (const x of [-9.6, 9.6])
-      for (const z of [15, -9.6]) {
-        const n = siatka(new THREE.CylinderGeometry(1.15, 1.0, 1.25, 32), guma, spod)
-        n.position.set(x, 0.62, z)
-      }
-    siatka(czolo({ x: [PASEK_X, 0.05], y: [1.3, 27.4], r: [0.3, 0.05, 0.4, 1.1], z: (_x, y) => zT(y), tyl: Z0, zn: -1 }), grafit, tyl)
-
-    // ── ścianka komory, szyna zawiasów, elektronika za ścianką
-    siatka(boczna([[-19.6, 1.5], [Z1, 1.5], [Z1, 27.1], [-19.6, 25.6]], SCIANA - 0.16, SCIANA, 0), sczern, sciana)
-    siatka(boczna(zaokr([[18.3, 24.6, 0.3], [18.3, 26.9, 0.3], [-12, 26.9, 0.3], [-12, 24.6, 0.3]]), SCIANA, SCIANA + 0.5, 0.08), sczern, sciana)
-    for (const z of [15.3, 13.6, 11.8, -5.6, -7.3, -9.1]) siatka(walec(0.52, SCIANA + 0.45, SCIANA + 0.66, 25.7, z, 24), stal, sciana)
-    for (const [z, y] of [
-      [-1.0, 22.2],
-      [6.2, 6.5],
-      [6.2, 4.0],
-      [-1.8, 2.8],
-      [11.2, 15.8],
-    ])
-      siatka(walec(0.3, SCIANA, SCIANA + 0.22, y, z, 6, 0.02), stal, sciana)
     {
       sciana.add(this.elektronika)
       siatka(boczna([[-10, 4], [14, 4], [14, 18], [-10, 18]], -8.2, -8.0, 0), plast('#1F5A43', 0.5, 0.3), this.elektronika)
@@ -1223,8 +1247,25 @@ export class Drukarka {
     siatka(walec(0.3, 8.85, 9.15, 13.2, 8.7, 24, 0.04), stal, gl)
     // głowica drukująca pod spodem i błyszcząca listwa z przodu
     siatka(boczna(zaokr([[18.2, 12.75, 0.1], [17.0, 12.46, 0.1], [14.6, 12.95, 0.1], [14.6, 13.3], [18.2, 13.3]]), -3.6, 9.0, 0.05), stal, gl)
-    siatka(boczna(zaokr([[17.9, 12.95, 0.1], [18.55, 12.85, 0.1], [18.95, 14.35, 0.12], [18.45, 14.6, 0.12]]), -4.1, 9.2, 0.05), metal, gl)
-    for (const x of [-4.2, 9.1]) siatka(walec(0.36, x, x + 0.3, 14.1, 18.35, 6, 0.05), stal, gl)
+    if (z200) {
+      // ZT220 i ZT230: chromowana osłona z zaokrąglonymi rogami, po bokach śruby na klucz imbusowy, pod nią czarna listwa
+      const os = new THREE.Group()
+      os.position.set(2.77, 13.75, 18.72)
+      os.rotation.x = -0.09
+      gl.add(os)
+      siatka(new RoundedBoxGeometry(13.2, 1.5, 0.3, 4, 0.12), metal, os)
+      for (const x of [-6.27, 6.18]) {
+        const k = siatka(walec(0.27, 0, 0.42, 0, 0, 28, 0.05), stal, os)
+        k.rotation.y = -Math.PI / 2
+        k.position.set(x, 0.04, 0.14)
+        const i = siatka(new THREE.CircleGeometry(0.13, 6), czarny, os, false)
+        i.position.set(x, 0.04, 0.565)
+      }
+      siatka(boczna(zaokr([[17.9, 12.72], [18.5, 12.62, 0.08], [18.62, 13.1], [17.9, 13.1]]), -3.6, 9.0, 0.03), czarny, gl)
+    } else {
+      siatka(boczna(zaokr([[17.9, 12.95, 0.1], [18.55, 12.85, 0.1], [18.95, 14.35, 0.12], [18.45, 14.6, 0.12]]), -4.1, 9.2, 0.05), metal, gl)
+      for (const x of [-4.2, 9.1]) siatka(walec(0.36, x, x + 0.3, 14.1, 18.35, 6, 0.05), stal, gl)
+    }
     // brązowy pasek grzejny od spodu i jego przetarcia
     siatka(boczna([[18.0, 12.69], [17.0, 12.435], [16.1, 12.62], [16.1, 12.66], [17.0, 12.475], [18.0, 12.73]], -3.5, 8.9, 0), new THREE.MeshPhysicalMaterial({ color: '#7A4A20', roughness: 0.3, clearcoat: 0.8, clearcoatRoughness: 0.2, side: THREE.DoubleSide }), gl)
     {
@@ -1609,7 +1650,7 @@ export class Drukarka {
     this.tasma = new Tasma(this.teks, 170)
     this.wydruk = new Tasma(this.teks, 120)
     this.g.add(this.tasma.g, this.wydruk.g)
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 4; i++) {
       const t = new Tasma(this.teks, 90)
       this.tasmy.push(t)
       this.g.add(t.g)
@@ -1742,9 +1783,25 @@ export class Drukarka {
     return t
   }
   pokaz(s: StanEkranu | null, moc = 1) {
-    if (this.wersja === 'ZT111') return // bez ekranu
+    if (this.wersja === 'ZT111' || this.wersja === 'ZT220') return // bez ekranu
+    if (this.wersja === 'ZT230') return this.lcd(s ? {} : null)
     this.ekMat.map = s ? this.ekranTeks(s) : null
     this.ekMat.color.setScalar(s ? moc : 0.02)
+    this.ekMat.needsUpdate = true
+  }
+  /** jednobarwny wyświetlacz ZT230: dwa wiersze tekstu (null = zgaszony) */
+  lcd(s: StanLcd | null, moc = 1) {
+    let t: THREE.CanvasTexture | undefined
+    if (s) {
+      const kl = 'lcd' + JSON.stringify(s)
+      t = this.ekrTeks.get(kl)
+      if (!t) {
+        t = tekstura(rysujLcd(s))
+        this.ekrTeks.set(kl, t)
+      }
+    }
+    this.ekMat.map = t ?? null
+    this.ekMat.color.setStyle(t ? '#FFFFFF' : '#7F918E').multiplyScalar(t ? moc : 1)
     this.ekMat.needsUpdate = true
   }
   plansza(i: number, s: StanEkranu, poz: [number, number, number], rot: [number, number, number], skala = 1, kryc = 1) {
@@ -1937,7 +1994,7 @@ export class Drukarka {
     this.rolkaK.visible = this.gilza.visible = this.blona.g.visible = false
     if (!o) return
     const { rz = 3.5, rn = GILZA + 0.12, posuw = 0, zm = 0, kat = 0, xz = 0, xn = 0, szer = KAL_SZER, rolka = true, gilza = true, folia = true, zwis } = o
-    const T = torKalki(rz, rn, kat)
+    const T = torKalki(rz, rn, kat, this.wersja)
     const kon = o.do ?? T.L + 2
     const sk = szer / KAL_SZER
     this.rolkaK.visible = rolka
@@ -1975,7 +2032,7 @@ export class Drukarka {
       const e = f(c)
       const k = K[c]
       const g = this.czesci[c]
-      const b = c === 'drzwi' ? [0.05, 27.45, 0] : [0, 0, 0]
+      const b = c === 'drzwi' ? this.zaw.toArray() : [0, 0, 0]
       g.position.set(b[0] + k[0] * e, b[1] + k[1] * e, b[2] + k[2] * e)
       g.rotation.set(k[3] * e, k[4] * e, k[5] * e)
       g.visible = e < 4
@@ -2068,7 +2125,7 @@ export class Drukarka {
     q.nm.position.y = (-1.42 * rn) / r
   }
   wcisnij(i: number, x: number) {
-    this.przyciski[i].position.z = this.przyciski[i].userData.z - 0.26 * x
+    this.przyciski[i].position.z = this.przyciski[i].userData.z - (this.przyciski[i].userData.skok ?? 0.26) * x
   }
   private noweHaslo(tx: string) {
     const R = 800
@@ -2104,6 +2161,7 @@ export class Drukarka {
       if (c.getImageData(x, y, w, h).data.some((v, i) => i % 4 === 3 && v > 0)) throw new Error(`Napis „${tx}” wychodzi poza płótno`)
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tekstura(k), transparent: true, toneMapped: false, depthWrite: false }))
     m.renderOrder = -2
+    m.visible = false // samo zmierzenie słowa (szerHasla) nie może go pokazać
     this.g.add(m)
     // w jednostkach wysokości wersalików: wymiary płótna i przesunięcie środka wersalików względem środka płótna
     const q = { m, w: k.width / cap, h: k.height / cap, dy: (gora - cap / 2 - k.height / 2) / cap, szer: ink / cap }

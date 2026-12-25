@@ -1,0 +1,63 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 nie włącza się i nie świeci żadna dioda?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.32,
+      "do": 5.0
+    },
+    {
+      "tekst": "Zacznij od prądu. Z tyłu drukarki jest przełącznik. Kreska znaczy: włączona. Kółko znaczy: wyłączona.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 11.676,
+      "do": 12.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z obu stron. Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 18.692,
+      "do": 19.0
+    },
+    {
+      "tekst": "Sprawdź samo gniazdko. Podłącz do niego coś, co na pewno działa, na przykład lampkę.",
+      "od": 19.0,
+      "tekstOd": 19.3,
+      "tekstDo": 23.868,
+      "do": 24.5
+    },
+    {
+      "tekst": "Masz listwę albo przedłużacz? Omiń je i podłącz drukarkę prosto do ściany. Spróbuj też innego kabla.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 30.504,
+      "do": 31.0
+    },
+    {
+      "tekst": "Włącz drukarkę. Diody świecą na żółto, a po dwóch sekundach zostaje zielony STATUS? Gotowe.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 36.548,
+      "do": 37.0
+    },
+    {
+      "tekst": "Dalej nic? Mógł zepsuć się zasilacz albo płyta główna.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 40.732,
+      "do": 41.0
+    },
+    {
+      "tekst": "Nie otwieraj elektroniki, bo w środku jest wysokie napięcie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 48.012,
+      "do": 53.5
+    }
+  ],
+  "koniec": 53.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

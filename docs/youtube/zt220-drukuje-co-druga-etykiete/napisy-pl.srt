@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,654
+Czy twoja Zebra ZT220 pomija co drugą etykietę albo drukuje na przerwie?
+
+2
+00:00:05,300 --> 00:00:07,453
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,503 --> 00:00:08,554
+Trzeba jej to pokazać.
+
+4
+00:00:09,300 --> 00:00:12,135
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+5
+00:00:12,185 --> 00:00:13,578
+Zaczyna się kalibracja.
+
+6
+00:00:14,300 --> 00:00:16,537
+Otwórz głowicę i odklej kilka etykiet.
+
+7
+00:00:16,587 --> 00:00:19,306
+W czujniku ma leżeć sam podkład, a taśma obok.
+
+8
+00:00:20,300 --> 00:00:22,205
+Zamknij głowicę i naciśnij PAUSE.
+
+9
+00:00:22,255 --> 00:00:23,626
+Drukarka mierzy przerwę.
+
+10
+00:00:24,300 --> 00:00:28,714
+Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE.
+
+11
+00:00:29,300 --> 00:00:31,992
+Sprawdź też rodzaj etykiet w sterowniku na komputerze.
+
+12
+00:00:32,042 --> 00:00:34,226
+Mają być etykiety z przerwami, a nie ciągłe.
+
+13
+00:00:34,800 --> 00:00:36,206
+Wydruk dalej się przesuwa?
+
+14
+00:00:36,256 --> 00:00:38,222
+Wyczyść wałek, bo brudny się ślizga.
+
+15
+00:00:38,800 --> 00:00:40,959
+Każda etykieta trafia w swoje miejsce?
+
+16
+00:00:41,009 --> 00:00:41,366
+Gotowe.
+
+17
+00:00:42,300 --> 00:00:43,089
+Dalej pomija?
+
+18
+00:00:43,139 --> 00:00:44,895
+Czujnik może być uszkodzony.
+
+19
+00:00:44,945 --> 00:00:47,088
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,138 --> 00:00:48,314
+Link masz w opisie.

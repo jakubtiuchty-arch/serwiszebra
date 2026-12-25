@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,766
+Czy twoja Zebra ZT230 nie odkleja etykiet od podkładu?
+
+2
+00:00:04,800 --> 00:00:08,549
+W trybie odklejania podkład zawija się do tyłu, a etykieta wychodzi sama.
+
+3
+00:00:08,599 --> 00:00:10,630
+Wystarczy trochę kleju, żeby to stanęło.
+
+4
+00:00:11,300 --> 00:00:13,311
+Otwórz pokrywę i podnieś głowicę.
+
+5
+00:00:13,361 --> 00:00:14,810
+Uważaj, może być gorąca.
+
+6
+00:00:15,800 --> 00:00:17,605
+Naciśnij w dół dźwignię odklejania.
+
+7
+00:00:17,655 --> 00:00:19,142
+Otworzy się klapka z wałkiem.
+
+8
+00:00:19,800 --> 00:00:23,610
+Wyjmij podkład i wyczyść wałek patyczkiem z alkoholem izopropylowym.
+
+9
+00:00:23,660 --> 00:00:24,518
+Obracaj go ręką.
+
+10
+00:00:25,300 --> 00:00:26,533
+Zetrzyj klej z listwy.
+
+11
+00:00:26,583 --> 00:00:28,866
+Rób to lekko, bo mocny nacisk ją wygnie.
+
+12
+00:00:29,800 --> 00:00:33,247
+Odklej etykiety z pół metra podkładu i przełóż go za klapką.
+
+13
+00:00:33,297 --> 00:00:35,462
+Zamknij ją dźwignią, tylko prawą ręką.
+
+14
+00:00:36,300 --> 00:00:39,057
+Sprawdź jeszcze tryb druku w ustawieniach na ekranie.
+
+15
+00:00:39,107 --> 00:00:40,010
+Ma być odklejanie.
+
+16
+00:00:40,800 --> 00:00:42,433
+Etykieta sama się odkleja?
+
+17
+00:00:42,483 --> 00:00:42,886
+Gotowe.
+
+18
+00:00:43,800 --> 00:00:44,430
+Dalej nic?
+
+19
+00:00:44,480 --> 00:00:47,828
+Moduł odklejania albo jego czujnik wymaga naprawy.
+
+20
+00:00:47,878 --> 00:00:50,139
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,189 --> 00:00:51,430
+Link masz w opisie.

@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT230 etykiety odrywają się w złym miejscu?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.76,
+      "do": 5.0
+    },
+    {
+      "tekst": "Po wydruku przerwa między etykietami ma stanąć dokładnie na listwie.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.676,
+      "do": 9.0
+    },
+    {
+      "tekst": "Listwy nie przesuwasz. Zmieniasz miejsce, w którym zatrzymuje się etykieta. Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia. Znajdź pozycję odrywania.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 17.956,
+      "do": 18.5
+    },
+    {
+      "tekst": "Większa liczba wysuwa etykietę dalej. Mniejsza cofa ją do środka.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 22.6,
+      "do": 23.0
+    },
+    {
+      "tekst": "Zmieniaj po trochu i po każdej zmianie wydrukuj etykietę.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 26.308,
+      "do": 27.0
+    },
+    {
+      "tekst": "Za każdym razem staje gdzie indziej? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 33.324,
+      "do": 34.0
+    },
+    {
+      "tekst": "Wyczyść też wałek, bo brudny się ślizga. Klej z listwy zetrzyj patyczkiem z alkoholem.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 38.932,
+      "do": 39.5
+    },
+    {
+      "tekst": "Etykieta odrywa się równo na przerwie? Gotowe.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 42.336,
+      "do": 43.0
+    },
+    {
+      "tekst": "Dalej nie trafia? Wałek albo czujnik może być zużyty. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.0,
+      "tekstOd": 43.3,
+      "tekstDo": 50.108,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

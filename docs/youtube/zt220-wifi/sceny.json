@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 nie łączy się z Wi-Fi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.04,
+      "do": 3.5
+    },
+    {
+      "tekst": "Popatrz na ostatnią diodę, NETWORK. Pokazuje, na którym etapie drukarka utknęła.",
+      "od": 3.5,
+      "tekstOd": 3.8,
+      "tekstDo": 8.496,
+      "do": 9.0
+    },
+    {
+      "tekst": "Miga na czerwono? Szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 13.396,
+      "do": 14.0
+    },
+    {
+      "tekst": "Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.",
+      "od": 14.0,
+      "tekstOd": 14.3,
+      "tekstDo": 19.444,
+      "do": 20.0
+    },
+    {
+      "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 25.732,
+      "do": 26.0
+    },
+    {
+      "tekst": "Sieć i hasło ustawisz z komputera, programem Zebra Setup Utilities. Podłącz na ten czas kabel USB.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.9,
+      "do": 31.5
+    },
+    {
+      "tekst": "Po każdej zmianie zrób reset sieci. Bez tego drukarka pamięta stare dane.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 35.72,
+      "do": 36.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono i już nie miga? Gotowe.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 38.844,
+      "do": 39.5
+    },
+    {
+      "tekst": "Świeci na czerwono bez przerwy? Karta Wi-Fi może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 46.584,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

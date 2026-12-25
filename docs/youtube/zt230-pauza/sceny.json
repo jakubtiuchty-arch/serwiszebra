@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 nie drukuje, a dioda PAUSE świeci na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.344,
+      "do": 5.0
+    },
+    {
+      "tekst": "Drukarka jest zatrzymana. Wydruki czekają w środku, ale nic nie wychodzi.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 9.22,
+      "do": 9.5
+    },
+    {
+      "tekst": "Naciśnij PAUSE. Dioda gaśnie i drukarka rusza dalej.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 13.272,
+      "do": 13.5
+    },
+    {
+      "tekst": "Pauza włącza się też sama: po otwarciu głowicy, po kalibracji i po teście wydruku.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 18.24,
+      "do": 18.5
+    },
+    {
+      "tekst": "Dioda nie gaśnie? Otwórz pokrywę i dociśnij dźwignię głowicy do samego końca.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 23.144,
+      "do": 23.5
+    },
+    {
+      "tekst": "Nie chcesz starych wydruków? W czasie pauzy przytrzymaj CANCEL przez dwie sekundy. Skasujesz wszystkie.",
+      "od": 23.5,
+      "tekstOd": 23.8,
+      "tekstDo": 29.352,
+      "do": 30.0
+    },
+    {
+      "tekst": "Teraz naciśnij PAUSE, a potem FEED. Powinna wyjść jedna pusta etykieta.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 35.012,
+      "do": 35.5
+    },
+    {
+      "tekst": "Na ekranie jest „Printer Ready”? Gotowe.",
+      "od": 35.5,
+      "wolno": [
+        [
+          1.88,
+          2.82
+        ]
+      ],
+      "tekstOd": 35.8,
+      "tekstDo": 38.9,
+      "do": 39.5
+    },
+    {
+      "tekst": "Pauza włącza się bez powodu? Panel albo elektronika mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 47.416,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

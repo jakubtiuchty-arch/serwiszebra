@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy ekran twojej drukarki Zebra ZT230 jest w języku, którego nie rozumiesz? Ktoś zmienił język w menu albo zrobił to program z komputera.
+
+Co zrobić po kolei:
+1. Naciśnij lewy przycisk pod ekranem. Otworzy się menu z ikonami.
+2. Strzałkami przejdź na ikonę języka i naciśnij OK.
+3. Strzałkami w górę i w dół przewijaj języki. Każdy jest zapisany po swojemu.
+4. Polskiego nie ma na liście. Najwygodniejszy będzie angielski.
+5. Drukarka zapisze wybór od razu. Lewym przyciskiem wrócisz na ekran główny.
+
+Język zmienia się po każdym wydruku? Usuń z projektu etykiety komendę ^KL.
+
+Ekran nie reaguje na przyciski? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Ekran w obcym języku
+0:16 Wybór języka
+0:36 Komenda ^KL. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

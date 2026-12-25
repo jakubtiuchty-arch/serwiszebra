@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 drukuje blado, a kody ledwo widać?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.216,
+      "do": 4.5
+    },
+    {
+      "tekst": "Zacznij od głowicy. Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.728,
+      "do": 10.0
+    },
+    {
+      "tekst": "Dotknij metalowej ramy. Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 16.492,
+      "do": 17.0
+    },
+    {
+      "tekst": "Wyczyść też wałek, obracając go ręką. Poczekaj, aż alkohol odparuje.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.356,
+      "do": 22.0
+    },
+    {
+      "tekst": "Dalej blado? Podnieś zaczernienie o kilka kroków. Zmienisz je w sterowniku na komputerze. Skala jest od zera do trzydziestu.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 29.084,
+      "do": 29.5
+    },
+    {
+      "tekst": "Zwolnij też druk. Im wolniej, tym głowica lepiej grzeje.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 33.048,
+      "do": 33.5
+    },
+    {
+      "tekst": "Sprawdź taśmę barwiącą. Musi pasować do etykiet. Inna farba trzyma się papieru, a inna folii.",
+      "od": 33.5,
+      "tekstOd": 33.8,
+      "tekstDo": 39.216,
+      "do": 39.5
+    },
+    {
+      "tekst": "Kreski są czarne i równe? Gotowe. Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 44.912,
+      "do": 45.5
+    },
+    {
+      "tekst": "Dalej blado? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 52.032,
+      "do": 57.5
+    }
+  ],
+  "koniec": 57.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

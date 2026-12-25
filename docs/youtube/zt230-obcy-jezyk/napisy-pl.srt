@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,526
+Czy ekran twojej drukarki Zebra ZT230 jest w języku, którego nie rozumiesz?
+
+2
+00:00:05,300 --> 00:00:08,426
+Ktoś zmienił język w menu albo zrobił to program z komputera.
+
+3
+00:00:09,300 --> 00:00:11,224
+Naciśnij lewy przycisk pod ekranem.
+
+4
+00:00:11,274 --> 00:00:12,746
+Otworzy się menu z ikonami.
+
+5
+00:00:13,300 --> 00:00:16,170
+Strzałkami przejdź na ikonę języka i naciśnij OK.
+
+6
+00:00:16,800 --> 00:00:18,995
+Strzałkami w górę i w dół przewijaj języki.
+
+7
+00:00:19,045 --> 00:00:22,702
+Każdy jest zapisany po swojemu, więc łatwo znajdziesz ten, który znasz.
+
+8
+00:00:23,300 --> 00:00:24,629
+Polskiego nie ma na liście.
+
+9
+00:00:24,679 --> 00:00:26,314
+Najwygodniejszy będzie angielski.
+
+10
+00:00:27,300 --> 00:00:28,962
+Drukarka zapisze wybór od razu.
+
+11
+00:00:29,012 --> 00:00:31,282
+Lewym przyciskiem wrócisz na ekran główny.
+
+12
+00:00:32,300 --> 00:00:34,840
+Na ekranie jest „Printer Ready”?
+
+13
+00:00:34,890 --> 00:00:35,406
+Gotowe.
+
+14
+00:00:36,300 --> 00:00:38,467
+Język zmienia się po każdym wydruku?
+
+15
+00:00:38,517 --> 00:00:40,746
+Usuń z projektu etykiety komendę ^KL.
+
+16
+00:00:41,300 --> 00:00:43,190
+Ekran nie reaguje na przyciski?
+
+17
+00:00:43,240 --> 00:00:45,317
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:45,367 --> 00:00:46,506
+Link masz w opisie.

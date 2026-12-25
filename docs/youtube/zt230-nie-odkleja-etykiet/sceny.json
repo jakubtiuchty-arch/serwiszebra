@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 nie odkleja etykiet od podkładu?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.816,
+      "do": 4.5
+    },
+    {
+      "tekst": "W trybie odklejania podkład zawija się do tyłu, a etykieta wychodzi sama. Wystarczy trochę kleju, żeby to stanęło.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 10.68,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.86,
+      "do": 15.5
+    },
+    {
+      "tekst": "Naciśnij w dół dźwignię odklejania. Otworzy się klapka z wałkiem.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 19.192,
+      "do": 19.5
+    },
+    {
+      "tekst": "Wyjmij podkład i wyczyść wałek patyczkiem z alkoholem izopropylowym. Obracaj go ręką.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 24.568,
+      "do": 25.0
+    },
+    {
+      "tekst": "Zetrzyj klej z listwy. Rób to lekko, bo mocny nacisk ją wygnie.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 28.916,
+      "do": 29.5
+    },
+    {
+      "tekst": "Odklej etykiety z pół metra podkładu i przełóż go za klapką. Zamknij ją dźwignią, tylko prawą ręką.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 35.512,
+      "do": 36.0
+    },
+    {
+      "tekst": "Sprawdź jeszcze tryb druku w ustawieniach na ekranie. Ma być odklejanie.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 40.06,
+      "do": 40.5
+    },
+    {
+      "tekst": "Etykieta sama się odkleja? Gotowe.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 42.936,
+      "do": 43.5
+    },
+    {
+      "tekst": "Dalej nic? Moduł odklejania albo jego czujnik wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 51.48,
+      "do": 56.5
+    }
+  ],
+  "koniec": 56.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

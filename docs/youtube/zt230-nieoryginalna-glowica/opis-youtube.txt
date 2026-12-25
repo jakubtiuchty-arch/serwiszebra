@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 pokazuje komunikat PH NOT AUTHENTICATED / REPLACE PRINT HEAD? To znaczy: głowica nie jest oryginalna i drukarka jej nie przyjmuje.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+2. Błąd wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Zamiennik nie zadziała.
+3. Potrzebna jest oryginalna głowica Zebry w tej samej wersji: 203 albo 300 dpi.
+
+Głowica jest oryginalna? Winny bywa też jej kabel: luźny albo uszkodzony.
+
+Głowicę i kabel wymienisz w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Głowica nie jest oryginalna
+0:11 Ponowne włączenie
+0:29 Kabel głowicy
+0:39 Wymiana w serwisie
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

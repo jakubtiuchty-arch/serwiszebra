@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,438
+Czy twoja Zebra ZT220 nie drukuje, a dioda PAUSE świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:06,611
+Drukarka jest zatrzymana.
+
+3
+00:00:06,661 --> 00:00:09,170
+Wydruki czekają w środku, ale nic nie wychodzi.
+
+4
+00:00:09,800 --> 00:00:10,771
+Naciśnij PAUSE.
+
+5
+00:00:10,821 --> 00:00:13,222
+Dioda gaśnie i drukarka rusza dalej.
+
+6
+00:00:13,800 --> 00:00:18,190
+Pauza włącza się też sama: po otwarciu głowicy, po kalibracji i po teście wydruku.
+
+7
+00:00:18,800 --> 00:00:19,722
+Dioda nie gaśnie?
+
+8
+00:00:19,772 --> 00:00:23,094
+Otwórz pokrywę i dociśnij dźwignię głowicy do samego końca.
+
+9
+00:00:23,800 --> 00:00:25,289
+Nie chcesz starych wydruków?
+
+10
+00:00:25,339 --> 00:00:28,203
+W czasie pauzy przytrzymaj CANCEL przez dwie sekundy.
+
+11
+00:00:28,253 --> 00:00:29,302
+Skasujesz wszystkie.
+
+12
+00:00:30,300 --> 00:00:32,606
+Teraz naciśnij PAUSE, a potem FEED.
+
+13
+00:00:32,656 --> 00:00:34,962
+Powinna wyjść jedna pusta etykieta.
+
+14
+00:00:35,800 --> 00:00:37,491
+Świeci tylko zielony STATUS?
+
+15
+00:00:37,541 --> 00:00:37,926
+Gotowe.
+
+16
+00:00:38,800 --> 00:00:40,470
+Pauza włącza się bez powodu?
+
+17
+00:00:40,520 --> 00:00:43,111
+Panel albo elektronika mogą być uszkodzone.
+
+18
+00:00:43,161 --> 00:00:45,199
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:45,249 --> 00:00:46,366
+Link masz w opisie.

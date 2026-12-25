@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:02,990
+Czy twoja Zebra ZT220 nie łączy się z Wi-Fi?
+
+2
+00:00:03,800 --> 00:00:05,831
+Popatrz na ostatnią diodę, NETWORK.
+
+3
+00:00:05,881 --> 00:00:08,446
+Pokazuje, na którym etapie drukarka utknęła.
+
+4
+00:00:09,300 --> 00:00:10,131
+Miga na czerwono?
+
+5
+00:00:10,181 --> 00:00:10,754
+Szuka sieci.
+
+6
+00:00:10,804 --> 00:00:13,346
+Nazwa sieci (ESSID) musi się zgadzać co do litery.
+
+7
+00:00:14,300 --> 00:00:15,033
+Miga na żółto?
+
+8
+00:00:15,083 --> 00:00:17,381
+Znalazła sieć, ale nie może się zalogować.
+
+9
+00:00:17,431 --> 00:00:19,394
+Sprawdź hasło i rodzaj zabezpieczeń.
+
+10
+00:00:20,300 --> 00:00:21,155
+Miga na zielono?
+
+11
+00:00:21,205 --> 00:00:23,306
+Jest połączona, ale sygnał jest słaby.
+
+12
+00:00:23,356 --> 00:00:25,682
+Przysuń ją bliżej routera i dokręć antenę.
+
+13
+00:00:26,300 --> 00:00:29,427
+Sieć i hasło ustawisz z komputera, programem Zebra Setup Utilities.
+
+14
+00:00:29,477 --> 00:00:30,850
+Podłącz na ten czas kabel USB.
+
+15
+00:00:31,800 --> 00:00:33,656
+Po każdej zmianie zrób reset sieci.
+
+16
+00:00:33,706 --> 00:00:35,670
+Bez tego drukarka pamięta stare dane.
+
+17
+00:00:36,300 --> 00:00:38,407
+Dioda świeci na zielono i już nie miga?
+
+18
+00:00:38,457 --> 00:00:38,794
+Gotowe.
+
+19
+00:00:39,800 --> 00:00:41,563
+Świeci na czerwono bez przerwy?
+
+20
+00:00:41,613 --> 00:00:43,434
+Karta Wi-Fi może być uszkodzona.
+
+21
+00:00:43,484 --> 00:00:45,423
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:45,473 --> 00:00:46,534
+Link masz w opisie.

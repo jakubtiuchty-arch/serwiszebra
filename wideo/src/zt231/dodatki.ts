@@ -1,21 +1,31 @@
 import * as THREE from 'three'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import type { V3 } from '../hc100/silnik'
-import { PASEK_X, TYL_PASKA, X0, boczna, plotno, prostokat, tekstura, walec, zaokr, type Drukarka } from './model'
+import { PASEK_X, TYL_PASKA, X0, boczna, plotno, prostokat, tekstura, walec, zaokr, type Drukarka, type Wersja } from './model'
+import { PASEK200, PAR200 } from './obudowa200'
 
 // Części dołożone do serii „jedna usterka = jeden film”: tył drukarki ze złączami, kable, gniazdko, lampka, listwa, router.
 // Pasek złącz wg rysunku Zebry „Connect the Printer to Power” (ZT231, ZT211 i ZT111 mają ten sam).
 
 export const TYL_Z = TYL_PASKA
 const SX = (X0 + PASEK_X) / 2 // środek paska
+type Zlacza = Record<'sieciowe' | 'szeregowe' | 'usb' | 'wlacznik' | 'zasilanie', V3>
 /** środki złącz w świecie (x, y, z); kabel wchodzi z kierunku −z */
-export const ZL: Record<'sieciowe' | 'szeregowe' | 'usb' | 'wlacznik' | 'zasilanie', V3> = {
+export const ZL: Zlacza = {
   sieciowe: [SX - 0.3, 16.1, TYL_Z],
   szeregowe: [SX, 13.15, TYL_Z],
   usb: [SX, 10.35, TYL_Z],
   wlacznik: [SX, 7.45, TYL_Z],
   zasilanie: [SX, 3.75, TYL_Z],
 }
+/** ZT220 i ZT230 mają szeroki pasek z blachy, cofnięty względem tylnej pokrywy (położenia ze zdjęć tyłu) */
+const zlacza200 = (w: 'ZT220' | 'ZT230'): Zlacza => {
+  const z = PAR200[w].ZL + 0.25
+  return { sieciowe: [-8.0, 22.1, z - 0.15], szeregowe: [-7.7, 12.9, z], usb: [-7.4, 10.15, z], wlacznik: [-9.8, 12.9, z], zasilanie: [-7.7, 5.4, z] }
+}
+const Z200 = { ZT220: zlacza200('ZT220'), ZT230: zlacza200('ZT230') }
+/** złącza danego modelu */
+export const zlacza = (w: Wersja): Zlacza => (w === 'ZT220' || w === 'ZT230' ? Z200[w] : ZL)
 
 /** Kabel: rura wzdłuż krzywej przez podane punkty; kształt można zmieniać co klatkę bez tworzenia nowej siatki. */
 export class Kabel {
@@ -92,8 +102,11 @@ export class Dodatki {
   router = new THREE.Group()
   diodyRoutera: THREE.MeshBasicMaterial[] = []
   diodyZlacza: THREE.MeshBasicMaterial[] = []
+  /** położenia złącz tego modelu */
+  readonly zl: Zlacza
 
   constructor(private d: Drukarka) {
+    this.zl = zlacza(d.wersja)
     const M = d.mat
     const siatka = (g: THREE.BufferGeometry, m: THREE.Material, r: THREE.Object3D, cien = true) => {
       const s = new THREE.Mesh(g, m)
@@ -126,26 +139,10 @@ export class Dodatki {
     // ── pasek złącz: bryła boku z tyłu + płaska blacha
     const T = d.czesci.tyl
     T.add(this.pasek)
-    siatka(boczna([[TYL_Z, 1.35], [-12.3, 1.35], [-12.3, 27.2], [TYL_Z, 27.2]], X0 + 0.17, PASEK_X + 0.2, 0.02), M.jasny, this.pasek)
-    const L = new THREE.Group() // układ lica: +x na prawo, gdy patrzymy od tyłu
-    L.position.set(SX, 0, TYL_Z)
+    // ── części paska złącz; układ lica: +x na prawo, gdy patrzymy od tyłu
+    const L = new THREE.Group()
     L.rotation.y = Math.PI
     this.pasek.add(L)
-    const otw: [number, number][][] = []
-    // otwory wentylacyjne po obu stronach zaślepki: dwie kolumny na przemian
-    const wen = new THREE.InstancedMesh(new THREE.CircleGeometry(0.13, 6), czern, 2 * 2 * 19)
-    const mx = new THREE.Matrix4()
-    let nr = 0
-    for (const s of [-1, 1])
-      for (let c = 0; c < 2; c++)
-        for (let i = 0; i < 19; i++) mx.makeScale(1, 1.25, 1).setPosition(s * (1.62 + c * 0.32), 17.95 + i * 0.44 + c * 0.22, 0.012), wen.setMatrixAt(nr++, mx)
-    L.add(wen)
-    // zaślepka miejsca na dodatkową kartę
-    plyta(zaokr([[-1.3, 26.6, 0.2], [1.3, 26.6, 0.2], [1.3, 18.3, 0.2], [0.75, 17.75, 0.2], [-0.75, 17.75, 0.2], [-1.3, 18.3, 0.2]].reverse() as [number, number, number][]), 0.1, M.grafit, L)
-    for (const y of [25.8, 18.75]) {
-      plyta(przes(ramka(0.62, 0.62, 0.08), 0, y), 0.04, M.szaryM, L, { z: 0.1, dziury: [przes(ramka(0.44, 0.44, 0.05), 0, y).reverse()] })
-      plyta(przes(ramka(0.44, 0.44, 0.05), 0, y), 0.01, czern, L, { z: 0.1, faza: 0 })
-    }
     const wkret = (x: number, y: number, r = 0.22) => {
       const w = siatka(walec(r, 0, 0.14, 0, 0, 20, 0.05), M.stal, L)
       w.rotation.y = -Math.PI / 2
@@ -161,32 +158,24 @@ export class Dodatki {
       plyta(przes(ramka(1.25, 1.42, 0.04), cx + 0.2, cy), 0.01, czern, rodzic, { faza: 0, z: 0.02 })
       for (let i = 0; i < 8; i++) siatka(new THREE.BoxGeometry(0.34, 0.055, 0.03), zlote, rodzic, false).position.set(cx - 0.22, cy - 0.46 + i * 0.131, 0.05)
     }
-    gnz(0.3, 16.1, L)
-    for (const i of [0, 1]) {
-      const m = new THREE.MeshBasicMaterial({ color: '#20302A', toneMapped: false })
-      this.diodyZlacza.push(m)
-      const s = siatka(new THREE.PlaneGeometry(0.2, 0.3), m, L, false)
-      s.position.set(-0.56, 16.1 + (i ? -0.5 : 0.5), 0.17)
-    }
     // złącze szeregowe DB9 (pionowo)
-    plyta(przes(zaokr([[-0.62, 1.05, 0.3], [-0.62, -1.05, 0.3], [0.62, -0.88, 0.3], [0.62, 0.88, 0.3]] as [number, number, number][]), 0, 13.15), 0.5, M.stal, L)
-    plyta(przes(zaokr([[-0.46, 0.88, 0.24], [-0.46, -0.88, 0.24], [0.46, -0.74, 0.24], [0.46, 0.74, 0.24]] as [number, number, number][]), 0, 13.15), 0.03, czern, L, { z: 0.49, faza: 0 })
-    for (let i = 0; i < 9; i++) siatka(new THREE.CircleGeometry(0.075, 12), szary, L, false).position.set(i < 5 ? -0.2 : 0.2, 13.15 + (i < 5 ? (i - 2) * 0.3 : (i - 6.5) * 0.3), 0.526)
-    for (const s of [-1, 1]) {
-      const n = siatka(new THREE.CylinderGeometry(0.3, 0.3, 0.42, 6), M.stal, L)
-      n.rotation.x = Math.PI / 2
-      n.position.set(0, 13.15 + s * 1.5, 0.21)
-      siatka(new THREE.CircleGeometry(0.13, 16), czern, L, false).position.set(0, 13.15 + s * 1.5, 0.425)
+    const db9 = (x0: number, y0: number) => {
+      plyta(przes(zaokr([[-0.62, 1.05, 0.3], [-0.62, -1.05, 0.3], [0.62, -0.88, 0.3], [0.62, 0.88, 0.3]] as [number, number, number][]), x0, y0), 0.5, M.stal, L)
+      plyta(przes(zaokr([[-0.46, 0.88, 0.24], [-0.46, -0.88, 0.24], [0.46, -0.74, 0.24], [0.46, 0.74, 0.24]] as [number, number, number][]), x0, y0), 0.03, czern, L, { z: 0.49, faza: 0 })
+      for (let i = 0; i < 9; i++) siatka(new THREE.CircleGeometry(0.075, 12), szary, L, false).position.set(x0 + (i < 5 ? -0.2 : 0.2), y0 + (i < 5 ? (i - 2) * 0.3 : (i - 6.5) * 0.3), 0.526)
+      for (const s of [-1, 1]) {
+        const n = siatka(new THREE.CylinderGeometry(0.3, 0.3, 0.42, 6), M.stal, L)
+        n.rotation.x = Math.PI / 2
+        n.position.set(x0, y0 + s * 1.5, 0.21)
+        siatka(new THREE.CircleGeometry(0.13, 16), czern, L, false).position.set(x0, y0 + s * 1.5, 0.425)
+      }
     }
     // gniazdo USB typu B
-    plyta(przes(ramka(1.22, 1.36, 0.08), 0, 10.35), 0.14, M.stal, L, { dziury: [przes(zaokr([[-0.42, 0.5, 0.04], [-0.42, -0.5, 0.04], [0.22, -0.5, 0.04], [0.42, -0.3, 0.04], [0.42, 0.3, 0.04], [0.22, 0.5, 0.04]] as [number, number, number][]), 0, 10.35).reverse()] })
-    plyta(przes(ramka(0.9, 1.04, 0.04), 0, 10.35), 0.01, czern, L, { faza: 0, z: 0.02 })
-    siatka(new THREE.BoxGeometry(0.34, 0.56, 0.1), biel, L, false).position.set(-0.02, 10.35, 0.07)
-    // włącznik kołyskowy: u góry kreska (włączona), na dole kółko (wyłączona)
-    plyta(przes(ramka(1.62, 2.6, 0.14), 0, 7.45), 0.16, plast, L, { dziury: [przes(ramka(1.22, 2.14, 0.06), 0, 7.45).reverse()] })
-    plyta(przes(ramka(1.24, 2.16, 0.04), 0, 7.45), 0.01, czern, L, { faza: 0, z: 0.01 })
-    const kol = siatka(boczna([[-0.45, -1.02], [0.05, -1.02], [0.2, 0], [0.05, 1.02], [-0.45, 1.02]], -0.58, 0.58, 0.05), plast, this.klawisz)
-    kol.position.z = 0
+    const usbB = (x0: number, y0: number, wn: THREE.Material = biel) => {
+      plyta(przes(ramka(1.22, 1.36, 0.08), x0, y0), 0.14, M.stal, L, { dziury: [przes(zaokr([[-0.42, 0.5, 0.04], [-0.42, -0.5, 0.04], [0.22, -0.5, 0.04], [0.42, -0.3, 0.04], [0.42, 0.3, 0.04], [0.22, 0.5, 0.04]] as [number, number, number][]), x0, y0).reverse()] })
+      plyta(przes(ramka(0.9, 1.04, 0.04), x0, y0), 0.01, czern, L, { faza: 0, z: 0.02 })
+      siatka(new THREE.BoxGeometry(0.34, 0.56, 0.1), wn, L, false).position.set(x0 - 0.02, y0, 0.07)
+    }
     const zn = (y: number, rys: (c: CanvasRenderingContext2D) => void, kat: number) => {
       const pl = plotno(128, 128)
       const c = pl.getContext('2d')!
@@ -197,19 +186,150 @@ export class Dodatki {
       m.position.set(0, y, 0.135)
       m.rotation.x = kat
     }
-    zn(0.52, (c) => c.fillRect(57, 22, 14, 84), -0.146)
-    zn(-0.52, (c) => (c.beginPath(), c.ellipse(64, 64, 26, 38, 0, 0, 7), c.stroke()), 0.146)
-    this.klawisz.position.set(0, 7.45, 0.12)
-    L.add(this.klawisz)
-    wkret(-0.95, 5.85, 0.2)
-    // gniazdo zasilania z uchwytami na wkręty
-    plyta(przes(zaokr([[-1.15, 1.75, 0.5], [-1.15, -1.75, 0.5], [1.15, -1.75, 0.5], [1.15, 1.75, 0.5]] as [number, number, number][]), 0, 3.75), 0.14, plast, L, {
-      dziury: [przes(zaokr([[-0.86, 1.28, 0.1], [-0.86, -1.28, 0.1], [0.5, -1.28, 0.12], [0.86, -0.92, 0.12], [0.86, 0.92, 0.12], [0.5, 1.28, 0.12]] as [number, number, number][]), 0, 3.75).reverse()],
-    })
-    plyta(przes(ramka(1.8, 2.6, 0.1), 0, 3.75), 0.01, czern, L, { faza: 0, z: 0.01 })
-    for (const [x, y] of [[-0.28, 0.72], [-0.28, -0.72], [0.22, 0]]) siatka(new THREE.BoxGeometry(0.42, 0.16, 0.1), M.stal, L, false).position.set(x, 3.75 + y, 0.06)
-    wkret(1.62, 3.75, 0.2)
-    wkret(-1.62, 3.75, 0.2)
+    if (d.wersja === 'ZT220' || d.wersja === 'ZT230') {
+      // ── ZT220 i ZT230: blacha na całą szerokość lewej połowy, u góry miejsce na kartę sieciową
+      const z = this.zl
+      const TZ = z.usb[2]
+      const OX = -8
+      const lx = (x: number) => OX - x
+      L.position.set(OX, 0, TZ)
+      const bl = new THREE.MeshStandardMaterial({ color: '#D2CDC3', metalness: 0.68, roughness: 0.42, envMapIntensity: 1.15 })
+      const x0 = lx(PASEK200 - 0.02)
+      const x1 = lx(X0 + 0.75)
+      plyta([[x0, 0.95], [x1, 0.95], [x1, PAR200[d.wersja].gora - 0.5], [x0, PAR200[d.wersja].gora - 0.5]], 0.3, bl, L, { faza: 0, z: -0.3 })
+      // dziurkowane kolumny po obu stronach karty
+      const wen = new THREE.InstancedMesh(new THREE.CircleGeometry(0.15, 14), czern, 5 * 24)
+      const mx = new THREE.Matrix4()
+      let nr = 0
+      ;[-5.05, -5.55, -6.05, -10.6, -11.05].forEach((x, c) => {
+        for (let i = 0; i < 24; i++) wen.setMatrixAt(nr++, mx.makeTranslation(lx(x), 17.55 + i * 0.4 + (c % 2) * 0.2, 0.012))
+      })
+      L.add(wen)
+      // karta: płytka z zagiętymi bokami, dwa wkręty, gniazdo i etykieta z adresem
+      plyta(prostokat(lx(-6.4), 17.4, lx(-10.3), 27.1, 0.1), 0.08, bl, L, { z: 0.02, faza: 0.02 })
+      for (const x of [-6.42, -10.28]) siatka(new RoundedBoxGeometry(0.08, 9.7, 0.62, 2, 0.03), bl, L).position.set(lx(x), 22.25, 0.3)
+      wkret(lx(-8.3), 26.55, 0.27)
+      wkret(lx(-8.05), 17.95, 0.27)
+      const zar = new THREE.MeshStandardMaterial({ color: '#6E6A62', metalness: 0.6, roughness: 0.6 })
+      for (const y of [25.4, 23.75, 20.6, 19.0])
+        for (const s of [-0.42, 0.42]) {
+          const e = siatka(new THREE.RingGeometry(0.2, 0.235, 24, 1, 0.5, 5), zar, L, false)
+          e.position.set(lx(-8.3) + s, y, 0.104)
+        }
+      const kr = new THREE.Group()
+      kr.position.z = 0.1
+      L.add(kr)
+      gnz(lx(z.sieciowe[0]) - 0.2, z.sieciowe[1], kr)
+      for (const i of [0, 1]) {
+        const m = new THREE.MeshBasicMaterial({ color: '#20302A', toneMapped: false })
+        this.diodyZlacza.push(m)
+        siatka(new THREE.PlaneGeometry(0.2, 0.3), m, kr, false).position.set(lx(z.sieciowe[0]) - 1.06, z.sieciowe[1] + (i ? -0.5 : 0.5), 0.17)
+      }
+      const nalepka = (x: number, y: number, sz: number, wy: number, rys: (c: CanvasRenderingContext2D) => void, h: number) => {
+        const k = plotno(Math.round(sz * 130), Math.round(wy * 130))
+        const c = k.getContext('2d')!
+        c.scale(130, 130)
+        c.fillStyle = '#F4F4F1'
+        c.beginPath()
+        c.roundRect(0, 0, sz, wy, 0.12)
+        c.fill()
+        c.fillStyle = '#17181A'
+        rys(c)
+        siatka(new THREE.PlaneGeometry(sz, wy), new THREE.MeshStandardMaterial({ map: tekstura(k), transparent: true, roughness: 0.55 }), L, false).position.set(x, y, h)
+      }
+      const kreski = (c: CanvasRenderingContext2D, x: number, y: number, sz: number, wy: number, pion = false) => {
+        let r = 7
+        for (let q = 0; q < sz; ) {
+          r = (r * 16807) % 2147483647
+          const a = 0.016 * (1 + (r % 3))
+          pion ? c.fillRect(x, y + q, wy, a) : c.fillRect(x + q, y, a, wy)
+          q += a + 0.016 * (1 + ((r >> 4) % 3))
+        }
+      }
+      nalepka(lx(-9.35), 22.1, 0.62, 2.7, (c) => kreski(c, 0.1, 0.2, 2.3, 0.26, true), 0.106)
+      nalepka(lx(-7.55), 8.65, 4.9, 1.2, (c) => {
+        kreski(c, 0.4, 0.16, 3.7, 0.56)
+        c.font = '600 0.27px InterHC, Inter, Arial, sans-serif'
+        c.fillText(`Part Number  ${d.wersja === 'ZT220' ? 'ZT22042' : 'ZT23042'}-T0E200FZ`, 0.4, 1.03, 4.1)
+      }, 0.008)
+      siatka(new THREE.BoxGeometry(x1 - x0, 0.045, 0.02), czern, L, false).position.set((x0 + x1) / 2, 7.75, 0)
+      db9(lx(z.szeregowe[0]), z.szeregowe[1])
+      usbB(lx(z.usb[0]), z.usb[1], czern)
+      // biały zaczep z wkrętem obok USB
+      plyta(prostokat(lx(-8.85), 9.6, lx(-10.6), 10.6, 0.18), 0.06, new THREE.MeshPhysicalMaterial({ color: '#E9E6DA', roughness: 0.35, transparent: true, opacity: 0.85 }), L, { faza: 0.02 })
+      wkret(lx(-9.8), 10.1, 0.26)
+      // włącznik kołyskowy: kreska u góry, znak czuwania na dole
+      const wx = lx(z.wlacznik[0])
+      const wy = z.wlacznik[1]
+      plyta(przes(ramka(1.5, 2.1, 0.1), wx, wy), 0.14, plast, L, { dziury: [przes(ramka(1.14, 1.68, 0.05), wx, wy).reverse()] })
+      plyta(przes(ramka(1.16, 1.7, 0.03), wx, wy), 0.01, czern, L, { faza: 0, z: 0.01 })
+      siatka(boczna([[-0.4, -0.8], [0.05, -0.8], [0.17, 0], [0.05, 0.8], [-0.4, 0.8]], -0.55, 0.55, 0.05), plast, this.klawisz)
+      zn(0.4, (c) => c.fillRect(58, 30, 12, 68), -0.146)
+      zn(-0.4, (c) => {
+        c.lineWidth = 11
+        c.beginPath()
+        c.arc(64, 68, 27, -Math.PI / 2 + 0.55, 1.5 * Math.PI - 0.55)
+        c.stroke()
+        c.fillRect(58.5, 28, 11, 36)
+      }, 0.146)
+      this.klawisz.position.set(wx, wy, 0.12)
+      L.add(this.klawisz)
+      // gniazdo zasilania
+      const px = lx(z.zasilanie[0])
+      const py = z.zasilanie[1]
+      plyta(przes(zaokr([[-1.08, 1.45, 0.3], [-1.08, -1.45, 0.3], [0.62, -1.45, 0.3], [1.08, -1.0, 0.3], [1.08, 1.0, 0.3], [0.62, 1.45, 0.3]] as [number, number, number][]), px, py), 0.16, plast, L, {
+        dziury: [przes(zaokr([[-0.86, 1.26, 0.1], [-0.86, -1.26, 0.1], [0.5, -1.26, 0.12], [0.86, -0.9, 0.12], [0.86, 0.9, 0.12], [0.5, 1.26, 0.12]] as [number, number, number][]), px, py).reverse()],
+      })
+      plyta(przes(ramka(1.8, 2.6, 0.1), px, py), 0.01, czern, L, { faza: 0, z: 0.01 })
+      for (const [x, y] of [[-0.28, 0.72], [-0.28, -0.72], [0.22, 0]]) siatka(new THREE.BoxGeometry(0.42, 0.16, 0.1), M.stal, L, false).position.set(px + x, py + y, 0.06)
+      // wygięty uchwyt blachy przy zasilaniu
+      siatka(new THREE.BoxGeometry(0.1, 3.4, 0.02), czern, L, false).position.set(lx(-9.62), 5.4, 0.006)
+      siatka(new RoundedBoxGeometry(0.42, 3.4, 0.24, 4, 0.11), bl, L).position.set(lx(-9.95), 5.4, 0.08)
+    } else {
+      siatka(boczna([[TYL_Z, 1.35], [-12.3, 1.35], [-12.3, 27.2], [TYL_Z, 27.2]], X0 + 0.17, PASEK_X + 0.2, 0.02), M.jasny, this.pasek)
+      L.position.set(SX, 0, TYL_Z)
+      // otwory wentylacyjne po obu stronach zaślepki: dwie kolumny na przemian
+      const wen = new THREE.InstancedMesh(new THREE.CircleGeometry(0.13, 6), czern, 2 * 2 * 19)
+      const mx = new THREE.Matrix4()
+      let nr = 0
+      for (const s of [-1, 1])
+        for (let c = 0; c < 2; c++)
+          for (let i = 0; i < 19; i++) mx.makeScale(1, 1.25, 1).setPosition(s * (1.62 + c * 0.32), 17.95 + i * 0.44 + c * 0.22, 0.012), wen.setMatrixAt(nr++, mx)
+      L.add(wen)
+      // zaślepka miejsca na dodatkową kartę
+      plyta(zaokr([[-1.3, 26.6, 0.2], [1.3, 26.6, 0.2], [1.3, 18.3, 0.2], [0.75, 17.75, 0.2], [-0.75, 17.75, 0.2], [-1.3, 18.3, 0.2]].reverse() as [number, number, number][]), 0.1, M.grafit, L)
+      for (const y of [25.8, 18.75]) {
+        plyta(przes(ramka(0.62, 0.62, 0.08), 0, y), 0.04, M.szaryM, L, { z: 0.1, dziury: [przes(ramka(0.44, 0.44, 0.05), 0, y).reverse()] })
+        plyta(przes(ramka(0.44, 0.44, 0.05), 0, y), 0.01, czern, L, { z: 0.1, faza: 0 })
+      }
+      gnz(0.3, 16.1, L)
+      for (const i of [0, 1]) {
+        const m = new THREE.MeshBasicMaterial({ color: '#20302A', toneMapped: false })
+        this.diodyZlacza.push(m)
+        const s = siatka(new THREE.PlaneGeometry(0.2, 0.3), m, L, false)
+        s.position.set(-0.56, 16.1 + (i ? -0.5 : 0.5), 0.17)
+      }
+      db9(0, 13.15)
+      usbB(0, 10.35)
+      // włącznik kołyskowy: u góry kreska (włączona), na dole kółko (wyłączona)
+      plyta(przes(ramka(1.62, 2.6, 0.14), 0, 7.45), 0.16, plast, L, { dziury: [przes(ramka(1.22, 2.14, 0.06), 0, 7.45).reverse()] })
+      plyta(przes(ramka(1.24, 2.16, 0.04), 0, 7.45), 0.01, czern, L, { faza: 0, z: 0.01 })
+      const kol = siatka(boczna([[-0.45, -1.02], [0.05, -1.02], [0.2, 0], [0.05, 1.02], [-0.45, 1.02]], -0.58, 0.58, 0.05), plast, this.klawisz)
+      kol.position.z = 0
+      zn(0.52, (c) => c.fillRect(57, 22, 14, 84), -0.146)
+      zn(-0.52, (c) => (c.beginPath(), c.ellipse(64, 64, 26, 38, 0, 0, 7), c.stroke()), 0.146)
+      this.klawisz.position.set(0, 7.45, 0.12)
+      L.add(this.klawisz)
+      wkret(-0.95, 5.85, 0.2)
+      // gniazdo zasilania z uchwytami na wkręty
+      plyta(przes(zaokr([[-1.15, 1.75, 0.5], [-1.15, -1.75, 0.5], [1.15, -1.75, 0.5], [1.15, 1.75, 0.5]] as [number, number, number][]), 0, 3.75), 0.14, plast, L, {
+        dziury: [przes(zaokr([[-0.86, 1.28, 0.1], [-0.86, -1.28, 0.1], [0.5, -1.28, 0.12], [0.86, -0.92, 0.12], [0.86, 0.92, 0.12], [0.5, 1.28, 0.12]] as [number, number, number][]), 0, 3.75).reverse()],
+      })
+      plyta(przes(ramka(1.8, 2.6, 0.1), 0, 3.75), 0.01, czern, L, { faza: 0, z: 0.01 })
+      for (const [x, y] of [[-0.28, 0.72], [-0.28, -0.72], [0.22, 0]]) siatka(new THREE.BoxGeometry(0.42, 0.16, 0.1), M.stal, L, false).position.set(x, 3.75 + y, 0.06)
+      wkret(1.62, 3.75, 0.2)
+      wkret(-1.62, 3.75, 0.2)
+    }
 
     // ── wtyczka C13 z kablem
     const w = new THREE.Group()
@@ -314,7 +434,6 @@ export class Dodatki {
     }
 
     for (const g of this.ukryte()) d.g.add(g)
-    void otw
     d.poZeruj.push(() => this.zeruj())
     d.poZeruj.push(() => {
       d.blona.mat.transparent = false
@@ -358,7 +477,7 @@ export class Dodatki {
    * sieciowa (poz = czoło wtyczki, kier = w którą stronę patrzą bolce, jako obrót wokół pionu: 0 = ku −z).
    */
   zasilanie(druk: number, koniec: { poz: V3; obrY?: number; obrX?: number } | null, srodek: V3[] = []) {
-    const [x, y, z] = ZL.zasilanie
+    const [x, y, z] = this.zl.zasilanie
     this.wtykC13.visible = true
     this.wtykC13.position.set(x, y, z - druk)
     const a: V3 = [x, y, z - druk - 3.5]
@@ -379,7 +498,7 @@ export class Dodatki {
   }
   /** kabel sieciowy: druk = wysunięcie z drukarki, kon = środek gniazda w routerze i wysunięcie */
   siec(druk: number, kon: { poz: V3; obrY?: number; wys?: number } | null, srodek: V3[] = []) {
-    const [x, y, z] = ZL.sieciowe
+    const [x, y, z] = this.zl.sieciowe
     this.wtykRJ.visible = true
     this.wtykRJ.position.set(x, y, z - druk)
     const a: V3 = [x, y, z - druk - 3.2]
@@ -395,7 +514,7 @@ export class Dodatki {
     return this.kabelSieci.ustaw([a, b, ...srodek, q(w + 7), q(w + 3.2)])
   }
   usb(druk: number, dalej?: V3[]) {
-    const [x, y, z] = ZL.usb
+    const [x, y, z] = this.zl.usb
     this.wtykUSB.visible = true
     this.wtykUSB.position.set(x, y, z - druk)
     return this.kabelUSB.ustaw([[x, y, z - druk - 3.8], [x, y - 0.3, z - druk - 8], ...(dalej ?? ([[x - 1.5, 2.5, z - druk - 18], [x - 8, 0.35, z - druk - 30], [x - 24, 0.35, z - 48]] as V3[]))])

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,502
+Czy twoja Zebra ZT220 gubi ustawienia po wyłączeniu?
+
+2
+00:00:04,300 --> 00:00:07,182
+Najpierw zobacz, co drukarka ma teraz w pamięci.
+
+3
+00:00:07,232 --> 00:00:09,930
+Przytrzymaj FEED i CANCEL przez dwie sekundy.
+
+4
+00:00:10,800 --> 00:00:12,499
+Wyjdzie etykieta z ustawieniami.
+
+5
+00:00:12,549 --> 00:00:13,702
+Porównaj ją ze swoimi.
+
+6
+00:00:14,300 --> 00:00:16,588
+Ustawienia zmienia też program w komputerze.
+
+7
+00:00:16,638 --> 00:00:19,298
+Każdy wydruk może nadpisać zaczernienie i prędkość.
+
+8
+00:00:20,300 --> 00:00:23,962
+Zmień je więc w sterowniku i w projekcie etykiety, a nie tylko w drukarce.
+
+9
+00:00:24,800 --> 00:00:25,705
+Znikają dalej?
+
+10
+00:00:25,755 --> 00:00:29,254
+Sprawdź na tej samej etykiecie numer oprogramowania.
+
+11
+00:00:29,304 --> 00:00:32,598
+Ustawienia gubi wersja 72.18.4 albo wcześniejsza.
+
+12
+00:00:33,300 --> 00:00:34,685
+Wgraj nowsze oprogramowanie.
+
+13
+00:00:34,735 --> 00:00:38,170
+Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+14
+00:00:38,800 --> 00:00:40,584
+Wyłącz drukarkę i włącz ją.
+
+15
+00:00:40,634 --> 00:00:41,875
+Ustawienia zostały?
+
+16
+00:00:41,925 --> 00:00:42,350
+Gotowe.
+
+17
+00:00:43,300 --> 00:00:44,167
+Znikają dalej?
+
+18
+00:00:44,217 --> 00:00:46,329
+Uszkodzona może być płyta główna.
+
+19
+00:00:46,379 --> 00:00:48,557
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:48,607 --> 00:00:49,802
+Link masz w opisie.

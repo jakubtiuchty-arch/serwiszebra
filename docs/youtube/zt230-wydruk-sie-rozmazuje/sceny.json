@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy wydruk z twojej drukarki Zebra ZT230 rozmazuje się i zostawia czarne smugi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.992,
+      "do": 5.5
+    },
+    {
+      "tekst": "Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 10.632,
+      "do": 11.0
+    },
+    {
+      "tekst": "Taśma woskowa trzyma się papieru. Do folii potrzebna jest żywiczna.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.844,
+      "do": 15.5
+    },
+    {
+      "tekst": "Smugi są nawet w pustych miejscach? Wyczyść głowicę. Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 22.416,
+      "do": 23.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek i wałek. Poczekaj, aż wyschną.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 28.212,
+      "do": 28.5
+    },
+    {
+      "tekst": "Smugi są tylko na początku nowej rolki taśmy? Poluzuj ją. Wciśnij końcówki obu trzpieni, aż klikną.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 34.456,
+      "do": 35.0
+    },
+    {
+      "tekst": "Zwolnij też druk i zmniejsz zaczernienie. Zmienisz to w ustawieniach na ekranie.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 39.484,
+      "do": 40.0
+    },
+    {
+      "tekst": "Druk jest czysty i nie schodzi pod palcem? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 43.116,
+      "do": 43.5
+    },
+    {
+      "tekst": "Smugi zostają? Głowica albo wałek mogą być zużyte. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 50.728,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

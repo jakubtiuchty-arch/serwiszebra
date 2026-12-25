@@ -1,0 +1,35 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZT220 świecą na czerwono STATUS i SUPPLIES, chociaż etykiety są w środku? To znaczy: brak etykiet. Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez czujnik.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Wsuń etykiety w szczelinę czujnika, do samego końca.
+3. Dosuń prowadnicę. Ma tylko dotykać krawędzi etykiet.
+4. Wydmuchaj kurz z czujnika sprężonym powietrzem.
+5. Zamknij głowicę i naciśnij PAUSE.
+
+Diody dalej świecą na czerwono? Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Zdejmij kilka etykiet i wsuń w czujnik sam podkład. Wyjmij taśmę barwiącą.
+3. Zamknij głowicę i naciśnij PAUSE.
+4. Wsuń w czujnik etykietę, załóż taśmę z powrotem, zamknij głowicę i jeszcze raz naciśnij PAUSE.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+To nie pomaga? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czerwone diody STATUS i SUPPLIES
+0:12 Etykiety w czujniku, prowadnica i kurz
+0:32 Kalibracja czujnika
+0:54 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

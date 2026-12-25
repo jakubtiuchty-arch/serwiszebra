@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:05,068
+Czy twoja Zebra ZT230 świeci na żółto i pokazuje komunikat „Thermistor”?
+
+2
+00:00:05,800 --> 00:00:07,808
+Drukarka nie zna temperatury głowicy.
+
+3
+00:00:07,858 --> 00:00:10,756
+Dlatego na zmianę pokazuje też komunikat „Head Cold”.
+
+4
+00:00:11,800 --> 00:00:12,941
+Nie dotykaj głowicy.
+
+5
+00:00:12,991 --> 00:00:15,622
+Ekran mówi, że jest zimna, a ona może parzyć.
+
+6
+00:00:16,300 --> 00:00:18,391
+Wyłącz drukarkę i daj jej ostygnąć.
+
+7
+00:00:18,441 --> 00:00:20,042
+Potem włącz ją jeszcze raz.
+
+8
+00:00:20,800 --> 00:00:21,687
+Komunikat wraca?
+
+9
+00:00:21,737 --> 00:00:25,902
+Winny bywa kabel, który łączy głowicę z drukarką: luźny albo uszkodzony.
+
+10
+00:00:26,800 --> 00:00:28,790
+Mógł też zepsuć się czujnik temperatury.
+
+11
+00:00:28,840 --> 00:00:31,238
+Jest częścią głowicy, więc wymienia się ją całą.
+
+12
+00:00:31,800 --> 00:00:36,758
+Potrzebna jest oryginalna głowica Zebry w tej samej wersji: 203 albo 300 dpi.
+
+13
+00:00:37,800 --> 00:00:42,298
+Po naprawie na ekranie jest „Printer Ready” i świeci tylko zielony STATUS.
+
+14
+00:00:43,300 --> 00:00:45,509
+Kabel i głowicę wymienisz w serwisie.
+
+15
+00:00:45,559 --> 00:00:47,586
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:47,636 --> 00:00:48,746
+Link masz w opisie.

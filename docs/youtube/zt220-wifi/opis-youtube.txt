@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 nie łączy się z Wi-Fi? Dioda NETWORK pokazuje, na którym etapie drukarka utknęła.
+
+Miga na czerwono: szuka sieci. Nazwa sieci (ESSID) musi się zgadzać co do litery.
+Miga na żółto: znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.
+Miga na zielono: jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera i dokręć antenę.
+Świeci na zielono: wszystko działa.
+
+Sieć i hasło ustawisz z komputera programem Zebra Setup Utilities, przez kabel USB. Po każdej zmianie zrób reset sieci.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Świeci na czerwono bez przerwy? Karta Wi-Fi może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co pokazuje dioda NETWORK
+0:26 Ustawienia z komputera
+0:39 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

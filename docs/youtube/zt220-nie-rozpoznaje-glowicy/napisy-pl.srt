@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,422
+Czy w twojej drukarce Zebra ZT220 dioda STATUS miga na czerwono?
+
+2
+00:00:05,300 --> 00:00:09,778
+Drukarka nie może odczytać, jaką ma głowicę: 203 czy 300 dpi.
+
+3
+00:00:10,800 --> 00:00:13,766
+Bez tego nie wie, ile punktów ma zapalić, więc nie drukuje.
+
+4
+00:00:14,800 --> 00:00:17,862
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+5
+00:00:18,800 --> 00:00:19,425
+Dalej miga?
+
+6
+00:00:19,475 --> 00:00:22,430
+Głowicę łączy z drukarką kabel: zasilanie i dane.
+
+7
+00:00:22,480 --> 00:00:24,454
+Wystarczy, że wtyczka jest luźna.
+
+8
+00:00:25,300 --> 00:00:27,330
+Nie wpinaj go przy włączonej drukarce.
+
+9
+00:00:27,380 --> 00:00:29,026
+Zwarcie może uszkodzić głowicę.
+
+10
+00:00:29,800 --> 00:00:30,927
+Ktoś wymieniał głowicę?
+
+11
+00:00:30,977 --> 00:00:33,742
+Musi być oryginalna i w tej samej wersji co poprzednia.
+
+12
+00:00:34,300 --> 00:00:36,507
+STATUS świeci na zielono i nie miga?
+
+13
+00:00:36,557 --> 00:00:36,946
+Gotowe.
+
+14
+00:00:37,800 --> 00:00:38,453
+Dalej miga?
+
+15
+00:00:38,503 --> 00:00:41,842
+Uszkodzony może być kabel, głowica albo płyta główna.
+
+16
+00:00:41,892 --> 00:00:44,015
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:44,065 --> 00:00:45,230
+Link masz w opisie.

@@ -1,0 +1,69 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 pokazuje komunikat „Head Open”, chociaż głowica jest zamknięta?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.09,
+          5.09
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.8,
+      "do": 6.0
+    },
+    {
+      "tekst": "To znaczy: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.78,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.644,
+      "do": 16.0
+    },
+    {
+      "tekst": "Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.5,
+      "do": 21.0
+    },
+    {
+      "tekst": "Teraz obróć dźwignię w dół, do samego końca. Ma zablokować głowicę.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 25.004,
+      "do": 25.5
+    },
+    {
+      "tekst": "Komunikat zniknął? Naciśnij PAUSE i drukuj dalej.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 28.76,
+      "do": 29.0
+    },
+    {
+      "tekst": "Komunikat nie znika? Drukarka dalej nie widzi, że głowica jest zamknięta.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 33.26,
+      "do": 33.5
+    },
+    {
+      "tekst": "Nie działa czujnik zamknięcia głowicy. To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 33.5,
+      "tekstOd": 33.8,
+      "tekstDo": 40.472,
+      "do": 45.5
+    }
+  ],
+  "koniec": 45.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:04,772
+Czy twoja Zebra ZT230 świeci na czerwono i pokazuje komunikat „Media Out”,
+
+2
+00:00:04,822 --> 00:00:06,662
+chociaż etykiety są w środku?
+
+3
+00:00:07,300 --> 00:00:08,632
+To znaczy: brak etykiet.
+
+4
+00:00:08,682 --> 00:00:10,071
+Drukarka nie widzi rolki.
+
+5
+00:00:10,121 --> 00:00:12,834
+Widzi tylko to, co przechodzi przez ten czujnik.
+
+6
+00:00:13,800 --> 00:00:15,793
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:15,843 --> 00:00:17,278
+Uważaj, może być gorąca.
+
+8
+00:00:18,300 --> 00:00:21,218
+Wsuń etykiety w szczelinę czujnika, do samego końca.
+
+9
+00:00:21,268 --> 00:00:24,186
+Potem dosuń prowadnicę, żeby tylko dotykała etykiet.
+
+10
+00:00:24,800 --> 00:00:26,127
+W czujniku zbiera się kurz.
+
+11
+00:00:26,177 --> 00:00:27,862
+Wydmuchaj go sprężonym powietrzem.
+
+12
+00:00:28,800 --> 00:00:31,064
+Zamknij głowicę i naciśnij PAUSE.
+
+13
+00:00:31,114 --> 00:00:32,326
+Komunikat zniknął?
+
+14
+00:00:32,376 --> 00:00:33,238
+Drukuj dalej.
+
+15
+00:00:33,800 --> 00:00:34,777
+Komunikat wraca?
+
+16
+00:00:34,827 --> 00:00:35,997
+Skalibruj drukarkę.
+
+17
+00:00:36,047 --> 00:00:38,950
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+18
+00:00:39,800 --> 00:00:42,774
+Zdejmij kilka etykiet i wsuń w czujnik sam podkład.
+
+19
+00:00:42,824 --> 00:00:46,094
+Wyjmij taśmę barwiącą, zamknij głowicę i naciśnij PAUSE.
+
+20
+00:00:46,800 --> 00:00:49,944
+Teraz wsuń w czujnik etykietę i załóż taśmę z powrotem.
+
+21
+00:00:49,994 --> 00:00:52,558
+Zamknij głowicę i jeszcze raz naciśnij PAUSE.
+
+22
+00:00:53,300 --> 00:00:55,728
+Na ekranie jest „Printer Ready”?
+
+23
+00:00:55,778 --> 00:00:56,270
+Gotowe.
+
+24
+00:00:57,300 --> 00:00:58,694
+Komunikat dalej wraca?
+
+25
+00:00:58,744 --> 00:01:00,532
+Czujnik może być uszkodzony.
+
+26
+00:01:00,582 --> 00:01:02,763
+Zgłoś drukarkę na serwis-zebry.pl.
+
+27
+00:01:02,813 --> 00:01:04,010
+Link masz w opisie.

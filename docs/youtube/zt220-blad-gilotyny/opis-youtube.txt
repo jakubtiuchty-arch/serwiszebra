@@ -1,0 +1,33 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 z gilotyną stanęła i świeci na czerwono i na żółto? Te same diody świecą przy otwartej głowicy, więc najpierw ją dociśnij. Ostrze zatrzymało się na drodze etykiet.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę i wyjmij kabel z gniazdka.
+2. Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.
+3. Ostrze się schowało? Obróć śrubę silnika, aż będzie widać je całe.
+4. Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza i z górnej krawędzi. Poczekaj, aż wyschnie.
+5. Nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj.
+6. Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+⚠️ Ostrze jest ostre. Nie dotykaj go palcami i nie pracuj przy podłączonym kablu.
+
+Czyść gilotynę co dwie, trzy rolki etykiet.
+
+Błąd wraca? Gilotyna wymaga naprawy. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Ostrze stoi na drodze etykiet
+0:11 Prąd i osłona
+0:26 Czyszczenie ostrza i olej silikonowy
+0:38 Składanie i start
+0:49 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

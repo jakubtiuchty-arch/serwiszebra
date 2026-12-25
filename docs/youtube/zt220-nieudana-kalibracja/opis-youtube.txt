@@ -1,0 +1,36 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 po kalibracji dalej gubi etykiety i świeci na czerwono? Czujnik musi widzieć i podkład, i etykietę.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę. Wydmuchaj kurz z czujników sprężonym powietrzem.
+2. Etykiety mają leżeć w szczelinie czujnika, przy samej ściance. Dosuń do nich prowadnicę.
+3. Przerwa między etykietami musi mieć od 2 do 4 milimetrów.
+4. Sprawdź rodzaj etykiet w sterowniku: z przerwami, z czarnym znakiem albo ciągłe.
+
+Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy.
+2. Zdejmij kilka etykiet i wsuń w czujnik sam podkład. Wyjmij taśmę barwiącą.
+3. Zamknij głowicę i naciśnij PAUSE.
+4. Wsuń w czujnik etykietę, załóż taśmę z powrotem, zamknij głowicę i jeszcze raz naciśnij PAUSE.
+
+Naciśnij FEED. Ma wyjść dokładnie jedna etykieta.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej się nie udaje? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Kalibracja nie pomaga
+0:11 Czujniki, prowadnica i przerwa
+0:26 Rodzaj etykiet
+0:53 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 nie odkleja etykiet od podkładu? W trybie odklejania podkład zawija się do tyłu, a etykieta wychodzi sama. Wystarczy trochę kleju, żeby to stanęło.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Naciśnij w dół dźwignię odklejania. Otworzy się klapka z wałkiem.
+3. Wyjmij podkład i wyczyść wałek patyczkiem z alkoholem izopropylowym.
+4. Lekko zetrzyj klej z listwy. Mocny nacisk ją wygnie.
+5. Odklej etykiety z pół metra podkładu i przełóż go za klapką. Zamknij ją dźwignią, tylko prawą ręką.
+6. Sprawdź tryb druku w sterowniku. Ma być odklejanie.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej nic? Moduł odklejania albo jego czujnik wymaga naprawy. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Jak działa odklejanie
+0:10 Czyszczenie wałka i listwy
+0:29 Zakładanie podkładu
+0:43 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

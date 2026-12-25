@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,334
+Czy w twojej drukarce Zebra ZT220 świecą naraz trzy czerwone diody?
+
+2
+00:00:05,300 --> 00:00:06,988
+Świecą STATUS, PAUSE i DATA.
+
+3
+00:00:07,038 --> 00:00:11,210
+To znaczy: głowica nie jest oryginalna i drukarka jej nie przyjmuje.
+
+4
+00:00:11,800 --> 00:00:14,974
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+5
+00:00:15,800 --> 00:00:16,518
+Diody wracają?
+
+6
+00:00:16,568 --> 00:00:18,985
+Sprawdź, czy ktoś ostatnio wymieniał głowicę.
+
+7
+00:00:19,035 --> 00:00:20,246
+Zamiennik nie zadziała.
+
+8
+00:00:20,800 --> 00:00:22,822
+Potrzebna jest oryginalna głowica Zebry.
+
+9
+00:00:23,800 --> 00:00:26,338
+Są dwie wersje: 203 i 300 dpi.
+
+10
+00:00:26,388 --> 00:00:28,494
+Weź taką samą, jaka była.
+
+11
+00:00:29,300 --> 00:00:30,610
+Głowica jest oryginalna?
+
+12
+00:00:30,660 --> 00:00:33,330
+Winny bywa też jej kabel: luźny albo uszkodzony.
+
+13
+00:00:34,300 --> 00:00:36,414
+Po naprawie świeci tylko zielony STATUS.
+
+14
+00:00:36,464 --> 00:00:37,658
+Drukarka znowu pracuje.
+
+15
+00:00:38,300 --> 00:00:40,556
+Głowicę i kabel wymienisz w serwisie.
+
+16
+00:00:40,606 --> 00:00:42,674
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:42,724 --> 00:00:43,858
+Link masz w opisie.

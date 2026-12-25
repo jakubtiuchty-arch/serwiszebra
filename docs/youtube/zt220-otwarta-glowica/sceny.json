@@ -1,0 +1,63 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 świeci naraz na czerwono i na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.032,
+      "do": 4.5
+    },
+    {
+      "tekst": "Czerwony STATUS i żółta PAUSE znaczą: głowica jest otwarta. Dopóki nie zamknie się do końca, drukarka stoi.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 10.952,
+      "do": 11.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i obróć dźwignię do góry. Uważaj, głowica może być gorąca.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.144,
+      "do": 16.5
+    },
+    {
+      "tekst": "Sprawdź, czy nic pod nią nie leży. Wyjmij pogięte etykiety i wygładź taśmę.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.0,
+      "do": 21.5
+    },
+    {
+      "tekst": "Teraz obróć dźwignię w dół, do samego końca. Ma zablokować głowicę.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.504,
+      "do": 26.0
+    },
+    {
+      "tekst": "STATUS jest zielony? Naciśnij PAUSE i drukuj dalej.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 29.34,
+      "do": 30.0
+    },
+    {
+      "tekst": "Masz drukarkę z gilotyną? Te same diody świecą też, gdy zatnie się ostrze.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 34.196,
+      "do": 34.5
+    },
+    {
+      "tekst": "Dalej nic? Nie działa czujnik zamknięcia głowicy. To naprawa w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 42.376,
+      "do": 47.5
+    }
+  ],
+  "koniec": 47.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

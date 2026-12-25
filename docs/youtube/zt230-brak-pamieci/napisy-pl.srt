@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,062
+Czy twoja Zebra ZT230 pokazuje komunikat „Out Of Memory”?
+
+2
+00:00:04,800 --> 00:00:06,448
+Drukarce zabrakło pamięci.
+
+3
+00:00:06,498 --> 00:00:11,478
+Drugi wiersz mówi, czego nie zapisała: grafiki, formatu albo obrazu etykiety.
+
+4
+00:00:12,300 --> 00:00:13,601
+Sprawdź szerokość druku.
+
+5
+00:00:13,651 --> 00:00:16,978
+Fabrycznie obejmuje całą głowicę i zajmuje pamięć na próżno.
+
+6
+00:00:17,800 --> 00:00:20,818
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+7
+00:00:20,868 --> 00:00:22,078
+Znajdź szerokość druku.
+
+8
+00:00:22,800 --> 00:00:24,433
+Podaje się ją w punktach.
+
+9
+00:00:24,483 --> 00:00:27,731
+W wersji 203 dpi osiem punktów to jeden milimetr.
+
+10
+00:00:27,781 --> 00:00:31,030
+Etykieta szeroka na 5 centymetrów to 400 punktów.
+
+11
+00:00:31,800 --> 00:00:35,094
+Odchudź też projekt etykiety: mniej dużych grafik i czcionek.
+
+12
+00:00:35,800 --> 00:00:39,094
+Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma.
+
+13
+00:00:39,800 --> 00:00:41,474
+Wyślij etykietę jeszcze raz.
+
+14
+00:00:41,524 --> 00:00:42,583
+Komunikat zniknął?
+
+15
+00:00:42,633 --> 00:00:43,014
+Gotowe.
+
+16
+00:00:43,800 --> 00:00:44,824
+Komunikat wraca?
+
+17
+00:00:44,874 --> 00:00:47,107
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:47,157 --> 00:00:48,382
+Link masz w opisie.

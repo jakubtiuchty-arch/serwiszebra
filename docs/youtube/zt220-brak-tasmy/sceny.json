@@ -1,0 +1,84 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT220 miga czerwona dioda, chociaż taśma barwiąca jest w środku?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.616,
+      "do": 6.0
+    },
+    {
+      "tekst": "Miga czwarta dioda, SUPPLIES. To znaczy: brak taśmy. Czujnik po prostu jej nie widzi.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.66,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 14.868,
+      "do": 15.5
+    },
+    {
+      "tekst": "Rolkę taśmy i pustą gilzę wsuń na trzpienie, aż do samej ścianki.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 19.744,
+      "do": 20.0
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 24.196,
+      "do": 24.5
+    },
+    {
+      "tekst": "Nawiń ją na gilzę i zrób kilka obrotów. Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 30.432,
+      "do": 31.0
+    },
+    {
+      "tekst": "Dioda dalej miga? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 36.756,
+      "do": 37.0
+    },
+    {
+      "tekst": "Najpierw sam podkład w czujniku i taśma odłożona na bok. Potem etykieta i taśma na miejscu. Za każdym razem zamknij głowicę i naciśnij PAUSE.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 45.796,
+      "do": 46.0
+    },
+    {
+      "tekst": "Masz etykiety termiczne? Drukują bez taśmy. W sterowniku na komputerze wybierz druk termiczny.",
+      "od": 46.0,
+      "tekstOd": 46.3,
+      "tekstDo": 51.38,
+      "do": 52.0
+    },
+    {
+      "tekst": "Świeci tylko zielony STATUS? Gotowe.",
+      "od": 52.0,
+      "tekstOd": 52.3,
+      "tekstDo": 54.484,
+      "do": 55.0
+    },
+    {
+      "tekst": "Dioda dalej miga? Czujnik taśmy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 55.0,
+      "tekstOd": 55.3,
+      "tekstDo": 62.084,
+      "do": 67.5
+    }
+  ],
+  "koniec": 67.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

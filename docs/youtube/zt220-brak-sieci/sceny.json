@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twojej drukarki Zebra ZT220 nie widać w sieci?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.456,
+      "do": 4.0
+    },
+    {
+      "tekst": "Spójrz na ostatnią diodę, NETWORK. Nie świeci? Drukarka nie czuje kabla.",
+      "od": 4.0,
+      "tekstOd": 4.3,
+      "tekstDo": 8.964,
+      "do": 9.5
+    },
+    {
+      "tekst": "Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router. Spróbuj też innego kabla i innego portu.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 15.824,
+      "do": 16.5
+    },
+    {
+      "tekst": "NETWORK świeci na czerwono? Kabel jest, ale sieć nie odpowiada.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 20.512,
+      "do": 21.0
+    },
+    {
+      "tekst": "Sprawdź adres. Przytrzymaj FEED i CANCEL przez dwie sekundy. Zobaczysz go na drugiej etykiecie.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 27.18,
+      "do": 27.5
+    },
+    {
+      "tekst": "Same zera? Zresetuj sieć. Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 33.656,
+      "do": 34.0
+    },
+    {
+      "tekst": "Potrzebujesz stałego adresu? Ustawisz go programem Zebry, przez kabel USB. Dane poda ci administrator sieci.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 40.396,
+      "do": 41.0
+    },
+    {
+      "tekst": "NETWORK świeci na zielono albo na żółto i jest adres? Gotowe.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 45.172,
+      "do": 45.5
+    },
+    {
+      "tekst": "Dalej nic? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 52.104,
+      "do": 57.5
+    }
+  ],
+  "koniec": 57.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

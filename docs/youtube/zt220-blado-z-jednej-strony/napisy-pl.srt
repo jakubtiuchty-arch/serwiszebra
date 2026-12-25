@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,942
+Czy twoja Zebra ZT220 drukuje blado z jednej strony etykiety?
+
+2
+00:00:04,800 --> 00:00:06,704
+To znak, że głowica dociska nierówno.
+
+3
+00:00:06,754 --> 00:00:08,974
+Z jednej strony mocniej, z drugiej słabiej.
+
+4
+00:00:09,800 --> 00:00:10,595
+Otwórz pokrywę.
+
+5
+00:00:10,645 --> 00:00:14,315
+Docisk ustawiasz dwoma pokrętłami, w skali od jednego do czterech.
+
+6
+00:00:14,365 --> 00:00:17,358
+Wewnętrzne jest przy ściance, zewnętrzne przy dźwigni.
+
+7
+00:00:18,300 --> 00:00:21,314
+Wydrukuj kilka etykiet i zobacz, z której strony jest jaśniej.
+
+8
+00:00:22,300 --> 00:00:23,068
+Blado po lewej?
+
+9
+00:00:23,118 --> 00:00:25,850
+Przekręć wewnętrzne pokrętło o jedną pozycję wyżej.
+
+10
+00:00:26,800 --> 00:00:27,666
+Blado po prawej?
+
+11
+00:00:27,716 --> 00:00:30,070
+O jedną pozycję wyżej przekręć zewnętrzne.
+
+12
+00:00:30,800 --> 00:00:31,942
+Nie dokręcaj na zapas.
+
+13
+00:00:31,992 --> 00:00:34,110
+Za mocny docisk szybciej zużywa głowicę.
+
+14
+00:00:34,800 --> 00:00:36,833
+Druk jest równy od brzegu do brzegu?
+
+15
+00:00:36,883 --> 00:00:37,238
+Gotowe.
+
+16
+00:00:37,800 --> 00:00:38,506
+Dalej blado?
+
+17
+00:00:38,556 --> 00:00:40,017
+Wyczyść głowicę i wałek.
+
+18
+00:00:40,067 --> 00:00:43,481
+Jeśli to nie pomoże, zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:43,531 --> 00:00:44,678
+Link masz w opisie.

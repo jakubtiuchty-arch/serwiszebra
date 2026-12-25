@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,151
+Czy twoja Zebra ZT230 z gilotyną stanęła i pokazuje komunikat „Cut Error”?
+
+2
+00:00:05,800 --> 00:00:07,686
+Ostrze zatrzymało się na drodze etykiet.
+
+3
+00:00:08,300 --> 00:00:10,614
+Wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+4
+00:00:10,664 --> 00:00:12,978
+Ostrze jest ostre, nie dotykaj go palcami.
+
+5
+00:00:13,800 --> 00:00:16,342
+Otwórz pokrywę i wyjmij etykiety z gilotyny.
+
+6
+00:00:16,392 --> 00:00:18,110
+Odkręć śrubę i zdejmij osłonę.
+
+7
+00:00:18,800 --> 00:00:19,826
+Ostrze się schowało?
+
+8
+00:00:19,876 --> 00:00:22,246
+Obróć śrubę silnika, aż będzie widać je całe.
+
+9
+00:00:22,800 --> 00:00:26,774
+Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza i z górnej krawędzi.
+
+10
+00:00:26,824 --> 00:00:27,894
+Poczekaj, aż wyschnie.
+
+11
+00:00:28,800 --> 00:00:30,904
+Nałóż cienką warstwę oleju silikonowego.
+
+12
+00:00:30,954 --> 00:00:33,974
+Nadmiar zetrzyj, żeby nie trafił na głowicę ani na wałek.
+
+13
+00:00:34,800 --> 00:00:38,360
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+14
+00:00:38,410 --> 00:00:40,134
+Ostrze samo wróci na miejsce.
+
+15
+00:00:40,800 --> 00:00:42,907
+Na ekranie jest „Printer Ready”?
+
+16
+00:00:42,957 --> 00:00:43,379
+Gotowe.
+
+17
+00:00:43,429 --> 00:00:46,278
+Czyść gilotynę co dwie, trzy rolki etykiet.
+
+18
+00:00:47,300 --> 00:00:47,988
+Błąd wraca?
+
+19
+00:00:48,038 --> 00:00:49,598
+Gilotyna wymaga naprawy.
+
+20
+00:00:49,648 --> 00:00:51,879
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:51,929 --> 00:00:53,154
+Link masz w opisie.

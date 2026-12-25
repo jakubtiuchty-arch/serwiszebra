@@ -1,0 +1,89 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 miga na żółto i pokazuje komunikat „Ribbon In”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.38,
+          6.18
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.104,
+      "do": 5.5
+    },
+    {
+      "tekst": "Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.432,
+      "do": 10.0
+    },
+    {
+      "tekst": "Możesz drukować dalej, ale sprawdź, jakie masz etykiety. Szybko zarysuj jedną paznokciem.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 14.956,
+      "do": 15.5
+    },
+    {
+      "tekst": "Została ciemna kreska? To etykiety termiczne. Taśma jest niepotrzebna.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 19.408,
+      "do": 20.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Przetnij taśmę i zsuń obie rolki z trzpieni.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 24.86,
+      "do": 25.5
+    },
+    {
+      "tekst": "Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 28.952,
+      "do": 29.5
+    },
+    {
+      "tekst": "Nie ma ciemnej kreski? Te etykiety potrzebują taśmy. Zostaw ją i zmień ustawienie.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 34.528,
+      "do": 35.0
+    },
+    {
+      "tekst": "Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia. Znajdź rodzaj druku i wybierz druk z taśmą.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 40.676,
+      "do": 41.0
+    },
+    {
+      "tekst": "Na ekranie jest „Printer Ready”? Gotowe.",
+      "od": 41.0,
+      "wolno": [
+        [
+          1.83,
+          2.89
+        ]
+      ],
+      "tekstOd": 41.3,
+      "tekstDo": 44.376,
+      "do": 45.0
+    },
+    {
+      "tekst": "Komunikat zostaje? Czujnik taśmy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 51.988,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

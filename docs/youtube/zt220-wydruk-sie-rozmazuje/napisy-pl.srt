@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,958
+Czy wydruk z twojej drukarki Zebra ZT220 rozmazuje się i zostawia czarne smugi?
+
+2
+00:00:05,800 --> 00:00:07,636
+Przesuń mocno palcem po wydruku.
+
+3
+00:00:07,686 --> 00:00:08,402
+Druk schodzi?
+
+4
+00:00:08,452 --> 00:00:10,582
+Taśma barwiąca nie pasuje do etykiet.
+
+5
+00:00:11,300 --> 00:00:13,022
+Taśma woskowa trzyma się papieru.
+
+6
+00:00:13,072 --> 00:00:14,794
+Do folii potrzebna jest żywiczna.
+
+7
+00:00:15,800 --> 00:00:17,818
+Smugi są nawet w pustych miejscach?
+
+8
+00:00:17,868 --> 00:00:18,763
+Wyczyść głowicę.
+
+9
+00:00:18,813 --> 00:00:22,366
+Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.
+
+10
+00:00:23,300 --> 00:00:27,016
+Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek i wałek.
+
+11
+00:00:27,066 --> 00:00:28,162
+Poczekaj, aż wyschną.
+
+12
+00:00:28,800 --> 00:00:31,374
+Smugi są tylko na początku nowej rolki taśmy?
+
+13
+00:00:31,424 --> 00:00:32,015
+Poluzuj ją.
+
+14
+00:00:32,065 --> 00:00:34,406
+Wciśnij końcówki obu trzpieni, aż klikną.
+
+15
+00:00:35,300 --> 00:00:37,431
+Zwolnij też druk i zmniejsz zaczernienie.
+
+16
+00:00:37,481 --> 00:00:39,506
+Zmienisz to w sterowniku na komputerze.
+
+17
+00:00:40,300 --> 00:00:42,664
+Druk jest czysty i nie schodzi pod palcem?
+
+18
+00:00:42,714 --> 00:00:43,066
+Gotowe.
+
+19
+00:00:43,800 --> 00:00:44,701
+Smugi zostają?
+
+20
+00:00:44,751 --> 00:00:47,078
+Głowica albo wałek mogą być zużyte.
+
+21
+00:00:47,128 --> 00:00:49,387
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:49,437 --> 00:00:50,678
+Link masz w opisie.

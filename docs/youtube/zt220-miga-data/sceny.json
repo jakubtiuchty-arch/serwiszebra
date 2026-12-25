@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT220 miga dioda DATA, a nic się nie drukuje?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.92,
+      "do": 5.5
+    },
+    {
+      "tekst": "Miga dioda danych. Komputer coś wysyła, ale drukarka tego nie rozumie.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.728,
+      "do": 10.0
+    },
+    {
+      "tekst": "Sprawdź sterownik. Ma być do modelu ZT220, w wersji ZPL.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 14.788,
+      "do": 15.0
+    },
+    {
+      "tekst": "Zamiast etykiety wychodzą rzędy liter i cyfr? To tryb testowy. Wyłącz drukarkę i włącz ją jeszcze raz.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 20.812,
+      "do": 21.5
+    },
+    {
+      "tekst": "Ten tryb włącza się, gdy przytrzymasz razem PAUSE i FEED.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.248,
+      "do": 25.5
+    },
+    {
+      "tekst": "Dalej nic? Przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj FEED i PAUSE i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 33.616,
+      "do": 34.0
+    },
+    {
+      "tekst": "To kasuje twoje ustawienia, więc skalibruj etykiety od nowa. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 40.324,
+      "do": 41.0
+    },
+    {
+      "tekst": "Wyślij etykietę jeszcze raz. Wyszła? Gotowe.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 43.98,
+      "do": 44.5
+    },
+    {
+      "tekst": "Dalej tylko miga? Błąd jest w projekcie etykiety albo w elektronice drukarki. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.5,
+      "tekstOd": 44.8,
+      "tekstDo": 52.568,
+      "do": 58.0
+    }
+  ],
+  "koniec": 58.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

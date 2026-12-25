@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,000
+Czy twoja Zebra ZT230 świeci na czerwono i pokazuje komunikat „PH Not
+
+2
+00:00:05,050 --> 00:00:06,098
+Authenticated”?
+
+3
+00:00:06,800 --> 00:00:08,938
+To znaczy: głowica nie jest oryginalna.
+
+4
+00:00:08,988 --> 00:00:10,846
+Drukarka jej nie przyjmuje i stoi.
+
+5
+00:00:11,800 --> 00:00:14,974
+Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.
+
+6
+00:00:15,800 --> 00:00:16,603
+Komunikat wraca?
+
+7
+00:00:16,653 --> 00:00:19,003
+Sprawdź, czy ktoś ostatnio wymieniał głowicę.
+
+8
+00:00:19,053 --> 00:00:20,230
+Zamiennik nie zadziała.
+
+9
+00:00:20,800 --> 00:00:22,822
+Potrzebna jest oryginalna głowica Zebry.
+
+10
+00:00:23,800 --> 00:00:26,338
+Są dwie wersje: 203 i 300 dpi.
+
+11
+00:00:26,388 --> 00:00:28,494
+Weź taką samą, jaka była.
+
+12
+00:00:29,300 --> 00:00:30,610
+Głowica jest oryginalna?
+
+13
+00:00:30,660 --> 00:00:33,330
+Winny bywa też jej kabel: luźny albo uszkodzony.
+
+14
+00:00:34,300 --> 00:00:38,806
+Po naprawie na ekranie jest „Printer Ready” i świeci tylko zielony STATUS.
+
+15
+00:00:39,800 --> 00:00:42,056
+Głowicę i kabel wymienisz w serwisie.
+
+16
+00:00:42,106 --> 00:00:44,174
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:44,224 --> 00:00:45,358
+Link masz w opisie.

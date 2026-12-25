@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,334
+Czy twoja Zebra ZT220 stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:05,300 --> 00:00:07,928
+Żółty STATUS znaczy: głowica jest za gorąca.
+
+3
+00:00:07,978 --> 00:00:09,450
+Drukarka zrobiła przerwę.
+
+4
+00:00:10,300 --> 00:00:13,003
+Poczekaj i nie dotykaj głowicy, bo może poparzyć.
+
+5
+00:00:13,053 --> 00:00:15,250
+Gdy ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:15,800 --> 00:00:16,854
+Dzieje się to często?
+
+7
+00:00:16,904 --> 00:00:21,062
+Zostaw wolne miejsce z każdej strony i nie podkładaj pod drukarkę nic miękkiego.
+
+8
+00:00:21,800 --> 00:00:24,270
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+9
+00:00:25,300 --> 00:00:26,314
+Potem zwolnij druk.
+
+10
+00:00:26,364 --> 00:00:28,834
+W sterowniku na komputerze zmniejsz prędkość.
+
+11
+00:00:29,800 --> 00:00:31,160
+Zmniejsz też zaczernienie.
+
+12
+00:00:31,210 --> 00:00:33,710
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+13
+00:00:34,300 --> 00:00:35,807
+STATUS znowu jest zielony?
+
+14
+00:00:35,857 --> 00:00:36,586
+Drukuj dalej.
+
+15
+00:00:37,300 --> 00:00:40,211
+Głowica jest chłodna, a żółta dioda dalej świeci?
+
+16
+00:00:40,261 --> 00:00:42,991
+Nie działa jej czujnik temperatury albo kabel.
+
+17
+00:00:43,041 --> 00:00:45,046
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:45,096 --> 00:00:46,194
+Link masz w opisie.

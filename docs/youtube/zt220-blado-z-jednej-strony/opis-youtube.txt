@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 drukuje blado z jednej strony etykiety? Głowica dociska nierówno: z jednej strony mocniej, z drugiej słabiej.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę. Docisk ustawiasz dwoma pokrętłami, w skali od 1 do 4. Wewnętrzne jest przy ściance, zewnętrzne przy dźwigni.
+2. Wydrukuj kilka etykiet i zobacz, z której strony jest jaśniej.
+3. Blado po lewej? Przekręć wewnętrzne pokrętło o jedną pozycję wyżej.
+4. Blado po prawej? O jedną pozycję wyżej przekręć zewnętrzne.
+
+Nie dokręcaj na zapas. Za mocny docisk szybciej zużywa głowicę.
+
+Dalej blado? Wyczyść głowicę i wałek. Jeśli to nie pomoże, zgłoś drukarkę do serwisu.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Głowica dociska nierówno
+0:22 Blado po lewej i po prawej
+0:34 Równy druk. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

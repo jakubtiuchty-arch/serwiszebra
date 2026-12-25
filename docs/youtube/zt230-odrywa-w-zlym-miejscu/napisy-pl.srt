@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,710
+Czy w twojej drukarce Zebra ZT230 etykiety odrywają się w złym miejscu?
+
+2
+00:00:05,300 --> 00:00:08,626
+Po wydruku przerwa między etykietami ma stanąć dokładnie na listwie.
+
+3
+00:00:09,300 --> 00:00:10,479
+Listwy nie przesuwasz.
+
+4
+00:00:10,529 --> 00:00:13,383
+Zmieniasz miejsce, w którym zatrzymuje się etykieta.
+
+5
+00:00:13,433 --> 00:00:16,510
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+6
+00:00:16,560 --> 00:00:17,906
+Znajdź pozycję odrywania.
+
+7
+00:00:18,800 --> 00:00:20,947
+Większa liczba wysuwa etykietę dalej.
+
+8
+00:00:20,997 --> 00:00:22,550
+Mniejsza cofa ją do środka.
+
+9
+00:00:23,300 --> 00:00:26,258
+Zmieniaj po trochu i po każdej zmianie wydrukuj etykietę.
+
+10
+00:00:27,300 --> 00:00:29,397
+Za każdym razem staje gdzie indziej?
+
+11
+00:00:29,447 --> 00:00:30,530
+Skalibruj drukarkę.
+
+12
+00:00:30,580 --> 00:00:33,274
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+13
+00:00:34,300 --> 00:00:36,430
+Wyczyść też wałek, bo brudny się ślizga.
+
+14
+00:00:36,480 --> 00:00:38,882
+Klej z listwy zetrzyj patyczkiem z alkoholem.
+
+15
+00:00:39,800 --> 00:00:41,892
+Etykieta odrywa się równo na przerwie?
+
+16
+00:00:41,942 --> 00:00:42,286
+Gotowe.
+
+17
+00:00:43,300 --> 00:00:44,352
+Dalej nie trafia?
+
+18
+00:00:44,402 --> 00:00:46,622
+Wałek albo czujnik może być zużyty.
+
+19
+00:00:46,672 --> 00:00:48,826
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:48,876 --> 00:00:50,058
+Link masz w opisie.

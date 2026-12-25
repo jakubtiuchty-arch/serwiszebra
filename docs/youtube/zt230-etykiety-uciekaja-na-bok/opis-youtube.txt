@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy etykiety w twojej drukarce Zebra ZT230 uciekają na bok? Zacznij od rolki i prowadnic, a dopiero potem zmieniaj docisk głowicy.
+
+Co zrobić po kolei:
+1. Dosuń rolkę do ścianki, a prowadnicę rolki przysuń tak, żeby tylko jej dotykała.
+2. To samo zrób z prowadnicą przy głowicy. Ma dotykać krawędzi etykiet, ale ich nie ściskać.
+3. Etykiety jadą w lewo? Zwiększ docisk na zewnętrznym pokrętle o jedną pozycję.
+4. Jadą w prawo? Zwiększ docisk na wewnętrznym, tym przy ściance.
+5. Druk jest już mocny? Zamiast zwiększać, zmniejsz docisk po drugiej stronie.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Nic nie pomaga? Głowica albo wałek mogą być krzywo zamontowane. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Etykiety uciekają na bok
+0:16 Docisk głowicy
+0:36 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

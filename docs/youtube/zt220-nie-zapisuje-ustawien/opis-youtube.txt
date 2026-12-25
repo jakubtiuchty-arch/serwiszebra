@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 gubi ustawienia po wyłączeniu?
+
+Co zrobić po kolei:
+1. Przytrzymaj FEED i CANCEL przez 2 sekundy. Wyjdzie etykieta z ustawieniami. Porównaj ją ze swoimi.
+2. Zmień zaczernienie i prędkość w sterowniku i w projekcie etykiety. Każdy wydruk może nadpisać ustawienia drukarki.
+3. Znikają dalej? Sprawdź na etykiecie numer oprogramowania. Ustawienia gubi wersja V72.18.4Z albo wcześniejsza.
+4. Wgraj nowsze oprogramowanie programem ZDownloader.
+5. Wyłącz drukarkę, włącz ją i sprawdź ustawienia.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Znikają dalej? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Etykieta z ustawieniami
+0:14 Program i sterownik zmieniają ustawienia
+0:24 Numer oprogramowania
+0:43 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

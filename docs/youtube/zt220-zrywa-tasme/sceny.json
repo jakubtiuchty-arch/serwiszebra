@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT220 ciągle zrywa się taśma barwiąca?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.432,
+      "do": 5.0
+    },
+    {
+      "tekst": "Najczęściej przepala ją głowica. Zaczernienie jest za wysokie.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.54,
+      "do": 9.0
+    },
+    {
+      "tekst": "Otwórz pokrywę, podnieś głowicę i wyjmij zerwaną taśmę. Uważaj, głowica może być gorąca.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 14.564,
+      "do": 15.0
+    },
+    {
+      "tekst": "Na głowicy zostają resztki taśmy. Przetrzyj ją patyczkiem z alkoholem izopropylowym i poczekaj, aż wyschnie.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 20.7,
+      "do": 21.0
+    },
+    {
+      "tekst": "Załóż taśmę od nowa. Przeciągnij ją pod głowicą, nawiń na gilzę i zrób kilka obrotów.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 26.308,
+      "do": 27.0
+    },
+    {
+      "tekst": "Teraz w sterowniku na komputerze zmniejsz zaczernienie o kilka kroków. Ustaw najniższe, przy którym druk jest wyraźny.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 33.404,
+      "do": 34.0
+    },
+    {
+      "tekst": "Dalej się zrywa? Sprawdź, po której stronie taśmy jest farba. Ma być na zewnątrz rolki.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 38.908,
+      "do": 39.5
+    },
+    {
+      "tekst": "Przyklej do rolki róg etykiety i oderwij go. Została na nim farba? Taśma jest dobra.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 44.4,
+      "do": 45.0
+    },
+    {
+      "tekst": "Taśma przechodzi cała, a druk jest czysty? Gotowe.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 48.124,
+      "do": 48.5
+    },
+    {
+      "tekst": "Dalej się zrywa? Głowica może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 48.5,
+      "tekstOd": 48.8,
+      "tekstDo": 55.072,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

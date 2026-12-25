@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,702
+Czy twoja Zebra ZT220 zostawia na etykietach białe linie?
+
+2
+00:00:04,300 --> 00:00:06,689
+Głowica drukuje rzędem setek małych punktów.
+
+3
+00:00:06,739 --> 00:00:08,850
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:09,800 --> 00:00:11,183
+Czasem jest tylko brudny.
+
+5
+00:00:11,233 --> 00:00:14,678
+Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.
+
+6
+00:00:15,300 --> 00:00:17,079
+Dotknij metalowej ramy drukarki.
+
+7
+00:00:17,129 --> 00:00:19,194
+Ładunek z rąk może uszkodzić głowicę.
+
+8
+00:00:19,800 --> 00:00:23,966
+Patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek, od końca do końca.
+
+9
+00:00:24,800 --> 00:00:26,932
+Wyczyść też wałek i obracaj go ręką.
+
+10
+00:00:26,982 --> 00:00:28,750
+Poczekaj, aż alkohol odparuje.
+
+11
+00:00:29,300 --> 00:00:29,917
+Teraz test.
+
+12
+00:00:29,967 --> 00:00:32,707
+Wyłącz drukarkę, przytrzymaj PAUSE i włącz ją.
+
+13
+00:00:32,757 --> 00:00:34,466
+Wydrukuje piętnaście etykiet.
+
+14
+00:00:35,300 --> 00:00:36,150
+Linia zniknęła?
+
+15
+00:00:36,200 --> 00:00:36,570
+Gotowe.
+
+16
+00:00:36,620 --> 00:00:39,210
+Czyść głowicę przy każdej nowej rolce taśmy.
+
+17
+00:00:39,800 --> 00:00:42,017
+Linia jest zawsze w tym samym miejscu?
+
+18
+00:00:42,067 --> 00:00:44,940
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+19
+00:00:44,990 --> 00:00:46,969
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,019 --> 00:00:48,102
+Link masz w opisie.

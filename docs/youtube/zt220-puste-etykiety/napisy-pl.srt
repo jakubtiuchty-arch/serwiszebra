@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,390
+Czy twoja Zebra ZT220 wysuwa etykiety, ale wszystkie są puste?
+
+2
+00:00:05,300 --> 00:00:06,748
+Zrób test bez komputera.
+
+3
+00:00:06,798 --> 00:00:09,681
+Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją.
+
+4
+00:00:09,731 --> 00:00:11,866
+Puść, kiedy zgaśnie pierwsza dioda.
+
+5
+00:00:12,800 --> 00:00:14,315
+Wyszła etykieta pełna tekstu?
+
+6
+00:00:14,365 --> 00:00:15,503
+Drukarka jest sprawna.
+
+7
+00:00:15,553 --> 00:00:18,310
+Szukaj błędu w sterowniku albo w projekcie etykiety.
+
+8
+00:00:19,300 --> 00:00:20,375
+Test też jest pusty?
+
+9
+00:00:20,425 --> 00:00:23,130
+Sprawdź, czy etykiety potrzebują taśmy barwiącej.
+
+10
+00:00:23,180 --> 00:00:24,930
+Szybko zarysuj jedną paznokciem.
+
+11
+00:00:25,800 --> 00:00:27,010
+Została ciemna kreska?
+
+12
+00:00:27,060 --> 00:00:29,358
+To etykieta termiczna, drukuje bez taśmy.
+
+13
+00:00:30,300 --> 00:00:31,089
+Nie ma kreski?
+
+14
+00:00:31,139 --> 00:00:31,807
+Załóż taśmę.
+
+15
+00:00:31,857 --> 00:00:34,802
+Farba ma być na zewnątrz rolki i dotykać etykiety.
+
+16
+00:00:35,800 --> 00:00:40,286
+Przeciągnij ją pod głowicą, nawiń na gilzę i opuść dźwignię, aż zablokuje głowicę.
+
+17
+00:00:41,300 --> 00:00:42,749
+Tekst jest na etykiecie?
+
+18
+00:00:42,799 --> 00:00:43,186
+Gotowe.
+
+19
+00:00:43,800 --> 00:00:44,509
+Dalej pusto?
+
+20
+00:00:44,559 --> 00:00:47,229
+Głowica albo jej kabel mogą być uszkodzone.
+
+21
+00:00:47,279 --> 00:00:49,380
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:49,430 --> 00:00:50,582
+Link masz w opisie.

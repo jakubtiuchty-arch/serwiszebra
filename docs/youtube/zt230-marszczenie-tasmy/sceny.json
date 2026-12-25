@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy taśma barwiąca w twojej drukarce Zebra ZT230 marszczy się, a na etykietach widać ukośne kreski?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.976,
+      "do": 6.5
+    },
+    {
+      "tekst": "Najpierw załóż ją od nowa. Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 12.224,
+      "do": 12.5
+    },
+    {
+      "tekst": "Rolkę i pustą gilzę wsuń na trzpienie do samej ścianki. Taśma ma być szersza niż etykiety.",
+      "od": 12.5,
+      "tekstOd": 12.8,
+      "tekstDo": 17.952,
+      "do": 18.5
+    },
+    {
+      "tekst": "Przeciągnij taśmę pod głowicą i nawiń ją na pustą gilzę. Zrób kilka obrotów, aż będzie gładka i napięta.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 24.744,
+      "do": 25.0
+    },
+    {
+      "tekst": "Wyciągnij końcówki obu trzpieni, aż klikną. Wtedy taśma jest napięta normalnie. Obie mają stać tak samo.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 31.052,
+      "do": 31.5
+    },
+    {
+      "tekst": "Wyrównaj też docisk głowicy dwoma pokrętłami. Ustaw najmniejszy, przy którym druk jest wyraźny.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.704,
+      "do": 37.0
+    },
+    {
+      "tekst": "Potem zmniejsz zaczernienie w ustawieniach na ekranie. Za gorąca głowica też marszczy taśmę.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 42.092,
+      "do": 42.5
+    },
+    {
+      "tekst": "Taśma jest gładka, a etykieta czysta? Gotowe.",
+      "od": 42.5,
+      "tekstOd": 42.8,
+      "tekstDo": 45.56,
+      "do": 46.0
+    },
+    {
+      "tekst": "Dalej się marszczy? Głowica albo wałek mogą być źle zamontowane. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 46.0,
+      "tekstOd": 46.3,
+      "tekstDo": 53.524,
+      "do": 59.0
+    }
+  ],
+  "koniec": 59.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

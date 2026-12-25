@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 wysuwa etykiety, ale wszystkie są puste?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.336,
+      "do": 5.0
+    },
+    {
+      "tekst": "Zrób test bez komputera. Wyłącz drukarkę, przytrzymaj CANCEL i włącz ją. Puść, kiedy zgaśnie pierwsza dioda.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 11.916,
+      "do": 12.5
+    },
+    {
+      "tekst": "Wyszła etykieta pełna tekstu? Drukarka jest sprawna. Szukaj błędu w sterowniku albo w projekcie etykiety.",
+      "od": 12.5,
+      "tekstOd": 12.8,
+      "tekstDo": 18.36,
+      "do": 19.0
+    },
+    {
+      "tekst": "Test też jest pusty? Sprawdź, czy etykiety potrzebują taśmy barwiącej. Szybko zarysuj jedną paznokciem.",
+      "od": 19.0,
+      "tekstOd": 19.3,
+      "tekstDo": 24.98,
+      "do": 25.5
+    },
+    {
+      "tekst": "Została ciemna kreska? To etykieta termiczna, drukuje bez taśmy.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 29.408,
+      "do": 30.0
+    },
+    {
+      "tekst": "Nie ma kreski? Załóż taśmę. Farba ma być na zewnątrz rolki i dotykać etykiety.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 34.852,
+      "do": 35.5
+    },
+    {
+      "tekst": "Przeciągnij ją pod głowicą, nawiń na gilzę i opuść dźwignię, aż zablokuje głowicę.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 40.336,
+      "do": 41.0
+    },
+    {
+      "tekst": "Tekst jest na etykiecie? Gotowe.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 43.236,
+      "do": 43.5
+    },
+    {
+      "tekst": "Dalej pusto? Głowica albo jej kabel mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 50.632,
+      "do": 56.0
+    }
+  ],
+  "koniec": 56.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

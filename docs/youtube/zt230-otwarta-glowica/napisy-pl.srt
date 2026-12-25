@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,610
+Czy twoja Zebra ZT230 pokazuje komunikat „Head Open”,
+
+2
+00:00:03,660 --> 00:00:05,750
+chociaż głowica jest zamknięta?
+
+3
+00:00:06,300 --> 00:00:08,065
+To znaczy: głowica jest otwarta.
+
+4
+00:00:08,115 --> 00:00:10,730
+Dopóki nie zamknie się do końca, drukarka stoi.
+
+5
+00:00:11,300 --> 00:00:13,663
+Otwórz pokrywę i obróć dźwignię do góry.
+
+6
+00:00:13,713 --> 00:00:15,594
+Uważaj, głowica może być gorąca.
+
+7
+00:00:16,300 --> 00:00:18,180
+Sprawdź, czy nic pod nią nie leży.
+
+8
+00:00:18,230 --> 00:00:20,450
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+9
+00:00:21,300 --> 00:00:23,719
+Teraz obróć dźwignię w dół, do samego końca.
+
+10
+00:00:23,769 --> 00:00:24,954
+Ma zablokować głowicę.
+
+11
+00:00:25,800 --> 00:00:26,860
+Komunikat zniknął?
+
+12
+00:00:26,910 --> 00:00:28,710
+Naciśnij PAUSE i drukuj dalej.
+
+13
+00:00:29,300 --> 00:00:30,350
+Komunikat nie znika?
+
+14
+00:00:30,400 --> 00:00:33,210
+Drukarka dalej nie widzi, że głowica jest zamknięta.
+
+15
+00:00:33,800 --> 00:00:35,994
+Nie działa czujnik zamknięcia głowicy.
+
+16
+00:00:36,044 --> 00:00:37,293
+To naprawa w serwisie.
+
+17
+00:00:37,343 --> 00:00:39,300
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:39,350 --> 00:00:40,422
+Link masz w opisie.

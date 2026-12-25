@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:03,724
+Czy w twojej drukarce Zebra ZT220 świecą dwie czerwone diody,
+
+2
+00:00:03,774 --> 00:00:05,518
+chociaż etykiety są w środku?
+
+3
+00:00:06,300 --> 00:00:07,576
+To znaczy: brak etykiet.
+
+4
+00:00:07,626 --> 00:00:08,958
+Drukarka nie widzi rolki.
+
+5
+00:00:09,008 --> 00:00:11,610
+Widzi tylko to, co przechodzi przez ten czujnik.
+
+6
+00:00:12,300 --> 00:00:14,269
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:14,319 --> 00:00:15,738
+Uważaj, może być gorąca.
+
+8
+00:00:16,300 --> 00:00:19,186
+Wsuń etykiety w szczelinę czujnika, do samego końca.
+
+9
+00:00:19,236 --> 00:00:22,122
+Potem dosuń prowadnicę, żeby tylko dotykała etykiet.
+
+10
+00:00:22,800 --> 00:00:24,163
+W czujniku zbiera się kurz.
+
+11
+00:00:24,213 --> 00:00:25,942
+Wydmuchaj go sprężonym powietrzem.
+
+12
+00:00:26,800 --> 00:00:28,982
+Zamknij głowicę i naciśnij PAUSE.
+
+13
+00:00:29,032 --> 00:00:30,471
+Czerwone diody zgasły?
+
+14
+00:00:30,521 --> 00:00:31,350
+Drukuj dalej.
+
+15
+00:00:32,300 --> 00:00:33,181
+Diody wracają?
+
+16
+00:00:33,231 --> 00:00:34,446
+Skalibruj drukarkę.
+
+17
+00:00:34,496 --> 00:00:37,506
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+18
+00:00:38,300 --> 00:00:41,281
+Zdejmij kilka etykiet i wsuń w czujnik sam podkład.
+
+19
+00:00:41,331 --> 00:00:44,610
+Wyjmij taśmę barwiącą, zamknij głowicę i naciśnij PAUSE.
+
+20
+00:00:45,300 --> 00:00:48,383
+Teraz wsuń w czujnik etykietę i załóż taśmę z powrotem.
+
+21
+00:00:48,433 --> 00:00:50,946
+Zamknij głowicę i jeszcze raz naciśnij PAUSE.
+
+22
+00:00:51,800 --> 00:00:53,529
+Świeci tylko zielony STATUS?
+
+23
+00:00:53,579 --> 00:00:53,974
+Gotowe.
+
+24
+00:00:54,800 --> 00:00:56,503
+Czerwone diody dalej świecą?
+
+25
+00:00:56,553 --> 00:00:58,256
+Czujnik może być uszkodzony.
+
+26
+00:00:58,306 --> 00:01:00,384
+Zgłoś drukarkę na serwis-zebry.pl.
+
+27
+00:01:00,434 --> 00:01:01,574
+Link masz w opisie.

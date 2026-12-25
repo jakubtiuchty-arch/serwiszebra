@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT220 stanęła w połowie pracy i świeci na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.384,
+      "do": 5.0
+    },
+    {
+      "tekst": "Żółty STATUS znaczy: głowica jest za gorąca. Drukarka zrobiła przerwę.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 9.5,
+      "do": 10.0
+    },
+    {
+      "tekst": "Poczekaj i nie dotykaj głowicy, bo może poparzyć. Gdy ostygnie, drukarka sama ruszy dalej.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 15.3,
+      "do": 15.5
+    },
+    {
+      "tekst": "Dzieje się to często? Zostaw wolne miejsce z każdej strony i nie podkładaj pod drukarkę nic miękkiego.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 21.112,
+      "do": 21.5
+    },
+    {
+      "tekst": "W pomieszczeniu może być najwyżej czterdzieści stopni.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 24.32,
+      "do": 25.0
+    },
+    {
+      "tekst": "Potem zwolnij druk. W sterowniku na komputerze zmniejsz prędkość.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 28.884,
+      "do": 29.5
+    },
+    {
+      "tekst": "Zmniejsz też zaczernienie. Ustaw najniższe, przy którym druk jest wyraźny.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 33.76,
+      "do": 34.0
+    },
+    {
+      "tekst": "STATUS znowu jest zielony? Drukuj dalej.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 36.636,
+      "do": 37.0
+    },
+    {
+      "tekst": "Głowica jest chłodna, a żółta dioda dalej świeci? Nie działa jej czujnik temperatury albo kabel. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 46.244,
+      "do": 51.5
+    }
+  ],
+  "koniec": 51.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

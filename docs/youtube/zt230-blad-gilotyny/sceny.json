@@ -1,0 +1,89 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 z gilotyną stanęła i pokazuje komunikat „Cut Error”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.55,
+          6.237
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 5.201,
+      "do": 5.5
+    },
+    {
+      "tekst": "Ostrze zatrzymało się na drodze etykiet.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 7.736,
+      "do": 8.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z gniazdka. Ostrze jest ostre, nie dotykaj go palcami.",
+      "od": 8.0,
+      "tekstOd": 8.3,
+      "tekstDo": 13.028,
+      "do": 13.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i wyjmij etykiety z gilotyny. Odkręć śrubę i zdejmij osłonę.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 18.16,
+      "do": 18.5
+    },
+    {
+      "tekst": "Ostrze się schowało? Obróć śrubę silnika, aż będzie widać je całe.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 22.296,
+      "do": 22.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza i z górnej krawędzi. Poczekaj, aż wyschnie.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 27.944,
+      "do": 28.5
+    },
+    {
+      "tekst": "Nałóż cienką warstwę oleju silikonowego. Nadmiar zetrzyj, żeby nie trafił na głowicę ani na wałek.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 34.024,
+      "do": 34.5
+    },
+    {
+      "tekst": "Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę. Ostrze samo wróci na miejsce.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 40.184,
+      "do": 40.5
+    },
+    {
+      "tekst": "Na ekranie jest „Printer Ready”? Gotowe. Czyść gilotynę co dwie, trzy rolki etykiet.",
+      "od": 40.5,
+      "wolno": [
+        [
+          1.75,
+          2.87
+        ]
+      ],
+      "tekstOd": 40.8,
+      "tekstDo": 46.328,
+      "do": 47.0
+    },
+    {
+      "tekst": "Błąd wraca? Gilotyna wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.0,
+      "tekstOd": 47.3,
+      "tekstDo": 53.204,
+      "do": 58.5
+    }
+  ],
+  "koniec": 58.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

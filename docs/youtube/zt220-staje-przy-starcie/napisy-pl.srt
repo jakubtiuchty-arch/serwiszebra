@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,934
+Czy twoja Zebra ZT220 zatrzymuje się przy starcie, a diody świecą i nie gasną?
+
+2
+00:00:05,800 --> 00:00:11,254
+Winne bywa stare oprogramowanie drukarki: wersja 72.18.4 albo wcześniejsza.
+
+3
+00:00:12,300 --> 00:00:15,266
+Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz.
+
+4
+00:00:16,300 --> 00:00:16,825
+Ruszyła?
+
+5
+00:00:16,875 --> 00:00:18,839
+Nie czekaj, aż stanie znowu.
+
+6
+00:00:18,889 --> 00:00:22,650
+Wgraj nowsze oprogramowanie: 72.19.6 albo późniejsze.
+
+7
+00:00:23,300 --> 00:00:24,228
+Nie rusza wcale?
+
+8
+00:00:24,278 --> 00:00:25,450
+Jest tryb ratunkowy.
+
+9
+00:00:25,500 --> 00:00:28,690
+Podłącz drukarkę do komputera kablem USB i wyłącz ją.
+
+10
+00:00:29,300 --> 00:00:32,334
+Przytrzymaj wszystkie trzy przyciski i włącz drukarkę.
+
+11
+00:00:32,384 --> 00:00:34,218
+Trzymaj, aż STATUS zacznie migać.
+
+12
+00:00:34,800 --> 00:00:36,394
+Teraz wyślij nowe oprogramowanie.
+
+13
+00:00:36,444 --> 00:00:39,782
+Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+14
+00:00:40,800 --> 00:00:42,910
+Nie wyłączaj drukarki, dopóki nie skończy.
+
+15
+00:00:43,800 --> 00:00:45,434
+Drukarka startuje do końca?
+
+16
+00:00:45,484 --> 00:00:45,870
+Gotowe.
+
+17
+00:00:46,800 --> 00:00:47,518
+Dalej staje?
+
+18
+00:00:47,568 --> 00:00:49,630
+Uszkodzona może być płyta główna.
+
+19
+00:00:49,680 --> 00:00:51,806
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:51,856 --> 00:00:53,022
+Link masz w opisie.

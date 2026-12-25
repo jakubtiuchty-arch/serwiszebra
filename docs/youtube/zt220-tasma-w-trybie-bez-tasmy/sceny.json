@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT220 świeci żółta dioda, a druga miga?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.72,
+      "do": 5.0
+    },
+    {
+      "tekst": "Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.932,
+      "do": 9.5
+    },
+    {
+      "tekst": "Możesz drukować dalej, ale sprawdź, jakie masz etykiety. Szybko zarysuj jedną paznokciem.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 14.456,
+      "do": 15.0
+    },
+    {
+      "tekst": "Została ciemna kreska? To etykiety termiczne. Taśma jest niepotrzebna.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 18.908,
+      "do": 19.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Przetnij taśmę i zsuń obie rolki z trzpieni.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 24.36,
+      "do": 25.0
+    },
+    {
+      "tekst": "Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 28.452,
+      "do": 29.0
+    },
+    {
+      "tekst": "Nie ma ciemnej kreski? Te etykiety potrzebują taśmy. Zostaw ją i zmień ustawienie.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 34.028,
+      "do": 34.5
+    },
+    {
+      "tekst": "Otwórz na komputerze ustawienia sterownika i wybierz druk termotransferowy, czyli z taśmą.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.424,
+      "do": 40.0
+    },
+    {
+      "tekst": "Świeci tylko zielony STATUS? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 42.468,
+      "do": 43.0
+    },
+    {
+      "tekst": "Żółta dioda dalej miga? Czujnik taśmy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.0,
+      "tekstOd": 43.3,
+      "tekstDo": 50.3,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

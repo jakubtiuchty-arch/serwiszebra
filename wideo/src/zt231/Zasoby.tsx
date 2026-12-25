@@ -4,14 +4,16 @@ import { nowySwiat, rysuj, type Kadr, type Swiat, type Ustawienia } from '../hc1
 import { KAT } from '../hc100/wspolne'
 import { Dodatki } from './dodatki'
 import { Opcje } from './opcje'
+import { OBRAZY_LCD } from './lcd200'
 import { Drukarka, type Wersja } from './model'
+import { wczytajOkna } from '../zd220/okna'
 
 export type Plan = { sw: Swiat; d: Drukarka }
 export type Poza = (d: Drukarka, t: number) => { kadr: Kadr; ust: Ustawienia }
 const wspolne: Partial<Record<Wersja, Plan>> = {}
 
-/** Wczytuje font i logo Zebry, potem buduje jeden wspólny świat 3D z modelem ZT231 albo ZT111. */
-export const useZasoby = (wersja: Wersja = 'ZT231'): Plan | null => {
+/** Wczytuje font i logo Zebry, potem buduje jeden wspólny świat 3D z modelem danej drukarki. okna = pliki okien programów (zd220/okna.ts), po przecinku. */
+export const useZasoby = (wersja: Wersja = 'ZT231', okna = ''): Plan | null => {
   const [gotowe, ustaw] = useState<Plan | null>(wspolne[wersja] ?? null)
   const [uchwyt] = useState(() => delayRender('ZT231: zasoby', { timeoutInMilliseconds: 120000 }))
   useEffect(() => {
@@ -27,12 +29,15 @@ export const useZasoby = (wersja: Wersja = 'ZT231'): Plan | null => {
         i.onerror = () => zle(new Error(`brak obrazu ${p}`))
         i.src = staticFile(KAT + 'obrazy/' + p)
       })
-    Promise.all([...fonty.map((f) => f.load()), obraz('logo-zebra.png')]).then((w) => {
+    const z200 = wersja === 'ZT220' || wersja === 'ZT230' // na pokrywie mają dawną głowę zebry w ramce
+    Promise.all([...fonty.map((f) => f.load()), obraz('logo-zebra.png'), ...(z200 ? [obraz('zebra-dawna.png')] : [])]).then(async (w) => {
+      if (okna) await wczytajOkna(okna.split(','))
       fonty.forEach((f) => document.fonts.add(f))
+      OBRAZY_LCD.logo = w[2] as HTMLImageElement
       let p = wspolne[wersja]
       if (!p) {
         const sw = nowySwiat()
-        const d = new Drukarka({ zebra: w[2] as HTMLImageElement }, wersja)
+        const d = new Drukarka({ zebra: w[2] as HTMLImageElement, zebraDawna: w[3] as HTMLImageElement | undefined }, wersja)
         d.dod = new Dodatki(d)
         d.op = new Opcje(d)
         sw.scena.add(d.g)
@@ -41,7 +46,7 @@ export const useZasoby = (wersja: Wersja = 'ZT231'): Plan | null => {
       ustaw(p)
       continueRender(uchwyt)
     })
-  }, [uchwyt, wersja])
+  }, [uchwyt, wersja, okna])
   return gotowe
 }
 

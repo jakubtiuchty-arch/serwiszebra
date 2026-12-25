@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy komputer nie widzi twojej drukarki Zebra ZT220, podłączonej kablem USB?
+
+Co zrobić po kolei:
+1. Przytrzymaj FEED i CANCEL przez 2 sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.
+2. Wciśnij kabel USB z obu stron. Podłącz go prosto do komputera, bez rozgałęziacza.
+3. Dalej nic? Wyłącz drukarkę, odłącz kabel i zainstaluj program Zebra Setup Utilities.
+4. Podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście.
+5. Nie ma jej? Kliknij instalację nowej drukarki. Wybierz swój model i port USB.
+6. Wydrukuj etykietę testową.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Komputer nie widzi drukarki
+0:19 Zebra Setup Utilities
+0:39 Etykieta testowa
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

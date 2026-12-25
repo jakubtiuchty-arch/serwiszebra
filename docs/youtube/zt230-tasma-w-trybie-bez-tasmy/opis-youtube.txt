@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 miga na żółto i pokazuje komunikat WARNING / RIBBON IN? Taśma barwiąca jest założona, ale drukarka ma ustawiony druk bez taśmy.
+
+Szybko zarysuj etykietę paznokciem i sprawdź, czy została ciemna kreska.
+
+Jest kreska? To etykiety termiczne i taśma jest niepotrzebna. Podnieś głowicę, przetnij taśmę i zsuń obie rolki z trzpieni. Zamknij głowicę i naciśnij PAUSE.
+
+Nie ma kreski? Te etykiety potrzebują taśmy. Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia (SETTINGS). W PRINT METHOD wybierz druk z taśmą (THERMAL TRANS).
+
+Na ekranie jest PRINTER READY? Możesz drukować.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Błąd zostaje? Czujnik taśmy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Taśma założona w trybie bez taśmy
+0:10 Próba paznokciem
+0:20 Wyjmowanie taśmy
+0:41 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

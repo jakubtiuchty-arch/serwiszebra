@@ -1,0 +1,84 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT220 świecą dwie czerwone diody, chociaż etykiety są w środku?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.568,
+      "do": 6.0
+    },
+    {
+      "tekst": "To znaczy: brak etykiet. Drukarka nie widzi rolki. Widzi tylko to, co przechodzi przez ten czujnik.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.66,
+      "do": 12.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i podnieś głowicę. Uważaj, może być gorąca.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 15.788,
+      "do": 16.0
+    },
+    {
+      "tekst": "Wsuń etykiety w szczelinę czujnika, do samego końca. Potem dosuń prowadnicę, żeby tylko dotykała etykiet.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 22.172,
+      "do": 22.5
+    },
+    {
+      "tekst": "W czujniku zbiera się kurz. Wydmuchaj go sprężonym powietrzem.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 25.992,
+      "do": 26.5
+    },
+    {
+      "tekst": "Zamknij głowicę i naciśnij PAUSE. Czerwone diody zgasły? Drukuj dalej.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 31.4,
+      "do": 32.0
+    },
+    {
+      "tekst": "Diody wracają? Skalibruj drukarkę. Przytrzymaj PAUSE i CANCEL przez dwie sekundy.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 37.556,
+      "do": 38.0
+    },
+    {
+      "tekst": "Zdejmij kilka etykiet i wsuń w czujnik sam podkład. Wyjmij taśmę barwiącą, zamknij głowicę i naciśnij PAUSE.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 44.66,
+      "do": 45.0
+    },
+    {
+      "tekst": "Teraz wsuń w czujnik etykietę i załóż taśmę z powrotem. Zamknij głowicę i jeszcze raz naciśnij PAUSE.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 50.996,
+      "do": 51.5
+    },
+    {
+      "tekst": "Świeci tylko zielony STATUS? Gotowe.",
+      "od": 51.5,
+      "tekstOd": 51.8,
+      "tekstDo": 54.024,
+      "do": 54.5
+    },
+    {
+      "tekst": "Czerwone diody dalej świecą? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 54.5,
+      "tekstOd": 54.8,
+      "tekstDo": 61.624,
+      "do": 67.0
+    }
+  ],
+  "koniec": 67.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

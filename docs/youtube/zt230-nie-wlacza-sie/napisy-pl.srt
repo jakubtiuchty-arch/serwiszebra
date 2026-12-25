@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,910
+Czy twoja Zebra ZT230 nie włącza się, a ekran jest pusty?
+
+2
+00:00:04,800 --> 00:00:05,856
+Zacznij od prądu.
+
+3
+00:00:05,906 --> 00:00:08,003
+Z tyłu drukarki jest przełącznik.
+
+4
+00:00:08,053 --> 00:00:09,565
+Kreska znaczy: włączona.
+
+5
+00:00:09,615 --> 00:00:11,126
+Kółko znaczy: wyłączona.
+
+6
+00:00:11,800 --> 00:00:14,249
+Wyłącz drukarkę i wyjmij kabel z obu stron.
+
+7
+00:00:14,299 --> 00:00:18,142
+Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+
+8
+00:00:18,800 --> 00:00:19,961
+Sprawdź samo gniazdko.
+
+9
+00:00:20,011 --> 00:00:23,318
+Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+
+10
+00:00:24,300 --> 00:00:25,938
+Masz listwę albo przedłużacz?
+
+11
+00:00:25,988 --> 00:00:28,499
+Omiń je i podłącz drukarkę prosto do ściany.
+
+12
+00:00:28,549 --> 00:00:29,954
+Spróbuj też innego kabla.
+
+13
+00:00:30,800 --> 00:00:31,700
+Włącz drukarkę.
+
+14
+00:00:31,750 --> 00:00:34,107
+Zapalają się diody, a po chwili ekran?
+
+15
+00:00:34,157 --> 00:00:34,550
+Gotowe.
+
+16
+00:00:35,300 --> 00:00:35,898
+Dalej nic?
+
+17
+00:00:35,948 --> 00:00:38,682
+Mógł zepsuć się zasilacz albo płyta główna.
+
+18
+00:00:39,300 --> 00:00:42,814
+Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+19
+00:00:42,864 --> 00:00:44,833
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:44,883 --> 00:00:45,962
+Link masz w opisie.

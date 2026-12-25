@@ -1,0 +1,26 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 pokazuje komunikat OUT OF MEMORY? Drukarce zabrakło pamięci. Drugi wiersz mówi, czego nie zapisała: grafiki (GRAPHIC), formatu (FORMAT) albo obrazu etykiety (BITMAP).
+
+Co zrobić po kolei:
+1. Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia (SETTINGS). Znajdź szerokość druku (PRINT WIDTH).
+2. Ustaw szerokość swojej etykiety w punktach. W wersji 203 dpi 8 punktów to 1 milimetr, więc etykieta szeroka na 5 cm to 400 punktów.
+3. Odchudź projekt etykiety: mniej dużych grafik i czcionek.
+4. Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma.
+5. Wyślij etykietę jeszcze raz.
+
+Komunikat wraca? To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarce zabrakło pamięci
+0:12 Szerokość druku
+0:31 Lżejszy projekt etykiety
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

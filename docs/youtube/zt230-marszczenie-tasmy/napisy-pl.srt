@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:03,731
+Czy taśma barwiąca w twojej drukarce Zebra ZT230 marszczy się,
+
+2
+00:00:03,781 --> 00:00:05,926
+a na etykietach widać ukośne kreski?
+
+3
+00:00:06,800 --> 00:00:08,449
+Najpierw załóż ją od nowa.
+
+4
+00:00:08,499 --> 00:00:10,606
+Otwórz pokrywę i podnieś głowicę.
+
+5
+00:00:10,656 --> 00:00:12,174
+Uważaj, może być gorąca.
+
+6
+00:00:12,800 --> 00:00:15,934
+Rolkę i pustą gilzę wsuń na trzpienie do samej ścianki.
+
+7
+00:00:15,984 --> 00:00:17,902
+Taśma ma być szersza niż etykiety.
+
+8
+00:00:18,800 --> 00:00:21,982
+Przeciągnij taśmę pod głowicą i nawiń ją na pustą gilzę.
+
+9
+00:00:22,032 --> 00:00:24,694
+Zrób kilka obrotów, aż będzie gładka i napięta.
+
+10
+00:00:25,300 --> 00:00:27,675
+Wyciągnij końcówki obu trzpieni, aż klikną.
+
+11
+00:00:27,725 --> 00:00:29,649
+Wtedy taśma jest napięta normalnie.
+
+12
+00:00:29,699 --> 00:00:31,002
+Obie mają stać tak samo.
+
+13
+00:00:31,800 --> 00:00:34,098
+Wyrównaj też docisk głowicy dwoma pokrętłami.
+
+14
+00:00:34,148 --> 00:00:36,654
+Ustaw najmniejszy, przy którym druk jest wyraźny.
+
+15
+00:00:37,300 --> 00:00:40,094
+Potem zmniejsz zaczernienie w ustawieniach na ekranie.
+
+16
+00:00:40,144 --> 00:00:42,042
+Za gorąca głowica też marszczy taśmę.
+
+17
+00:00:42,800 --> 00:00:45,071
+Taśma jest gładka, a etykieta czysta?
+
+18
+00:00:45,121 --> 00:00:45,510
+Gotowe.
+
+19
+00:00:46,300 --> 00:00:47,433
+Dalej się marszczy?
+
+20
+00:00:47,483 --> 00:00:50,173
+Głowica albo wałek mogą być źle zamontowane.
+
+21
+00:00:50,223 --> 00:00:52,291
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:52,341 --> 00:00:53,474
+Link masz w opisie.

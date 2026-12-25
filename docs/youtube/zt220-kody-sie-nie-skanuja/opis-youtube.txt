@@ -1,0 +1,26 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT220? Grube kreski i zalane litery: druk jest za ciemny. Poszarpane kreski z dziurami: za jasny.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, przytrzymaj FEED i włącz ją.
+2. Wydrukuje serię etykiet, od jasnych do ciemnych. Zeskanuj je i wybierz najlepszą.
+3. Na etykiecie jest poprawka, na przykład +2. O tyle zmień zaczernienie w sterowniku.
+4. Zostaw puste miejsce wokół kodu: ponad 3 milimetry z każdej strony.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Za ciemny albo za jasny druk
+0:13 Test z przyciskiem FEED
+0:24 Poprawka zaczernienia
+0:37 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

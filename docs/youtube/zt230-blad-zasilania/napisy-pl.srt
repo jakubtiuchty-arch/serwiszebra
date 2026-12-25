@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,943
+Czy twoja Zebra ZT230 pokazuje komunikat „Error Condition Power Supply”?
+
+2
+00:00:05,800 --> 00:00:07,231
+To znaczy: błąd zasilania.
+
+3
+00:00:07,281 --> 00:00:11,046
+Zasilacz jest w środku drukarki i daje prąd wszystkim jej częściom.
+
+4
+00:00:11,800 --> 00:00:14,060
+Wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+5
+00:00:14,110 --> 00:00:16,534
+Poczekaj pięć sekund i podłącz go z powrotem.
+
+6
+00:00:17,300 --> 00:00:17,868
+Błąd wraca?
+
+7
+00:00:17,918 --> 00:00:22,418
+Podłącz drukarkę do innego gniazdka, prosto do ściany, bez listwy i przedłużacza.
+
+8
+00:00:23,300 --> 00:00:25,506
+Potem spróbuj innego kabla zasilającego.
+
+9
+00:00:26,300 --> 00:00:27,373
+Drukarka jest gorąca?
+
+10
+00:00:27,423 --> 00:00:30,850
+Zostaw wolne miejsce z każdej strony i nic pod nią nie podkładaj.
+
+11
+00:00:31,800 --> 00:00:33,334
+Pomaga też nowsze oprogramowanie.
+
+12
+00:00:33,384 --> 00:00:36,838
+Program do wgrywania znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+13
+00:00:37,800 --> 00:00:40,274
+Na ekranie jest „Printer Ready”?
+
+14
+00:00:40,324 --> 00:00:40,826
+Gotowe.
+
+15
+00:00:41,800 --> 00:00:42,539
+Błąd zostaje?
+
+16
+00:00:42,589 --> 00:00:44,056
+Zasilacz trzeba wymienić.
+
+17
+00:00:44,106 --> 00:00:47,150
+Nie otwieraj go, bo w środku jest wysokie napięcie.
+
+18
+00:00:47,200 --> 00:00:49,213
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:49,263 --> 00:00:50,366
+Link masz w opisie.

@@ -1,6 +1,7 @@
 import * as THREE from 'three'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import type { V3 } from '../hc100/silnik'
+import { Okna, type Ekran } from '../zd220/okna'
 import { Kabel } from './dodatki'
 import { ET_X, SCIANA, SZER, WALEK, boczna, plotno, prostokat, tekstura, tor, walec, zaokr, type Drukarka } from './model'
 
@@ -36,6 +37,9 @@ export class Opcje {
   monitor = new THREE.Group()
   private ekranPC: THREE.MeshBasicMaterial
   private okna = new Map<string, THREE.Texture>()
+  /** prawdziwe okna programów (zd220/okna.ts) */
+  private oknaPC = new Okna()
+  private pulpit?: THREE.Texture
   /** wstęgi o dowolnym kształcie (podkład zawijany w dół, etykieta na wałku): patrz wstega() */
   wstegi: THREE.Mesh[] = []
   /** klej na wałku dociskowym: patrz brudnyWalek() */
@@ -431,11 +435,33 @@ export class Opcje {
     m.geometry.computeVertexNormals()
     return m
   }
-  /** monitor stojący w miejscu poz, obrócony o obrY, z oknem ustawień */
-  pokazMonitor(poz: V3, obrY: number, s: StanPC) {
+  /** gładki pulpit pod prawdziwymi oknami */
+  private tloPulpitu() {
+    const k = plotno(920, 540)
+    const c = k.getContext('2d')!
+    const g = c.createLinearGradient(0, 0, 920, 540)
+    g.addColorStop(0, '#DCE6EB')
+    g.addColorStop(1, '#AFC3CE')
+    c.fillStyle = g
+    c.fillRect(0, 0, 920, 540)
+    return tekstura(k)
+  }
+  /** monitor stojący w miejscu poz, obrócony o obrY: prawdziwe okna programów (Ekran) albo rysowane okno ustawień (StanPC) */
+  pokazMonitor(poz: V3, obrY: number, s: StanPC | Ekran) {
     this.monitor.visible = true
     this.monitor.position.set(...poz)
     this.monitor.rotation.y = obrY
+    if ('warstwy' in s) {
+      if (!this.oknaPC.g.parent) this.monitor.add(this.oknaPC.g)
+      this.oknaPC.ustaw(s.warstwy)
+      this.pulpit ??= this.tloPulpitu()
+      if (this.ekranPC.map !== this.pulpit) {
+        this.ekranPC.map = this.pulpit
+        this.ekranPC.needsUpdate = true
+      }
+      return
+    }
+    if (this.oknaPC.g.parent) this.oknaPC.ustaw([])
     const kl = JSON.stringify(s)
     let t = this.okna.get(kl)
     if (!t) {

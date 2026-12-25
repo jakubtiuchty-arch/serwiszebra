@@ -1,0 +1,82 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 świeci na czerwono i pokazuje komunikat „PH Not Authenticated”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.0,
+          7.02
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 6.148,
+      "do": 6.5
+    },
+    {
+      "tekst": "To znaczy: głowica nie jest oryginalna. Drukarka jej nie przyjmuje i stoi.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.896,
+      "do": 11.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.024,
+      "do": 15.5
+    },
+    {
+      "tekst": "Komunikat wraca? Sprawdź, czy ktoś ostatnio wymieniał głowicę. Zamiennik nie zadziała.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.28,
+      "do": 20.5
+    },
+    {
+      "tekst": "Potrzebna jest oryginalna głowica Zebry.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 22.872,
+      "do": 23.5
+    },
+    {
+      "tekst": "Są dwie wersje: 203 i 300 dpi. Weź taką samą, jaka była.",
+      "od": 23.5,
+      "tekstOd": 23.8,
+      "tekstDo": 28.544,
+      "do": 29.0
+    },
+    {
+      "tekst": "Głowica jest oryginalna? Winny bywa też jej kabel: luźny albo uszkodzony.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 33.38,
+      "do": 34.0
+    },
+    {
+      "tekst": "Po naprawie na ekranie jest „Printer Ready” i świeci tylko zielony STATUS.",
+      "od": 34.0,
+      "wolno": [
+        [
+          2.4,
+          3.42
+        ]
+      ],
+      "tekstOd": 34.3,
+      "tekstDo": 38.856,
+      "do": 39.5
+    },
+    {
+      "tekst": "Głowicę i kabel wymienisz w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 45.408,
+      "do": 50.5
+    }
+  ],
+  "koniec": 50.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

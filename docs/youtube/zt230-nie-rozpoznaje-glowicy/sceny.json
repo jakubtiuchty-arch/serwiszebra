@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZT230 dioda STATUS miga na czerwono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.432,
+      "do": 5.0
+    },
+    {
+      "tekst": "Drukarka nie może odczytać, jaką ma głowicę: 203 czy 300 dpi.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 9.828,
+      "do": 10.5
+    },
+    {
+      "tekst": "Bez tego nie wie, ile punktów ma zapalić, więc nie drukuje.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 13.816,
+      "do": 14.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę, poczekaj pół minuty i włącz ją jeszcze raz.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 17.912,
+      "do": 18.5
+    },
+    {
+      "tekst": "Dalej miga? Głowicę łączy z drukarką kabel: zasilanie i dane. Wystarczy, że wtyczka jest luźna.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 24.504,
+      "do": 25.0
+    },
+    {
+      "tekst": "Nie wpinaj go przy włączonej drukarce. Zwarcie może uszkodzić głowicę.",
+      "od": 25.0,
+      "tekstOd": 25.3,
+      "tekstDo": 29.076,
+      "do": 29.5
+    },
+    {
+      "tekst": "Ktoś wymieniał głowicę? Musi być oryginalna i w tej samej wersji co poprzednia.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 33.792,
+      "do": 34.0
+    },
+    {
+      "tekst": "STATUS świeci na zielono i nie miga? Gotowe.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 36.996,
+      "do": 37.5
+    },
+    {
+      "tekst": "Dalej miga? Uszkodzony może być kabel, głowica albo płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 45.28,
+      "do": 50.5
+    }
+  ],
+  "koniec": 50.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,270
+Czy twoja Zebra ZT220 nie włącza się i nie świeci żadna dioda?
+
+2
+00:00:05,300 --> 00:00:06,356
+Zacznij od prądu.
+
+3
+00:00:06,406 --> 00:00:08,503
+Z tyłu drukarki jest przełącznik.
+
+4
+00:00:08,553 --> 00:00:10,065
+Kreska znaczy: włączona.
+
+5
+00:00:10,115 --> 00:00:11,626
+Kółko znaczy: wyłączona.
+
+6
+00:00:12,300 --> 00:00:14,749
+Wyłącz drukarkę i wyjmij kabel z obu stron.
+
+7
+00:00:14,799 --> 00:00:18,642
+Potem wciśnij go do końca: najpierw w drukarkę, później w gniazdko.
+
+8
+00:00:19,300 --> 00:00:20,461
+Sprawdź samo gniazdko.
+
+9
+00:00:20,511 --> 00:00:23,818
+Podłącz do niego coś, co na pewno działa, na przykład lampkę.
+
+10
+00:00:24,800 --> 00:00:26,438
+Masz listwę albo przedłużacz?
+
+11
+00:00:26,488 --> 00:00:28,999
+Omiń je i podłącz drukarkę prosto do ściany.
+
+12
+00:00:29,049 --> 00:00:30,454
+Spróbuj też innego kabla.
+
+13
+00:00:31,300 --> 00:00:32,134
+Włącz drukarkę.
+
+14
+00:00:32,184 --> 00:00:36,085
+Diody świecą na żółto, a po dwóch sekundach zostaje zielony STATUS?
+
+15
+00:00:36,135 --> 00:00:36,498
+Gotowe.
+
+16
+00:00:37,300 --> 00:00:37,898
+Dalej nic?
+
+17
+00:00:37,948 --> 00:00:40,682
+Mógł zepsuć się zasilacz albo płyta główna.
+
+18
+00:00:41,300 --> 00:00:44,814
+Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+19
+00:00:44,864 --> 00:00:46,833
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,883 --> 00:00:47,962
+Link masz w opisie.

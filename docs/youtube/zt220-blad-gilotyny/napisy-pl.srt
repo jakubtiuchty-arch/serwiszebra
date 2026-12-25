@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,750
+Czy twoja Zebra ZT220 z gilotyną stanęła i świeci na czerwono i na żółto?
+
+2
+00:00:05,300 --> 00:00:07,289
+Ostrze zatrzymało się na drodze etykiet.
+
+3
+00:00:07,339 --> 00:00:10,858
+Te same diody świecą przy otwartej głowicy, więc najpierw ją dociśnij.
+
+4
+00:00:11,800 --> 00:00:14,114
+Wyłącz drukarkę i wyjmij kabel z gniazdka.
+
+5
+00:00:14,164 --> 00:00:16,478
+Ostrze jest ostre, nie dotykaj go palcami.
+
+6
+00:00:17,300 --> 00:00:19,842
+Otwórz pokrywę i wyjmij etykiety z gilotyny.
+
+7
+00:00:19,892 --> 00:00:21,610
+Odkręć śrubę i zdejmij osłonę.
+
+8
+00:00:22,300 --> 00:00:23,326
+Ostrze się schowało?
+
+9
+00:00:23,376 --> 00:00:25,746
+Obróć śrubę silnika, aż będzie widać je całe.
+
+10
+00:00:26,300 --> 00:00:30,274
+Patyczkiem z alkoholem izopropylowym zetrzyj klej z ostrza i z górnej krawędzi.
+
+11
+00:00:30,324 --> 00:00:31,394
+Poczekaj, aż wyschnie.
+
+12
+00:00:32,300 --> 00:00:34,404
+Nałóż cienką warstwę oleju silikonowego.
+
+13
+00:00:34,454 --> 00:00:37,474
+Nadmiar zetrzyj, żeby nie trafił na głowicę ani na wałek.
+
+14
+00:00:38,300 --> 00:00:41,860
+Załóż osłonę, dokręć śrubę, podłącz kabel i włącz drukarkę.
+
+15
+00:00:41,910 --> 00:00:43,634
+Ostrze samo wróci na miejsce.
+
+16
+00:00:44,300 --> 00:00:45,893
+Świeci tylko zielony STATUS?
+
+17
+00:00:45,943 --> 00:00:46,303
+Gotowe.
+
+18
+00:00:46,353 --> 00:00:48,826
+Czyść gilotynę co dwie, trzy rolki etykiet.
+
+19
+00:00:49,800 --> 00:00:50,488
+Błąd wraca?
+
+20
+00:00:50,538 --> 00:00:52,098
+Gilotyna wymaga naprawy.
+
+21
+00:00:52,148 --> 00:00:54,379
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:54,429 --> 00:00:55,654
+Link masz w opisie.

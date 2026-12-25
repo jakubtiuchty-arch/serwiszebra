@@ -13,6 +13,7 @@ import * as Rfid from './Rfid'
 import * as Rozpoznanie from './Rozpoznanie'
 import * as Wifi from './Wifi'
 import * as Zaciecie from './Zaciecie'
+import { MIN220, MIN230 } from './Miniatury200'
 import { ZL } from './dodatki'
 import { SKOK, type Drukarka } from './model'
 import { Plotno, useZasoby, type Poza } from './Zasoby'
@@ -231,9 +232,9 @@ export const MIN111: Record<string, Poza> = {
   'zt111-wifi': panel111([-6.6, 24.9, 20.8], 13, 10, 5, 0.22, (d) => (d.dioda('status', '#2ECF5B', 1), d.dioda('network', CZ, 1))),
   'zt111-zolta-dioda': panel111([-10, 24.9, 20.6], 14, -20, 6, 0.24, (d) => d.dioda('status', '#FFC21A', 1)),
 }
-export const Miniatury: React.FC<{ wersja: 'ZT231' | 'ZT111'; probki: number; skala: number }> = ({ wersja, probki, skala }) => {
+export const Miniatury: React.FC<{ wersja: 'ZT231' | 'ZT111' | 'ZT220' | 'ZT230'; probki: number; skala: number }> = ({ wersja, probki, skala }) => {
   const f = useCurrentFrame()
   const plan = useZasoby(wersja)
-  const K = Object.values(wersja === 'ZT111' ? MIN111 : MIN231)
+  const K = Object.values({ ZT231: MIN231, ZT111: MIN111, ZT220: MIN220, ZT230: MIN230 }[wersja])
   return <AbsoluteFill style={{ background: TLO }}>{plan && <Plotno plan={plan} t={f} poza={K[f % K.length]} probki={probki} skala={skala} migawka={0} />}</AbsoluteFill>
 }

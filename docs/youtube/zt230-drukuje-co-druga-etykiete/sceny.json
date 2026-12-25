@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 pomija co drugą etykietę albo drukuje na przerwie?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.72,
+      "do": 5.0
+    },
+    {
+      "tekst": "Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.604,
+      "do": 9.0
+    },
+    {
+      "tekst": "Przytrzymaj PAUSE i CANCEL przez dwie sekundy. Zaczyna się kalibracja.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 13.628,
+      "do": 14.0
+    },
+    {
+      "tekst": "Otwórz głowicę i odklej kilka etykiet. W czujniku ma leżeć sam podkład, a taśma obok.",
+      "od": 14.0,
+      "tekstOd": 14.3,
+      "tekstDo": 19.356,
+      "do": 20.0
+    },
+    {
+      "tekst": "Zamknij głowicę i naciśnij PAUSE. Drukarka mierzy przerwę.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 23.676,
+      "do": 24.0
+    },
+    {
+      "tekst": "Potem wsuń etykietę i taśmę z powrotem, zamknij głowicę i znowu naciśnij PAUSE.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 28.764,
+      "do": 29.0
+    },
+    {
+      "tekst": "Sprawdź też rodzaj etykiet w ustawieniach na ekranie. Mają być etykiety z przerwami, a nie ciągłe.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 34.204,
+      "do": 34.5
+    },
+    {
+      "tekst": "Wydruk dalej się przesuwa? Wyczyść wałek, bo brudny się ślizga.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 38.272,
+      "do": 38.5
+    },
+    {
+      "tekst": "Każda etykieta trafia w swoje miejsce? Gotowe.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 41.416,
+      "do": 42.0
+    },
+    {
+      "tekst": "Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 48.364,
+      "do": 53.5
+    }
+  ],
+  "koniec": 53.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

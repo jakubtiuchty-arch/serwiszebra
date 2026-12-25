@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,982
+Czy etykiety w twojej drukarce Zebra ZT230 uciekają na bok?
+
+2
+00:00:04,800 --> 00:00:05,585
+Najpierw rolka.
+
+3
+00:00:05,635 --> 00:00:09,870
+Dosuń ją do ścianki, a prowadnicę rolki przysuń tak, żeby tylko jej dotykała.
+
+4
+00:00:10,800 --> 00:00:12,828
+To samo zrób z prowadnicą przy głowicy.
+
+5
+00:00:12,878 --> 00:00:15,438
+Ma dotykać krawędzi etykiet, ale ich nie ściskać.
+
+6
+00:00:16,300 --> 00:00:17,154
+Dalej uciekają?
+
+7
+00:00:17,204 --> 00:00:19,626
+Wyrównaj docisk głowicy dwoma pokrętłami.
+
+8
+00:00:20,300 --> 00:00:21,437
+Etykiety jadą w lewo?
+
+9
+00:00:21,487 --> 00:00:24,546
+Zwiększ docisk na zewnętrznym pokrętle o jedną pozycję.
+
+10
+00:00:25,300 --> 00:00:25,981
+Jadą w prawo?
+
+11
+00:00:26,031 --> 00:00:28,682
+Zwiększ docisk na wewnętrznym, tym przy ściance.
+
+12
+00:00:29,300 --> 00:00:30,301
+Druk jest już mocny?
+
+13
+00:00:30,351 --> 00:00:33,138
+Zamiast zwiększać, zmniejsz docisk po drugiej stronie.
+
+14
+00:00:33,800 --> 00:00:35,131
+Etykiety idą prosto?
+
+15
+00:00:35,181 --> 00:00:35,614
+Gotowe.
+
+16
+00:00:36,300 --> 00:00:37,195
+Nic nie pomaga?
+
+17
+00:00:37,245 --> 00:00:40,158
+Głowica albo wałek mogą być krzywo zamontowane.
+
+18
+00:00:40,208 --> 00:00:42,301
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:42,351 --> 00:00:43,498
+Link masz w opisie.

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,206
+Czy w twojej drukarce Zebra ZT220 dioda STATUS miga na żółto?
+
+2
+00:00:04,800 --> 00:00:05,843
+Głowica jest za zimna.
+
+3
+00:00:05,893 --> 00:00:08,526
+Najczęściej w pomieszczeniu jest po prostu za chłodno.
+
+4
+00:00:09,300 --> 00:00:09,926
+Drukuj dalej.
+
+5
+00:00:09,976 --> 00:00:11,850
+Głowica nagrzeje się w trakcie pracy.
+
+6
+00:00:12,800 --> 00:00:13,620
+Dioda dalej miga?
+
+7
+00:00:13,670 --> 00:00:15,617
+Przenieś drukarkę w cieplejsze miejsce.
+
+8
+00:00:15,667 --> 00:00:18,382
+Z taśmą barwiącą potrzebuje co najmniej pięciu stopni.
+
+9
+00:00:19,300 --> 00:00:22,514
+Bez taśmy, na etykietach termicznych, wystarczy zero stopni.
+
+10
+00:00:23,300 --> 00:00:24,780
+Jest ciepło, a dioda miga?
+
+11
+00:00:24,830 --> 00:00:27,606
+Może przegrzewać się zasilacz albo płyta główna.
+
+12
+00:00:27,656 --> 00:00:29,666
+Wyłącz drukarkę i daj jej ostygnąć.
+
+13
+00:00:30,300 --> 00:00:31,677
+Nie dotykaj wtedy głowicy.
+
+14
+00:00:31,727 --> 00:00:33,378
+Ona też może być bardzo gorąca.
+
+15
+00:00:34,300 --> 00:00:36,419
+STATUS świeci na zielono i nie miga?
+
+16
+00:00:36,469 --> 00:00:37,202
+Drukuj dalej.
+
+17
+00:00:37,800 --> 00:00:38,860
+Dioda znowu miga?
+
+18
+00:00:38,910 --> 00:00:41,473
+Głowica albo elektronika wymaga naprawy.
+
+19
+00:00:41,523 --> 00:00:43,693
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:43,743 --> 00:00:44,934
+Link masz w opisie.

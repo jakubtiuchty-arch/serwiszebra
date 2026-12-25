@@ -10,6 +10,7 @@ import { OpaskiFilm } from './opaski/Film'
 import { OPASKI } from './opaski/lista'
 import { KADRY, KADRY111, KADRYO, KADRYT, Zt111Proba, Zt231Ekrany, Zt231Opcje, Zt231Proba, Zt231Tyl } from './zt231/Proba'
 import { MIN111, MIN231, Miniatury } from './zt231/Miniatury'
+import { MIN220, MIN230 } from './zt231/Miniatury200'
 import { MIN411, MIN421, Miniatury as Miniatury411 } from './zt411/Miniatury'
 import { MINIATURY_YT, MiniaturaYT } from './MiniaturyYT'
 import { Zt231Film } from './zt231/Film'
@@ -212,6 +213,8 @@ export const Root: React.FC = () => (
     ))}
     <Composition id="ZT231-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN231).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT231' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT111-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN111).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT111' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT220-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN220).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT220' as const, probki: 48, skala: 4 / 3 }} />
+    <Composition id="ZT230-Miniatury" component={Miniatury} durationInFrames={Object.keys(MIN230).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT230' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT411-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN411).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT411' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT421-Miniatury" component={Miniatury411} durationInFrames={Object.keys(MIN421).length} fps={60} width={1920} height={1080} defaultProps={{ wersja: 'ZT421' as const, probki: 48, skala: 4 / 3 }} />
     <Composition id="ZT510-Miniatury" component={Miniatury510} durationInFrames={Object.keys(MIN510).length} fps={60} width={1920} height={1080} defaultProps={{ probki: 48, skala: 4 / 3 }} />

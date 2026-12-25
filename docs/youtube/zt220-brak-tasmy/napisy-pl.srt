@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:03,283
+Czy w twojej drukarce Zebra ZT220 miga czerwona dioda,
+
+2
+00:00:03,333 --> 00:00:05,566
+chociaż taśma barwiąca jest w środku?
+
+3
+00:00:06,300 --> 00:00:07,773
+Miga czwarta dioda, SUPPLIES.
+
+4
+00:00:07,823 --> 00:00:08,929
+To znaczy: brak taśmy.
+
+5
+00:00:08,979 --> 00:00:10,610
+Czujnik po prostu jej nie widzi.
+
+6
+00:00:11,300 --> 00:00:13,316
+Otwórz pokrywę i podnieś głowicę.
+
+7
+00:00:13,366 --> 00:00:14,818
+Uważaj, może być gorąca.
+
+8
+00:00:15,800 --> 00:00:19,694
+Rolkę taśmy i pustą gilzę wsuń na trzpienie, aż do samej ścianki.
+
+9
+00:00:20,300 --> 00:00:22,743
+Przeciągnij taśmę pod głowicą, tuż przy ściance.
+
+10
+00:00:22,793 --> 00:00:24,146
+Tylko tam widzi ją czujnik.
+
+11
+00:00:24,800 --> 00:00:27,087
+Nawiń ją na gilzę i zrób kilka obrotów.
+
+12
+00:00:27,137 --> 00:00:30,382
+Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.
+
+13
+00:00:31,300 --> 00:00:32,381
+Dioda dalej miga?
+
+14
+00:00:32,431 --> 00:00:33,645
+Skalibruj drukarkę.
+
+15
+00:00:33,695 --> 00:00:36,706
+Przytrzymaj PAUSE i CANCEL przez dwie sekundy.
+
+16
+00:00:37,300 --> 00:00:40,673
+Najpierw sam podkład w czujniku i taśma odłożona na bok.
+
+17
+00:00:40,723 --> 00:00:42,751
+Potem etykieta i taśma na miejscu.
+
+18
+00:00:42,801 --> 00:00:45,746
+Za każdym razem zamknij głowicę i naciśnij PAUSE.
+
+19
+00:00:46,300 --> 00:00:47,575
+Masz etykiety termiczne?
+
+20
+00:00:47,625 --> 00:00:48,569
+Drukują bez taśmy.
+
+21
+00:00:48,619 --> 00:00:51,330
+W sterowniku na komputerze wybierz druk termiczny.
+
+22
+00:00:52,300 --> 00:00:53,997
+Świeci tylko zielony STATUS?
+
+23
+00:00:54,047 --> 00:00:54,434
+Gotowe.
+
+24
+00:00:55,300 --> 00:00:56,359
+Dioda dalej miga?
+
+25
+00:00:56,409 --> 00:00:58,577
+Czujnik taśmy może być uszkodzony.
+
+26
+00:00:58,627 --> 00:01:00,795
+Zgłoś drukarkę na serwis-zebry.pl.
+
+27
+00:01:00,845 --> 00:01:02,034
+Link masz w opisie.

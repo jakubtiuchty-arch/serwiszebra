@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,822
+Czy na ekranie twojej drukarki Zebra ZT230 brakuje liter albo ich fragmentów?
+
+2
+00:00:05,800 --> 00:00:07,203
+Najpierw sprawdź kontrast.
+
+3
+00:00:07,253 --> 00:00:10,278
+Naciśnij lewy przycisk pod ekranem i wejdź w narzędzia.
+
+4
+00:00:11,300 --> 00:00:12,515
+Znajdź kontrast ekranu.
+
+5
+00:00:12,565 --> 00:00:15,594
+Zmieniasz go strzałkami, w skali od trzech do piętnastu.
+
+6
+00:00:16,300 --> 00:00:17,702
+Litery dalej są niepełne?
+
+7
+00:00:17,752 --> 00:00:18,632
+Wyłącz drukarkę.
+
+8
+00:00:18,682 --> 00:00:21,130
+Poczekaj pół minuty i włącz ją jeszcze raz.
+
+9
+00:00:21,800 --> 00:00:23,869
+Na czas naprawy możesz drukować dalej.
+
+10
+00:00:23,919 --> 00:00:25,542
+To, co ważne, pokażą ci diody.
+
+11
+00:00:26,300 --> 00:00:28,739
+Zielony STATUS: drukarka gotowa.
+
+12
+00:00:28,789 --> 00:00:30,995
+Żółta PAUSE: druk zatrzymany.
+
+13
+00:00:31,045 --> 00:00:32,706
+Czerwony STATUS: błąd.
+
+14
+00:00:33,300 --> 00:00:34,806
+Wszystkie litery są całe?
+
+15
+00:00:34,856 --> 00:00:35,242
+Gotowe.
+
+16
+00:00:35,800 --> 00:00:38,029
+Brakuje ich zawsze w tym samym miejscu?
+
+17
+00:00:38,079 --> 00:00:40,893
+Uszkodzony jest wyświetlacz i trzeba go wymienić.
+
+18
+00:00:40,943 --> 00:00:42,880
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:42,930 --> 00:00:43,990
+Link masz w opisie.

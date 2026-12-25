@@ -1,0 +1,38 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT230 miga na czerwono i pokazuje komunikat ALERT / RIBBON OUT, chociaż taśma barwiąca jest w środku? To znaczy: brak taśmy. Czujnik jej nie widzi.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę i podnieś głowicę.
+2. Rolkę taśmy i pustą gilzę wsuń na trzpienie, aż do samej ścianki.
+3. Przeciągnij taśmę pod głowicą, tuż przy ściance. Tylko tam widzi ją czujnik.
+4. Nawiń taśmę na gilzę i zrób kilka obrotów.
+5. Opuść dźwignię, aż zablokuje głowicę, i naciśnij PAUSE.
+
+Nie pomaga? Skalibruj drukarkę:
+1. Przytrzymaj PAUSE i CANCEL przez 2 sekundy. Na ekranie pojawi się LOAD BACKING / REMOVE RIBBON.
+2. Zdejmij kilka etykiet i wsuń w czujnik sam podkład. Wyjmij taśmę barwiącą.
+3. Zamknij głowicę i naciśnij PAUSE.
+4. Wsuń w czujnik etykietę, załóż taśmę z powrotem, zamknij głowicę i jeszcze raz naciśnij PAUSE.
+
+Masz etykiety termiczne? Drukują bez taśmy. W ustawieniach (PRINT METHOD) wybierz druk termiczny.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Błąd wraca? Czujnik taśmy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka nie widzi taśmy
+0:11 Jak założyć taśmę barwiącą
+0:31 Kalibracja
+0:46 Etykiety termiczne
+0:56 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT230 #drukarkaetykiet

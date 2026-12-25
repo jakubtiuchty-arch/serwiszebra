@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,982
+Czy twoja Zebra ZT220 świeci naraz na czerwono i na żółto?
+
+2
+00:00:04,800 --> 00:00:08,174
+Czerwony STATUS i żółta PAUSE znaczą: głowica jest otwarta.
+
+3
+00:00:08,224 --> 00:00:10,902
+Dopóki nie zamknie się do końca, drukarka stoi.
+
+4
+00:00:11,800 --> 00:00:14,163
+Otwórz pokrywę i obróć dźwignię do góry.
+
+5
+00:00:14,213 --> 00:00:16,094
+Uważaj, głowica może być gorąca.
+
+6
+00:00:16,800 --> 00:00:18,680
+Sprawdź, czy nic pod nią nie leży.
+
+7
+00:00:18,730 --> 00:00:20,950
+Wyjmij pogięte etykiety i wygładź taśmę.
+
+8
+00:00:21,800 --> 00:00:24,219
+Teraz obróć dźwignię w dół, do samego końca.
+
+9
+00:00:24,269 --> 00:00:25,454
+Ma zablokować głowicę.
+
+10
+00:00:26,300 --> 00:00:27,466
+STATUS jest zielony?
+
+11
+00:00:27,516 --> 00:00:29,290
+Naciśnij PAUSE i drukuj dalej.
+
+12
+00:00:30,300 --> 00:00:31,584
+Masz drukarkę z gilotyną?
+
+13
+00:00:31,634 --> 00:00:34,146
+Te same diody świecą też, gdy zatnie się ostrze.
+
+14
+00:00:34,800 --> 00:00:35,366
+Dalej nic?
+
+15
+00:00:35,416 --> 00:00:37,706
+Nie działa czujnik zamknięcia głowicy.
+
+16
+00:00:37,756 --> 00:00:39,062
+To naprawa w serwisie.
+
+17
+00:00:39,112 --> 00:00:41,156
+Zgłoś drukarkę na serwis-zebry.pl.
+
+18
+00:00:41,206 --> 00:00:42,326
+Link masz w opisie.

@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:03,406
+Czy twojej drukarki Zebra ZT220 nie widać w sieci?
+
+2
+00:00:04,300 --> 00:00:06,515
+Spójrz na ostatnią diodę, NETWORK.
+
+3
+00:00:06,565 --> 00:00:07,248
+Nie świeci?
+
+4
+00:00:07,298 --> 00:00:08,914
+Drukarka nie czuje kabla.
+
+5
+00:00:09,800 --> 00:00:13,457
+Wciśnij kabel z obu stron: w gniazdo z tyłu drukarki i w router.
+
+6
+00:00:13,507 --> 00:00:15,774
+Spróbuj też innego kabla i innego portu.
+
+7
+00:00:16,800 --> 00:00:18,367
+NETWORK świeci na czerwono?
+
+8
+00:00:18,417 --> 00:00:20,462
+Kabel jest, ale sieć nie odpowiada.
+
+9
+00:00:21,300 --> 00:00:22,135
+Sprawdź adres.
+
+10
+00:00:22,185 --> 00:00:24,980
+Przytrzymaj FEED i CANCEL przez dwie sekundy.
+
+11
+00:00:25,030 --> 00:00:27,130
+Zobaczysz go na drugiej etykiecie.
+
+12
+00:00:27,800 --> 00:00:28,491
+Same zera?
+
+13
+00:00:28,541 --> 00:00:29,529
+Zresetuj sieć.
+
+14
+00:00:29,579 --> 00:00:33,606
+Wyłącz drukarkę, przytrzymaj CANCEL i PAUSE i włącz ją.
+
+15
+00:00:34,300 --> 00:00:35,860
+Potrzebujesz stałego adresu?
+
+16
+00:00:35,910 --> 00:00:38,448
+Ustawisz go programem Zebry, przez kabel USB.
+
+17
+00:00:38,498 --> 00:00:40,346
+Dane poda ci administrator sieci.
+
+18
+00:00:41,300 --> 00:00:44,670
+NETWORK świeci na zielono albo na żółto i jest adres?
+
+19
+00:00:44,720 --> 00:00:45,122
+Gotowe.
+
+20
+00:00:45,800 --> 00:00:46,393
+Dalej nic?
+
+21
+00:00:46,443 --> 00:00:48,645
+Karta sieciowa może być uszkodzona.
+
+22
+00:00:48,695 --> 00:00:50,832
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:50,882 --> 00:00:52,054
+Link masz w opisie.

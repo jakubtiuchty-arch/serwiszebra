@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,054
+Czy twoja Zebra ZT230 drukuje blado, a kody ledwo widać?
+
+2
+00:00:04,800 --> 00:00:05,920
+Zacznij od głowicy.
+
+3
+00:00:05,970 --> 00:00:09,678
+Otwórz pokrywę, podnieś głowicę i wyjmij taśmę oraz etykiety.
+
+4
+00:00:10,300 --> 00:00:11,569
+Dotknij metalowej ramy.
+
+5
+00:00:11,619 --> 00:00:15,410
+Potem patyczkiem z alkoholem izopropylowym przetrzyj brązowy pasek,
+
+6
+00:00:15,460 --> 00:00:16,442
+od końca do końca.
+
+7
+00:00:17,300 --> 00:00:19,490
+Wyczyść też wałek, obracając go ręką.
+
+8
+00:00:19,540 --> 00:00:21,306
+Poczekaj, aż alkohol odparuje.
+
+9
+00:00:22,300 --> 00:00:22,936
+Dalej blado?
+
+10
+00:00:22,986 --> 00:00:26,137
+Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia.
+
+11
+00:00:26,187 --> 00:00:28,195
+Podnieś zaczernienie o kilka kroków.
+
+12
+00:00:28,245 --> 00:00:30,138
+Skala jest od zera do trzydziestu.
+
+13
+00:00:30,800 --> 00:00:31,754
+Zwolnij też druk.
+
+14
+00:00:31,804 --> 00:00:33,998
+Im wolniej, tym głowica lepiej grzeje.
+
+15
+00:00:34,800 --> 00:00:36,119
+Sprawdź taśmę barwiącą.
+
+16
+00:00:36,169 --> 00:00:37,547
+Musi pasować do etykiet.
+
+17
+00:00:37,597 --> 00:00:40,166
+Inna farba trzyma się papieru, a inna folii.
+
+18
+00:00:40,800 --> 00:00:42,124
+Kreski są czarne i równe?
+
+19
+00:00:42,174 --> 00:00:42,509
+Gotowe.
+
+20
+00:00:42,559 --> 00:00:45,862
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+21
+00:00:46,800 --> 00:00:47,590
+Dalej blado?
+
+22
+00:00:47,640 --> 00:00:49,271
+Głowica może być zużyta.
+
+23
+00:00:49,321 --> 00:00:51,652
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:51,702 --> 00:00:52,982
+Link masz w opisie.

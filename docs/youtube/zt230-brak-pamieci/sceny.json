@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 pokazuje komunikat „Out Of Memory”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          4.04,
+          4.88
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 4.112,
+      "do": 4.5
+    },
+    {
+      "tekst": "Drukarce zabrakło pamięci. Drugi wiersz mówi, czego nie zapisała: grafiki, formatu albo obrazu etykiety.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 11.528,
+      "do": 12.0
+    },
+    {
+      "tekst": "Sprawdź szerokość druku. Fabrycznie obejmuje całą głowicę i zajmuje pamięć na próżno.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 17.028,
+      "do": 17.5
+    },
+    {
+      "tekst": "Naciśnij lewy przycisk pod ekranem i wejdź w ustawienia. Znajdź szerokość druku.",
+      "od": 17.5,
+      "tekstOd": 17.8,
+      "tekstDo": 22.128,
+      "do": 22.5
+    },
+    {
+      "tekst": "Podaje się ją w punktach. W wersji 203 dpi osiem punktów to jeden milimetr. Etykieta szeroka na 5 centymetrów to 400 punktów.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 31.08,
+      "do": 31.5
+    },
+    {
+      "tekst": "Odchudź też projekt etykiety: mniej dużych grafik i czcionek.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 35.144,
+      "do": 35.5
+    },
+    {
+      "tekst": "Sprawdź, czy program nie zapisuje danych w pamięci, której drukarka nie ma.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 39.144,
+      "do": 39.5
+    },
+    {
+      "tekst": "Wyślij etykietę jeszcze raz. Komunikat zniknął? Gotowe.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 43.064,
+      "do": 43.5
+    },
+    {
+      "tekst": "Komunikat wraca? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 48.432,
+      "do": 53.5
+    }
+  ],
+  "koniec": 53.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

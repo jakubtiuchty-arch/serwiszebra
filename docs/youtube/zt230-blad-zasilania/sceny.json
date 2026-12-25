@@ -1,0 +1,82 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZT230 pokazuje komunikat „Error Condition Power Supply”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          3.92,
+          5.687
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 4.993,
+      "do": 5.5
+    },
+    {
+      "tekst": "To znaczy: błąd zasilania. Zasilacz jest w środku drukarki i daje prąd wszystkim jej częściom.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 11.096,
+      "do": 11.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i wyjmij kabel z gniazdka. Poczekaj pięć sekund i podłącz go z powrotem.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.584,
+      "do": 17.0
+    },
+    {
+      "tekst": "Błąd wraca? Podłącz drukarkę do innego gniazdka, prosto do ściany, bez listwy i przedłużacza.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 22.468,
+      "do": 23.0
+    },
+    {
+      "tekst": "Potem spróbuj innego kabla zasilającego.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 25.556,
+      "do": 26.0
+    },
+    {
+      "tekst": "Drukarka jest gorąca? Zostaw wolne miejsce z każdej strony i nic pod nią nie podkładaj.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.9,
+      "do": 31.5
+    },
+    {
+      "tekst": "Pomaga też nowsze oprogramowanie. Program do wgrywania znajdziesz na naszej stronie, w zakładce Sterowniki.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.888,
+      "do": 37.5
+    },
+    {
+      "tekst": "Na ekranie jest „Printer Ready”? Gotowe.",
+      "od": 37.5,
+      "wolno": [
+        [
+          1.86,
+          2.8
+        ]
+      ],
+      "tekstOd": 37.8,
+      "tekstDo": 40.876,
+      "do": 41.5
+    },
+    {
+      "tekst": "Błąd zostaje? Zasilacz trzeba wymienić. Nie otwieraj go, bo w środku jest wysokie napięcie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 50.416,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

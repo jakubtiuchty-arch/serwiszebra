@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZT220 nie włącza się i nie świeci żadna dioda? Zacznij od prądu.
+
+Co zrobić po kolei:
+1. Sprawdź przełącznik z tyłu drukarki. Kreska znaczy: włączona. Kółko: wyłączona.
+2. Wyłącz drukarkę i wyjmij kabel z obu stron. Wciśnij go do końca: najpierw w drukarkę, potem w gniazdko.
+3. Podłącz do gniazdka coś, co na pewno działa.
+4. Omiń listwę i przedłużacz. Spróbuj też innego kabla.
+5. Włącz drukarkę.
+
+⚠️ Nie otwieraj elektroniki, bo w środku jest wysokie napięcie.
+
+Dalej nic? Mógł zepsuć się zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZT220 i ZT230:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zt220-zt230-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka się nie włącza
+0:19 Gniazdko, listwa i drugi kabel
+0:31 Włączenie
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZT220 #drukarkaetykiet

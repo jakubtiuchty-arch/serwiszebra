@@ -7,7 +7,8 @@ import { wysun } from './Docisk'
 import type { StanEkranu } from './ekrany'
 import { CZERW, IOQ, KOL, Napis, PlanszaKoncowa, SPR, bieg, glosnoscMuzyki, jasno, lerp3, lot, type Dane, type Dzw, type Kl, type Slowa, type Zt231Props } from './Film'
 import { Podpis, type Znak } from './Kreski'
-import { ZL } from './dodatki'
+import { zlacza } from './dodatki'
+import { GUZ200, KLAW230, LED200, PAR200 } from './obudowa200'
 import { CZERWONY, CZUJ, DROGA, ET_X, SKOK, S_CZUJ, WALEK, ZIELONY, tor, torKalki, zP, type Drukarka, type Ikona, type Rodzaj, type Wersja } from './model'
 import { Plotno, useZasoby, type Poza } from './Zasoby'
 
@@ -24,9 +25,15 @@ export const NAZ: Ikona[] = ['status', 'pause', 'data', 'supplies', 'network']
 export const CZ: V3 = [CZUJ.x, CZUJ.y, CZUJ.z]
 
 /** położenie diod, przycisków i ekranu w obu modelach */
-export type Sprzet = { w: Wersja; z111: boolean; LED: (i: number) => V3; GUZ: (i: number) => V3; pol: [number, number]; EKR: V3 }
+export type Sprzet = { w: Wersja; z111: boolean; LED: (i: number) => V3; GUZ: (i: number) => V3; pol: [number, number]; /** połowa rozmiaru przycisku i, gdy przyciski mają różne wielkości */ POL?: (i: number) => [number, number]; EKR: V3 }
 export const sprzet = (w: Wersja): Sprzet => {
   const z111 = w === 'ZT111'
+  if (w === 'ZT220' || w === 'ZT230') {
+    const z = PAR200[w].zGora
+    const led = LED200(w)
+    const guz = [...GUZ200(w), ...(w === 'ZT230' ? KLAW230() : [])]
+    return { w, z111, LED: (i) => [led[i][0], led[i][1], z(led[i][1]) + 0.05], GUZ: (i) => [guz[i].s[0], guz[i].s[1], z(guz[i].s[1]) + 0.12], pol: guz[1].pol, POL: (i) => guz[i].pol, EKR: [-8.065, 23.62, z(23.62) + 0.1] }
+  }
   const IX = z111 ? [-10.78, -9.58, -8.4, -7.23, -5.92] : [-10.81, -9.6, -8.42, -7.2, -5.82]
   const PRZ = z111 ? [-10.48, -8.44, -6.42] : [-10.32, -8.32, -6.32]
   const iy = z111 ? 25.63 : 25.93
@@ -97,7 +104,7 @@ export const haslo = (q: Haslo) => {
     const bokC = c.cel[0] * bok[0] + c.cel[2] * bok[2]
     return { poz: [f[0] * gl + bok[0] * bokC, dol + h / 2 + 0.3 * (gorny - dol - h), f[2] * gl + bok[2] * bokC] as V3, h, a, w: r * h }
   }
-  return (d: Drukarka, c: Kadr, kryc: number, kol: string, o: { dy?: number; sk?: number } = {}) => {
+  const rysuj = (d: Drukarka, c: Kadr, kryc: number, kol: string, o: { dy?: number; sk?: number } = {}) => {
     u ??= licz(d)
     if (kryc <= 0.003) return
     const { dy = 0, sk = 1 } = o
@@ -112,6 +119,8 @@ export const haslo = (q: Haslo) => {
       }
     d.haslo(q.tx, [u.poz[0], u.poz[1] + dy, u.poz[2]], h, u.a, kol, kryc * k(m, 0.012, 0.03, (x) => x))
   }
+  /** środek wersalików, ich wysokość i obrót słowa (gdy coś ma się w nie ułożyć) */
+  return Object.assign(rysuj, { miejsce: (d: Drukarka) => (u ??= licz(d)) })
 }
 /** słowo widoczne od a do b: wchodzi w 0,14 s, wychodzi w 0,12 s */
 export const oknoSlowa = (t: number, a: number, b: number) => k(t, a, a + 0.14) * (1 - k(t, b - 0.12, b))
@@ -164,8 +173,8 @@ export const tylkoPustka = (d: Drukarka) => {
 /** Nawlekanie taśmy barwiącej: rolka i gilza na trzpienie, taśma pod głowicą i na gilzę, napięcie, zamknięcie głowicy. Chwile w sekundach. */
 export type Nawlekanie = { rol: number; gil: number; sci: number; pce: number; pod: number; gora: number; naw: number; obr: number; nap: number; opu: number; zab: number }
 export const NAW_KAT = 0.36
-export const nawlekanie = (K: Nawlekanie) => {
-  const TO = torKalki(3.5, 1.62, NAW_KAT)
+export const nawlekanie = (K: Nawlekanie, wersja: Wersja = 'ZT231') => {
+  const TO = torKalki(3.5, 1.62, NAW_KAT, wersja)
   const Z: [number, number][] = [[K.pce - 0.1, -0.6], [K.pce + 0.14, 1.5], [K.pod - 0.06, 12.5], [K.pod + 0.3, TO.druk + 1.4], [K.gora, TO.L - 1.5], [K.naw + 0.16, TO.L + 7]]
   const surowe = (t: number) => {
     if (t <= Z[0][0]) return Z[0][1]
@@ -245,9 +254,23 @@ export const czyscWalek = (d: Drukarka, t: number, a: number, b: number) => {
 
 /** diody po włączeniu zasilania (dt = sekundy od włączenia): STATUS zielony, pozostałe przez 2 s żółte */
 export const poWlaczeniu = (dt: number): St[] => (dt < 0.12 ? [null, null, null, null, null] : dt < 2 ? ['g', 'y', 'y', 'y', 'y'] : ['g', null, null, null, null])
+/** ZT220 i ZT230 po włączeniu: świecą wszystkie diody, po ok. 2 s pierwsza na chwilę gaśnie, na końcu zostaje zielony STATUS */
+export const poWlaczeniu200 = (dt: number): St[] => (dt < 0.12 ? [null, null, null, null, null] : dt < 2 ? ['g', 'y', 'y', 'y', 'y'] : dt < 2.35 ? [null, 'y', 'y', 'y', 'y'] : dt < 2.7 ? [null, null, null, null, null] : ['g', null, null, null, null])
 /** ekran ZT231 po włączeniu: logo, potem ekran główny */
-export const ekranPoWlaczeniu = (d: Drukarka, dt: number) => (dt < 0.35 ? d.pokaz(null, 0) : dt < 2.6 ? d.pokaz({ e: 'logo', p: clamp01((dt - 0.4) / 2) }) : d.pokaz({ e: 'home', stan: 'idle' }))
+export const ekranPoWlaczeniu = (d: Drukarka, dt: number) => d.wersja === 'ZT230' ? d.lcd(dt < 0.35 ? null : dt < 2.6 ? { logo: true } : {}) : (dt < 0.35 ? d.pokaz(null, 0) : dt < 2.6 ? d.pokaz({ e: 'logo', p: clamp01((dt - 0.4) / 2) }) : d.pokaz({ e: 'home', stan: 'idle' }))
 
+/** trzy kadry panelu ZT220 / ZT230 w połowie ekranu: od diod po przyciski; srX = środek trzymanych przycisków */
+const kadryPanelu = (H: Sprzet, srX: number): Omit<Kl, 't'>[] => {
+  const [L, G] = [H.LED(0), H.GUZ(0)]
+  const cel: V3 = [-8.05, (L[1] + G[1]) / 2 - 0.1, (L[2] + G[2]) / 2]
+  // cały panel (8,4 cm) musi się zmieścić w połowie szerokości kadru
+  const D = Math.max(L[1] - G[1] + 3.4, (8.4 * 1080) / 960) / (2 * Math.tan((14 * Math.PI) / 180))
+  return [
+    { az: -14, el: 6, d: D * 1.16, cel, fov: 28 },
+    { az: -4, el: 5, d: D, cel: [lerp(cel[0], srX, 0.3), cel[1], cel[2]], fov: 28 },
+    { az: 5, el: 5, d: D * 1.03, cel, fov: 28 },
+  ]
+}
 /**
  * Włączanie z przytrzymanym przyciskiem. Kadr dzieli się na dwoje: z lewej przełącznik z tyłu drukarki, z prawej panel.
  * wyl = wyłączenie, hold = wciśnięcie przycisków guz (0 PAUSE, 1 FEED, 2 CANCEL), wl = włączenie, pusc = puszczenie.
@@ -256,7 +279,8 @@ export const ekranPoWlaczeniu = (d: Drukarka, dt: number) => (dt < 0.35 ? d.poka
 export const startPrzyciskiem = (B: Budowa, q: { a: number; b: number; wyl: number; hold: number; wl: number; pusc: number; guz: number[]; przed?: St[]; krag?: Ujecie['krag'] }) => {
   const { a, b, wyl, hold, wl, pusc, guz, przed = ['g', null, null, null, null] } = q
   const { H } = B
-  const W = ZL.wlacznik
+  const W = zlacza(H.w).wlacznik
+  const Z200 = H.w === 'ZT220' || H.w === 'ZT230'
   const X = (t: number) => lerp(0, 960, k(t, a, a + 0.4) * (1 - k(t, b - 0.34, b, IOQ)))
   const kT: Kl[] = [
     { t: a, az: -146, el: 9, d: 30, cel: [W[0], W[1], W[2]], fov: 28 },
@@ -265,7 +289,9 @@ export const startPrzyciskiem = (B: Budowa, q: { a: number; b: number; wyl: numb
     { t: b, az: -164, el: 6, d: 19, cel: [W[0], W[1], W[2]], fov: 28 },
   ]
   const srX = guz.reduce((s, i) => s + H.GUZ(i)[0], 0) / guz.length
-  const kP: Kl[] = H.z111
+  const kP: Kl[] = Z200
+    ? kadryPanelu(H, srX).map((q, i) => ({ t: [a, hold, b][i], ...q }))
+    : H.z111
     ? [
         { t: a, az: -12, el: 6, d: 25, cel: [-8.4, 23.6, 20.6], fov: 28 },
         { t: hold, az: -3, el: 5, d: 21, cel: [lerp(-8.4, srX, 0.3), 23.6, 20.6], fov: 28 },
@@ -278,7 +304,7 @@ export const startPrzyciskiem = (B: Budowa, q: { a: number; b: number; wyl: numb
       ]
   const gora: Poza = (d, t) => {
     const c = wBok(lot(t, kP), 0.25 * (X(t) / 960))
-    const st = t < wyl ? przed : t < wl ? [null, null, null, null, null] : poWlaczeniu(t - wl)
+    const st = t < wyl ? przed : t < wl ? [null, null, null, null, null] : (Z200 ? poWlaczeniu200 : poWlaczeniu)(t - wl)
     panel(d, st as St[])
     if (t >= wyl) ekranPoWlaczeniu(d, t - wl)
     for (const i of guz) d.wcisnij(i, trzymaj(t, hold, pusc))
@@ -577,8 +603,9 @@ const Licz: React.FC<{ z: Cyfry; t: number; kadr: Kadr; H: Sprzet }> = ({ z, t, 
 const Obrys: React.FC<{ z: Ramka; t: number; kadr: Kadr; H: Sprzet }> = ({ z: { i, od, doo }, t, kadr, H }) => {
   const [gx, gy, gz] = H.GUZ(i)
   const [cx, cy] = naEkran(kadr, [gx, gy, gz])
-  const [x2] = naEkran(kadr, [gx + H.pol[0], gy, gz])
-  const [, y2] = naEkran(kadr, [gx, gy + H.pol[1], gz])
+  const pol = H.POL?.(i) ?? H.pol
+  const [x2] = naEkran(kadr, [gx + pol[0], gy, gz])
+  const [, y2] = naEkran(kadr, [gx, gy + pol[1], gz])
   const sk = lerp(1.22, 1, k(t, od - 0.1, od + 0.16, OUT)) * (1 + 0.1 * k(t, doo, doo + 0.26, OUT))
   const a = Math.abs(x2 - cx) * sk
   const b = Math.abs(y2 - cy) * sk
@@ -603,12 +630,12 @@ const glosnoscEfektow = (t: number, dane: Dane) => {
 }
 
 /** Składa film z choreografii. Warstwy: ostatnia scena na liście U leży na wierzchu. */
-export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec): React.FC<Zt231Props> => {
+export const utworzFilm = (wersja: Wersja, film: (B: Budowa) => Koniec, okna: string[] = []): React.FC<Zt231Props> => {
   const H = sprzet(wersja)
   return ({ dane, slowa, katalog, probki = 20, skala = 1, tylkoDzwiek = false }) => {
     const frame = useCurrentFrame()
     const { fps, width: w, height: h } = useVideoConfig()
-    const plan = useZasoby(wersja)
+    const plan = useZasoby(wersja, okna.join(','))
     const t = frame / fps
     const { B, kon } = useMemo(() => {
       const T: Tf = (scena, slowo, n = 1) => {

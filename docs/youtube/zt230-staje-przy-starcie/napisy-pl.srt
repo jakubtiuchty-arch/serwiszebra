@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,998
+Czy twoja Zebra ZT230 zatrzymuje się przy starcie i na ekranie zostaje logo Zebry?
+
+2
+00:00:05,800 --> 00:00:11,254
+Winne bywa stare oprogramowanie drukarki: wersja 72.18.4 albo wcześniejsza.
+
+3
+00:00:12,300 --> 00:00:15,266
+Wyłącz drukarkę, poczekaj chwilę i włącz ją jeszcze raz.
+
+4
+00:00:16,300 --> 00:00:16,825
+Ruszyła?
+
+5
+00:00:16,875 --> 00:00:18,839
+Nie czekaj, aż stanie znowu.
+
+6
+00:00:18,889 --> 00:00:22,650
+Wgraj nowsze oprogramowanie: 72.19.6 albo późniejsze.
+
+7
+00:00:23,300 --> 00:00:24,228
+Nie rusza wcale?
+
+8
+00:00:24,278 --> 00:00:25,450
+Jest tryb ratunkowy.
+
+9
+00:00:25,500 --> 00:00:28,690
+Podłącz drukarkę do komputera kablem USB i wyłącz ją.
+
+10
+00:00:29,300 --> 00:00:32,616
+Przytrzymaj dwa przyciski pod ekranem i włącz drukarkę.
+
+11
+00:00:32,666 --> 00:00:35,493
+Trzymaj, aż pojawi się „Download New Firmware”.
+
+12
+00:00:36,300 --> 00:00:37,894
+Teraz wyślij nowe oprogramowanie.
+
+13
+00:00:37,944 --> 00:00:41,282
+Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+14
+00:00:42,300 --> 00:00:44,410
+Nie wyłączaj drukarki, dopóki nie skończy.
+
+15
+00:00:45,300 --> 00:00:46,934
+Drukarka startuje do końca?
+
+16
+00:00:46,984 --> 00:00:47,370
+Gotowe.
+
+17
+00:00:48,300 --> 00:00:49,018
+Dalej staje?
+
+18
+00:00:49,068 --> 00:00:51,130
+Uszkodzona może być płyta główna.
+
+19
+00:00:51,180 --> 00:00:53,306
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:53,356 --> 00:00:54,522
+Link masz w opisie.

@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:03,718
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZT230?
+
+2
+00:00:04,300 --> 00:00:05,878
+Obejrzyj etykietę z bliska.
+
+3
+00:00:05,928 --> 00:00:07,868
+Kreski są grube, a litery zalane?
+
+4
+00:00:07,918 --> 00:00:09,074
+Druk jest za ciemny.
+
+5
+00:00:09,800 --> 00:00:11,829
+Kreski są poszarpane i mają dziury?
+
+6
+00:00:11,879 --> 00:00:12,958
+Druk jest za jasny.
+
+7
+00:00:13,800 --> 00:00:16,563
+Najlepsze ustawienie pokaże ci sama drukarka.
+
+8
+00:00:16,613 --> 00:00:18,814
+Wyłącz ją, przytrzymaj FEED i włącz.
+
+9
+00:00:19,800 --> 00:00:22,443
+Wydrukuje serię etykiet, od jasnych do ciemnych.
+
+10
+00:00:22,493 --> 00:00:24,238
+Zeskanuj je i wybierz najlepszą.
+
+11
+00:00:24,800 --> 00:00:27,238
+Na etykiecie jest poprawka, na przykład plus dwa.
+
+12
+00:00:27,288 --> 00:00:29,878
+O tyle zmień zaczernienie w ustawieniach na ekranie.
+
+13
+00:00:30,800 --> 00:00:34,638
+Zostaw też puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
+
+14
+00:00:35,300 --> 00:00:36,485
+Skaner czyta kod?
+
+15
+00:00:36,535 --> 00:00:36,994
+Gotowe.
+
+16
+00:00:37,800 --> 00:00:39,400
+Kod dalej się nie skanuje?
+
+17
+00:00:39,450 --> 00:00:40,923
+Głowica może być zużyta.
+
+18
+00:00:40,973 --> 00:00:43,080
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:43,130 --> 00:00:44,286
+Link masz w opisie.

@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy ekran twojej drukarki Zebra ZT230 jest w języku, którego nie rozumiesz?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.576,
+      "do": 5.0
+    },
+    {
+      "tekst": "Ktoś zmienił język w menu albo zrobił to program z komputera.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.476,
+      "do": 9.0
+    },
+    {
+      "tekst": "Naciśnij lewy przycisk pod ekranem. Otworzy się menu z ikonami.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 12.796,
+      "do": 13.0
+    },
+    {
+      "tekst": "Strzałkami przejdź na ikonę języka i naciśnij OK.",
+      "od": 13.0,
+      "tekstOd": 13.3,
+      "tekstDo": 16.22,
+      "do": 16.5
+    },
+    {
+      "tekst": "Strzałkami w górę i w dół przewijaj języki. Każdy jest zapisany po swojemu, więc łatwo znajdziesz ten, który znasz.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 22.752,
+      "do": 23.0
+    },
+    {
+      "tekst": "Polskiego nie ma na liście. Najwygodniejszy będzie angielski.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 26.364,
+      "do": 27.0
+    },
+    {
+      "tekst": "Drukarka zapisze wybór od razu. Lewym przyciskiem wrócisz na ekran główny.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 31.332,
+      "do": 32.0
+    },
+    {
+      "tekst": "Na ekranie jest „Printer Ready”? Gotowe.",
+      "od": 32.0,
+      "wolno": [
+        [
+          1.95,
+          2.89
+        ]
+      ],
+      "tekstOd": 32.3,
+      "tekstDo": 35.456,
+      "do": 36.0
+    },
+    {
+      "tekst": "Język zmienia się po każdym wydruku? Usuń z projektu etykiety komendę ^KL.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 40.796,
+      "do": 41.0
+    },
+    {
+      "tekst": "Ekran nie reaguje na przyciski? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.0,
+      "tekstOd": 41.3,
+      "tekstDo": 46.556,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}
