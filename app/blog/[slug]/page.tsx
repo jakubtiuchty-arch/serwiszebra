@@ -939,7 +939,7 @@ function parseMarkdown(markdown: string): string {
             tableHtml += `<tr class="${idx % 2 === 0 ? 'bg-gray-50' : 'bg-white'}">`
             row.forEach((cell, cellIdx) => {
               const label = headers[cellIdx] || ''
-              tableHtml += `<td data-label="${label.replace(/\*\*/g, '')}" class="px-2 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm text-gray-700 border-b border-gray-100">${processInline(cell)}</td>`
+              tableHtml += `<td data-label="${label.replace(/\*\*/g, '')}" class="px-2 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm text-gray-700 border-b border-gray-100"><span>${processInline(cell)}</span></td>`
             })
             tableHtml += '</tr>'
           }
@@ -1175,7 +1175,7 @@ function parseMarkdown(markdown: string): string {
         tableHtml += `<tr class="${idx % 2 === 0 ? 'bg-gray-50' : 'bg-white'}">`
         row.forEach((cell, cellIdx) => {
           const label = headers[cellIdx] || ''
-          tableHtml += `<td data-label="${label.replace(/\*\*/g, '')}" class="px-2 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm text-gray-700 border-b border-gray-100">${processInline(cell)}</td>`
+          tableHtml += `<td data-label="${label.replace(/\*\*/g, '')}" class="px-2 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm text-gray-700 border-b border-gray-100"><span>${processInline(cell)}</span></td>`
         })
         tableHtml += '</tr>'
       }
