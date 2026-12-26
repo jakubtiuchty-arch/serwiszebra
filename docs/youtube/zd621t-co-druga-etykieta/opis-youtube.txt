@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t pomija co drugą etykietę? Drukarka nie wie, gdzie kończy się etykieta.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Ustaw czujnik, mały żółty suwak. Przy etykietach z przerwami ma stać na środku.
+2. Zamknij pokrywę, aż klikną oba zatrzaski.
+3. Skalibruj drukarkę: przytrzymaj przyciski pauzy (PAUSE) i anulowania (CANCEL) przez 2 sekundy. Drukarka wysunie kilka etykiet i zmierzy przerwy.
+4. W sterowniku ustaw etykiety z przerwami i właściwą wysokość etykiety.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka gubi koniec etykiety
+0:18 Kalibracja
+0:33 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

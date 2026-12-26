@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,782
+Czy twoja Zebra ZD620t drukuje blado, a kody ledwo widać?
+
+2
+00:00:05,800 --> 00:00:06,900
+Zacznij od głowicy.
+
+3
+00:00:06,950 --> 00:00:10,230
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+4
+00:00:10,800 --> 00:00:13,946
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+5
+00:00:13,996 --> 00:00:15,158
+Potem odczekaj minutę.
+
+6
+00:00:15,800 --> 00:00:17,854
+Czyść głowicę co pięć rolek etykiet.
+
+7
+00:00:18,800 --> 00:00:19,409
+Dalej blado?
+
+8
+00:00:19,459 --> 00:00:23,531
+W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.
+
+9
+00:00:24,300 --> 00:00:25,846
+Sprawdź też taśmę barwiącą.
+
+10
+00:00:25,896 --> 00:00:27,265
+Musi pasować do etykiet.
+
+11
+00:00:27,315 --> 00:00:29,866
+Inna farba trzyma się papieru, a inna folii.
+
+12
+00:00:30,800 --> 00:00:31,779
+Obejrzyj zasilacz.
+
+13
+00:00:31,829 --> 00:00:33,667
+Ma być ten, który był z drukarką.
+
+14
+00:00:33,717 --> 00:00:34,982
+Inny może być za słaby.
+
+15
+00:00:35,800 --> 00:00:37,107
+Kreski są czarne i równe?
+
+16
+00:00:37,157 --> 00:00:37,487
+Gotowe.
+
+17
+00:00:37,537 --> 00:00:40,798
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+18
+00:00:41,800 --> 00:00:42,562
+Dalej blado?
+
+19
+00:00:42,612 --> 00:00:44,187
+Głowica może być zużyta.
+
+20
+00:00:44,237 --> 00:00:46,488
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:46,538 --> 00:00:47,774
+Link masz w opisie.

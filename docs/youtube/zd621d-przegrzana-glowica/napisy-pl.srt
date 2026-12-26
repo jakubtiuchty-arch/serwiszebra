@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,262
+Czy twoja Zebra ZD621d stanęła w połowie pracy i świeci na żółto?
+
+2
+00:00:06,300 --> 00:00:08,855
+Na ekranie jest komunikat „Head Over Temp”.
+
+3
+00:00:08,905 --> 00:00:12,126
+Głowica jest za gorąca, więc drukarka zrobiła przerwę.
+
+4
+00:00:12,800 --> 00:00:13,717
+Nic nie wyłączaj.
+
+5
+00:00:13,767 --> 00:00:16,446
+Gdy głowica ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:17,300 --> 00:00:19,618
+Nie dotykaj teraz głowicy, bo może poparzyć.
+
+7
+00:00:20,300 --> 00:00:21,348
+Dzieje się to często?
+
+8
+00:00:21,398 --> 00:00:23,074
+Podziel duże zadania na mniejsze.
+
+9
+00:00:23,800 --> 00:00:24,980
+Odsuń drukarkę od słońca.
+
+10
+00:00:25,030 --> 00:00:27,638
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+11
+00:00:28,300 --> 00:00:30,040
+Nie podkładaj pod nią nic miękkiego.
+
+12
+00:00:30,090 --> 00:00:31,930
+Powietrze musi przechodzić pod spodem.
+
+13
+00:00:32,800 --> 00:00:35,670
+W sterowniku zmniejsz też zaczernienie i prędkość druku.
+
+14
+00:00:36,300 --> 00:00:38,079
+Pierwsza dioda znowu jest zielona?
+
+15
+00:00:38,129 --> 00:00:38,778
+Drukuj dalej.
+
+16
+00:00:39,800 --> 00:00:42,337
+Głowica jest chłodna, a komunikat wraca?
+
+17
+00:00:42,387 --> 00:00:43,242
+To już awaria.
+
+18
+00:00:43,292 --> 00:00:45,441
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:45,491 --> 00:00:46,670
+Link masz w opisie.

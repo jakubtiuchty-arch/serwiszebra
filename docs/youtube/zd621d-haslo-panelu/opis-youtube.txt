@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621d pyta na ekranie o hasło, którego nie znasz? Hasło chroni ustawienia w menu. Drukować możesz bez niego.
+
+Drukarka kupiona przed 1 sierpnia 2025 roku: wpisz hasło fabryczne 1234.
+Kupiona później: hasła fabrycznego nie ma. Ustawia się je przy pierwszym uruchomieniu.
+
+Co zrobić po kolei:
+1. Zapytaj osobę, która konfigurowała drukarkę. Hasło to cztery cyfry.
+2. Nowe hasło ustawisz w menu: system, ustawienia, hasło.
+3. Zapisz hasło w bezpiecznym miejscu.
+
+Jest też drugie hasło, do trybu chronionego. Blokuje ustawienia sieci i nie zmienisz ich z ekranu.
+
+Nikt nie zna hasła? Zgłoś drukarkę do serwisu.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Do czego jest hasło
+0:28 Zmiana hasła
+0:41 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t świeci na czerwono i pokazuje komunikat Head Open, chociaż pokrywa jest zamknięta? To znaczy: głowica jest otwarta. Bez ekranu pierwsza dioda świeci na czerwono, a druga na żółto.
+
+Co zrobić po kolei:
+1. Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz. Mają kliknąć dwa zatrzaski.
+2. Nie klika? Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+3. Sprawdź rolkę. Może mieć najwyżej 12,7 cm średnicy.
+4. Zobacz, czy taśma barwiąca i pusta gilza siedzą do końca na swoich miejscach.
+5. Zamknij pokrywę i jeszcze raz dociśnij oba rogi.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Komunikat zostaje? Zatrzask albo czujnik pokrywy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Komunikat Head Open
+0:18 Dwa zatrzaski pokrywy
+0:30 Co blokuje pokrywę
+0:42 Zamknięcie. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

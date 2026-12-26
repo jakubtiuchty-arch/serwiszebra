@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,350
+Czy ekran dotykowy w twojej drukarce Zebra ZD621d nie reaguje na palec?
+
+2
+00:00:06,300 --> 00:00:08,360
+Przetrzyj go miękką, suchą ściereczką.
+
+3
+00:00:08,410 --> 00:00:09,914
+Brud i wilgoć przeszkadzają.
+
+4
+00:00:10,800 --> 00:00:11,918
+Potem wyłącz drukarkę.
+
+5
+00:00:11,968 --> 00:00:14,518
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+6
+00:00:15,300 --> 00:00:18,266
+Włącz ją krótkim naciśnięciem i sprawdź ekran jeszcze raz.
+
+7
+00:00:19,300 --> 00:00:20,836
+Reaguje, ale obok palca?
+
+8
+00:00:20,886 --> 00:00:22,290
+Trzeba go skalibrować.
+
+9
+00:00:23,300 --> 00:00:27,090
+Wejdź w menu, potem w ustawienia systemu i wybierz kalibrację ekranu.
+
+10
+00:00:27,800 --> 00:00:28,944
+Pojawią się krzyżyki.
+
+11
+00:00:28,994 --> 00:00:30,934
+Dotknij każdego dokładnie w środku.
+
+12
+00:00:31,800 --> 00:00:33,714
+Ekran reaguje tam, gdzie dotykasz?
+
+13
+00:00:33,764 --> 00:00:34,118
+Gotowe.
+
+14
+00:00:34,800 --> 00:00:36,844
+Na czas naprawy możesz drukować dalej.
+
+15
+00:00:36,894 --> 00:00:40,206
+Przyciski obok ekranu działają osobno, a stan pokazują diody.
+
+16
+00:00:40,800 --> 00:00:42,274
+Ekran dalej nie reaguje?
+
+17
+00:00:42,324 --> 00:00:43,481
+Trzeba go wymienić.
+
+18
+00:00:43,531 --> 00:00:45,640
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:45,689 --> 00:00:46,846
+Link masz w opisie.

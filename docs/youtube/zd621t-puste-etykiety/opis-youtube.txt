@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t wysuwa etykiety, ale są całkiem puste? Zacznij od taśmy barwiącej. To z niej farba przechodzi na etykietę.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Taśma się skończyła? Nowa rolka idzie na dół, a pusta gilza na górę.
+2. Taśma jest? Połóż ją na kartce i zarysuj paznokciem. Ślad zostawia strona z farbą. Ma dotykać etykiety, a nie głowicy.
+3. W sterowniku ustaw druk termotransferowy.
+4. Masz etykiety termiczne? Wyjmij taśmę i wybierz druk termiczny.
+5. Zamknij pokrywę i wydrukuj test. Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Test też jest pusty? Nie działa głowica albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Puste etykiety
+0:21 Próba paznokciem i strona do druku
+0:36 Wydruk testowy. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

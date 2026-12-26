@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:04,950
+Czy wysyłasz etykietę do drukarki Zebra ZD621t, a nic się nie drukuje?
+
+2
+00:00:05,800 --> 00:00:07,419
+Najpierw sprawdź samą drukarkę.
+
+3
+00:00:07,469 --> 00:00:10,704
+Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
+
+4
+00:00:10,754 --> 00:00:12,373
+Wyszła etykieta z ustawieniami?
+
+5
+00:00:12,423 --> 00:00:13,558
+Drukarka jest sprawna.
+
+6
+00:00:14,300 --> 00:00:17,774
+Teraz wyślij etykietę z komputera i popatrz na trzecią diodę.
+
+7
+00:00:17,824 --> 00:00:18,640
+Nie miga wcale?
+
+8
+00:00:18,690 --> 00:00:19,738
+Dane nie docierają.
+
+9
+00:00:20,300 --> 00:00:20,959
+Sprawdź kabel.
+
+10
+00:00:21,009 --> 00:00:24,151
+W sterowniku wybierz port, do którego podłączona jest drukarka.
+
+11
+00:00:24,800 --> 00:00:26,620
+Miga na zielono, a nic nie wychodzi?
+
+12
+00:00:26,670 --> 00:00:28,854
+Drukarka dostaje dane, ale ich nie rozumie.
+
+13
+00:00:29,800 --> 00:00:30,905
+Sprawdź sterownik.
+
+14
+00:00:30,955 --> 00:00:33,406
+Ma być do twojego modelu, w wersji ZPL.
+
+15
+00:00:34,300 --> 00:00:36,250
+Dioda świeci na zielono i nie miga?
+
+16
+00:00:36,300 --> 00:00:37,793
+Wydruk urwał się w połowie.
+
+17
+00:00:37,843 --> 00:00:40,994
+Wyłącz drukarkę, włącz ją i wyślij etykietę jeszcze raz.
+
+18
+00:00:41,800 --> 00:00:42,796
+Etykieta wyszła?
+
+19
+00:00:42,846 --> 00:00:43,254
+Gotowe.
+
+20
+00:00:44,300 --> 00:00:44,891
+Dalej nic?
+
+21
+00:00:44,941 --> 00:00:47,778
+Uszkodzone może być gniazdo albo elektronika.
+
+22
+00:00:47,828 --> 00:00:49,959
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:50,009 --> 00:00:51,178
+Link masz w opisie.

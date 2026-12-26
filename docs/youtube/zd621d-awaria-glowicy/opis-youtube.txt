@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra ZD621d dwie diody migają naraz na czerwono? To znaczy: drukarka sama wyłączyła głowicę, bo jest mocno przegrzana albo zepsuło się jej zasilanie.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Poczekaj, aż wszystko zgaśnie.
+2. Daj drukarce kilka minut, żeby ostygła.
+3. Włącz ją krótkim naciśnięciem.
+4. Pierwsza dioda świeci na zielono? Wydrukuj jedną etykietę na próbę.
+
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+⚠️ Nie dotykaj głowicy, bo może poparzyć.
+
+Te same diody wracają? Głowicy nie naprawisz samodzielnie. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dwie diody migają na czerwono
+0:17 Wyłączenie i ostygnięcie
+0:36 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

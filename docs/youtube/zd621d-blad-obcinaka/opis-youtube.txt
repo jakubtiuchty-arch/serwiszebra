@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621d z obcinakiem świeci na czerwono i pokazuje komunikat Cutter Error? Nóż stanął w połowie drogi. Zatrzymała go etykieta, klej albo coś obcego.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Poczekaj, aż drukarka całkiem się wyłączy.
+2. Włącz ją krótkim naciśnięciem. Nóż sprawdzi, czy droga jest wolna.
+3. Pierwsza dioda świeci na zielono? Wydrukuj i utnij jedną etykietę na próbę.
+
+⚠️ Nie wkładaj do szczeliny palców, patyczka ani śrubokręta. Nie używaj alkoholu, bo zniszczy powłokę noża.
+
+Nóż ma ciąć w przerwie między etykietami, a każdy odcinek ma mieć co najmniej 2,5 cm.
+
+Błąd wraca? W środku nie ma części, które wymienisz samodzielnie. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Nóż stanął w połowie drogi
+0:17 Wyłączenie i ponowny start
+0:27 Czego nie wkładać do obcinaka
+0:38 Gdzie ma ciąć nóż. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:05,382
+Czy komputer nie widzi twojej drukarki Zebra ZD621t, podłączonej kablem USB?
+
+2
+00:00:06,300 --> 00:00:07,224
+Zacznij od kabla.
+
+3
+00:00:07,274 --> 00:00:10,490
+Wciśnij go do końca z obu stron: w drukarkę i w komputer.
+
+4
+00:00:11,300 --> 00:00:13,521
+Omiń rozgałęziacz i spróbuj innego kabla.
+
+5
+00:00:13,571 --> 00:00:15,570
+Najlepiej krótkiego, do dwóch metrów.
+
+6
+00:00:16,300 --> 00:00:16,857
+Dalej nic?
+
+7
+00:00:16,907 --> 00:00:18,133
+Winny bywa sterownik.
+
+8
+00:00:18,183 --> 00:00:21,594
+Ważna jest kolejność: najpierw sterownik, potem drukarka.
+
+9
+00:00:22,300 --> 00:00:24,554
+Wyłącz drukarkę i odłącz kabel USB.
+
+10
+00:00:25,300 --> 00:00:27,502
+Zainstaluj na komputerze program Zebra Setup Utilities.
+
+11
+00:00:27,552 --> 00:00:29,754
+Znajdziesz go na naszej stronie, w zakładce Sterowniki.
+
+12
+00:00:30,800 --> 00:00:32,732
+Teraz podłącz kabel i włącz drukarkę.
+
+13
+00:00:32,782 --> 00:00:34,606
+Powinna sama pojawić się na liście.
+
+14
+00:00:35,300 --> 00:00:35,938
+Nie ma jej?
+
+15
+00:00:35,988 --> 00:00:38,063
+Kliknij instalację nowej drukarki.
+
+16
+00:00:38,113 --> 00:00:39,938
+Wybierz swój model i port USB.
+
+17
+00:00:40,800 --> 00:00:42,288
+Wydrukuj etykietę testową.
+
+18
+00:00:42,338 --> 00:00:43,412
+Miga trzecia dioda?
+
+19
+00:00:43,462 --> 00:00:44,950
+Dane dochodzą do drukarki.
+
+20
+00:00:45,800 --> 00:00:46,819
+Etykieta wyszła?
+
+21
+00:00:46,869 --> 00:00:47,286
+Gotowe.
+
+22
+00:00:48,300 --> 00:00:49,920
+Komputer dalej jej nie widzi?
+
+23
+00:00:49,970 --> 00:00:52,166
+Uszkodzone może być gniazdo w drukarce.
+
+24
+00:00:52,216 --> 00:00:54,124
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:54,174 --> 00:00:55,218
+Link masz w opisie.

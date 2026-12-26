@@ -1,0 +1,31 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620t nie włącza się i nie świeci żadna dioda? Zacznij od zasilacza.
+
+Co zrobić po kolei:
+1. Wciśnij do końca oba kable zasilacza: do gniazdka i do drukarki.
+2. Sprawdź zieloną diodę na zasilaczu. Świeci: prąd dochodzi.
+3. Nie świeci? Omiń listwę i przedłużacz. Podłącz zasilacz prosto do ściany, najlepiej do innego gniazdka.
+4. Użyj zasilacza, który był z drukarką.
+5. Naciśnij przycisk zasilania i trzymaj, aż zaświecą się diody.
+
+Masz podstawę z akumulatorem? Podłącz do niej zasilacz. Na pustym akumulatorze drukarka nie ruszy.
+
+⚠️ Nie otwieraj zasilacza ani elektroniki.
+
+Dalej nic? Uszkodzony może być zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Zasilacz i kable
+0:12 Dioda na zasilaczu, inne gniazdko
+0:26 Włączenie i akumulator
+0:40 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

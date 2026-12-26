@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,414
+Czy twoja Zebra ZD621d pomija co drugą etykietę?
+
+2
+00:00:05,300 --> 00:00:07,479
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,529 --> 00:00:08,594
+Trzeba jej to pokazać.
+
+4
+00:00:09,300 --> 00:00:12,154
+Otwórz pokrywę i znajdź czujnik, mały żółty suwak.
+
+5
+00:00:12,204 --> 00:00:14,826
+Przy etykietach z przerwami ma stać na środku.
+
+6
+00:00:15,800 --> 00:00:18,094
+Zamknij pokrywę, aż klikną oba zatrzaski.
+
+7
+00:00:18,800 --> 00:00:21,694
+Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.
+
+8
+00:00:22,300 --> 00:00:25,322
+Drukarka wysuwa kilka etykiet i mierzy przerwy między nimi.
+
+9
+00:00:26,300 --> 00:00:27,198
+Sprawdź sterownik.
+
+10
+00:00:27,248 --> 00:00:30,042
+Mają być ustawione etykiety z przerwami, a nie ciągłe.
+
+11
+00:00:30,800 --> 00:00:33,230
+Wysokość etykiety też ma być taka jak na rolce.
+
+12
+00:00:33,800 --> 00:00:35,654
+Każda etykieta jest zadrukowana?
+
+13
+00:00:35,704 --> 00:00:36,070
+Gotowe.
+
+14
+00:00:36,800 --> 00:00:37,567
+Dalej pomija?
+
+15
+00:00:37,617 --> 00:00:39,325
+Czujnik może być uszkodzony.
+
+16
+00:00:39,375 --> 00:00:41,461
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:41,511 --> 00:00:42,654
+Link masz w opisie.

@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:06,107
+Czy twoja Zebra ZD620t z obcinakiem świeci na czerwono i pokazuje komunikat „Cut
+
+2
+00:00:06,157 --> 00:00:06,646
+Error”?
+
+3
+00:00:07,300 --> 00:00:08,999
+Nóż stanął w połowie drogi.
+
+4
+00:00:09,049 --> 00:00:11,914
+Zatrzymała go etykieta, klej albo coś obcego.
+
+5
+00:00:12,800 --> 00:00:13,568
+Nie masz ekranu?
+
+6
+00:00:13,618 --> 00:00:15,918
+Wtedy na czerwono świeci tylko pierwsza dioda.
+
+7
+00:00:16,800 --> 00:00:19,214
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+8
+00:00:19,264 --> 00:00:21,326
+Poczekaj, aż drukarka całkiem się wyłączy.
+
+9
+00:00:22,300 --> 00:00:23,893
+Włącz ją krótkim naciśnięciem.
+
+10
+00:00:23,943 --> 00:00:25,810
+Nóż sprawdzi, czy droga jest wolna.
+
+11
+00:00:26,800 --> 00:00:29,851
+Nie wkładaj do szczeliny palców, patyczka ani śrubokręta.
+
+12
+00:00:29,901 --> 00:00:32,190
+Alkoholu też nie, bo zniszczy powłokę noża.
+
+13
+00:00:32,800 --> 00:00:34,541
+Pierwsza dioda świeci na zielono?
+
+14
+00:00:34,591 --> 00:00:36,766
+Wydrukuj i utnij jedną etykietę na próbę.
+
+15
+00:00:37,800 --> 00:00:39,869
+Nóż ma ciąć w przerwie między etykietami.
+
+16
+00:00:39,919 --> 00:00:42,350
+Gdy tnie przez etykietę, zbiera się na nim klej.
+
+17
+00:00:43,300 --> 00:00:46,034
+Każdy odcinek ma mieć co najmniej dwa i pół centymetra.
+
+18
+00:00:46,800 --> 00:00:47,445
+Błąd wraca?
+
+19
+00:00:47,495 --> 00:00:50,225
+W środku nie ma części, które wymienisz sam.
+
+20
+00:00:50,275 --> 00:00:52,373
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:52,423 --> 00:00:53,574
+Link masz w opisie.

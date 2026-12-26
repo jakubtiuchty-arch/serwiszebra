@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621d po wymianie głowicy świeci na czerwono i nie drukuje? Trzy czerwone diody: głowica nie jest oryginalna. Miga tylko pierwsza: drukarka nie może odczytać, jaką ma głowicę, 203 czy 300 dpi.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Wyjmij kabel zasilania i otwórz pokrywę.
+2. Sprawdź dwie wtyczki głowicy. Każda ma być wciśnięta prosto i do samego końca.
+3. Dociśnij prawą stronę głowicy, aż złapie ją zatrzask.
+4. Sprawdź wersję głowicy. Czarny wałek to 203 dpi, szary to 300 dpi.
+5. Zamknij pokrywę, podłącz kabel i włącz drukarkę.
+
+⚠️ Nie wpinaj głowicy przy włączonej drukarce. Zwarcie może ją uszkodzić.
+
+Dalej czerwono? Uszkodzona może być głowica, jej kabel albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co pokazują czerwone diody
+0:18 Wtyczki i zatrzask głowicy
+0:39 Głowica 203 czy 300 dpi
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

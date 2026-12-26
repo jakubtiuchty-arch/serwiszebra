@@ -1,0 +1,35 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twojej drukarki Zebra ZD620t nie widać w sieci? Spójrz na ostatnią, piątą diodę.
+
+Nie świeci: drukarka nie czuje kabla.
+Świeci na czerwono: kabel jest, ale sieć nie odpowiada.
+Świeci na zielono albo na żółto: kabel działa.
+
+Co zrobić po kolei:
+1. Wciśnij kabel z obu stron, aż kliknie. Spróbuj innego kabla i innego gniazda w routerze.
+2. Sprawdź adres. Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy. Znajdziesz go na drugiej etykiecie.
+3. Same zera? W programie Zebra Setup Utilities ustaw DHCP.
+4. Dodaj drukarkę w komputerze pod tym adresem.
+
+Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda ci administrator sieci.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Sieć dalej nie działa? Karta sieciowa może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda sieci i kabel
+0:16 Kolory diody
+0:37 Ustawienia adresu
+0:48 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

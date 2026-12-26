@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:05,502
+Czy akumulator w twojej drukarce Zebra ZD620t świeci na czerwono i nie ładuje się?
+
+2
+00:00:06,300 --> 00:00:08,184
+Naciśnij przycisk na akumulatorze.
+
+3
+00:00:08,234 --> 00:00:11,426
+Diody migną trzy razy, a potem pokażą, ile zostało prądu.
+
+4
+00:00:12,300 --> 00:00:14,768
+Górna dioda pokazuje stan akumulatora.
+
+5
+00:00:14,818 --> 00:00:16,425
+Żółta znaczy: ładuje się.
+
+6
+00:00:16,475 --> 00:00:18,082
+Zielona: jest naładowany.
+
+7
+00:00:18,800 --> 00:00:21,069
+Podłącz zasilacz do gniazda w akumulatorze.
+
+8
+00:00:21,119 --> 00:00:23,334
+Ładowanie od zera trwa około dwóch godzin.
+
+9
+00:00:24,300 --> 00:00:28,005
+Ładowanie rusza dopiero poniżej dziewięćdziesięciu procent i zatrzymuje się,
+
+10
+00:00:28,055 --> 00:00:29,043
+gdy drukarka drukuje.
+
+11
+00:00:29,093 --> 00:00:29,586
+Tak ma być.
+
+12
+00:00:30,300 --> 00:00:31,188
+Miga na czerwono?
+
+13
+00:00:31,238 --> 00:00:33,396
+Akumulator jest za gorący albo za zimny.
+
+14
+00:00:33,446 --> 00:00:36,322
+Zostaw go w pokojowej temperaturze i sprawdź później.
+
+15
+00:00:37,300 --> 00:00:39,001
+Świeci na czerwono bez przerwy?
+
+16
+00:00:39,051 --> 00:00:40,074
+W środku jest błąd.
+
+17
+00:00:40,124 --> 00:00:42,786
+Wyjmij akumulator, włóż go z powrotem i naładuj.
+
+18
+00:00:43,800 --> 00:00:45,375
+Górna dioda jest zielona?
+
+19
+00:00:45,425 --> 00:00:45,830
+Gotowe.
+
+20
+00:00:46,800 --> 00:00:47,687
+Dalej czerwona?
+
+21
+00:00:47,737 --> 00:00:51,433
+Akumulator jest zużyty albo uszkodzony i trzeba go wymienić.
+
+22
+00:00:51,483 --> 00:00:53,556
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:53,606 --> 00:00:54,742
+Link masz w opisie.

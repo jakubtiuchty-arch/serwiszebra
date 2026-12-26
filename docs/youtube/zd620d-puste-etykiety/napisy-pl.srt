@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:05,246
+Czy twoja Zebra ZD620d wysuwa etykiety, ale są całkiem puste?
+
+2
+00:00:05,800 --> 00:00:07,327
+Ta drukarka nie używa farby.
+
+3
+00:00:07,377 --> 00:00:09,468
+Grzeje etykietę, a ona sama ciemnieje.
+
+4
+00:00:09,518 --> 00:00:11,214
+Potrzebuje etykiet termicznych.
+
+5
+00:00:11,800 --> 00:00:12,351
+Zrób test.
+
+6
+00:00:12,401 --> 00:00:14,934
+Szybko i mocno zarysuj etykietę paznokciem.
+
+7
+00:00:15,800 --> 00:00:16,782
+Jest czarny ślad?
+
+8
+00:00:16,832 --> 00:00:17,996
+Etykieta jest dobra.
+
+9
+00:00:18,046 --> 00:00:18,785
+Nie ma śladu?
+
+10
+00:00:18,835 --> 00:00:20,302
+Załóż etykiety termiczne.
+
+11
+00:00:21,300 --> 00:00:22,856
+Ślad jest, a wydruk pusty?
+
+12
+00:00:22,906 --> 00:00:24,524
+Rolka może leżeć odwrotnie.
+
+13
+00:00:24,574 --> 00:00:25,450
+Otwórz pokrywę.
+
+14
+00:00:26,300 --> 00:00:29,106
+Strona do druku ma być na górze, od strony głowicy.
+
+15
+00:00:29,156 --> 00:00:30,842
+Obróć rolkę i załóż ją od nowa.
+
+16
+00:00:31,800 --> 00:00:35,116
+Przetrzyj głowicę patyczkiem z alkoholem, od środka na zewnątrz.
+
+17
+00:00:35,166 --> 00:00:35,958
+Odczekaj minutę.
+
+18
+00:00:36,800 --> 00:00:38,462
+Zamknij pokrywę i wydrukuj test.
+
+19
+00:00:38,512 --> 00:00:41,726
+Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
+
+20
+00:00:42,300 --> 00:00:43,747
+Na etykiecie są napisy?
+
+21
+00:00:43,797 --> 00:00:44,202
+Gotowe.
+
+22
+00:00:44,800 --> 00:00:46,031
+Test też jest pusty?
+
+23
+00:00:46,081 --> 00:00:48,338
+Nie działa głowica albo elektronika.
+
+24
+00:00:48,388 --> 00:00:50,517
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:50,567 --> 00:00:51,734
+Link masz w opisie.

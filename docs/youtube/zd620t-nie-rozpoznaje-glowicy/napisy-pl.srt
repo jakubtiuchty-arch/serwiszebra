@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:05,246
+Czy twoja Zebra ZD620t po wymianie głowicy świeci na czerwono i nie drukuje?
+
+2
+00:00:05,800 --> 00:00:06,481
+Policz diody.
+
+3
+00:00:06,531 --> 00:00:07,663
+Świecą trzy czerwone?
+
+4
+00:00:07,713 --> 00:00:10,870
+Głowica nie jest oryginalna i drukarka jej nie przyjmuje.
+
+5
+00:00:11,800 --> 00:00:13,103
+Miga tylko pierwsza?
+
+6
+00:00:13,153 --> 00:00:17,230
+Drukarka nie może odczytać, jaką ma głowicę: 203 czy 300 dpi.
+
+7
+00:00:17,800 --> 00:00:20,271
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+8
+00:00:20,321 --> 00:00:22,638
+Potem wyjmij kabel zasilania i otwórz pokrywę.
+
+9
+00:00:23,300 --> 00:00:25,410
+Głowicę łączą z drukarką dwie wtyczki.
+
+10
+00:00:25,460 --> 00:00:28,138
+Każda ma być wciśnięta prosto i do samego końca.
+
+11
+00:00:28,800 --> 00:00:30,809
+Nie wpinaj ich przy włączonej drukarce.
+
+12
+00:00:30,859 --> 00:00:32,446
+Zwarcie może uszkodzić głowicę.
+
+13
+00:00:33,300 --> 00:00:36,330
+Dociśnij prawą stronę głowicy, aż złapie ją zatrzask.
+
+14
+00:00:36,380 --> 00:00:38,306
+Ma lekko się uginać i nie wypadać.
+
+15
+00:00:39,300 --> 00:00:42,423
+Nowa głowica musi mieć tyle samo dpi co stara.
+
+16
+00:00:42,473 --> 00:00:45,802
+Podpowie ci wałek: czarny to 203, a szary to 300.
+
+17
+00:00:46,800 --> 00:00:49,675
+Zamknij pokrywę, podłącz kabel i włącz drukarkę.
+
+18
+00:00:49,725 --> 00:00:50,771
+Świeci na zielono?
+
+19
+00:00:50,821 --> 00:00:51,198
+Gotowe.
+
+20
+00:00:51,800 --> 00:00:52,680
+Dalej czerwono?
+
+21
+00:00:52,730 --> 00:00:56,215
+Uszkodzona może być głowica, jej kabel albo płyta główna.
+
+22
+00:00:56,265 --> 00:00:58,324
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:58,374 --> 00:00:59,502
+Link masz w opisie.

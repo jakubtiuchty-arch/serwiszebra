@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:03,451
+Czy twoja Zebra ZD621t zawiesza się przy starcie,
+
+2
+00:00:03,501 --> 00:00:06,094
+a wszystkie diody świecą i nie gasną?
+
+3
+00:00:06,800 --> 00:00:08,123
+To błąd w pamięci drukarki.
+
+4
+00:00:08,173 --> 00:00:10,614
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+5
+00:00:11,300 --> 00:00:11,854
+Nie gaśnie?
+
+6
+00:00:11,904 --> 00:00:15,586
+Wyjmij kabel zasilania, poczekaj pół minuty i podłącz go z powrotem.
+
+7
+00:00:16,300 --> 00:00:18,112
+Włącz drukarkę krótkim naciśnięciem.
+
+8
+00:00:18,162 --> 00:00:20,906
+Po chwili ma świecić tylko pierwsza dioda, na zielono.
+
+9
+00:00:21,800 --> 00:00:22,795
+Zawiesza się znowu?
+
+10
+00:00:22,845 --> 00:00:24,446
+Przywróć ustawienia fabryczne.
+
+11
+00:00:24,496 --> 00:00:28,022
+Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz ją.
+
+12
+00:00:28,800 --> 00:00:30,934
+Trzymaj, aż zostanie tylko pierwsza dioda.
+
+13
+00:00:31,800 --> 00:00:34,838
+To kasuje twoje ustawienia, więc skalibruj etykiety od nowa.
+
+14
+00:00:34,888 --> 00:00:37,926
+Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.
+
+15
+00:00:38,800 --> 00:00:39,361
+Nie pomogło?
+
+16
+00:00:39,411 --> 00:00:41,498
+Wgraj oprogramowanie drukarki jeszcze raz.
+
+17
+00:00:41,548 --> 00:00:44,958
+Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+18
+00:00:45,800 --> 00:00:47,561
+Drukarka startuje i drukuje?
+
+19
+00:00:47,611 --> 00:00:48,014
+Gotowe.
+
+20
+00:00:48,800 --> 00:00:49,921
+Dalej się zawiesza?
+
+21
+00:00:49,971 --> 00:00:51,955
+Uszkodzona może być płyta główna.
+
+22
+00:00:52,005 --> 00:00:54,051
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:54,101 --> 00:00:55,222
+Link masz w opisie.

@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy ekran dotykowy w twojej drukarce Zebra ZD621d nie reaguje na palec?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.4,
+      "do": 6.0
+    },
+    {
+      "tekst": "Przetrzyj go miękką, suchą ściereczką. Brud i wilgoć przeszkadzają.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 9.964,
+      "do": 10.5
+    },
+    {
+      "tekst": "Potem wyłącz drukarkę. Przytrzymaj przycisk zasilania przez pięć sekund.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 14.568,
+      "do": 15.0
+    },
+    {
+      "tekst": "Włącz ją krótkim naciśnięciem i sprawdź ekran jeszcze raz.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 18.316,
+      "do": 19.0
+    },
+    {
+      "tekst": "Reaguje, ale obok palca? Trzeba go skalibrować.",
+      "od": 19.0,
+      "tekstOd": 19.3,
+      "tekstDo": 22.34,
+      "do": 23.0
+    },
+    {
+      "tekst": "Wejdź w menu, potem w ustawienia systemu i wybierz kalibrację ekranu.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 27.14,
+      "do": 27.5
+    },
+    {
+      "tekst": "Pojawią się krzyżyki. Dotknij każdego dokładnie w środku.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 30.984,
+      "do": 31.5
+    },
+    {
+      "tekst": "Ekran reaguje tam, gdzie dotykasz? Gotowe.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 34.168,
+      "do": 34.5
+    },
+    {
+      "tekst": "Na czas naprawy możesz drukować dalej. Przyciski obok ekranu działają osobno, a stan pokazują diody.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 40.256,
+      "do": 40.5
+    },
+    {
+      "tekst": "Ekran dalej nie reaguje? Trzeba go wymienić. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 46.896,
+      "do": 52.0
+    }
+  ],
+  "koniec": 52.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

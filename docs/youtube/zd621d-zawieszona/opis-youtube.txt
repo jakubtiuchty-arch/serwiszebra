@@ -1,0 +1,31 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621d zawiesza się przy starcie, a wszystkie diody świecą i nie gasną? To błąd w pamięci drukarki.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Nie gaśnie? Wyjmij kabel zasilania, poczekaj pół minuty i podłącz go z powrotem.
+2. Włącz drukarkę krótkim naciśnięciem. Po chwili ma świecić tylko pierwsza dioda, na zielono.
+3. Zawiesza się znowu? Przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy (PAUSE) i wysuwu (FEED) i włącz ją. Trzymaj, aż zostanie tylko pierwsza dioda.
+4. Skalibruj drukarkę: przytrzymaj przyciski pauzy (PAUSE) i anulowania (CANCEL) przez 2 sekundy.
+5. Nie pomogło? Wgraj oprogramowanie drukarki jeszcze raz.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej się zawiesza? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka nie kończy startu
+0:11 Odłączenie prądu
+0:21 Ustawienia fabryczne
+0:31 Kalibracja i oprogramowanie
+0:45 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

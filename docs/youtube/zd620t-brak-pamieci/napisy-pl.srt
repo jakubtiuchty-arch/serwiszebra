@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,934
+Czy twoja Zebra ZD620t świeci na żółto i pokazuje komunikat „Out Of Memory”?
+
+2
+00:00:06,800 --> 00:00:08,271
+Drukarce zabrakło pamięci.
+
+3
+00:00:08,321 --> 00:00:12,542
+Drugi wiersz mówi, czego nie zapisała, na przykład grafiki albo czcionki.
+
+4
+00:00:13,300 --> 00:00:14,129
+Nie masz ekranu?
+
+5
+00:00:14,179 --> 00:00:17,042
+Wtedy pierwsza dioda świeci na żółto, a trzecia miga.
+
+6
+00:00:17,800 --> 00:00:19,912
+Sprawdź w sterowniku szerokość etykiety.
+
+7
+00:00:19,962 --> 00:00:21,263
+Ma być taka jak na rolce.
+
+8
+00:00:21,313 --> 00:00:23,046
+Większa zajmuje pamięć na próżno.
+
+9
+00:00:23,800 --> 00:00:27,446
+Odchudź projekt etykiety: mniejsze logo, mniej zdjęć i czcionek.
+
+10
+00:00:28,300 --> 00:00:32,314
+Usuń z drukarki stare grafiki, czcionki i wzory etykiet, których już nie używasz.
+
+11
+00:00:33,300 --> 00:00:35,398
+Wyłącz drukarkę i włącz ją jeszcze raz.
+
+12
+00:00:35,448 --> 00:00:37,106
+To opróżnia jej pamięć roboczą.
+
+13
+00:00:37,800 --> 00:00:39,483
+Wyślij etykietę jeszcze raz.
+
+14
+00:00:39,533 --> 00:00:40,597
+Komunikat zniknął?
+
+15
+00:00:40,647 --> 00:00:41,030
+Gotowe.
+
+16
+00:00:41,800 --> 00:00:44,509
+Komunikat wraca nawet przy prostej etykiecie?
+
+17
+00:00:44,559 --> 00:00:46,532
+Uszkodzona może być płyta główna.
+
+18
+00:00:46,582 --> 00:00:48,617
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:48,667 --> 00:00:49,782
+Link masz w opisie.

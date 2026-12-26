@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t świeci na czerwono i pokazuje komunikat „Media Out”, chociaż etykiety są w środku?",
+      "od": 0.0,
+      "wolno": [
+        [
+          6.5,
+          7.46
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 7.56,
+      "do": 8.0
+    },
+    {
+      "tekst": "To znaczy: brak etykiet. Nie masz ekranu? Wtedy na czerwono świecą dwie diody, pierwsza i czwarta.",
+      "od": 8.0,
+      "tekstOd": 8.3,
+      "tekstDo": 14.044,
+      "do": 14.5
+    },
+    {
+      "tekst": "Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. Pociągnij żółte zatrzaski i otwórz pokrywę.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 19.864,
+      "do": 20.5
+    },
+    {
+      "tekst": "Czy na podkładzie nie brakuje etykiety? Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 25.968,
+      "do": 26.5
+    },
+    {
+      "tekst": "Teraz czujnik. To mały żółty suwak pod etykietami. Przy etykietach z przerwami ma stać na środku.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 32.36,
+      "do": 33.0
+    },
+    {
+      "tekst": "Etykiety mają czarny znacznik albo wycięcie? Ustaw czujnik dokładnie pod nim.",
+      "od": 33.0,
+      "tekstOd": 33.3,
+      "tekstDo": 37.692,
+      "do": 38.0
+    },
+    {
+      "tekst": "W czujniku zbiera się kurz. Przetrzyj go suchym patyczkiem. Potem dosuń prowadnice do rolki i zamknij pokrywę.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 44.004,
+      "do": 44.5
+    },
+    {
+      "tekst": "Drukarka musi zmierzyć etykiety. Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.",
+      "od": 44.5,
+      "tekstOd": 44.8,
+      "tekstDo": 49.688,
+      "do": 50.0
+    },
+    {
+      "tekst": "Komunikat zniknął i świeci zielona dioda? Drukuj dalej.",
+      "od": 50.0,
+      "tekstOd": 50.3,
+      "tekstDo": 53.452,
+      "do": 54.0
+    },
+    {
+      "tekst": "Komunikat wraca? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 54.0,
+      "tekstOd": 54.3,
+      "tekstDo": 60.532,
+      "do": 66.0
+    }
+  ],
+  "koniec": 66.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

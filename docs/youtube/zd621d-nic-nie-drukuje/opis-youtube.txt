@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy wysyłasz etykietę do drukarki Zebra ZD621d, a nic się nie drukuje? Trzecia dioda pokaże, gdzie jest problem.
+
+Co zrobić po kolei:
+1. Sprawdź samą drukarkę. Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.
+2. Wyślij etykietę z komputera. Trzecia dioda nie miga? Sprawdź kabel i port w sterowniku.
+3. Miga na zielono, a nic nie wychodzi? Sprawdź sterownik. Ma być do twojego modelu, w wersji ZPL.
+4. Świeci na zielono i nie miga? Wyłącz drukarkę, włącz ją i wyślij etykietę jeszcze raz.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej nic? Uszkodzone może być gniazdo albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czy drukarka jest sprawna
+0:14 Dane nie docierają: kabel i port
+0:24 Drukarka nie rozumie danych
+0:34 Urwany wydruk
+0:44 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621d #drukarkaetykiet

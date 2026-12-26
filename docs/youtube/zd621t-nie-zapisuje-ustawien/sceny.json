@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t gubi ustawienia po wyłączeniu?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.496,
+      "do": 5.0
+    },
+    {
+      "tekst": "Najpierw zobacz, co drukarka ma w pamięci. Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 10.732,
+      "do": 11.0
+    },
+    {
+      "tekst": "Wyjdzie etykieta z ustawieniami. Wyłącz drukarkę, włącz ją i wydrukuj drugą. Porównaj obie.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 16.9,
+      "do": 17.5
+    },
+    {
+      "tekst": "Różnią się? Program zmienił ustawienia, ale ich nie zapisał. Na końcu musi wysłać polecenie zapisu: ^JUS.",
+      "od": 17.5,
+      "tekstOd": 17.8,
+      "tekstDo": 23.464,
+      "do": 24.0
+    },
+    {
+      "tekst": "Są takie same, a wydruk jest inny? To sterownik nadpisuje zaczernienie i prędkość. Zmień je właśnie tam.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 30.074,
+      "do": 30.5
+    },
+    {
+      "tekst": "Znikają dalej? Przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz ją.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 37.24,
+      "do": 37.5
+    },
+    {
+      "tekst": "Możesz też wgrać oprogramowanie drukarki jeszcze raz. Program znajdziesz na naszej stronie, w zakładce Sterowniki.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 43.176,
+      "do": 43.5
+    },
+    {
+      "tekst": "Ustaw wszystko od nowa, wyłącz drukarkę i włącz ją. Ustawienia zostały? Gotowe.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 48.744,
+      "do": 49.0
+    },
+    {
+      "tekst": "Znikają dalej? Uszkodzona może być płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 49.0,
+      "tekstOd": 49.3,
+      "tekstDo": 55.884,
+      "do": 61.0
+    }
+  ],
+  "koniec": 61.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

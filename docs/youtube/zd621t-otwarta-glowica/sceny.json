@@ -1,0 +1,76 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t świeci na czerwono i pokazuje komunikat „Head Open”, chociaż pokrywa jest zamknięta?",
+      "od": 0.0,
+      "wolno": [
+        [
+          6.34,
+          7.28
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 7.508,
+      "do": 8.0
+    },
+    {
+      "tekst": "To znaczy: głowica jest otwarta. Siedzi w pokrywie, więc drukarka stoi, dopóki pokrywa się nie domknie.",
+      "od": 8.0,
+      "tekstOd": 8.3,
+      "tekstDo": 13.716,
+      "do": 14.0
+    },
+    {
+      "tekst": "Nie masz ekranu? Wtedy pierwsza dioda świeci na czerwono, a druga na żółto.",
+      "od": 14.0,
+      "tekstOd": 14.3,
+      "tekstDo": 18.212,
+      "do": 18.5
+    },
+    {
+      "tekst": "Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz. Mają kliknąć dwa zatrzaski.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 23.656,
+      "do": 24.0
+    },
+    {
+      "tekst": "Nie klika? Pociągnij żółte zatrzaski i otwórz pokrywę. Uważaj, głowica może być gorąca.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 29.54,
+      "do": 30.0
+    },
+    {
+      "tekst": "Sprawdź rolkę. Może mieć najwyżej 12,7 centymetra średnicy. Większa nie zmieści się pod pokrywą.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 36.388,
+      "do": 37.0
+    },
+    {
+      "tekst": "Zobacz też, czy taśma barwiąca i pusta gilza siedzą do końca na swoich miejscach.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 41.588,
+      "do": 42.0
+    },
+    {
+      "tekst": "Zamknij pokrywę i jeszcze raz dociśnij oba rogi. Komunikat zniknął? Drukuj dalej.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 46.972,
+      "do": 47.5
+    },
+    {
+      "tekst": "Komunikat zostaje? Zatrzask albo czujnik pokrywy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.5,
+      "tekstOd": 47.8,
+      "tekstDo": 55.408,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

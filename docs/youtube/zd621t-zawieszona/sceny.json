@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t zawiesza się przy starcie, a wszystkie diody świecą i nie gasną?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 6.144,
+      "do": 6.5
+    },
+    {
+      "tekst": "To błąd w pamięci drukarki. Przytrzymaj przycisk zasilania przez pięć sekund.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.664,
+      "do": 11.0
+    },
+    {
+      "tekst": "Nie gaśnie? Wyjmij kabel zasilania, poczekaj pół minuty i podłącz go z powrotem.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.636,
+      "do": 16.0
+    },
+    {
+      "tekst": "Włącz drukarkę krótkim naciśnięciem. Po chwili ma świecić tylko pierwsza dioda, na zielono.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.956,
+      "do": 21.5
+    },
+    {
+      "tekst": "Zawiesza się znowu? Przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz ją.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 28.072,
+      "do": 28.5
+    },
+    {
+      "tekst": "Trzymaj, aż zostanie tylko pierwsza dioda.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 30.984,
+      "do": 31.5
+    },
+    {
+      "tekst": "To kasuje twoje ustawienia, więc skalibruj etykiety od nowa. Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 37.976,
+      "do": 38.5
+    },
+    {
+      "tekst": "Nie pomogło? Wgraj oprogramowanie drukarki jeszcze raz. Program do tego znajdziesz na naszej stronie, w zakładce Sterowniki.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 45.008,
+      "do": 45.5
+    },
+    {
+      "tekst": "Drukarka startuje i drukuje? Gotowe.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 48.064,
+      "do": 48.5
+    },
+    {
+      "tekst": "Dalej się zawiesza? Uszkodzona może być płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 48.5,
+      "tekstOd": 48.8,
+      "tekstDo": 55.272,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

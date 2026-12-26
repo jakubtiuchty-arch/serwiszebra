@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t pomija co drugą etykietę?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.408,
+      "do": 5.0
+    },
+    {
+      "tekst": "Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.644,
+      "do": 9.0
+    },
+    {
+      "tekst": "Otwórz pokrywę i znajdź czujnik, mały żółty suwak. Przy etykietach z przerwami ma stać na środku.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 14.876,
+      "do": 15.5
+    },
+    {
+      "tekst": "Zamknij pokrywę, aż klikną oba zatrzaski.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 18.144,
+      "do": 18.5
+    },
+    {
+      "tekst": "Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 21.744,
+      "do": 22.0
+    },
+    {
+      "tekst": "Drukarka wysuwa kilka etykiet i mierzy przerwy między nimi.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 25.372,
+      "do": 26.0
+    },
+    {
+      "tekst": "Sprawdź sterownik. Mają być ustawione etykiety z przerwami, a nie ciągłe.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.092,
+      "do": 30.5
+    },
+    {
+      "tekst": "Wysokość etykiety też ma być taka jak na rolce.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 33.28,
+      "do": 33.5
+    },
+    {
+      "tekst": "Każda etykieta jest zadrukowana? Gotowe.",
+      "od": 33.5,
+      "tekstOd": 33.8,
+      "tekstDo": 36.12,
+      "do": 36.5
+    },
+    {
+      "tekst": "Dalej pomija? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 42.704,
+      "do": 48.0
+    }
+  ],
+  "koniec": 48.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

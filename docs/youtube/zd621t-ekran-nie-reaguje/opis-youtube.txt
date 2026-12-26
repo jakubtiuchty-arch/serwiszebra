@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy ekran dotykowy w twojej drukarce Zebra ZD621t nie reaguje na palec?
+
+Co zrobić po kolei:
+1. Przetrzyj ekran miękką, suchą ściereczką.
+2. Wyłącz drukarkę. Przytrzymaj przycisk zasilania przez 5 sekund.
+3. Włącz ją krótkim naciśnięciem i sprawdź ekran jeszcze raz.
+4. Reaguje, ale obok palca? W menu systemu wybierz kalibrację ekranu (Screen Calibration).
+5. Dotknij każdego krzyżyka dokładnie w środku.
+
+Na czas naprawy możesz drukować dalej. Przyciski obok ekranu działają osobno, a stan pokazują diody.
+
+Ekran dalej nie reaguje? Trzeba go wymienić. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Czyszczenie ekranu i ponowny start
+0:19 Kalibracja ekranu
+0:31 Drukowanie bez ekranu. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

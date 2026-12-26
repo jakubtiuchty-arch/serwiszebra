@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t nie odkleja etykiet od podkładu? Potrzebny jest do tego odklejak, moduł z przodu drukarki.
+
+Co zrobić po kolei:
+1. W sterowniku ustaw odklejanie jako sposób odbioru etykiet (Peel-Off).
+2. Naciskaj przycisk wysuwu (FEED), aż wyjdzie 10 cm etykiet.
+3. Unieś je do góry i pociągnij do siebie złoty zatrzask. Drzwiczki się otworzą.
+4. Włóż podkład między drzwiczki a drukarkę, napnij go i zamknij drzwiczki.
+5. Raz naciśnij przycisk wysuwu.
+
+Dalej nic? Patyczkiem z alkoholem izopropylowym wyczyść krawędź, wałek i okienko czujnika. Zabieraj każdą etykietę od razu.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej nie odkleja? Moduł albo jego czujnik wymaga naprawy w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Do czego służy odklejak
+0:11 Ustawienie w sterowniku
+0:34 Czyszczenie odklejaka
+0:45 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD620t po wymianie głowicy świeci na czerwono i nie drukuje?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.296,
+      "do": 5.5
+    },
+    {
+      "tekst": "Policz diody. Świecą trzy czerwone? Głowica nie jest oryginalna i drukarka jej nie przyjmuje.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 10.92,
+      "do": 11.5
+    },
+    {
+      "tekst": "Miga tylko pierwsza? Drukarka nie może odczytać, jaką ma głowicę: 203 czy 300 dpi.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 17.28,
+      "do": 17.5
+    },
+    {
+      "tekst": "Przytrzymaj przycisk zasilania przez pięć sekund. Potem wyjmij kabel zasilania i otwórz pokrywę.",
+      "od": 17.5,
+      "tekstOd": 17.8,
+      "tekstDo": 22.688,
+      "do": 23.0
+    },
+    {
+      "tekst": "Głowicę łączą z drukarką dwie wtyczki. Każda ma być wciśnięta prosto i do samego końca.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 28.188,
+      "do": 28.5
+    },
+    {
+      "tekst": "Nie wpinaj ich przy włączonej drukarce. Zwarcie może uszkodzić głowicę.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 32.496,
+      "do": 33.0
+    },
+    {
+      "tekst": "Dociśnij prawą stronę głowicy, aż złapie ją zatrzask. Ma lekko się uginać i nie wypadać.",
+      "od": 33.0,
+      "tekstOd": 33.3,
+      "tekstDo": 38.356,
+      "do": 39.0
+    },
+    {
+      "tekst": "Nowa głowica musi mieć tyle samo dpi co stara. Podpowie ci wałek: czarny to 203, a szary to 300.",
+      "od": 39.0,
+      "tekstOd": 39.3,
+      "tekstDo": 45.852,
+      "do": 46.5
+    },
+    {
+      "tekst": "Zamknij pokrywę, podłącz kabel i włącz drukarkę. Świeci na zielono? Gotowe.",
+      "od": 46.5,
+      "tekstOd": 46.8,
+      "tekstDo": 51.248,
+      "do": 51.5
+    },
+    {
+      "tekst": "Dalej czerwono? Uszkodzona może być głowica, jej kabel albo płyta główna. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 51.5,
+      "tekstOd": 51.8,
+      "tekstDo": 59.552,
+      "do": 65.0
+    }
+  ],
+  "koniec": 65.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra ZD620d wydruk przesuwa się i wchodzi na następną etykietę?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 6.208,
+      "do": 6.5
+    },
+    {
+      "tekst": "Winna jest zwykle jedna z trzech rzeczy: rolka, czujnik albo wałek.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.88,
+      "do": 11.5
+    },
+    {
+      "tekst": "Otwórz pokrywę i dosuń prowadnice do rolki, ale jej nie ściskaj.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.288,
+      "do": 15.5
+    },
+    {
+      "tekst": "Ustaw czujnik. Przy przerwach między etykietami na środku, przy czarnym znaczniku dokładnie pod nim.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.992,
+      "do": 21.5
+    },
+    {
+      "tekst": "Wyczyść wałek patyczkiem z alkoholem. Brudny się ślizga, a wydruk jest ściśnięty.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.136,
+      "do": 26.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i skalibruj drukarkę. Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 32.008,
+      "do": 32.5
+    },
+    {
+      "tekst": "Sprawdź też rozmiar etykiety w sterowniku. Ma być taki jak na rolce.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 36.344,
+      "do": 37.0
+    },
+    {
+      "tekst": "Wydruk trafia w etykietę? Gotowe.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 39.276,
+      "do": 39.5
+    },
+    {
+      "tekst": "Dalej się przesuwa? Wałek może być zużyty. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 45.904,
+      "do": 51.0
+    }
+  ],
+  "koniec": 51.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

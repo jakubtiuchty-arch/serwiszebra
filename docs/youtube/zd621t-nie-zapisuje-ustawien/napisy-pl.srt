@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,446
+Czy twoja Zebra ZD621t gubi ustawienia po wyłączeniu?
+
+2
+00:00:05,300 --> 00:00:07,465
+Najpierw zobacz, co drukarka ma w pamięci.
+
+3
+00:00:07,515 --> 00:00:10,682
+Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
+
+4
+00:00:11,300 --> 00:00:13,263
+Wyjdzie etykieta z ustawieniami.
+
+5
+00:00:13,313 --> 00:00:15,969
+Wyłącz drukarkę, włącz ją i wydrukuj drugą.
+
+6
+00:00:16,019 --> 00:00:16,850
+Porównaj obie.
+
+7
+00:00:17,800 --> 00:00:18,355
+Różnią się?
+
+8
+00:00:18,405 --> 00:00:20,994
+Program zmienił ustawienia, ale ich nie zapisał.
+
+9
+00:00:21,044 --> 00:00:23,414
+Na końcu musi wysłać polecenie zapisu: ^JUS.
+
+10
+00:00:24,300 --> 00:00:26,175
+Są takie same, a wydruk jest inny?
+
+11
+00:00:26,225 --> 00:00:28,835
+To sterownik nadpisuje zaczernienie i prędkość.
+
+12
+00:00:28,885 --> 00:00:30,024
+Zmień je właśnie tam.
+
+13
+00:00:30,800 --> 00:00:31,577
+Znikają dalej?
+
+14
+00:00:31,627 --> 00:00:33,350
+Przywróć ustawienia fabryczne.
+
+15
+00:00:33,400 --> 00:00:37,190
+Wyłącz drukarkę, przytrzymaj przyciski pauzy i wysuwu i włącz ją.
+
+16
+00:00:37,800 --> 00:00:40,271
+Możesz też wgrać oprogramowanie drukarki jeszcze raz.
+
+17
+00:00:40,321 --> 00:00:43,126
+Program znajdziesz na naszej stronie, w zakładce Sterowniki.
+
+18
+00:00:43,800 --> 00:00:47,025
+Ustaw wszystko od nowa, wyłącz drukarkę i włącz ją.
+
+19
+00:00:47,075 --> 00:00:48,245
+Ustawienia zostały?
+
+20
+00:00:48,295 --> 00:00:48,694
+Gotowe.
+
+21
+00:00:49,300 --> 00:00:50,172
+Znikają dalej?
+
+22
+00:00:50,222 --> 00:00:52,344
+Uszkodzona może być płyta główna.
+
+23
+00:00:52,394 --> 00:00:54,583
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:54,633 --> 00:00:55,834
+Link masz w opisie.

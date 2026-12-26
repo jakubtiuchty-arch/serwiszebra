@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:05,206
+Czy twoja Zebra ZD621t wysuwa etykiety, ale są całkiem puste?
+
+2
+00:00:05,800 --> 00:00:07,180
+Zacznij od taśmy barwiącej.
+
+3
+00:00:07,230 --> 00:00:09,246
+To z niej farba przechodzi na etykietę.
+
+4
+00:00:09,800 --> 00:00:10,609
+Otwórz pokrywę.
+
+5
+00:00:10,659 --> 00:00:11,754
+Taśma się skończyła?
+
+6
+00:00:11,804 --> 00:00:14,446
+Nowa rolka idzie na dół, a pusta gilza na górę.
+
+7
+00:00:15,300 --> 00:00:16,905
+Taśma jest, a druku nie ma?
+
+8
+00:00:16,955 --> 00:00:18,193
+Może leżeć odwrotnie.
+
+9
+00:00:18,243 --> 00:00:20,706
+Farba ma dotykać etykiety, a nie głowicy.
+
+10
+00:00:21,300 --> 00:00:21,874
+Zrób test.
+
+11
+00:00:21,924 --> 00:00:24,744
+Połóż taśmę na kartce i zarysuj ją paznokciem.
+
+12
+00:00:24,794 --> 00:00:26,554
+Ślad zostawia strona z farbą.
+
+13
+00:00:27,300 --> 00:00:28,963
+Sprawdź sterownik w komputerze.
+
+14
+00:00:29,013 --> 00:00:31,506
+Z taśmą barwiącą druk ma być termotransferowy.
+
+15
+00:00:32,300 --> 00:00:33,628
+Masz etykiety termiczne?
+
+16
+00:00:33,678 --> 00:00:35,810
+Wyjmij taśmę i wybierz druk termiczny.
+
+17
+00:00:36,800 --> 00:00:38,465
+Zamknij pokrywę i wydrukuj test.
+
+18
+00:00:38,515 --> 00:00:41,734
+Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
+
+19
+00:00:42,300 --> 00:00:43,716
+Na etykiecie są napisy?
+
+20
+00:00:43,766 --> 00:00:44,162
+Gotowe.
+
+21
+00:00:44,800 --> 00:00:46,015
+Test też jest pusty?
+
+22
+00:00:46,065 --> 00:00:48,293
+Nie działa głowica albo elektronika.
+
+23
+00:00:48,343 --> 00:00:50,444
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:50,494 --> 00:00:51,646
+Link masz w opisie.

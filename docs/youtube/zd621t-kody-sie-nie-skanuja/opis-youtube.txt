@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZD621t? Grube, zlane kreski: druk jest za ciemny. Poszarpane: za jasny.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę, przytrzymaj przycisk wysuwu (FEED) i włącz ją. Wydrukuje serię etykiet, od jasnych do ciemnych.
+2. Zeskanuj je i wybierz najlepszą.
+3. O poprawkę z tej etykiety zmień zaczernienie w sterowniku.
+4. Patyczkiem z alkoholem izopropylowym przetrzyj głowicę od środka na zewnątrz. Odczekaj minutę.
+5. Zostaw puste miejsce wokół kodu: ponad 3 mm z każdej strony.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Za ciemno albo za jasno
+0:14 Test jakości druku
+0:25 Zmiana zaczernienia
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

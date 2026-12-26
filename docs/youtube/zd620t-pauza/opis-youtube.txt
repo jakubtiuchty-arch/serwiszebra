@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620t nie drukuje, a druga dioda świeci na żółto? Drukarka jest zatrzymana. Wydruki czekają w środku.
+
+Co zrobić po kolei:
+1. Naciśnij przycisk pauzy (PAUSE). Dioda gaśnie i drukarka rusza dalej.
+2. Obok świeci też czerwona? Otwarta jest pokrywa. Dociśnij oba przednie rogi, aż klikną zatrzaski.
+3. Nie chcesz starych wydruków? W czasie pauzy przytrzymaj przycisk anulowania (CANCEL) przez 2 sekundy. Skasujesz wszystkie.
+4. Naciśnij pauzę, a potem przycisk wysuwu (FEED). Powinna wyjść jedna pusta etykieta.
+
+Pierwsza dioda świeci na zielono? Możesz drukować.
+
+Pauza włącza się bez powodu? Panel albo elektronika mogą być uszkodzone. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka stoi w pauzie
+0:10 Przycisk pauzy
+0:21 Kasowanie starych wydruków
+0:31 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

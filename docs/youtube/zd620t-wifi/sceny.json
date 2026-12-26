@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD620t nie łączy się z Wi-Fi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.768,
+      "do": 4.0
+    },
+    {
+      "tekst": "Popatrz na ostatnią, piątą diodę. Pokazuje, na którym etapie drukarka utknęła.",
+      "od": 4.0,
+      "tekstOd": 4.3,
+      "tekstDo": 8.692,
+      "do": 9.0
+    },
+    {
+      "tekst": "Nie świeci wcale? Twoja drukarka może nie mieć Wi-Fi. To opcja, nie ma jej każda sztuka.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 13.98,
+      "do": 14.5
+    },
+    {
+      "tekst": "Miga na czerwono? Szuka sieci. Nazwa sieci musi się zgadzać co do litery.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 19.024,
+      "do": 19.5
+    },
+    {
+      "tekst": "Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 25.07,
+      "do": 25.5
+    },
+    {
+      "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.472,
+      "do": 31.0
+    },
+    {
+      "tekst": "Sieć i hasło ustawisz z komputera, programem Zebra Setup Utilities. Podłącz na ten czas kabel USB.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 35.98,
+      "do": 36.5
+    },
+    {
+      "tekst": "Po każdej zmianie zrób reset sieci. Bez tego drukarka pamięta stare dane.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 40.824,
+      "do": 41.5
+    },
+    {
+      "tekst": "Dioda świeci na zielono i już nie miga? Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 44.528,
+      "do": 45.0
+    },
+    {
+      "tekst": "Świeci na czerwono bez przerwy? Karta Wi-Fi może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 52.356,
+      "do": 57.5
+    }
+  ],
+  "koniec": 57.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

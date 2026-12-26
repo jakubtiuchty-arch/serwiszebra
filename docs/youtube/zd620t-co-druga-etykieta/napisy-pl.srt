@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,118
+Czy twoja Zebra ZD620t pomija co drugą etykietę?
+
+2
+00:00:04,800 --> 00:00:06,979
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:07,029 --> 00:00:08,094
+Trzeba jej to pokazać.
+
+4
+00:00:08,800 --> 00:00:11,654
+Otwórz pokrywę i znajdź czujnik, mały żółty suwak.
+
+5
+00:00:11,704 --> 00:00:14,326
+Przy etykietach z przerwami ma stać na środku.
+
+6
+00:00:15,300 --> 00:00:17,594
+Zamknij pokrywę, aż klikną oba zatrzaski.
+
+7
+00:00:18,300 --> 00:00:21,194
+Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.
+
+8
+00:00:21,800 --> 00:00:24,822
+Drukarka wysuwa kilka etykiet i mierzy przerwy między nimi.
+
+9
+00:00:25,800 --> 00:00:26,698
+Sprawdź sterownik.
+
+10
+00:00:26,748 --> 00:00:29,542
+Mają być ustawione etykiety z przerwami, a nie ciągłe.
+
+11
+00:00:30,300 --> 00:00:32,730
+Wysokość etykiety też ma być taka jak na rolce.
+
+12
+00:00:33,300 --> 00:00:35,154
+Każda etykieta jest zadrukowana?
+
+13
+00:00:35,204 --> 00:00:35,570
+Gotowe.
+
+14
+00:00:36,300 --> 00:00:37,067
+Dalej pomija?
+
+15
+00:00:37,117 --> 00:00:38,825
+Czujnik może być uszkodzony.
+
+16
+00:00:38,875 --> 00:00:40,961
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:41,011 --> 00:00:42,154
+Link masz w opisie.

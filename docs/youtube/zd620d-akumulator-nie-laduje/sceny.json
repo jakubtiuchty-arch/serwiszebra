@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy akumulator w twojej drukarce Zebra ZD620d świeci na czerwono i nie ładuje się?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.56,
+      "do": 6.0
+    },
+    {
+      "tekst": "Naciśnij przycisk na akumulatorze. Diody migną trzy razy, a potem pokażą, ile zostało prądu.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.476,
+      "do": 12.0
+    },
+    {
+      "tekst": "Górna dioda pokazuje stan akumulatora. Żółta znaczy: ładuje się. Zielona: jest naładowany.",
+      "od": 12.0,
+      "tekstOd": 12.3,
+      "tekstDo": 18.132,
+      "do": 18.5
+    },
+    {
+      "tekst": "Podłącz zasilacz do gniazda w akumulatorze. Ładowanie od zera trwa około dwóch godzin.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 23.384,
+      "do": 24.0
+    },
+    {
+      "tekst": "Ładowanie rusza dopiero poniżej dziewięćdziesięciu procent i zatrzymuje się, gdy drukarka drukuje. Tak ma być.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 29.636,
+      "do": 30.0
+    },
+    {
+      "tekst": "Miga na czerwono? Akumulator jest za gorący albo za zimny. Zostaw go w pokojowej temperaturze i sprawdź później.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 36.372,
+      "do": 37.0
+    },
+    {
+      "tekst": "Świeci na czerwono bez przerwy? W środku jest błąd. Wyjmij akumulator, włóż go z powrotem i naładuj.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 42.836,
+      "do": 43.5
+    },
+    {
+      "tekst": "Górna dioda jest zielona? Gotowe.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 45.88,
+      "do": 46.5
+    },
+    {
+      "tekst": "Dalej czerwona? Akumulator jest zużyty albo uszkodzony i trzeba go wymienić. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 46.5,
+      "tekstOd": 46.8,
+      "tekstDo": 54.792,
+      "do": 60.0
+    }
+  ],
+  "koniec": 60.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

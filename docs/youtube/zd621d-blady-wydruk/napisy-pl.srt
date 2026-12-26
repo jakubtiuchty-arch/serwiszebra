@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,014
+Czy twoja Zebra ZD621d drukuje blado, a kody ledwo widać?
+
+2
+00:00:05,800 --> 00:00:06,900
+Zacznij od głowicy.
+
+3
+00:00:06,950 --> 00:00:10,230
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+4
+00:00:10,800 --> 00:00:13,946
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+5
+00:00:13,996 --> 00:00:15,158
+Potem odczekaj minutę.
+
+6
+00:00:15,800 --> 00:00:17,854
+Czyść głowicę co pięć rolek etykiet.
+
+7
+00:00:18,800 --> 00:00:19,409
+Dalej blado?
+
+8
+00:00:19,459 --> 00:00:23,531
+W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.
+
+9
+00:00:24,300 --> 00:00:25,519
+Sprawdź też etykiety.
+
+10
+00:00:25,569 --> 00:00:27,634
+Załóż nową rolkę i porównaj wydruk.
+
+11
+00:00:28,300 --> 00:00:29,279
+Obejrzyj zasilacz.
+
+12
+00:00:29,329 --> 00:00:31,167
+Ma być ten, który był z drukarką.
+
+13
+00:00:31,217 --> 00:00:32,482
+Inny może być za słaby.
+
+14
+00:00:33,300 --> 00:00:34,607
+Kreski są czarne i równe?
+
+15
+00:00:34,657 --> 00:00:34,987
+Gotowe.
+
+16
+00:00:35,037 --> 00:00:38,298
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+17
+00:00:39,300 --> 00:00:40,062
+Dalej blado?
+
+18
+00:00:40,112 --> 00:00:41,687
+Głowica może być zużyta.
+
+19
+00:00:41,737 --> 00:00:43,988
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:44,038 --> 00:00:45,274
+Link masz w opisie.

@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:05,402
+Czy twoja Zebra ZD621t świeci na czerwono i pokazuje komunikat „Media Out”,
+
+2
+00:00:05,452 --> 00:00:07,510
+chociaż etykiety są w środku?
+
+3
+00:00:08,300 --> 00:00:09,686
+To znaczy: brak etykiet.
+
+4
+00:00:09,736 --> 00:00:10,643
+Nie masz ekranu?
+
+5
+00:00:10,693 --> 00:00:13,994
+Wtedy na czerwono świecą dwie diody, pierwsza i czwarta.
+
+6
+00:00:14,800 --> 00:00:17,473
+Nie wyłączaj drukarki, bo stracisz zaczęty wydruk.
+
+7
+00:00:17,523 --> 00:00:19,814
+Pociągnij żółte zatrzaski i otwórz pokrywę.
+
+8
+00:00:20,800 --> 00:00:22,766
+Czy na podkładzie nie brakuje etykiety?
+
+9
+00:00:22,816 --> 00:00:25,918
+Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.
+
+10
+00:00:26,800 --> 00:00:27,569
+Teraz czujnik.
+
+11
+00:00:27,619 --> 00:00:29,618
+To mały żółty suwak pod etykietami.
+
+12
+00:00:29,668 --> 00:00:32,310
+Przy etykietach z przerwami ma stać na środku.
+
+13
+00:00:33,300 --> 00:00:35,793
+Etykiety mają czarny znacznik albo wycięcie?
+
+14
+00:00:35,843 --> 00:00:37,642
+Ustaw czujnik dokładnie pod nim.
+
+15
+00:00:38,300 --> 00:00:39,676
+W czujniku zbiera się kurz.
+
+16
+00:00:39,726 --> 00:00:41,313
+Przetrzyj go suchym patyczkiem.
+
+17
+00:00:41,363 --> 00:00:43,954
+Potem dosuń prowadnice do rolki i zamknij pokrywę.
+
+18
+00:00:44,800 --> 00:00:46,450
+Drukarka musi zmierzyć etykiety.
+
+19
+00:00:46,500 --> 00:00:49,638
+Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.
+
+20
+00:00:50,300 --> 00:00:52,643
+Komunikat zniknął i świeci zielona dioda?
+
+21
+00:00:52,693 --> 00:00:53,402
+Drukuj dalej.
+
+22
+00:00:54,300 --> 00:00:55,278
+Komunikat wraca?
+
+23
+00:00:55,328 --> 00:00:57,077
+Czujnik może być uszkodzony.
+
+24
+00:00:57,127 --> 00:00:59,261
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:59,311 --> 00:01:00,482
+Link masz w opisie.

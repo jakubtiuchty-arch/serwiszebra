@@ -1,0 +1,31 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620t gubi ustawienia po wyłączeniu? Najpierw zobacz, co ma w pamięci.
+
+Co zrobić po kolei:
+1. Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy. Wyjdzie etykieta z ustawieniami.
+2. Wyłącz drukarkę, włącz ją i wydrukuj drugą. Porównaj obie.
+3. Różnią się? Program zmienił ustawienia, ale ich nie zapisał. Na końcu musi wysłać polecenie zapisu ^JUS.
+4. Są takie same, a wydruk jest inny? Sterownik nadpisuje zaczernienie i prędkość. Zmień je w sterowniku.
+5. Znikają dalej? Przywróć ustawienia fabryczne. Wyłącz drukarkę, przytrzymaj przyciski pauzy (PAUSE) i wysuwu (FEED) i włącz ją. Trzymaj, aż zostanie tylko pierwsza dioda.
+6. Wgraj oprogramowanie drukarki jeszcze raz i ustaw wszystko od nowa.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Znikają dalej? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dwa wydruki ustawień
+0:17 Program albo sterownik
+0:30 Ustawienia fabryczne
+0:43 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

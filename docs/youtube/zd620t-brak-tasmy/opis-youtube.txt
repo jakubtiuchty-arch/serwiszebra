@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620t świeci na czerwono i pokazuje komunikat Ribbon Out? To znaczy: skończyła się taśma barwiąca. Bez ekranu pierwsza dioda świeci na czerwono, a czwarta miga.
+
+Co zrobić po kolei:
+1. Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+2. Zdejmij pełną rolkę z góry. Na jej miejsce przełóż pustą gilzę z dołu.
+3. Nową taśmę załóż na dół. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.
+4. Przeprowadź taśmę przed głowicą i przyklej ją do górnej gilzy. Obróć pokrętło do tyłu, aż będzie napięta.
+5. Zamknij pokrywę i raz naciśnij przycisk wysuwu (FEED). Drukarka dokończy wydruk.
+
+Masz etykiety termiczne? Drukują bez taśmy. Wyjmij ją i ustaw w sterowniku druk termiczny.
+
+⚠️ Głowica może być gorąca. Uważaj, kiedy przeprowadzasz taśmę.
+
+Taśma jest nowa, a komunikat wraca? Czujnik taśmy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Komunikat Ribbon Out
+0:13 Otwarcie pokrywy, koniec taśmy
+0:23 Pusta gilza na górę, nowa taśma na dół
+0:34 Taśma przed głowicą i napięcie
+0:45 Etykiety termiczne. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

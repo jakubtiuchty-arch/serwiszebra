@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy komputer nie widzi twojej drukarki Zebra ZD620t, podłączonej kablem USB? Zacznij od kabla, a potem zainstaluj sterownik.
+
+Co zrobić po kolei:
+1. Wciśnij kabel do końca z obu stron. Omiń rozgałęziacz i spróbuj innego kabla, do 2 metrów.
+2. Wyłącz drukarkę i odłącz kabel USB.
+3. Zainstaluj na komputerze program Zebra Setup Utilities.
+4. Podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście.
+5. Nie ma jej? Kliknij instalację nowej drukarki (Install New Printer), wybierz swój model i port USB.
+6. Wydrukuj etykietę testową.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Kabel USB
+0:16 Najpierw sterownik, potem drukarka
+0:40 Etykieta testowa. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

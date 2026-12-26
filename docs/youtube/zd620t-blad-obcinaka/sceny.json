@@ -1,0 +1,83 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD620t z obcinakiem świeci na czerwono i pokazuje komunikat „Cut Error”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          7.12,
+          8.0
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 6.696,
+      "do": 7.0
+    },
+    {
+      "tekst": "Nóż stanął w połowie drogi. Zatrzymała go etykieta, klej albo coś obcego.",
+      "od": 7.0,
+      "tekstOd": 7.3,
+      "tekstDo": 11.964,
+      "do": 12.5
+    },
+    {
+      "tekst": "Nie masz ekranu? Wtedy na czerwono świeci tylko pierwsza dioda.",
+      "od": 12.5,
+      "tekstOd": 12.8,
+      "tekstDo": 15.968,
+      "do": 16.5
+    },
+    {
+      "tekst": "Przytrzymaj przycisk zasilania przez pięć sekund. Poczekaj, aż drukarka całkiem się wyłączy.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.376,
+      "do": 22.0
+    },
+    {
+      "tekst": "Włącz ją krótkim naciśnięciem. Nóż sprawdzi, czy droga jest wolna.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 25.86,
+      "do": 26.5
+    },
+    {
+      "tekst": "Nie wkładaj do szczeliny palców, patyczka ani śrubokręta. Alkoholu też nie, bo zniszczy powłokę noża.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 32.24,
+      "do": 32.5
+    },
+    {
+      "tekst": "Pierwsza dioda świeci na zielono? Wydrukuj i utnij jedną etykietę na próbę.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 36.816,
+      "do": 37.5
+    },
+    {
+      "tekst": "Nóż ma ciąć w przerwie między etykietami. Gdy tnie przez etykietę, zbiera się na nim klej.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 42.4,
+      "do": 43.0
+    },
+    {
+      "tekst": "Każdy odcinek ma mieć co najmniej dwa i pół centymetra.",
+      "od": 43.0,
+      "tekstOd": 43.3,
+      "tekstDo": 46.084,
+      "do": 46.5
+    },
+    {
+      "tekst": "Błąd wraca? W środku nie ma części, które wymienisz sam. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 46.5,
+      "tekstOd": 46.8,
+      "tekstDo": 53.624,
+      "do": 59.0
+    }
+  ],
+  "koniec": 59.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

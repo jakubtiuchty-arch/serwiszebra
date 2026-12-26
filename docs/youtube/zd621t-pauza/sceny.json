@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t nie drukuje, a druga dioda świeci na żółto?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.24,
+      "do": 5.5
+    },
+    {
+      "tekst": "Drukarka jest zatrzymana. Wydruki czekają w środku, ale nic nie wychodzi.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.64,
+      "do": 10.0
+    },
+    {
+      "tekst": "Naciśnij przycisk pauzy. Dioda gaśnie i drukarka rusza dalej.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 13.924,
+      "do": 14.5
+    },
+    {
+      "tekst": "Obok świeci też czerwona? Wtedy otwarta jest pokrywa. Dociśnij oba przednie rogi, aż klikną zatrzaski.",
+      "od": 14.5,
+      "tekstOd": 14.8,
+      "tekstDo": 20.512,
+      "do": 21.0
+    },
+    {
+      "tekst": "Nie chcesz starych wydruków? W czasie pauzy przytrzymaj przycisk anulowania przez dwie sekundy. Skasujesz wszystkie.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 27.06,
+      "do": 27.5
+    },
+    {
+      "tekst": "Krótkie naciśnięcie kasuje tylko następny wydruk.",
+      "od": 27.5,
+      "tekstOd": 27.8,
+      "tekstDo": 30.344,
+      "do": 31.0
+    },
+    {
+      "tekst": "Teraz naciśnij pauzę, a potem przycisk wysuwu. Powinna wyjść jedna pusta etykieta.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 36.252,
+      "do": 36.5
+    },
+    {
+      "tekst": "Świeci sama zielona dioda? Drukuj dalej.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 39.152,
+      "do": 39.5
+    },
+    {
+      "tekst": "Pauza włącza się bez powodu? Panel albo elektronika mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 47.4,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

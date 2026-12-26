@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621d nie odkleja etykiet od podkładu?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.648,
+      "do": 5.0
+    },
+    {
+      "tekst": "Potrzebny jest do tego odklejak, moduł z przodu drukarki. Podkład zawija się w dół, a etykieta wychodzi sama.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 11.004,
+      "do": 11.5
+    },
+    {
+      "tekst": "Sprawdź sterownik. Sposób odbioru etykiet ma być ustawiony na odklejanie.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.64,
+      "do": 16.0
+    },
+    {
+      "tekst": "Naciskaj przycisk wysuwu, aż wyjdzie dziesięć centymetrów etykiet.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 19.572,
+      "do": 20.0
+    },
+    {
+      "tekst": "Unieś je do góry i pociągnij do siebie złoty zatrzask. Drzwiczki się otworzą.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 24.228,
+      "do": 24.5
+    },
+    {
+      "tekst": "Włóż podkład między drzwiczki a drukarkę, napnij go i zamknij drzwiczki.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 28.768,
+      "do": 29.0
+    },
+    {
+      "tekst": "Raz naciśnij przycisk wysuwu. Etykieta sama odkleja się od podkładu? Gotowe.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 33.66,
+      "do": 34.0
+    },
+    {
+      "tekst": "Dalej nic? Otwórz drzwiczki i patyczkiem z alkoholem wyczyść krawędź, wałek i okienko czujnika.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 39.828,
+      "do": 40.5
+    },
+    {
+      "tekst": "Zabieraj każdą etykietę od razu. Inaczej skleją się i zablokują odklejak.",
+      "od": 40.5,
+      "tekstOd": 40.8,
+      "tekstDo": 44.824,
+      "do": 45.5
+    },
+    {
+      "tekst": "Dalej nie odkleja? Moduł albo jego czujnik wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 45.5,
+      "tekstOd": 45.8,
+      "tekstDo": 52.952,
+      "do": 58.0
+    }
+  ],
+  "koniec": 58.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

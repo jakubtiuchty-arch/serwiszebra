@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:04,286
+Czy twojej drukarki Zebra ZD621t nie widać w sieci?
+
+2
+00:00:05,300 --> 00:00:07,275
+Spójrz na ostatnią, piątą diodę.
+
+3
+00:00:07,325 --> 00:00:07,972
+Nie świeci?
+
+4
+00:00:08,022 --> 00:00:09,554
+Drukarka nie czuje kabla.
+
+5
+00:00:10,300 --> 00:00:14,590
+Wciśnij kabel z obu stron, aż kliknie: w gniazdo z tyłu drukarki i w router.
+
+6
+00:00:14,640 --> 00:00:16,018
+Spróbuj też innego kabla.
+
+7
+00:00:16,800 --> 00:00:17,817
+Świeci na czerwono?
+
+8
+00:00:17,867 --> 00:00:19,784
+Kabel jest, ale sieć nie odpowiada.
+
+9
+00:00:19,834 --> 00:00:21,694
+Spróbuj innego gniazda w routerze.
+
+10
+00:00:22,300 --> 00:00:24,070
+Świeci na zielono albo na żółto?
+
+11
+00:00:24,120 --> 00:00:24,810
+Kabel działa.
+
+12
+00:00:25,800 --> 00:00:26,397
+Teraz adres.
+
+13
+00:00:26,447 --> 00:00:29,687
+Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.
+
+14
+00:00:29,737 --> 00:00:31,574
+Znajdziesz go na drugiej etykiecie.
+
+15
+00:00:32,300 --> 00:00:33,036
+Same zera?
+
+16
+00:00:33,086 --> 00:00:35,236
+Drukarka nie dostała adresu.
+
+17
+00:00:35,286 --> 00:00:37,514
+W programie Zebry ustaw DHCP.
+
+18
+00:00:38,300 --> 00:00:40,028
+Nie możesz zmienić ustawień?
+
+19
+00:00:40,078 --> 00:00:45,045
+Drukarki kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną.
+
+20
+00:00:45,095 --> 00:00:46,378
+Najpierw ustaw hasło.
+
+21
+00:00:47,300 --> 00:00:47,903
+Adres jest?
+
+22
+00:00:47,953 --> 00:00:50,042
+Dodaj pod nim drukarkę w komputerze.
+
+23
+00:00:50,092 --> 00:00:50,458
+Gotowe.
+
+24
+00:00:51,300 --> 00:00:52,597
+Sieć dalej nie działa?
+
+25
+00:00:52,647 --> 00:00:54,740
+Karta sieciowa może być uszkodzona.
+
+26
+00:00:54,790 --> 00:00:56,823
+Zgłoś drukarkę na serwis-zebry.pl.
+
+27
+00:00:56,873 --> 00:00:57,986
+Link masz w opisie.

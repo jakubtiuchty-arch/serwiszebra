@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,958
+Czy wydruk z twojej drukarki Zebra ZD621t rozmazuje się i zostawia czarne smugi?
+
+2
+00:00:06,800 --> 00:00:08,654
+Przesuń mocno palcem po wydruku.
+
+3
+00:00:08,704 --> 00:00:09,428
+Druk schodzi?
+
+4
+00:00:09,478 --> 00:00:11,630
+Taśma barwiąca nie pasuje do etykiet.
+
+5
+00:00:12,300 --> 00:00:14,126
+Taśma woskowa trzyma się papieru.
+
+6
+00:00:14,176 --> 00:00:16,002
+Do folii potrzebna jest żywiczna.
+
+7
+00:00:16,800 --> 00:00:18,410
+Taśmy żywiczne drukują wolniej.
+
+8
+00:00:18,460 --> 00:00:21,622
+Ustaw w sterowniku najwyżej dziesięć centymetrów na sekundę.
+
+9
+00:00:22,300 --> 00:00:23,623
+Zmniejsz też zaczernienie.
+
+10
+00:00:23,673 --> 00:00:26,106
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+11
+00:00:26,800 --> 00:00:28,816
+Smugi są nawet w pustych miejscach?
+
+12
+00:00:28,866 --> 00:00:29,761
+Wyczyść głowicę.
+
+13
+00:00:29,811 --> 00:00:32,358
+Otwórz pokrywę, ale uważaj, może być gorąca.
+
+14
+00:00:33,300 --> 00:00:36,404
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+15
+00:00:36,454 --> 00:00:38,362
+Wyczyść też wałek i odczekaj minutę.
+
+16
+00:00:39,300 --> 00:00:41,671
+Druk jest czysty i nie schodzi pod palcem?
+
+17
+00:00:41,721 --> 00:00:42,074
+Gotowe.
+
+18
+00:00:42,800 --> 00:00:43,715
+Smugi zostają?
+
+19
+00:00:43,765 --> 00:00:46,128
+Głowica albo wałek mogą być zużyte.
+
+20
+00:00:46,178 --> 00:00:48,472
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,522 --> 00:00:49,782
+Link masz w opisie.

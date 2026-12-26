@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy akumulator w twojej drukarce Zebra ZD621t świeci na czerwono i nie ładuje się? Górna dioda na akumulatorze pokazuje jego stan: żółta – ładuje się, zielona – naładowany.
+
+Co zrobić po kolei:
+1. Naciśnij przycisk na akumulatorze. Diody pokażą, ile zostało prądu.
+2. Podłącz zasilacz do gniazda w akumulatorze. Ładowanie od zera trwa około 2 godzin.
+3. Miga na czerwono? Akumulator jest za gorący albo za zimny. Zostaw go w pokojowej temperaturze.
+4. Świeci na czerwono bez przerwy? Wyjmij akumulator, włóż go z powrotem i naładuj.
+
+Ładowanie rusza dopiero poniżej 90% i zatrzymuje się, gdy drukarka drukuje. Tak ma być.
+
+Dalej czerwona? Akumulator jest zużyty albo uszkodzony i trzeba go wymienić.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co pokazują diody akumulatora
+0:18 Ładowanie
+0:30 Czerwona dioda
+0:43 Kiedy wymienić akumulator
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

@@ -789,7 +789,7 @@ export class DrukarkaFilm extends Drukarka {
 const wersjaEth = (w: Wersja) => w.startsWith('ZD230')
 
 /** etykiety z serii ZT610 i dwa rodzaje złego wydruku: przesunięty (druk wchodzi na przerwę) i zniekształcony (ściśnięty) */
-const rysujRodzaj = (k: HTMLCanvasElement, r: Rodzaj, wierzch: boolean, szer: number) => {
+export const rysujRodzaj = (k: HTMLCanvasElement, r: Rodzaj, wierzch: boolean, szer: number) => {
   const c = k.getContext('2d')!
   if (r === 'raport' || r === 'rapsiec' || r === 'rapzera') {
     rysujTasme(c, 'puste', wierzch, szer)
@@ -838,7 +838,7 @@ const rysujRaport = (c: CanvasRenderingContext2D, w: number, r: 'raport' | 'raps
   const dy = siec ? 0.62 : 0.55
   W.forEach(([a, b], i) => {
     const y = (1.62 + i * dy) * u
-    c.font = f(700, siec && i === 2 ? 0.56 : 0.44)
+    c.font = f(700, siec && i === 2 ? 0.5 : 0.44)
     c.fillText(a, 0.6 * u, y)
     c.font = f(600, siec && i === 2 ? 0.5 : 0.42)
     c.fillText(b, 5.75 * u, y)

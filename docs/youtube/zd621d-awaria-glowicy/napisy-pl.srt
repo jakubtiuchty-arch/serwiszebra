@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:05,494
+Czy w twojej drukarce Zebra ZD621d dwie diody migają naraz na czerwono?
+
+2
+00:00:06,300 --> 00:00:07,639
+Miga pierwsza i druga.
+
+3
+00:00:07,689 --> 00:00:10,354
+To znaczy: drukarka sama wyłączyła głowicę.
+
+4
+00:00:11,300 --> 00:00:14,604
+Głowica jest mocno przegrzana albo zepsuło się jej zasilanie.
+
+5
+00:00:14,654 --> 00:00:16,474
+Nie dotykaj jej, bo może poparzyć.
+
+6
+00:00:17,300 --> 00:00:19,736
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+7
+00:00:19,786 --> 00:00:21,258
+Poczekaj, aż wszystko zgaśnie.
+
+8
+00:00:22,300 --> 00:00:24,282
+Daj drukarce kilka minut, żeby ostygła.
+
+9
+00:00:25,300 --> 00:00:27,322
+Teraz włącz ją krótkim naciśnięciem.
+
+10
+00:00:28,300 --> 00:00:29,994
+Pierwsza dioda świeci na zielono?
+
+11
+00:00:30,044 --> 00:00:31,738
+Wydrukuj jedną etykietę na próbę.
+
+12
+00:00:32,300 --> 00:00:35,594
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+13
+00:00:36,300 --> 00:00:37,684
+Te same diody wracają?
+
+14
+00:00:37,734 --> 00:00:39,379
+Głowicy nie naprawisz sam.
+
+15
+00:00:39,429 --> 00:00:41,595
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:41,645 --> 00:00:42,834
+Link masz w opisie.

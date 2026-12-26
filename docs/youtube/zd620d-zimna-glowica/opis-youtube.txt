@@ -1,0 +1,26 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620d miga na żółto i pokazuje komunikat Printhead Under Temp? Głowica jest za zimna. Drukarka potrzebuje co najmniej 5 stopni.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę. Przytrzymaj przycisk zasilania przez 5 sekund.
+2. Przenieś ją w cieplejsze miejsce i zostaw, niech ogrzeje się sama.
+3. Dopiero ciepłą drukarkę włącz krótkim naciśnięciem.
+
+⚠️ Nie używaj suszarki ani grzejnika. Przy nagłym ogrzaniu w środku skrapla się woda.
+
+Jest ciepło, a komunikat wraca albo widzisz komunikat Thermistor? Uszkodzony jest czujnik temperatury w głowicy i trzeba wymienić głowicę. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Głowica jest za zimna
+0:14 Wyłączenie i ogrzanie
+0:27 Włączenie
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620d #drukarkaetykiet

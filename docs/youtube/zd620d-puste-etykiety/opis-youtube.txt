@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620d wysuwa etykiety, ale są całkiem puste? Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje. Potrzebuje etykiet termicznych.
+
+Co zrobić po kolei:
+1. Szybko i mocno zarysuj etykietę paznokciem. Nie ma czarnego śladu? Załóż etykiety termiczne.
+2. Ślad jest, a wydruk pusty? Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+3. Obróć rolkę. Strona do druku ma być na górze, od strony głowicy.
+4. Patyczkiem z alkoholem izopropylowym przetrzyj głowicę od środka na zewnątrz. Odczekaj minutę.
+5. Zamknij pokrywę i wydrukuj test. Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Test też jest pusty? Nie działa głowica albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Puste etykiety
+0:11 Od czego zacząć
+0:21 Próba paznokciem i strona do druku
+0:36 Wydruk testowy. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620d #drukarkaetykiet

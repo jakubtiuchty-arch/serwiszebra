@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD620d świeci na żółto i pokazuje komunikat Out Of Memory? Drukarce zabrakło pamięci na grafikę, czcionkę albo wzór etykiety. Bez ekranu pierwsza dioda świeci na żółto, a trzecia miga.
+
+Co zrobić po kolei:
+1. Sprawdź w sterowniku szerokość etykiety. Ma być taka jak na rolce.
+2. Odchudź projekt etykiety: mniejsze logo, mniej zdjęć i czcionek.
+3. Usuń z drukarki stare grafiki, czcionki i wzory etykiet.
+4. Wyłącz drukarkę i włącz ją jeszcze raz.
+5. Wyślij etykietę jeszcze raz.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Komunikat wraca nawet przy prostej etykiecie? Uszkodzona może być płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarce zabrakło pamięci
+0:17 Rozmiar i projekt etykiety
+0:28 Usunięcie starych plików
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620d #drukarkaetykiet

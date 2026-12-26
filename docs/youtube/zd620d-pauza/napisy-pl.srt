@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,166
+Czy twoja Zebra ZD620d nie drukuje, a druga dioda świeci na żółto?
+
+2
+00:00:05,800 --> 00:00:07,083
+Drukarka jest zatrzymana.
+
+3
+00:00:07,133 --> 00:00:09,590
+Wydruki czekają w środku, ale nic nie wychodzi.
+
+4
+00:00:10,300 --> 00:00:11,700
+Naciśnij przycisk pauzy.
+
+5
+00:00:11,750 --> 00:00:13,874
+Dioda gaśnie i drukarka rusza dalej.
+
+6
+00:00:14,800 --> 00:00:16,178
+Obok świeci też czerwona?
+
+7
+00:00:16,228 --> 00:00:17,720
+Wtedy otwarta jest pokrywa.
+
+8
+00:00:17,770 --> 00:00:20,462
+Dociśnij oba przednie rogi, aż klikną zatrzaski.
+
+9
+00:00:21,300 --> 00:00:22,665
+Nie chcesz starych wydruków?
+
+10
+00:00:22,715 --> 00:00:25,999
+W czasie pauzy przytrzymaj przycisk anulowania przez dwie sekundy.
+
+11
+00:00:26,049 --> 00:00:27,010
+Skasujesz wszystkie.
+
+12
+00:00:27,800 --> 00:00:30,294
+Krótkie naciśnięcie kasuje tylko następny wydruk.
+
+13
+00:00:31,300 --> 00:00:34,062
+Teraz naciśnij pauzę, a potem przycisk wysuwu.
+
+14
+00:00:34,112 --> 00:00:36,202
+Powinna wyjść jedna pusta etykieta.
+
+15
+00:00:36,800 --> 00:00:38,318
+Świeci sama zielona dioda?
+
+16
+00:00:38,368 --> 00:00:39,102
+Drukuj dalej.
+
+17
+00:00:39,800 --> 00:00:41,466
+Pauza włącza się bez powodu?
+
+18
+00:00:41,516 --> 00:00:44,102
+Panel albo elektronika mogą być uszkodzone.
+
+19
+00:00:44,152 --> 00:00:46,185
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,235 --> 00:00:47,350
+Link masz w opisie.

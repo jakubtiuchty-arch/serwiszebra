@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:06,190
+Czy twoja Zebra ZD620d miga na żółto i pokazuje komunikat „Printhead Under Temp”?
+
+2
+00:00:06,800 --> 00:00:07,910
+Głowica jest za zimna.
+
+3
+00:00:07,960 --> 00:00:10,334
+Drukarka potrzebuje co najmniej pięciu stopni.
+
+4
+00:00:11,300 --> 00:00:12,077
+Nie masz ekranu?
+
+5
+00:00:12,127 --> 00:00:13,730
+Wtedy miga tylko pierwsza dioda.
+
+6
+00:00:14,300 --> 00:00:15,059
+Wyłącz drukarkę.
+
+7
+00:00:15,109 --> 00:00:17,538
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+8
+00:00:18,300 --> 00:00:21,418
+Przenieś ją w cieplejsze miejsce i zostaw, niech ogrzeje się sama.
+
+9
+00:00:22,300 --> 00:00:23,986
+Nie używaj suszarki ani grzejnika.
+
+10
+00:00:24,036 --> 00:00:26,386
+Przy nagłym ogrzaniu w środku skrapla się woda.
+
+11
+00:00:27,300 --> 00:00:30,021
+Dopiero ciepłą drukarkę włącz krótkim naciśnięciem.
+
+12
+00:00:30,071 --> 00:00:31,000
+Świeci na zielono?
+
+13
+00:00:31,050 --> 00:00:31,706
+Drukuj dalej.
+
+14
+00:00:32,300 --> 00:00:35,399
+Jest ciepło, a na ekranie widzisz komunikat „Thermistor”?
+
+15
+00:00:35,449 --> 00:00:37,222
+To czujnik temperatury w głowicy.
+
+16
+00:00:37,800 --> 00:00:39,189
+Tego nie naprawisz sam.
+
+17
+00:00:39,239 --> 00:00:40,690
+Głowicę trzeba wymienić.
+
+18
+00:00:40,740 --> 00:00:42,817
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:42,867 --> 00:00:44,006
+Link masz w opisie.

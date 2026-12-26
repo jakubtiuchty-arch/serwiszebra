@@ -1,0 +1,86 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD620d miga na żółto i pokazuje komunikat „Printhead Under Temp”?",
+      "od": 0.0,
+      "wolno": [
+        [
+          5.92,
+          7.36
+        ],
+        [
+          6.308,
+          7.36
+        ]
+      ],
+      "tekstOd": 0.0,
+      "tekstDo": 6.24,
+      "do": 6.5
+    },
+    {
+      "tekst": "Głowica jest za zimna. Drukarka potrzebuje co najmniej pięciu stopni.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.384,
+      "do": 11.0
+    },
+    {
+      "tekst": "Nie masz ekranu? Wtedy miga tylko pierwsza dioda.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 13.78,
+      "do": 14.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę. Przytrzymaj przycisk zasilania przez pięć sekund.",
+      "od": 14.0,
+      "tekstOd": 14.3,
+      "tekstDo": 17.588,
+      "do": 18.0
+    },
+    {
+      "tekst": "Przenieś ją w cieplejsze miejsce i zostaw, niech ogrzeje się sama.",
+      "od": 18.0,
+      "tekstOd": 18.3,
+      "tekstDo": 21.468,
+      "do": 22.0
+    },
+    {
+      "tekst": "Nie używaj suszarki ani grzejnika. Przy nagłym ogrzaniu w środku skrapla się woda.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 26.436,
+      "do": 27.0
+    },
+    {
+      "tekst": "Dopiero ciepłą drukarkę włącz krótkim naciśnięciem. Świeci na zielono? Drukuj dalej.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 31.756,
+      "do": 32.0
+    },
+    {
+      "tekst": "Jest ciepło, a na ekranie widzisz komunikat „Thermistor”? To czujnik temperatury w głowicy.",
+      "od": 32.0,
+      "wolno": [
+        [
+          2.42,
+          3.528
+        ]
+      ],
+      "tekstOd": 32.3,
+      "tekstDo": 37.272,
+      "do": 37.5
+    },
+    {
+      "tekst": "Tego nie naprawisz sam. Głowicę trzeba wymienić. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 37.5,
+      "tekstOd": 37.8,
+      "tekstDo": 44.056,
+      "do": 49.5
+    }
+  ],
+  "koniec": 49.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

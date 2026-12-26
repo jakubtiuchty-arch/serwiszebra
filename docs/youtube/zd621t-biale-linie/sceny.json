@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t zostawia na etykietach białe linie?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.816,
+      "do": 5.5
+    },
+    {
+      "tekst": "Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 10.48,
+      "do": 11.0
+    },
+    {
+      "tekst": "Czasem jest tylko brudny. Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 15.844,
+      "do": 16.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj głowicę od środka na zewnątrz.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 20.032,
+      "do": 20.5
+    },
+    {
+      "tekst": "Wyczyść też wałek. Obracaj go i zbieraj klej.",
+      "od": 20.5,
+      "tekstOd": 20.8,
+      "tekstDo": 23.568,
+      "do": 24.0
+    },
+    {
+      "tekst": "Obejrzyj taśmę barwiącą. Pomarszczona też zostawia białe miejsca.",
+      "od": 24.0,
+      "tekstOd": 24.3,
+      "tekstDo": 27.844,
+      "do": 28.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i zrób test. Wyłącz drukarkę, przytrzymaj przycisk wysuwu i włącz ją.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 33.728,
+      "do": 34.0
+    },
+    {
+      "tekst": "Linia zniknęła? Gotowe. Czyść głowicę co pięć rolek etykiet.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.956,
+      "do": 38.5
+    },
+    {
+      "tekst": "Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 47.168,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

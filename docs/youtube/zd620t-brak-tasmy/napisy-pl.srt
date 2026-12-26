@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:05,518
+Czy twoja Zebra ZD620t świeci na czerwono i pokazuje komunikat „Ribbon Out”?
+
+2
+00:00:06,300 --> 00:00:08,430
+To znaczy: skończyła się taśma barwiąca.
+
+3
+00:00:08,480 --> 00:00:09,302
+Nie masz ekranu?
+
+4
+00:00:09,352 --> 00:00:12,354
+Wtedy pierwsza dioda świeci na czerwono, a czwarta miga.
+
+5
+00:00:13,300 --> 00:00:15,865
+Nie wyłączaj drukarki, bo stracisz zaczęty wydruk.
+
+6
+00:00:15,915 --> 00:00:18,114
+Pociągnij żółte zatrzaski i otwórz pokrywę.
+
+7
+00:00:18,800 --> 00:00:20,164
+Koniec taśmy jest srebrny.
+
+8
+00:00:20,214 --> 00:00:22,774
+Po nim drukarka poznaje, że trzeba założyć nową.
+
+9
+00:00:23,800 --> 00:00:25,275
+Zdejmij pełną rolkę z góry.
+
+10
+00:00:25,325 --> 00:00:27,646
+Na jej miejsce przełóż pustą gilzę z dołu.
+
+11
+00:00:28,300 --> 00:00:29,630
+Nową taśmę załóż na dół.
+
+12
+00:00:29,680 --> 00:00:33,426
+Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.
+
+13
+00:00:34,300 --> 00:00:37,588
+Przeprowadź taśmę przed głowicą i przyklej ją do górnej gilzy.
+
+14
+00:00:37,638 --> 00:00:39,850
+Obróć pokrętło do tyłu, aż będzie napięta.
+
+15
+00:00:40,800 --> 00:00:43,497
+Zamknij pokrywę i raz naciśnij przycisk wysuwu.
+
+16
+00:00:43,547 --> 00:00:44,958
+Drukarka dokończy wydruk.
+
+17
+00:00:45,800 --> 00:00:47,140
+Masz etykiety termiczne?
+
+18
+00:00:47,190 --> 00:00:48,182
+Drukują bez taśmy.
+
+19
+00:00:48,232 --> 00:00:50,846
+Wyjmij ją i ustaw w sterowniku druk termiczny.
+
+20
+00:00:51,800 --> 00:00:53,914
+Taśma jest nowa, a komunikat wraca?
+
+21
+00:00:53,964 --> 00:00:56,017
+Czujnik taśmy może być uszkodzony.
+
+22
+00:00:56,067 --> 00:00:58,119
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:58,169 --> 00:00:59,294
+Link masz w opisie.

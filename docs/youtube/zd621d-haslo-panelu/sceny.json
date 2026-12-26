@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621d pyta na ekranie o hasło, którego nie znasz?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.28,
+      "do": 5.5
+    },
+    {
+      "tekst": "Hasło chroni ustawienia w menu. Drukować możesz bez niego.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 8.904,
+      "do": 9.5
+    },
+    {
+      "tekst": "Ważna jest data zakupu. Drukarka kupiona przed 1 sierpnia 2025 roku? Wpisz hasło fabryczne: 1234.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 18.136,
+      "do": 18.5
+    },
+    {
+      "tekst": "Jest nowsza? Hasła fabrycznego nie ma. Ustawia się je przy pierwszym uruchomieniu.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 22.944,
+      "do": 23.5
+    },
+    {
+      "tekst": "Zapytaj osobę, która konfigurowała drukarkę. Hasło to cztery cyfry.",
+      "od": 23.5,
+      "tekstOd": 23.8,
+      "tekstDo": 27.616,
+      "do": 28.0
+    },
+    {
+      "tekst": "Nowe ustawisz w menu: system, ustawienia, a potem hasło.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 31.932,
+      "do": 32.5
+    },
+    {
+      "tekst": "Jest też drugie hasło, do trybu chronionego. Blokuje ustawienia sieci i nie zmienisz ich z ekranu.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 38.072,
+      "do": 38.5
+    },
+    {
+      "tekst": "Zapisz oba hasła w bezpiecznym miejscu.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 40.952,
+      "do": 41.5
+    },
+    {
+      "tekst": "Drukarka przyjęła hasło? Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 43.768,
+      "do": 44.0
+    },
+    {
+      "tekst": "Nikt nie zna hasła? Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 49.22,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

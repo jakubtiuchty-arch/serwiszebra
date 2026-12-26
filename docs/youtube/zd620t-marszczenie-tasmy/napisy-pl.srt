@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,328
+Czy taśma barwiąca w twojej drukarce Zebra ZD620t marszczy się,
+
+2
+00:00:04,378 --> 00:00:06,830
+a na etykietach widać ukośne kreski?
+
+3
+00:00:07,800 --> 00:00:09,958
+W zmarszczce farba nie dotyka etykiety.
+
+4
+00:00:10,008 --> 00:00:11,486
+Zostaje po niej jasny ślad.
+
+5
+00:00:12,300 --> 00:00:16,794
+Otwórz pokrywę i obróć górne pokrętło do tyłu, aż taśma będzie gładka i napięta.
+
+6
+00:00:17,800 --> 00:00:18,812
+Dalej się marszczy?
+
+7
+00:00:18,862 --> 00:00:21,217
+Wyjmij taśmę i obejrzyj wycięcia w gilzach.
+
+8
+00:00:21,267 --> 00:00:23,118
+Wytarte ślizgają się na trzpieniu.
+
+9
+00:00:23,800 --> 00:00:28,086
+Pusta gilza na górze musi mieć taką samą średnicę w środku jak gilza nowej taśmy.
+
+10
+00:00:28,800 --> 00:00:30,729
+Taśma ma być szersza niż etykiety.
+
+11
+00:00:30,779 --> 00:00:33,174
+Załóż ją prosto: prawa strona, potem lewa.
+
+12
+00:00:33,800 --> 00:00:36,138
+Zamknij pokrywę i przytrzymaj przycisk wysuwu.
+
+13
+00:00:36,188 --> 00:00:38,630
+Po dwudziestu centymetrach taśma się wyprostuje.
+
+14
+00:00:39,300 --> 00:00:40,369
+Kreski zniknęły?
+
+15
+00:00:40,419 --> 00:00:40,858
+Gotowe.
+
+16
+00:00:41,800 --> 00:00:42,984
+Dalej się marszczy?
+
+17
+00:00:43,034 --> 00:00:44,997
+Głowica może dociskać nierówno.
+
+18
+00:00:45,047 --> 00:00:47,204
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:47,254 --> 00:00:48,438
+Link masz w opisie.

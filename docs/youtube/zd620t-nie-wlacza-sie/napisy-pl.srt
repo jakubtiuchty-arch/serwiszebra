@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,846
+Czy twoja Zebra ZD620t nie włącza się i nie świeci żadna dioda?
+
+2
+00:00:05,800 --> 00:00:07,035
+Zacznij od zasilacza.
+
+3
+00:00:07,085 --> 00:00:10,521
+Ma dwa kable: jeden idzie do gniazdka, drugi do drukarki.
+
+4
+00:00:10,571 --> 00:00:11,806
+Wciśnij oba do końca.
+
+5
+00:00:12,800 --> 00:00:14,506
+Na zasilaczu świeci zielona dioda?
+
+6
+00:00:14,556 --> 00:00:15,694
+Prąd do niego dochodzi.
+
+7
+00:00:16,300 --> 00:00:16,876
+Nie świeci?
+
+8
+00:00:16,926 --> 00:00:18,354
+Omiń listwę i przedłużacz.
+
+9
+00:00:18,404 --> 00:00:21,994
+Podłącz zasilacz prosto do ściany, najlepiej do innego gniazdka.
+
+10
+00:00:22,800 --> 00:00:24,797
+Użyj zasilacza, który był z drukarką.
+
+11
+00:00:24,847 --> 00:00:26,070
+Inny może być za słaby.
+
+12
+00:00:26,800 --> 00:00:30,318
+Teraz naciśnij przycisk zasilania i trzymaj, aż zaświecą się diody.
+
+13
+00:00:31,300 --> 00:00:32,785
+Masz podstawę z akumulatorem?
+
+14
+00:00:32,835 --> 00:00:34,108
+Podłącz do niej zasilacz.
+
+15
+00:00:34,158 --> 00:00:36,330
+Na pustym akumulatorze drukarka nie ruszy.
+
+16
+00:00:37,300 --> 00:00:39,091
+Pierwsza dioda świeci na zielono?
+
+17
+00:00:39,141 --> 00:00:39,482
+Gotowe.
+
+18
+00:00:40,300 --> 00:00:40,881
+Dalej nic?
+
+19
+00:00:40,931 --> 00:00:43,849
+Uszkodzony może być zasilacz albo płyta główna.
+
+20
+00:00:43,899 --> 00:00:45,175
+Nie otwieraj ich sam.
+
+21
+00:00:45,225 --> 00:00:47,322
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:47,372 --> 00:00:48,522
+Link masz w opisie.

@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,230
+Czy skaner nie czyta kodów z twojej drukarki Zebra ZD620t?
+
+2
+00:00:04,800 --> 00:00:06,429
+Obejrzyj etykietę z bliska.
+
+3
+00:00:06,479 --> 00:00:07,922
+Kreski są grube i zlane?
+
+4
+00:00:07,972 --> 00:00:09,166
+Druk jest za ciemny.
+
+5
+00:00:09,800 --> 00:00:11,907
+Kreski są poszarpane i mają dziury?
+
+6
+00:00:11,957 --> 00:00:13,078
+Druk jest za jasny.
+
+7
+00:00:13,800 --> 00:00:16,231
+Najlepsze ustawienie pokaże ci sama drukarka.
+
+8
+00:00:16,281 --> 00:00:18,822
+Wyłącz ją, przytrzymaj przycisk wysuwu i włącz.
+
+9
+00:00:19,800 --> 00:00:22,443
+Wydrukuje serię etykiet, od jasnych do ciemnych.
+
+10
+00:00:22,493 --> 00:00:24,238
+Zeskanuj je i wybierz najlepszą.
+
+11
+00:00:24,800 --> 00:00:27,347
+Na etykiecie jest poprawka, na przykład plus dwa.
+
+12
+00:00:27,397 --> 00:00:29,414
+O tyle zmień zaczernienie w sterowniku.
+
+13
+00:00:30,300 --> 00:00:33,730
+Wyczyść też głowicę patyczkiem z alkoholem, od środka na zewnątrz.
+
+14
+00:00:34,300 --> 00:00:37,970
+Zostaw puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
+
+15
+00:00:38,800 --> 00:00:40,002
+Skaner czyta kod?
+
+16
+00:00:40,052 --> 00:00:40,518
+Gotowe.
+
+17
+00:00:41,300 --> 00:00:42,876
+Kod dalej się nie skanuje?
+
+18
+00:00:42,926 --> 00:00:44,376
+Głowica może być zużyta.
+
+19
+00:00:44,426 --> 00:00:46,502
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:46,552 --> 00:00:47,690
+Link masz w opisie.

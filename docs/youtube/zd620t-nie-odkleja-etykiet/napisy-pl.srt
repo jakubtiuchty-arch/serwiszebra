@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,358
+Czy twoja Zebra ZD620t nie odkleja etykiet od podkładu?
+
+2
+00:00:05,300 --> 00:00:08,260
+Potrzebny jest do tego odklejak, moduł z przodu drukarki.
+
+3
+00:00:08,310 --> 00:00:10,954
+Podkład zawija się w dół, a etykieta wychodzi sama.
+
+4
+00:00:11,800 --> 00:00:12,710
+Sprawdź sterownik.
+
+5
+00:00:12,760 --> 00:00:15,590
+Sposób odbioru etykiet ma być ustawiony na odklejanie.
+
+6
+00:00:16,300 --> 00:00:19,522
+Naciskaj przycisk wysuwu, aż wyjdzie dziesięć centymetrów etykiet.
+
+7
+00:00:20,300 --> 00:00:23,041
+Unieś je do góry i pociągnij do siebie złoty zatrzask.
+
+8
+00:00:23,091 --> 00:00:24,178
+Drzwiczki się otworzą.
+
+9
+00:00:24,800 --> 00:00:28,718
+Włóż podkład między drzwiczki a drukarkę, napnij go i zamknij drzwiczki.
+
+10
+00:00:29,300 --> 00:00:30,959
+Raz naciśnij przycisk wysuwu.
+
+11
+00:00:31,009 --> 00:00:33,198
+Etykieta sama odkleja się od podkładu?
+
+12
+00:00:33,248 --> 00:00:33,610
+Gotowe.
+
+13
+00:00:34,300 --> 00:00:34,838
+Dalej nic?
+
+14
+00:00:34,888 --> 00:00:39,778
+Otwórz drzwiczki i patyczkiem z alkoholem wyczyść krawędź, wałek i okienko czujnika.
+
+15
+00:00:40,800 --> 00:00:42,538
+Zabieraj każdą etykietę od razu.
+
+16
+00:00:42,588 --> 00:00:44,774
+Inaczej skleją się i zablokują odklejak.
+
+17
+00:00:45,800 --> 00:00:46,920
+Dalej nie odkleja?
+
+18
+00:00:46,970 --> 00:00:49,456
+Moduł albo jego czujnik wymaga naprawy.
+
+19
+00:00:49,506 --> 00:00:51,667
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:51,717 --> 00:00:52,902
+Link masz w opisie.

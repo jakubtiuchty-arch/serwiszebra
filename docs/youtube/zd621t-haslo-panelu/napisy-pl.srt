@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:05,046
+Czy twoja Zebra ZD621t pyta na ekranie o hasło, którego nie znasz?
+
+2
+00:00:05,800 --> 00:00:07,438
+Hasło chroni ustawienia w menu.
+
+3
+00:00:07,488 --> 00:00:08,854
+Drukować możesz bez niego.
+
+4
+00:00:09,800 --> 00:00:11,768
+Ważna jest data zakupu.
+
+5
+00:00:11,818 --> 00:00:15,629
+Drukarka kupiona przed 1 sierpnia 2025 roku?
+
+6
+00:00:15,679 --> 00:00:18,086
+Wpisz hasło fabryczne: 1234.
+
+7
+00:00:18,800 --> 00:00:19,372
+Jest nowsza?
+
+8
+00:00:19,422 --> 00:00:20,667
+Hasła fabrycznego nie ma.
+
+9
+00:00:20,717 --> 00:00:22,894
+Ustawia się je przy pierwszym uruchomieniu.
+
+10
+00:00:23,800 --> 00:00:26,294
+Zapytaj osobę, która konfigurowała drukarkę.
+
+11
+00:00:26,344 --> 00:00:27,566
+Hasło to cztery cyfry.
+
+12
+00:00:28,300 --> 00:00:31,882
+Nowe ustawisz w menu: system, ustawienia, a potem hasło.
+
+13
+00:00:32,800 --> 00:00:35,141
+Jest też drugie hasło, do trybu chronionego.
+
+14
+00:00:35,191 --> 00:00:38,022
+Blokuje ustawienia sieci i nie zmienisz ich z ekranu.
+
+15
+00:00:38,800 --> 00:00:40,902
+Zapisz oba hasła w bezpiecznym miejscu.
+
+16
+00:00:41,800 --> 00:00:43,274
+Drukarka przyjęła hasło?
+
+17
+00:00:43,324 --> 00:00:43,718
+Gotowe.
+
+18
+00:00:44,300 --> 00:00:45,548
+Nikt nie zna hasła?
+
+19
+00:00:45,598 --> 00:00:47,872
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:47,922 --> 00:00:49,170
+Link masz w opisie.

@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD620d wysuwa etykiety, ale są całkiem puste?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.296,
+      "do": 5.5
+    },
+    {
+      "tekst": "Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje. Potrzebuje etykiet termicznych.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 11.264,
+      "do": 11.5
+    },
+    {
+      "tekst": "Zrób test. Szybko i mocno zarysuj etykietę paznokciem.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 14.984,
+      "do": 15.5
+    },
+    {
+      "tekst": "Jest czarny ślad? Etykieta jest dobra. Nie ma śladu? Załóż etykiety termiczne.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 20.352,
+      "do": 21.0
+    },
+    {
+      "tekst": "Ślad jest, a wydruk pusty? Rolka może leżeć odwrotnie. Otwórz pokrywę.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 25.5,
+      "do": 26.0
+    },
+    {
+      "tekst": "Strona do druku ma być na górze, od strony głowicy. Obróć rolkę i załóż ją od nowa.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.892,
+      "do": 31.5
+    },
+    {
+      "tekst": "Przetrzyj głowicę patyczkiem z alkoholem, od środka na zewnątrz. Odczekaj minutę.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.008,
+      "do": 36.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i wydrukuj test. Przytrzymaj przyciski wysuwu i anulowania przez dwie sekundy.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 41.776,
+      "do": 42.0
+    },
+    {
+      "tekst": "Na etykiecie są napisy? Gotowe.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 44.252,
+      "do": 44.5
+    },
+    {
+      "tekst": "Test też jest pusty? Nie działa głowica albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.5,
+      "tekstOd": 44.8,
+      "tekstDo": 51.784,
+      "do": 57.0
+    }
+  ],
+  "koniec": 57.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

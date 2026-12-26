@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:05,529
+Czy w twojej drukarce Zebra ZD621t wydruk przesuwa się i wchodzi na następną
+
+2
+00:00:05,579 --> 00:00:06,190
+etykietę?
+
+3
+00:00:06,800 --> 00:00:10,830
+Winna jest zwykle jedna z trzech rzeczy: rolka, czujnik albo wałek.
+
+4
+00:00:11,800 --> 00:00:15,238
+Otwórz pokrywę i dosuń prowadnice do rolki, ale jej nie ściskaj.
+
+5
+00:00:15,800 --> 00:00:16,492
+Ustaw czujnik.
+
+6
+00:00:16,542 --> 00:00:18,770
+Przy przerwach między etykietami na środku,
+
+7
+00:00:18,820 --> 00:00:20,942
+przy czarnym znaczniku dokładnie pod nim.
+
+8
+00:00:21,800 --> 00:00:23,755
+Wyczyść wałek patyczkiem z alkoholem.
+
+9
+00:00:23,805 --> 00:00:26,086
+Brudny się ślizga, a wydruk jest ściśnięty.
+
+10
+00:00:26,800 --> 00:00:28,737
+Zamknij pokrywę i skalibruj drukarkę.
+
+11
+00:00:28,787 --> 00:00:31,958
+Przytrzymaj przyciski pauzy i anulowania przez dwie sekundy.
+
+12
+00:00:32,800 --> 00:00:34,972
+Sprawdź też rozmiar etykiety w sterowniku.
+
+13
+00:00:35,022 --> 00:00:36,294
+Ma być taki jak na rolce.
+
+14
+00:00:37,300 --> 00:00:38,794
+Wydruk trafia w etykietę?
+
+15
+00:00:38,844 --> 00:00:39,226
+Gotowe.
+
+16
+00:00:39,800 --> 00:00:40,984
+Dalej się przesuwa?
+
+17
+00:00:41,034 --> 00:00:42,412
+Wałek może być zużyty.
+
+18
+00:00:42,462 --> 00:00:44,620
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:44,670 --> 00:00:45,854
+Link masz w opisie.

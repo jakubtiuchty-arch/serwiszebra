@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra ZD621t nie łączy się z Wi-Fi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.928,
+      "do": 4.5
+    },
+    {
+      "tekst": "Popatrz na ostatnią, piątą diodę. Pokazuje, na którym etapie drukarka utknęła.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.192,
+      "do": 9.5
+    },
+    {
+      "tekst": "Nie świeci wcale? Twoja drukarka może nie mieć Wi-Fi. To opcja, nie ma jej każda sztuka.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 14.48,
+      "do": 15.0
+    },
+    {
+      "tekst": "Miga na czerwono? Szuka sieci. Nazwa sieci musi się zgadzać co do litery.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 19.524,
+      "do": 20.0
+    },
+    {
+      "tekst": "Miga na żółto? Znalazła sieć, ale nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 25.57,
+      "do": 26.0
+    },
+    {
+      "tekst": "Miga na zielono? Jest połączona, ale sygnał jest słaby. Przysuń ją bliżej routera.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.972,
+      "do": 31.5
+    },
+    {
+      "tekst": "Sieć i hasło ustawisz z komputera, programem Zebra Setup Utilities. Podłącz na ten czas kabel USB.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.48,
+      "do": 37.0
+    },
+    {
+      "tekst": "Nie możesz zmienić ustawień? Drukarki kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną. Najpierw ustaw hasło.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 45.596,
+      "do": 46.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono i już nie miga? Gotowe.",
+      "od": 46.0,
+      "tekstOd": 46.3,
+      "tekstDo": 49.028,
+      "do": 49.5
+    },
+    {
+      "tekst": "Świeci na czerwono bez przerwy? Karta Wi-Fi może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 49.5,
+      "tekstOd": 49.8,
+      "tekstDo": 56.856,
+      "do": 62.0
+    }
+  ],
+  "koniec": 62.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

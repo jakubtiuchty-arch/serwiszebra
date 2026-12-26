@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:05,438
+Czy w twojej drukarce Zebra ZD620d dwie diody migają naraz na czerwono?
+
+2
+00:00:06,300 --> 00:00:09,168
+Na ekranie jest komunikat „Printhead Shutdown”.
+
+3
+00:00:09,218 --> 00:00:11,838
+To znaczy: drukarka sama wyłączyła głowicę.
+
+4
+00:00:12,800 --> 00:00:16,104
+Głowica jest mocno przegrzana albo zepsuło się jej zasilanie.
+
+5
+00:00:16,154 --> 00:00:17,974
+Nie dotykaj jej, bo może poparzyć.
+
+6
+00:00:18,800 --> 00:00:21,236
+Przytrzymaj przycisk zasilania przez pięć sekund.
+
+7
+00:00:21,286 --> 00:00:22,758
+Poczekaj, aż wszystko zgaśnie.
+
+8
+00:00:23,800 --> 00:00:25,782
+Daj drukarce kilka minut, żeby ostygła.
+
+9
+00:00:26,800 --> 00:00:28,822
+Teraz włącz ją krótkim naciśnięciem.
+
+10
+00:00:29,800 --> 00:00:31,494
+Pierwsza dioda świeci na zielono?
+
+11
+00:00:31,544 --> 00:00:33,238
+Wydrukuj jedną etykietę na próbę.
+
+12
+00:00:33,800 --> 00:00:37,094
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+13
+00:00:37,800 --> 00:00:39,184
+Te same diody wracają?
+
+14
+00:00:39,234 --> 00:00:40,879
+Głowicy nie naprawisz sam.
+
+15
+00:00:40,929 --> 00:00:43,095
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:43,145 --> 00:00:44,334
+Link masz w opisie.

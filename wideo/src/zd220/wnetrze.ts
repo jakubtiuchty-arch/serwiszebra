@@ -35,7 +35,9 @@ export type Wnetrze = {
 type Pkt = [number, number, number?]
 /** odwrotność Z: z modelu (cm) na odległość od czoła (mm) */
 const OPISzc = (Z: (zr: number) => number, z: number) => (Z(0) - z) * 10
-export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group, G: THREE.Group, m: Mat, eth: boolean, nazwa: string): Wnetrze => {
+export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group, G: THREE.Group, m: Mat, eth: boolean, nazwa: string, opc: { okno?: { zr: P2; x: number }; bezZlaczy?: boolean; /** t: o ile mm szersza połowa szczeliny wylotowej */ sx?: number; /** t: false = język klapy buduje model */ jezyk?: false; /** o ile mm niżej pod szew sięga czarny pas za szczeliną podziału */ pasDol?: number } = {}): Wnetrze => {
+  const sx = opc.sx ?? 0
+  const pd = opc.pasDol ?? 0
   const N = WN[typ]
   const { Z, S, O } = b
   const siatka = (g: THREE.BufferGeometry, mt: THREE.Material | THREE.Material[], r: THREE.Object3D, cien = true) => {
@@ -194,7 +196,23 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
       const pk: P2 = [q.o[0] + ((p1[1] - p0[1]) / l) * 3.6, q.o[1] - ((p1[0] - p0[0]) / l) * 3.6]
       if (pk[0] > 54 && pk[1] > 100) gd.push(pk)
     })
-    wneka([[53, S(53) + 1], [53, gd[0][1] - 2], ...gd, [203, 96], [198, S(198) + 1]], -70.9, 70.4, pol, K)
+    const kom: P2[] = [[53, S(53) + 1], [53, gd[0][1] - 2], ...gd, [203, 96], [198, S(198) + 1]]
+    if (!opc.okno) wneka(kom, -70.9, 70.4, pol, K)
+    else {
+      // okno w klapie: sufit komory ma otwór, zostają pasy po bokach
+      const { zr: [o0, o1], x: ox } = opc.okno
+      const i0 = kom.findIndex((q, i) => i > 1 && q[0] >= o0)
+      const i1 = kom.findIndex((q, i) => i > i0 && q[0] >= o1)
+      wneka(kom.slice(0, i0 + 1), -70.9, 70.4, pol, K, false)
+      wneka(kom.slice(i1), -70.9, 70.4, pol, K, false)
+      for (const [a, c] of [[-70.9, -ox], [ox, 70.4]]) wneka(kom.slice(i0, i1 + 1), a, c, pol, K, false)
+      for (const x of [-70.9, 70.4]) {
+        const s = new THREE.ShapeGeometry(new THREE.Shape(kom.map(([a, y]) => new THREE.Vector2(-Z(a), y / 10))))
+        s.rotateY(Math.PI / 2)
+        s.translate(x / 10, 0, 0)
+        siatka(x > 0 ? odwroc(s) : s, pol, K)
+      }
+    }
     // głowica: płyta 2 mm w głębi, linia grzejna dokładnie nad osią wałka
     const y0 = N.wal[1] + RW + 0.35
     const g = plytaGlow(119, 21)
@@ -232,14 +250,14 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
     const X = 97
     wSzwie([[-91.2, 20], [-96.8, 34.4], [-X, 246], [X, 246], [96.8, 34.4], [91.2, 20]], [[[-87.4, 23.8], [-93, 37], [-93, 240], [93, 240], [93, 37], [87.4, 23.8]]], 0.3, 1.4, mat('#1F2327', 0.62, { specularIntensity: 0.5 }), K)
     // język klapy zasłania wycięcie w podstawie
-    pl([[19.55, 74.2], [20.2, 65], [22.6, 65.2], [23.4, 75]], -56.6, 56.6, m.obud, K, 0.4)
+    if (opc.jezyk !== false) pl([[19.55, 74.2], [20.2, 65], [22.6, 65.2], [23.4, 75]], -56.6 - sx, 56.6 + sx, m.obud, K, 0.4)
     {
-      const q = siatka(new THREE.PlaneGeometry(11.7, 1.2), czern, K, false)
+      const q = siatka(new THREE.PlaneGeometry(11.7 + sx / 5, 1.2), czern, K, false)
       q.position.set(0, 6.78, Z(23.8))
-      const q2 = siatka(new THREE.PlaneGeometry(11.72, 0.22), czern, K, false)
+      const q2 = siatka(new THREE.PlaneGeometry(11.72 + sx / 5, 0.22), czern, K, false)
       q2.position.set(0, 6.38, Z(20.55))
       tlo.push(q, q2)
-      for (const x of [-5.76, 5.76]) {
+      for (const x of [-5.76 - sx / 10, 5.76 + sx / 10]) {
         const s = siatka(new THREE.PlaneGeometry(0.2, 1.1), czern, K, false)
         s.position.set(x, 6.85, Z(20.5))
         tlo.push(s)
@@ -258,8 +276,8 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
   {
     const [f0, i0, t0, xf, xb] = typ === 'd' ? [7.6, 23, 206, 80.9, 85.3] : [20.4, 34.6, 247, 90.7, 96.2]
     const obr = (d: number): Pkt[] => [[-xf + d, f0 + d], [-xb + d, i0 + d * 0.6], [-xb + d, t0], [xb - d, t0], [xb - d, i0 + d * 0.6], [xf - d, f0 + d]]
-    if (typ === 'd') wSzwie(obr(0), [obr(0.9)], -2.6, 3.7, czern, pas)
-    else wSzwie([...obr(0), [59, f0], [59, f0 + 0.9], ...obr(0.9).reverse(), [-59, f0 + 0.9], [-59, f0]], [], -2.6, 3.7, czern, pas)
+    if (typ === 'd') wSzwie(obr(0), [obr(0.9)], -2.6 - pd, 3.7 + pd, czern, pas)
+    else wSzwie([...obr(0), [59 + sx, f0], [59 + sx, f0 + 0.9], ...obr(0.9).reverse(), [-59 - sx, f0 + 0.9], [-59 - sx, f0]], [], -2.6 - pd, 3.7 + pd, czern, pas)
   }
 
   // ───────── podstawa: rama, pulpit, wałek
@@ -276,7 +294,7 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
   const [sx0, sx1] = N.szcz.x
   const trX: P2 = typ === 'd' ? [-74, 63] : [-84, 62]
   const ob: Pkt[] = [[-xF, zF], [-xB, zi], [-xB, zT], [xB, zT], [xB, zi], [xF, zF]]
-  if (zD) ob.push([58.6, zF], [58.6, wz - 8], [-58.6, wz - 8], [-58.6, zF])
+  if (zD) ob.push([58.6 + sx, zF], [58.6 + sx, wz - 8], [-58.6 - sx, wz - 8], [-58.6 - sx, zF])
   const dP = -2.4 // pulpit leży poniżej krawędzi
   const tyl0 = typ === 'd' ? 203 : 244
   wSzwie(ob, [[[-hw, typ === 'd' ? 27 : 32, 1], [-hw, tyl0, 3], [hw, tyl0, 3], [hw, typ === 'd' ? 27 : 32, 1]], ...(typ === 'd' ? [[[trX[0], 11.2, 1], [trX[0], 26.6], [trX[1], 26.6], [trX[1], 11.2, 1]] as Pkt[]] : [])], -0.9, -1.6, rama, B)
@@ -334,7 +352,7 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
     }
   } else {
     // skośna warga pod wylotem, obejmy osi i prowadnice haków wózka
-    pl([[21, 62.6], [21, 63.6], [27.6, 70.6, 1], [28.8, 70.2], [28, 60]], -58.4, 58.4, rama, B, 0.2)
+    pl([[21, 62.6], [21, 63.6], [27.6, 70.6, 1], [28.8, 70.2], [28, 60]], -58.4 - sx, 58.4 + sx, rama, B, 0.2)
     for (const [x0, x1] of [[-60.2, -56], [55, 59.2]]) pl([[24.6, 66], [25.6, 74, 2], [31, 79.4, 3], [37, 79.4, 3], [41.5, 74, 2], [42.4, 66]], x0, x1, ciem, B, 0.5)
     for (const zn of [-1, 1] as const) {
       const X = (a: number, c: number): P2 => (zn > 0 ? [a, c] : [-c, -a])
@@ -700,6 +718,7 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
     const zas = siatka(new THREE.PlaneGeometry((2 * X) / 10, (y1 - y0) / 10), new THREE.MeshBasicMaterial({ color: '#060708' }), B, false)
     zas.position.set(0, (y0 + y1) / 20, Z(dl[0] + 1))
     zas.rotation.y = Math.PI
+    if (!opc.bezZlaczy) {
     // USB typu B
     blaszka(56.6, 67.4, 10.6, 21, metal, 0.1)
     kostka(56.6, 67.4, zt - 6, zt + 0.35, 10.6, 21, metal, B, 0.4)
@@ -735,6 +754,7 @@ export const wnetrze = (b: Bryla, typ: 'd' | 't', K: THREE.Group, B: THREE.Group
     n.position.set(2.7, 2.72, Z(zt + 0.12))
     n.rotation.y = Math.PI
     B.add(n)
+    }
   }
 
   tlo.forEach((q) => (q.userData.y = q.position.y))

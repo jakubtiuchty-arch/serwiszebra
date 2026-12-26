@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy taśma barwiąca w twojej drukarce Zebra ZD620t marszczy się, a na etykietach widać ukośne kreski? W zmarszczce farba nie dotyka etykiety.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Obróć górne pokrętło do tyłu, aż taśma będzie gładka i napięta.
+2. Dalej się marszczy? Wyjmij taśmę i obejrzyj wycięcia w gilzach. Wytarte ślizgają się na trzpieniu.
+3. Sprawdź, czy pusta gilza na górze ma taką samą średnicę w środku jak gilza nowej taśmy.
+4. Załóż taśmę prosto: prawa strona, potem lewa. Ma być szersza niż etykiety.
+5. Zamknij pokrywę i przytrzymaj przycisk wysuwu (FEED), aż wyjdzie 20 cm etykiet.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej się marszczy? Głowica może dociskać nierówno. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd ukośne kreski
+0:12 Napięcie taśmy
+0:33 Wyprostowanie taśmy. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD620t #drukarkaetykiet

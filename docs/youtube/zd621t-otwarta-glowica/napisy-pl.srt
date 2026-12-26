@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:05,262
+Czy twoja Zebra ZD621t świeci na czerwono i pokazuje komunikat „Head Open”,
+
+2
+00:00:05,312 --> 00:00:07,458
+chociaż pokrywa jest zamknięta?
+
+3
+00:00:08,300 --> 00:00:09,949
+To znaczy: głowica jest otwarta.
+
+4
+00:00:09,999 --> 00:00:13,666
+Siedzi w pokrywie, więc drukarka stoi, dopóki pokrywa się nie domknie.
+
+5
+00:00:14,300 --> 00:00:15,096
+Nie masz ekranu?
+
+6
+00:00:15,146 --> 00:00:18,162
+Wtedy pierwsza dioda świeci na czerwono, a druga na żółto.
+
+7
+00:00:18,800 --> 00:00:22,133
+Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz.
+
+8
+00:00:22,183 --> 00:00:23,606
+Mają kliknąć dwa zatrzaski.
+
+9
+00:00:24,300 --> 00:00:24,866
+Nie klika?
+
+10
+00:00:24,916 --> 00:00:27,517
+Pociągnij żółte zatrzaski i otwórz pokrywę.
+
+11
+00:00:27,567 --> 00:00:29,490
+Uważaj, głowica może być gorąca.
+
+12
+00:00:30,300 --> 00:00:31,157
+Sprawdź rolkę.
+
+13
+00:00:31,207 --> 00:00:34,006
+Może mieć najwyżej 12,7 centymetra średnicy.
+
+14
+00:00:34,056 --> 00:00:36,338
+Większa nie zmieści się pod pokrywą.
+
+15
+00:00:37,300 --> 00:00:41,538
+Zobacz też, czy taśma barwiąca i pusta gilza siedzą do końca na swoich miejscach.
+
+16
+00:00:42,300 --> 00:00:45,089
+Zamknij pokrywę i jeszcze raz dociśnij oba rogi.
+
+17
+00:00:45,139 --> 00:00:46,153
+Komunikat zniknął?
+
+18
+00:00:46,203 --> 00:00:46,922
+Drukuj dalej.
+
+19
+00:00:47,800 --> 00:00:48,882
+Komunikat zostaje?
+
+20
+00:00:48,932 --> 00:00:52,026
+Zatrzask albo czujnik pokrywy może być uszkodzony.
+
+21
+00:00:52,076 --> 00:00:54,163
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:54,213 --> 00:00:55,358
+Link masz w opisie.

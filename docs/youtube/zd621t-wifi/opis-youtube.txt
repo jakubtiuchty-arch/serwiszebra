@@ -1,0 +1,37 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t nie łączy się z Wi-Fi? Ostatnia, piąta dioda pokazuje, na którym etapie drukarka utknęła.
+
+Nie świeci: drukarka może nie mieć Wi-Fi. To opcja.
+Miga na czerwono: szuka sieci. Sprawdź nazwę sieci.
+Miga na żółto: nie może się zalogować. Sprawdź hasło i rodzaj zabezpieczeń.
+Miga na zielono: jest połączona, ale sygnał jest słaby.
+Świeci na zielono: połączona.
+
+Co zrobić po kolei:
+1. Podłącz drukarkę do komputera kablem USB.
+2. W programie Zebra Setup Utilities wpisz nazwę sieci i hasło.
+3. Sprawdź kolor piątej diody.
+4. Sygnał jest słaby? Przysuń drukarkę bliżej routera.
+
+Nie możesz zmienić ustawień? Drukarki ZD621 kupione po 1 sierpnia 2025 roku mają część opcji sieciowych wyłączoną. Najpierw ustaw hasło trybu chronionego.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Świeci na czerwono bez przerwy? Karta Wi-Fi może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda sieci
+0:15 Miga na czerwono albo na żółto
+0:26 Słaby sygnał
+0:49 Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet

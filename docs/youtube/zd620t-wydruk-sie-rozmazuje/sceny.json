@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy wydruk z twojej drukarki Zebra ZD620t rozmazuje się i zostawia czarne smugi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.8,
+      "do": 6.0
+    },
+    {
+      "tekst": "Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.18,
+      "do": 11.5
+    },
+    {
+      "tekst": "Taśma woskowa trzyma się papieru. Do folii potrzebna jest żywiczna.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.552,
+      "do": 16.0
+    },
+    {
+      "tekst": "Taśmy żywiczne drukują wolniej. Ustaw w sterowniku najwyżej dziesięć centymetrów na sekundę.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 21.172,
+      "do": 21.5
+    },
+    {
+      "tekst": "Zmniejsz też zaczernienie. Ustaw najniższe, przy którym druk jest wyraźny.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.656,
+      "do": 26.0
+    },
+    {
+      "tekst": "Smugi są nawet w pustych miejscach? Wyczyść głowicę. Otwórz pokrywę, ale uważaj, może być gorąca.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 31.908,
+      "do": 32.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz. Wyczyść też wałek i odczekaj minutę.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 37.912,
+      "do": 38.5
+    },
+    {
+      "tekst": "Druk jest czysty i nie schodzi pod palcem? Gotowe.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 41.624,
+      "do": 42.0
+    },
+    {
+      "tekst": "Smugi zostają? Głowica albo wałek mogą być zużyte. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 49.332,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

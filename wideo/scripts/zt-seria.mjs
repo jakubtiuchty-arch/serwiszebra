@@ -4,10 +4,11 @@
 // ZT_KAT=zt510: seria ZT510 (src/zt510, eksporty Zt510…, foldery zt510-…, plik src/zt510/Seria.ts)
 // ZT_KAT=zt610: seria ZT610/ZT620 (src/zt610, eksporty Zt610…/Zt620…, foldery zt610-…/zt620-…, plik src/zt610/Seria.ts)
 // ZT_KAT=zd220: seria ZD220/ZD230 (src/zd220, eksporty Zd220d…/Zd220t…/Zd230d…/Zd230t…, foldery zd220d-… itd., plik src/zd220/Seria.ts)
+// ZT_KAT=zd62x: seria ZD620/ZD621 (src/zd62x, eksporty Zd620d…/Zd620t…/Zd621d…/Zd621t…, foldery zd620d-… itd., plik src/zd62x/Seria.ts)
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 const KAT = process.env.ZT_KAT || 'zt231'
-const Z4 = KAT === 'zt411' || KAT === 'zt510' || KAT === 'zt610' || KAT === 'zd220' // seria na zestawie ZT411 (Film z ../zt231)
-const WZOR = KAT === 'zd220' ? [/export const (Zd2[23]0[dt]\w+) = utworzFilm\(/g, /^zd2[23]0[dt]-/] : KAT === 'zt610' ? [/export const (Zt6[12]0\w+) = utworzFilm\(/g, /^zt6[12]0-/] : KAT === 'zt510' ? [/export const (Zt510\w+) = utworzFilm\(/g, /^zt510-/] : Z4 ? [/export const (Zt4[12]1\w+) = utworzFilm\(/g, /^zt4[12]1-/] : [/export const (Zt(?:231r?|111|220|230)\w+) = utworzFilm\(/g, /^zt(231r?|111|220|230)-/]
+const Z4 = KAT === 'zt411' || KAT === 'zt510' || KAT === 'zt610' || KAT === 'zd220' || KAT === 'zd62x' // seria na zestawie ZT411 (Film z ../zt231)
+const WZOR = KAT === 'zd62x' ? [/export const (Zd62[01][dt]\w+) = utworzFilm\(/g, /^zd62[01][dt]-/] : KAT === 'zd220' ? [/export const (Zd2[23]0[dt]\w+) = utworzFilm\(/g, /^zd2[23]0[dt]-/] : KAT === 'zt610' ? [/export const (Zt6[12]0\w+) = utworzFilm\(/g, /^zt6[12]0-/] : KAT === 'zt510' ? [/export const (Zt510\w+) = utworzFilm\(/g, /^zt510-/] : Z4 ? [/export const (Zt4[12]1\w+) = utworzFilm\(/g, /^zt4[12]1-/] : [/export const (Zt(?:231r?|111|220|230)\w+) = utworzFilm\(/g, /^zt(231r?|111|220|230)-/]
 const kat = new URL(`../src/${KAT}/`, import.meta.url)
 const docs = new URL('../../docs/youtube/', import.meta.url)
 const naz = (s) => s.split('-').map((x) => x[0].toUpperCase() + x.slice(1)).join('')

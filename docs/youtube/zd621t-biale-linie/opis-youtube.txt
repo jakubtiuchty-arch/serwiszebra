@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra ZD621t zostawia na etykietach białe linie? Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje. Czasem jest tylko brudny.
+
+Co zrobić po kolei:
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę.
+2. Patyczkiem z alkoholem izopropylowym przetrzyj głowicę od środka na zewnątrz. Odczekaj minutę.
+3. Wyczyść też wałek. Obracaj go i zbieraj klej.
+4. Obejrzyj taśmę barwiącą. Pomarszczona też zostawia białe miejsca.
+5. Zamknij pokrywę i zrób test: wyłącz drukarkę, przytrzymaj przycisk wysuwu (FEED) i włącz ją.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. To już naprawa w serwisie.
+
+📖 Wszystkie usterki ZD620 i ZD621:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Skąd białe linie na wydruku
+0:11 Czyszczenie głowicy i wałka
+0:28 Test
+0:38 Spalony punkt: wymiana głowicy
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #ZD621t #drukarkaetykiet
