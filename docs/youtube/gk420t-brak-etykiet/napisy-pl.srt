@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:04,846
+Czy twoja Zebra GK420t miga na czerwono, chociaż etykiety są w środku?
+
+2
+00:00:05,800 --> 00:00:07,138
+Drukarka ich nie widzi.
+
+3
+00:00:07,188 --> 00:00:09,070
+Winny bywa podkład albo czujnik.
+
+4
+00:00:09,800 --> 00:00:12,372
+Nie wyłączaj drukarki, bo stracisz zaczęty wydruk.
+
+5
+00:00:12,422 --> 00:00:15,046
+Pociągnij do siebie oba zatrzaski i otwórz pokrywę.
+
+6
+00:00:15,800 --> 00:00:17,797
+Czy na podkładzie nie brakuje etykiety?
+
+7
+00:00:17,847 --> 00:00:20,998
+Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.
+
+8
+00:00:21,800 --> 00:00:22,552
+Teraz czujniki.
+
+9
+00:00:22,602 --> 00:00:25,172
+Są zamocowane na stałe i nie trzeba ich ustawiać.
+
+10
+00:00:25,222 --> 00:00:27,150
+Przetrzyj je tylko suchym patyczkiem.
+
+11
+00:00:27,800 --> 00:00:29,714
+Wsuń etykiety pod obie prowadnice.
+
+12
+00:00:29,764 --> 00:00:32,430
+Mają leżeć płasko i wystawać z przodu drukarki.
+
+13
+00:00:33,300 --> 00:00:34,247
+Zamknij pokrywę.
+
+14
+00:00:34,297 --> 00:00:37,738
+Dociśnij ją, aż kliknie, i raz naciśnij przycisk wysuwu.
+
+15
+00:00:38,300 --> 00:00:38,934
+Dalej miga?
+
+16
+00:00:38,984 --> 00:00:40,926
+Drukarka musi zmierzyć etykiety.
+
+17
+00:00:40,976 --> 00:00:42,668
+Przytrzymaj przycisk wysuwu.
+
+18
+00:00:42,718 --> 00:00:44,846
+Dioda mignie raz, a potem dwa razy.
+
+19
+00:00:44,896 --> 00:00:45,530
+Wtedy puść.
+
+20
+00:00:46,300 --> 00:00:47,618
+Dioda świeci na zielono?
+
+21
+00:00:47,668 --> 00:00:48,530
+Możesz drukować.
+
+22
+00:00:49,300 --> 00:00:50,711
+Dalej miga na czerwono?
+
+23
+00:00:50,761 --> 00:00:52,490
+Czujnik może być uszkodzony.
+
+24
+00:00:52,540 --> 00:00:54,651
+Zgłoś drukarkę na serwis-zebry.pl.
+
+25
+00:00:54,701 --> 00:00:55,858
+Link masz w opisie.

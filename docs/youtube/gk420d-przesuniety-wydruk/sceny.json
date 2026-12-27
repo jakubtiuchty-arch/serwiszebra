@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra GK420d wydruk przesuwa się i wchodzi na następną etykietę?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.728,
+      "do": 6.0
+    },
+    {
+      "tekst": "Winna jest zwykle jedna z trzech rzeczy: rolka, kalibracja albo wałek.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.588,
+      "do": 11.0
+    },
+    {
+      "tekst": "Otwórz pokrywę. Etykiety mają leżeć pod obiema prowadnicami i wychodzić prosto z przodu drukarki.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 16.436,
+      "do": 17.0
+    },
+    {
+      "tekst": "Czujniki są zamocowane na stałe. Zetrzyj z nich tylko kurz suchym patyczkiem.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.22,
+      "do": 21.5
+    },
+    {
+      "tekst": "Wyczyść wałek patyczkiem z alkoholem. Brudny się ślizga, a wydruk jest ściśnięty.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 26.128,
+      "do": 26.5
+    },
+    {
+      "tekst": "Zamknij pokrywę i skalibruj drukarkę. Przytrzymaj przycisk wysuwu. Dioda mignie raz, a potem dwa razy. Wtedy puść.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 33.544,
+      "do": 34.0
+    },
+    {
+      "tekst": "Sprawdź też rozmiar etykiety w sterowniku. Ma być taki jak na rolce.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.82,
+      "do": 38.5
+    },
+    {
+      "tekst": "Wydruk trafia w etykietę? Gotowe.",
+      "od": 38.5,
+      "tekstOd": 38.8,
+      "tekstDo": 40.816,
+      "do": 41.5
+    },
+    {
+      "tekst": "Dalej się przesuwa? Wałek może być zużyty. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 47.88,
+      "do": 53.0
+    }
+  ],
+  "koniec": 53.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

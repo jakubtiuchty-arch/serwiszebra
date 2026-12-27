@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:03,782
+Czy twojej drukarki Zebra GK420t nie widać w sieci?
+
+2
+00:00:04,800 --> 00:00:07,422
+Gniazdo sieciowe to opcja, nie ma go każda sztuka.
+
+3
+00:00:07,472 --> 00:00:08,224
+Masz je z tyłu?
+
+4
+00:00:08,274 --> 00:00:10,094
+Spójrz na dwie małe diody przy nim.
+
+5
+00:00:10,800 --> 00:00:11,367
+Nie świecą?
+
+6
+00:00:11,417 --> 00:00:12,770
+Drukarka nie czuje kabla.
+
+7
+00:00:12,820 --> 00:00:14,734
+Wciśnij go z obu stron, aż kliknie.
+
+8
+00:00:15,300 --> 00:00:18,002
+Spróbuj też innego kabla i innego gniazda w routerze.
+
+9
+00:00:18,800 --> 00:00:20,548
+Zielona albo żółta dioda świeci?
+
+10
+00:00:20,598 --> 00:00:21,278
+Kabel działa.
+
+11
+00:00:22,300 --> 00:00:22,895
+Teraz adres.
+
+12
+00:00:22,945 --> 00:00:26,012
+Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.
+
+13
+00:00:26,062 --> 00:00:27,946
+Wyjdzie etykieta z adresem drukarki.
+
+14
+00:00:28,800 --> 00:00:29,435
+Same zera?
+
+15
+00:00:29,485 --> 00:00:31,354
+Drukarka nie dostała adresu.
+
+16
+00:00:31,404 --> 00:00:33,342
+W programie Zebry ustaw DHCP.
+
+17
+00:00:34,300 --> 00:00:36,070
+Adres zmienia się po wyłączeniu?
+
+18
+00:00:36,120 --> 00:00:36,752
+Ustaw stały.
+
+19
+00:00:36,802 --> 00:00:39,538
+Adres, maskę i bramę poda ci administrator sieci.
+
+20
+00:00:40,300 --> 00:00:40,864
+Adres jest?
+
+21
+00:00:40,914 --> 00:00:42,875
+Dodaj pod nim drukarkę w komputerze.
+
+22
+00:00:42,925 --> 00:00:43,266
+Gotowe.
+
+23
+00:00:44,300 --> 00:00:45,482
+Sieć dalej nie działa?
+
+24
+00:00:45,532 --> 00:00:47,442
+Karta sieciowa może być uszkodzona.
+
+25
+00:00:47,492 --> 00:00:49,346
+Zgłoś drukarkę na serwis-zebry.pl.
+
+26
+00:00:49,396 --> 00:00:50,410
+Link masz w opisie.

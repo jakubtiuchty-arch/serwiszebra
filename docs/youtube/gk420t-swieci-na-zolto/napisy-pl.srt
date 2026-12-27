@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,118
+Czy twoja Zebra GK420t świeci na żółto i nie drukuje?
+
+2
+00:00:04,800 --> 00:00:07,207
+Zaraz po włączeniu żółte światło jest normalne.
+
+3
+00:00:07,257 --> 00:00:10,238
+Przez około dziesięć sekund drukarka sprawdza samą siebie.
+
+4
+00:00:10,800 --> 00:00:13,081
+Potem dioda ma się zmienić na zieloną.
+
+5
+00:00:13,131 --> 00:00:13,939
+Została żółta?
+
+6
+00:00:13,989 --> 00:00:15,350
+Drukarka znalazła błąd.
+
+7
+00:00:16,300 --> 00:00:19,290
+Powodem bywa błąd pamięci albo za gorąca głowica.
+
+8
+00:00:20,300 --> 00:00:23,715
+Wyłącz drukarkę przełącznikiem z tyłu i włącz ją jeszcze raz.
+
+9
+00:00:23,765 --> 00:00:24,794
+Potem ponów wydruk.
+
+10
+00:00:25,800 --> 00:00:26,945
+Dalej świeci na żółto?
+
+11
+00:00:26,995 --> 00:00:30,094
+Wyłącz ją na co najmniej pięć minut, żeby głowica ostygła.
+
+12
+00:00:30,800 --> 00:00:33,294
+Nie dotykaj w tym czasie głowicy, bo może poparzyć.
+
+13
+00:00:34,300 --> 00:00:35,162
+Włącz drukarkę.
+
+14
+00:00:35,212 --> 00:00:36,620
+Dioda świeci na zielono?
+
+15
+00:00:36,670 --> 00:00:37,410
+Drukuj dalej.
+
+16
+00:00:38,300 --> 00:00:39,596
+Dioda zostaje żółta?
+
+17
+00:00:39,646 --> 00:00:41,211
+Drukarka wymaga naprawy.
+
+18
+00:00:41,261 --> 00:00:43,499
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:43,549 --> 00:00:44,778
+Link masz w opisie.

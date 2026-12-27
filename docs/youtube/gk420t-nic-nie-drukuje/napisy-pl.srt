@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:05,342
+Czy twoja Zebra GK420t świeci na zielono, a wysłane etykiety się nie drukują?
+
+2
+00:00:06,300 --> 00:00:08,000
+Najpierw sprawdź samą drukarkę.
+
+3
+00:00:08,050 --> 00:00:11,274
+Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.
+
+4
+00:00:11,324 --> 00:00:13,024
+Wyszła etykieta z ustawieniami?
+
+5
+00:00:13,074 --> 00:00:14,266
+Drukarka jest sprawna.
+
+6
+00:00:15,300 --> 00:00:18,418
+Teraz wyślij etykietę z komputera i popatrz na diodę.
+
+7
+00:00:18,468 --> 00:00:19,314
+Nie miga wcale?
+
+8
+00:00:19,364 --> 00:00:20,450
+Dane nie docierają.
+
+9
+00:00:21,300 --> 00:00:21,961
+Sprawdź kabel.
+
+10
+00:00:22,011 --> 00:00:25,162
+W sterowniku wybierz port, do którego podłączona jest drukarka.
+
+11
+00:00:25,800 --> 00:00:27,755
+Miga na zielono, a nic nie wychodzi?
+
+12
+00:00:27,805 --> 00:00:30,150
+Drukarka dostaje dane, ale ich nie rozumie.
+
+13
+00:00:30,800 --> 00:00:31,996
+Sprawdź sterownik.
+
+14
+00:00:32,046 --> 00:00:35,318
+Ma być do twojego modelu, w wersji ZPL albo EPL.
+
+15
+00:00:36,300 --> 00:00:37,035
+Masz odklejak?
+
+16
+00:00:37,085 --> 00:00:39,560
+Drukarka może czekać, aż zabierzesz etykietę.
+
+17
+00:00:39,610 --> 00:00:40,794
+Zdejmij ją z podkładu.
+
+18
+00:00:41,800 --> 00:00:42,824
+Etykieta wyszła?
+
+19
+00:00:42,874 --> 00:00:43,294
+Gotowe.
+
+20
+00:00:44,300 --> 00:00:44,899
+Dalej nic?
+
+21
+00:00:44,949 --> 00:00:47,819
+Uszkodzone może być gniazdo albo elektronika.
+
+22
+00:00:47,869 --> 00:00:50,025
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:50,075 --> 00:00:51,258
+Link masz w opisie.

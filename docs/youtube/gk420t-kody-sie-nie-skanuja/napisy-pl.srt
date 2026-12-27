@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,974
+Czy skaner nie czyta kodów z twojej drukarki Zebra GK420t?
+
+2
+00:00:04,800 --> 00:00:06,460
+Obejrzyj etykietę z bliska.
+
+3
+00:00:06,510 --> 00:00:07,980
+Kreski są grube i zlane?
+
+4
+00:00:08,030 --> 00:00:09,246
+Druk jest za ciemny.
+
+5
+00:00:09,800 --> 00:00:11,907
+Kreski są poszarpane i mają dziury?
+
+6
+00:00:11,957 --> 00:00:13,078
+Druk jest za jasny.
+
+7
+00:00:13,800 --> 00:00:15,509
+Przytrzymaj przycisk wysuwu.
+
+8
+00:00:15,559 --> 00:00:18,713
+Dioda mignie raz, potem dwa razy, trzy i tak dalej.
+
+9
+00:00:18,763 --> 00:00:19,718
+Puść po sześciu.
+
+10
+00:00:20,300 --> 00:00:22,928
+Drukarka drukuje paski, od jasnych do ciemnych.
+
+11
+00:00:22,978 --> 00:00:25,378
+Gdy są czyste i wyraźne, naciśnij przycisk.
+
+12
+00:00:26,300 --> 00:00:29,661
+Sterownik w komputerze ma własne zaczernienie i to ono wygrywa.
+
+13
+00:00:29,711 --> 00:00:30,690
+Zmień je także tam.
+
+14
+00:00:31,300 --> 00:00:34,786
+Wyczyść też głowicę patyczkiem z alkoholem, od środka na zewnątrz.
+
+15
+00:00:35,800 --> 00:00:39,502
+Zostaw puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.
+
+16
+00:00:40,300 --> 00:00:41,502
+Skaner czyta kod?
+
+17
+00:00:41,552 --> 00:00:42,018
+Gotowe.
+
+18
+00:00:42,800 --> 00:00:44,386
+Kod dalej się nie skanuje?
+
+19
+00:00:44,436 --> 00:00:45,896
+Głowica może być zużyta.
+
+20
+00:00:45,946 --> 00:00:48,035
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:48,085 --> 00:00:49,230
+Link masz w opisie.

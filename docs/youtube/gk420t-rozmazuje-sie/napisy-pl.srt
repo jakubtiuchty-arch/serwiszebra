@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,350
+Czy wydruk z twojej drukarki Zebra GK420t rozmazuje się i zostawia czarne smugi?
+
+2
+00:00:06,300 --> 00:00:08,098
+Przesuń mocno palcem po wydruku.
+
+3
+00:00:08,148 --> 00:00:08,849
+Druk schodzi?
+
+4
+00:00:08,899 --> 00:00:10,986
+Taśma barwiąca nie pasuje do etykiet.
+
+5
+00:00:11,800 --> 00:00:13,554
+Taśma woskowa trzyma się papieru.
+
+6
+00:00:13,604 --> 00:00:15,358
+Do folii potrzebna jest żywiczna.
+
+7
+00:00:16,300 --> 00:00:18,361
+Na taśmie żywicznej drukuje się wolniej.
+
+8
+00:00:18,411 --> 00:00:20,314
+Zmniejsz w sterowniku prędkość druku.
+
+9
+00:00:21,300 --> 00:00:22,626
+Zmniejsz też zaczernienie.
+
+10
+00:00:22,676 --> 00:00:25,114
+Ustaw najniższe, przy którym druk jest wyraźny.
+
+11
+00:00:25,800 --> 00:00:27,816
+Smugi są nawet w pustych miejscach?
+
+12
+00:00:27,866 --> 00:00:28,761
+Wyczyść głowicę.
+
+13
+00:00:28,811 --> 00:00:31,358
+Otwórz pokrywę, ale uważaj, może być gorąca.
+
+14
+00:00:32,300 --> 00:00:35,370
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+15
+00:00:35,420 --> 00:00:37,306
+Wyczyść też wałek i odczekaj minutę.
+
+16
+00:00:38,300 --> 00:00:40,643
+Druk jest czysty i nie schodzi pod palcem?
+
+17
+00:00:40,693 --> 00:00:41,042
+Gotowe.
+
+18
+00:00:41,800 --> 00:00:42,700
+Smugi zostają?
+
+19
+00:00:42,750 --> 00:00:45,074
+Głowica albo wałek mogą być zużyte.
+
+20
+00:00:45,124 --> 00:00:47,381
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:47,431 --> 00:00:48,670
+Link masz w opisie.

@@ -49,6 +49,7 @@ export class Kabel {
   }
   ustaw(pts: V3[], napr = 0.5) {
     const k = new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p)), false, 'centripetal', napr)
+    if (this.n > 200) k.arcLengthDivisions = 2 * this.n // długi kabel z bliska: bez widocznych załamań
     const P = this.geo.attributes.position as THREE.BufferAttribute
     const N = this.geo.attributes.normal as THREE.BufferAttribute
     const pk = k.getSpacedPoints(this.n)

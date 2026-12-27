@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:05,838
+Czy dioda w twojej drukarce Zebra GK420d miga po kolei na czerwono, żółto i zielono?
+
+2
+00:00:06,800 --> 00:00:07,736
+Nie wyłączaj jej.
+
+3
+00:00:07,786 --> 00:00:08,548
+To nie awaria.
+
+4
+00:00:08,598 --> 00:00:10,462
+Drukarka porządkuje swoją pamięć.
+
+5
+00:00:11,300 --> 00:00:13,490
+Wyłączenie w tym momencie może ją uszkodzić.
+
+6
+00:00:14,300 --> 00:00:15,316
+Poczekaj, aż skończy.
+
+7
+00:00:15,366 --> 00:00:17,754
+Nie naciskaj przycisku i nie odłączaj zasilacza.
+
+8
+00:00:18,800 --> 00:00:22,774
+Dzieje się tak po przywróceniu ustawień fabrycznych i wtedy, gdy pamięć tego wymaga.
+
+9
+00:00:23,800 --> 00:00:25,130
+Dioda świeci na zielono?
+
+10
+00:00:25,180 --> 00:00:25,878
+Drukuj dalej.
+
+11
+00:00:26,800 --> 00:00:27,874
+Zdarza się to często?
+
+12
+00:00:27,924 --> 00:00:31,942
+Winny bywa projekt etykiety, który ciągle zapisuje i kasuje dane w drukarce.
+
+13
+00:00:32,800 --> 00:00:36,614
+Zapisz logo i czcionki w drukarce raz, zamiast wysyłać je z każdą etykietą.
+
+14
+00:00:37,300 --> 00:00:39,107
+Dioda nie przestaje tak migać?
+
+15
+00:00:39,157 --> 00:00:40,593
+Drukarka wymaga naprawy.
+
+16
+00:00:40,643 --> 00:00:42,698
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:42,748 --> 00:00:43,874
+Link masz w opisie.

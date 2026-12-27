@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GC420d świeci na zielono, a wysłane etykiety się nie drukują?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.328,
+      "do": 6.0
+    },
+    {
+      "tekst": "Najpierw sprawdź samą drukarkę. Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 14.316,
+      "do": 15.0
+    },
+    {
+      "tekst": "Teraz wyślij etykietę z komputera i popatrz na diodę. Nie miga wcale? Dane nie docierają.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 20.5,
+      "do": 21.0
+    },
+    {
+      "tekst": "Sprawdź kabel. W sterowniku wybierz port, do którego podłączona jest drukarka.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 25.212,
+      "do": 25.5
+    },
+    {
+      "tekst": "Miga na zielono, a nic nie wychodzi? Drukarka dostaje dane, ale ich nie rozumie.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.2,
+      "do": 30.5
+    },
+    {
+      "tekst": "Sprawdź sterownik. Ma być do twojego modelu, w wersji ZPL albo EPL.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 35.368,
+      "do": 36.0
+    },
+    {
+      "tekst": "Masz odklejak? Drukarka może czekać, aż zabierzesz etykietę. Zdejmij ją z podkładu.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 40.844,
+      "do": 41.5
+    },
+    {
+      "tekst": "Etykieta wyszła? Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 43.344,
+      "do": 44.0
+    },
+    {
+      "tekst": "Dalej nic? Uszkodzone może być gniazdo albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 51.308,
+      "do": 56.5
+    }
+  ],
+  "koniec": 56.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

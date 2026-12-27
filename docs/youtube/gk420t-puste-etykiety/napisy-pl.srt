@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:04,726
+Czy twoja Zebra GK420t wysuwa etykiety, ale są całkiem puste?
+
+2
+00:00:05,300 --> 00:00:06,700
+Zacznij od taśmy barwiącej.
+
+3
+00:00:06,750 --> 00:00:08,794
+To z niej farba przechodzi na etykietę.
+
+4
+00:00:09,800 --> 00:00:10,596
+Otwórz pokrywę.
+
+5
+00:00:10,646 --> 00:00:11,724
+Taśma się skończyła?
+
+6
+00:00:11,774 --> 00:00:14,374
+Nowa rolka idzie na dół, a pusta gilza na górę.
+
+7
+00:00:15,300 --> 00:00:16,857
+Taśma jest, a druku nie ma?
+
+8
+00:00:16,907 --> 00:00:18,106
+Może leżeć odwrotnie.
+
+9
+00:00:18,156 --> 00:00:20,546
+Farba ma dotykać etykiety, a nie głowicy.
+
+10
+00:00:21,300 --> 00:00:21,869
+Zrób test.
+
+11
+00:00:21,919 --> 00:00:24,718
+Połóż taśmę na kartce i zarysuj ją paznokciem.
+
+12
+00:00:24,768 --> 00:00:26,514
+Ślad zostawia strona z farbą.
+
+13
+00:00:27,300 --> 00:00:28,973
+Sprawdź sterownik w komputerze.
+
+14
+00:00:29,023 --> 00:00:31,530
+Z taśmą barwiącą druk ma być termotransferowy.
+
+15
+00:00:32,300 --> 00:00:33,572
+Masz etykiety termiczne?
+
+16
+00:00:33,622 --> 00:00:35,666
+Wyjmij taśmę i wybierz druk termiczny.
+
+17
+00:00:36,300 --> 00:00:37,974
+Zamknij pokrywę i wydrukuj test.
+
+18
+00:00:38,024 --> 00:00:41,098
+Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.
+
+19
+00:00:41,800 --> 00:00:43,240
+Na etykiecie są napisy?
+
+20
+00:00:43,290 --> 00:00:43,694
+Gotowe.
+
+21
+00:00:44,300 --> 00:00:45,504
+Test też jest pusty?
+
+22
+00:00:45,554 --> 00:00:47,760
+Nie działa głowica albo elektronika.
+
+23
+00:00:47,810 --> 00:00:49,891
+Zgłoś drukarkę na serwis-zebry.pl.
+
+24
+00:00:49,941 --> 00:00:51,082
+Link masz w opisie.

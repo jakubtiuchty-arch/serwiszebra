@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra GC420t skończyła się taśma barwiąca, a dioda miga na czerwono? Koniec taśmy jest srebrny. Drukarka go widzi i zatrzymuje druk.
+
+Co zrobić po kolei:
+1. Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. Pociągnij do siebie oba zatrzaski i otwórz pokrywę.
+2. Zdejmij pełną rolkę z dołu. Na jej miejsce przełóż pustą gilzę z góry.
+3. Nową taśmę załóż na górę. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.
+4. Przeprowadź taśmę pod głowicą i przyklej ją do dolnej gilzy.
+5. Obróć pokrętło po lewej stronie do tyłu, aż taśma będzie napięta.
+6. Naciśnij blokadę, która podpiera pokrywę, i opuść pokrywę. Raz naciśnij przycisk wysuwu (FEED).
+
+Drukujesz na etykietach termicznych? Wyjmij taśmę i ustaw w sterowniku druk termiczny.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Taśma jest nowa, a dioda dalej miga? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Koniec taśmy barwiącej
+0:11 Otwarcie i stara taśma
+0:22 Zakładanie nowej taśmy
+0:36 Zamknięcie i próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GC420t #drukarkaetykiet

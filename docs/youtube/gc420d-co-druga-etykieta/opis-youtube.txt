@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GC420d pomija co drugą etykietę? Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę. Etykiety mają leżeć płasko, pod obiema prowadnicami.
+2. Zamknij pokrywę. Skalibruj drukarkę: przytrzymaj przycisk wysuwu (FEED). Dioda mignie raz, a potem dwa razy. Wtedy puść.
+3. Drukarka wysuwa od jednej do czterech etykiet i mierzy przerwy między nimi.
+4. Etykiety mają nadruk? Zrób dokładniejszą kalibrację: puść przycisk po serii siedmiu mignięć.
+5. W sterowniku wpisz wysokość etykiety taką jak na rolce.
+
+⚠️ Po serii czterech mignięć wracają ustawienia fabryczne.
+
+Dalej pomija? Czujnik może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dlaczego pomija etykiety
+0:18 Pomiar etykiet
+0:38 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GC420d #drukarkaetykiet

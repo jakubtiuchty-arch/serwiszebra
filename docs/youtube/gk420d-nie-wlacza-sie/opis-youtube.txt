@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420d nie włącza się, a dioda nie świeci? Przełącznik jest z tyłu drukarki. Naciśnij jego górną część. Nic? Sprawdź zasilacz.
+
+Co zrobić po kolei:
+1. Wciśnij do końca oba kable zasilacza: do gniazdka i do drukarki.
+2. Sprawdź diodę na zasilaczu. Świeci: prąd do niego dochodzi.
+3. Nie świeci? Omiń listwę i przedłużacz. Podłącz zasilacz prosto do ściany.
+4. Odłącz zasilacz od gniazdka na 30 sekund i podłącz go jeszcze raz.
+5. Użyj zasilacza, który był z drukarką. Inny może być za słaby.
+
+Dioda świeci najpierw na żółto, a po chwili na zielono? Drukarka działa.
+
+⚠️ Nie otwieraj zasilacza ani elektroniki.
+
+Dalej nic? Uszkodzony może być zasilacz albo płyta główna. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Przełącznik z tyłu drukarki
+0:19 Podłączenie prosto do ściany
+0:32 Dioda świeci. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

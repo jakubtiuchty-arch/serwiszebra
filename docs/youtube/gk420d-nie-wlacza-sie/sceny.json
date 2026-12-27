@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GK420d nie włącza się, a dioda nie świeci?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.344,
+      "do": 5.0
+    },
+    {
+      "tekst": "Przełącznik jest z tyłu drukarki. Naciśnij jego górną część.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.652,
+      "do": 9.0
+    },
+    {
+      "tekst": "Nic? Sprawdź zasilacz. Ma dwa kable: jeden idzie do gniazdka, drugi do drukarki. Wciśnij oba do końca.",
+      "od": 9.0,
+      "tekstOd": 9.3,
+      "tekstDo": 15.78,
+      "do": 16.0
+    },
+    {
+      "tekst": "Na zasilaczu świeci dioda? Prąd do niego dochodzi.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 18.884,
+      "do": 19.5
+    },
+    {
+      "tekst": "Nie świeci? Omiń listwę i przedłużacz. Podłącz zasilacz prosto do ściany.",
+      "od": 19.5,
+      "tekstOd": 19.8,
+      "tekstDo": 23.992,
+      "do": 24.5
+    },
+    {
+      "tekst": "Odłącz zasilacz od gniazdka na trzydzieści sekund i podłącz go jeszcze raz.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 28.296,
+      "do": 28.5
+    },
+    {
+      "tekst": "Użyj zasilacza, który był z drukarką. Inny może być za słaby.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 32.072,
+      "do": 32.5
+    },
+    {
+      "tekst": "Dioda świeci najpierw na żółto, a po chwili na zielono? Gotowe.",
+      "od": 32.5,
+      "tekstOd": 32.8,
+      "tekstDo": 36.304,
+      "do": 37.0
+    },
+    {
+      "tekst": "Dalej nic? Uszkodzony może być zasilacz albo płyta główna. Nie otwieraj ich sam. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 37.0,
+      "tekstOd": 37.3,
+      "tekstDo": 45.668,
+      "do": 51.0
+    }
+  ],
+  "koniec": 51.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

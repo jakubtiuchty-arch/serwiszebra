@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420d wysuwa etykiety, ale są całkiem puste? Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje. Potrzebuje etykiet termicznych.
+
+Co zrobić po kolei:
+1. Szybko i mocno zarysuj etykietę paznokciem. Czarny ślad: etykieta jest dobra. Brak śladu: załóż etykiety termiczne.
+2. Ślad jest, a wydruk pusty? Otwórz pokrywę i sprawdź, czy strona do druku jest na górze.
+3. Patyczkiem z alkoholem izopropylowym przetrzyj głowicę od środka na zewnątrz. Odczekaj minutę.
+4. Zamknij pokrywę i wydrukuj test. Przytrzymaj przycisk wysuwu (FEED) i puść po pierwszym mignięciu.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Test też jest pusty? Nie działa głowica albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Puste etykiety
+0:11 Test paznokciem i ułożenie
+0:26 Ustawienia i głowica
+0:36 Wydruk testowy. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

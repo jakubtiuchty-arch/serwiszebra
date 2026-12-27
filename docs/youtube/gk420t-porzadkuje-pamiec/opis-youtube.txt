@@ -1,0 +1,25 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy dioda w twojej drukarce Zebra GK420t miga po kolei na czerwono, żółto i zielono? To nie awaria. Drukarka porządkuje swoją pamięć.
+
+⚠️ Nie wyłączaj jej, nie naciskaj przycisku i nie odłączaj zasilacza. Wyłączenie w tym momencie może ją uszkodzić.
+
+Dzieje się tak po przywróceniu ustawień fabrycznych i wtedy, gdy pamięć tego wymaga. Dioda świeci na zielono? Możesz drukować.
+
+Zdarza się to często? Winny bywa projekt etykiety, który ciągle zapisuje i kasuje dane w drukarce. Zapisz logo i czcionki w drukarce raz, zamiast wysyłać je z każdą etykietą.
+
+Dioda nie przestaje tak migać? To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Nie wyłączaj drukarki
+0:14 Poczekaj, aż skończy
+0:26 Gdy zdarza się to często. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420t #drukarkaetykiet

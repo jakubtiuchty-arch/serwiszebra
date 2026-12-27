@@ -1,0 +1,32 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420t miga na czerwono, chociaż pokrywa jest zamknięta? Głowica siedzi w pokrywie. Dopóki pokrywa się nie domknie, drukarka nie ruszy.
+
+Co zrobić po kolei:
+1. Połóż dłonie na pokrywie po obu stronach i naciśnij. Mają kliknąć dwa zatrzaski.
+2. Nie klika? Pociągnij do siebie oba zatrzaski i otwórz pokrywę.
+3. Sprawdź rolkę. Może mieć najwyżej 12,7 cm średnicy.
+4. Zobacz, czy taśma barwiąca i pusta gilza siedzą do końca na swoich miejscach.
+5. Zamknij pokrywę. Jeszcze raz dociśnij ją z obu stron.
+6. Naciśnij raz przycisk wysuwu (FEED).
+
+Dioda świeci na zielono? Możesz drukować.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej miga na czerwono? Zatrzask albo czujnik pokrywy może być uszkodzony. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Pokrywa nie jest domknięta
+0:10 Dwa zatrzaski
+0:22 Co blokuje pokrywę
+0:34 Zamknięcie i próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420t #drukarkaetykiet

@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy w twojej drukarce Zebra GC420t skończyła się taśma barwiąca, a dioda miga na czerwono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.96,
+      "do": 6.5
+    },
+    {
+      "tekst": "Koniec taśmy jest srebrny. Drukarka go widzi i zatrzymuje druk.",
+      "od": 6.5,
+      "tekstOd": 6.8,
+      "tekstDo": 10.464,
+      "do": 11.0
+    },
+    {
+      "tekst": "Nie wyłączaj jej, bo stracisz zaczęty wydruk. Pociągnij do siebie oba zatrzaski i otwórz pokrywę.",
+      "od": 11.0,
+      "tekstOd": 11.3,
+      "tekstDo": 16.316,
+      "do": 17.0
+    },
+    {
+      "tekst": "Zdejmij pełną rolkę z dołu. Na jej miejsce przełóż pustą gilzę z góry.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 21.308,
+      "do": 22.0
+    },
+    {
+      "tekst": "Nową taśmę załóż na górę. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 27.604,
+      "do": 28.0
+    },
+    {
+      "tekst": "Przeprowadź taśmę pod głowicą i przyklej ją do dolnej gilzy.",
+      "od": 28.0,
+      "tekstOd": 28.3,
+      "tekstDo": 31.516,
+      "do": 32.0
+    },
+    {
+      "tekst": "Obróć pokrętło po lewej stronie do tyłu, aż taśma będzie napięta.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 35.692,
+      "do": 36.0
+    },
+    {
+      "tekst": "Naciśnij blokadę, która podpiera pokrywę, i opuść pokrywę. Raz naciśnij przycisk wysuwu. Drukarka dokończy wydruk.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 42.884,
+      "do": 43.5
+    },
+    {
+      "tekst": "Drukujesz na etykietach termicznych? Wyjmij taśmę i ustaw w sterowniku druk termiczny.",
+      "od": 43.5,
+      "tekstOd": 43.8,
+      "tekstDo": 48.344,
+      "do": 49.0
+    },
+    {
+      "tekst": "Taśma jest nowa, a dioda dalej miga? Czujnik może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 49.0,
+      "tekstOd": 49.3,
+      "tekstDo": 56.852,
+      "do": 62.0
+    }
+  ],
+  "koniec": 62.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

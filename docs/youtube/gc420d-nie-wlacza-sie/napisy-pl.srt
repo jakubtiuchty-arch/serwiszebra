@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,206
+Czy twoja Zebra GC420d nie włącza się, a dioda nie świeci?
+
+2
+00:00:04,800 --> 00:00:06,625
+Przełącznik jest z tyłu drukarki.
+
+3
+00:00:06,675 --> 00:00:08,102
+Naciśnij jego górną część.
+
+4
+00:00:08,800 --> 00:00:09,012
+Nic?
+
+5
+00:00:09,062 --> 00:00:10,125
+Sprawdź zasilacz.
+
+6
+00:00:10,175 --> 00:00:13,855
+Ma dwa kable: jeden idzie do gniazdka, drugi do drukarki.
+
+7
+00:00:13,905 --> 00:00:15,230
+Wciśnij oba do końca.
+
+8
+00:00:15,800 --> 00:00:17,121
+Na zasilaczu świeci dioda?
+
+9
+00:00:17,171 --> 00:00:18,334
+Prąd do niego dochodzi.
+
+10
+00:00:19,300 --> 00:00:19,899
+Nie świeci?
+
+11
+00:00:19,949 --> 00:00:21,435
+Omiń listwę i przedłużacz.
+
+12
+00:00:21,485 --> 00:00:23,442
+Podłącz zasilacz prosto do ściany.
+
+13
+00:00:24,300 --> 00:00:27,746
+Odłącz zasilacz od gniazdka na trzydzieści sekund i podłącz go jeszcze raz.
+
+14
+00:00:28,300 --> 00:00:30,268
+Użyj zasilacza, który był z drukarką.
+
+15
+00:00:30,318 --> 00:00:31,522
+Inny może być za słaby.
+
+16
+00:00:32,300 --> 00:00:35,358
+Dioda świeci najpierw na żółto, a po chwili na zielono?
+
+17
+00:00:35,408 --> 00:00:35,754
+Gotowe.
+
+18
+00:00:36,800 --> 00:00:37,389
+Dalej nic?
+
+19
+00:00:37,439 --> 00:00:40,391
+Uszkodzony może być zasilacz albo płyta główna.
+
+20
+00:00:40,441 --> 00:00:41,732
+Nie otwieraj ich sam.
+
+21
+00:00:41,782 --> 00:00:43,904
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:43,954 --> 00:00:45,118
+Link masz w opisie.

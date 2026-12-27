@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twojej drukarki Zebra GK420t nie widać w sieci? Gniazdo sieciowe to opcja, nie ma go każda sztuka. Masz je z tyłu? Spójrz na dwie małe diody przy nim.
+
+Co zrobić po kolei:
+1. Diody nie świecą? Wciśnij kabel z obu stron, aż kliknie. Spróbuj innego kabla i innego gniazda w routerze.
+2. Zielona albo żółta dioda świeci? Kabel działa. Teraz adres. Przytrzymaj przycisk wysuwu (FEED) i puść po pierwszym mignięciu. Wyjdzie etykieta z adresem drukarki.
+3. Są same zera? W programie Zebry ustaw DHCP.
+4. Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda ci administrator sieci.
+5. Adres jest? Dodaj pod nim drukarkę w komputerze.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Sieć dalej nie działa? Karta sieciowa może być uszkodzona. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Diody przy gnieździe sieciowym
+0:10 Kabel i router
+0:22 Adres drukarki
+0:34 Stały adres. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420t #drukarkaetykiet

@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,830
+Czy twoja Zebra GC420d miga na czerwono, chociaż pokrywa jest zamknięta?
+
+2
+00:00:05,800 --> 00:00:07,128
+Głowica siedzi w pokrywie.
+
+3
+00:00:07,178 --> 00:00:09,830
+Dopóki pokrywa się nie domknie, drukarka nie ruszy.
+
+4
+00:00:10,800 --> 00:00:13,773
+Połóż dłonie na pokrywie po obu stronach i naciśnij.
+
+5
+00:00:13,823 --> 00:00:15,342
+Mają kliknąć dwa zatrzaski.
+
+6
+00:00:16,300 --> 00:00:16,867
+Nie klika?
+
+7
+00:00:16,917 --> 00:00:20,012
+Pociągnij do siebie oba zatrzaski i otwórz pokrywę.
+
+8
+00:00:20,062 --> 00:00:21,986
+Uważaj, głowica może być gorąca.
+
+9
+00:00:22,800 --> 00:00:23,696
+Sprawdź rolkę.
+
+10
+00:00:23,746 --> 00:00:26,669
+Może mieć najwyżej 12,7 centymetra średnicy.
+
+11
+00:00:26,719 --> 00:00:29,102
+Większa nie zmieści się pod pokrywą.
+
+12
+00:00:29,800 --> 00:00:33,494
+Zobacz też, czy rolka siedzi między uchwytami, a etykiety leżą płasko.
+
+13
+00:00:34,300 --> 00:00:35,274
+Zamknij pokrywę.
+
+14
+00:00:35,324 --> 00:00:37,578
+Jeszcze raz dociśnij ją z obu stron.
+
+15
+00:00:38,300 --> 00:00:40,032
+Naciśnij raz przycisk wysuwu.
+
+16
+00:00:40,082 --> 00:00:41,507
+Dioda świeci na zielono?
+
+17
+00:00:41,557 --> 00:00:42,490
+Możesz drukować.
+
+18
+00:00:43,300 --> 00:00:44,697
+Dalej miga na czerwono?
+
+19
+00:00:44,747 --> 00:00:47,843
+Zatrzask albo czujnik pokrywy może być uszkodzony.
+
+20
+00:00:47,893 --> 00:00:49,983
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,033 --> 00:00:51,178
+Link masz w opisie.

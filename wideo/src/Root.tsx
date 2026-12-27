@@ -22,6 +22,7 @@ import { SERIA as SERIA610 } from './zt610/Seria'
 import { MIN as MIN610, MiniaturyZT610, MiniaturyZT620 } from './zt610/Miniatury'
 import { SERIA as SERIAZD } from './zd220/Seria'
 import { SERIA as SERIA62 } from './zd62x/Seria'
+import { SERIA as SERIAGK } from './gk420/Seria'
 import { MIN as MINZD, MiniaturyZD } from './zd220/Miniatury'
 import { MiniaturaPorownanie, PorownanieZd } from './zd220/Porownanie'
 import porownanieZd from '../../docs/youtube/zd220-zd230-porownanie/sceny.json'
@@ -201,6 +202,10 @@ export const Root: React.FC = () => (
     ))}
     {/* Seria „jedna usterka = jeden film” na ZD620 i ZD621 (src/zd62x/Seria.ts generuje ZT_KAT=zd62x node scripts/zt-seria.mjs) */}
     {SERIA62.map(({ id, film, dane, slowa }) => (
+      <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
+    ))}
+    {/* Seria „jedna usterka = jeden film” na GK420 i GC420 (src/gk420/Seria.ts generuje ZT_KAT=gk420 node scripts/zt-seria.mjs) */}
+    {SERIAGK.map(({ id, film, dane, slowa }) => (
       <Composition key={id} id={id} component={film} durationInFrames={Math.round(dane.koniec * 60)} fps={60} width={1920} height={1080} defaultProps={{ dane, slowa, katalog: id, probki: 20, skala: 1 }} />
     ))}
     {/* Reklama porównawcza ZD220d, ZD220t, ZD230d, ZD230t. Paczka do podglądu i renderu: scripts/zd-porownanie.sh */}

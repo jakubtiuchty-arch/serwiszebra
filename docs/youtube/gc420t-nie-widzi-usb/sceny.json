@@ -1,0 +1,84 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy komputer nie widzi twojej drukarki Zebra GC420t, podłączonej kablem USB?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.088,
+      "do": 5.5
+    },
+    {
+      "tekst": "Zacznij od kabla. Wciśnij go do końca z obu stron: w drukarkę i w komputer.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 10.192,
+      "do": 10.5
+    },
+    {
+      "tekst": "Omiń rozgałęziacz i spróbuj innego kabla. Najlepiej krótkiego, do dwóch metrów.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 15.232,
+      "do": 15.5
+    },
+    {
+      "tekst": "Dalej nic? Winny bywa sterownik. Ważna jest kolejność: najpierw sterownik, potem drukarka.",
+      "od": 15.5,
+      "tekstOd": 15.8,
+      "tekstDo": 21.256,
+      "do": 21.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę i odłącz kabel USB.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 24.144,
+      "do": 24.5
+    },
+    {
+      "tekst": "Zainstaluj na komputerze program Zebra Setup Utilities. Znajdziesz go na naszej stronie, w zakładce Sterowniki.",
+      "od": 24.5,
+      "tekstOd": 24.8,
+      "tekstDo": 29.36,
+      "do": 30.0
+    },
+    {
+      "tekst": "Teraz podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście.",
+      "od": 30.0,
+      "tekstOd": 30.3,
+      "tekstDo": 34.252,
+      "do": 34.5
+    },
+    {
+      "tekst": "Nie ma jej? Kliknij instalację nowej drukarki. Wybierz swój model i port USB.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 39.472,
+      "do": 40.0
+    },
+    {
+      "tekst": "Wydrukuj etykietę testową. Dioda miga na zielono? Dane dochodzą do drukarki.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 44.732,
+      "do": 45.0
+    },
+    {
+      "tekst": "Etykieta wyszła? Gotowe.",
+      "od": 45.0,
+      "tekstOd": 45.3,
+      "tekstDo": 46.884,
+      "do": 47.5
+    },
+    {
+      "tekst": "Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 47.5,
+      "tekstOd": 47.8,
+      "tekstDo": 55.016,
+      "do": 60.5
+    }
+  ],
+  "koniec": 60.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

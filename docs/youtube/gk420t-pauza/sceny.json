@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GK420t nie drukuje, a dioda miga na zielono po dwa razy?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.12,
+      "do": 5.5
+    },
+    {
+      "tekst": "Drukarka jest zatrzymana. Wydruki czekają w środku, ale nic nie wychodzi.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.656,
+      "do": 10.0
+    },
+    {
+      "tekst": "Naciśnij raz przycisk wysuwu. Drukarka rusza dalej.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 13.172,
+      "do": 13.5
+    },
+    {
+      "tekst": "Dioda miga na zielono, ale równo? To nie pauza. Drukarka odbiera dane, więc poczekaj.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 18.6,
+      "do": 19.0
+    },
+    {
+      "tekst": "Skąd bierze się pauza? Włącza ją polecenie z programu albo błąd drukarki.",
+      "od": 19.0,
+      "tekstOd": 19.3,
+      "tekstDo": 23.3,
+      "do": 23.5
+    },
+    {
+      "tekst": "Drukarka staje po każdym wydruku? Sprawdź w programie, czy pauza nie jest ustawiona na stałe.",
+      "od": 23.5,
+      "tekstOd": 23.8,
+      "tekstDo": 28.56,
+      "do": 29.0
+    },
+    {
+      "tekst": "Nie chcesz starych wydruków? Usuń je z kolejki w komputerze. Potem wyłącz drukarkę i włącz ją.",
+      "od": 29.0,
+      "tekstOd": 29.3,
+      "tekstDo": 34.124,
+      "do": 34.5
+    },
+    {
+      "tekst": "Dioda świeci na zielono bez przerwy? Drukuj dalej.",
+      "od": 34.5,
+      "tekstOd": 34.8,
+      "tekstDo": 37.616,
+      "do": 38.0
+    },
+    {
+      "tekst": "Pauza wraca bez powodu? Przycisk albo elektronika mogą być uszkodzone. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 45.98,
+      "do": 51.0
+    }
+  ],
+  "koniec": 51.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

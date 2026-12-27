@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:05,614
+Czy dioda w twojej drukarce Zebra GK420d miga dwa razy na czerwono i raz na zielono?
+
+2
+00:00:06,300 --> 00:00:07,171
+To poważny błąd.
+
+3
+00:00:07,221 --> 00:00:10,450
+Zepsuła się głowica albo silnik, który przesuwa etykiety.
+
+4
+00:00:11,300 --> 00:00:12,736
+Drukarka sama już nie ruszy.
+
+5
+00:00:12,786 --> 00:00:14,434
+Wyłącz ją przełącznikiem z tyłu.
+
+6
+00:00:15,300 --> 00:00:18,458
+Wyjmij kabel zasilania i daj jej kilka minut, żeby ostygła.
+
+7
+00:00:19,300 --> 00:00:21,515
+Otwórz pokrywę, ale nie dotykaj głowicy.
+
+8
+00:00:21,565 --> 00:00:24,290
+Zobacz, czy etykiety nie owinęły się wokół wałka.
+
+9
+00:00:25,300 --> 00:00:27,978
+Zamknij pokrywę, podłącz kabel i włącz drukarkę.
+
+10
+00:00:28,800 --> 00:00:30,064
+Dioda świeci na zielono?
+
+11
+00:00:30,114 --> 00:00:31,870
+Wydrukuj jedną etykietę na próbę.
+
+12
+00:00:32,800 --> 00:00:36,142
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+13
+00:00:36,800 --> 00:00:38,246
+Te same błyski wracają?
+
+14
+00:00:38,296 --> 00:00:39,742
+Tego nie naprawisz sam.
+
+15
+00:00:39,792 --> 00:00:41,954
+Zgłoś drukarkę na serwis-zebry.pl.
+
+16
+00:00:42,004 --> 00:00:43,190
+Link masz w opisie.

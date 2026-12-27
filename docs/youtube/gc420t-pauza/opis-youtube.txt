@@ -1,0 +1,27 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GC420t nie drukuje, a dioda miga na zielono po dwa razy? Drukarka jest zatrzymana. Wydruki czekają w środku.
+
+Co zrobić po kolei:
+1. Naciśnij raz przycisk wysuwu (FEED). Drukarka rusza dalej.
+2. Dioda miga na zielono, ale równo? To nie pauza. Drukarka odbiera dane, więc poczekaj.
+3. Staje po każdym wydruku? Sprawdź w programie, czy pauza nie jest ustawiona na stałe.
+4. Nie chcesz starych wydruków? Usuń je z kolejki w komputerze. Potem wyłącz drukarkę i włącz ją.
+
+Dioda świeci na zielono bez przerwy? Możesz drukować.
+
+Pauza wraca bez powodu? Przycisk albo elektronika mogą być uszkodzone. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Drukarka stoi w pauzie
+0:10 Przycisk wysuwu
+0:29 Kasowanie starych wydruków. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GC420t #drukarkaetykiet

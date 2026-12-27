@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,236
+Czy w twojej drukarce Zebra GC420t skończyła się taśma barwiąca,
+
+2
+00:00:04,286 --> 00:00:05,910
+a dioda miga na czerwono?
+
+3
+00:00:06,800 --> 00:00:08,287
+Koniec taśmy jest srebrny.
+
+4
+00:00:08,337 --> 00:00:10,414
+Drukarka go widzi i zatrzymuje druk.
+
+5
+00:00:11,300 --> 00:00:13,601
+Nie wyłączaj jej, bo stracisz zaczęty wydruk.
+
+6
+00:00:13,651 --> 00:00:16,266
+Pociągnij do siebie oba zatrzaski i otwórz pokrywę.
+
+7
+00:00:17,300 --> 00:00:18,818
+Zdejmij pełną rolkę z dołu.
+
+8
+00:00:18,868 --> 00:00:21,258
+Na jej miejsce przełóż pustą gilzę z góry.
+
+9
+00:00:22,300 --> 00:00:23,707
+Nową taśmę załóż na górę.
+
+10
+00:00:23,757 --> 00:00:27,554
+Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.
+
+11
+00:00:28,300 --> 00:00:31,466
+Przeprowadź taśmę pod głowicą i przyklej ją do dolnej gilzy.
+
+12
+00:00:32,300 --> 00:00:35,642
+Obróć pokrętło po lewej stronie do tyłu, aż taśma będzie napięta.
+
+13
+00:00:36,300 --> 00:00:39,660
+Naciśnij blokadę, która podpiera pokrywę, i opuść pokrywę.
+
+14
+00:00:39,710 --> 00:00:41,364
+Raz naciśnij przycisk wysuwu.
+
+15
+00:00:41,414 --> 00:00:42,834
+Drukarka dokończy wydruk.
+
+16
+00:00:43,800 --> 00:00:45,675
+Drukujesz na etykietach termicznych?
+
+17
+00:00:45,725 --> 00:00:48,294
+Wyjmij taśmę i ustaw w sterowniku druk termiczny.
+
+18
+00:00:49,300 --> 00:00:51,574
+Taśma jest nowa, a dioda dalej miga?
+
+19
+00:00:51,624 --> 00:00:53,381
+Czujnik może być uszkodzony.
+
+20
+00:00:53,431 --> 00:00:55,576
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:55,626 --> 00:00:56,802
+Link masz w opisie.

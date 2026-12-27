@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:04,630
+Czy twoja Zebra GK420d drukuje blado, a kody ledwo widać?
+
+2
+00:00:05,300 --> 00:00:06,367
+Zacznij od głowicy.
+
+3
+00:00:06,417 --> 00:00:09,602
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+4
+00:00:10,300 --> 00:00:13,295
+Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz.
+
+5
+00:00:13,345 --> 00:00:14,450
+Potem odczekaj minutę.
+
+6
+00:00:15,300 --> 00:00:17,378
+Czyść głowicę po każdej rolce etykiet.
+
+7
+00:00:18,300 --> 00:00:18,903
+Dalej blado?
+
+8
+00:00:18,953 --> 00:00:22,986
+W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.
+
+9
+00:00:23,800 --> 00:00:25,052
+Sprawdź też etykiety.
+
+10
+00:00:25,102 --> 00:00:27,222
+Załóż nową rolkę i porównaj wydruk.
+
+11
+00:00:27,800 --> 00:00:28,807
+Obejrzyj zasilacz.
+
+12
+00:00:28,857 --> 00:00:30,744
+Ma być ten, który był z drukarką.
+
+13
+00:00:30,794 --> 00:00:32,094
+Inny może być za słaby.
+
+14
+00:00:32,800 --> 00:00:34,122
+Kreski są czarne i równe?
+
+15
+00:00:34,172 --> 00:00:34,506
+Gotowe.
+
+16
+00:00:34,556 --> 00:00:37,854
+Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.
+
+17
+00:00:38,800 --> 00:00:39,562
+Dalej blado?
+
+18
+00:00:39,612 --> 00:00:41,187
+Głowica może być zużyta.
+
+19
+00:00:41,237 --> 00:00:43,488
+Zgłoś drukarkę na serwis-zebry.pl.
+
+20
+00:00:43,538 --> 00:00:44,774
+Link masz w opisie.

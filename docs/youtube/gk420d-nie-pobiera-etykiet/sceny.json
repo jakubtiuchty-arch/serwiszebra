@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GK420d nie wysuwa etykiet, chociaż słychać silnik?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.752,
+      "do": 5.0
+    },
+    {
+      "tekst": "Etykiety przesuwa gumowy wałek. Gdy jest brudny albo wytarty, ślizga się.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 9.692,
+      "do": 10.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę przełącznikiem z tyłu, otwórz pokrywę i wyjmij etykiety. Uważaj, głowica może być gorąca.",
+      "od": 10.0,
+      "tekstOd": 10.3,
+      "tekstDo": 16.372,
+      "do": 17.0
+    },
+    {
+      "tekst": "Po obu stronach wałka są zaczepy. Odegnij je na zewnątrz, obróć do góry i wyjmij wałek.",
+      "od": 17.0,
+      "tekstOd": 17.3,
+      "tekstDo": 22.212,
+      "do": 22.5
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj cały wałek, od środka na zewnątrz.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 26.232,
+      "do": 26.5
+    },
+    {
+      "tekst": "Włóż wałek z powrotem, kołem zębatym w lewo. Obróć zaczepy, aż klikną.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 31.016,
+      "do": 31.5
+    },
+    {
+      "tekst": "Odczekaj minutę, aż alkohol wyschnie. Potem włóż etykiety i zamknij pokrywę.",
+      "od": 31.5,
+      "tekstOd": 31.8,
+      "tekstDo": 36.144,
+      "do": 36.5
+    },
+    {
+      "tekst": "Włącz drukarkę i raz naciśnij przycisk wysuwu. Wyszła jedna etykieta? Gotowe.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 41.312,
+      "do": 42.0
+    },
+    {
+      "tekst": "Dalej nie wysuwa? Wałek może być zużyty albo zepsuł się silnik. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.0,
+      "tekstOd": 42.3,
+      "tekstDo": 49.636,
+      "do": 55.0
+    }
+  ],
+  "koniec": 55.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

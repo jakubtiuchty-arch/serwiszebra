@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,702
+Czy twoja Zebra GK420d nie wysuwa etykiet, chociaż słychać silnik?
+
+2
+00:00:05,300 --> 00:00:07,141
+Etykiety przesuwa gumowy wałek.
+
+3
+00:00:07,191 --> 00:00:09,642
+Gdy jest brudny albo wytarty, ślizga się.
+
+4
+00:00:10,300 --> 00:00:14,454
+Wyłącz drukarkę przełącznikiem z tyłu, otwórz pokrywę i wyjmij etykiety.
+
+5
+00:00:14,504 --> 00:00:16,322
+Uważaj, głowica może być gorąca.
+
+6
+00:00:17,300 --> 00:00:19,135
+Po obu stronach wałka są zaczepy.
+
+7
+00:00:19,185 --> 00:00:22,162
+Odegnij je na zewnątrz, obróć do góry i wyjmij wałek.
+
+8
+00:00:22,800 --> 00:00:26,182
+Patyczkiem z alkoholem przetrzyj cały wałek, od środka na zewnątrz.
+
+9
+00:00:26,800 --> 00:00:29,438
+Włóż wałek z powrotem, kołem zębatym w lewo.
+
+10
+00:00:29,488 --> 00:00:30,966
+Obróć zaczepy, aż klikną.
+
+11
+00:00:31,800 --> 00:00:33,893
+Odczekaj minutę, aż alkohol wyschnie.
+
+12
+00:00:33,943 --> 00:00:36,094
+Potem włóż etykiety i zamknij pokrywę.
+
+13
+00:00:36,800 --> 00:00:39,517
+Włącz drukarkę i raz naciśnij przycisk wysuwu.
+
+14
+00:00:39,567 --> 00:00:40,841
+Wyszła jedna etykieta?
+
+15
+00:00:40,891 --> 00:00:41,262
+Gotowe.
+
+16
+00:00:42,300 --> 00:00:43,334
+Dalej nie wysuwa?
+
+17
+00:00:43,384 --> 00:00:46,205
+Wałek może być zużyty albo zepsuł się silnik.
+
+18
+00:00:46,255 --> 00:00:48,374
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:48,424 --> 00:00:49,586
+Link masz w opisie.

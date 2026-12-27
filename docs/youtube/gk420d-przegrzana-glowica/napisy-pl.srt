@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,686
+Czy twoja Zebra GK420d stanęła w połowie pracy i miga na żółto?
+
+2
+00:00:05,300 --> 00:00:06,523
+Głowica jest za gorąca.
+
+3
+00:00:06,573 --> 00:00:08,682
+Drukarka zrobiła przerwę, żeby ostygła.
+
+4
+00:00:09,300 --> 00:00:10,196
+Nic nie wyłączaj.
+
+5
+00:00:10,246 --> 00:00:12,866
+Gdy głowica ostygnie, drukarka sama ruszy dalej.
+
+6
+00:00:13,800 --> 00:00:16,062
+Nie dotykaj teraz głowicy, bo może poparzyć.
+
+7
+00:00:16,800 --> 00:00:17,836
+Dzieje się to często?
+
+8
+00:00:17,886 --> 00:00:19,542
+Podziel duże zadania na mniejsze.
+
+9
+00:00:20,300 --> 00:00:21,480
+Odsuń drukarkę od słońca.
+
+10
+00:00:21,530 --> 00:00:24,138
+W pomieszczeniu może być najwyżej czterdzieści stopni.
+
+11
+00:00:24,800 --> 00:00:27,830
+W sterowniku zmniejsz też zaczernienie i prędkość druku.
+
+12
+00:00:28,800 --> 00:00:30,136
+Dioda świeci na zielono?
+
+13
+00:00:30,186 --> 00:00:30,886
+Drukuj dalej.
+
+14
+00:00:31,800 --> 00:00:34,943
+Głowica jest chłodna, a dioda dalej miga na żółto?
+
+15
+00:00:34,993 --> 00:00:35,837
+To już awaria.
+
+16
+00:00:35,887 --> 00:00:38,009
+Zgłoś drukarkę na serwis-zebry.pl.
+
+17
+00:00:38,059 --> 00:00:39,222
+Link masz w opisie.

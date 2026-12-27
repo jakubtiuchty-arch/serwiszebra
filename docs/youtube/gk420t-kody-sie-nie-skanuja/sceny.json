@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy skaner nie czyta kodów z twojej drukarki Zebra GK420t?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.024,
+      "do": 4.5
+    },
+    {
+      "tekst": "Obejrzyj etykietę z bliska. Kreski są grube i zlane? Druk jest za ciemny.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 9.296,
+      "do": 9.5
+    },
+    {
+      "tekst": "Kreski są poszarpane i mają dziury? Druk jest za jasny.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 13.128,
+      "do": 13.5
+    },
+    {
+      "tekst": "Przytrzymaj przycisk wysuwu. Dioda mignie raz, potem dwa razy, trzy i tak dalej. Puść po sześciu.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 19.768,
+      "do": 20.0
+    },
+    {
+      "tekst": "Drukarka drukuje paski, od jasnych do ciemnych. Gdy są czyste i wyraźne, naciśnij przycisk.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 25.428,
+      "do": 26.0
+    },
+    {
+      "tekst": "Sterownik w komputerze ma własne zaczernienie i to ono wygrywa. Zmień je także tam.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 30.74,
+      "do": 31.0
+    },
+    {
+      "tekst": "Wyczyść też głowicę patyczkiem z alkoholem, od środka na zewnątrz.",
+      "od": 31.0,
+      "tekstOd": 31.3,
+      "tekstDo": 34.836,
+      "do": 35.5
+    },
+    {
+      "tekst": "Zostaw puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.",
+      "od": 35.5,
+      "tekstOd": 35.8,
+      "tekstDo": 39.552,
+      "do": 40.0
+    },
+    {
+      "tekst": "Skaner czyta kod? Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 42.068,
+      "do": 42.5
+    },
+    {
+      "tekst": "Kod dalej się nie skanuje? Głowica może być zużyta. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 42.5,
+      "tekstOd": 42.8,
+      "tekstDo": 49.28,
+      "do": 54.5
+    }
+  ],
+  "koniec": 54.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

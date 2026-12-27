@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,334
+Czy twoja Zebra GK420t zostawia na etykietach białe linie?
+
+2
+00:00:05,300 --> 00:00:08,200
+Głowica drukuje rzędem ponad ośmiuset małych punktów.
+
+3
+00:00:08,250 --> 00:00:10,370
+Biała linia to punkt, który nie grzeje.
+
+4
+00:00:11,300 --> 00:00:12,725
+Czasem jest tylko brudny.
+
+5
+00:00:12,775 --> 00:00:15,970
+Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.
+
+6
+00:00:16,800 --> 00:00:19,902
+Patyczkiem z alkoholem przetrzyj głowicę od środka na zewnątrz.
+
+7
+00:00:20,800 --> 00:00:21,902
+Wyczyść też wałek.
+
+8
+00:00:21,952 --> 00:00:23,566
+Obracaj go i zbieraj klej.
+
+9
+00:00:24,300 --> 00:00:25,552
+Obejrzyj taśmę barwiącą.
+
+10
+00:00:25,602 --> 00:00:27,722
+Pomarszczona też zostawia białe miejsca.
+
+11
+00:00:28,300 --> 00:00:30,099
+Zamknij pokrywę i wydrukuj test.
+
+12
+00:00:30,149 --> 00:00:33,450
+Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.
+
+13
+00:00:34,300 --> 00:00:35,206
+Linia zniknęła?
+
+14
+00:00:35,256 --> 00:00:35,652
+Gotowe.
+
+15
+00:00:35,702 --> 00:00:38,074
+Czyść głowicę po każdej rolce etykiet.
+
+16
+00:00:38,800 --> 00:00:41,063
+Linia jest zawsze w tym samym miejscu?
+
+17
+00:00:41,113 --> 00:00:44,045
+Ten punkt jest spalony i trzeba wymienić głowicę.
+
+18
+00:00:44,095 --> 00:00:46,114
+Zgłoś drukarkę na serwis-zebry.pl.
+
+19
+00:00:46,164 --> 00:00:47,270
+Link masz w opisie.

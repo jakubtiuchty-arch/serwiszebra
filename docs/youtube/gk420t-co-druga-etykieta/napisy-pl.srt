@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:03,742
+Czy twoja Zebra GK420t pomija co drugą etykietę?
+
+2
+00:00:04,300 --> 00:00:06,442
+Drukarka nie wie, gdzie kończy się etykieta.
+
+3
+00:00:06,492 --> 00:00:07,538
+Trzeba jej to pokazać.
+
+4
+00:00:08,300 --> 00:00:09,110
+Otwórz pokrywę.
+
+5
+00:00:09,160 --> 00:00:12,090
+Etykiety mają leżeć płasko, pod obiema prowadnicami.
+
+6
+00:00:12,800 --> 00:00:13,719
+Zamknij pokrywę.
+
+7
+00:00:13,769 --> 00:00:15,413
+Przytrzymaj przycisk wysuwu.
+
+8
+00:00:15,463 --> 00:00:17,532
+Dioda mignie raz, a potem dwa razy.
+
+9
+00:00:17,582 --> 00:00:18,198
+Wtedy puść.
+
+10
+00:00:18,800 --> 00:00:22,422
+Drukarka wysuwa od jednej do czterech etykiet i mierzy przerwy między nimi.
+
+11
+00:00:23,300 --> 00:00:24,209
+Nie trzymaj dłużej.
+
+12
+00:00:24,259 --> 00:00:26,986
+Po serii czterech mignięć wracają ustawienia fabryczne.
+
+13
+00:00:27,800 --> 00:00:28,852
+Etykiety mają nadruk?
+
+14
+00:00:28,902 --> 00:00:31,264
+Wtedy potrzebna jest dokładniejsza kalibracja.
+
+15
+00:00:31,314 --> 00:00:33,310
+Puść przycisk po serii siedmiu mignięć.
+
+16
+00:00:34,300 --> 00:00:36,532
+Sprawdź też wysokość etykiety w sterowniku.
+
+17
+00:00:36,582 --> 00:00:37,858
+Ma być taka jak na rolce.
+
+18
+00:00:38,800 --> 00:00:40,660
+Każda etykieta jest zadrukowana?
+
+19
+00:00:40,710 --> 00:00:41,078
+Gotowe.
+
+20
+00:00:41,800 --> 00:00:42,585
+Dalej pomija?
+
+21
+00:00:42,635 --> 00:00:44,384
+Czujnik może być uszkodzony.
+
+22
+00:00:44,434 --> 00:00:46,569
+Zgłoś drukarkę na serwis-zebry.pl.
+
+23
+00:00:46,619 --> 00:00:47,790
+Link masz w opisie.

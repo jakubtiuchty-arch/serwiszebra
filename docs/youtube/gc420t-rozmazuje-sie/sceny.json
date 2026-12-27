@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy wydruk z twojej drukarki Zebra GC420t rozmazuje się i zostawia czarne smugi?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.416,
+      "do": 6.0
+    },
+    {
+      "tekst": "Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.036,
+      "do": 11.5
+    },
+    {
+      "tekst": "Taśma woskowa trzyma się papieru. Do folii potrzebna jest żywiczna.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 15.408,
+      "do": 16.0
+    },
+    {
+      "tekst": "Na taśmie żywicznej drukuje się wolniej. Zmniejsz w sterowniku prędkość druku.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 20.364,
+      "do": 21.0
+    },
+    {
+      "tekst": "Zmniejsz też zaczernienie. Ustaw najniższe, przy którym druk jest wyraźny.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 25.164,
+      "do": 25.5
+    },
+    {
+      "tekst": "Smugi są nawet w pustych miejscach? Wyczyść głowicę. Otwórz pokrywę, ale uważaj, może być gorąca.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 31.408,
+      "do": 32.0
+    },
+    {
+      "tekst": "Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz. Wyczyść też wałek i odczekaj minutę.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 37.356,
+      "do": 38.0
+    },
+    {
+      "tekst": "Druk jest czysty i nie schodzi pod palcem? Gotowe.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 41.092,
+      "do": 41.5
+    },
+    {
+      "tekst": "Smugi zostają? Głowica albo wałek mogą być zużyte. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 48.72,
+      "do": 54.0
+    }
+  ],
+  "koniec": 54.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

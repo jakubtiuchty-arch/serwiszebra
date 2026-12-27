@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GK420t świeci na żółto i nie drukuje?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.168,
+      "do": 4.5
+    },
+    {
+      "tekst": "Zaraz po włączeniu żółte światło jest normalne. Przez około dziesięć sekund drukarka sprawdza samą siebie.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 10.288,
+      "do": 10.5
+    },
+    {
+      "tekst": "Potem dioda ma się zmienić na zieloną. Została żółta? Drukarka znalazła błąd.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 15.4,
+      "do": 16.0
+    },
+    {
+      "tekst": "Powodem bywa błąd pamięci albo za gorąca głowica.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 19.34,
+      "do": 20.0
+    },
+    {
+      "tekst": "Wyłącz drukarkę przełącznikiem z tyłu i włącz ją jeszcze raz. Potem ponów wydruk.",
+      "od": 20.0,
+      "tekstOd": 20.3,
+      "tekstDo": 24.844,
+      "do": 25.5
+    },
+    {
+      "tekst": "Dalej świeci na żółto? Wyłącz ją na co najmniej pięć minut, żeby głowica ostygła.",
+      "od": 25.5,
+      "tekstOd": 25.8,
+      "tekstDo": 30.144,
+      "do": 30.5
+    },
+    {
+      "tekst": "Nie dotykaj w tym czasie głowicy, bo może poparzyć.",
+      "od": 30.5,
+      "tekstOd": 30.8,
+      "tekstDo": 33.344,
+      "do": 34.0
+    },
+    {
+      "tekst": "Włącz drukarkę. Dioda świeci na zielono? Drukuj dalej.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.46,
+      "do": 38.0
+    },
+    {
+      "tekst": "Dioda zostaje żółta? Drukarka wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 44.828,
+      "do": 50.0
+    }
+  ],
+  "koniec": 50.0,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

@@ -2007,6 +2007,329 @@ def zd62x(m: str) -> dict[str, list]:
     return f
 
 
+def gk4(m: str) -> dict[str, list]:
+    """Seria GK420d, GK420t, GC420d i GC420t (zlecenie Jakuba, 26.12.2026).
+
+    Fakty z instrukcji Zebry: GK420d User Guide (P1129574-01EN), GK420t User Guide (P1131978-01EN), GC420t User Guide (P1052686-001),
+    GC420d Benutzerhandbuch (P1052685-031): Status Light Descriptions, Feed Button Modes, Print Quality Problems, Loading Roll Media,
+    Loading Transfer Ribbon, Label Dispenser Option, Cleaning, Ethernet Status/Activity Indicators.
+    Jedna dioda i jeden przycisk (FEED = przycisk wysuwu), bez ekranu; przełącznik zasilania z tyłu (góra włącza, dół wyłącza).
+    Nie ma stałego czerwonego światła. Czujniki etykiet są zamocowane na stałe (nie ma suwaka). Żółty = bursztynowy z instrukcji.
+    Przytrzymanie przycisku wysuwu uruchamia tryby (1–7 serii mignięć), więc przy taśmie i odklejaku mówimy „naciśnij”, nie „przytrzymaj”.
+    W każdym temacie wszystkie wersje mają tyle samo scen: jedna choreografia i jedno wspólne nagranie. Różnice wersji:
+    „d” drukuje bez taśmy barwiącej, „t” ma taśmę; GC420 ma pokrętło prowadnic, GC420t także blokadę podpierającą pokrywę;
+    gniazdo sieciowe (opcja) tylko w GK420.
+    Taśma: GK420t podaje z dołu i nawija na górze; GC420t odwrotnie – nowa rolka na górnym trzpieniu (głębiej w klapie),
+    gilza odbiorcza na dolnym, z przodu (instrukcja GC420t, rysunki na str. 17, 28 i 29 pliku PDF).
+    """
+    s = m.lower()
+    t = m.endswith('t')
+    gc = m.startswith('GC')
+    OTW = 'Pociągnij do siebie oba zatrzaski i otwórz pokrywę.'
+    WYL = 'Wyłącz drukarkę przełącznikiem z tyłu'
+    KAL = 'Przytrzymaj przycisk wysuwu. Dioda mignie raz, a potem dwa razy. Wtedy puść.'
+    TEST = 'Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.'
+    # GC420t: otwartą pokrywę podpiera blokada, trzeba ją nacisnąć przed zamknięciem (instrukcja: „press the kick-stand cover lock to release”)
+    ZAM = 'Naciśnij blokadę, która podpiera pokrywę, i opuść pokrywę' if gc and t else 'Zamknij pokrywę'
+
+    f: dict[str, list] = {}
+    # ---- A. dioda zgłasza błąd ----
+    f[f'{s}-brak-etykiet'] = [
+        f'Czy twoja Zebra {m} miga na czerwono, chociaż etykiety są w środku?',
+        'Drukarka ich nie widzi. Winny bywa podkład albo czujnik.',
+        f'Nie wyłączaj drukarki, bo stracisz zaczęty wydruk. {OTW}',
+        'Czy na podkładzie nie brakuje etykiety? Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek.',
+        'Teraz czujniki. Są zamocowane na stałe i nie trzeba ich ustawiać. Przetrzyj je tylko suchym patyczkiem.',
+        'Wsuń etykiety pod obie prowadnice. Potem dosuń prowadnice pokrętłem, żeby tylko dotykały etykiet.' if gc else 'Wsuń etykiety pod obie prowadnice. Mają leżeć płasko i wystawać z przodu drukarki.',
+        f'{ZAM}. Dociśnij ją, aż kliknie, i raz naciśnij przycisk wysuwu.',
+        f'Dalej miga? Drukarka musi zmierzyć etykiety. {KAL}',
+        'Dioda świeci na zielono? Możesz drukować.',
+        f'Dalej miga na czerwono? Czujnik może być uszkodzony. {KON}',
+    ]
+    f[f'{s}-otwarta-glowica'] = [
+        f'Czy twoja Zebra {m} miga na czerwono, chociaż pokrywa jest zamknięta?',
+        'Głowica siedzi w pokrywie. Dopóki pokrywa się nie domknie, drukarka nie ruszy.',
+        'Połóż dłonie na pokrywie po obu stronach i naciśnij. Mają kliknąć dwa zatrzaski.',
+        f'Nie klika? {OTW} Uważaj, głowica może być gorąca.',
+        ('Sprawdź rolkę. Może mieć najwyżej 12,7 centymetra średnicy. Większa nie zmieści się pod pokrywą.', 'Sprawdź rolkę. Może mieć najwyżej dwanaście i siedem dziesiątych centymetra średnicy. Większa nie zmieści się pod pokrywą.'),
+        'Zobacz też, czy taśma barwiąca i pusta gilza siedzą do końca na swoich miejscach.' if t else 'Zobacz też, czy rolka siedzi między uchwytami, a etykiety leżą płasko.',
+        f'{ZAM}. Jeszcze raz dociśnij ją z obu stron.',
+        'Naciśnij raz przycisk wysuwu. Dioda świeci na zielono? Możesz drukować.',
+        f'Dalej miga na czerwono? Zatrzask albo czujnik pokrywy może być uszkodzony. {KON}',
+    ]
+    f[f'{s}-przegrzana-glowica'] = [
+        f'Czy twoja Zebra {m} stanęła w połowie pracy i miga na żółto?',
+        'Głowica jest za gorąca. Drukarka zrobiła przerwę, żeby ostygła.',
+        'Nic nie wyłączaj. Gdy głowica ostygnie, drukarka sama ruszy dalej.',
+        'Nie dotykaj teraz głowicy, bo może poparzyć.',
+        'Dzieje się to często? Podziel duże zadania na mniejsze.',
+        'Odsuń drukarkę od słońca. W pomieszczeniu może być najwyżej czterdzieści stopni.',
+        'W sterowniku zmniejsz też zaczernienie i prędkość druku.',
+        'Dioda świeci na zielono? Drukuj dalej.',
+        f'Głowica jest chłodna, a dioda dalej miga na żółto? To już awaria. {KON}',
+    ]
+    f[f'{s}-swieci-na-zolto'] = [
+        f'Czy twoja Zebra {m} świeci na żółto i nie drukuje?',
+        'Zaraz po włączeniu żółte światło jest normalne. Przez około dziesięć sekund drukarka sprawdza samą siebie.',
+        'Potem dioda ma się zmienić na zieloną. Została żółta? Drukarka znalazła błąd.',
+        'Powodem bywa błąd pamięci albo za gorąca głowica.',
+        f'{WYL} i włącz ją jeszcze raz. Potem ponów wydruk.',
+        'Dalej świeci na żółto? Wyłącz ją na co najmniej pięć minut, żeby głowica ostygła.',
+        'Nie dotykaj w tym czasie głowicy, bo może poparzyć.',
+        'Włącz drukarkę. Dioda świeci na zielono? Drukuj dalej.',
+        f'Dioda zostaje żółta? Drukarka wymaga naprawy. {KON}',
+    ]
+    f[f'{s}-awaria-glowicy'] = [
+        f'Czy dioda w twojej drukarce Zebra {m} miga dwa razy na czerwono i raz na zielono?',
+        'To poważny błąd. Zepsuła się głowica albo silnik, który przesuwa etykiety.',
+        'Drukarka sama już nie ruszy. Wyłącz ją przełącznikiem z tyłu.',
+        'Wyjmij kabel zasilania i daj jej kilka minut, żeby ostygła.',
+        'Otwórz pokrywę, ale nie dotykaj głowicy. Zobacz, czy etykiety nie owinęły się wokół wałka.',
+        'Zamknij pokrywę, podłącz kabel i włącz drukarkę.',
+        'Dioda świeci na zielono? Wydrukuj jedną etykietę na próbę.',
+        'Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.',
+        f'Te same błyski wracają? Tego nie naprawisz sam. {KON}',
+    ]
+    f[f'{s}-pamiec-flash'] = [
+        f'Czy dioda w twojej drukarce Zebra {m} miga na przemian na zielono i na czerwono?',
+        'W pamięci drukarki brakuje oprogramowania. Bez niego nie wydrukuje ani jednej etykiety.',
+        'Jest jeden wyjątek. Tak samo miga drukarka, która czeka na nowe oprogramowanie.',
+        'Ten tryb łatwo włączyć przypadkiem. Wystarczy trzymać przycisk wysuwu przy włączaniu.',
+        f'{WYL}. Sprawdź, czy nic nie naciska przycisku.',
+        'Włącz ją i nie dotykaj przycisku. Dioda ma zaświecić na żółto, a po chwili na zielono.',
+        'Świeci na zielono? Wydrukuj etykietę na próbę.',
+        'Wgrywasz nowe oprogramowanie? Nie wyłączaj drukarki, dopóki nie skończy.',
+        f'Dalej miga na zielono i czerwono? Pamięć trzeba zaprogramować w serwisie. {KON}',
+    ]
+    f[f'{s}-porzadkuje-pamiec'] = [
+        f'Czy dioda w twojej drukarce Zebra {m} miga po kolei na czerwono, żółto i zielono?',
+        'Nie wyłączaj jej. To nie awaria. Drukarka porządkuje swoją pamięć.',
+        'Wyłączenie w tym momencie może ją uszkodzić.',
+        'Poczekaj, aż skończy. Nie naciskaj przycisku i nie odłączaj zasilacza.',
+        'Dzieje się tak po przywróceniu ustawień fabrycznych i wtedy, gdy pamięć tego wymaga.',
+        'Dioda świeci na zielono? Drukuj dalej.',
+        'Zdarza się to często? Winny bywa projekt etykiety, który ciągle zapisuje i kasuje dane w drukarce.',
+        'Zapisz logo i czcionki w drukarce raz, zamiast wysyłać je z każdą etykietą.',
+        f'Dioda nie przestaje tak migać? Drukarka wymaga naprawy. {KON}',
+    ]
+    f[f'{s}-pauza'] = [
+        f'Czy twoja Zebra {m} nie drukuje, a dioda miga na zielono po dwa razy?',
+        'Drukarka jest zatrzymana. Wydruki czekają w środku, ale nic nie wychodzi.',
+        'Naciśnij raz przycisk wysuwu. Drukarka rusza dalej.',
+        'Dioda miga na zielono, ale równo? To nie pauza. Drukarka odbiera dane, więc poczekaj.',
+        'Skąd bierze się pauza? Włącza ją polecenie z programu albo błąd drukarki.',
+        'Drukarka staje po każdym wydruku? Sprawdź w programie, czy pauza nie jest ustawiona na stałe.',
+        'Nie chcesz starych wydruków? Usuń je z kolejki w komputerze. Potem wyłącz drukarkę i włącz ją.',
+        'Dioda świeci na zielono bez przerwy? Drukuj dalej.',
+        f'Pauza wraca bez powodu? Przycisk albo elektronika mogą być uszkodzone. {KON}',
+    ]
+    # ---- B. drukarka stoi ----
+    f[f'{s}-nie-wlacza-sie'] = [
+        f'Czy twoja Zebra {m} nie włącza się, a dioda nie świeci?',
+        'Przełącznik jest z tyłu drukarki. Naciśnij jego górną część.',
+        'Nic? Sprawdź zasilacz. Ma dwa kable: jeden idzie do gniazdka, drugi do drukarki. Wciśnij oba do końca.',
+        'Na zasilaczu świeci dioda? Prąd do niego dochodzi.',
+        'Nie świeci? Omiń listwę i przedłużacz. Podłącz zasilacz prosto do ściany.',
+        'Odłącz zasilacz od gniazdka na trzydzieści sekund i podłącz go jeszcze raz.',
+        'Użyj zasilacza, który był z drukarką. Inny może być za słaby.',
+        'Dioda świeci najpierw na żółto, a po chwili na zielono? Gotowe.',
+        f'Dalej nic? Uszkodzony może być zasilacz albo płyta główna. Nie otwieraj ich sam. {KON}',
+    ]
+    f[f'{s}-nie-pobiera-etykiet'] = [
+        f'Czy twoja Zebra {m} nie wysuwa etykiet, chociaż słychać silnik?',
+        'Etykiety przesuwa gumowy wałek. Gdy jest brudny albo wytarty, ślizga się.',
+        f'{WYL}, otwórz pokrywę i wyjmij etykiety. Uważaj, głowica może być gorąca.',
+        'Po obu stronach wałka są zaczepy. Odegnij je na zewnątrz, obróć do góry i wyjmij wałek.',
+        'Patyczkiem z alkoholem przetrzyj cały wałek, od środka na zewnątrz.',
+        'Włóż wałek z powrotem, kołem zębatym w lewo. Obróć zaczepy, aż klikną.',
+        'Odczekaj minutę, aż alkohol wyschnie. Potem włóż etykiety i zamknij pokrywę.',
+        'Włącz drukarkę i raz naciśnij przycisk wysuwu. Wyszła jedna etykieta? Gotowe.',
+        f'Dalej nie wysuwa? Wałek może być zużyty albo zepsuł się silnik. {KON}',
+    ]
+    f[f'{s}-nie-odkleja-etykiet'] = [
+        f'Czy twoja Zebra {m} nie odkleja etykiet od podkładu?',
+        'Potrzebny jest do tego odklejak, moduł z przodu drukarki. To opcja, nie ma jej każda sztuka.',
+        'Sprawdź sterownik. Sposób odbioru etykiet ma być ustawiony na odklejanie.',
+        'Naciskaj przycisk wysuwu, aż wyjdzie dziesięć centymetrów etykiet. Zdejmij je z podkładu.',
+        'Unieś pusty podkład do góry i otwórz drzwiczki odklejaka.',
+        'Włóż podkład między drzwiczki a drukarkę i zamknij drzwiczki.',
+        'Raz naciśnij przycisk wysuwu. Etykieta sama odkleja się od podkładu? Gotowe.',
+        'Dalej nic? Patyczkiem z alkoholem wyczyść krawędź odklejaka. Czujnik przetrzyj suchym.',
+        'Zabieraj każdą etykietę od razu. Drukarka czeka na to i dopiero wtedy drukuje następną.',
+        f'Dalej nie odkleja? Moduł albo jego czujnik wymaga naprawy. {KON}',
+    ]
+    # ---- C. jakość wydruku ----
+    f[f'{s}-blady-wydruk'] = [
+        f'Czy twoja Zebra {m} drukuje blado, a kody ledwo widać?',
+        'Zacznij od głowicy. Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.',
+        'Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz. Potem odczekaj minutę.',
+        'Czyść głowicę po każdej rolce etykiet.',
+        'Dalej blado? W sterowniku podnieś zaczernienie o kilka kroków i zmniejsz prędkość druku.',
+        'Sprawdź też taśmę barwiącą. Musi pasować do etykiet. Inna farba trzyma się papieru, a inna folii.' if t else 'Sprawdź też etykiety. Załóż nową rolkę i porównaj wydruk.',
+        'Obejrzyj zasilacz. Ma być ten, który był z drukarką. Inny może być za słaby.',
+        'Kreski są czarne i równe? Gotowe. Zostaw najniższe zaczernienie, przy którym druk jest wyraźny.',
+        f'Dalej blado? Głowica może być zużyta. {KON}',
+    ]
+    f[f'{s}-biale-linie'] = [
+        f'Czy twoja Zebra {m} zostawia na etykietach białe linie?',
+        'Głowica drukuje rzędem ponad ośmiuset małych punktów. Biała linia to punkt, który nie grzeje.',
+        'Czasem jest tylko brudny. Otwórz pokrywę, ale uważaj, bo głowica może być gorąca.',
+        'Patyczkiem z alkoholem przetrzyj głowicę od środka na zewnątrz.',
+        'Wyczyść też wałek. Obracaj go i zbieraj klej.',
+        'Obejrzyj taśmę barwiącą. Pomarszczona też zostawia białe miejsca.' if t else 'Odczekaj minutę, aż alkohol wyschnie.',
+        f'Zamknij pokrywę i wydrukuj test. {TEST}',
+        'Linia zniknęła? Gotowe. Czyść głowicę po każdej rolce etykiet.',
+        f'Linia jest zawsze w tym samym miejscu? Ten punkt jest spalony i trzeba wymienić głowicę. {KON}',
+    ]
+    f[f'{s}-puste-etykiety'] = [
+        f'Czy twoja Zebra {m} wysuwa etykiety, ale są całkiem puste?',
+        'Zacznij od taśmy barwiącej. To z niej farba przechodzi na etykietę.',
+        f'Otwórz pokrywę. Taśma się skończyła? Nowa rolka idzie na {"górę, a pusta gilza na dół" if gc else "dół, a pusta gilza na górę"}.',
+        'Taśma jest, a druku nie ma? Może leżeć odwrotnie. Farba ma dotykać etykiety, a nie głowicy.',
+        'Zrób test. Połóż taśmę na kartce i zarysuj ją paznokciem. Ślad zostawia strona z farbą.',
+        'Sprawdź sterownik w komputerze. Z taśmą barwiącą druk ma być termotransferowy.',
+        'Masz etykiety termiczne? Wyjmij taśmę i wybierz druk termiczny.',
+        f'Zamknij pokrywę i wydrukuj test. {TEST}',
+        'Na etykiecie są napisy? Gotowe.',
+        f'Test też jest pusty? Nie działa głowica albo elektronika. {KON}',
+    ] if t else [
+        f'Czy twoja Zebra {m} wysuwa etykiety, ale są całkiem puste?',
+        'Ta drukarka nie używa farby. Grzeje etykietę, a ona sama ciemnieje. Potrzebuje etykiet termicznych.',
+        'Zrób test. Szybko i mocno zarysuj etykietę paznokciem.',
+        'Jest czarny ślad? Etykieta jest dobra. Nie ma śladu? Załóż etykiety termiczne.',
+        'Ślad jest, a wydruk pusty? Rolka może leżeć odwrotnie. Otwórz pokrywę.',
+        'Strona do druku ma być na górze, od strony głowicy. Obróć rolkę i załóż ją od nowa.',
+        'Przetrzyj głowicę patyczkiem z alkoholem, od środka na zewnątrz. Odczekaj minutę.',
+        f'Zamknij pokrywę i wydrukuj test. {TEST}',
+        'Na etykiecie są napisy? Gotowe.',
+        f'Test też jest pusty? Nie działa głowica albo elektronika. {KON}',
+    ]
+    f[f'{s}-przesuniety-wydruk'] = [
+        f'Czy w twojej drukarce Zebra {m} wydruk przesuwa się i wchodzi na następną etykietę?',
+        'Winna jest zwykle jedna z trzech rzeczy: rolka, kalibracja albo wałek.',
+        'Otwórz pokrywę. Etykiety mają leżeć pod obiema prowadnicami. Ustaw je pokrętłem, żeby tylko dotykały etykiet.' if gc else 'Otwórz pokrywę. Etykiety mają leżeć pod obiema prowadnicami i wychodzić prosto z przodu drukarki.',
+        'Czujniki są zamocowane na stałe. Zetrzyj z nich tylko kurz suchym patyczkiem.',
+        'Wyczyść wałek patyczkiem z alkoholem. Brudny się ślizga, a wydruk jest ściśnięty.',
+        f'Zamknij pokrywę i skalibruj drukarkę. {KAL}',
+        'Sprawdź też rozmiar etykiety w sterowniku. Ma być taki jak na rolce.',
+        'Wydruk trafia w etykietę? Gotowe.',
+        f'Dalej się przesuwa? Wałek może być zużyty. {KON}',
+    ]
+    f[f'{s}-co-druga-etykieta'] = [
+        f'Czy twoja Zebra {m} pomija co drugą etykietę?',
+        'Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.',
+        'Otwórz pokrywę. Etykiety mają leżeć płasko, pod obiema prowadnicami.',
+        f'Zamknij pokrywę. {KAL}',
+        'Drukarka wysuwa od jednej do czterech etykiet i mierzy przerwy między nimi.',
+        'Nie trzymaj dłużej. Po serii czterech mignięć wracają ustawienia fabryczne.',
+        'Etykiety mają nadruk? Wtedy potrzebna jest dokładniejsza kalibracja. Puść przycisk po serii siedmiu mignięć.',
+        'Sprawdź też wysokość etykiety w sterowniku. Ma być taka jak na rolce.',
+        'Każda etykieta jest zadrukowana? Gotowe.',
+        f'Dalej pomija? Czujnik może być uszkodzony. {KON}',
+    ]
+    f[f'{s}-kody-sie-nie-skanuja'] = [
+        f'Czy skaner nie czyta kodów z twojej drukarki Zebra {m}?',
+        'Obejrzyj etykietę z bliska. Kreski są grube i zlane? Druk jest za ciemny.',
+        'Kreski są poszarpane i mają dziury? Druk jest za jasny.',
+        'Przytrzymaj przycisk wysuwu. Dioda mignie raz, potem dwa razy, trzy i tak dalej. Puść po sześciu.',
+        'Drukarka drukuje paski, od jasnych do ciemnych. Gdy są czyste i wyraźne, naciśnij przycisk.',
+        'Sterownik w komputerze ma własne zaczernienie i to ono wygrywa. Zmień je także tam.',
+        'Wyczyść też głowicę patyczkiem z alkoholem, od środka na zewnątrz.',
+        'Zostaw puste miejsce wokół kodu: ponad trzy milimetry z każdej strony.',
+        'Skaner czyta kod? Gotowe.',
+        f'Kod dalej się nie skanuje? Głowica może być zużyta. {KON}',
+    ]
+    # ---- D. łączność ----
+    f[f'{s}-nie-widzi-usb'] = [
+        f'Czy komputer nie widzi twojej drukarki Zebra {m}, podłączonej kablem USB?',
+        'Zacznij od kabla. Wciśnij go do końca z obu stron: w drukarkę i w komputer.',
+        'Omiń rozgałęziacz i spróbuj innego kabla. Najlepiej krótkiego, do dwóch metrów.',
+        'Dalej nic? Winny bywa sterownik. Ważna jest kolejność: najpierw sterownik, potem drukarka.',
+        'Wyłącz drukarkę i odłącz kabel USB.',
+        ('Zainstaluj na komputerze program Zebra Setup Utilities. Znajdziesz go na naszej stronie, w zakładce Sterowniki.', 'Zainstaluj na komputerze program Zebry. Znajdziesz go na naszej stronie, w zakładce Sterowniki.'),
+        'Teraz podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście.',
+        'Nie ma jej? Kliknij instalację nowej drukarki. Wybierz swój model i port USB.',
+        'Wydrukuj etykietę testową. Dioda miga na zielono? Dane dochodzą do drukarki.',
+        'Etykieta wyszła? Gotowe.',
+        f'Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. {KON}',
+    ]
+    f[f'{s}-nic-nie-drukuje'] = [
+        f'Czy twoja Zebra {m} świeci na zielono, a wysłane etykiety się nie drukują?',
+        f'Najpierw sprawdź samą drukarkę. {TEST} Wyszła etykieta z ustawieniami? Drukarka jest sprawna.',
+        'Teraz wyślij etykietę z komputera i popatrz na diodę. Nie miga wcale? Dane nie docierają.',
+        'Sprawdź kabel. W sterowniku wybierz port, do którego podłączona jest drukarka.',
+        'Miga na zielono, a nic nie wychodzi? Drukarka dostaje dane, ale ich nie rozumie.',
+        'Sprawdź sterownik. Ma być do twojego modelu, w wersji ZPL albo EPL.',
+        'Masz odklejak? Drukarka może czekać, aż zabierzesz etykietę. Zdejmij ją z podkładu.',
+        'Etykieta wyszła? Gotowe.',
+        f'Dalej nic? Uszkodzone może być gniazdo albo elektronika. {KON}',
+    ]
+    f[f'{s}-drukuje-znaki'] = [
+        f'Czy twoja Zebra {m} zamiast etykiet drukuje rzędy przypadkowych liter i cyfr?',
+        'To może być tryb diagnostyczny. Drukarka wypisuje w nim dane, które dostaje, zamiast drukować etykiety.',
+        'Ten tryb łatwo włączyć przypadkiem. Wystarczy trzymać przycisk wysuwu przy włączaniu.',
+        f'{WYL} i odczekaj pół minuty. Włącz ją i nie dotykaj przycisku.',
+        'Wyślij etykietę jeszcze raz. Wygląda dobrze? Gotowe.',
+        'Dalej są same znaki? Sterownik wysyła polecenia, których drukarka nie rozumie.',
+        'W komputerze wybierz sterownik Zebry do swojego modelu. Sterownik innej drukarki się nie nadaje.',
+        'Nie pomogło? Usuń drukarkę z komputera i zainstaluj ją od nowa, programem z naszej strony.',
+        'Etykieta wygląda tak jak na ekranie komputera? Gotowe.',
+        f'Dalej drukuje znaki? Uszkodzony może być kabel albo elektronika. {KON}',
+    ]
+    if not gc:
+        f[f'{s}-brak-sieci'] = [
+            f'Czy twojej drukarki Zebra {m} nie widać w sieci?',
+            'Gniazdo sieciowe to opcja, nie ma go każda sztuka. Masz je z tyłu? Spójrz na dwie małe diody przy nim.',
+            'Nie świecą? Drukarka nie czuje kabla. Wciśnij go z obu stron, aż kliknie.',
+            'Spróbuj też innego kabla i innego gniazda w routerze.',
+            'Zielona albo żółta dioda świeci? Kabel działa.',
+            f'Teraz adres. {TEST} Wyjdzie etykieta z adresem drukarki.',
+            ('Same zera? Drukarka nie dostała adresu. W programie Zebry ustaw DHCP.', 'Są same zera? Drukarka nie dostała adresu. W programie Zebry ustaw DHCP.'),
+            'Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda ci administrator sieci.',
+            'Adres jest? Dodaj pod nim drukarkę w komputerze. Gotowe.',
+            f'Sieć dalej nie działa? Karta sieciowa może być uszkodzona. {KON}',
+        ]
+    # ---- E. tylko z taśmą barwiącą ----
+    if t:
+        f[f'{s}-brak-tasmy'] = [
+            f'Czy w twojej drukarce Zebra {m} skończyła się taśma barwiąca, a dioda miga na czerwono?',
+            'Koniec taśmy jest srebrny. Drukarka go widzi i zatrzymuje druk.',
+            f'Nie wyłączaj jej, bo stracisz zaczęty wydruk. {OTW}',
+            'Zdejmij pełną rolkę z dołu. Na jej miejsce przełóż pustą gilzę z góry.' if gc else 'Zdejmij pełną rolkę z góry. Na jej miejsce przełóż pustą gilzę z dołu.',
+            f'Nową taśmę załóż na {"górę" if gc else "dół"}. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce.',
+            'Przeprowadź taśmę pod głowicą i przyklej ją do dolnej gilzy.' if gc else 'Przeprowadź taśmę przed głowicą i przyklej ją do górnej gilzy.',
+            'Obróć pokrętło po lewej stronie do tyłu, aż taśma będzie napięta.',
+            f'{ZAM}. Raz naciśnij przycisk wysuwu. Drukarka dokończy wydruk.',
+            'Drukujesz na etykietach termicznych? Wyjmij taśmę i ustaw w sterowniku druk termiczny.',
+            f'Taśma jest nowa, a dioda dalej miga? Czujnik może być uszkodzony. {KON}',
+        ]
+        f[f'{s}-marszczenie-tasmy'] = [
+            f'Czy taśma barwiąca w twojej drukarce Zebra {m} marszczy się, a na etykietach widać ukośne kreski?',
+            'W zmarszczce farba nie dotyka etykiety. Zostaje po niej jasny ślad.',
+            'Otwórz pokrywę i obróć pokrętło po lewej stronie do tyłu, aż taśma będzie gładka i napięta.',
+            'Dalej się marszczy? Wyjmij taśmę i obejrzyj wycięcia w gilzach. Wytarte ślizgają się na trzpieniu.',
+            'Gilza ma mieć wycięcia z obu stron. Starsze, wycięte tylko z jednej, są za duże i blokują nawijanie.',
+            'Taśma ma być szersza niż etykiety. Załóż ją prosto: prawa strona, potem lewa.',
+            'Zamknij pokrywę i kilka razy naciśnij przycisk wysuwu. Po dziesięciu centymetrach taśma się wyprostuje.',
+            'Kreski zniknęły? Gotowe.',
+            f'Dalej się marszczy? Głowica może dociskać nierówno. {KON}',
+        ]
+        f[f'{s}-rozmazuje-sie'] = [
+            f'Czy wydruk z twojej drukarki Zebra {m} rozmazuje się i zostawia czarne smugi?',
+            'Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.',
+            'Taśma woskowa trzyma się papieru. Do folii potrzebna jest żywiczna.',
+            'Na taśmie żywicznej drukuje się wolniej. Zmniejsz w sterowniku prędkość druku.',
+            'Zmniejsz też zaczernienie. Ustaw najniższe, przy którym druk jest wyraźny.',
+            'Smugi są nawet w pustych miejscach? Wyczyść głowicę. Otwórz pokrywę, ale uważaj, może być gorąca.',
+            'Patyczkiem z alkoholem przetrzyj ją od środka na zewnątrz. Wyczyść też wałek i odczekaj minutę.',
+            'Druk jest czysty i nie schodzi pod palcem? Gotowe.',
+            f'Smugi zostają? Głowica albo wałek mogą być zużyte. {KON}',
+        ]
+    return f
+
+
+for _m in ('GK420d', 'GK420t', 'GC420d', 'GC420t'):
+    FILMY.update(gk4(_m))
 for _m in ('ZD620d', 'ZD620t', 'ZD621d', 'ZD621t'):
     FILMY.update(zd62x(_m))
 for _m in ('ZT220', 'ZT230'):
@@ -2033,6 +2356,8 @@ def mowa(tl, m: str, slowa: dict) -> str:
         return f"ZD {LICZBA[x[1]]} „{'de' if x[2] == 'd' else 'te'}”{po}" + (' ' if x[3] == ' ' else '')
     LICZBA = {'220': 'dwieście dwadzieścia', '230': 'dwieście trzydzieści', '620': 'sześćset dwadzieścia', '621': 'sześćset dwadzieścia jeden'}
     m = re.sub(r'ZD(2[23]0|62[01])([dt])\b(,| |)', nazwa, m)
+    # GK420d, GK420t, GC420d, GC420t: litery po polsku („gie ka”, „gie ce”), końcówka też jako osobna litera
+    m = re.sub(r'G([KC])420([dt])\b(,| |)', lambda x: f"gie {'ka' if x[1] == 'K' else 'ce'} czterysta dwadzieścia „{'de' if x[2] == 'd' else 'te'}”{',' if x[3] in (',', ' ', '') else ''}" + (' ' if x[3] == ' ' else ''), m)
     m = m.replace('”,?', '”?')  # nazwa na końcu pytania bez przecinka
     return ''.join(x[1:-1] if x.startswith('{') else tl.wymowa(x, slowa) for x in re.split(r'(\{[^}]+\})', m))
 

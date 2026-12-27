@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy dioda w twojej drukarce Zebra GC420t miga na przemian na zielono i na czerwono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.496,
+      "do": 6.0
+    },
+    {
+      "tekst": "W pamięci drukarki brakuje oprogramowania. Bez niego nie wydrukuje ani jednej etykiety.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 11.02,
+      "do": 11.5
+    },
+    {
+      "tekst": "Jest jeden wyjątek. Tak samo miga drukarka, która czeka na nowe oprogramowanie.",
+      "od": 11.5,
+      "tekstOd": 11.8,
+      "tekstDo": 16.112,
+      "do": 16.5
+    },
+    {
+      "tekst": "Ten tryb łatwo włączyć przypadkiem. Wystarczy trzymać przycisk wysuwu przy włączaniu.",
+      "od": 16.5,
+      "tekstOd": 16.8,
+      "tekstDo": 21.104,
+      "do": 21.5
+    },
+    {
+      "tekst": "Wyłącz drukarkę przełącznikiem z tyłu. Sprawdź, czy nic nie naciska przycisku.",
+      "od": 21.5,
+      "tekstOd": 21.8,
+      "tekstDo": 25.928,
+      "do": 26.5
+    },
+    {
+      "tekst": "Włącz ją i nie dotykaj przycisku. Dioda ma zaświecić na żółto, a po chwili na zielono.",
+      "od": 26.5,
+      "tekstOd": 26.8,
+      "tekstDo": 31.744,
+      "do": 32.0
+    },
+    {
+      "tekst": "Świeci na zielono? Wydrukuj etykietę na próbę.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 34.716,
+      "do": 35.0
+    },
+    {
+      "tekst": "Wgrywasz nowe oprogramowanie? Nie wyłączaj drukarki, dopóki nie skończy.",
+      "od": 35.0,
+      "tekstOd": 35.3,
+      "tekstDo": 38.996,
+      "do": 39.5
+    },
+    {
+      "tekst": "Dalej miga na zielono i czerwono? Pamięć trzeba zaprogramować w serwisie. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 39.5,
+      "tekstOd": 39.8,
+      "tekstDo": 47.424,
+      "do": 52.5
+    }
+  ],
+  "koniec": 52.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

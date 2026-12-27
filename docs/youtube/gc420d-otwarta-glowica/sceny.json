@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GC420d miga na czerwono, chociaż pokrywa jest zamknięta?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.88,
+      "do": 5.5
+    },
+    {
+      "tekst": "Głowica siedzi w pokrywie. Dopóki pokrywa się nie domknie, drukarka nie ruszy.",
+      "od": 5.5,
+      "tekstOd": 5.8,
+      "tekstDo": 9.88,
+      "do": 10.5
+    },
+    {
+      "tekst": "Połóż dłonie na pokrywie po obu stronach i naciśnij. Mają kliknąć dwa zatrzaski.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 15.392,
+      "do": 16.0
+    },
+    {
+      "tekst": "Nie klika? Pociągnij do siebie oba zatrzaski i otwórz pokrywę. Uważaj, głowica może być gorąca.",
+      "od": 16.0,
+      "tekstOd": 16.3,
+      "tekstDo": 22.036,
+      "do": 22.5
+    },
+    {
+      "tekst": "Sprawdź rolkę. Może mieć najwyżej 12,7 centymetra średnicy. Większa nie zmieści się pod pokrywą.",
+      "od": 22.5,
+      "tekstOd": 22.8,
+      "tekstDo": 29.152,
+      "do": 29.5
+    },
+    {
+      "tekst": "Zobacz też, czy rolka siedzi między uchwytami, a etykiety leżą płasko.",
+      "od": 29.5,
+      "tekstOd": 29.8,
+      "tekstDo": 33.544,
+      "do": 34.0
+    },
+    {
+      "tekst": "Zamknij pokrywę. Jeszcze raz dociśnij ją z obu stron.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 37.628,
+      "do": 38.0
+    },
+    {
+      "tekst": "Naciśnij raz przycisk wysuwu. Dioda świeci na zielono? Możesz drukować.",
+      "od": 38.0,
+      "tekstOd": 38.3,
+      "tekstDo": 42.54,
+      "do": 43.0
+    },
+    {
+      "tekst": "Dalej miga na czerwono? Zatrzask albo czujnik pokrywy może być uszkodzony. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 43.0,
+      "tekstOd": 43.3,
+      "tekstDo": 51.228,
+      "do": 56.5
+    }
+  ],
+  "koniec": 56.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

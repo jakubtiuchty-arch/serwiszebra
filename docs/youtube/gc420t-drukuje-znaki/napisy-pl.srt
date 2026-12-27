@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:05,366
+Czy twoja Zebra GC420t zamiast etykiet drukuje rzędy przypadkowych liter i cyfr?
+
+2
+00:00:06,300 --> 00:00:07,908
+To może być tryb diagnostyczny.
+
+3
+00:00:07,958 --> 00:00:11,706
+Drukarka wypisuje w nim dane, które dostaje, zamiast drukować etykiety.
+
+4
+00:00:12,300 --> 00:00:14,020
+Ten tryb łatwo włączyć przypadkiem.
+
+5
+00:00:14,070 --> 00:00:16,498
+Wystarczy trzymać przycisk wysuwu przy włączaniu.
+
+6
+00:00:17,300 --> 00:00:20,656
+Wyłącz drukarkę przełącznikiem z tyłu i odczekaj pół minuty.
+
+7
+00:00:20,706 --> 00:00:22,530
+Włącz ją i nie dotykaj przycisku.
+
+8
+00:00:23,300 --> 00:00:24,988
+Wyślij etykietę jeszcze raz.
+
+9
+00:00:25,038 --> 00:00:25,919
+Wygląda dobrze?
+
+10
+00:00:25,969 --> 00:00:26,354
+Gotowe.
+
+11
+00:00:27,300 --> 00:00:28,339
+Dalej są same znaki?
+
+12
+00:00:28,389 --> 00:00:31,442
+Sterownik wysyła polecenia, których drukarka nie rozumie.
+
+13
+00:00:32,300 --> 00:00:35,103
+W komputerze wybierz sterownik Zebry do swojego modelu.
+
+14
+00:00:35,153 --> 00:00:37,178
+Sterownik innej drukarki się nie nadaje.
+
+15
+00:00:37,800 --> 00:00:38,393
+Nie pomogło?
+
+16
+00:00:38,443 --> 00:00:42,518
+Usuń drukarkę z komputera i zainstaluj ją od nowa, programem z naszej strony.
+
+17
+00:00:43,300 --> 00:00:45,791
+Etykieta wygląda tak jak na ekranie komputera?
+
+18
+00:00:45,841 --> 00:00:46,178
+Gotowe.
+
+19
+00:00:46,800 --> 00:00:48,038
+Dalej drukuje znaki?
+
+20
+00:00:48,088 --> 00:00:50,808
+Uszkodzony może być kabel albo elektronika.
+
+21
+00:00:50,858 --> 00:00:52,998
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:53,048 --> 00:00:54,222
+Link masz w opisie.

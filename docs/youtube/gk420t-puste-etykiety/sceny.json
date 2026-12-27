@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twoja Zebra GK420t wysuwa etykiety, ale są całkiem puste?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 4.776,
+      "do": 5.0
+    },
+    {
+      "tekst": "Zacznij od taśmy barwiącej. To z niej farba przechodzi na etykietę.",
+      "od": 5.0,
+      "tekstOd": 5.3,
+      "tekstDo": 8.844,
+      "do": 9.5
+    },
+    {
+      "tekst": "Otwórz pokrywę. Taśma się skończyła? Nowa rolka idzie na dół, a pusta gilza na górę.",
+      "od": 9.5,
+      "tekstOd": 9.8,
+      "tekstDo": 14.424,
+      "do": 15.0
+    },
+    {
+      "tekst": "Taśma jest, a druku nie ma? Może leżeć odwrotnie. Farba ma dotykać etykiety, a nie głowicy.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 20.596,
+      "do": 21.0
+    },
+    {
+      "tekst": "Zrób test. Połóż taśmę na kartce i zarysuj ją paznokciem. Ślad zostawia strona z farbą.",
+      "od": 21.0,
+      "tekstOd": 21.3,
+      "tekstDo": 26.564,
+      "do": 27.0
+    },
+    {
+      "tekst": "Sprawdź sterownik w komputerze. Z taśmą barwiącą druk ma być termotransferowy.",
+      "od": 27.0,
+      "tekstOd": 27.3,
+      "tekstDo": 31.58,
+      "do": 32.0
+    },
+    {
+      "tekst": "Masz etykiety termiczne? Wyjmij taśmę i wybierz druk termiczny.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 35.716,
+      "do": 36.0
+    },
+    {
+      "tekst": "Zamknij pokrywę i wydrukuj test. Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu.",
+      "od": 36.0,
+      "tekstOd": 36.3,
+      "tekstDo": 41.148,
+      "do": 41.5
+    },
+    {
+      "tekst": "Na etykiecie są napisy? Gotowe.",
+      "od": 41.5,
+      "tekstOd": 41.8,
+      "tekstDo": 43.744,
+      "do": 44.0
+    },
+    {
+      "tekst": "Test też jest pusty? Nie działa głowica albo elektronika. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 51.132,
+      "do": 56.5
+    }
+  ],
+  "koniec": 56.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

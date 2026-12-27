@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy dioda w twojej drukarce Zebra GK420t miga dwa razy na czerwono i raz na zielono? To poważny błąd. Zepsuła się głowica albo silnik, który przesuwa etykiety.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę przełącznikiem z tyłu.
+2. Wyjmij kabel zasilania i daj drukarce kilka minut, żeby ostygła.
+3. Otwórz pokrywę. Zobacz, czy etykiety nie owinęły się wokół wałka.
+4. Zamknij pokrywę, podłącz kabel i włącz drukarkę.
+5. Dioda świeci na zielono? Wydrukuj jedną etykietę na próbę.
+
+Duże zadania dziel na mniejsze i nie stawiaj drukarki w słońcu.
+
+⚠️ Nie dotykaj głowicy, bo może poparzyć.
+
+Te same błyski wracają? Tego nie naprawisz samodzielnie. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Co znaczą błyski diody
+0:11 Wyłączenie i ostygnięcie
+0:25 Włączenie i próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420t #drukarkaetykiet

@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy w twojej drukarce Zebra GK420t wydruk przesuwa się i wchodzi na następną etykietę? Winna jest zwykle jedna z trzech rzeczy: rolka, kalibracja albo wałek.
+
+Co zrobić po kolei:
+1. Otwórz pokrywę. Etykiety mają leżeć pod obiema prowadnicami. Mają wychodzić prosto z przodu drukarki.
+2. Zetrzyj kurz z czujników suchym patyczkiem.
+3. Wyczyść wałek patyczkiem z alkoholem izopropylowym.
+4. Zamknij pokrywę. Skalibruj drukarkę: przytrzymaj przycisk wysuwu (FEED). Dioda mignie raz, a potem dwa razy. Wtedy puść.
+5. W sterowniku wpisz rozmiar etykiety taki jak na rolce.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej się przesuwa? Wałek może być zużyty. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Trzy powody przesunięcia
+0:11 Prowadnice i czujniki
+0:21 Czyszczenie wałka
+0:38 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420t #drukarkaetykiet

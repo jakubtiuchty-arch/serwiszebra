@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420d zamiast etykiet drukuje rzędy przypadkowych liter i cyfr? To może być tryb diagnostyczny. Łatwo włączyć go przypadkiem, trzymając przycisk wysuwu (FEED) przy włączaniu.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę przełącznikiem z tyłu. Odczekaj pół minuty.
+2. Włącz drukarkę i nie dotykaj przycisku. Wyślij etykietę jeszcze raz.
+3. Dalej są same znaki? W komputerze wybierz sterownik Zebry do swojego modelu.
+4. Nie pomogło? Usuń drukarkę z komputera i zainstaluj ją od nowa.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej drukuje znaki? Uszkodzony może być kabel albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Tryb diagnostyczny
+0:17 Wyłączenie i próba
+0:27 Zły sterownik
+0:37 Ponowna instalacja. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

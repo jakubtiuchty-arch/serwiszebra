@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:05,021
+Czy w twojej drukarce Zebra GC420d wydruk przesuwa się i wchodzi na następną
+
+2
+00:00:05,071 --> 00:00:05,622
+etykietę?
+
+3
+00:00:06,300 --> 00:00:10,538
+Winna jest zwykle jedna z trzech rzeczy: rolka, kalibracja albo wałek.
+
+4
+00:00:11,300 --> 00:00:12,082
+Otwórz pokrywę.
+
+5
+00:00:12,132 --> 00:00:14,523
+Etykiety mają leżeć pod obiema prowadnicami.
+
+6
+00:00:14,573 --> 00:00:17,186
+Ustaw je pokrętłem, żeby tylko dotykały etykiet.
+
+7
+00:00:17,800 --> 00:00:19,401
+Czujniki są zamocowane na stałe.
+
+8
+00:00:19,451 --> 00:00:21,670
+Zetrzyj z nich tylko kurz suchym patyczkiem.
+
+9
+00:00:22,300 --> 00:00:24,252
+Wyczyść wałek patyczkiem z alkoholem.
+
+10
+00:00:24,302 --> 00:00:26,578
+Brudny się ślizga, a wydruk jest ściśnięty.
+
+11
+00:00:27,300 --> 00:00:29,498
+Zamknij pokrywę i skalibruj drukarkę.
+
+12
+00:00:29,548 --> 00:00:31,199
+Przytrzymaj przycisk wysuwu.
+
+13
+00:00:31,249 --> 00:00:33,326
+Dioda mignie raz, a potem dwa razy.
+
+14
+00:00:33,376 --> 00:00:33,994
+Wtedy puść.
+
+15
+00:00:34,800 --> 00:00:36,957
+Sprawdź też rozmiar etykiety w sterowniku.
+
+16
+00:00:37,007 --> 00:00:38,270
+Ma być taki jak na rolce.
+
+17
+00:00:39,300 --> 00:00:40,825
+Wydruk trafia w etykietę?
+
+18
+00:00:40,875 --> 00:00:41,266
+Gotowe.
+
+19
+00:00:42,300 --> 00:00:43,479
+Dalej się przesuwa?
+
+20
+00:00:43,529 --> 00:00:44,902
+Wałek może być zużyty.
+
+21
+00:00:44,952 --> 00:00:47,101
+Zgłoś drukarkę na serwis-zebry.pl.
+
+22
+00:00:47,151 --> 00:00:48,330
+Link masz w opisie.

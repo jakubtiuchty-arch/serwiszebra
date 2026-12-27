@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,998
+Czy twoja Zebra GK420d nie odkleja etykiet od podkładu?
+
+2
+00:00:04,800 --> 00:00:07,742
+Potrzebny jest do tego odklejak, moduł z przodu drukarki.
+
+3
+00:00:07,792 --> 00:00:09,526
+To opcja, nie ma jej każda sztuka.
+
+4
+00:00:10,300 --> 00:00:11,210
+Sprawdź sterownik.
+
+5
+00:00:11,260 --> 00:00:14,090
+Sposób odbioru etykiet ma być ustawiony na odklejanie.
+
+6
+00:00:14,800 --> 00:00:18,098
+Naciskaj przycisk wysuwu, aż wyjdzie dziesięć centymetrów etykiet.
+
+7
+00:00:18,148 --> 00:00:19,214
+Zdejmij je z podkładu.
+
+8
+00:00:19,800 --> 00:00:22,822
+Unieś pusty podkład do góry i otwórz drzwiczki odklejaka.
+
+9
+00:00:23,800 --> 00:00:26,926
+Włóż podkład między drzwiczki a drukarkę i zamknij drzwiczki.
+
+10
+00:00:27,800 --> 00:00:29,430
+Raz naciśnij przycisk wysuwu.
+
+11
+00:00:29,480 --> 00:00:31,632
+Etykieta sama odkleja się od podkładu?
+
+12
+00:00:31,682 --> 00:00:32,038
+Gotowe.
+
+13
+00:00:32,800 --> 00:00:33,330
+Dalej nic?
+
+14
+00:00:33,380 --> 00:00:36,172
+Patyczkiem z alkoholem wyczyść krawędź odklejaka.
+
+15
+00:00:36,222 --> 00:00:37,622
+Czujnik przetrzyj suchym.
+
+16
+00:00:38,300 --> 00:00:39,932
+Zabieraj każdą etykietę od razu.
+
+17
+00:00:39,982 --> 00:00:42,770
+Drukarka czeka na to i dopiero wtedy drukuje następną.
+
+18
+00:00:43,800 --> 00:00:44,884
+Dalej nie odkleja?
+
+19
+00:00:44,934 --> 00:00:47,340
+Moduł albo jego czujnik wymaga naprawy.
+
+20
+00:00:47,390 --> 00:00:49,481
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:49,531 --> 00:00:50,678
+Link masz w opisie.

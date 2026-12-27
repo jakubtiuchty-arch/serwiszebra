@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,070
+Czy twoja Zebra GK420t nie drukuje, a dioda miga na zielono po dwa razy?
+
+2
+00:00:05,800 --> 00:00:07,089
+Drukarka jest zatrzymana.
+
+3
+00:00:07,139 --> 00:00:09,606
+Wydruki czekają w środku, ale nic nie wychodzi.
+
+4
+00:00:10,300 --> 00:00:11,916
+Naciśnij raz przycisk wysuwu.
+
+5
+00:00:11,966 --> 00:00:13,122
+Drukarka rusza dalej.
+
+6
+00:00:13,800 --> 00:00:15,658
+Dioda miga na zielono, ale równo?
+
+7
+00:00:15,708 --> 00:00:16,410
+To nie pauza.
+
+8
+00:00:16,460 --> 00:00:18,550
+Drukarka odbiera dane, więc poczekaj.
+
+9
+00:00:19,300 --> 00:00:20,472
+Skąd bierze się pauza?
+
+10
+00:00:20,522 --> 00:00:23,250
+Włącza ją polecenie z programu albo błąd drukarki.
+
+11
+00:00:23,800 --> 00:00:25,457
+Drukarka staje po każdym wydruku?
+
+12
+00:00:25,507 --> 00:00:28,510
+Sprawdź w programie, czy pauza nie jest ustawiona na stałe.
+
+13
+00:00:29,300 --> 00:00:30,718
+Nie chcesz starych wydruków?
+
+14
+00:00:30,768 --> 00:00:32,344
+Usuń je z kolejki w komputerze.
+
+15
+00:00:32,394 --> 00:00:34,074
+Potem wyłącz drukarkę i włącz ją.
+
+16
+00:00:34,800 --> 00:00:36,819
+Dioda świeci na zielono bez przerwy?
+
+17
+00:00:36,869 --> 00:00:37,566
+Drukuj dalej.
+
+18
+00:00:38,300 --> 00:00:39,698
+Pauza wraca bez powodu?
+
+19
+00:00:39,748 --> 00:00:42,594
+Przycisk albo elektronika mogą być uszkodzone.
+
+20
+00:00:42,644 --> 00:00:44,734
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:44,784 --> 00:00:45,930
+Link masz w opisie.

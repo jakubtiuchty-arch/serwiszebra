@@ -1,0 +1,70 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy dioda w twojej drukarce Zebra GC420d miga po kolei na czerwono, żółto i zielono?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 5.784,
+      "do": 6.0
+    },
+    {
+      "tekst": "Nie wyłączaj jej. To nie awaria. Drukarka porządkuje swoją pamięć.",
+      "od": 6.0,
+      "tekstOd": 6.3,
+      "tekstDo": 10.012,
+      "do": 10.5
+    },
+    {
+      "tekst": "Wyłączenie w tym momencie może ją uszkodzić.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 13.04,
+      "do": 13.5
+    },
+    {
+      "tekst": "Poczekaj, aż skończy. Nie naciskaj przycisku i nie odłączaj zasilacza.",
+      "od": 13.5,
+      "tekstOd": 13.8,
+      "tekstDo": 17.304,
+      "do": 18.0
+    },
+    {
+      "tekst": "Dzieje się tak po przywróceniu ustawień fabrycznych i wtedy, gdy pamięć tego wymaga.",
+      "od": 18.0,
+      "tekstOd": 18.3,
+      "tekstDo": 22.324,
+      "do": 23.0
+    },
+    {
+      "tekst": "Dioda świeci na zielono? Drukuj dalej.",
+      "od": 23.0,
+      "tekstOd": 23.3,
+      "tekstDo": 25.428,
+      "do": 26.0
+    },
+    {
+      "tekst": "Zdarza się to często? Winny bywa projekt etykiety, który ciągle zapisuje i kasuje dane w drukarce.",
+      "od": 26.0,
+      "tekstOd": 26.3,
+      "tekstDo": 31.492,
+      "do": 32.0
+    },
+    {
+      "tekst": "Zapisz logo i czcionki w drukarce raz, zamiast wysyłać je z każdą etykietą.",
+      "od": 32.0,
+      "tekstOd": 32.3,
+      "tekstDo": 36.164,
+      "do": 36.5
+    },
+    {
+      "tekst": "Dioda nie przestaje tak migać? Drukarka wymaga naprawy. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 36.5,
+      "tekstOd": 36.8,
+      "tekstDo": 43.424,
+      "do": 48.5
+    }
+  ],
+  "koniec": 48.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

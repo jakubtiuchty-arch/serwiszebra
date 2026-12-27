@@ -1,0 +1,30 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420d nie wysuwa etykiet, chociaż słychać silnik? Etykiety przesuwa gumowy wałek. Gdy jest brudny albo wytarty, ślizga się.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę przełącznikiem z tyłu. Otwórz pokrywę i wyjmij etykiety.
+2. Po obu stronach wałka są zaczepy. Odegnij je na zewnątrz, obróć do góry i wyjmij wałek.
+3. Patyczkiem z alkoholem izopropylowym przetrzyj cały wałek, od środka na zewnątrz.
+4. Włóż wałek z powrotem, kołem zębatym w lewo. Obróć zaczepy, aż klikną.
+5. Odczekaj minutę, włóż etykiety i zamknij pokrywę.
+6. Włącz drukarkę i raz naciśnij przycisk wysuwu (FEED). Powinna wyjść jedna etykieta.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Dalej nie wysuwa? Wałek może być zużyty albo zepsuł się silnik. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Wałek się ślizga
+0:10 Wyjęcie wałka
+0:22 Czyszczenie wałka
+0:36 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

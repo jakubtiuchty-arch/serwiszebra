@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:04,130
+Czy taśma barwiąca w twojej drukarce Zebra GK420t marszczy się,
+
+2
+00:00:04,180 --> 00:00:06,518
+a na etykietach widać ukośne kreski?
+
+3
+00:00:07,300 --> 00:00:09,552
+W zmarszczce farba nie dotyka etykiety.
+
+4
+00:00:09,602 --> 00:00:11,146
+Zostaje po niej jasny ślad.
+
+5
+00:00:11,800 --> 00:00:15,053
+Otwórz pokrywę i obróć pokrętło po lewej stronie do tyłu,
+
+6
+00:00:15,103 --> 00:00:16,966
+aż taśma będzie gładka i napięta.
+
+7
+00:00:17,800 --> 00:00:18,852
+Dalej się marszczy?
+
+8
+00:00:18,902 --> 00:00:21,346
+Wyjmij taśmę i obejrzyj wycięcia w gilzach.
+
+9
+00:00:21,396 --> 00:00:23,318
+Wytarte ślizgają się na trzpieniu.
+
+10
+00:00:24,300 --> 00:00:26,210
+Gilza ma mieć wycięcia z obu stron.
+
+11
+00:00:26,260 --> 00:00:29,794
+Starsze, wycięte tylko z jednej, są za duże i blokują nawijanie.
+
+12
+00:00:30,800 --> 00:00:32,808
+Taśma ma być szersza niż etykiety.
+
+13
+00:00:32,858 --> 00:00:35,350
+Załóż ją prosto: prawa strona, potem lewa.
+
+14
+00:00:36,300 --> 00:00:39,100
+Zamknij pokrywę i kilka razy naciśnij przycisk wysuwu.
+
+15
+00:00:39,150 --> 00:00:41,634
+Po dziesięciu centymetrach taśma się wyprostuje.
+
+16
+00:00:42,300 --> 00:00:43,369
+Kreski zniknęły?
+
+17
+00:00:43,419 --> 00:00:43,858
+Gotowe.
+
+18
+00:00:44,800 --> 00:00:45,965
+Dalej się marszczy?
+
+19
+00:00:46,015 --> 00:00:47,946
+Głowica może dociskać nierówno.
+
+20
+00:00:47,996 --> 00:00:50,119
+Zgłoś drukarkę na serwis-zebry.pl.
+
+21
+00:00:50,169 --> 00:00:51,334
+Link masz w opisie.

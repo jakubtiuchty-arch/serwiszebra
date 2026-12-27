@@ -1,0 +1,77 @@
+{
+  "sceny": [
+    {
+      "tekst": "Czy twojej drukarki Zebra GK420t nie widać w sieci?",
+      "od": 0.0,
+      "tekstOd": 0.0,
+      "tekstDo": 3.832,
+      "do": 4.5
+    },
+    {
+      "tekst": "Gniazdo sieciowe to opcja, nie ma go każda sztuka. Masz je z tyłu? Spójrz na dwie małe diody przy nim.",
+      "od": 4.5,
+      "tekstOd": 4.8,
+      "tekstDo": 10.144,
+      "do": 10.5
+    },
+    {
+      "tekst": "Nie świecą? Drukarka nie czuje kabla. Wciśnij go z obu stron, aż kliknie.",
+      "od": 10.5,
+      "tekstOd": 10.8,
+      "tekstDo": 14.784,
+      "do": 15.0
+    },
+    {
+      "tekst": "Spróbuj też innego kabla i innego gniazda w routerze.",
+      "od": 15.0,
+      "tekstOd": 15.3,
+      "tekstDo": 18.052,
+      "do": 18.5
+    },
+    {
+      "tekst": "Zielona albo żółta dioda świeci? Kabel działa.",
+      "od": 18.5,
+      "tekstOd": 18.8,
+      "tekstDo": 21.328,
+      "do": 22.0
+    },
+    {
+      "tekst": "Teraz adres. Przytrzymaj przycisk wysuwu i puść po pierwszym mignięciu. Wyjdzie etykieta z adresem drukarki.",
+      "od": 22.0,
+      "tekstOd": 22.3,
+      "tekstDo": 27.996,
+      "do": 28.5
+    },
+    {
+      "tekst": "Same zera? Drukarka nie dostała adresu. W programie Zebry ustaw DHCP.",
+      "od": 28.5,
+      "tekstOd": 28.8,
+      "tekstDo": 33.392,
+      "do": 34.0
+    },
+    {
+      "tekst": "Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda ci administrator sieci.",
+      "od": 34.0,
+      "tekstOd": 34.3,
+      "tekstDo": 39.588,
+      "do": 40.0
+    },
+    {
+      "tekst": "Adres jest? Dodaj pod nim drukarkę w komputerze. Gotowe.",
+      "od": 40.0,
+      "tekstOd": 40.3,
+      "tekstDo": 43.316,
+      "do": 44.0
+    },
+    {
+      "tekst": "Sieć dalej nie działa? Karta sieciowa może być uszkodzona. Zgłoś drukarkę na serwis-zebry.pl. Link masz w opisie.",
+      "od": 44.0,
+      "tekstOd": 44.3,
+      "tekstDo": 50.46,
+      "do": 55.5
+    }
+  ],
+  "koniec": 55.5,
+  "tempoLektora": 1.25,
+  "glosnoscLektora": -14
+}

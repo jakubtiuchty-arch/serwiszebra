@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy twoja Zebra GK420d świeci na zielono, a wysłane etykiety się nie drukują?
+
+Co zrobić po kolei:
+1. Sprawdź samą drukarkę. Przytrzymaj przycisk wysuwu (FEED) i puść po pierwszym mignięciu. Wyszła etykieta z ustawieniami? Drukarka jest sprawna.
+2. Wyślij etykietę z komputera i popatrz na diodę. Nie miga wcale? Dane nie docierają. Sprawdź kabel i port w sterowniku.
+3. Miga na zielono, a nic nie wychodzi? Drukarka nie rozumie danych. Sterownik ma być do twojego modelu, w wersji ZPL albo EPL.
+4. Masz odklejak? Zdejmij etykietę z podkładu. Drukarka może na to czekać.
+
+💻 Sterowniki i programy Zebry do pobrania:
+https://www.serwis-zebry.pl/sterowniki
+
+Dalej nic? Uszkodzone może być gniazdo albo elektronika. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Test samej drukarki
+0:15 Dioda nie miga: kabel i port
+0:25 Dioda miga: sterownik ZPL albo EPL
+0:36 Odklejak. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

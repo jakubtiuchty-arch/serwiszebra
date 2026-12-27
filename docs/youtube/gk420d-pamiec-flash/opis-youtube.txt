@@ -1,0 +1,28 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy dioda w twojej drukarce Zebra GK420d miga na przemian na zielono i na czerwono? W pamięci drukarki brakuje oprogramowania. Tak samo miga drukarka, która czeka na nowe oprogramowanie. Ten tryb łatwo włączyć przypadkiem, trzymając przycisk wysuwu (FEED) przy włączaniu.
+
+Co zrobić po kolei:
+1. Wyłącz drukarkę przełącznikiem z tyłu.
+2. Sprawdź, czy nic nie naciska przycisku wysuwu.
+3. Włącz drukarkę i nie dotykaj przycisku. Dioda ma zaświecić na żółto, a po chwili na zielono.
+4. Świeci na zielono? Wydrukuj etykietę na próbę.
+
+⚠️ Wgrywasz nowe oprogramowanie? Nie wyłączaj drukarki, dopóki nie skończy.
+
+Dalej miga na zielono i czerwono? Pamięć trzeba zaprogramować. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Dioda na przemian zielona i czerwona
+0:11 Tryb wgrywania oprogramowania
+0:21 Wyłączenie i ponowny start
+0:32 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GK420d #drukarkaetykiet

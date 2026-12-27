@@ -1,0 +1,29 @@
+https://www.serwis-zebry.pl/#formularz – tu zgłosisz drukarkę do naprawy
+
+Czy skaner nie czyta kodów z twojej drukarki Zebra GC420t? Kreski grube i zlane: druk jest za ciemny. Kreski poszarpane, z dziurami: druk jest za jasny.
+
+Co zrobić po kolei:
+1. Przytrzymaj przycisk wysuwu (FEED). Dioda miga raz, dwa razy, trzy i tak dalej. Puść po sześciu.
+2. Drukarka drukuje paski, od jasnych do ciemnych. Gdy są czyste i wyraźne, naciśnij przycisk.
+3. Ustaw to samo zaczernienie w sterowniku. To ustawienie wygrywa.
+4. Patyczkiem z alkoholem izopropylowym przetrzyj głowicę od środka na zewnątrz. Odczekaj minutę.
+5. Zostaw puste miejsce wokół kodu: ponad 3 milimetry z każdej strony.
+
+⚠️ Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+Kod dalej się nie skanuje? Głowica może być zużyta. To już naprawa w serwisie.
+
+📖 Wszystkie usterki GK420 i GC420:
+https://www.serwis-zebry.pl/blog/serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa
+🔧 Autoryzowany serwis drukarek Zebra – odbiór kurierem, wycena przed naprawą:
+https://www.serwis-zebry.pl/serwis-drukarek-zebra
+
+Rozdziały:
+0:00 Za ciemny czy za jasny druk
+0:13 Zaczernienie przyciskiem
+0:26 Sterownik
+0:40 Próba. Kiedy do serwisu
+
+Drukarka w filmie to model 3D wykonany na podstawie instrukcji i zdjęć Zebry. Dane na etykietach są przykładowe.
+
+#Zebra #GC420t #drukarkaetykiet
