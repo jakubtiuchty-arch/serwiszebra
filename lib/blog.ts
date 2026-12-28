@@ -30810,21 +30810,22 @@ Jako **autoryzowany serwis Zebra** oferujemy:
   {
     slug: 'serwis-drukarki-zebra-gk420-gc420-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra GK420/GC420 - diagnostyka i naprawa [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy dla drukarek Zebra serii G: GK420d, GK420t, GC420d, GC420t, GX420d, GX420t. Diagnostyka LED, konserwacja, wymiana części, kody błędów. Cennik napraw.',
+    excerpt: 'Zebra GK420 lub GC420 miga na czerwono albo nie drukuje? Znaczenie kolorów diody, kalibracja przyciskiem, 24 usterki krok po kroku z krótkimi filmami osobno dla GK420d, GK420t, GC420d i GC420t oraz cennik napraw.',
     coverImage: '/blog/serwis-drukarki-zebra-gk420-gc420.jpeg',
     author: {
       name: 'Zespół TAKMA',
       role: 'Autoryzowany Serwis Zebra'
     },
     publishedAt: '2026-02-01',
-    readingTime: 18,
+    updatedAt: '2026-12-28', // 88 filmów o usterkach GK420d/GK420t/GC420d/GC420t; poprawki: znaczenie diody, czujnik otwarcia, wałek i taśma w GC420, tryb DUMP, reset, gwarancja
+    readingTime: 29,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
     category: 'troubleshooting',
     tags: ['GK420d', 'GK420t', 'GC420d', 'GC420t', 'GX420d', 'GX420t', 'G-Series', 'serwis', 'naprawa', 'diagnostyka', 'LED', 'głowica', 'wałek dociskowy', 'konserwacja', 'kalibracja'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra GK420/GC420 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Serwis Zebra GK420/GC420: diagnostyka LED, kalibracja, wymiana głowicy 510-590 zł. Czerwona dioda? Poradnik krok po kroku. GK420d, GK420t, GC420. Odbiór 24h.',
+      metaDescription: 'Zebra GK420 lub GC420 miga na czerwono albo nie drukuje? Znaczenie diody, kalibracja, 24 usterki z filmami i cennik napraw. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis zebra gk420',
         'naprawa zebra gk420',
@@ -30852,6 +30853,14 @@ Jako **autoryzowany serwis Zebra** oferujemy:
         'gk420d czerwona lampka',
         'zebra gk420 error',
         'gk420 nie reaguje',
+        'gc420 miga na czerwono',
+        'gk420 żółta dioda',
+        'gk420t ribbon out',
+        'gc420t jak założyć taśmę',
+        'gk420d nie włącza się',
+        'gk420d puste etykiety',
+        'komputer nie widzi drukarki gk420d',
+        'zebra gk420d nie widać w sieci',
         'gk420 blady wydruk',
         'gk420 zacina etykiety',
         'gk420 nie pobiera etykiet',
@@ -30881,297 +30890,1676 @@ Jako **autoryzowany serwis Zebra** oferujemy:
       faqSchema: [
         {
           question: 'Co oznacza czerwona dioda w drukarce Zebra GK420?',
-          answer: 'Czerwona dioda w GK420 oznacza błąd: ciągłe świecenie = brak mediów lub otwarta głowica, miganie = błąd kalibracji lub pamięci, naprzemienne miganie zielono-czerwone = krytyczna awaria wymagająca serwisu. Najczęściej wystarczy zamknąć pokrywę lub załadować etykiety.'
+          answer: 'Migająca czerwona dioda oznacza brak etykiet, brak taśmy barwiącej (w GK420t i GC420t) albo otwartą głowicę. Uzupełnij etykiety lub taśmę, domknij pokrywę, aż klikną oba zatrzaski, i naciśnij przycisk wysuwu (FEED). Dwa mignięcia na czerwono i jedno na zielono to krytyczna awaria głowicy albo silnika. Miganie na przemian na zielono i czerwono oznacza brak oprogramowania w pamięci FLASH. Czerwony, żółty i zielony po kolei to porządkowanie pamięci: nie wyłączaj wtedy drukarki. Stałego czerwonego światła instrukcje Zebry nie opisują.'
         },
         {
-          question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
-          answer: 'Koszt naprawy GK420 zależy od usterki: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          question: 'Co oznacza żółta dioda w drukarce Zebra GK420 lub GC420?',
+          answer: 'Migająca żółta (bursztynowa) dioda oznacza przegrzaną głowicę. Drukarka sama wznowi druk, gdy głowica ostygnie. Stałe żółte światło przez około 10 sekund po włączeniu to zwykły start. Jeśli nie gaśnie, drukarka nie przeszła autotestu, ma błąd pamięci albo głowica musi ostygnąć. Wyłącz ją i włącz, a jeśli to nie pomoże, wyłącz na co najmniej 5 minut. Dalej świeci na żółto? Drukarka wymaga serwisu.'
         },
         {
-          question: 'Jak często czyścić głowicę w drukarce GK420?',
-          answer: 'Głowicę GK420 należy czyścić po każdej rolce etykiet lub minimum raz w tygodniu przy intensywnym użytkowaniu. Używaj pisaka czyszczącego lub wacików z alkoholem IPA 90%. Czyść od środka na zewnątrz.'
-        },
-        {
-          question: 'Jak skalibrować drukarkę Zebra GK420?',
-          answer: 'Kalibracja GK420: przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk FEED i puść go po drugiej serii mignięć (dwa mignięcia). Drukarka wysunie od jednej do czterech etykiet i skalibruje czujniki. Kalibrację ręczną uruchomisz, puszczając przycisk po siedmiu mignięciach.'
+          question: 'Jak skalibrować drukarkę Zebra GK420 lub GC420?',
+          answer: 'Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk wysuwu (FEED) i puść go zaraz po serii dwóch mignięć. Drukarka wysunie od jednej do czterech etykiet i ustawi czujniki. Przy etykietach z nadrukiem zrób kalibrację ręczną: puść przycisk po serii siedmiu mignięć. Kalibracja ręczna wyłącza automatyczną, którą przywraca reset do ustawień fabrycznych.'
         },
         {
           question: 'Jak zresetować drukarkę Zebra GK420 do ustawień fabrycznych?',
-          answer: 'Reset fabryczny GK420: przytrzymaj FEED przy włączonej drukarce, czekaj na 4 migania diody, zwolnij przycisk. Drukarka zresetuje wszystkie ustawienia do domyślnych i wykona kalibrację. UWAGA: utracisz zapisane formaty etykiet.'
-        },
-        {
-          question: 'Jaka jest różnica między GK420 a GC420?',
-          answer: 'GK420 to model z zasilaczem 70W, GC420 to ekonomiczna wersja o zbliżonych parametrach. GX420 ma zasilacz 100W i obsługuje szerszy zakres mediów. Wszystkie modele są kompatybilne z tymi samymi głowicami i wałkami dociskowymi.'
-        },
-        {
-          question: 'Dlaczego drukarka GK420 drukuje blado?',
-          answer: 'Blady wydruk w GK420 może wynikać z: zabrudzenia głowicy (wyczyść alkoholem IPA), zbyt niskiej temperatury druku (zwiększ Darkness), zużytej głowicy (wymień), niewłaściwych etykiet (sprawdź zgodność), zasilacza 70W w modelu GX (wymień na 100W).'
-        },
-        {
-          question: 'Jak wymienić wałek dociskowy w GK420?',
-          answer: 'Wymiana wałka w GK420: otwórz pokrywę, naciśnij zatrzaski po obu stronach wałka na zewnątrz, obróć je do góry, wyjmij wałek. Instalacja: wyrównaj przekładnię po lewej, opuść wałek, zatrzaśnij blokady. Wałek kosztuje 120-180 zł.'
-        },
-        {
-          question: 'Czy części do GK420 są jeszcze dostępne?',
-          answer: 'Tak, jako autoryzowany serwis Zebra mamy dostęp do oryginalnych części zamiennych dla całej serii G: głowice, wałki dociskowe, czujniki, płyty główne, zasilacze. Dostawa części 1-3 dni robocze.'
+          answer: 'Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk wysuwu (FEED) i puść go zaraz po serii czterech mignięć. Dioda zaświeci na 3 sekundy na żółto, a drukarka przywróci ustawienia fabryczne, zrobi kalibrację i uporządkuje pamięć. Nie wyłączaj jej, gdy miga na czerwono, żółto i zielono. Część ustawień zostaje, a ustawienia sieci resetuje się osobno.'
         },
         {
           question: 'Drukarka GK420 nie reaguje na polecenia - co robić?',
-          answer: 'GK420 nie reaguje: 1) Wyłącz na 30 sekund i włącz ponownie. 2) Sprawdź kabel USB/sieciowy. 3) Wykonaj reset fabryczny (FEED 4 migania). 4) Sprawdź czy dioda miga podczas wysyłania zadania. 5) Zainstaluj ponownie sterowniki. Jeśli nie pomoże - zgłoś do serwisu.'
+          answer: 'Spójrz na diodę. Podwójne zielone mignięcia to pauza: naciśnij przycisk wysuwu (FEED). Jeśli drukarka ma odklejak, zdejmij etykietę z podkładu, bo drukarka może na to czekać. Gdy dioda świeci na zielono i nie miga po wysłaniu etykiety, dane nie docierają: sprawdź kabel i port w sterowniku. Gdy miga, a nic nie wychodzi, sprawdź, czy sterownik jest do tego modelu. Samą drukarkę sprawdzisz, puszczając przycisk wysuwu po pierwszym mignięciu: powinna wydrukować etykietę z ustawieniami.'
+        },
+        {
+          question: 'Dlaczego drukarka GK420 drukuje blado?',
+          answer: 'Najczęściej głowica jest brudna: przetrzyj ją patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę. Potem podnieś w sterowniku zaczernienie o kilka kroków i zmniejsz prędkość druku. W GK420t i GC420t sprawdź też, czy taśma barwiąca pasuje do etykiet. Zasilacz ma być ten, który był z drukarką, a w modelach GX musi mieć 100 W. Jeśli wydruk dalej jest blady, głowica może być zużyta.'
+        },
+        {
+          question: 'Jak założyć taśmę barwiącą w Zebra GK420t i GC420t?',
+          answer: 'Kierunek jest w tych modelach odwrotny. W GK420t nowa rolka idzie na dół, a pusta gilza na górę. W GC420t nowa rolka idzie na górę, a pusta gilza na dół. W obu najpierw załóż prawą stronę, potem lewą, aż wycięcia wskoczą na miejsce. Przyklej początek taśmy do pustej gilzy, obróć pokrętło po lewej stronie do tyłu, żeby taśmę napiąć, zamknij pokrywę i raz naciśnij przycisk wysuwu (FEED).'
+        },
+        {
+          question: 'Jak często czyścić głowicę w drukarce GK420?',
+          answer: 'Po każdej rolce etykiet. Użyj nowego pisaka czyszczącego albo patyczka z alkoholem izopropylowym min. 90%. Przetrzyj głowicę od środka na zewnątrz i odczekaj minutę, zanim zamkniesz pokrywę. Głowica może być gorąca, dlatego najpierw poczekaj, aż ostygnie.'
+        },
+        {
+          question: 'Jak wymienić wałek dociskowy w GK420 i GC420?',
+          answer: 'Wyłącz drukarkę, otwórz pokrywę i wyjmij etykiety. W GK420d i GK420t odegnij zaczepy po obu stronach wałka na zewnątrz i obróć je do góry. W GC420d i GC420t nie odginaj ich na boki, tylko pociągnij do przodu i obróć do góry. Wyjmij wałek, włóż nowy kołem zębatym w lewo i obróć zaczepy, aż klikną. Wymiana wałka w serwisie kosztuje 120-180 zł netto.'
+        },
+        {
+          question: 'Jaka jest różnica między GK420 a GC420?',
+          answer: 'GC420 to wersja ekonomiczna. GK420 drukuje do 127 mm/s i może mieć gniazdo sieciowe, GC420 drukuje do 102 mm/s. Obie serie mają głowicę 203 dpi i drukują na szerokości do 104 mm. Inaczej zakłada się w nich taśmę barwiącą, ustawia prowadnice i wyjmuje wałek.'
+        },
+        {
+          question: 'Jaka jest różnica między GK420d a GK420t?',
+          answer: 'GK420d drukuje termicznie, bez taśmy, na etykietach termicznych. GK420t drukuje z taśmą barwiącą, a po jej wyjęciu także termicznie. Wydruki z taśmą są trwalsze i można je robić na etykietach syntetycznych. Tak samo różnią się GC420d i GC420t.'
+        },
+        {
+          question: 'Ile kosztuje naprawa drukarki Zebra GK420?',
+          answer: 'Ceny netto: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana czujników 150-250 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Gwarancja wynosi od 3 do 12 miesięcy, zależnie od usługi.'
+        },
+        {
+          question: 'Ile kosztuje wymiana głowicy w GK420?',
+          answer: 'Wymiana głowicy w GK420, GC420 i GX420 kosztuje 510-590 zł netto. Cena obejmuje część, usługę i kalibrację.'
+        },
+        {
+          question: 'Czy części do GK420 są jeszcze dostępne?',
+          answer: 'Tak. Jako autoryzowany serwis Zebra mamy dostęp do oryginalnych części zamiennych dla całej serii G: głowic, wałków dociskowych, czujników, płyt głównych i zasilaczy. Dostawa części trwa 1-3 dni robocze.'
+        },
+        {
+          question: 'Czy warto naprawiać starą drukarkę GK420?',
+          answer: 'Warto, jeśli naprawa kosztuje mniej niż połowę ceny nowej drukarki, a poza tą usterką drukarka działa stabilnie. Jeśli naprawy się powtarzają, warto rozważyć wymianę na model ZD421 albo ZD220.'
         }
       ]
     },
+    filmy: [
+    {
+      youtubeId: '2kHHd9z-keE',
+      tytul: 'Zebra GK420d miga na czerwono, chociaż etykiety są w środku: co zrobić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d miga na czerwono, chociaż etykiety są w środku. Jak sprawdzić, czy na podkładzie nie brakuje etykiety, przetrzeć czujniki, wsunąć etykiety pod prowadnice i zrobić kalibrację przyciskiem wysuwu.',
+      kadr: '/wideo/gk420d-brak-etykiet.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, brak etykiet (1:01).',
+      krotko: 'Zebra GK420d: brak etykiet',
+    },
+    {
+      youtubeId: 'E9e1PIz4K8g',
+      tytul: 'Zebra GK420t miga na czerwono, chociaż etykiety są w środku: co zrobić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t miga na czerwono, chociaż etykiety są w środku. Jak sprawdzić, czy na podkładzie nie brakuje etykiety, przetrzeć czujniki, wsunąć etykiety pod prowadnice i zrobić kalibrację przyciskiem wysuwu.',
+      kadr: '/wideo/gk420t-brak-etykiet.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, brak etykiet (1:01).',
+      krotko: 'Zebra GK420t: brak etykiet',
+    },
+    {
+      youtubeId: 'lkdFljb6rn0',
+      tytul: 'Zebra GC420d miga na czerwono, chociaż etykiety są w środku: co zrobić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d miga na czerwono, chociaż etykiety są w środku. Jak sprawdzić, czy na podkładzie nie brakuje etykiety, przetrzeć czujniki, dosunąć prowadnice pokrętłem i zrobić kalibrację przyciskiem wysuwu.',
+      kadr: '/wideo/gc420d-brak-etykiet.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, brak etykiet (1:01).',
+      krotko: 'Zebra GC420d: brak etykiet',
+    },
+    {
+      youtubeId: 'qo-zO7twpOI',
+      tytul: 'Zebra GC420t miga na czerwono, chociaż etykiety są w środku: co zrobić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t miga na czerwono, chociaż etykiety są w środku. Jak sprawdzić, czy na podkładzie nie brakuje etykiety, przetrzeć czujniki, dosunąć prowadnice pokrętłem, zwolnić blokadę pokrywy i zrobić kalibrację przyciskiem wysuwu.',
+      kadr: '/wideo/gc420t-brak-etykiet.jpg',
+      czas: 'PT1M4S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, brak etykiet (1:04).',
+      krotko: 'Zebra GC420t: brak etykiet',
+    },
+    {
+      youtubeId: 'YwxH-Qx_7zo',
+      tytul: 'Zebra GK420t: koniec taśmy barwiącej, miga na czerwono. Jak założyć nową',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GK420t skończyła się taśma barwiąca i dioda miga na czerwono. Jak przełożyć pustą gilzę z dołu na górę, założyć nową rolkę na dół, przeprowadzić taśmę przed głowicą i ją napiąć.',
+      kadr: '/wideo/gk420t-brak-tasmy.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, koniec taśmy barwiącej (1:00).',
+      krotko: 'Zebra GK420t: koniec taśmy barwiącej',
+    },
+    {
+      youtubeId: 'JTSZ_6EzfWo',
+      tytul: 'Zebra GC420t: koniec taśmy barwiącej, miga na czerwono. Jak założyć nową',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GC420t skończyła się taśma barwiąca i dioda miga na czerwono. Jak przełożyć pustą gilzę z góry na dół, założyć nową rolkę na górę, przeprowadzić taśmę pod głowicą i ją napiąć.',
+      kadr: '/wideo/gc420t-brak-tasmy.jpg',
+      czas: 'PT1M2S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, koniec taśmy barwiącej (1:02).',
+      krotko: 'Zebra GC420t: koniec taśmy barwiącej',
+    },
+    {
+      youtubeId: 'Ml5w8yq-xxY',
+      tytul: 'Zebra GK420d miga na czerwono, chociaż pokrywa jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d miga na czerwono, chociaż pokrywa jest zamknięta. Jak docisnąć pokrywę z obu stron, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet (najwyżej 12,7 cm) i kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/gk420d-otwarta-glowica.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, otwarta głowica (0:56).',
+      krotko: 'Zebra GK420d: otwarta głowica',
+    },
+    {
+      youtubeId: 'T_rY7_8xZkc',
+      tytul: 'Zebra GK420t miga na czerwono, chociaż pokrywa jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t miga na czerwono, chociaż pokrywa jest zamknięta. Jak docisnąć pokrywę z obu stron, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet, taśmę i gilzę oraz kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/gk420t-otwarta-glowica.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, otwarta głowica (0:57).',
+      krotko: 'Zebra GK420t: otwarta głowica',
+    },
+    {
+      youtubeId: 'ucTiiZTT0J8',
+      tytul: 'Zebra GC420d miga na czerwono, chociaż pokrywa jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d miga na czerwono, chociaż pokrywa jest zamknięta. Jak docisnąć pokrywę z obu stron, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet (najwyżej 12,7 cm) i kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/gc420d-otwarta-glowica.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, otwarta głowica (0:56).',
+      krotko: 'Zebra GC420d: otwarta głowica',
+    },
+    {
+      youtubeId: 'l3ne4zdf7Yc',
+      tytul: 'Zebra GC420t miga na czerwono, chociaż pokrywa jest zamknięta',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t miga na czerwono, chociaż pokrywa jest zamknięta. Jak zwolnić blokadę pokrywy, docisnąć ją z obu stron, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet, taśmę i gilzę oraz kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/gc420t-otwarta-glowica.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, otwarta głowica (0:59).',
+      krotko: 'Zebra GC420t: otwarta głowica',
+    },
+    {
+      youtubeId: '5a02LqYQx9k',
+      tytul: 'Zebra GK420d staje i miga na żółto: przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d staje w połowie pracy i miga na żółto. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/gk420d-przegrzana-glowica.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, przegrzana głowica (0:44).',
+      krotko: 'Zebra GK420d: przegrzana głowica',
+    },
+    {
+      youtubeId: '68qie8Q7enM',
+      tytul: 'Zebra GK420t staje i miga na żółto: przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t staje w połowie pracy i miga na żółto. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/gk420t-przegrzana-glowica.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, przegrzana głowica (0:44).',
+      krotko: 'Zebra GK420t: przegrzana głowica',
+    },
+    {
+      youtubeId: '_49ZS4EcQwQ',
+      tytul: 'Zebra GC420d staje i miga na żółto: przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d staje w połowie pracy i miga na żółto. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/gc420d-przegrzana-glowica.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, przegrzana głowica (0:44).',
+      krotko: 'Zebra GC420d: przegrzana głowica',
+    },
+    {
+      youtubeId: 'Wep-AC6d9Ks',
+      tytul: 'Zebra GC420t staje i miga na żółto: przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t staje w połowie pracy i miga na żółto. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/gc420t-przegrzana-glowica.jpg',
+      czas: 'PT44S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, przegrzana głowica (0:44).',
+      krotko: 'Zebra GC420t: przegrzana głowica',
+    },
+    {
+      youtubeId: 'dHwRXF-mw7o',
+      tytul: 'Zebra GK420d świeci na żółto i nie drukuje: co oznacza żółta dioda',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d świeci na żółto i nie drukuje. Dlaczego przez około 10 sekund po włączeniu to normalne, jak uruchomić drukarkę ponownie, ostudzić głowicę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/gk420d-swieci-na-zolto.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, świeci na żółto i nie drukuje (0:50).',
+      krotko: 'Zebra GK420d: świeci na żółto i nie drukuje',
+    },
+    {
+      youtubeId: '0HtJMJgK_Yc',
+      tytul: 'Zebra GK420t świeci na żółto i nie drukuje: co oznacza żółta dioda',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t świeci na żółto i nie drukuje. Dlaczego przez około 10 sekund po włączeniu to normalne, jak uruchomić drukarkę ponownie, ostudzić głowicę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/gk420t-swieci-na-zolto.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, świeci na żółto i nie drukuje (0:50).',
+      krotko: 'Zebra GK420t: świeci na żółto i nie drukuje',
+    },
+    {
+      youtubeId: 'p-cI0FJFC8I',
+      tytul: 'Zebra GC420d świeci na żółto i nie drukuje: co oznacza żółta dioda',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d świeci na żółto i nie drukuje. Dlaczego przez około 10 sekund po włączeniu to normalne, jak uruchomić drukarkę ponownie, ostudzić głowicę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/gc420d-swieci-na-zolto.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, świeci na żółto i nie drukuje (0:50).',
+      krotko: 'Zebra GC420d: świeci na żółto i nie drukuje',
+    },
+    {
+      youtubeId: 'FVo6R86PcnA',
+      tytul: 'Zebra GC420t świeci na żółto i nie drukuje: co oznacza żółta dioda',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t świeci na żółto i nie drukuje. Dlaczego przez około 10 sekund po włączeniu to normalne, jak uruchomić drukarkę ponownie, ostudzić głowicę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/gc420t-swieci-na-zolto.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, świeci na żółto i nie drukuje (0:50).',
+      krotko: 'Zebra GC420t: świeci na żółto i nie drukuje',
+    },
+    {
+      youtubeId: 'RufCddu4mRk',
+      tytul: 'Zebra GK420d miga dwa razy na czerwono i raz na zielono: awaria głowicy lub silnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420d miga dwa razy na czerwono i raz na zielono: zepsuła się głowica albo silnik. Jak ostudzić drukarkę, sprawdzić wałek, uruchomić ją na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/gk420d-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, czerwony, czerwony, zielony (0:48).',
+      krotko: 'Zebra GK420d: czerwony, czerwony, zielony',
+    },
+    {
+      youtubeId: 'qH9YFVXeZuU',
+      tytul: 'Zebra GK420t miga dwa razy na czerwono i raz na zielono: awaria głowicy lub silnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420t miga dwa razy na czerwono i raz na zielono: zepsuła się głowica albo silnik. Jak ostudzić drukarkę, sprawdzić wałek, uruchomić ją na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/gk420t-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, czerwony, czerwony, zielony (0:48).',
+      krotko: 'Zebra GK420t: czerwony, czerwony, zielony',
+    },
+    {
+      youtubeId: '539lYPwyKXA',
+      tytul: 'Zebra GC420d miga dwa razy na czerwono i raz na zielono: awaria głowicy lub silnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420d miga dwa razy na czerwono i raz na zielono: zepsuła się głowica albo silnik. Jak ostudzić drukarkę, sprawdzić wałek, uruchomić ją na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/gc420d-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, czerwony, czerwony, zielony (0:48).',
+      krotko: 'Zebra GC420d: czerwony, czerwony, zielony',
+    },
+    {
+      youtubeId: 'gCs3m92Q_hk',
+      tytul: 'Zebra GC420t miga dwa razy na czerwono i raz na zielono: awaria głowicy lub silnika',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420t miga dwa razy na czerwono i raz na zielono: zepsuła się głowica albo silnik. Jak ostudzić drukarkę, sprawdzić wałek, uruchomić ją na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/gc420t-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, czerwony, czerwony, zielony (0:48).',
+      krotko: 'Zebra GC420t: czerwony, czerwony, zielony',
+    },
+    {
+      youtubeId: 'skFWCckOEKE',
+      tytul: 'Zebra GK420d miga na zielono i czerwono: brak oprogramowania w pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420d miga na przemian na zielono i czerwono: w pamięci brakuje oprogramowania albo drukarka czeka na nowe. Jak uruchomić ją bez dotykania przycisku i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/gk420d-pamiec-flash.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, na przemian zielony i czerwony (0:52).',
+      krotko: 'Zebra GK420d: na przemian zielony i czerwony',
+    },
+    {
+      youtubeId: 'MnNtfmLh3Q8',
+      tytul: 'Zebra GK420t miga na zielono i czerwono: brak oprogramowania w pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420t miga na przemian na zielono i czerwono: w pamięci brakuje oprogramowania albo drukarka czeka na nowe. Jak uruchomić ją bez dotykania przycisku i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/gk420t-pamiec-flash.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, na przemian zielony i czerwony (0:52).',
+      krotko: 'Zebra GK420t: na przemian zielony i czerwony',
+    },
+    {
+      youtubeId: 'Cuou4hgK9D0',
+      tytul: 'Zebra GC420d miga na zielono i czerwono: brak oprogramowania w pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420d miga na przemian na zielono i czerwono: w pamięci brakuje oprogramowania albo drukarka czeka na nowe. Jak uruchomić ją bez dotykania przycisku i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/gc420d-pamiec-flash.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, na przemian zielony i czerwony (0:52).',
+      krotko: 'Zebra GC420d: na przemian zielony i czerwony',
+    },
+    {
+      youtubeId: 'GRQxdBSjDnI',
+      tytul: 'Zebra GC420t miga na zielono i czerwono: brak oprogramowania w pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420t miga na przemian na zielono i czerwono: w pamięci brakuje oprogramowania albo drukarka czeka na nowe. Jak uruchomić ją bez dotykania przycisku i kiedy potrzebny jest serwis.',
+      kadr: '/wideo/gc420t-pamiec-flash.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, na przemian zielony i czerwony (0:52).',
+      krotko: 'Zebra GC420t: na przemian zielony i czerwony',
+    },
+    {
+      youtubeId: '9Q3yBbhRLC0',
+      tytul: 'Zebra GK420d miga na czerwono, żółto i zielono: nie wyłączaj drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420d miga po kolei na czerwono, żółto i zielono: drukarka porządkuje pamięć. Dlaczego nie wolno jej wtedy wyłączać i jak zmienić projekt etykiety, gdy zdarza się to często.',
+      kadr: '/wideo/gk420d-porzadkuje-pamiec.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, czerwony, żółty, zielony (0:49).',
+      krotko: 'Zebra GK420d: czerwony, żółty, zielony',
+    },
+    {
+      youtubeId: '6BvS4pE219U',
+      tytul: 'Zebra GK420t miga na czerwono, żółto i zielono: nie wyłączaj drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GK420t miga po kolei na czerwono, żółto i zielono: drukarka porządkuje pamięć. Dlaczego nie wolno jej wtedy wyłączać i jak zmienić projekt etykiety, gdy zdarza się to często.',
+      kadr: '/wideo/gk420t-porzadkuje-pamiec.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, czerwony, żółty, zielony (0:49).',
+      krotko: 'Zebra GK420t: czerwony, żółty, zielony',
+    },
+    {
+      youtubeId: '3bDXNcboxDk',
+      tytul: 'Zebra GC420d miga na czerwono, żółto i zielono: nie wyłączaj drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420d miga po kolei na czerwono, żółto i zielono: drukarka porządkuje pamięć. Dlaczego nie wolno jej wtedy wyłączać i jak zmienić projekt etykiety, gdy zdarza się to często.',
+      kadr: '/wideo/gc420d-porzadkuje-pamiec.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, czerwony, żółty, zielony (0:48).',
+      krotko: 'Zebra GC420d: czerwony, żółty, zielony',
+    },
+    {
+      youtubeId: 'WMh_dYoZzco',
+      tytul: 'Zebra GC420t miga na czerwono, żółto i zielono: nie wyłączaj drukarki',
+      opis: 'Animowany poradnik serwis-zebry.pl: Dioda w Zebrze GC420t miga po kolei na czerwono, żółto i zielono: drukarka porządkuje pamięć. Dlaczego nie wolno jej wtedy wyłączać i jak zmienić projekt etykiety, gdy zdarza się to często.',
+      kadr: '/wideo/gc420t-porzadkuje-pamiec.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, czerwony, żółty, zielony (0:48).',
+      krotko: 'Zebra GC420t: czerwony, żółty, zielony',
+    },
+    {
+      youtubeId: 'X-OBymtsYRg',
+      tytul: 'Zebra GK420d nie drukuje i miga na zielono po dwa razy: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d nie drukuje i miga na zielono po dwa razy: druk jest zatrzymany. Jak wznowić go przyciskiem wysuwu, odróżnić pauzę od odbierania danych i usunąć stare wydruki z kolejki.',
+      kadr: '/wideo/gk420d-pauza.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, pauza (0:51).',
+      krotko: 'Zebra GK420d: pauza',
+    },
+    {
+      youtubeId: 'qGU3HTf8VBs',
+      tytul: 'Zebra GK420t nie drukuje i miga na zielono po dwa razy: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t nie drukuje i miga na zielono po dwa razy: druk jest zatrzymany. Jak wznowić go przyciskiem wysuwu, odróżnić pauzę od odbierania danych i usunąć stare wydruki z kolejki.',
+      kadr: '/wideo/gk420t-pauza.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, pauza (0:51).',
+      krotko: 'Zebra GK420t: pauza',
+    },
+    {
+      youtubeId: 'h5DjpI4yxUU',
+      tytul: 'Zebra GC420d nie drukuje i miga na zielono po dwa razy: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d nie drukuje i miga na zielono po dwa razy: druk jest zatrzymany. Jak wznowić go przyciskiem wysuwu, odróżnić pauzę od odbierania danych i usunąć stare wydruki z kolejki.',
+      kadr: '/wideo/gc420d-pauza.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, pauza (0:51).',
+      krotko: 'Zebra GC420d: pauza',
+    },
+    {
+      youtubeId: 'aDMMk55vLVc',
+      tytul: 'Zebra GC420t nie drukuje i miga na zielono po dwa razy: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t nie drukuje i miga na zielono po dwa razy: druk jest zatrzymany. Jak wznowić go przyciskiem wysuwu, odróżnić pauzę od odbierania danych i usunąć stare wydruki z kolejki.',
+      kadr: '/wideo/gc420t-pauza.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, pauza (0:51).',
+      krotko: 'Zebra GC420t: pauza',
+    },
+    {
+      youtubeId: 'XyXpJvz1XQw',
+      tytul: 'Zebra GK420d nie włącza się, dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d nie włącza się, a dioda nie świeci. Przełącznik z tyłu, oba kable zasilacza, dioda na zasilaczu, podłączenie prosto do ściany i właściwy zasilacz.',
+      kadr: '/wideo/gk420d-nie-wlacza-sie.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, nie włącza się (0:51).',
+      krotko: 'Zebra GK420d: nie włącza się',
+    },
+    {
+      youtubeId: 'qoLA33SfczE',
+      tytul: 'Zebra GK420t nie włącza się, dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t nie włącza się, a dioda nie świeci. Przełącznik z tyłu, oba kable zasilacza, dioda na zasilaczu, podłączenie prosto do ściany i właściwy zasilacz.',
+      kadr: '/wideo/gk420t-nie-wlacza-sie.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, nie włącza się (0:50).',
+      krotko: 'Zebra GK420t: nie włącza się',
+    },
+    {
+      youtubeId: 'VOcAtzH2CVA',
+      tytul: 'Zebra GC420d nie włącza się, dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d nie włącza się, a dioda nie świeci. Przełącznik z tyłu, oba kable zasilacza, dioda na zasilaczu, podłączenie prosto do ściany i właściwy zasilacz.',
+      kadr: '/wideo/gc420d-nie-wlacza-sie.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, nie włącza się (0:50).',
+      krotko: 'Zebra GC420d: nie włącza się',
+    },
+    {
+      youtubeId: '-yK1NtiK4ys',
+      tytul: 'Zebra GC420t nie włącza się, dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t nie włącza się, a dioda nie świeci. Przełącznik z tyłu, oba kable zasilacza, dioda na zasilaczu, podłączenie prosto do ściany i właściwy zasilacz.',
+      kadr: '/wideo/gc420t-nie-wlacza-sie.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, nie włącza się (0:50).',
+      krotko: 'Zebra GC420t: nie włącza się',
+    },
+    {
+      youtubeId: 'B3IXyVW0ay0',
+      tytul: 'Zebra GK420d świeci na zielono, ale nie drukuje: port i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d świeci na zielono, ale nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po diodzie, czy dane docierają, i ustawić port oraz sterownik ZPL albo EPL.',
+      kadr: '/wideo/gk420d-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, świeci na zielono, ale nie drukuje (0:56).',
+      krotko: 'Zebra GK420d: świeci na zielono, ale nie drukuje',
+    },
+    {
+      youtubeId: 'P4olyL4rZ3s',
+      tytul: 'Zebra GK420t świeci na zielono, ale nie drukuje: port i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t świeci na zielono, ale nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po diodzie, czy dane docierają, i ustawić port oraz sterownik ZPL albo EPL.',
+      kadr: '/wideo/gk420t-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, świeci na zielono, ale nie drukuje (0:56).',
+      krotko: 'Zebra GK420t: świeci na zielono, ale nie drukuje',
+    },
+    {
+      youtubeId: 'pqINUpvBc5E',
+      tytul: 'Zebra GC420d świeci na zielono, ale nie drukuje: port i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d świeci na zielono, ale nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po diodzie, czy dane docierają, i ustawić port oraz sterownik ZPL albo EPL.',
+      kadr: '/wideo/gc420d-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, świeci na zielono, ale nie drukuje (0:56).',
+      krotko: 'Zebra GC420d: świeci na zielono, ale nie drukuje',
+    },
+    {
+      youtubeId: '5E15cBSVYAM',
+      tytul: 'Zebra GC420t świeci na zielono, ale nie drukuje: port i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t świeci na zielono, ale nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po diodzie, czy dane docierają, i ustawić port oraz sterownik ZPL albo EPL.',
+      kadr: '/wideo/gc420t-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, świeci na zielono, ale nie drukuje (0:56).',
+      krotko: 'Zebra GC420t: świeci na zielono, ale nie drukuje',
+    },
+    {
+      youtubeId: 'Kw7FEsv7w6s',
+      tytul: 'Zebra GK420d drukuje przypadkowe litery i cyfry zamiast etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d zamiast etykiet drukuje rzędy liter i cyfr. Jak wyjść z trybu diagnostycznego, wybrać sterownik Zebry do właściwego modelu i zainstalować drukarkę od nowa.',
+      kadr: '/wideo/gk420d-drukuje-znaki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, drukuje przypadkowe znaki (0:59).',
+      krotko: 'Zebra GK420d: drukuje przypadkowe znaki',
+    },
+    {
+      youtubeId: 'DoNzoU7pjLs',
+      tytul: 'Zebra GK420t drukuje przypadkowe litery i cyfry zamiast etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t zamiast etykiet drukuje rzędy liter i cyfr. Jak wyjść z trybu diagnostycznego, wybrać sterownik Zebry do właściwego modelu i zainstalować drukarkę od nowa.',
+      kadr: '/wideo/gk420t-drukuje-znaki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, drukuje przypadkowe znaki (0:59).',
+      krotko: 'Zebra GK420t: drukuje przypadkowe znaki',
+    },
+    {
+      youtubeId: 'yXA1K0nueUM',
+      tytul: 'Zebra GC420d drukuje przypadkowe litery i cyfry zamiast etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d zamiast etykiet drukuje rzędy liter i cyfr. Jak wyjść z trybu diagnostycznego, wybrać sterownik Zebry do właściwego modelu i zainstalować drukarkę od nowa.',
+      kadr: '/wideo/gc420d-drukuje-znaki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, drukuje przypadkowe znaki (0:59).',
+      krotko: 'Zebra GC420d: drukuje przypadkowe znaki',
+    },
+    {
+      youtubeId: 'ImMkYYOGbIQ',
+      tytul: 'Zebra GC420t drukuje przypadkowe litery i cyfry zamiast etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t zamiast etykiet drukuje rzędy liter i cyfr. Jak wyjść z trybu diagnostycznego, wybrać sterownik Zebry do właściwego modelu i zainstalować drukarkę od nowa.',
+      kadr: '/wideo/gc420t-drukuje-znaki.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, drukuje przypadkowe znaki (0:59).',
+      krotko: 'Zebra GC420t: drukuje przypadkowe znaki',
+    },
+    {
+      youtubeId: 'RBcsV6jnICE',
+      tytul: 'Komputer nie widzi drukarki Zebra GK420d podłączonej przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra GK420d podłączonej kablem USB. Kabel, rozgałęziacz, instalacja programu Zebra Setup Utilities w dobrej kolejności, wybór portu USB i etykieta testowa.',
+      kadr: '/wideo/gk420d-nie-widzi-usb.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra GK420d: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'mfyb_3YAnzQ',
+      tytul: 'Komputer nie widzi drukarki Zebra GK420t podłączonej przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra GK420t podłączonej kablem USB. Kabel, rozgałęziacz, instalacja programu Zebra Setup Utilities w dobrej kolejności, wybór portu USB i etykieta testowa.',
+      kadr: '/wideo/gk420t-nie-widzi-usb.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra GK420t: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'N8mvsp9BUho',
+      tytul: 'Komputer nie widzi drukarki Zebra GC420d podłączonej przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra GC420d podłączonej kablem USB. Kabel, rozgałęziacz, instalacja programu Zebra Setup Utilities w dobrej kolejności, wybór portu USB i etykieta testowa.',
+      kadr: '/wideo/gc420d-nie-widzi-usb.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra GC420d: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'b7RXXBHiIHw',
+      tytul: 'Komputer nie widzi drukarki Zebra GC420t podłączonej przez USB',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra GC420t podłączonej kablem USB. Kabel, rozgałęziacz, instalacja programu Zebra Setup Utilities w dobrej kolejności, wybór portu USB i etykieta testowa.',
+      kadr: '/wideo/gc420t-nie-widzi-usb.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra GC420t: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'uiFV9fKVzJc',
+      tytul: 'Zebra GK420d nie widać w sieci: kabel, adres IP i DHCP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Drukarki Zebra GK420d nie widać w sieci. Diody przy gnieździe sieciowym, kabel, wydruk z adresem IP, włączenie DHCP i ustawienie stałego adresu.',
+      kadr: '/wideo/gk420d-brak-sieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, nie widać w sieci (0:55).',
+      krotko: 'Zebra GK420d: nie widać w sieci',
+    },
+    {
+      youtubeId: 'F8DoUbBvZvk',
+      tytul: 'Zebra GK420t nie widać w sieci: kabel, adres IP i DHCP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Drukarki Zebra GK420t nie widać w sieci. Diody przy gnieździe sieciowym, kabel, wydruk z adresem IP, włączenie DHCP i ustawienie stałego adresu.',
+      kadr: '/wideo/gk420t-brak-sieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, nie widać w sieci (0:55).',
+      krotko: 'Zebra GK420t: nie widać w sieci',
+    },
+    {
+      youtubeId: 'lUh6rhZQawY',
+      tytul: 'Zebra GK420d drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę, podnieść zaczernienie, zmniejszyć prędkość druku, porównać wydruk na nowej rolce etykiet i sprawdzić zasilacz.',
+      kadr: '/wideo/gk420d-blady-wydruk.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, blady wydruk (0:50).',
+      krotko: 'Zebra GK420d: blady wydruk',
+    },
+    {
+      youtubeId: 'ks6xc9lJ6zI',
+      tytul: 'Zebra GK420t drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę, podnieść zaczernienie, zmniejszyć prędkość druku, sprawdzić, czy taśma barwiąca pasuje do etykiet, i obejrzeć zasilacz.',
+      kadr: '/wideo/gk420t-blady-wydruk.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, blady wydruk (0:52).',
+      krotko: 'Zebra GK420t: blady wydruk',
+    },
+    {
+      youtubeId: 'cf8H0lhe0-E',
+      tytul: 'Zebra GC420d drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę, podnieść zaczernienie, zmniejszyć prędkość druku, porównać wydruk na nowej rolce etykiet i sprawdzić zasilacz.',
+      kadr: '/wideo/gc420d-blady-wydruk.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, blady wydruk (0:50).',
+      krotko: 'Zebra GC420d: blady wydruk',
+    },
+    {
+      youtubeId: 'b9LRpHQt5e4',
+      tytul: 'Zebra GC420t drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t drukuje blado, a kody ledwo widać. Jak wyczyścić głowicę, podnieść zaczernienie, zmniejszyć prędkość druku, sprawdzić, czy taśma barwiąca pasuje do etykiet, i obejrzeć zasilacz.',
+      kadr: '/wideo/gc420t-blady-wydruk.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, blady wydruk (0:52).',
+      krotko: 'Zebra GC420t: blady wydruk',
+    },
+    {
+      youtubeId: 'yGTrQJl-tkM',
+      tytul: 'Zebra GK420d: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, wydrukować test i rozpoznać, czy punkt głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/gk420d-biale-linie.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, białe linie (0:51).',
+      krotko: 'Zebra GK420d: białe linie',
+    },
+    {
+      youtubeId: 'yr2lC-bN1j0',
+      tytul: 'Zebra GK420t: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, obejrzeć taśmę barwiącą, wydrukować test i rozpoznać, czy punkt głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/gk420t-biale-linie.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, białe linie (0:52).',
+      krotko: 'Zebra GK420t: białe linie',
+    },
+    {
+      youtubeId: 'WrWHALmRKXQ',
+      tytul: 'Zebra GC420d: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, wydrukować test i rozpoznać, czy punkt głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/gc420d-biale-linie.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, białe linie (0:51).',
+      krotko: 'Zebra GC420d: białe linie',
+    },
+    {
+      youtubeId: 'fAVDeuNWRAM',
+      tytul: 'Zebra GC420t: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t zostawia na etykietach białe linie. Jak wyczyścić głowicę i wałek, obejrzeć taśmę barwiącą, wydrukować test i rozpoznać, czy punkt głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/gc420t-biale-linie.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, białe linie (0:52).',
+      krotko: 'Zebra GC420t: białe linie',
+    },
+    {
+      youtubeId: '1Je6zoH87ms',
+      tytul: 'Zebra GK420t: taśma barwiąca się marszczy, ukośne kreski na wydruku',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GK420t taśma barwiąca się marszczy, a na etykietach widać ukośne kreski. Jak ją napiąć pokrętłem, sprawdzić wycięcia w gilzach i założyć taśmę prosto.',
+      kadr: '/wideo/gk420t-marszczenie-tasmy.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, marszczenie taśmy (0:56).',
+      krotko: 'Zebra GK420t: marszczenie taśmy',
+    },
+    {
+      youtubeId: '1Y4_l2pSJfA',
+      tytul: 'Zebra GC420t: taśma barwiąca się marszczy, ukośne kreski na wydruku',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GC420t taśma barwiąca się marszczy, a na etykietach widać ukośne kreski. Jak ją napiąć pokrętłem, sprawdzić wycięcia w gilzach i założyć taśmę prosto.',
+      kadr: '/wideo/gc420t-marszczenie-tasmy.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, marszczenie taśmy (0:56).',
+      krotko: 'Zebra GC420t: marszczenie taśmy',
+    },
+    {
+      youtubeId: 'JXswtJUc3pk',
+      tytul: 'Zebra GK420t: wydruk się rozmazuje, taśma nie pasuje do etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Wydruk z Zebry GK420t rozmazuje się i zostawia czarne smugi. Jak dobrać taśmę woskową albo żywiczną, zmniejszyć prędkość i zaczernienie oraz wyczyścić głowicę i wałek.',
+      kadr: '/wideo/gk420t-rozmazuje-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, rozmazany wydruk (0:54).',
+      krotko: 'Zebra GK420t: rozmazany wydruk',
+    },
+    {
+      youtubeId: 'oHYNtkGFBXE',
+      tytul: 'Zebra GC420t: wydruk się rozmazuje, taśma nie pasuje do etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Wydruk z Zebry GC420t rozmazuje się i zostawia czarne smugi. Jak dobrać taśmę woskową albo żywiczną, zmniejszyć prędkość i zaczernienie oraz wyczyścić głowicę i wałek.',
+      kadr: '/wideo/gc420t-rozmazuje-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, rozmazany wydruk (0:54).',
+      krotko: 'Zebra GC420t: rozmazany wydruk',
+    },
+    {
+      youtubeId: 'zp68hrquTmE',
+      tytul: 'Zebra GK420d: skaner nie czyta kodów kreskowych, ustaw zaczernienie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry GK420d. Jak ustawić zaczernienie przyciskiem po sześciu mignięciach, wpisać je w sterowniku, wyczyścić głowicę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/gk420d-kody-sie-nie-skanuja.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, kody się nie skanują (0:54).',
+      krotko: 'Zebra GK420d: kody się nie skanują',
+    },
+    {
+      youtubeId: 'ZYrh55aU8kc',
+      tytul: 'Zebra GK420t: skaner nie czyta kodów kreskowych, ustaw zaczernienie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry GK420t. Jak ustawić zaczernienie przyciskiem po sześciu mignięciach, wpisać je w sterowniku, wyczyścić głowicę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/gk420t-kody-sie-nie-skanuja.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, kody się nie skanują (0:54).',
+      krotko: 'Zebra GK420t: kody się nie skanują',
+    },
+    {
+      youtubeId: 'aiPhQZaBmFQ',
+      tytul: 'Zebra GC420d: skaner nie czyta kodów kreskowych, ustaw zaczernienie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry GC420d. Jak ustawić zaczernienie przyciskiem po sześciu mignięciach, wpisać je w sterowniku, wyczyścić głowicę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/gc420d-kody-sie-nie-skanuja.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, kody się nie skanują (0:54).',
+      krotko: 'Zebra GC420d: kody się nie skanują',
+    },
+    {
+      youtubeId: 'dSmPEUPuoW0',
+      tytul: 'Zebra GC420t: skaner nie czyta kodów kreskowych, ustaw zaczernienie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry GC420t. Jak ustawić zaczernienie przyciskiem po sześciu mignięciach, wpisać je w sterowniku, wyczyścić głowicę i zostawić puste miejsce wokół kodu.',
+      kadr: '/wideo/gc420t-kody-sie-nie-skanuja.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, kody się nie skanują (0:54).',
+      krotko: 'Zebra GC420t: kody się nie skanują',
+    },
+    {
+      youtubeId: 'Q3i9xez33wo',
+      tytul: 'Zebra GK420d wysuwa puste etykiety: test paznokciem i strona etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d wysuwa puste etykiety. Test paznokciem, strona etykiety do druku, czyszczenie głowicy i etykieta testowa wydrukowana przyciskiem wysuwu.',
+      kadr: '/wideo/gk420d-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, puste etykiety (0:57).',
+      krotko: 'Zebra GK420d: puste etykiety',
+    },
+    {
+      youtubeId: 'MjFXhVKAk8U',
+      tytul: 'Zebra GK420t wysuwa puste etykiety: taśma barwiąca i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t wysuwa puste etykiety. Jak sprawdzić taśmę barwiącą i stronę z farbą, ustawić w sterowniku druk termotransferowy i wydrukować etykietę testową przyciskiem wysuwu.',
+      kadr: '/wideo/gk420t-puste-etykiety.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, puste etykiety (0:56).',
+      krotko: 'Zebra GK420t: puste etykiety',
+    },
+    {
+      youtubeId: 'hl65ZzBfqeY',
+      tytul: 'Zebra GC420d wysuwa puste etykiety: test paznokciem i strona etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d wysuwa puste etykiety. Test paznokciem, strona etykiety do druku, czyszczenie głowicy i etykieta testowa wydrukowana przyciskiem wysuwu.',
+      kadr: '/wideo/gc420d-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, puste etykiety (0:57).',
+      krotko: 'Zebra GC420d: puste etykiety',
+    },
+    {
+      youtubeId: 'lAOwSFavSng',
+      tytul: 'Zebra GC420t wysuwa puste etykiety: taśma barwiąca i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t wysuwa puste etykiety. Jak sprawdzić taśmę barwiącą i stronę z farbą, ustawić w sterowniku druk termotransferowy i wydrukować etykietę testową przyciskiem wysuwu.',
+      kadr: '/wideo/gc420t-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, puste etykiety (0:57).',
+      krotko: 'Zebra GC420t: puste etykiety',
+    },
+    {
+      youtubeId: 'sKka7nH_PYA',
+      tytul: 'Zebra GK420d drukuje co drugą etykietę: kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d pomija co drugą etykietę. Jak ułożyć etykiety pod prowadnicami, zrobić kalibrację przyciskiem po dwóch mignięciach, a przy etykietach z nadrukiem po siedmiu, i wpisać wysokość etykiety w sterowniku.',
+      kadr: '/wideo/gk420d-co-druga-etykieta.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, co druga etykieta (0:53).',
+      krotko: 'Zebra GK420d: co druga etykieta',
+    },
+    {
+      youtubeId: '8a3-5jnZQbo',
+      tytul: 'Zebra GK420t drukuje co drugą etykietę: kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t pomija co drugą etykietę. Jak ułożyć etykiety pod prowadnicami, zrobić kalibrację przyciskiem po dwóch mignięciach, a przy etykietach z nadrukiem po siedmiu, i wpisać wysokość etykiety w sterowniku.',
+      kadr: '/wideo/gk420t-co-druga-etykieta.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, co druga etykieta (0:53).',
+      krotko: 'Zebra GK420t: co druga etykieta',
+    },
+    {
+      youtubeId: 'HNJMquxKqEk',
+      tytul: 'Zebra GC420d drukuje co drugą etykietę: kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d pomija co drugą etykietę. Jak ułożyć etykiety pod prowadnicami, zrobić kalibrację przyciskiem po dwóch mignięciach, a przy etykietach z nadrukiem po siedmiu, i wpisać wysokość etykiety w sterowniku.',
+      kadr: '/wideo/gc420d-co-druga-etykieta.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, co druga etykieta (0:53).',
+      krotko: 'Zebra GC420d: co druga etykieta',
+    },
+    {
+      youtubeId: 'L_sqm6k-YBM',
+      tytul: 'Zebra GC420t drukuje co drugą etykietę: kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t pomija co drugą etykietę. Jak ułożyć etykiety pod prowadnicami, zrobić kalibrację przyciskiem po dwóch mignięciach, a przy etykietach z nadrukiem po siedmiu, i wpisać wysokość etykiety w sterowniku.',
+      kadr: '/wideo/gc420t-co-druga-etykieta.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, co druga etykieta (0:53).',
+      krotko: 'Zebra GC420t: co druga etykieta',
+    },
+    {
+      youtubeId: 'QNuBpzwEOlA',
+      tytul: 'Zebra GK420d: przesunięty wydruk, tekst wchodzi na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GK420d wydruk przesuwa się i wchodzi na następną etykietę. Ułożenie etykiet pod prowadnicami, czyszczenie czujników i wałka, kalibracja i rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/gk420d-przesuniety-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, przesunięty wydruk (0:53).',
+      krotko: 'Zebra GK420d: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'CKZSg3EboUU',
+      tytul: 'Zebra GK420t: przesunięty wydruk, tekst wchodzi na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GK420t wydruk przesuwa się i wchodzi na następną etykietę. Ułożenie etykiet pod prowadnicami, czyszczenie czujników i wałka, kalibracja i rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/gk420t-przesuniety-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, przesunięty wydruk (0:53).',
+      krotko: 'Zebra GK420t: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'VIayAKWEJCE',
+      tytul: 'Zebra GC420d: przesunięty wydruk, tekst wchodzi na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GC420d wydruk przesuwa się i wchodzi na następną etykietę. Ustawienie prowadnic pokrętłem, czyszczenie czujników i wałka, kalibracja i rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/gc420d-przesuniety-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, przesunięty wydruk (0:53).',
+      krotko: 'Zebra GC420d: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'Tbu9PAvWwa0',
+      tytul: 'Zebra GC420t: przesunięty wydruk, tekst wchodzi na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze GC420t wydruk przesuwa się i wchodzi na następną etykietę. Ustawienie prowadnic pokrętłem, czyszczenie czujników i wałka, kalibracja i rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/gc420t-przesuniety-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, przesunięty wydruk (0:53).',
+      krotko: 'Zebra GC420t: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'rEiyNt2n8Ic',
+      tytul: 'Zebra GK420d nie wysuwa etykiet, chociaż słychać silnik: czyszczenie wałka',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d nie wysuwa etykiet, chociaż słychać silnik. Jak odgiąć zaczepy na zewnątrz, wyjąć wałek, wyczyścić go alkoholem izopropylowym i założyć z powrotem kołem zębatym w lewo.',
+      kadr: '/wideo/gk420d-nie-pobiera-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, nie pobiera etykiet (0:55).',
+      krotko: 'Zebra GK420d: nie pobiera etykiet',
+    },
+    {
+      youtubeId: 'L1b2Zyvxw_Y',
+      tytul: 'Zebra GK420t nie wysuwa etykiet, chociaż słychać silnik: czyszczenie wałka',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t nie wysuwa etykiet, chociaż słychać silnik. Jak odgiąć zaczepy na zewnątrz, wyjąć wałek, wyczyścić go alkoholem izopropylowym i założyć z powrotem kołem zębatym w lewo.',
+      kadr: '/wideo/gk420t-nie-pobiera-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, nie pobiera etykiet (0:55).',
+      krotko: 'Zebra GK420t: nie pobiera etykiet',
+    },
+    {
+      youtubeId: 'RWXYXP_68Ww',
+      tytul: 'Zebra GC420d nie wysuwa etykiet, chociaż słychać silnik: czyszczenie wałka',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d nie wysuwa etykiet, chociaż słychać silnik. Jak pociągnąć zaczepy do przodu, wyjąć wałek, wyczyścić go alkoholem izopropylowym i założyć z powrotem kołem zębatym w lewo.',
+      kadr: '/wideo/gc420d-nie-pobiera-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, nie pobiera etykiet (0:55).',
+      krotko: 'Zebra GC420d: nie pobiera etykiet',
+    },
+    {
+      youtubeId: 'moAOdhfaaF0',
+      tytul: 'Zebra GC420t nie wysuwa etykiet, chociaż słychać silnik: czyszczenie wałka',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t nie wysuwa etykiet, chociaż słychać silnik. Jak pociągnąć zaczepy do przodu, wyjąć wałek, wyczyścić go alkoholem izopropylowym i założyć z powrotem kołem zębatym w lewo.',
+      kadr: '/wideo/gc420t-nie-pobiera-etykiet.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, nie pobiera etykiet (0:55).',
+      krotko: 'Zebra GC420t: nie pobiera etykiet',
+    },
+    {
+      youtubeId: 'xoSk88w7afI',
+      tytul: 'Zebra GK420d nie odkleja etykiet od podkładu: odklejak i ustawienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420d nie odkleja etykiet od podkładu. Ustawienie odklejania w sterowniku, przełożenie podkładu przez drzwiczki odklejaka, czyszczenie krawędzi i czujnika.',
+      kadr: '/wideo/gk420d-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420d, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra GK420d: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'TtmZO-wVqEY',
+      tytul: 'Zebra GK420t nie odkleja etykiet od podkładu: odklejak i ustawienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GK420t nie odkleja etykiet od podkładu. Ustawienie odklejania w sterowniku, przełożenie podkładu przez drzwiczki odklejaka, czyszczenie krawędzi i czujnika.',
+      kadr: '/wideo/gk420t-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GK420t, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra GK420t: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'E0v-rq8fxEE',
+      tytul: 'Zebra GC420d nie odkleja etykiet od podkładu: odklejak i ustawienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420d nie odkleja etykiet od podkładu. Ustawienie odklejania w sterowniku, przełożenie podkładu przez drzwiczki odklejaka, czyszczenie krawędzi i czujnika.',
+      kadr: '/wideo/gc420d-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420d, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra GC420d: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'hGkRM3B816M',
+      tytul: 'Zebra GC420t nie odkleja etykiet od podkładu: odklejak i ustawienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra GC420t nie odkleja etykiet od podkładu. Ustawienie odklejania w sterowniku, przełożenie podkładu przez drzwiczki odklejaka, czyszczenie krawędzi i czujnika.',
+      kadr: '/wideo/gc420t-nie-odkleja-etykiet.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-28T10:00:00+01:00',
+      podpis: 'Film: Zebra GC420t, nie odkleja etykiet (0:56).',
+      krotko: 'Zebra GC420t: nie odkleja etykiet',
+    },
+    ],
+    filmyWKafelkach: true, // od dwóch do czterech filmów pod usterką: GK420d, GK420t, GC420d, GC420t
     content: `
-> **🎯 Szybka odpowiedź:** Drukarki **Zebra serii G** (GK420, GC420, GX420) to jedne z najpopularniejszych modeli biurkowych, wciąż używane w tysiącach firm. **Czerwona dioda** najczęściej oznacza brak etykiet lub otwartą pokrywę. **Koszt naprawy**: od 80 zł (czyszczenie) do 590 zł (wymiana głowicy). **Kalibracja**: FEED przytrzymaj → 2 migania → zwolnij. Jako [autoryzowany serwis drukarek Zebra](/serwis-drukarek-zebra) naprawiamy wszystkie modele serii G z **12-miesięczną gwarancją**.
+> **🎯 Szybka odpowiedź:** Drukarka **Zebra GK420** lub **GC420** nie drukuje? Nie ma ekranu, więc o usterce mówi kolor diody. **Miga na czerwono**: brak etykiet, brak taśmy barwiącej (kalki, ribbonu) albo otwarta pokrywa. **Miga na żółto** (bursztynowo): głowica jest za gorąca i drukarka ruszy sama, gdy ostygnie. **Czerwony, czerwony, zielony**: awaria głowicy albo silnika. Etykiety są w środku, a dioda dalej miga na czerwono? Zrób kalibrację: przytrzymaj **przycisk wysuwu (FEED)** i puść po **dwóch mignięciach**. Koszt naprawy: od 80 zł (czyszczenie) do 590 zł (wymiana głowicy) netto. Nie pomogło? [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz).
+
+**Zebra GK420d, GK420t, GC420d i GC420t** to biurkowe drukarki etykiet z serii G, wciąż używane w tysiącach firm. Mają **jedną diodę i jeden przycisk**, bez ekranu. Ten poradnik opisuje 24 usterki krok po kroku. Jako [autoryzowany serwis drukarek Zebra](/serwis-drukarek-zebra) naprawiamy wszystkie modele serii G, z gwarancją od 3 do 12 miesięcy, zależnie od usługi.
+
+**Filmy** są pod każdą usterką, osobno dla każdego modelu, bo część czynności się różni. Litera **d** oznacza druk termiczny bez taśmy, litera **t** druk z taśmą barwiącą. Wszystkie znajdziesz też na playlistach [Zebra GK420d](https://www.youtube.com/playlist?list=PLa5kYwITNwWo), [Zebra GK420t](https://www.youtube.com/playlist?list=PLLR0gJSxNJvY), [Zebra GC420d](https://www.youtube.com/playlist?list=PLCtcXt1gjNHM) i [Zebra GC420t](https://www.youtube.com/playlist?list=PLeMQi-7v3JTE).
 
 ## TL;DR - Serwis Zebra GK420/GC420
 
 | Parametr | Wartość |
 |----------|---------|
-| **Najczęstszy problem** | Czerwona dioda (brak mediów/otwarta pokrywa) |
-| **Kalibracja** | FEED przytrzymaj → 2 migania → zwolnij |
-| **Reset fabryczny** | FEED przytrzymaj → 4 migania → zwolnij |
-| **Czyszczenie głowicy** | Po każdej rolce etykiet, IPA 90% |
-| **Wymiana głowicy** | 510-590 zł (część + usługa) |
-| **[Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe)** | 120-180 zł |
+| **Najczęstszy problem** | Dioda miga na czerwono: brak etykiet, brak taśmy albo otwarta pokrywa |
+| **Kalibracja** | Przytrzymaj przycisk wysuwu, puść po 2 mignięciach |
+| **Reset fabryczny** | Przytrzymaj przycisk wysuwu, puść po 4 mignięciach |
+| **Czyszczenie głowicy** | Po każdej rolce etykiet, alkohol izopropylowy (IPA) min. 90% |
+| **Wymiana głowicy** | 510-590 zł netto (część + usługa) |
+| **[Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe)** | 120-180 zł netto |
 | **Diagnostyka** | w cenie naprawy* |
-| **Gwarancja naprawy** | 12 miesięcy |
+| **Gwarancja na naprawę** | od 3 do 12 miesięcy, zależnie od usługi |
 
 *Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
 ---
 
+## Spis usterek
+
+| Co widzisz | Usterka |
+|------------|---------|
+| 🔴 Miga na czerwono, etykiety są w środku | [Brak etykiet (MEDIA OUT)](#brak-etykiet-media-out-chociaz-rolka-jest-w-srodku) |
+| 🔴 Miga na czerwono, taśma się skończyła | [Brak taśmy barwiącej (RIBBON OUT)](#brak-tasmy-barwiacej-ribbon-out-w-gk420t-i-gc420t) |
+| 🔴 Miga na czerwono, pokrywa jest zamknięta | [Otwarta głowica (HEAD OPEN)](#otwarta-glowica-head-open-chociaz-pokrywa-jest-zamknieta) |
+| 🟡 Miga na żółto | [Przegrzana głowica](#przegrzana-glowica-dioda-miga-na-zolto) |
+| 🟡 Świeci na żółto i nie gaśnie | [Nieudany autotest, błąd pamięci albo gorąca głowica](#swieci-na-zolto-i-nie-drukuje) |
+| 🔴🔴🟢 Czerwony, czerwony, zielony | [Awaria głowicy albo silnika](#czerwony-czerwony-zielony-awaria-glowicy-albo-silnika) |
+| 🟢🔴 Na przemian zielony i czerwony | [Brak oprogramowania w pamięci FLASH](#na-przemian-zielony-i-czerwony-pamiec-flash) |
+| 🔴🟡🟢 Czerwony, żółty, zielony | [Porządkowanie pamięci](#czerwony-zolty-zielony-nie-wylaczaj-drukarki) |
+| 🟢🟢 Podwójne zielone mignięcia | [Pauza](#podwojne-zielone-migniecia-pauza) |
+| Dioda nie świeci | [Drukarka się nie włącza](#nie-wlacza-sie-dioda-nie-swieci) |
+| 🟢 Świeci na zielono, nic nie wychodzi | [Drukarka nie reaguje na polecenia](#swieci-na-zielono-ale-nie-drukuje) |
+| Rzędy liter i cyfr | [Tryb diagnostyczny albo zły sterownik](#drukuje-przypadkowe-litery-i-cyfry) |
+| Nie ma jej na liście w komputerze | [Komputer nie widzi drukarki przez USB](#komputer-nie-widzi-drukarki-przez-usb) |
+| Nie działa przez kabel sieciowy | [Drukarki nie widać w sieci](#drukarki-nie-widac-w-sieci-gk420d-i-gk420t) |
+| Wydruk jest za jasny | [Blady wydruk](#blady-wydruk) |
+| Jasne kreski wzdłuż etykiety | [Białe pionowe linie](#biale-pionowe-linie-na-wydruku) |
+| Ukośne jasne kreski | [Marszczy się taśma barwiąca](#marszczy-sie-tasma-barwiaca-w-gk420t-i-gc420t) |
+| Druk schodzi pod palcem | [Rozmazany wydruk i czarne smugi](#rozmazany-wydruk-i-czarne-smugi-w-gk420t-i-gc420t) |
+| Skaner nie czyta kodów | [Kody kreskowe się nie skanują](#kody-kreskowe-sie-nie-skanuja) |
+| Etykiety wychodzą puste | [Puste etykiety](#wysuwa-puste-etykiety) |
+| Co druga etykieta jest pusta | [Pomija co drugą etykietę](#pomija-co-druga-etykiete) |
+| Tekst wchodzi na następną etykietę | [Przesunięty wydruk](#przesuniety-wydruk) |
+| Słychać silnik, etykiety stoją | [Nie pobiera etykiet](#nie-pobiera-etykiet-chociaz-slychac-silnik) |
+| Etykieta zostaje na podkładzie | [Nie odkleja etykiet](#nie-odkleja-etykiet-od-podkladu) |
+
+---
+
 ## Modele serii G - który masz?
 
-Seria G obejmuje kilka modeli o podobnej budowie, ale różnych parametrach:
+| Model | Typ druku | Co go wyróżnia | Filmy w tym wpisie |
+|-------|-----------|----------------|--------------------|
+| **GK420d** | Termiczny, bez taśmy | 203 dpi, do 127 mm/s, gniazdo sieciowe jako opcja | 21 |
+| **GK420t** | Z taśmą barwiącą i termiczny | 203 dpi, do 127 mm/s, gniazdo sieciowe jako opcja | 24 |
+| **GC420d** | Termiczny, bez taśmy | Wersja ekonomiczna, 203 dpi, do 102 mm/s | 20 |
+| **GC420t** | Z taśmą barwiącą i termiczny | Wersja ekonomiczna, 203 dpi, do 102 mm/s | 23 |
+| **GX420d** | Termiczny, bez taśmy | Wyższa wydajność, zasilacz 100 W | brak |
+| **GX420t** | Z taśmą barwiącą | Wyższa wydajność, zasilacz 100 W | brak |
+| **GX430t** | Z taśmą barwiącą | 300 dpi, zasilacz 100 W | brak |
 
-| Model | Typ druku | Zasilacz | Uwagi |
-|-------|-----------|----------|-------|
-| **GK420d** | Direct Thermal | 70W | Najpopularniejszy, tylko termiczny |
-| **GK420t** | Thermal Transfer | 70W | Obsługuje ribbon (taśmę) |
-| **GC420d** | Direct Thermal | 70W | Wersja ekonomiczna |
-| **GC420t** | Thermal Transfer | 70W | Wersja ekonomiczna z ribbonem |
-| **GX420d** | Direct Thermal | 100W | Wyższa wydajność |
-| **GX420t** | Thermal Transfer | 100W | Wyższa wydajność z ribbonem |
-| **GX430t** | Thermal Transfer | 100W | Wyższa rozdzielczość 300 DPI |
+### Czym różnią się GK420 i GC420 przy naprawie
 
-> ⚠️ **WAŻNE:** Zasilacz 70W z modeli GK nie zapewnia pełnej wydajności w modelach GX - może powodować blady wydruk lub zacięcia. Używaj odpowiedniego zasilacza!
+| Czynność | GK420d i GK420t | GC420d i GC420t |
+|----------|-----------------|-----------------|
+| **Zakładanie taśmy** (tylko wersje t) | GK420t: nowa rolka na dół, pusta gilza na górę | GC420t: odwrotnie, nowa rolka na górę, pusta gilza na dół |
+| **Wyjmowanie wałka** | Zaczepy odegnij na zewnątrz i obróć do góry | Zaczepy pociągnij do przodu i obróć do góry |
+| **Prowadnice etykiet** | Sprężynowe, rolkę wkłada się między uchwyty | Dosuwane pokrętłem, mają tylko dotykać etykiet |
+| **Zamykanie pokrywy** | Opuść i dociśnij, aż kliknie | GC420t: najpierw naciśnij blokadę, która podpiera pokrywę. GC420d: opuść i dociśnij |
+| **Gniazdo sieciowe** | Opcja | Instrukcje Zebry go nie przewidują |
+
+### Modele GX420 i GX430
+
+Filmów o GX420d, GX420t i GX430t nie ma. Dioda i przycisk wysuwu działają w nich tak samo, dlatego tabela diody, kalibracja i reset z tego poradnika pasują też do serii GX.
+
+> **⚠️ Uwaga:** Nie podłączaj do GX zasilacza z modelu GK. Jest za słaby i może powodować blady wydruk albo zacięcia. GX potrzebuje zasilacza **100 W**.
 
 ---
 
 ## Diagnostyka LED - co oznaczają diody?
 
-Seria GK/GC/GX ma **jedną diodę LED** i **jeden przycisk FEED**. Dioda komunikuje status poprzez kolor i sekwencję migania:
+Dioda jest na wierzchu obudowy, obok przycisku wysuwu. Liczy się nie tylko kolor, ale też to, czy dioda świeci, czy miga. Tabela jest wspólna dla GK420d, GK420t, GC420d i GC420t.
 
-### Tabela stanów LED
+| Dioda | Co to znaczy | Co zrobić |
+|-------|--------------|-----------|
+| Nie świeci | Brak zasilania | Sprawdź przełącznik i oba kable zasilacza |
+| 🟢 Świeci na zielono | Drukarka gotowa | Nic |
+| 🟢 Miga na zielono | Odbiera dane | Poczekaj |
+| 🟢🟢 Podwójne zielone mignięcia | Pauza | Naciśnij przycisk wysuwu |
+| 🔴 Miga na czerwono | Brak etykiet, brak taśmy albo otwarta głowica | Uzupełnij, zamknij pokrywę, naciśnij przycisk wysuwu |
+| 🟡 Miga na żółto | Głowica za gorąca | Poczekaj, drukarka sama ruszy |
+| 🟡 Świeci na żółto | Do około 10 sekund po włączeniu: zwykły start. Dłużej: nieudany autotest, błąd pamięci albo głowica musi ostygnąć | Wyłącz i włącz. Nie pomaga? Wyłącz na co najmniej 5 minut |
+| 🟢🔴 Na przemian zielony i czerwony | Pamięć FLASH bez oprogramowania | Włącz drukarkę bez dotykania przycisku. Wraca? **Serwis** |
+| 🔴🔴🟢 Czerwony, czerwony, zielony | Krytyczna awaria głowicy albo silnika | **Serwis** |
+| 🔴🟡🟢 Czerwony, żółty, zielony | Porządkowanie pamięci | **Nie wyłączaj**, poczekaj |
 
-| Stan diody | Kolor | Znaczenie | Rozwiązanie |
-|------------|-------|-----------|-------------|
-| Wyłączona | - | Brak zasilania | Sprawdź zasilacz i kabel |
-| Świeci ciągle | 🟢 Zielony | Gotowa do pracy | OK - brak błędu |
-| Świeci ciągle | 🟠 Bursztynowy | Autotest POST | Poczekaj 10 sek. |
-| Miga | 🟢 Zielony | Odbiera dane | Poczekaj na zakończenie |
-| Świeci ciągle | 🔴 Czerwony | Brak mediów / głowica otwarta | Załaduj etykiety / zamknij pokrywę |
-| Miga | 🔴 Czerwony | Błąd kalibracji | Wykonaj kalibrację |
-| Podwójne mignięcie | 🟢 Zielony | Pauza | Naciśnij FEED |
-| Miga | 🟠 Bursztynowy | Przegrzanie głowicy | Poczekaj 5 min |
-| Miga naprzemiennie | 🟢🔴 | Pamięć FLASH | **Wymaga serwisu** |
-| Sekwencja czerw-czerw-zielony | - | Awaria głowicy/silnika | **Wymaga serwisu** |
+Czerwona dioda w tych drukarkach **miga**. Stałego czerwonego światła instrukcje Zebry nie opisują. Migająca czerwona dioda nie oznacza też błędu kalibracji, chociaż kalibracja pomaga, gdy drukarka nie widzi założonych etykiet.
 
----
-
-## Najczęstsze problemy i rozwiązania
-
-### 1. Czerwona dioda - brak mediów lub głowica otwarta ⭐⭐⭐⭐⭐
-
-**Najczęstszy problem!** Występuje w 70% zgłoszeń.
-
-| Krok | Czynność |
-|------|----------|
-| 1 | Sprawdź czy etykiety są załadowane |
-| 2 | Sprawdź czy pokrywa jest zamknięta (powinna kliknąć) |
-| 3 | Sprawdź czujnik otwarcia - mały mikrostyk przy zawiasie |
-| 4 | Oczyść czujnik sprężonym powietrzem |
-| 5 | Naciśnij FEED aby wznowić |
-
-> 💡 **Wskazówka:** Jeśli pokrywa jest zamknięta, ale błąd nie znika - prawdopodobnie uszkodzony mikrostyk czujnika. **Wymaga serwisu.**
-
-📖 Szczegóły: [Czerwona dioda w Zebra GK420 - diagnostyka](/blog/zebra-gk420-czerwona-dioda-diagnostyka)
+> **💡 Skąd nazwy MEDIA OUT, RIBBON OUT i HEAD OPEN?** To angielskie nazwy tych błędów. Drukarka nie ma ekranu, więc ich nie pokaże: przy każdym z nich dioda miga na czerwono tak samo.
 
 ---
 
-### 2. Blady wydruk ⭐⭐⭐⭐
+## Przycisk wysuwu (FEED)
 
-Wydruk zbyt jasny, kody kreskowe nie skanują się.
+Krótkie naciśnięcie wysuwa jedną pustą etykietę albo wznawia druk po pauzie. Dłuższe przytrzymanie uruchamia funkcje serwisowe. Drukarka ma być włączona, a pokrywa zamknięta. Dioda miga seriami: raz, potem dwa razy, potem trzy i tak dalej. Przycisk trzeba puścić zaraz po właściwej serii.
 
-| Przyczyna | Rozwiązanie | Koszt |
-|-----------|-------------|-------|
-| Zabrudzona głowica | Wyczyść IPA 90% | Zrobisz sam |
-| Zbyt niska temperatura | Zwiększ Darkness | Zrobisz sam |
-| Zużyta głowica | Wymiana w serwisie | 510-590 zł |
-| Niewłaściwe etykiety | Użyj oryginalnych Zebra | - |
-| Zasilacz 70W w GX | Wymień na 100W | 150-200 zł |
+| Puść po serii | Co się stanie |
+|---------------|---------------|
+| **1** mignięcia | Wydruk ustawień drukarki |
+| **2** mignięć | **Kalibracja automatyczna**, drukarka wysuwa od 1 do 4 etykiet |
+| **3** mignięć | Reset ustawień portu szeregowego |
+| **4** mignięć | **Ustawienia fabryczne** |
+| **5** mignięć | Ustawianie szerokości druku |
+| **6** mignięć | Ustawianie zaczernienia: paski od jasnych do ciemnych |
+| **7** mignięć | **Kalibracja ręczna**, zalecana dla etykiet z nadrukiem |
 
-**Jak zwiększyć Darkness:**
-1. Przytrzymaj FEED przy włączonej drukarce
-2. Czekaj na 6 migania diody
-3. Zwolnij - drukarka wydrukuje serie wzorców
-4. Naciśnij FEED gdy wydruk jest czytelny
-
-📖 Szczegóły: [Blady wydruk - przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
+> **⚠️ Uwaga:** Nie trzymaj przycisku wysuwu **przy włączaniu** drukarki. Tak uruchamia się tryb wgrywania oprogramowania albo tryb diagnostyczny, a nie kalibracja.
 
 ---
 
-### 3. Białe pionowe linie na wydruku ⭐⭐⭐⭐
+## Dioda zgłasza błąd
 
-Oznaczają uszkodzone elementy grzejne głowicy.
+### Brak etykiet (MEDIA OUT), chociaż rolka jest w środku
 
-| Próba | Czynność | Wynik |
-|-------|----------|-------|
-| 1 | Wyczyść głowicę IPA 90% | Może usunąć brud |
-| 2 | Powtórz czyszczenie 2-3x | Sprawdź czy linie znikły |
-| 3 | Jeśli linie pozostają | **Wymiana głowicy** |
+**Objaw:** dioda miga na czerwono, a etykiety są założone. Drukarka ich nie widzi. Winny bywa podkład albo czujnik.
 
-**Koszt wymiany głowicy GK420/GC420:** 510-590 zł (część + usługa + kalibracja)
+1. Nie wyłączaj drukarki, bo przepadnie zaczęty wydruk. Pociągnij do siebie oba zatrzaski i otwórz pokrywę
+2. Sprawdź, czy na podkładzie nie brakuje etykiety. Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek
+3. Przetrzyj czujniki suchym patyczkiem
+4. Wsuń etykiety pod obie prowadnice. W GC420d i GC420t dosuń prowadnice pokrętłem, żeby tylko dotykały etykiet
+5. Zamknij pokrywę, dociśnij ją, aż kliknie, i raz naciśnij przycisk wysuwu. W GC420t najpierw naciśnij blokadę, która podpiera pokrywę
+6. Dalej miga? Skalibruj drukarkę: przytrzymaj przycisk wysuwu i puść po serii **dwóch mignięć**
 
-> **🛒 Kup głowicę online:** [Głowice do GK420/GC420](/sklep/glowice/drukarki-biurkowe/zebra-gk420t) - oryginalne części Zebra z gwarancją
+Czujników nie trzeba ustawiać, bo są zamocowane na stałe. Kalibracja nie pomaga? Czujnik może być uszkodzony i wymaga naprawy w serwisie.
 
-📖 Szczegóły: [Wymiana głowicy drukarki Zebra](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)
+{{film:2kHHd9z-keE}}
+
+{{film:E9e1PIz4K8g}}
+
+{{film:lkdFljb6rn0}}
+
+{{film:qo-zO7twpOI}}
+
+### Brak taśmy barwiącej (RIBBON OUT) w GK420t i GC420t
+
+**Objaw:** dioda miga na czerwono, a na taśmie widać srebrną końcówkę. Drukarka ją rozpoznaje i zatrzymuje druk.
+
+**Kierunek taśmy jest w tych modelach odwrotny:**
+
+| Co zrobić | GK420t | GC420t |
+|-----------|--------|--------|
+| Zdejmij pełną rolkę zużytej taśmy | z góry | z dołu |
+| Przełóż na jej miejsce pustą gilzę | z dołu na górę | z góry na dół |
+| Załóż nową taśmę | na dół | na górę |
+| Przeprowadź taśmę | przed głowicą | pod głowicą |
+| Przyklej początek taśmy | do górnej gilzy | do dolnej gilzy |
+
+1. Nie wyłączaj drukarki, bo przepadnie zaczęty wydruk. Pociągnij do siebie oba zatrzaski i otwórz pokrywę
+2. Przełóż pustą gilzę i załóż nową taśmę według tabeli. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce
+3. Przeprowadź taśmę i przyklej ją do pustej gilzy
+4. Obróć pokrętło po lewej stronie do tyłu, aż taśma będzie napięta
+5. Zamknij pokrywę i raz naciśnij przycisk wysuwu. W GC420t najpierw naciśnij blokadę, która podpiera pokrywę
+
+Farba ma być po zewnętrznej stronie taśmy. Do etykiet termicznych taśmy się nie zakłada: wyjmij ją i ustaw w sterowniku druk termiczny. Taśma jest nowa, a dioda dalej miga? Czujnik może być uszkodzony. Więcej: [błąd Ribbon Out mimo założonej taśmy](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie).
+
+{{film:YwxH-Qx_7zo}}
+
+{{film:JTSZ_6EzfWo}}
+
+### Otwarta głowica (HEAD OPEN), chociaż pokrywa jest zamknięta
+
+**Objaw:** dioda miga na czerwono, a pokrywa wygląda na zamkniętą. Głowica jest w pokrywie, więc drukarka nie ruszy, dopóki pokrywa się nie domknie.
+
+1. Naciśnij pokrywę z obu stron. Mają kliknąć **dwa zatrzaski**
+2. Nie klika? Pociągnij do siebie oba zatrzaski i otwórz pokrywę
+3. Sprawdź rolkę etykiet: może mieć najwyżej **12,7 cm** średnicy
+4. W GK420d i GC420d sprawdź, czy rolka siedzi między uchwytami, a etykiety leżą płasko. W GK420t i GC420t sprawdź, czy taśma i pusta gilza siedzą do końca na swoich miejscach
+5. Zamknij pokrywę i jeszcze raz dociśnij ją z obu stron. W GC420t najpierw naciśnij blokadę, która podpiera pokrywę
+6. Raz naciśnij przycisk wysuwu
+
+Dalej miga? Uszkodzony może być zatrzask albo czujnik otwarcia. Czujnik jest w środku drukarki, przy głowicy, i wymienia go serwis. Więcej o czerwonej diodzie: [czerwona dioda w Zebra GK420](/blog/zebra-gk420-czerwona-dioda-diagnostyka).
+
+{{film:Ml5w8yq-xxY}}
+
+{{film:T_rY7_8xZkc}}
+
+{{film:ucTiiZTT0J8}}
+
+{{film:l3ne4zdf7Yc}}
+
+### Przegrzana głowica: dioda miga na żółto
+
+**Objaw:** drukarka staje w połowie pracy i miga na żółto.
+
+Nic nie wyłączaj. Gdy głowica ostygnie, drukarka **sama ruszy dalej**. Dzieje się to często?
+
+1. Podziel duże zadania na mniejsze
+2. Odsuń drukarkę od słońca. W pomieszczeniu może być najwyżej **40°C**
+3. W sterowniku zmniejsz zaczernienie i prędkość druku
+
+> **⚠️ Uwaga:** Nie dotykaj głowicy, bo może poparzyć.
+
+Głowica jest chłodna, a dioda dalej miga na żółto? Drukarka wymaga naprawy.
+
+{{film:5a02LqYQx9k}}
+
+{{film:68qie8Q7enM}}
+
+{{film:_49ZS4EcQwQ}}
+
+{{film:Wep-AC6d9Ks}}
+
+### Świeci na żółto i nie drukuje
+
+**Objaw:** dioda świeci na żółto bez przerwy. Przez około **10 sekund** po włączeniu to normalne, bo drukarka sprawdza samą siebie. Jeśli potem nie zmienia koloru na zielony, drukarka znalazła błąd: nie przeszła autotestu, ma błąd pamięci albo głowica musi ostygnąć.
+
+1. Wyłącz drukarkę przełącznikiem z tyłu, włącz ją jeszcze raz i ponów wydruk
+2. Dalej świeci na żółto? Wyłącz ją na **co najmniej 5 minut**, żeby głowica ostygła
+3. Włącz drukarkę i poczekaj, aż dioda zmieni się na zieloną
+
+Dioda zostaje żółta? Drukarka wymaga naprawy w serwisie.
+
+{{film:dHwRXF-mw7o}}
+
+{{film:0HtJMJgK_Yc}}
+
+{{film:p-cI0FJFC8I}}
+
+{{film:FVo6R86PcnA}}
+
+### Czerwony, czerwony, zielony: awaria głowicy albo silnika
+
+**Objaw:** dioda miga w kółko dwa razy na czerwono i raz na zielono. To krytyczna awaria głowicy albo silnika, który przesuwa etykiety.
+
+1. Wyłącz drukarkę przełącznikiem z tyłu
+2. Wyjmij kabel zasilania i poczekaj kilka minut, aż drukarka ostygnie
+3. Otwórz pokrywę i sprawdź, czy etykiety nie owinęły się wokół wałka
+4. Zamknij pokrywę, podłącz kabel i włącz drukarkę
+5. Dioda świeci na zielono? Wydrukuj jedną etykietę na próbę
+
+Te same mignięcia wracają? Tej usterki nie da się usunąć samodzielnie. [Zgłoś drukarkę do naprawy](https://www.serwis-zebry.pl/#formularz).
+
+{{film:RufCddu4mRk}}
+
+{{film:qH9YFVXeZuU}}
+
+{{film:539lYPwyKXA}}
+
+{{film:gCs3m92Q_hk}}
+
+### Na przemian zielony i czerwony: pamięć FLASH
+
+**Objaw:** dioda miga na przemian na zielono i na czerwono. W pamięci FLASH brakuje oprogramowania. Tak samo miga drukarka, która czeka na nowe oprogramowanie, bo włączono ją z wciśniętym przyciskiem wysuwu.
+
+1. Wyłącz drukarkę przełącznikiem z tyłu
+2. Sprawdź, czy nic nie naciska przycisku wysuwu
+3. Włącz drukarkę i nie dotykaj przycisku. Dioda ma zaświecić na żółto, a po chwili na zielono
+4. Świeci na zielono? Wydrukuj etykietę na próbę
+
+> **⚠️ Uwaga:** Trwa wgrywanie nowego oprogramowania? Nie wyłączaj drukarki, dopóki się nie skończy.
+
+Dalej miga na przemian? Pamięć trzeba zaprogramować w serwisie.
+
+{{film:skFWCckOEKE}}
+
+{{film:MnNtfmLh3Q8}}
+
+{{film:Cuou4hgK9D0}}
+
+{{film:GRQxdBSjDnI}}
+
+### Czerwony, żółty, zielony: nie wyłączaj drukarki
+
+**Objaw:** dioda miga po kolei na czerwono, żółto i zielono. To nie awaria. Drukarka porządkuje pamięć, na przykład po przywróceniu ustawień fabrycznych.
+
+> **⚠️ Uwaga:** Nie wyłączaj drukarki, nie naciskaj przycisku i nie odłączaj zasilacza. Wyłączenie w tym momencie może ją uszkodzić.
+
+Poczekaj, aż dioda zaświeci na zielono. Zdarza się to często? Winny bywa projekt etykiety, który ciągle zapisuje i kasuje dane w drukarce. Logo i czcionki zapisz w drukarce raz, zamiast wysyłać je z każdą etykietą. Dioda nie przestaje tak migać? Drukarka wymaga naprawy.
+
+{{film:9Q3yBbhRLC0}}
+
+{{film:6BvS4pE219U}}
+
+{{film:3bDXNcboxDk}}
+
+{{film:WMh_dYoZzco}}
+
+### Podwójne zielone mignięcia: pauza
+
+**Objaw:** drukarka nie drukuje, a dioda miga na zielono po dwa razy. Druk jest zatrzymany, a wydruki czekają w pamięci.
+
+1. Raz naciśnij przycisk wysuwu. Drukarka rusza dalej
+2. Dioda miga na zielono, ale równo? To nie pauza. Drukarka odbiera dane, więc poczekaj
+3. Staje po każdym wydruku? Sprawdź w programie do etykiet, czy pauza nie jest ustawiona na stałe
+4. Stare wydruki są niepotrzebne? Usuń je z kolejki w komputerze, a potem wyłącz drukarkę i włącz ją
+
+Pauza wraca bez powodu? Uszkodzony może być przycisk albo elektronika.
+
+{{film:X-OBymtsYRg}}
+
+{{film:qGU3HTf8VBs}}
+
+{{film:h5DjpI4yxUU}}
+
+{{film:aDMMk55vLVc}}
+
+> Błąd nie znika? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-### 4. Drukarka nie pobiera etykiet ⭐⭐⭐
+## Drukarka nie włącza się albo nie reaguje
 
-Etykiety nie przesuwają się, silnik pracuje ale bez efektu.
+### Nie włącza się, dioda nie świeci
 
-| Przyczyna | Rozwiązanie |
-|-----------|-------------|
-| Zabrudzony wałek dociskowy | Wyczyść IPA 90% |
-| Zużyty wałek (śliska powierzchnia) | Wymiana wałka |
-| Etykiety nie leżą płasko | Użyj jakościowych etykiet |
-| Uszkodzony silnik | **Wymaga serwisu** |
+Przełącznik jest z tyłu drukarki: górna część włącza, dolna wyłącza.
 
-**Czyszczenie wałka dociskowego:**
-1. Otwórz pokrywę, wyjmij etykiety
-2. Naciśnij zatrzaski wałka na zewnątrz
-3. Obróć zatrzaski do góry
-4. Wyjmij wałek
-5. Oczyść całą powierzchnię IPA 90%
-6. Poczekaj aż wyschnie (1-2 min)
-7. Zamontuj wałek
+1. Wciśnij do końca oba kable zasilacza: do gniazdka i do drukarki
+2. Sprawdź diodę na zasilaczu. Świeci? Prąd do niego dochodzi
+3. Nie świeci? Omiń listwę i przedłużacz, podłącz zasilacz prosto do ściany
+4. Odłącz zasilacz od gniazdka na **30 sekund** i podłącz go jeszcze raz
+5. Użyj zasilacza, który był z drukarką. Inny może być za słaby
 
-**Koszt wymiany wałka:** 120-180 zł
+> **⚠️ Uwaga:** Nie otwieraj zasilacza ani elektroniki.
+
+Dalej nic? Uszkodzony może być zasilacz albo płyta główna.
+
+{{film:XyXpJvz1XQw}}
+
+{{film:qoLA33SfczE}}
+
+{{film:VOcAtzH2CVA}}
+
+{{film:-yK1NtiK4ys}}
+
+### Świeci na zielono, ale nie drukuje
+
+**Objaw:** drukarka nie reaguje na polecenia z komputera, chociaż dioda świeci na zielono.
+
+1. Sprawdź samą drukarkę: przytrzymaj przycisk wysuwu i puść po **pierwszym mignięciu**. Wyszła etykieta z ustawieniami? Drukarka jest sprawna
+2. Wyślij etykietę z komputera i obserwuj diodę. Nie miga wcale? Dane nie docierają: sprawdź kabel i port w sterowniku
+3. Miga na zielono, a nic nie wychodzi? Drukarka nie rozumie danych. Sterownik ma być do tego modelu, w wersji ZPL albo EPL
+4. Drukarka ma odklejak? Zdejmij etykietę z podkładu, bo drukarka może na to czekać
+5. Dioda miga na zielono po dwa razy? To pauza: naciśnij przycisk wysuwu
+
+Sterowniki są na stronie [sterowniki Zebra](/sterowniki). Dalej nic? Uszkodzone może być gniazdo albo elektronika.
+
+{{film:B3IXyVW0ay0}}
+
+{{film:P4olyL4rZ3s}}
+
+{{film:pqINUpvBc5E}}
+
+{{film:5E15cBSVYAM}}
+
+### Drukuje przypadkowe litery i cyfry
+
+**Objaw:** zamiast etykiet wychodzą rzędy liter i cyfr. To może być tryb diagnostyczny. Łatwo włączyć go przypadkiem, trzymając przycisk wysuwu przy włączaniu.
+
+1. Wyłącz drukarkę przełącznikiem z tyłu i poczekaj pół minuty
+2. Włącz ją i nie dotykaj przycisku. Wyślij etykietę jeszcze raz
+3. Dalej są same znaki? Wybierz w komputerze sterownik Zebry do tego modelu
+4. Nie pomogło? Usuń drukarkę z komputera i zainstaluj ją od nowa
+
+Dalej drukuje znaki? Uszkodzony może być kabel albo elektronika.
+
+{{film:Kw7FEsv7w6s}}
+
+{{film:DoNzoU7pjLs}}
+
+{{film:yXA1K0nueUM}}
+
+{{film:ImMkYYOGbIQ}}
+
+### Komputer nie widzi drukarki przez USB
+
+1. Wciśnij kabel do końca z obu stron: w drukarkę i w komputer
+2. Omiń rozgałęziacz i spróbuj innego kabla, najlepiej krótkiego, do 2 metrów
+3. Dalej nic? Wyłącz drukarkę i odłącz kabel USB
+4. Zainstaluj program **Zebra Setup Utilities** ze strony [sterowniki Zebra](/sterowniki)
+5. Podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście
+6. Nie ma jej? Wybierz instalację nowej drukarki, właściwy model i port USB
+7. Wydrukuj etykietę testową
+
+Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. Przy kłopotach z systemem pomoże poradnik [sterowniki Zebra w Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy).
+
+{{film:RBcsV6jnICE}}
+
+{{film:mfyb_3YAnzQ}}
+
+{{film:N8mvsp9BUho}}
+
+{{film:b7RXXBHiIHw}}
+
+### Drukarki nie widać w sieci (GK420d i GK420t)
+
+Dotyczy drukarek GK420d i GK420t z gniazdem sieciowym z tyłu. To opcja, nie ma jej każda sztuka. Stan połączenia pokazują dwie małe diody przy gnieździe:
+
+| Diody przy gnieździe | Co to znaczy |
+|----------------------|--------------|
+| Obie zgaszone | Brak połączenia |
+| Świeci zielona | Połączenie 100 Mb/s |
+| Świeci żółta | Połączenie 10 Mb/s |
+| Druga dioda miga | Dane płyną |
+
+1. Diody nie świecą? Wciśnij kabel z obu stron, aż kliknie. Spróbuj innego kabla i innego gniazda w routerze
+2. Zielona albo żółta świeci? Kabel działa, teraz adres. Przytrzymaj przycisk wysuwu i puść po **pierwszym mignięciu**. Adres IP jest na dole wydruku
+3. Same zera? Włącz **DHCP** w programie Zebra Setup Utilities
+4. Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda administrator sieci
+5. Adres jest? Dodaj pod nim drukarkę w komputerze
+
+Sieć dalej nie działa? Uszkodzona może być karta sieciowa.
+
+{{film:uiFV9fKVzJc}}
+
+{{film:F8DoUbBvZvk}}
+
+> Drukarka dalej nie reaguje? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-### 5. Drukowanie nie zaczyna się od góry etykiety ⭐⭐⭐
+## Drukuje, ale źle
 
-Wydruk przesuwa się między etykietami.
+> **⚠️ Uwaga:** Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
 
-| Rozwiązanie | Instrukcja |
-|-------------|------------|
-| **Kalibracja (2 błyski)** | FEED przytrzymaj → 2 migania → zwolnij |
-| **Sprawdź nawleczenie** | Etykiety muszą przechodzić przez prowadnice |
-| **Polecenie ^LT (ZPL)** | Dostosuj pozycję góry etykiety |
-| **Polecenie Q (EPL)** | Ustaw długość etykiety |
+### Blady wydruk
+
+**Objaw:** wydruk jest za jasny, a kody ledwo widać.
+
+1. Pociągnij do siebie oba zatrzaski i otwórz pokrywę
+2. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+3. Dalej blado? Podnieś w sterowniku zaczernienie o kilka kroków i zmniejsz prędkość druku
+4. W GK420d i GC420d załóż nową rolkę etykiet i porównaj wydruk. W GK420t i GC420t sprawdź, czy taśma barwiąca pasuje do etykiet
+5. Sprawdź zasilacz: ma być ten, który był z drukarką. W modelach GX musi mieć 100 W
+
+Zostaw **najniższe** zaczernienie, przy którym druk jest wyraźny. Dalej blado? Głowica może być zużyta, a jej wymiana w serwisie kosztuje 510-590 zł netto. Więcej: [blady wydruk, przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania).
+
+{{film:lUh6rhZQawY}}
+
+{{film:ks6xc9lJ6zI}}
+
+{{film:cf8H0lhe0-E}}
+
+{{film:b9LRpHQt5e4}}
+
+### Białe pionowe linie na wydruku
+
+Głowica drukuje rzędem ponad ośmiuset małych punktów. Biała linia to punkt, który nie grzeje: jest brudny albo spalony.
+
+1. Pociągnij do siebie oba zatrzaski i otwórz pokrywę
+2. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+3. Wyczyść wałek: obracaj go i zbieraj klej
+4. W GK420t i GC420t obejrzyj taśmę barwiącą. Pomarszczona też zostawia białe miejsca
+5. Zamknij pokrywę i wydrukuj test: przytrzymaj przycisk wysuwu i puść po **pierwszym mignięciu**
+
+Linia jest zawsze w tym samym miejscu? Punkt jest spalony i trzeba wymienić głowicę. Koszt w serwisie to 510-590 zł netto (część, usługa i kalibracja). Oryginalną część kupisz też w sklepie: [głowice do GK420 i GC420](/sklep/glowice/drukarki-biurkowe/zebra-gk420t).
+
+{{film:yGTrQJl-tkM}}
+
+{{film:yr2lC-bN1j0}}
+
+{{film:WrWHALmRKXQ}}
+
+{{film:fAVDeuNWRAM}}
+
+### Marszczy się taśma barwiąca w GK420t i GC420t
+
+**Objaw:** na etykietach widać ukośne, jasne kreski. W zmarszczce farba nie dotyka etykiety.
+
+1. Otwórz pokrywę i obróć pokrętło po lewej stronie do tyłu, aż taśma będzie gładka i napięta
+2. Dalej się marszczy? Wyjmij taśmę i obejrzyj wycięcia w gilzach. Wytarte ślizgają się na trzpieniu
+3. Sprawdź, czy gilza ma wycięcia z obu stron. Starsze, wycięte tylko z jednej, są za duże i blokują nawijanie
+4. Użyj taśmy szerszej niż etykiety. Załóż ją prosto: prawa strona, potem lewa
+5. Zamknij pokrywę i kilka razy naciśnij przycisk wysuwu. Po 10 cm taśma się wyprostuje
+
+Dalej się marszczy? Głowica może dociskać nierówno i wymaga sprawdzenia w serwisie.
+
+{{film:1Je6zoH87ms}}
+
+{{film:1Y4_l2pSJfA}}
+
+### Rozmazany wydruk i czarne smugi w GK420t i GC420t
+
+Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.
+
+1. Dobierz taśmę: woskowa trzyma się papieru, do folii potrzebna jest żywiczna
+2. Na taśmie żywicznej zmniejsz w sterowniku prędkość druku
+3. Zmniejsz zaczernienie do najniższego, przy którym druk jest wyraźny
+4. Smugi są nawet w pustych miejscach? Otwórz pokrywę i przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz. Odczekaj minutę
+5. Wyczyść też wałek
+
+Smugi zostają? Głowica albo wałek mogą być zużyte.
+
+{{film:JXswtJUc3pk}}
+
+{{film:oHYNtkGFBXE}}
+
+### Kody kreskowe się nie skanują
+
+Kreski grube i zlane: druk jest za ciemny. Kreski poszarpane, z dziurami: druk jest za jasny.
+
+1. Przytrzymaj przycisk wysuwu i puść po serii **sześciu mignięć**
+2. Drukarka drukuje paski, od jasnych do ciemnych. Gdy są czyste i wyraźne, naciśnij przycisk
+3. Ustaw to samo zaczernienie w sterowniku, bo to jego ustawienie jest ważniejsze
+4. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+5. Zostaw wokół kodu ponad **3 milimetry** pustego miejsca z każdej strony
+
+Kod dalej się nie skanuje? Głowica może być zużyta.
+
+{{film:zp68hrquTmE}}
+
+{{film:ZYrh55aU8kc}}
+
+{{film:aiPhQZaBmFQ}}
+
+{{film:dSmPEUPuoW0}}
+
+### Wysuwa puste etykiety
+
+**GK420d i GC420d** nie używają farby. Głowica grzeje etykietę, a ona sama ciemnieje, dlatego potrzebne są etykiety termiczne.
+
+1. Szybko i mocno zarysuj etykietę paznokciem. Czarny ślad: etykieta jest dobra. Brak śladu: załóż etykiety termiczne
+2. Ślad jest, a wydruk pusty? Otwórz pokrywę i sprawdź, czy strona do druku jest na górze
+3. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+
+**W GK420t i GC420t** zacznij od taśmy barwiącej, bo to z niej farba przechodzi na etykietę.
+
+1. Otwórz pokrywę. Taśma się skończyła? W GK420t nowa rolka idzie na dół, a pusta gilza na górę. W GC420t odwrotnie
+2. Połóż taśmę na kartce i zarysuj ją paznokciem. Ślad zostawia strona z farbą. Ma dotykać etykiety, a nie głowicy
+3. W sterowniku ustaw druk termotransferowy
+4. Etykiety są termiczne? Wyjmij taśmę i wybierz druk termiczny
+
+Na koniec zamknij pokrywę i wydrukuj test: przytrzymaj przycisk wysuwu i puść po **pierwszym mignięciu**. Test też jest pusty? Nie działa głowica albo elektronika.
+
+{{film:Q3i9xez33wo}}
+
+{{film:MjFXhVKAk8U}}
+
+{{film:hl65ZzBfqeY}}
+
+{{film:lAOwSFavSng}}
+
+> Wydruk dalej jest zły? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
-### 6. Drukarka nie reaguje na polecenia ⭐⭐⭐
+## Kłopot z etykietami i podawaniem
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Wyłącz drukarkę na 30 sekund |
-| 2 | Sprawdź kabel USB/sieciowy |
-| 3 | Sprawdź czy dioda miga podczas wysyłania zadania |
-| 4 | Wykonaj reset fabryczny (FEED → 4 migania) |
-| 5 | Zainstaluj ponownie sterowniki |
-| 6 | Jeśli nic nie pomoże → **serwis** |
+### Pomija co drugą etykietę
 
-📖 Pobierz sterowniki: [Sterowniki Zebra dla Windows](/sterowniki)
+Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+1. Otwórz pokrywę. Etykiety mają leżeć płasko, pod obiema prowadnicami
+2. Zamknij pokrywę i zrób kalibrację: przytrzymaj przycisk wysuwu i puść po serii **dwóch mignięć**
+3. Drukarka wysuwa od jednej do czterech etykiet i mierzy przerwy między nimi
+4. Etykiety mają nadruk? Zrób kalibrację ręczną: puść przycisk po serii **siedmiu mignięć**
+5. W sterowniku wpisz wysokość etykiety taką jak na rolce
+
+> **⚠️ Uwaga:** Po serii czterech mignięć wracają ustawienia fabryczne.
+
+Dalej pomija? Czujnik może być uszkodzony.
+
+{{film:sKka7nH_PYA}}
+
+{{film:8a3-5jnZQbo}}
+
+{{film:HNJMquxKqEk}}
+
+{{film:L_sqm6k-YBM}}
+
+### Przesunięty wydruk
+
+**Objaw:** wydruk nie zaczyna się od góry etykiety i wchodzi na następną. Winna jest zwykle rolka, kalibracja albo wałek.
+
+1. Otwórz pokrywę. Etykiety mają leżeć pod obiema prowadnicami i wychodzić prosto z przodu drukarki. W GC420d i GC420t ustaw prowadnice pokrętłem, żeby tylko dotykały etykiet
+2. Zetrzyj kurz z czujników suchym patyczkiem
+3. Wyczyść wałek patyczkiem z alkoholem izopropylowym
+4. Zamknij pokrywę i zrób kalibrację: przytrzymaj przycisk wysuwu i puść po serii **dwóch mignięć**
+5. W sterowniku wpisz rozmiar etykiety taki jak na rolce
+
+Etykiety wysyła własny program? Pozycję góry etykiety zmienia komenda **^LT** (ZPL), a długość etykiety komenda **Q** (EPL). Dalej się przesuwa? Wałek może być zużyty.
+
+{{film:QNuBpzwEOlA}}
+
+{{film:CKZSg3EboUU}}
+
+{{film:VIayAKWEJCE}}
+
+{{film:Tbu9PAvWwa0}}
+
+### Nie pobiera etykiet, chociaż słychać silnik
+
+Etykiety przesuwa gumowy wałek. Gdy jest brudny albo wytarty, ślizga się.
+
+1. Wyłącz drukarkę przełącznikiem z tyłu. Otwórz pokrywę i wyjmij etykiety
+2. Zwolnij zaczepy po obu stronach wałka. **GK420d i GK420t:** odegnij je na zewnątrz i obróć do góry. **GC420d i GC420t:** nie odginaj ich na boki, tylko pociągnij do przodu i obróć do góry
+3. Wyjmij wałek i przetrzyj go całego patyczkiem z alkoholem izopropylowym, od środka na zewnątrz
+4. Włóż wałek z powrotem, kołem zębatym w lewo. Obróć zaczepy, aż klikną
+5. Odczekaj minutę, włóż etykiety i zamknij pokrywę
+6. Włącz drukarkę i raz naciśnij przycisk wysuwu. Powinna wyjść jedna etykieta
+
+Dalej nie wysuwa? Wałek może być zużyty albo zepsuł się silnik. [Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe) w serwisie kosztuje 120-180 zł netto.
+
+{{film:rEiyNt2n8Ic}}
+
+{{film:L1b2Zyvxw_Y}}
+
+{{film:RWXYXP_68Ww}}
+
+{{film:moAOdhfaaF0}}
+
+### Nie odkleja etykiet od podkładu
+
+Dotyczy drukarek z **odklejakiem**, czyli modułem z przodu. To opcja, nie ma jej każda sztuka.
+
+1. W sterowniku ustaw sposób odbioru etykiet na odklejanie
+2. Naciskaj przycisk wysuwu, aż wyjdzie 10 cm etykiet. Zdejmij je z podkładu
+3. Unieś pusty podkład do góry i otwórz drzwiczki odklejaka
+4. Włóż podkład między drzwiczki a drukarkę i zamknij drzwiczki
+5. Raz naciśnij przycisk wysuwu. Etykieta powinna odkleić się sama
+6. Dalej nic? Wyczyść krawędź odklejaka patyczkiem z alkoholem, a czujnik przetrzyj suchym
+
+Każdą etykietę zabieraj od razu. Drukarka czeka na to i dopiero wtedy drukuje następną. Dalej nie odkleja? Moduł albo jego czujnik wymaga naprawy.
+
+{{film:xoSk88w7afI}}
+
+{{film:TtmZO-wVqEY}}
+
+{{film:E0v-rq8fxEE}}
+
+{{film:hGkRM3B816M}}
+
+> Etykiety dalej nie trafiają? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
 ## Kalibracja drukarki GK420/GC420
 
-### Standardowa kalibracja (automatyczna)
+### Kalibracja automatyczna (2 mignięcia)
 
-**Kiedy używać:** Po wymianie etykiet, przy błędach pozycjonowania.
+Zrób ją po zmianie etykiet na inny rodzaj i wtedy, gdy drukarka pomija etykiety albo ich nie widzi.
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Upewnij się, że etykiety są załadowane |
-| 2 | Włącz drukarkę |
-| 3 | Przytrzymaj FEED |
-| 4 | Czekaj na **2 migania** diody |
-| 5 | Zwolnij przycisk |
-| 6 | Drukarka wysunie 1-4 etykiety |
+1. Załóż etykiety, zamknij pokrywę i włącz drukarkę
+2. Poczekaj, aż dioda zaświeci na zielono
+3. Przytrzymaj **przycisk wysuwu**: dioda mignie raz, trzymaj dalej
+4. Puść przycisk zaraz po serii **dwóch mignięć**
+5. Drukarka wysunie od 1 do 4 etykiet i ustawi czujniki
 
----
+### Kalibracja ręczna (7 mignięć)
 
-### Ręczna kalibracja (szczegółowa)
+Jest zalecana dla etykiet z nadrukiem i wtedy, gdy automatyczna nie pomaga.
 
-**Kiedy używać:** Dla mediów z nadrukiem, gdy automatyczna nie działa.
+1. Załóż etykiety, zamknij pokrywę i włącz drukarkę
+2. Przytrzymaj **przycisk wysuwu** i puść go zaraz po serii **siedmiu mignięć**
+3. Drukarka ustawi czujniki i wydrukuje ich profil
+4. Raz naciśnij przycisk wysuwu: ma wyjść dokładnie jedna etykieta
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Załaduj etykiety |
-| 2 | Włącz drukarkę |
-| 3 | Przytrzymaj FEED |
-| 4 | Czekaj na **7 migania** diody |
-| 5 | Zwolnij przycisk |
-| 6 | Drukarka wydrukuje profil czujników |
-| 7 | Naciśnij FEED - powinna wysunąć jedną etykietę |
+> **⚠️ Uwaga:** Kalibracja ręczna wyłącza automatyczną. Przywraca ją dopiero reset do ustawień fabrycznych.
 
-> ⚠️ **UWAGA:** Ręczna kalibracja wyłącza automatyczną. Aby przywrócić - wykonaj reset fabryczny.
+Inne modele opisuje [poradnik o kalibracji drukarek Zebra](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku).
 
 ---
 
 ## Reset do ustawień fabrycznych
 
-**Kiedy używać:** Problemy z konfiguracją, nieznane ustawienia, po aktualizacji firmware.
+Pomaga, gdy nie wiadomo, co zostało zmienione w ustawieniach. Najpierw wydrukuj etykietę z ustawieniami (jedno mignięcie), żeby było do czego wrócić.
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Włącz drukarkę |
-| 2 | Przytrzymaj FEED |
-| 3 | Czekaj na **4 migania** diody |
-| 4 | Zwolnij przycisk |
-| 5 | Dioda zmieni się na bursztynową (3 sek.) |
-| 6 | Drukarka zresetuje się i skalibruje |
+1. Włącz drukarkę i zamknij pokrywę
+2. Przytrzymaj **przycisk wysuwu** i puść go zaraz po serii **czterech mignięć**
+3. Dioda zaświeci na 3 sekundy na żółto
+4. Drukarka przywróci ustawienia fabryczne, zrobi kalibrację i uporządkuje pamięć
 
-> ⚠️ **UWAGA:** Reset usuwa wszystkie zapisane formaty etykiet i ustawienia!
+> **⚠️ Uwaga:** Nie wyłączaj drukarki, gdy po resecie dioda miga na czerwono, żółto i zielono. To porządkowanie pamięci.
+
+Po resecie sprawdź zaczernienie, szerokość druku i rodzaj etykiet. Reset nie obejmuje wszystkiego: część ustawień zostaje, a ustawienia sieci w GK420 resetuje się osobno.
 
 ---
 
 ## Konserwacja drukarki GK420/GC420
 
-### Harmonogram czyszczenia
+### Co i kiedy czyścić
 
-| Element | Metoda | Częstotliwość |
-|---------|--------|---------------|
-| **Głowica drukująca** | Pisak/wacik + IPA 90% | Po każdej rolce |
-| **Wałek dociskowy** | Wacik + IPA 90% | W razie potrzeby |
-| **Ścieżka mediów** | Wacik + IPA 90% | W razie potrzeby |
-| **Czujniki** | Sucha szczotka / sprężone powietrze | W razie potrzeby |
-| **Obudowa zewnętrzna** | Wilgotna ściereczka | W razie potrzeby |
+| Element | Jak często | Czym |
+|---------|------------|------|
+| **Głowica** | Po każdej rolce etykiet | Nowy pisak czyszczący albo patyczek z alkoholem izopropylowym min. 90% |
+| **Wałek dociskowy** | W razie potrzeby | Patyczek z alkoholem izopropylowym |
+| **Tor etykiet** | W razie potrzeby | Patyczek z alkoholem izopropylowym |
+| **Czujniki** | W razie potrzeby | Kurz: suchy patyczek albo sprężone powietrze. Alkohol tylko na klej |
+| **Obudowa** | W razie potrzeby | Wilgotna ściereczka |
 
-### Czyszczenie głowicy drukującej - krok po kroku
+### Czyszczenie głowicy krok po kroku
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Wyłącz drukarkę |
-| 2 | Poczekaj 1-2 minuty (głowica jest gorąca!) |
-| 3 | Otwórz pokrywę |
-| 4 | Wyjmij etykiety |
-| 5 | Przetrzyj głowicę **od środka na zewnątrz** |
-| 6 | Użyj **nowego** pisaka czyszczącego |
-| 7 | Poczekaj 1 minutę |
-| 8 | Zamknij pokrywę |
+1. Wyłącz drukarkę i otwórz pokrywę
+2. Poczekaj, aż głowica ostygnie
+3. Wyjmij etykiety, a w GK420t i GC420t także taśmę barwiącą
+4. Przetrzyj głowicę **od środka na zewnątrz**
+5. Odczekaj **minutę**, aż alkohol odparuje
+6. Załóż etykiety i taśmę, zamknij pokrywę
 
-> ⚠️ **UWAGA:** Stary pisak przenosi zanieczyszczenia, które mogą uszkodzić głowicę!
+> **⚠️ Uwaga:** Zawsze używaj nowego pisaka. Stary przenosi zanieczyszczenia, które mogą uszkodzić głowicę.
 
-📖 Szczegóły: [Jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra)
+Więcej: [jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra).
+
+---
+
+## Tryby diagnostyczne - dla zaawansowanych
+
+### Wydruk konfiguracji (1 mignięcie)
+
+Przytrzymaj przycisk wysuwu i puść po **pierwszym mignięciu**. Na wydruku są ustawienia drukarki i komunikacji oraz wersja oprogramowania, a w GK420 z gniazdem sieciowym także adres IP.
+
+### Diagnostyka komunikacji (tryb DUMP)
+
+Pokazuje, jakie dane docierają do drukarki. Przydaje się, gdy drukarka drukuje coś innego, niż wysłał komputer.
+
+1. Wyłącz drukarkę, przytrzymaj przycisk wysuwu i włącz ją
+2. Dioda najpierw szybko miga na czerwono, potem świeci na żółto. **Trzymaj dalej**
+3. Puść przycisk, gdy dioda zmieni kolor na **zielony**. Drukarka wydrukuje „Now in DUMP”
+4. Od tej chwili drukuje odebrane dane jako znaki i kody szesnastkowe
+5. Żeby wyjść, wyłącz drukarkę i włącz ją albo naciskaj przycisk wysuwu, aż wydrukuje „Out of DUMP”
+
+> **⚠️ Uwaga:** Nie puszczaj przycisku podczas szybkiego czerwonego migania. To uruchamia tryb wgrywania oprogramowania: dioda miga wtedy powoli na przemian na czerwono i zielono. Jeśli tak się stało, wyłącz drukarkę i włącz ją bez dotykania przycisku.
 
 ---
 
@@ -31193,128 +32581,118 @@ Wydruk przesuwa się między etykietami.
 
 ### Wymiana głowicy drukującej
 
-> ⚠️ **UWAGA:** Wymaga ochrony ESD! Wyładowanie elektrostatyczne może zniszczyć nową głowicę.
+> **⚠️ Uwaga:** Wymiana wymaga ochrony ESD. Wyładowanie elektrostatyczne może zniszczyć nową głowicę.
 
-| Krok | Czynność |
-|------|----------|
-| 1 | Wyłącz drukarkę, odłącz zasilanie |
-| 2 | Poczekaj aż głowica ostygnie |
-| 3 | Otwórz pokrywę |
-| 4 | Naciśnij zatrzask po prawej stronie głowicy |
-| 5 | Pociągnij głowicę do przodu |
-| 6 | Odłącz oba złącza kabli |
-| 7 | Podłącz nową głowicę |
-| 8 | Wsuń głowicę na miejsce, zatrzaśnij |
-| 9 | Oczyść nową głowicę |
-| 10 | Wykonaj kalibrację |
+1. Wyłącz drukarkę i odłącz zasilanie
+2. Poczekaj, aż głowica ostygnie, i otwórz pokrywę
+3. Naciśnij zatrzask po prawej stronie głowicy
+4. Pociągnij głowicę do przodu i odłącz oba złącza kabli
+5. Podłącz nową głowicę, wsuń ją na miejsce i zatrzaśnij
+6. Oczyść nową głowicę i zrób kalibrację
 
-**Zalecamy zlecenie wymiany serwisowi** - nieprawidłowy montaż może uszkodzić głowicę lub płytę główną.
-
----
-
-## Tryby diagnostyczne - dla zaawansowanych
-
-### Wydruk konfiguracji (1 miganie)
-
-Przytrzymaj FEED → 1 miganie → zwolnij. Drukarka wydrukuje szczegółowy raport z:
-- Wersja firmware
-- Ustawienia komunikacji
-- Parametry druku
-- Status pamięci
-
-### Diagnostyka komunikacji (tryb DUMP)
-
-Wyłącz drukarkę → przytrzymaj FEED → włącz → zwolnij gdy dioda zmieni się na zieloną.
-
-Drukarka wydrukuje "Now in DUMP" i będzie pokazywać wszystkie otrzymywane dane w postaci HEX. Przydatne przy problemach z komunikacją.
-
-Wyjście: wyłącz i włącz drukarkę.
+Zalecamy zlecenie wymiany serwisowi, bo nieprawidłowy montaż może uszkodzić głowicę lub płytę główną. Kiedy wymiana ma sens, wyjaśnia wpis [wymiana głowicy drukarki Zebra](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje).
 
 ---
 
 ## Kiedy oddać drukarkę GK420 do serwisu?
 
-Oddaj do serwisu gdy:
+- Dioda miga **na czerwono, czerwono i zielono**, także po ostygnięciu drukarki
+- Dioda miga **na przemian na zielono i czerwono**, chociaż przy włączaniu nikt nie dotykał przycisku
+- Dioda **świeci na żółto** po 5 minutach przerwy
+- Białe linie zostają mimo czyszczenia głowicy
+- Silnik pracuje, a wałek się nie kręci
+- Drukarka nie włącza się, chociaż zasilacz jest sprawny i podłączony
+- Dioda miga na czerwono, chociaż etykiety i taśma są założone, a pokrywa zamknięta
 
-✅ Naprzemienne miganie zielono-czerwone  
-✅ Sekwencja czerw-czerw-zielony  
-✅ Białe linie na wydruku mimo czyszczenia  
-✅ Silnik pracuje, ale wałek się nie kręci  
-✅ Drukarka nie włącza się mimo podłączonego zasilacza  
-✅ Uszkodzony czujnik otwarcia pokrywy  
+Jako **autoryzowany serwis Zebra** zapewniamy:
+
+- **Diagnostykę w cenie naprawy** (99 zł netto przy rezygnacji)
+- **Odbiór kurierem** z całej Polski
+- **Oryginalne części** Zebra
+- **Gwarancję od 3 do 12 miesięcy**, zależnie od usługi
+- **Standardowy czas naprawy 5–7 dni roboczych**. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia
+
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) albo zadzwoń: **+48 601 619 898**. Kurier odbierze drukarkę z podanego adresu.
 
 ---
 
-## Diagnostyka w autoryzowanym serwisie
+## Najczęściej zadawane pytania (FAQ)
 
-Jako **autoryzowany serwis Zebra Technologies** oferujemy:
+**Co oznacza czerwona dioda w drukarce Zebra GK420?**
 
-- ✅ **Diagnostyka w cenie naprawy** (99 zł netto przy rezygnacji)
-- ✅ **Odbiór kurierem** z całej Polski
-- ✅ **Oryginalne części** Zebra
-- ✅ **Gwarancja 12 miesięcy** na naprawę
-- ✅ **5–7 dni roboczych** — standardowy czas naprawy (tryb ekspresowy 24–48 h, 299 zł netto, po wcześniejszym ustaleniu)
+Migająca czerwona dioda oznacza brak etykiet, brak taśmy barwiącej (w GK420t i GC420t) albo otwartą głowicę. Uzupełnij etykiety lub taśmę, domknij pokrywę, aż klikną oba zatrzaski, i naciśnij przycisk wysuwu (FEED). Dwa mignięcia na czerwono i jedno na zielono to krytyczna awaria głowicy albo silnika. Miganie na przemian na zielono i czerwono oznacza brak oprogramowania w pamięci FLASH. Czerwony, żółty i zielony po kolei to porządkowanie pamięci: nie wyłączaj wtedy drukarki. Stałego czerwonego światła instrukcje Zebry nie opisują.
 
-> **📞 Zadzwoń:** +48 601 619 898
+**Co oznacza żółta dioda w drukarce Zebra GK420 lub GC420?**
 
-> **📝 Zgłoś online:** [Formularz naprawy](/#formularz)
+Migająca żółta (bursztynowa) dioda oznacza przegrzaną głowicę. Drukarka sama wznowi druk, gdy głowica ostygnie. Stałe żółte światło przez około 10 sekund po włączeniu to zwykły start. Jeśli nie gaśnie, drukarka nie przeszła autotestu, ma błąd pamięci albo głowica musi ostygnąć. Wyłącz ją i włącz, a jeśli to nie pomoże, wyłącz na co najmniej 5 minut. Dalej świeci na żółto? Drukarka wymaga serwisu.
 
-📖 **Wszystkie usługi:** [Serwis drukarek Zebra](/serwis-drukarek-zebra) - naprawy, konserwacja, części
+**Jak skalibrować drukarkę Zebra GK420 lub GC420?**
+
+Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk wysuwu (FEED) i puść go zaraz po serii dwóch mignięć. Drukarka wysunie od jednej do czterech etykiet i ustawi czujniki. Przy etykietach z nadrukiem zrób kalibrację ręczną: puść przycisk po serii siedmiu mignięć. Kalibracja ręczna wyłącza automatyczną, którą przywraca reset do ustawień fabrycznych.
+
+**Jak zresetować drukarkę Zebra GK420 do ustawień fabrycznych?**
+
+Przy włączonej drukarce i zamkniętej pokrywie przytrzymaj przycisk wysuwu (FEED) i puść go zaraz po serii czterech mignięć. Dioda zaświeci na 3 sekundy na żółto, a drukarka przywróci ustawienia fabryczne, zrobi kalibrację i uporządkuje pamięć. Nie wyłączaj jej, gdy miga na czerwono, żółto i zielono. Część ustawień zostaje, a ustawienia sieci resetuje się osobno.
+
+**Drukarka GK420 nie reaguje na polecenia - co robić?**
+
+Spójrz na diodę. Podwójne zielone mignięcia to pauza: naciśnij przycisk wysuwu (FEED). Jeśli drukarka ma odklejak, zdejmij etykietę z podkładu, bo drukarka może na to czekać. Gdy dioda świeci na zielono i nie miga po wysłaniu etykiety, dane nie docierają: sprawdź kabel i port w sterowniku. Gdy miga, a nic nie wychodzi, sprawdź, czy sterownik jest do tego modelu. Samą drukarkę sprawdzisz, puszczając przycisk wysuwu po pierwszym mignięciu: powinna wydrukować etykietę z ustawieniami.
+
+**Dlaczego drukarka GK420 drukuje blado?**
+
+Najczęściej głowica jest brudna: przetrzyj ją patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę. Potem podnieś w sterowniku zaczernienie o kilka kroków i zmniejsz prędkość druku. W GK420t i GC420t sprawdź też, czy taśma barwiąca pasuje do etykiet. Zasilacz ma być ten, który był z drukarką, a w modelach GX musi mieć 100 W. Jeśli wydruk dalej jest blady, głowica może być zużyta.
+
+**Jak założyć taśmę barwiącą w Zebra GK420t i GC420t?**
+
+Kierunek jest w tych modelach odwrotny. W GK420t nowa rolka idzie na dół, a pusta gilza na górę. W GC420t nowa rolka idzie na górę, a pusta gilza na dół. W obu najpierw załóż prawą stronę, potem lewą, aż wycięcia wskoczą na miejsce. Przyklej początek taśmy do pustej gilzy, obróć pokrętło po lewej stronie do tyłu, żeby taśmę napiąć, zamknij pokrywę i raz naciśnij przycisk wysuwu (FEED).
+
+**Jak często czyścić głowicę w drukarce GK420?**
+
+Po każdej rolce etykiet. Użyj nowego pisaka czyszczącego albo patyczka z alkoholem izopropylowym min. 90%. Przetrzyj głowicę od środka na zewnątrz i odczekaj minutę, zanim zamkniesz pokrywę. Głowica może być gorąca, dlatego najpierw poczekaj, aż ostygnie.
+
+**Jak wymienić wałek dociskowy w GK420 i GC420?**
+
+Wyłącz drukarkę, otwórz pokrywę i wyjmij etykiety. W GK420d i GK420t odegnij zaczepy po obu stronach wałka na zewnątrz i obróć je do góry. W GC420d i GC420t nie odginaj ich na boki, tylko pociągnij do przodu i obróć do góry. Wyjmij wałek, włóż nowy kołem zębatym w lewo i obróć zaczepy, aż klikną. Wymiana wałka w serwisie kosztuje 120-180 zł netto.
+
+**Jaka jest różnica między GK420 a GC420?**
+
+GC420 to wersja ekonomiczna. GK420 drukuje do 127 mm/s i może mieć gniazdo sieciowe, GC420 drukuje do 102 mm/s. Obie serie mają głowicę 203 dpi i drukują na szerokości do 104 mm. Inaczej zakłada się w nich taśmę barwiącą, ustawia prowadnice i wyjmuje wałek.
+
+**Jaka jest różnica między GK420d a GK420t?**
+
+GK420d drukuje termicznie, bez taśmy, na etykietach termicznych. GK420t drukuje z taśmą barwiącą, a po jej wyjęciu także termicznie. Wydruki z taśmą są trwalsze i można je robić na etykietach syntetycznych. Tak samo różnią się GC420d i GC420t.
+
+**Ile kosztuje naprawa drukarki Zebra GK420?**
+
+Ceny netto: czyszczenie i konserwacja 80-150 zł, wymiana wałka dociskowego 120-180 zł, wymiana czujników 150-250 zł, wymiana głowicy 510-590 zł, naprawa płyty głównej 350-500 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto. Gwarancja wynosi od 3 do 12 miesięcy, zależnie od usługi.
+
+**Ile kosztuje wymiana głowicy w GK420?**
+
+Wymiana głowicy w GK420, GC420 i GX420 kosztuje 510-590 zł netto. Cena obejmuje część, usługę i kalibrację.
+
+**Czy części do GK420 są jeszcze dostępne?**
+
+Tak. Jako autoryzowany serwis Zebra mamy dostęp do oryginalnych części zamiennych dla całej serii G: głowic, wałków dociskowych, czujników, płyt głównych i zasilaczy. Dostawa części trwa 1-3 dni robocze.
+
+**Czy warto naprawiać starą drukarkę GK420?**
+
+Warto, jeśli naprawa kosztuje mniej niż połowę ceny nowej drukarki, a poza tą usterką drukarka działa stabilnie. Jeśli naprawy się powtarzają, warto rozważyć wymianę na model ZD421 albo ZD220.
 
 ---
 
 ## Powiązane artykuły
 
-- [Serwis drukarek Zebra](/serwis-drukarek-zebra) - naprawy, konserwacja, części
-- [Czerwona dioda w Zebra GK420 - diagnostyka](/blog/zebra-gk420-czerwona-dioda-diagnostyka)
+- [Czerwona dioda w Zebra GK420: diagnostyka](/blog/zebra-gk420-czerwona-dioda-diagnostyka)
+- [Drukarka Zebra nie drukuje: przyczyny i rozwiązania](/blog/drukarka-zebra-nie-drukuje-przyczyny-rozwiazania)
 - [Ile kosztuje naprawa drukarki Zebra?](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
 - [Jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra)
 - [Wymiana głowicy drukarki Zebra](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)
-- [Blady wydruk - przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
-- [Kalibracja drukarki Zebra - poradnik](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
-- [Sterowniki Zebra Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy)
+- [Blady wydruk: przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania)
+- [Kalibracja drukarki Zebra krok po kroku](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
+- [Sterowniki Zebra dla Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy)
+- [Serwis drukarki Zebra ZD220 i ZD230](/blog/serwis-drukarki-zebra-zd220-diagnostyka-naprawa)
 
----
-
-## FAQ - Najczęściej zadawane pytania
-
-### Co oznacza czerwona dioda w drukarce Zebra GK420?
-
-**Czerwona dioda** w GK420 najczęściej oznacza:
-- **Ciągłe świecenie** → brak etykiet lub otwarta pokrywa
-- **Miganie** → błąd kalibracji lub pamięci
-- **Naprzemienne zielono-czerwone** → krytyczna awaria (serwis)
-
-Rozwiązanie: załaduj etykiety, zamknij pokrywę do kliknięcia, wykonaj kalibrację (FEED → 2 migania).
-
-### Jak skalibrować drukarkę Zebra GK420?
-
-**Szybka kalibracja GK420:**
-1. Załaduj etykiety
-2. Przytrzymaj przycisk FEED
-3. Czekaj na **2 migania** diody
-4. Zwolnij przycisk
-5. Drukarka wysunie 1-4 etykiety
-
-### Ile kosztuje wymiana głowicy w GK420?
-
-Wymiana głowicy w GK420/GC420/GX420 kosztuje **510-590 zł netto** (część + usługa + kalibracja). Gwarancja na głowicę: 6 miesięcy. [Sprawdź pełny cennik →](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
-
-### Czy warto naprawiać starą drukarkę GK420?
-
-**Warto naprawiać** jeśli:
-- Koszt naprawy < 50% ceny nowej drukarki
-- Drukarka działa stabilnie poza aktualną awarią
-- Masz zapas etykiet/ribbonów tego formatu
-
-**Rozważ wymianę** na ZD421/ZD220 jeśli naprawy się powtarzają.
-
-### Jaka jest różnica między GK420d a GK420t?
-
-- **GK420d** - Direct Thermal (tylko termiczny, bez ribbonu)
-- **GK420t** - Thermal Transfer (z ribbonem, trwalsze wydruki)
-
-Model "d" jest prostszy, model "t" oferuje trwalsze wydruki na etykiety syntetyczne.
+👉 **[Serwis Drukarek Zebra: naprawy, konserwacja, części](/serwis-drukarek-zebra)**
 `
   },
 
