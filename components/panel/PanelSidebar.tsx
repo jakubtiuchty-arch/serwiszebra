@@ -18,11 +18,12 @@ import {
 interface PanelSidebarProps {
   userName: string
   userEmail: string
-  userSource?: string
+  /** Adres „Strony głównej” wg źródła zgłoszenia — lib/panel-strona-glowna.ts */
+  homeUrl: string
   onLogout: () => void
 }
 
-export default function PanelSidebar({ userName, userEmail, userSource, onLogout }: PanelSidebarProps) {
+export default function PanelSidebar({ userName, userEmail, homeUrl, onLogout }: PanelSidebarProps) {
   const pathname = usePathname()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [showComingSoonModal, setShowComingSoonModal] = useState(false)
@@ -109,7 +110,7 @@ export default function PanelSidebar({ userName, userEmail, userSource, onLogout
 
   {/* Strona główna — dynamiczny link wg źródła użytkownika */}
   <a
-    href={userSource === 'takma' ? 'https://takma.com.pl' : '/'}
+    href={homeUrl}
     onClick={() => setMobileMenuOpen(false)}
     className="flex items-center gap-2 px-3 py-2 rounded-lg transition-all text-sm mb-0.5 text-gray-700 hover:bg-gray-50"
   >

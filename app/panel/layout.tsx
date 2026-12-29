@@ -5,6 +5,7 @@ import { useRouter, usePathname } from 'next/navigation'
 import { getCurrentUserProfileClient } from '@/lib/auth-client'
 import { createClient } from '@/lib/supabase/client'
 import type { UserProfile } from '@/lib/auth-types'
+import { stronaGlownaPanelu } from '@/lib/panel-strona-glowna'
 import PanelSidebar from '@/components/panel/PanelSidebar'
 import dynamic from 'next/dynamic'
 
@@ -21,7 +22,7 @@ export default function PanelLayout({
   const router = useRouter()
   const pathname = usePathname()
   const [user, setUser] = useState<UserProfile | null>(null)
-  const [userSource, setUserSource] = useState<string>('serwis-zebry')
+  const [homeUrl, setHomeUrl] = useState('/')
   const [loading, setLoading] = useState(true)
   const [repairsCount, setRepairsCount] = useState(0)
 
@@ -39,13 +40,15 @@ export default function PanelLayout({
         const supabase = createClient()
         const { data: { session } } = await supabase.auth.getSession()
         const source = session?.user?.user_metadata?.source
-        if (source) setUserSource(source)
+        setHomeUrl(stronaGlownaPanelu(source))
 
         // Pobierz liczbę napraw dla touru
         const response = await fetch('/api/repairs')
         if (response.ok) {
           const data = await response.json()
           setRepairsCount(data.repairs?.length || 0)
+          // Lista jest posortowana od najnowszego zgłoszenia
+          setHomeUrl(stronaGlownaPanelu(source, data.repairs?.[0]?.source))
         }
       } catch (error) {
         console.error('Error loading user:', error)
@@ -62,10 +65,10 @@ export default function PanelLayout({
     try {
       const supabase = createClient()
       await supabase.auth.signOut()
-      if (userSource === 'takma') {
-        window.location.href = 'https://takma.com.pl'
-      } else {
+      if (homeUrl === '/') {
         router.push('/')
+      } else {
+        window.location.href = homeUrl
       }
     } catch (error) {
       console.error('Error logging out:', error)
@@ -104,7 +107,7 @@ export default function PanelLayout({
       <PanelSidebar
         userName={userName}
         userEmail={user?.email || ''}
-        userSource={userSource}
+        homeUrl={homeUrl}
         onLogout={handleLogout}
       />
 
