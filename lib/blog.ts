@@ -10573,7 +10573,7 @@ Czasem drukarka pozornie działa (drukuje), ale jakość wydruku jest zła. To m
 **Rozwiązanie:**
 1. Sprawdź wałek - czy ma rowki, nacięcia?
 2. Zmniejsz "Darkness"
-3. [Wymień wałek](/sklep/walki-dociskowe/drukarki-biurkowe) (80-150 zł w serwisie)
+3. [Wymień wałek](/sklep/walki-dociskowe/drukarki-biurkowe) (w serwisie 120-180 zł netto)
 
 ### Pionowe białe linie
 
@@ -10788,7 +10788,7 @@ Wałek dociskowy to gumowy element, który dociska etykietę do głowicy drukuj�
 
 **Wymiana wałka:**
 - Koszt oryginalnego wałka: ok. 80 zł netto do biurkowych ZD, ok. 220–340 zł netto do przemysłowych ZT (ceny ze sklepu, listopad 2026)
-- Koszt wymiany w serwisie: 150-290 zł
+- Koszt wymiany w serwisie: 120-290 zł netto, zależnie od modelu
 - Zalecana wymiana co 2-3 lata przy intensywnym użytkowaniu
 
 > **🛒 Kup wałek online:** [Wałki do drukarek biurkowych](/sklep/walki-dociskowe/drukarki-biurkowe) | [Wałki do drukarek przemysłowych](/sklep/walki-dociskowe/drukarki-przemyslowe) | [Wszystkie wałki →](/sklep/walki-dociskowe)
@@ -10988,7 +10988,7 @@ Zalecamy czyszczenie po każdej wymianie rolki etykiet lub taśmy ribbon. Przy i
 Nagłe pogorszenie jakości często wskazuje na uszkodzenie głowicy lub problem z ribbon. Sprawdź najpierw czy taśma jest prawidłowo założona i nie jest zerwana.
 
 ### Ile kosztuje naprawa bladego wydruku?
-Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 150-290 zł, wymiana głowicy 520-3000 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+Zależy od przyczyny: czyszczenie mechanizmu 150-360 zł, wymiana wałka 120-290 zł, wymiana głowicy 520-3000 zł. Dokładną wycenę podajemy po diagnostyce. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
 `
   },
   {

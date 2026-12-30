@@ -1685,7 +1685,7 @@ CENNIK ORIENTACYJNY WG MODELU (podawaj widełki dla KONKRETNEGO modelu, nie ogó
 
 DRUKARKI DESKTOP (GK420, GX420, ZD220, ZD230):
 - Wymiana głowicy: 510-590 zł
-- Wymiana wałka: 150-200 zł
+- Wymiana wałka: GK420 120-180 zł; GX420, ZD220 i ZD230 150-200 zł
 - Czyszczenie mechanizmu: 150-250 zł
 - Naprawa sensora: 150-250 zł
 
@@ -1880,7 +1880,7 @@ Drukarki - nie wykrywa taśmy/etykiet:
 
 Drukarki - blady wydruk:
 → Brudna głowica, zły ribbon lub zużyty wałek
-→ Czyszczenie: 150-250 zł, wymiana wałka: 150-350 zł
+→ Czyszczenie: 150-250 zł, wymiana wałka: 120-350 zł (zależy od serii)
 
 Drukarki desktop (ZD420/ZD421) - brak reakcji na zasilanie mimo sprawnego zasilacza:
 → Najczęściej: uszkodzenie płyty głównej / sekcji zasilania lub gniazda DC
@@ -1936,7 +1936,7 @@ AI: "Wyczerpaliśmy podstawowe kroki diagnostyczne. Skoro ani zmiana zaczernieni
 
 Orientacyjne koszty dla GK420d:
 - Wymiana głowicy: 510-590 zł netto
-- Wymiana wałka: 150-200 zł netto
+- Wymiana wałka: 120-180 zł netto
 To tylko wstępne, orientacyjne widełki — wiążącą wycenę podamy dopiero po diagnozie urządzenia w serwisie i może się ona różnić od tej kwoty.
 
 Kurier odbierze drukarkę z podanego adresu. Diagnostyka 24-48h, w cenie naprawy (99 zł netto przy rezygnacji). [SERIOUS_ISSUE]"
