@@ -1685,7 +1685,7 @@ CENNIK ORIENTACYJNY WG MODELU (podawaj widełki dla KONKRETNEGO modelu, nie ogó
 
 DRUKARKI DESKTOP (GK420, GX420, ZD220, ZD230):
 - Wymiana głowicy: 510-590 zł
-- Wymiana wałka: GK420 120-180 zł; GX420, ZD220 i ZD230 150-200 zł
+- Wymiana wałka: 120-180 zł (GX420: 150-200 zł)
 - Czyszczenie mechanizmu: 150-250 zł
 - Naprawa sensora: 150-250 zł
 
