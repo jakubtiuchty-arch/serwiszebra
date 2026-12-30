@@ -33169,21 +33169,22 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
   {
     slug: 'serwis-drukarki-zebra-zd620-zd621-diagnostyka-naprawa',
     title: 'Serwis drukarki Zebra ZD620/ZD621 - diagnostyka i naprawa [2026]',
-    excerpt: 'Kompletny przewodnik serwisowy dla drukarek premium Zebra ZD620 i ZD621. Diagnostyka wyświetlacza dotykowego, alerty systemowe, procedury serwisowe, czyszczenie głowicy. Cennik napraw ZD621.',
+    excerpt: 'Zebra ZD620 lub ZD621 świeci na czerwono, nie drukuje albo nie łączy się z siecią? Znaczenie pięciu diod i komunikatów na ekranie, kalibracja, 29 usterek krok po kroku z krótkimi filmami osobno dla ZD620d, ZD620t, ZD621d i ZD621t oraz cennik napraw.',
     coverImage: '/blog/serwis-drukarki-zebra-zd620-zd621.jpeg',
     author: {
       name: 'Krzysztof Wójcik',
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-03',
-    readingTime: 18,
+    updatedAt: '2026-12-30', // 101 filmów o usterkach ZD620d/ZD620t/ZD621d/ZD621t; poprawki: ekran ZD620 bez dotyku, nazwy komunikatów, kaseta i RIBBON IN/LOW usunięte, Wi-Fi i Bluetooth, wymiana głowicy
+    readingTime: 37,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
     category: 'troubleshooting',
-    tags: ['ZD620', 'ZD621', 'ZD620d', 'ZD620t', 'ZD621d', 'ZD621t', 'ZD621R', 'RFID', 'serwis drukarki zebra', 'naprawa ZD620', 'naprawa ZD621', 'diagnostyka', 'Link-OS', 'wyświetlacz dotykowy'],
+    tags: ['ZD620', 'ZD621', 'ZD620d', 'ZD620t', 'ZD621d', 'ZD621t', 'ZD621R', 'RFID', 'serwis drukarki zebra', 'naprawa ZD620', 'naprawa ZD621', 'diagnostyka', 'Link-OS', 'ekran dotykowy ZD621', 'kalibracja', 'Media Out', 'Ribbon Out', 'Head Open'],
     seo: {
       metaTitle: 'Serwis drukarki Zebra ZD620/ZD621 - diagnostyka i naprawa [2026]',
-      metaDescription: 'Zebra ZD620 lub ZD621 nie działa? Diagnostyka wyświetlacza, alerty, SmartCal, procedury serwisowe. Cennik napraw. Diagnostyka w cenie naprawy.',
+      metaDescription: 'Zebra ZD620 lub ZD621 świeci na czerwono albo nie drukuje? Znaczenie diod, kalibracja, 29 usterek z filmami i cennik napraw. Diagnostyka w cenie naprawy.',
       keywords: [
         'serwis drukarki zebra zd620', 'serwis drukarki zebra zd621',
         'naprawa zebra zd620', 'naprawa zebra zd621',
@@ -33195,8 +33196,11 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
         'zebra zd620 head open', 'zebra zd620 blady wydruk', 'zebra zd620 białe linie',
         'zebra zd621 nie drukuje', 'zebra zd621 błąd', 'zebra zd621 media out', 'zebra zd621 ribbon out',
         'zebra zd621 head open', 'zebra zd621 blady wydruk', 'zebra zd621 białe linie',
-        'zebra zd621 printhead over temp', 'zebra zd621 cut error', 'zebra zd621 printhead shutdown',
-        'zebra zd621 out of memory', 'zebra zd621 ribbon in error', 'zebra zd621 ribbon low',
+        'zebra zd621 head over temp', 'zebra zd621 cutter error', 'zebra zd620 printhead shutdown',
+        'zebra zd621 out of memory',
+        'zebra zd620 cut error', 'zebra zd620 printhead over temp', 'zebra zd621 hasło 1234', 'zd621 ekran nie reaguje',
+        'zd621 czerwona dioda', 'zd620 nie włącza się', 'zd621 nie łączy się z wifi', 'zd621t jak założyć taśmę',
+        'zd620d puste etykiety', 'komputer nie widzi drukarki zd621', 'zd621 akumulator nie ładuje się',
         'wymiana głowicy zd620', 'wymiana głowicy zd621', 'głowica zd620 cena', 'głowica zd621 cena',
         'wymiana wałka zd620', 'wymiana wałka zd621', 'wymiana platena zd621', 'platen zd621',
         'kalibracja zebra zd620', 'kalibracja zebra zd621', 'smartcal zd620', 'smartcal zd621',
@@ -33210,301 +33214,2004 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       ],
       faqSchema: [
         {
-          question: 'Ile kosztuje naprawa drukarki Zebra ZD621?',
-          answer: 'Koszt naprawy Zebra ZD621 zależy od usterki: wymiana głowicy 203dpi: 570-600 zł netto, głowicy 300dpi: 1110-1140 zł netto, naprawa mechanizmu: 200-400 zł, czyszczenie i kalibracja: 100-150 zł. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
+          question: 'Jak zresetować drukarkę Zebra ZD620 lub ZD621 do ustawień fabrycznych?',
+          answer: 'Wyłącz drukarkę. Przytrzymaj przyciski pauzy (PAUSE) i wysuwu (FEED), włącz drukarkę i trzymaj je, aż zostanie zapalona tylko pierwsza dioda. Ustawienia sieci się nie zmienią. Resetuje się je osobno: przytrzymaj przy włączaniu przyciski pauzy (PAUSE) i anulowania (CANCEL). W ZD621 z ekranem to samo zrobisz w menu System, Settings, Restore Defaults. Potem skalibruj drukarkę.'
         },
         {
-          question: 'Jaka jest różnica między Zebra ZD620 a ZD621?',
-          answer: 'ZD621 (2021) to następca ZD620 (2018). Główne różnice: ZD621 ma lepszy wyświetlacz dotykowy CTD jako standard, szybszą łączność WiFi 6 i Bluetooth 5.0, oraz wersję RFID (ZD621R). Głowice drukujące są kompatybilne między modelami.'
+          question: 'Jak skalibrować etykiety w drukarce Zebra ZD620 i ZD621?',
+          answer: 'Załóż etykiety, zamknij pokrywę i poczekaj na zieloną diodę. Przytrzymaj przyciski pauzy (PAUSE) i anulowania (CANCEL) przez 2 sekundy i puść. Drukarka wysunie kilka etykiet i sama ustawi czujnik. To kalibracja SmartCal.'
         },
         {
-          question: 'Co oznacza alert PRINTHEAD OVER TEMP w ZD621?',
-          answer: 'Alert PRINTHEAD OVER TEMP oznacza przegrzanie głowicy. Przyczyny: intensywne drukowanie, zbyt wysoka ciemność, temperatura otoczenia >40°C. Rozwiązanie: poczekaj aż głowica ostygnie - drukowanie wznowi się automatycznie.'
+          question: 'Co znaczy czerwona dioda w Zebrze ZD620 lub ZD621?',
+          answer: 'Zależy, które diody świecą. Pierwsza i czwarta: brak etykiet. Pierwsza świeci, a czwarta miga: brak taśmy barwiącej. Pierwsza na czerwono, a druga na żółto: otwarta głowica. Sama pierwsza: zacięty obcinak. Pierwsza i druga migają: drukarka wyłączyła głowicę, bo jest przegrzana albo zepsuło się jej zasilanie. Czerwona piąta dioda dotyczy sieci.'
         },
         {
-          question: 'Jak uruchomić SmartCal w drukarce Zebra ZD621?',
-          answer: 'SmartCal w ZD621: Przytrzymaj jednocześnie PAUSE + CANCEL przez 2 sekundy. Drukarka automatycznie wysunie kilka etykiet i wykalibruje czujniki. Dioda STATUS zaświeci na zielono po zakończeniu.'
+          question: 'Dlaczego Zebra ZD621 pokazuje Media Out, chociaż etykiety są w środku?',
+          answer: 'Drukarka ich nie widzi. Najczęściej brakuje etykiety na podkładzie albo czujnik, mały żółty suwak, stoi w złym miejscu. Przy etykietach z przerwami ma być na środku, przy czarnym znaczniku dokładnie pod nim. Popraw to, zamknij pokrywę i skalibruj drukarkę przyciskami pauzy (PAUSE) i anulowania (CANCEL).'
         },
         {
-          question: 'Jak wydrukować raport konfiguracji w ZD621?',
-          answer: 'Raport konfiguracji ZD621: Przytrzymaj jednocześnie FEED + CANCEL przez 2 sekundy. Wydrukują się dwa raporty: konfiguracja drukarki i konfiguracja sieci z wersją firmware i statusem czujników.'
+          question: 'Jak założyć taśmę barwiącą w Zebrze ZD620t i ZD621t?',
+          answer: 'Pełna rolka nowej taśmy idzie na dół, a pusta gilza na górę. Najpierw załóż prawą stronę, potem lewą, aż wycięcia wskoczą na miejsce. Przeprowadź taśmę przed głowicą, przyklej do górnej gilzy i napnij górnym pokrętłem, obracając je do tyłu. Taśma ma być szersza niż etykiety.'
         },
         {
-          question: 'Dlaczego ZD621 pokazuje błąd RIBBON IN mimo braku ribbona?',
-          answer: 'Błąd RIBBON IN oznacza, że drukarka wykrywa ribbon ale jest ustawiona w trybie Direct Thermal. Rozwiązanie: usuń ribbon cartridge LUB zmień tryb na Thermal Transfer w ustawieniach.'
+          question: 'Jakie jest hasło do ekranu Zebra ZD621?',
+          answer: 'W drukarce kupionej przed 1 sierpnia 2025 roku hasło fabryczne to 1234. W kupionej później hasła fabrycznego nie ma i ustawia się je przy pierwszym uruchomieniu. Hasło ma cztery cyfry i chroni tylko ustawienia, a drukować można bez niego. Osobne hasło ma tryb chroniony, który blokuje między innymi ustawienia sieci.'
         },
         {
-          question: 'Jak często czyścić głowicę w drukarce ZD621?',
-          answer: 'Zgodnie z instrukcją Zebra: czyść głowicę po każdej rolce materiału. Używaj piórek czyszczących Zebra lub wacików z alkoholem izopropylowym 99,7%. Czyść od środka głowicy na zewnątrz.'
+          question: 'Czym różni się Zebra ZD620 od ZD621?',
+          answer: 'ZD621 to następca ZD620. Obie drukują tak samo szybko i tak samo szeroko. W ZD621 ekran jest dotykowy, a w ZD620 obsługuje się go przyciskami, i w obu jest to opcja. Do ZD621 można dołożyć Wi-Fi po zakupie, w ZD620 montuje się je tylko w fabryce. Głowice, odklejaki i obcinaki nie pasują zamiennie, a zasilacza z ZD620 nie należy używać w ZD621.'
         },
         {
-          question: 'Co oznacza alert CUT ERROR w ZD621?',
-          answer: 'CUT ERROR oznacza zablokowanie gilotyny. UWAGA: Nigdy nie wkładaj palców do gilotyny! Rozwiązanie: wyłącz drukarkę (Power 5 sek), włącz ponownie. Jeśli błąd pozostaje - gilotyna wymaga serwisu.'
+          question: 'Czy głowica z ZD620 pasuje do ZD621?',
+          answer: 'Nie. To różne części z różnymi numerami. Różnią się też wersje d i t oraz 203 i 300 dpi. Przed zakupem sprawdź pełną nazwę modelu na tabliczce drukarki i rozdzielczość na etykiecie z ustawieniami. Zamienników drukarka nie przyjmuje: świecą wtedy na czerwono trzy pierwsze diody.'
         },
         {
-          question: 'Czy można samodzielnie wymienić głowicę w ZD621?',
-          answer: 'Tak, wymiana głowicy w ZD621 jest możliwa bez narzędzi - głowica jest na zatrzasku. Procedura: otwórz pokrywę, zwolnij zatrzask, odłącz 2 kable i przewód uziemienia, zainstaluj nową głowicę.'
+          question: 'Ile kosztuje wymiana głowicy w Zebrze ZD620 i ZD621?',
+          answer: 'Wymiana głowicy 203 dpi kosztuje 570-600 zł netto, a 300 dpi 1110-1140 zł netto. Cena obejmuje oryginalną część i usługę. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.'
         },
         {
-          question: 'Jak zaktualizować firmware w ZD621?',
-          answer: 'Aktualizacja firmware: 1) Pobierz firmware ze strony Zebra, 2) Utwórz na pendrive folder Zebra/appl, 3) Skopiuj plik firmware, 4) Włóż pendrive do USB Host. Drukarka automatycznie zainstaluje aktualizację.'
+          question: 'Dlaczego Zebra ZD620 lub ZD621 drukuje puste etykiety?',
+          answer: 'W wersji d (ZD620d, ZD621d) potrzebne są etykiety termiczne, założone stroną do druku w stronę głowicy. Zarysuj etykietę paznokciem: czarny ślad znaczy, że jest dobra. W wersji t (ZD620t, ZD621t) sprawdź, czy taśma barwiąca się nie skończyła i czy strona z farbą dotyka etykiety. Rodzaj druku w sterowniku musi pasować do etykiet.'
+        },
+        {
+          question: 'Czy w Zebrze ZD620t i ZD621t można drukować bez taśmy?',
+          answer: 'Tak, na etykietach termicznych. Wyjmij taśmę barwiącą i ustaw w sterowniku druk termiczny. Do zwykłych etykiet papierowych i foliowych taśma jest konieczna.'
+        },
+        {
+          question: 'Jak sprawdzić adres IP drukarki Zebra ZD621?',
+          answer: 'Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy. Wyjdą dwie etykiety, a adres jest na drugiej. Tak samo działa to w ZD620. Same zera znaczą, że drukarka nie dostała adresu: sprawdź kabel i włącz DHCP w programie Zebra Setup Utilities.'
+        },
+        {
+          question: 'Czy Zebra ZD620 i ZD621 mają Wi-Fi?',
+          answer: 'Nie każda, bo Wi-Fi to opcja. W standardzie jest sieć przewodowa Ethernet i USB. Żeby to sprawdzić w ZD621, przytrzymaj przez 2 sekundy przyciski wysuwu (FEED) i anulowania (CANCEL). Na końcu drugiej etykiety jest wiersz IOS: SUPPORTED znaczy, że drukarka ma kartę Wi-Fi, a NOT SUPPORTED, że jej nie ma. Do ZD621 można ją dołożyć, do ZD620 nie.'
+        },
+        {
+          question: 'Jak zaktualizować oprogramowanie drukarki Zebra ZD620 i ZD621?',
+          answer: 'Najprościej przez program Zebra Setup Utilities albo pendrive włożony do gniazda USB Host. Plik musi być do dokładnego modelu: wersje dla ZD621 zaczynają się od V93, a dla ZD620 od V84. Nie wyłączaj drukarki, dopóki nie uruchomi się ponownie.'
+        },
+        {
+          question: 'Czy Zebra ZD620 jest jeszcze wspierana?',
+          answer: 'Zebra zakończyła sprzedaż ZD620 30 września 2021 roku, a wsparcie w Europie 29 listopada 2024 roku. Następcą jest ZD621. ZD620 nadal naprawiamy: wymieniamy głowice i wałki, czyścimy i kalibrujemy drukarki.'
+        },
+        {
+          question: 'Ile trwa naprawa drukarki Zebra ZD620 i ZD621?',
+          answer: 'Standardowo 5-7 dni roboczych. Tryb ekspresowy trwa 24-48 godzin, kosztuje 299 zł netto i trzeba go wcześniej ustalić. Kurier odbiera drukarkę z podanego adresu, a wycenę podajemy przed naprawą.'
         }
       ]
     },
+    filmy: [
+    {
+      youtubeId: '6mOkvn7KWVI',
+      tytul: 'Zebra ZD620d: błąd Media Out, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d świeci na czerwono i zgłasza Media Out, chociaż etykiety są w środku. Jak znaleźć brakującą etykietę, ustawić żółty czujnik, dosunąć prowadnice i zrobić kalibrację przyciskami pauzy i anulowania.',
+      kadr: '/wideo/zd620d-brak-etykiet.jpg',
+      czas: 'PT1M6S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, brak etykiet (1:06).',
+      krotko: 'Zebra ZD620d: brak etykiet',
+    },
+    {
+      youtubeId: 'vc0g3grpQ-k',
+      tytul: 'Zebra ZD620t: błąd Media Out, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t świeci na czerwono i zgłasza Media Out, chociaż etykiety są w środku. Jak znaleźć brakującą etykietę, ustawić żółty czujnik, dosunąć prowadnice i zrobić kalibrację przyciskami pauzy i anulowania.',
+      kadr: '/wideo/zd620t-brak-etykiet.jpg',
+      czas: 'PT1M6S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, brak etykiet (1:06).',
+      krotko: 'Zebra ZD620t: brak etykiet',
+    },
+    {
+      youtubeId: 'nqo_vtMp6eo',
+      tytul: 'Zebra ZD621d: błąd Media Out, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d świeci na czerwono i zgłasza Media Out, chociaż etykiety są w środku. Jak znaleźć brakującą etykietę, ustawić żółty czujnik, dosunąć prowadnice i zrobić kalibrację przyciskami pauzy i anulowania.',
+      kadr: '/wideo/zd621d-brak-etykiet.jpg',
+      czas: 'PT1M6S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, brak etykiet (1:06).',
+      krotko: 'Zebra ZD621d: brak etykiet',
+    },
+    {
+      youtubeId: 'zPHTQYo1PaI',
+      tytul: 'Zebra ZD621t: błąd Media Out, brak etykiet',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t świeci na czerwono i zgłasza Media Out, chociaż etykiety są w środku. Jak znaleźć brakującą etykietę, ustawić żółty czujnik, dosunąć prowadnice i zrobić kalibrację przyciskami pauzy i anulowania.',
+      kadr: '/wideo/zd621t-brak-etykiet.jpg',
+      czas: 'PT1M6S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, brak etykiet (1:06).',
+      krotko: 'Zebra ZD621t: brak etykiet',
+    },
+    {
+      youtubeId: '4l1EgecWqOY',
+      tytul: 'Zebra ZD620t: błąd Ribbon Out, jak założyć nową taśmę barwiącą',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD620t skończyła się taśma barwiąca i jest komunikat Ribbon Out. Jak przełożyć pustą gilzę z dołu na górę, założyć nową rolkę na dół, przeprowadzić taśmę przed głowicą i dokończyć wydruk.',
+      kadr: '/wideo/zd620t-brak-tasmy.jpg',
+      czas: 'PT1M4S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, koniec taśmy barwiącej (1:04).',
+      krotko: 'Zebra ZD620t: koniec taśmy barwiącej',
+    },
+    {
+      youtubeId: 'ArFf1DK-JuI',
+      tytul: 'Zebra ZD621t: błąd Ribbon Out, jak założyć nową taśmę barwiącą',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD621t skończyła się taśma barwiąca i jest komunikat Ribbon Out. Jak przełożyć pustą gilzę z dołu na górę, założyć nową rolkę na dół, przeprowadzić taśmę przed głowicą i dokończyć wydruk.',
+      kadr: '/wideo/zd621t-brak-tasmy.jpg',
+      czas: 'PT1M4S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, koniec taśmy barwiącej (1:04).',
+      krotko: 'Zebra ZD621t: koniec taśmy barwiącej',
+    },
+    {
+      youtubeId: 'zI_s7_5bK88',
+      tytul: 'Zebra ZD620d: błąd Head Open, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d zgłasza Head Open, chociaż pokrywa jest zamknięta. Jak docisnąć oba przednie rogi, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet (najwyżej 12,7 cm) i kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/zd620d-otwarta-glowica.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, otwarta głowica (1:00).',
+      krotko: 'Zebra ZD620d: otwarta głowica',
+    },
+    {
+      youtubeId: '7Zfqmtk3-oQ',
+      tytul: 'Zebra ZD620t: błąd Head Open, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t zgłasza Head Open, chociaż pokrywa jest zamknięta. Jak docisnąć oba przednie rogi, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet, taśmę i pustą gilzę oraz kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/zd620t-otwarta-glowica.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, otwarta głowica (1:00).',
+      krotko: 'Zebra ZD620t: otwarta głowica',
+    },
+    {
+      youtubeId: 'PHA7wAjIpvY',
+      tytul: 'Zebra ZD621d: błąd Head Open, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d zgłasza Head Open, chociaż pokrywa jest zamknięta. Jak docisnąć oba przednie rogi, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet (najwyżej 12,7 cm) i kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/zd621d-otwarta-glowica.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, otwarta głowica (1:00).',
+      krotko: 'Zebra ZD621d: otwarta głowica',
+    },
+    {
+      youtubeId: '5NMsI1zB08U',
+      tytul: 'Zebra ZD621t: błąd Head Open, otwarta głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t zgłasza Head Open, chociaż pokrywa jest zamknięta. Jak docisnąć oba przednie rogi, żeby kliknęły dwa zatrzaski, sprawdzić rolkę etykiet, taśmę i pustą gilzę oraz kiedy winny jest czujnik pokrywy.',
+      kadr: '/wideo/zd621t-otwarta-glowica.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, otwarta głowica (1:00).',
+      krotko: 'Zebra ZD621t: otwarta głowica',
+    },
+    {
+      youtubeId: '6qCUduqiU_E',
+      tytul: 'Zebra ZD620d staje i świeci na żółto: Printhead Over Temp, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d staje w połowie pracy, świeci na żółto i pokazuje Printhead Over Temp. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/zd620d-przegrzana-glowica.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, przegrzana głowica (0:52).',
+      krotko: 'Zebra ZD620d: przegrzana głowica',
+    },
+    {
+      youtubeId: 'r3l7tlR4ZUM',
+      tytul: 'Zebra ZD620t staje i świeci na żółto: Printhead Over Temp, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t staje w połowie pracy, świeci na żółto i pokazuje Printhead Over Temp. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/zd620t-przegrzana-glowica.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, przegrzana głowica (0:52).',
+      krotko: 'Zebra ZD620t: przegrzana głowica',
+    },
+    {
+      youtubeId: '7GG-qBgwwMI',
+      tytul: 'Zebra ZD621d staje i świeci na żółto: Head Over Temp, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d staje w połowie pracy, świeci na żółto i pokazuje Head Over Temp. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/zd621d-przegrzana-glowica.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, przegrzana głowica (0:52).',
+      krotko: 'Zebra ZD621d: przegrzana głowica',
+    },
+    {
+      youtubeId: 'Rbso49L9-W0',
+      tytul: 'Zebra ZD621t staje i świeci na żółto: Head Over Temp, przegrzana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t staje w połowie pracy, świeci na żółto i pokazuje Head Over Temp. Dlaczego nie trzeba jej wyłączać, jak podzielić duże zadania i co zmienić w sterowniku, żeby głowica się nie przegrzewała.',
+      kadr: '/wideo/zd621t-przegrzana-glowica.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, przegrzana głowica (0:51).',
+      krotko: 'Zebra ZD621t: przegrzana głowica',
+    },
+    {
+      youtubeId: 'GwgvXvFDjLY',
+      tytul: 'Zebra ZD620d miga na żółto: Printhead Under Temp, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d miga na żółto i pokazuje Printhead Under Temp: głowica jest za zimna. Jak bezpiecznie ogrzać drukarkę, dlaczego nie wolno używać suszarki i kiedy zepsuty jest czujnik temperatury w głowicy.',
+      kadr: '/wideo/zd620d-zimna-glowica.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, za zimna głowica (0:49).',
+      krotko: 'Zebra ZD620d: za zimna głowica',
+    },
+    {
+      youtubeId: 'dFUx2I-NyhQ',
+      tytul: 'Zebra ZD620t miga na żółto: Printhead Under Temp, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t miga na żółto i pokazuje Printhead Under Temp: głowica jest za zimna. Jak bezpiecznie ogrzać drukarkę, dlaczego nie wolno używać suszarki i kiedy zepsuty jest czujnik temperatury w głowicy.',
+      kadr: '/wideo/zd620t-zimna-glowica.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, za zimna głowica (0:49).',
+      krotko: 'Zebra ZD620t: za zimna głowica',
+    },
+    {
+      youtubeId: 'KEbT-5pEZQY',
+      tytul: 'Zebra ZD621d miga na żółto: Head Under Temp, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d miga na żółto i pokazuje Head Under Temp: głowica jest za zimna. Jak bezpiecznie ogrzać drukarkę, dlaczego nie wolno używać suszarki i kiedy zepsuty jest czujnik temperatury w głowicy.',
+      kadr: '/wideo/zd621d-zimna-glowica.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, za zimna głowica (0:48).',
+      krotko: 'Zebra ZD621d: za zimna głowica',
+    },
+    {
+      youtubeId: 'sP8EjBO5e8g',
+      tytul: 'Zebra ZD621t miga na żółto: Head Under Temp, za zimna głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t miga na żółto i pokazuje Head Under Temp: głowica jest za zimna. Jak bezpiecznie ogrzać drukarkę, dlaczego nie wolno używać suszarki i kiedy zepsuty jest czujnik temperatury w głowicy.',
+      kadr: '/wideo/zd621t-zimna-glowica.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, za zimna głowica (0:48).',
+      krotko: 'Zebra ZD621t: za zimna głowica',
+    },
+    {
+      youtubeId: 'bhykE8vWV0g',
+      tytul: 'Zebra ZD620d: dwie diody migają na czerwono, drukarka wyłączyła głowicę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD620d dwie diody migają na czerwono, a ekran pokazuje Printhead Shutdown: drukarka wyłączyła głowicę. Jak ją ostudzić, uruchomić ponownie, wydrukować etykietę na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/zd620d-awaria-glowicy.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, awaria głowicy (0:49).',
+      krotko: 'Zebra ZD620d: awaria głowicy',
+    },
+    {
+      youtubeId: 'biSCkfqDdus',
+      tytul: 'Zebra ZD620t: dwie diody migają na czerwono, drukarka wyłączyła głowicę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD620t dwie diody migają na czerwono, a ekran pokazuje Printhead Shutdown: drukarka wyłączyła głowicę. Jak ją ostudzić, uruchomić ponownie, wydrukować etykietę na próbę i kiedy wysłać do serwisu.',
+      kadr: '/wideo/zd620t-awaria-glowicy.jpg',
+      czas: 'PT49S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, awaria głowicy (0:49).',
+      krotko: 'Zebra ZD620t: awaria głowicy',
+    },
+    {
+      youtubeId: 'h9Ol-jvri3k',
+      tytul: 'Zebra ZD621d: dwie diody migają na czerwono, drukarka wyłączyła głowicę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD621d pierwsza i druga dioda migają na czerwono: drukarka wyłączyła głowicę. Jak ją ostudzić, uruchomić ponownie, wydrukować jedną etykietę na próbę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/zd621d-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, awaria głowicy (0:48).',
+      krotko: 'Zebra ZD621d: awaria głowicy',
+    },
+    {
+      youtubeId: 'W_lHKckINVY',
+      tytul: 'Zebra ZD621t: dwie diody migają na czerwono, drukarka wyłączyła głowicę',
+      opis: 'Animowany poradnik serwis-zebry.pl: W Zebrze ZD621t pierwsza i druga dioda migają na czerwono: drukarka wyłączyła głowicę. Jak ją ostudzić, uruchomić ponownie, wydrukować jedną etykietę na próbę i kiedy wysłać drukarkę do serwisu.',
+      kadr: '/wideo/zd621t-awaria-glowicy.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, awaria głowicy (0:48).',
+      krotko: 'Zebra ZD621t: awaria głowicy',
+    },
+    {
+      youtubeId: 'h-67JbMalBE',
+      tytul: 'Zebra ZD620d: czerwona dioda po wymianie głowicy, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d świeci na czerwono po wymianie głowicy. Jak odróżnić nieoryginalną głowicę od źle wpiętej wtyczki, docisnąć zatrzask, sprawdzić 203 i 300 dpi oraz dlaczego nie wolno wpinać głowicy pod prądem.',
+      kadr: '/wideo/zd620d-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, czerwona dioda po wymianie głowicy (1:05).',
+      krotko: 'Zebra ZD620d: czerwona dioda po wymianie głowicy',
+    },
+    {
+      youtubeId: 'gAzeuk2uwVo',
+      tytul: 'Zebra ZD620t: czerwona dioda po wymianie głowicy, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t świeci na czerwono po wymianie głowicy. Jak odróżnić nieoryginalną głowicę od źle wpiętej wtyczki, docisnąć zatrzask, sprawdzić 203 i 300 dpi oraz dlaczego nie wolno wpinać głowicy pod prądem.',
+      kadr: '/wideo/zd620t-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, czerwona dioda po wymianie głowicy (1:05).',
+      krotko: 'Zebra ZD620t: czerwona dioda po wymianie głowicy',
+    },
+    {
+      youtubeId: 'GHPmWFo4aOY',
+      tytul: 'Zebra ZD621d: czerwona dioda po wymianie głowicy, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d świeci na czerwono po wymianie głowicy. Jak odróżnić nieoryginalną głowicę od źle wpiętej wtyczki, docisnąć zatrzask, sprawdzić 203 i 300 dpi oraz dlaczego nie wolno wpinać głowicy pod prądem.',
+      kadr: '/wideo/zd621d-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, czerwona dioda po wymianie głowicy (1:05).',
+      krotko: 'Zebra ZD621d: czerwona dioda po wymianie głowicy',
+    },
+    {
+      youtubeId: 'IqGFUoB4Q_c',
+      tytul: 'Zebra ZD621t: czerwona dioda po wymianie głowicy, nierozpoznana głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t świeci na czerwono po wymianie głowicy. Jak odróżnić nieoryginalną głowicę od źle wpiętej wtyczki, docisnąć zatrzask, sprawdzić 203 i 300 dpi oraz dlaczego nie wolno wpinać głowicy pod prądem.',
+      kadr: '/wideo/zd621t-nie-rozpoznaje-glowicy.jpg',
+      czas: 'PT1M5S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, czerwona dioda po wymianie głowicy (1:05).',
+      krotko: 'Zebra ZD621t: czerwona dioda po wymianie głowicy',
+    },
+    {
+      youtubeId: 'qjZBAbfgIHo',
+      tytul: 'Zebra ZD620d: Cut Error, zacięty obcinak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d z obcinakiem świeci na czerwono i pokazuje Cut Error: nóż stanął w połowie drogi. Jak bezpiecznie uruchomić drukarkę ponownie, czego nie wkładać do szczeliny i jak ustawić cięcie w przerwie.',
+      kadr: '/wideo/zd620d-blad-obcinaka.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, zacięty obcinak (0:59).',
+      krotko: 'Zebra ZD620d: zacięty obcinak',
+    },
+    {
+      youtubeId: 'Rfz455neESY',
+      tytul: 'Zebra ZD620t: Cut Error, zacięty obcinak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t z obcinakiem świeci na czerwono i pokazuje Cut Error: nóż stanął w połowie drogi. Jak bezpiecznie uruchomić drukarkę ponownie, czego nie wkładać do szczeliny i jak ustawić cięcie w przerwie.',
+      kadr: '/wideo/zd620t-blad-obcinaka.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, zacięty obcinak (0:59).',
+      krotko: 'Zebra ZD620t: zacięty obcinak',
+    },
+    {
+      youtubeId: 'EJoHtp77Sew',
+      tytul: 'Zebra ZD621d: Cutter Error, zacięty obcinak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d z obcinakiem świeci na czerwono i pokazuje Cutter Error: nóż stanął w połowie drogi. Jak bezpiecznie uruchomić drukarkę ponownie, czego nie wkładać do szczeliny i jak ustawić cięcie w przerwie.',
+      kadr: '/wideo/zd621d-blad-obcinaka.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, zacięty obcinak (0:59).',
+      krotko: 'Zebra ZD621d: zacięty obcinak',
+    },
+    {
+      youtubeId: 'efXVr76hS1E',
+      tytul: 'Zebra ZD621t: Cutter Error, zacięty obcinak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t z obcinakiem świeci na czerwono i pokazuje Cutter Error: nóż stanął w połowie drogi. Jak bezpiecznie uruchomić drukarkę ponownie, czego nie wkładać do szczeliny i jak ustawić cięcie w przerwie.',
+      kadr: '/wideo/zd621t-blad-obcinaka.jpg',
+      czas: 'PT59S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, zacięty obcinak (0:59).',
+      krotko: 'Zebra ZD621t: zacięty obcinak',
+    },
+    {
+      youtubeId: '_rwGvIlDgto',
+      tytul: 'Zebra ZD620d: komunikat Out Of Memory, brak pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d pokazuje Out Of Memory: w pamięci zabrakło miejsca. Jak sprawdzić szerokość etykiety w sterowniku, zmniejszyć projekt, usunąć stare grafiki i czcionki oraz opróżnić pamięć roboczą drukarki.',
+      kadr: '/wideo/zd620d-brak-pamieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, brak pamięci (0:55).',
+      krotko: 'Zebra ZD620d: brak pamięci',
+    },
+    {
+      youtubeId: '3hHNx76J1X0',
+      tytul: 'Zebra ZD620t: komunikat Out Of Memory, brak pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t pokazuje Out Of Memory: w pamięci zabrakło miejsca. Jak sprawdzić szerokość etykiety w sterowniku, zmniejszyć projekt, usunąć stare grafiki i czcionki oraz opróżnić pamięć roboczą drukarki.',
+      kadr: '/wideo/zd620t-brak-pamieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, brak pamięci (0:55).',
+      krotko: 'Zebra ZD620t: brak pamięci',
+    },
+    {
+      youtubeId: 'Bo1kZQGqa8g',
+      tytul: 'Zebra ZD621d: komunikat Out Of Memory, brak pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d pokazuje Out Of Memory: w pamięci zabrakło miejsca. Jak sprawdzić szerokość etykiety w sterowniku, zmniejszyć projekt, usunąć stare grafiki i czcionki oraz opróżnić pamięć roboczą drukarki.',
+      kadr: '/wideo/zd621d-brak-pamieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, brak pamięci (0:55).',
+      krotko: 'Zebra ZD621d: brak pamięci',
+    },
+    {
+      youtubeId: 'SP6nyRXP6ks',
+      tytul: 'Zebra ZD621t: komunikat Out Of Memory, brak pamięci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t pokazuje Out Of Memory: w pamięci zabrakło miejsca. Jak sprawdzić szerokość etykiety w sterowniku, zmniejszyć projekt, usunąć stare grafiki i czcionki oraz opróżnić pamięć roboczą drukarki.',
+      kadr: '/wideo/zd621t-brak-pamieci.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, brak pamięci (0:55).',
+      krotko: 'Zebra ZD621t: brak pamięci',
+    },
+    {
+      youtubeId: 'KvTNipX93yo',
+      tytul: 'Zebra ZD620d nie drukuje, druga dioda świeci na żółto: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d nie drukuje, a druga dioda świeci na żółto: druk jest zatrzymany. Jak wznowić go przyciskiem pauzy, sprawdzić pokrywę, skasować stare wydruki przyciskiem anulowania i kiedy winny jest panel.',
+      kadr: '/wideo/zd620d-pauza.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, pauza (0:52).',
+      krotko: 'Zebra ZD620d: pauza',
+    },
+    {
+      youtubeId: 'Hlki7X6YGnk',
+      tytul: 'Zebra ZD620t nie drukuje, druga dioda świeci na żółto: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t nie drukuje, a druga dioda świeci na żółto: druk jest zatrzymany. Jak wznowić go przyciskiem pauzy, sprawdzić pokrywę, skasować stare wydruki przyciskiem anulowania i kiedy winny jest panel.',
+      kadr: '/wideo/zd620t-pauza.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, pauza (0:52).',
+      krotko: 'Zebra ZD620t: pauza',
+    },
+    {
+      youtubeId: 'syeesCRgxfA',
+      tytul: 'Zebra ZD621d nie drukuje, druga dioda świeci na żółto: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d nie drukuje, a druga dioda świeci na żółto: druk jest zatrzymany. Jak wznowić go przyciskiem pauzy, sprawdzić pokrywę, skasować stare wydruki przyciskiem anulowania i kiedy winny jest panel.',
+      kadr: '/wideo/zd621d-pauza.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, pauza (0:52).',
+      krotko: 'Zebra ZD621d: pauza',
+    },
+    {
+      youtubeId: 'qRGe6oXtdb0',
+      tytul: 'Zebra ZD621t nie drukuje, druga dioda świeci na żółto: pauza',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t nie drukuje, a druga dioda świeci na żółto: druk jest zatrzymany. Jak wznowić go przyciskiem pauzy, sprawdzić pokrywę, skasować stare wydruki przyciskiem anulowania i kiedy winny jest panel.',
+      kadr: '/wideo/zd621t-pauza.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, pauza (0:52).',
+      krotko: 'Zebra ZD621t: pauza',
+    },
+    {
+      youtubeId: 'LYwVHzXxoqs',
+      tytul: 'Zebra ZD620d nie włącza się, żadna dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d nie włącza się i nie świeci żadna dioda. Oba kable zasilacza, zielona dioda na zasilaczu, podłączenie prosto do ściany, właściwy zasilacz i drukarka na podstawie z akumulatorem.',
+      kadr: '/wideo/zd620d-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, nie włącza się (0:54).',
+      krotko: 'Zebra ZD620d: nie włącza się',
+    },
+    {
+      youtubeId: 'r44ByYbSqWY',
+      tytul: 'Zebra ZD620t nie włącza się, żadna dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t nie włącza się i nie świeci żadna dioda. Oba kable zasilacza, zielona dioda na zasilaczu, podłączenie prosto do ściany, właściwy zasilacz i drukarka na podstawie z akumulatorem.',
+      kadr: '/wideo/zd620t-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, nie włącza się (0:54).',
+      krotko: 'Zebra ZD620t: nie włącza się',
+    },
+    {
+      youtubeId: 'qo4MJ8_wiX0',
+      tytul: 'Zebra ZD621d nie włącza się, żadna dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d nie włącza się i nie świeci żadna dioda. Oba kable zasilacza, zielona dioda na zasilaczu, podłączenie prosto do ściany, właściwy zasilacz i drukarka na podstawie z akumulatorem.',
+      kadr: '/wideo/zd621d-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, nie włącza się (0:54).',
+      krotko: 'Zebra ZD621d: nie włącza się',
+    },
+    {
+      youtubeId: 'yfXRHKeb4KM',
+      tytul: 'Zebra ZD621t nie włącza się, żadna dioda nie świeci: co sprawdzić',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t nie włącza się i nie świeci żadna dioda. Oba kable zasilacza, zielona dioda na zasilaczu, podłączenie prosto do ściany, właściwy zasilacz i drukarka na podstawie z akumulatorem.',
+      kadr: '/wideo/zd621t-nie-wlacza-sie.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, nie włącza się (0:54).',
+      krotko: 'Zebra ZD621t: nie włącza się',
+    },
+    {
+      youtubeId: 'fPTUgD3wouc',
+      tytul: 'Zebra ZD620d zawiesza się przy starcie, wszystkie diody świecą',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d zawiesza się przy starcie: świecą wszystkie diody i nie gasną. Jak ją wyłączyć i uruchomić ponownie, przywrócić ustawienia fabryczne, zrobić kalibrację i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd620d-zawieszona.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, zawiesza się przy starcie (1:00).',
+      krotko: 'Zebra ZD620d: zawiesza się przy starcie',
+    },
+    {
+      youtubeId: 'f4cKxdj2WRA',
+      tytul: 'Zebra ZD620t zawiesza się przy starcie, wszystkie diody świecą',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t zawiesza się przy starcie: świecą wszystkie diody i nie gasną. Jak ją wyłączyć i uruchomić ponownie, przywrócić ustawienia fabryczne, zrobić kalibrację i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd620t-zawieszona.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, zawiesza się przy starcie (1:00).',
+      krotko: 'Zebra ZD620t: zawiesza się przy starcie',
+    },
+    {
+      youtubeId: 'ZuKyuxN8mo0',
+      tytul: 'Zebra ZD621d zawiesza się przy starcie, wszystkie diody świecą',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d zawiesza się przy starcie: świecą wszystkie diody i nie gasną. Jak ją wyłączyć i uruchomić ponownie, przywrócić ustawienia fabryczne, zrobić kalibrację i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd621d-zawieszona.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, zawiesza się przy starcie (1:00).',
+      krotko: 'Zebra ZD621d: zawiesza się przy starcie',
+    },
+    {
+      youtubeId: 'eNzhWx8vXsA',
+      tytul: 'Zebra ZD621t zawiesza się przy starcie, wszystkie diody świecą',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t zawiesza się przy starcie: świecą wszystkie diody i nie gasną. Jak ją wyłączyć i uruchomić ponownie, przywrócić ustawienia fabryczne, zrobić kalibrację i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd621t-zawieszona.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, zawiesza się przy starcie (1:00).',
+      krotko: 'Zebra ZD621t: zawiesza się przy starcie',
+    },
+    {
+      youtubeId: 'Vd8hCSGFBNU',
+      tytul: 'Zebra ZD620d: akumulator świeci na czerwono i nie ładuje się',
+      opis: 'Animowany poradnik serwis-zebry.pl: Akumulator w Zebrze ZD620d świeci na czerwono i się nie ładuje. Co znaczą kolory jego diody, gdzie podłączyć zasilacz, dlaczego ładowanie rusza dopiero poniżej 90% i kiedy akumulator trzeba wymienić.',
+      kadr: '/wideo/zd620d-akumulator-nie-laduje.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, akumulator nie ładuje się (1:00).',
+      krotko: 'Zebra ZD620d: akumulator nie ładuje się',
+    },
+    {
+      youtubeId: 'lUHTPR1G1SU',
+      tytul: 'Zebra ZD620t: akumulator świeci na czerwono i nie ładuje się',
+      opis: 'Animowany poradnik serwis-zebry.pl: Akumulator w Zebrze ZD620t świeci na czerwono i się nie ładuje. Co znaczą kolory jego diody, gdzie podłączyć zasilacz, dlaczego ładowanie rusza dopiero poniżej 90% i kiedy akumulator trzeba wymienić.',
+      kadr: '/wideo/zd620t-akumulator-nie-laduje.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, akumulator nie ładuje się (1:00).',
+      krotko: 'Zebra ZD620t: akumulator nie ładuje się',
+    },
+    {
+      youtubeId: 'wyyd7zHoSd4',
+      tytul: 'Zebra ZD621d: akumulator świeci na czerwono i nie ładuje się',
+      opis: 'Animowany poradnik serwis-zebry.pl: Akumulator w Zebrze ZD621d świeci na czerwono i się nie ładuje. Co znaczą kolory jego diody, gdzie podłączyć zasilacz, dlaczego ładowanie rusza dopiero poniżej 90% i kiedy akumulator trzeba wymienić.',
+      kadr: '/wideo/zd621d-akumulator-nie-laduje.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, akumulator nie ładuje się (1:00).',
+      krotko: 'Zebra ZD621d: akumulator nie ładuje się',
+    },
+    {
+      youtubeId: 'q-BlHkSl-xE',
+      tytul: 'Zebra ZD621t: akumulator świeci na czerwono i nie ładuje się',
+      opis: 'Animowany poradnik serwis-zebry.pl: Akumulator w Zebrze ZD621t świeci na czerwono i się nie ładuje. Co znaczą kolory jego diody, gdzie podłączyć zasilacz, dlaczego ładowanie rusza dopiero poniżej 90% i kiedy akumulator trzeba wymienić.',
+      kadr: '/wideo/zd621t-akumulator-nie-laduje.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, akumulator nie ładuje się (1:00).',
+      krotko: 'Zebra ZD621t: akumulator nie ładuje się',
+    },
+    {
+      youtubeId: 'OTJqCR5TjAU',
+      tytul: 'Zebra ZD621d: ekran dotykowy nie reaguje, kalibracja ekranu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Ekran dotykowy w Zebrze ZD621d nie reaguje albo reaguje obok palca. Jak go wyczyścić, uruchomić drukarkę ponownie, zrobić kalibrację ekranu i dlaczego na czas naprawy można dalej drukować.',
+      kadr: '/wideo/zd621d-ekran-nie-reaguje.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, ekran dotykowy nie reaguje (0:52).',
+      krotko: 'Zebra ZD621d: ekran dotykowy nie reaguje',
+    },
+    {
+      youtubeId: 'vTfNMJvrr94',
+      tytul: 'Zebra ZD621t: ekran dotykowy nie reaguje, kalibracja ekranu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Ekran dotykowy w Zebrze ZD621t nie reaguje albo reaguje obok palca. Jak go wyczyścić, uruchomić drukarkę ponownie, zrobić kalibrację ekranu i dlaczego na czas naprawy można dalej drukować.',
+      kadr: '/wideo/zd621t-ekran-nie-reaguje.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, ekran dotykowy nie reaguje (0:52).',
+      krotko: 'Zebra ZD621t: ekran dotykowy nie reaguje',
+    },
+    {
+      youtubeId: '8N_UDAQlgV4',
+      tytul: 'Zebra ZD621d: hasło na ekranie, hasło fabryczne i zmiana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Ekran w Zebrze ZD621d pyta o hasło, którego nikt nie zna. Kiedy działa fabryczne 1234, co się zmieniło w drukarkach kupionych po 1 sierpnia 2025 roku, gdzie ustawić nowe hasło i czym jest tryb chroniony.',
+      kadr: '/wideo/zd621d-haslo-panelu.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, ekran pyta o hasło (0:54).',
+      krotko: 'Zebra ZD621d: ekran pyta o hasło',
+    },
+    {
+      youtubeId: 'rezRNljvbWI',
+      tytul: 'Zebra ZD621t: hasło na ekranie, hasło fabryczne i zmiana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Ekran w Zebrze ZD621t pyta o hasło, którego nikt nie zna. Kiedy działa fabryczne 1234, co się zmieniło w drukarkach kupionych po 1 sierpnia 2025 roku, gdzie ustawić nowe hasło i czym jest tryb chroniony.',
+      kadr: '/wideo/zd621t-haslo-panelu.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, ekran pyta o hasło (0:54).',
+      krotko: 'Zebra ZD621t: ekran pyta o hasło',
+    },
+    {
+      youtubeId: 'SeV1oCZ2B_w',
+      tytul: 'Zebra ZD620d nie drukuje, chociaż etykieta została wysłana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer wysłał etykietę, a Zebra ZD620d nic nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po trzeciej diodzie, czy dane docierają, i wybrać w sterowniku właściwy port oraz wersję ZPL.',
+      kadr: '/wideo/zd620d-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, nie drukuje wysłanej etykiety (0:56).',
+      krotko: 'Zebra ZD620d: nie drukuje wysłanej etykiety',
+    },
+    {
+      youtubeId: 'GpDlUqEnIa0',
+      tytul: 'Zebra ZD620t nie drukuje, chociaż etykieta została wysłana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer wysłał etykietę, a Zebra ZD620t nic nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po trzeciej diodzie, czy dane docierają, i wybrać w sterowniku właściwy port oraz wersję ZPL.',
+      kadr: '/wideo/zd620t-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, nie drukuje wysłanej etykiety (0:56).',
+      krotko: 'Zebra ZD620t: nie drukuje wysłanej etykiety',
+    },
+    {
+      youtubeId: 'dwmK7EEnq9U',
+      tytul: 'Zebra ZD621d nie drukuje, chociaż etykieta została wysłana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer wysłał etykietę, a Zebra ZD621d nic nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po trzeciej diodzie, czy dane docierają, i wybrać w sterowniku właściwy port oraz wersję ZPL.',
+      kadr: '/wideo/zd621d-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, nie drukuje wysłanej etykiety (0:56).',
+      krotko: 'Zebra ZD621d: nie drukuje wysłanej etykiety',
+    },
+    {
+      youtubeId: 'wHmTLHgqiuQ',
+      tytul: 'Zebra ZD621t nie drukuje, chociaż etykieta została wysłana',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer wysłał etykietę, a Zebra ZD621t nic nie drukuje. Jak wydrukować etykietę z ustawieniami, sprawdzić po trzeciej diodzie, czy dane docierają, i wybrać w sterowniku właściwy port oraz wersję ZPL.',
+      kadr: '/wideo/zd621t-nic-nie-drukuje.jpg',
+      czas: 'PT56S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, nie drukuje wysłanej etykiety (0:56).',
+      krotko: 'Zebra ZD621t: nie drukuje wysłanej etykiety',
+    },
+    {
+      youtubeId: 'NweK7LKx_Is',
+      tytul: 'Zebra ZD620d gubi ustawienia po wyłączeniu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d po wyłączeniu gubi ustawienia. Jak porównać dwie etykiety z ustawieniami, sprawdzić, czy winny jest program, czy sterownik, przywrócić ustawienia fabryczne i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd620d-nie-zapisuje-ustawien.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, gubi ustawienia po wyłączeniu (1:01).',
+      krotko: 'Zebra ZD620d: gubi ustawienia po wyłączeniu',
+    },
+    {
+      youtubeId: 'LiE0hoVK4XU',
+      tytul: 'Zebra ZD620t gubi ustawienia po wyłączeniu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t po wyłączeniu gubi ustawienia. Jak porównać dwie etykiety z ustawieniami, sprawdzić, czy winny jest program, czy sterownik, przywrócić ustawienia fabryczne i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd620t-nie-zapisuje-ustawien.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, gubi ustawienia po wyłączeniu (1:01).',
+      krotko: 'Zebra ZD620t: gubi ustawienia po wyłączeniu',
+    },
+    {
+      youtubeId: 'PVCncgLshcs',
+      tytul: 'Zebra ZD621d gubi ustawienia po wyłączeniu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d po wyłączeniu gubi ustawienia. Jak porównać dwie etykiety z ustawieniami, sprawdzić, czy winny jest program, czy sterownik, przywrócić ustawienia fabryczne i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd621d-nie-zapisuje-ustawien.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, gubi ustawienia po wyłączeniu (1:01).',
+      krotko: 'Zebra ZD621d: gubi ustawienia po wyłączeniu',
+    },
+    {
+      youtubeId: 'IE4pXtIIdRk',
+      tytul: 'Komputer nie widzi drukarki Zebra ZD620d przez USB: kabel i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZD620d podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
+      kadr: '/wideo/zd620d-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra ZD620d: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: '4xkR-9Q1PZ4',
+      tytul: 'Komputer nie widzi drukarki Zebra ZD620t przez USB: kabel i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZD620t podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
+      kadr: '/wideo/zd620t-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra ZD620t: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: '8fdI-UTLchs',
+      tytul: 'Komputer nie widzi drukarki Zebra ZD621d przez USB: kabel i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZD621d podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
+      kadr: '/wideo/zd621d-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra ZD621d: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'Cwwh03yIF1U',
+      tytul: 'Zebra ZD620d niewidoczna w sieci: kabel, dioda i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZD620d nie widać w sieci. Co mówi piąta dioda, jak sprawdzić kabel, znaleźć adres na drugiej etykiecie z ustawieniami, włączyć DHCP, ustawić stały adres i dodać drukarkę w komputerze.',
+      kadr: '/wideo/zd620d-brak-sieci.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, nie widać jej w sieci (1:00).',
+      krotko: 'Zebra ZD620d: nie widać jej w sieci',
+    },
+    {
+      youtubeId: 'zxBys_WkYe0',
+      tytul: 'Zebra ZD620t niewidoczna w sieci: kabel, dioda i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZD620t nie widać w sieci. Co mówi piąta dioda, jak sprawdzić kabel, znaleźć adres na drugiej etykiecie z ustawieniami, włączyć DHCP, ustawić stały adres i dodać drukarkę w komputerze.',
+      kadr: '/wideo/zd620t-brak-sieci.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, nie widać jej w sieci (1:00).',
+      krotko: 'Zebra ZD620t: nie widać jej w sieci',
+    },
+    {
+      youtubeId: 'zR9GxFVpxdM',
+      tytul: 'Zebra ZD621d niewidoczna w sieci: kabel, dioda i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZD621d nie widać w sieci. Co mówi piąta dioda, jak sprawdzić kabel, znaleźć adres na drugiej etykiecie z ustawieniami, włączyć DHCP i co zrobić, gdy opcje sieci blokuje hasło trybu chronionego.',
+      kadr: '/wideo/zd621d-brak-sieci.jpg',
+      czas: 'PT1M3S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, nie widać jej w sieci (1:03).',
+      krotko: 'Zebra ZD621d: nie widać jej w sieci',
+    },
+    {
+      youtubeId: 'mF2l7vDkgpk',
+      tytul: 'Zebra ZD620d nie łączy się z Wi-Fi: co pokazuje dioda sieci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, dlaczego potrzebny jest reset sieci i kiedy winna jest karta Wi-Fi.',
+      kadr: '/wideo/zd620d-wifi.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, nie łączy się z Wi-Fi (0:57).',
+      krotko: 'Zebra ZD620d: nie łączy się z Wi-Fi',
+    },
+    {
+      youtubeId: 'upA9eiPtK2U',
+      tytul: 'Zebra ZD620t nie łączy się z Wi-Fi: co pokazuje dioda sieci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, dlaczego potrzebny jest reset sieci i kiedy winna jest karta Wi-Fi.',
+      kadr: '/wideo/zd620t-wifi.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, nie łączy się z Wi-Fi (0:57).',
+      krotko: 'Zebra ZD620t: nie łączy się z Wi-Fi',
+    },
+    {
+      youtubeId: 'NznvFP1BBFc',
+      tytul: 'Zebra ZD621d nie łączy się z Wi-Fi: co pokazuje dioda sieci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, kiedy potrzebne jest hasło trybu chronionego i kiedy winna jest karta Wi-Fi.',
+      kadr: '/wideo/zd621d-wifi.jpg',
+      czas: 'PT1M2S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, nie łączy się z Wi-Fi (1:02).',
+      krotko: 'Zebra ZD621d: nie łączy się z Wi-Fi',
+    },
+    {
+      youtubeId: 'gJytbnwMGY8',
+      tytul: 'Zebra ZD620d drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d drukuje za jasno i kody ledwo widać. Jak wyczyścić głowicę alkoholem izopropylowym, ustawić zaczernienie i prędkość w sterowniku, porównać inną rolkę etykiet i kiedy głowica jest zużyta.',
+      kadr: '/wideo/zd620d-blady-wydruk.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, blady wydruk (0:50).',
+      krotko: 'Zebra ZD620d: blady wydruk',
+    },
+    {
+      youtubeId: '6aoaJu6CRXo',
+      tytul: 'Zebra ZD620t drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t drukuje za jasno i kody ledwo widać. Jak wyczyścić głowicę alkoholem izopropylowym, ustawić zaczernienie i prędkość w sterowniku, dobrać taśmę do etykiet i kiedy głowica jest zużyta.',
+      kadr: '/wideo/zd620t-blady-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, blady wydruk (0:53).',
+      krotko: 'Zebra ZD620t: blady wydruk',
+    },
+    {
+      youtubeId: 'OsnlIm9nag8',
+      tytul: 'Zebra ZD621d drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d drukuje za jasno i kody ledwo widać. Jak wyczyścić głowicę alkoholem izopropylowym, ustawić zaczernienie i prędkość w sterowniku, porównać inną rolkę etykiet i kiedy głowica jest zużyta.',
+      kadr: '/wideo/zd621d-blady-wydruk.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, blady wydruk (0:50).',
+      krotko: 'Zebra ZD621d: blady wydruk',
+    },
+    {
+      youtubeId: 'T9wl_p2mpuo',
+      tytul: 'Zebra ZD621t drukuje blado: głowica, zaczernienie i prędkość druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t drukuje za jasno i kody ledwo widać. Jak wyczyścić głowicę alkoholem izopropylowym, ustawić zaczernienie i prędkość w sterowniku, dobrać taśmę do etykiet i kiedy głowica jest zużyta.',
+      kadr: '/wideo/zd621t-blady-wydruk.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, blady wydruk (0:53).',
+      krotko: 'Zebra ZD621t: blady wydruk',
+    },
+    {
+      youtubeId: 'VOwSPNTRW0w',
+      tytul: 'Zebra ZD620d: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Białe linie wzdłuż etykiety w Zebrze ZD620d. Jak wyczyścić głowicę i wałek, zrobić test przyciskiem wysuwu i rozpoznać, czy punkt na głowicy jest tylko brudny, czy spalony i trzeba ją wymienić.',
+      kadr: '/wideo/zd620d-biale-linie.jpg',
+      czas: 'PT50S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, białe linie na wydruku (0:50).',
+      krotko: 'Zebra ZD620d: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'UhIpn_cy6YA',
+      tytul: 'Zebra ZD620t: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Białe linie wzdłuż etykiety w Zebrze ZD620t. Jak wyczyścić głowicę i wałek, obejrzeć taśmę barwiącą, zrobić test przyciskiem wysuwu i rozpoznać, czy punkt na głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/zd620t-biale-linie.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, białe linie na wydruku (0:52).',
+      krotko: 'Zebra ZD620t: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'Bau2ilrwlo4',
+      tytul: 'Zebra ZD621d: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Białe linie wzdłuż etykiety w Zebrze ZD621d. Jak wyczyścić głowicę i wałek, zrobić test przyciskiem wysuwu i rozpoznać, czy punkt na głowicy jest tylko brudny, czy spalony i trzeba ją wymienić.',
+      kadr: '/wideo/zd621d-biale-linie.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, białe linie na wydruku (0:51).',
+      krotko: 'Zebra ZD621d: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'VQGYnhGf0lM',
+      tytul: 'Zebra ZD621t: białe linie na wydruku, brudna lub spalona głowica',
+      opis: 'Animowany poradnik serwis-zebry.pl: Białe linie wzdłuż etykiety w Zebrze ZD621t. Jak wyczyścić głowicę i wałek, obejrzeć taśmę barwiącą, zrobić test przyciskiem wysuwu i rozpoznać, czy punkt na głowicy jest brudny, czy spalony.',
+      kadr: '/wideo/zd621t-biale-linie.jpg',
+      czas: 'PT52S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, białe linie na wydruku (0:52).',
+      krotko: 'Zebra ZD621t: białe linie na wydruku',
+    },
+    {
+      youtubeId: 'gxh6VRhXzMI',
+      tytul: 'Zebra ZD620t: marszczy się taśma barwiąca, ukośne kreski na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Taśma barwiąca w Zebrze ZD620t się marszczy i na etykietach są ukośne jasne kreski. Jak ją napiąć górnym pokrętłem, sprawdzić wycięcia i średnicę gilz, założyć taśmę prosto i dobrać jej szerokość.',
+      kadr: '/wideo/zd620t-marszczenie-tasmy.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, marszczy się taśma (0:53).',
+      krotko: 'Zebra ZD620t: marszczy się taśma',
+    },
+    {
+      youtubeId: 'dTczS2zk6y4',
+      tytul: 'Zebra ZD621t: marszczy się taśma barwiąca, ukośne kreski na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Taśma barwiąca w Zebrze ZD621t się marszczy i na etykietach są ukośne jasne kreski. Jak ją napiąć górnym pokrętłem, sprawdzić wycięcia i średnicę gilz, założyć taśmę prosto i dobrać jej szerokość.',
+      kadr: '/wideo/zd621t-marszczenie-tasmy.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, marszczy się taśma (0:53).',
+      krotko: 'Zebra ZD621t: marszczy się taśma',
+    },
+    {
+      youtubeId: 'NQPGEqNOPQ8',
+      tytul: 'Zebra ZD620t: wydruk się rozmazuje, czarne smugi na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Druk z Zebry ZD620t schodzi pod palcem albo zostawia czarne smugi. Jak dobrać taśmę woskową lub żywiczną do etykiet, zmniejszyć prędkość i zaczernienie oraz wyczyścić głowicę i wałek.',
+      kadr: '/wideo/zd620t-wydruk-sie-rozmazuje.jpg',
+      czas: 'PT54S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, wydruk się rozmazuje (0:54).',
+      krotko: 'Zebra ZD620t: wydruk się rozmazuje',
+    },
+    {
+      youtubeId: 'YJWj3CQLYYs',
+      tytul: 'Zebra ZD621t: wydruk się rozmazuje, czarne smugi na etykiecie',
+      opis: 'Animowany poradnik serwis-zebry.pl: Druk z Zebry ZD621t schodzi pod palcem albo zostawia czarne smugi. Jak dobrać taśmę woskową lub żywiczną do etykiet, zmniejszyć prędkość i zaczernienie oraz wyczyścić głowicę i wałek.',
+      kadr: '/wideo/zd621t-wydruk-sie-rozmazuje.jpg',
+      czas: 'PT55S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, wydruk się rozmazuje (0:55).',
+      krotko: 'Zebra ZD621t: wydruk się rozmazuje',
+    },
+    {
+      youtubeId: 'wUPvVDAfHSA',
+      tytul: 'Zebra ZD620d: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry ZD620d. Jak rozpoznać druk za ciemny i za jasny, wydrukować test jakości przyciskiem wysuwu, wpisać poprawkę zaczernienia w sterowniku i zostawić miejsce wokół kodu.',
+      kadr: '/wideo/zd620d-kody-sie-nie-skanuja.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, kody się nie skanują (0:53).',
+      krotko: 'Zebra ZD620d: kody się nie skanują',
+    },
+    {
+      youtubeId: 'RHLVJbZdq2I',
+      tytul: 'Zebra ZD620t: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry ZD620t. Jak rozpoznać druk za ciemny i za jasny, wydrukować test jakości przyciskiem wysuwu, wpisać poprawkę zaczernienia w sterowniku i zostawić miejsce wokół kodu.',
+      kadr: '/wideo/zd620t-kody-sie-nie-skanuja.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, kody się nie skanują (0:53).',
+      krotko: 'Zebra ZD620t: kody się nie skanują',
+    },
+    {
+      youtubeId: 'SK62s0v8CF4',
+      tytul: 'Zebra ZD621d: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry ZD621d. Jak rozpoznać druk za ciemny i za jasny, wydrukować test jakości przyciskiem wysuwu, wpisać poprawkę zaczernienia w sterowniku i zostawić miejsce wokół kodu.',
+      kadr: '/wideo/zd621d-kody-sie-nie-skanuja.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, kody się nie skanują (0:53).',
+      krotko: 'Zebra ZD621d: kody się nie skanują',
+    },
+    {
+      youtubeId: 'A2pm8csLpsw',
+      tytul: 'Zebra ZD621t: kody kreskowe się nie skanują, ustawienie zaczernienia',
+      opis: 'Animowany poradnik serwis-zebry.pl: Skaner nie czyta kodów kreskowych z Zebry ZD621t. Jak rozpoznać druk za ciemny i za jasny, wydrukować test jakości przyciskiem wysuwu, wpisać poprawkę zaczernienia w sterowniku i zostawić miejsce wokół kodu.',
+      kadr: '/wideo/zd621t-kody-sie-nie-skanuja.jpg',
+      czas: 'PT53S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, kody się nie skanują (0:53).',
+      krotko: 'Zebra ZD621t: kody się nie skanują',
+    },
+    {
+      youtubeId: 'bUDsmONjzoY',
+      tytul: 'Zebra ZD620d drukuje puste etykiety: etykiety termiczne i próba paznokciem',
+      opis: 'Animowany poradnik serwis-zebry.pl: Z Zebry ZD620d wychodzą puste etykiety. Jak paznokciem sprawdzić, czy etykiety są termiczne, ułożyć je stroną do druku w stronę głowicy, wyczyścić głowicę i wydrukować etykietę z ustawieniami.',
+      kadr: '/wideo/zd620d-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, puste etykiety (0:57).',
+      krotko: 'Zebra ZD620d: puste etykiety',
+    },
+    {
+      youtubeId: '752LucwFk9w',
+      tytul: 'Zebra ZD620t drukuje puste etykiety: taśma barwiąca i rodzaj druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Z Zebry ZD620t wychodzą puste etykiety. Jak sprawdzić taśmę barwiącą i jej stronę z farbą, ustawić w sterowniku druk termotransferowy albo termiczny i wydrukować na próbę etykietę z ustawieniami.',
+      kadr: '/wideo/zd620t-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, puste etykiety (0:57).',
+      krotko: 'Zebra ZD620t: puste etykiety',
+    },
+    {
+      youtubeId: '2t5nbIlvypo',
+      tytul: 'Zebra ZD621d drukuje puste etykiety: etykiety termiczne i próba paznokciem',
+      opis: 'Animowany poradnik serwis-zebry.pl: Z Zebry ZD621d wychodzą puste etykiety. Jak paznokciem sprawdzić, czy etykiety są termiczne, ułożyć je stroną do druku w stronę głowicy, wyczyścić głowicę i wydrukować etykietę z ustawieniami.',
+      kadr: '/wideo/zd621d-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, puste etykiety (0:57).',
+      krotko: 'Zebra ZD621d: puste etykiety',
+    },
+    {
+      youtubeId: 'vylvgnlvSHk',
+      tytul: 'Zebra ZD621t drukuje puste etykiety: taśma barwiąca i rodzaj druku',
+      opis: 'Animowany poradnik serwis-zebry.pl: Z Zebry ZD621t wychodzą puste etykiety. Jak sprawdzić taśmę barwiącą i jej stronę z farbą, ustawić w sterowniku druk termotransferowy albo termiczny i wydrukować na próbę etykietę z ustawieniami.',
+      kadr: '/wideo/zd621t-puste-etykiety.jpg',
+      czas: 'PT57S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, puste etykiety (0:57).',
+      krotko: 'Zebra ZD621t: puste etykiety',
+    },
+    {
+      youtubeId: 'NbgOHv9S9aU',
+      tytul: 'Zebra ZD620d pomija co drugą etykietę: czujnik i kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d zostawia pustą co drugą etykietę. Jak ustawić żółty czujnik na środku, zrobić kalibrację przyciskami pauzy i anulowania oraz wpisać w sterowniku etykiety z przerwami i właściwą wysokość.',
+      kadr: '/wideo/zd620d-co-druga-etykieta.jpg',
+      czas: 'PT47S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, pomija co drugą etykietę (0:47).',
+      krotko: 'Zebra ZD620d: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: 'Rb-Rsg3uEu0',
+      tytul: 'Zebra ZD620t pomija co drugą etykietę: czujnik i kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t zostawia pustą co drugą etykietę. Jak ustawić żółty czujnik na środku, zrobić kalibrację przyciskami pauzy i anulowania oraz wpisać w sterowniku etykiety z przerwami i właściwą wysokość.',
+      kadr: '/wideo/zd620t-co-druga-etykieta.jpg',
+      czas: 'PT47S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, pomija co drugą etykietę (0:47).',
+      krotko: 'Zebra ZD620t: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: 'IqFnzVWPYF4',
+      tytul: 'Zebra ZD621d pomija co drugą etykietę: czujnik i kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d zostawia pustą co drugą etykietę. Jak ustawić żółty czujnik na środku, zrobić kalibrację przyciskami pauzy i anulowania oraz wpisać w sterowniku etykiety z przerwami i właściwą wysokość.',
+      kadr: '/wideo/zd621d-co-druga-etykieta.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, pomija co drugą etykietę (0:48).',
+      krotko: 'Zebra ZD621d: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: 'PpuA3qt8-Qg',
+      tytul: 'Zebra ZD621t pomija co drugą etykietę: czujnik i kalibracja',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t zostawia pustą co drugą etykietę. Jak ustawić żółty czujnik na środku, zrobić kalibrację przyciskami pauzy i anulowania oraz wpisać w sterowniku etykiety z przerwami i właściwą wysokość.',
+      kadr: '/wideo/zd621t-co-druga-etykieta.jpg',
+      czas: 'PT48S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, pomija co drugą etykietę (0:48).',
+      krotko: 'Zebra ZD621t: pomija co drugą etykietę',
+    },
+    {
+      youtubeId: 'hbKh8jtlm8E',
+      tytul: 'Zebra ZD620d: wydruk przesuwa się na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d drukuje z przesunięciem i tekst wchodzi na następną etykietę. Jak dosunąć prowadnice, ustawić czujnik, wyczyścić wałek, zrobić kalibrację i sprawdzić rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/zd620d-przesuniety-wydruk.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, przesunięty wydruk (0:51).',
+      krotko: 'Zebra ZD620d: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'gUFkllfoxOQ',
+      tytul: 'Zebra ZD620t: wydruk przesuwa się na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t drukuje z przesunięciem i tekst wchodzi na następną etykietę. Jak dosunąć prowadnice, ustawić czujnik, wyczyścić wałek, zrobić kalibrację i sprawdzić rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/zd620t-przesuniety-wydruk.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, przesunięty wydruk (0:51).',
+      krotko: 'Zebra ZD620t: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'G8Syh3dtUeY',
+      tytul: 'Zebra ZD621d: wydruk przesuwa się na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d drukuje z przesunięciem i tekst wchodzi na następną etykietę. Jak dosunąć prowadnice, ustawić czujnik, wyczyścić wałek, zrobić kalibrację i sprawdzić rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/zd621d-przesuniety-wydruk.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, przesunięty wydruk (0:51).',
+      krotko: 'Zebra ZD621d: przesunięty wydruk',
+    },
+    {
+      youtubeId: '8jQbg_jrUnM',
+      tytul: 'Zebra ZD621t: wydruk przesuwa się na następną etykietę',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t drukuje z przesunięciem i tekst wchodzi na następną etykietę. Jak dosunąć prowadnice, ustawić czujnik, wyczyścić wałek, zrobić kalibrację i sprawdzić rozmiar etykiety w sterowniku.',
+      kadr: '/wideo/zd621t-przesuniety-wydruk.jpg',
+      czas: 'PT51S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, przesunięty wydruk (0:51).',
+      krotko: 'Zebra ZD621t: przesunięty wydruk',
+    },
+    {
+      youtubeId: 'zaYLr1skIZQ',
+      tytul: 'Zebra ZD620d nie odkleja etykiet: jak przewlec podkład przez odklejak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d z odklejakiem nie oddziela etykiet od podkładu. Jak ustawić odklejanie w sterowniku, otworzyć drzwiczki złotym zatrzaskiem, przeprowadzić i napiąć podkład oraz wyczyścić krawędź i czujnik.',
+      kadr: '/wideo/zd620d-nie-odkleja-etykiet.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620d, nie odkleja etykiet (0:58).',
+      krotko: 'Zebra ZD620d: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'vON9cyqJ0OA',
+      tytul: 'Zebra ZD620t nie odkleja etykiet: jak przewlec podkład przez odklejak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620t z odklejakiem nie oddziela etykiet od podkładu. Jak ustawić odklejanie w sterowniku, otworzyć drzwiczki złotym zatrzaskiem, przeprowadzić i napiąć podkład oraz wyczyścić krawędź i czujnik.',
+      kadr: '/wideo/zd620t-nie-odkleja-etykiet.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD620t, nie odkleja etykiet (0:58).',
+      krotko: 'Zebra ZD620t: nie odkleja etykiet',
+    },
+    {
+      youtubeId: 'c-BlUOP4ja8',
+      tytul: 'Zebra ZD621d nie odkleja etykiet: jak przewlec podkład przez odklejak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621d z odklejakiem nie oddziela etykiet od podkładu. Jak ustawić odklejanie w sterowniku, otworzyć drzwiczki złotym zatrzaskiem, przeprowadzić i napiąć podkład oraz wyczyścić krawędź i czujnik.',
+      kadr: '/wideo/zd621d-nie-odkleja-etykiet.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-30T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621d, nie odkleja etykiet (0:58).',
+      krotko: 'Zebra ZD621d: nie odkleja etykiet',
+    },
+    ],
+    filmyWKafelkach: true, // od dwóch do czterech filmów pod usterką: ZD620d, ZD620t, ZD621d, ZD621t
     content: `
-> **🎯 Szybka odpowiedź:** **Zebra ZD620** i **ZD621** to drukarki premium klasy desktop z wyświetlaczem dotykowym i Link-OS. Najczęstsze problemy: **MEDIA OUT** (kalibracja SmartCal), **PRINTHEAD OVER TEMP** (przegrzanie), **CUT ERROR** (zablokowana gilotyna). Koszt naprawy: od **100 zł** (czyszczenie) do **1140 zł** (głowica 300dpi). **Diagnostyka jest w cenie naprawy**, a przy rezygnacji z naprawy kosztuje 99 zł netto. [Zgłoś naprawę →](/zgloszenie)
+> **🎯 Szybka odpowiedź:** Drukarka **Zebra ZD620** lub **ZD621** nie drukuje? Spójrz na pięć diod na panelu. **Pierwsza i czwarta świecą na czerwono**: brak etykiet (MEDIA OUT). **Pierwsza świeci na czerwono, a czwarta miga**: brak taśmy barwiącej (RIBBON OUT). **Pierwsza świeci na czerwono, a druga na żółto**: otwarta głowica (HEAD OPEN). **Tylko pierwsza świeci na żółto**: głowica jest za gorąca i drukarka ruszy sama. Etykiety są w środku, a błąd zostaje? Zrób kalibrację: przytrzymaj przyciski **pauzy (PAUSE)** i **anulowania (CANCEL)** przez **2 sekundy**. Koszt naprawy: od 100 zł (czyszczenie) do 1140 zł (wymiana głowicy 300 dpi) netto. Nie pomogło? [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz).
 
-## TL;DR - Serwis ZD620/ZD621 w pigułce
+**Zebra ZD620 i ZD621** to biurkowe drukarki etykiet z najwyższej serii ZD600. Mają **pięć diod i cztery przyciski**, a ekran jest w nich opcją. Ten poradnik opisuje 29 usterek krok po kroku. Jako [autoryzowany serwis drukarek Zebra](/serwis-drukarek-zebra) naprawiamy oba modele, także wersję ZD621R z kodowaniem RFID.
 
-| Alert / Problem | Przyczyna | Sam naprawisz? | Koszt serwisu |
-|-----------------|-----------|----------------|---------------|
-| MEDIA OUT | Brak/niewykryte etykiety | ✅ SmartCal | Zrobisz sam |
-| RIBBON OUT | Brak/koniec ribbona | ✅ Wymień ribbon | Zrobisz sam |
-| RIBBON IN | Ribbon w trybie DT | ✅ Usuń ribbon | Zrobisz sam |
-| HEAD OPEN | Otwarta pokrywa | ✅ Zamknij | Zrobisz sam |
-| PRINTHEAD OVER TEMP | Przegrzanie głowicy | ✅ Poczekaj | Zrobisz sam |
-| PRINTHEAD UNDER TEMP | Za zimna głowica | ✅ Rozgrzej | Zrobisz sam |
-| PRINTHEAD SHUTDOWN | Awaria głowicy | ❌ Serwis | 570-1140 zł |
-| CUT ERROR | Zablokowana gilotyna | ❌ Serwis | 200-400 zł |
-| OUT OF MEMORY | Pełna pamięć | ✅/❌ | 0-150 zł |
-| Blady wydruk | Brudna/zużyta głowica | ✅/❌ | 0-1140 zł |
-| Białe pionowe linie | Uszkodzona głowica | ❌ Serwis | 570-1140 zł |
+**Filmy** są pod każdą usterką, osobno dla każdego modelu, bo część czynności i komunikatów się różni. Litera **d** oznacza druk termiczny bez taśmy, litera **t** druk z taśmą barwiącą (kalką, ribbonem). W filmach ZD620 ma ekran obsługiwany przyciskami, a ZD621 ekran dotykowy. Drukarka bez ekranu pokazuje to samo diodami. Wszystkie filmy znajdziesz też na playlistach [Zebra ZD620d](https://www.youtube.com/playlist?list=PLA5o66MnDsqY), [Zebra ZD620t](https://www.youtube.com/playlist?list=PLLAMBNvOH_4k), [Zebra ZD621d](https://www.youtube.com/playlist?list=PLBM14JKcsp80) i [Zebra ZD621t](https://www.youtube.com/playlist?list=PLT_eU40fGWbA).
+
+## TL;DR - Serwis Zebra ZD620/ZD621
+
+| Parametr | Wartość |
+|----------|---------|
+| **Najczęstsze błędy** | Brak etykiet (MEDIA OUT), brak taśmy (RIBBON OUT), otwarta głowica (HEAD OPEN) |
+| **Kalibracja SmartCal** | Przytrzymaj PAUSE i CANCEL przez 2 sekundy |
+| **Raport konfiguracji** | Przytrzymaj FEED i CANCEL przez 2 sekundy |
+| **Ustawienia fabryczne** | Wyłącz drukarkę, przytrzymaj PAUSE i FEED i włącz ją |
+| **Czyszczenie głowicy** | Przy każdej nowej rolce etykiet, najrzadziej co pięć rolek |
+| **Wymiana głowicy 203 dpi** | 570-600 zł netto (część + usługa) |
+| **Wymiana głowicy 300 dpi** | 1110-1140 zł netto (część + usługa) |
+| **[Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe)** | 150-200 zł netto |
+| **Diagnostyka** | w cenie naprawy* |
+
+*Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
 
 ---
 
-## Zebra ZD620 vs ZD621 - różnice
+## Spis usterek
 
-**ZD620** (2018) i **ZD621** (2020-2021) to premium drukarki desktop z rodziny Link-OS. ZD621 to bezpośredni następca ZD620 z ulepszeniami.
+Diody liczymy od pierwszej: 1 stan (STATUS), 2 pauza (PAUSE), 3 dane (DATA), 4 etykiety i taśma (SUPPLIES), 5 sieć (NETWORK).
+
+| Co widzisz | Usterka |
+|------------|---------|
+| 🔴 Pierwsza i czwarta świecą na czerwono | [Brak etykiet (MEDIA OUT)](#brak-etykiet-media-out-chociaz-rolka-jest-w-srodku) |
+| 🔴 Pierwsza świeci na czerwono, czwarta miga | [Brak taśmy barwiącej (RIBBON OUT)](#brak-tasmy-barwiacej-ribbon-out-w-zd620t-i-zd621t) |
+| 🔴🟡 Pierwsza świeci na czerwono, druga na żółto | [Otwarta głowica (HEAD OPEN)](#otwarta-glowica-head-open-chociaz-pokrywa-jest-zamknieta) |
+| 🟡 Tylko pierwsza świeci na żółto | [Przegrzana głowica (PRINTHEAD OVER TEMP)](#przegrzana-glowica-printhead-over-temp) |
+| 🟡 Pierwsza miga na żółto | [Za zimna głowica (PRINTHEAD UNDER TEMP)](#za-zimna-glowica-printhead-under-temp) |
+| 🔴🔴 Pierwsza i druga migają na czerwono | [Awaria głowicy (PRINTHEAD SHUTDOWN)](#awaria-glowicy-printhead-shutdown) |
+| 🔴🔴🔴 Trzy świecą na czerwono albo miga sama pierwsza | [Czerwona dioda po wymianie głowicy](#czerwona-dioda-po-wymianie-glowicy) |
+| 🔴 Tylko pierwsza świeci na czerwono, drukarka ma obcinak | [Zacięty obcinak (CUT ERROR)](#zaciety-obcinak-cut-error) |
+| 🟡🟡 Pierwsza świeci na żółto, trzecia miga | [Brak pamięci (OUT OF MEMORY)](#brak-pamieci-out-of-memory) |
+| 🟡 Druga świeci na żółto | [Pauza](#pauza-druga-dioda-swieci-na-zolto) |
+| Żadna dioda nie świeci | [Drukarka się nie włącza](#nie-wlacza-sie-zadna-dioda-nie-swieci) |
+| Wszystkie diody świecą i nie gasną | [Zawiesza się przy starcie](#zawiesza-sie-przy-starcie-wszystkie-diody-swieca) |
+| 🔴 Czerwona dioda na akumulatorze | [Akumulator się nie ładuje](#akumulator-nie-laduje-sie) |
+| Ekran nie reaguje na palec | [Ekran dotykowy w ZD621](#ekran-dotykowy-nie-reaguje-zd621) |
+| Ekran pyta o hasło | [Hasło w ZD621](#haslo-na-ekranie-zd621) |
+| Etykieta wysłana, nic nie wychodzi | [Nie drukuje](#nie-drukuje-chociaz-etykieta-zostala-wyslana) |
+| Ustawienia znikają | [Gubi ustawienia po wyłączeniu](#gubi-ustawienia-po-wylaczeniu) |
+| Nie ma jej na liście w komputerze | [Komputer nie widzi drukarki przez USB](#komputer-nie-widzi-drukarki-przez-usb) |
+| Nie działa przez kabel sieciowy | [Drukarki nie widać w sieci](#drukarki-nie-widac-w-sieci) |
+| Nie działa przez Wi-Fi | [Brak połączenia z Wi-Fi](#brak-polaczenia-z-wi-fi) |
+| Wydruk jest za jasny | [Blady wydruk](#blady-wydruk) |
+| Jasne kreski wzdłuż etykiety | [Białe linie](#biale-linie-na-wydruku) |
+| Ukośne jasne kreski | [Marszczy się taśma barwiąca](#marszczy-sie-tasma-barwiaca-w-zd620t-i-zd621t) |
+| Druk schodzi pod palcem | [Rozmazany wydruk i czarne smugi](#rozmazany-wydruk-i-czarne-smugi-w-zd620t-i-zd621t) |
+| Skaner nie czyta kodów | [Kody kreskowe się nie skanują](#kody-kreskowe-sie-nie-skanuja) |
+| Etykiety wychodzą puste | [Puste etykiety](#puste-etykiety) |
+| Co druga etykieta jest pusta | [Pomija co drugą etykietę](#pomija-co-druga-etykiete) |
+| Tekst wchodzi na następną etykietę | [Przesunięty wydruk](#przesuniety-wydruk) |
+| Etykieta zostaje na podkładzie | [Nie odkleja etykiet](#nie-odkleja-etykiet-od-podkladu) |
+
+---
+
+## Modele ZD620 i ZD621
+
+| Model | Typ druku | Etykieta z podkładem | Filmy w tym wpisie |
+|-------|-----------|----------------------|--------------------|
+| **ZD620d** | Termiczny, bez taśmy | do 108 mm | 24 |
+| **ZD620t** | Z taśmą barwiącą i termiczny | do 118 mm | 27 |
+| **ZD621d** | Termiczny, bez taśmy | do 108 mm | 26 |
+| **ZD621t** | Z taśmą barwiącą i termiczny | do 118 mm | 24 |
+
+Wszystkie cztery drukują na szerokości **104 mm** przy 203 dpi i **108 mm** przy 300 dpi. Prędkość wynosi do 203 mm/s przy 203 dpi i do 152 mm/s przy 300 dpi. Rolka etykiet może mieć najwyżej **12,7 cm** średnicy. W standardzie są gniazda USB, USB Host, RS-232 i sieciowe Ethernet.
+
+### Czym różnią się ZD620 i ZD621
 
 | Cecha | ZD620 | ZD621 |
 |-------|-------|-------|
-| **Rok wprowadzenia** | 2018 | 2020/2021 |
-| **Wyświetlacz dotykowy** | Opcjonalnie | Standardowo (CTD) |
-| **WiFi** | 802.11ac | **802.11ax (WiFi 6)** |
-| **Bluetooth** | 4.1 | **5.0 LE** |
-| **Wersja RFID** | Brak | **ZD621R** ✅ |
-| **Link-OS** | Tak | Tak (nowsza wersja) |
-| **Prędkość 203dpi** | do 203 mm/s | do 203 mm/s |
-| **Prędkość 300dpi** | do 152 mm/s | do 152 mm/s |
-| **Max szerokość DT** | 108 mm (4.25") | 108 mm (4.25") |
-| **Max szerokość TT** | 118 mm (4.65") | 118 mm (4.65") |
-| **Kompatybilność głowic** | ✅ | ✅ Te same |
-| **USB Host** | Tak | Tak |
-| **RTC (zegar)** | Tak | Tak (bateria 10 lat) |
+| **Ekran** | Opcja: kolorowy, bez dotyku, obsługa przyciskami | Opcja: dotykowy 4,3 cala. Standard tylko w wersji medycznej i RFID |
+| **Wi-Fi** | Opcja, tylko fabrycznie: 802.11ac | Opcja, fabrycznie albo jako zestaw do dołożenia: 802.11ac, w nowszych sztukach 802.11ax (Wi-Fi 6) |
+| **Bluetooth razem z Wi-Fi** | 4.1 | 4.1 lub 4.2, w nowszych sztukach 5.3 |
+| **300 dpi** | Fabrycznie albo jako zestaw | Tylko fabrycznie |
+| **Głowica** | Własny numer części | Własny numer części, inny niż w ZD620 |
+| **Odklejak i obcinak** | Nie pasują do ZD621 | Nie pasują do ZD620 |
+| **Zasilacz** | Własny | Własny, zasilacza z ZD620 nie należy używać |
+| **Akumulator i jego podstawa** | Takie same jak w ZD621 | Takie same jak w ZD620 |
+| **Wersja RFID** | Brak | ZD621R |
+| **Status u Zebry** | Wycofana: koniec sprzedaży 30.09.2021, koniec wsparcia w Europie 29.11.2024 | Następca ZD620 |
 
-### Warianty modeli ZD621
+> **💡 A kaseta z taśmą?** ZD620 i ZD621 jej nie mają. Taśma jest na rolce, 74 albo 300 metrów. Kaseta oraz komunikaty RIBBON IN i RIBBON LOW dotyczą modeli ZD420c i ZD421c.
 
-| Model | Typ | Opis |
-|-------|-----|------|
-| **ZD621d** | Direct Thermal | Druk termiczny bezpośredni |
-| **ZD621t** | Thermal Transfer | Druk z taśmą transferową |
-| **ZD621R** | RFID Transfer | Z kodowaniem RFID UHF |
+### Wersja ZD621R z kodowaniem RFID
+
+ZD621R drukuje etykiety i zapisuje dane w tagach RFID UHF. Ekran dotykowy ma w standardzie. Osobnych filmów o niej nie ma, ale diody, przyciski i ekran działają tak samo jak w ZD621t.
 
 ---
 
-## Alerty i błędy ZD620/ZD621
+## Znaczenie diod i komunikatów na ekranie
 
-Drukarki ZD620/ZD621 wyświetlają alerty na **wyświetlaczu dotykowym** (CTD) lub sygnalizują **diodami LED** (modele 3-przyciskowe).
+Pięć diod mają wszystkie drukarki, także te z ekranem. Napisy na ekranie ZD620 i ZD621 trochę się różnią, dlatego w tabeli są obie wersje.
 
-### Alert: PRINTHEAD OPEN (Otwarta głowica)
+| Diody | Napis na ekranie | Co to znaczy | Co zrobić |
+|-------|------------------|--------------|-----------|
+| 🟢 Pierwsza świeci na zielono | Printer Ready (ZD620) | Drukarka gotowa | Nic |
+| 🟢 Trzecia miga na zielono | - | Odbiera dane | Poczekaj |
+| 🟡 Druga świeci na żółto | - | Pauza | Naciśnij przycisk pauzy |
+| 🔴 Pierwsza i czwarta świecą na czerwono | Media Out | Brak etykiet | Załóż rolkę, ustaw czujnik, skalibruj |
+| 🔴 Pierwsza świeci, czwarta miga na czerwono | Ribbon Out | Brak taśmy barwiącej | Załóż nową taśmę |
+| 🔴🟡 Pierwsza czerwona, druga żółta | Head Open | Otwarta głowica | Dociśnij oba przednie rogi pokrywy |
+| 🟡 Tylko pierwsza świeci na żółto | Printhead Over Temp (ZD620), Head Over Temp (ZD621) | Głowica za gorąca | Poczekaj, drukarka sama ruszy |
+| 🟡 Pierwsza miga na żółto | Printhead Under Temp (ZD620), Head Under Temp (ZD621) | Głowica za zimna | Ogrzej drukarkę w cieplejszym miejscu |
+| 🔴🔴 Pierwsza i druga migają na czerwono | Printhead Shutdown (ZD620) | Drukarka wyłączyła głowicę | Wyłącz na kilka minut. Wraca? **Serwis** |
+| 🔴 Sama pierwsza miga na czerwono | - | Nieznana rozdzielczość głowicy | Sprawdź wtyczki i wersję głowicy |
+| 🔴🔴🔴 Trzy pierwsze świecą na czerwono | - | Nieoryginalna głowica | Załóż oryginalną |
+| 🔴 Sama pierwsza świeci na czerwono | Cut Error (ZD620), Cutter Error (ZD621) | Zacięty obcinak | Wyłącz i włącz. Wraca? **Serwis** |
+| 🟡🟡 Pierwsza świeci, trzecia miga na żółto | Out Of Memory | Brak pamięci | Zmniejsz projekt, usuń stare pliki |
+| Świecą wszystkie | - | Drukarka się zawiesiła | Wyłącz na 5 sekund, potem ustawienia fabryczne |
 
-**Objaw:** Drukarka odmawia druku, wyświetla "Printhead Open"
-
-**Przyczyny i rozwiązania:**
-
-| Przyczyna | Rozwiązanie |
-|-----------|-------------|
-| Pokrywa nie zamknięta | Dociśnij przednich rogach pokrywy aż kliknie |
-| Czujnik Head-Up brudny | Oczyść sprężonym powietrzem |
-| Czujnik Head-Up uszkodzony | ❌ Wymiana w serwisie |
-
-### Alert: MEDIA OUT (Brak materiału)
-
-**Objaw:** Drukarka nie wykrywa etykiet mimo załadowanego materiału
-
-**Przyczyny i rozwiązania:**
-
-| Przyczyna | Rozwiązanie |
-|-----------|-------------|
-| Faktyczny brak etykiet | Załaduj nową rolkę |
-| Czujnik w złej pozycji | Ustaw czujnik na gap/black mark |
-| Źle ustawiony typ materiału | Zmień na Gap/Notch, Continuous lub Mark |
-| Brudne czujniki | Oczyść czujnik górny (array) i dolny (movable) |
-| Uszkodzone czujniki | ❌ Wymiana w serwisie |
-
-**Procedura SmartCal** (automatyczna kalibracja):
-
-PAUSE + CANCEL → przytrzymaj 2 sekundy → drukarka kalibruje
-
-### Alert: RIBBON OUT (Brak ribbona)
-
-**Objaw:** Błąd mimo załadowanej taśmy transferowej
-
-**Przyczyny i rozwiązania:**
-
-| Przyczyna | Rozwiązanie |
-|-----------|-------------|
-| Koniec ribbona | Wymień na nową rolkę |
-| Ribbon źle załadowany | Sprawdź kierunek przewijania |
-| Brudny czujnik ribbona | Oczyść czujnik trailer |
-| Uszkodzony czujnik | ❌ Wymiana w serwisie |
-
-### Alert: RIBBON IN (Ribbon w trybie DT)
-
-**Objaw:** Drukarka wykrywa ribbon, ale ustawiona jest na Direct Thermal
-
-**Rozwiązanie:**
-- Usuń ribbon cartridge z drukarki, LUB
-- Zmień tryb: **Print Method → Thermal Trans**
-
-### Alert: PRINTHEAD OVER TEMP (Przegrzanie)
-
-**Objaw:** Drukarka zatrzymuje się podczas drukowania dużych partii
-
-**Przyczyny:**
-- Intensywny wydruk z dużą ilością czerni
-- Zbyt wysoka ciemność (darkness)
-- Temperatura otoczenia >40°C
-
-**Rozwiązanie:** Drukarka wznowi pracę automatycznie po schłodzeniu głowicy. Możesz zmniejszyć ciemność lub przenieść drukarkę w chłodniejsze miejsce.
-
-### Alert: PRINTHEAD SHUTDOWN (Awaria głowicy)
-
-**Objaw:** Krytyczny błąd, drukarka nie działa
-
-**Przyczyna:** Uszkodzenie elektryczne głowicy (zwarcie, przepalenie)
-
-**Rozwiązanie:**
-1. Wyłącz drukarkę (Power 5 sek)
-2. Włącz ponownie
-3. Jeśli błąd pozostaje → **wymiana głowicy w serwisie**
-
-📞 [Zgłoś wymianę głowicy →](/zgloszenie)
-
-### Alert: CUT ERROR (Błąd gilotyny)
-
-**Objaw:** Gilotyna zatrzymuje się, zacina materiał
-
-**⚠️ UWAGA:** Nigdy nie wkładaj palców ani przedmiotów do gilotyny!
-
-**Rozwiązanie:**
-1. Wyłącz drukarkę (Power 5 sek)
-2. Włącz ponownie
-3. Jeśli błąd pozostaje → **serwis profesjonalny**
-
-> **Ważne:** Gilotyna ma specjalną powłokę anty-adhezyjną. NIE czyść ostrza alkoholem ani środkami chemicznymi - może to uszkodzić powłokę i skrócić żywotność.
-
-### Alert: OUT OF MEMORY (Brak pamięci)
-
-**Objaw:** Drukarka nie może zapisać grafik, formatów lub czcionek
-
-**Rozwiązania:**
-1. Usuń nieużywane grafiki i formaty z pamięci
-2. Zmniejsz rozmiar grafik
-3. Sprawdź czy dane nie są wysyłane do niedostępnego urządzenia
-4. Zaktualizuj firmware
+Piąta dioda pokazuje połączenie z siecią. Jej kolory opisują sekcje [sieć przewodowa](#drukarki-nie-widac-w-sieci) i [Wi-Fi](#brak-polaczenia-z-wi-fi). W ZD621 z ekranem dotykowym zmienia się też tło ekranu: **żółte** to ostrzeżenie, **czerwone** to błąd.
 
 ---
 
-## Procedury serwisowe ZD621
+## Przyciski i ich skróty
 
-### Czyszczenie głowicy drukującej
+| Przycisk | Co robi |
+|----------|---------|
+| **Pauza (PAUSE)** | Zatrzymuje druk i wznawia go |
+| **Wysuw (FEED)** | Wysuwa jedną pustą etykietę |
+| **Anulowanie (CANCEL)** | Działa tylko w czasie pauzy. Krótko: kasuje następny wydruk. Przez 2 sekundy: kasuje wszystkie |
+| **Zasilanie (POWER)** | Krótko: włącza. Przez 5 sekund: wyłącza całkowicie |
 
-**Częstotliwość:** Po każdej rolce materiału (zgodnie z instrukcją Zebra)
+**Gdy drukarka jest włączona i świeci na zielono:**
 
-**Potrzebne:**
-- Piórko czyszczące Zebra lub
-- Waciki bezwłóknowe + alkohol izopropylowy 99,7%
+| Przytrzymaj przez 2 sekundy | Co się stanie |
+|-----------------------------|---------------|
+| **PAUSE i CANCEL** | Kalibracja automatyczna SmartCal |
+| **FEED i CANCEL** | Raport konfiguracji drukarki i sieci |
+| **PAUSE** | Tryb zaawansowany, w nim kalibracja ręczna |
+| **PAUSE i FEED** | Diagnostyka komunikacji |
 
-**Procedura dla ZD621d (Direct Thermal):**
-1. Otwórz pokrywę drukarki
-2. Przetrzyj ciemny pasek głowicy od środka na zewnątrz
-3. Poczekaj 1 minutę przed zamknięciem
+**Gdy włączasz drukarkę** (trzymaj, aż zostanie sama pierwsza dioda):
 
-**Procedura dla ZD621t (Thermal Transfer):**
-1. Otwórz pokrywę i wyjmij ribbon
-2. Przetrzyj ciemny pasek głowicy od środka na zewnątrz
-3. Poczekaj 1 minutę przed załadowaniem ribbona i zamknięciem
+| Przytrzymaj i włącz drukarkę | Co się stanie |
+|------------------------------|---------------|
+| **FEED** | Test jakości druku, seria etykiet od jasnych do ciemnych |
+| **PAUSE i FEED** | Ustawienia fabryczne, bez ustawień sieci |
+| **PAUSE i CANCEL** | Fabryczne ustawienia sieci |
+| **FEED i CANCEL** | Profil czujnika etykiet |
 
-> **💡 Tip:** Używaj NOWEGO piórka czyszczącego - stare przenosi zanieczyszczenia i może uszkodzić głowicę.
+> **⚠️ Uwaga:** W drukarce bez ekranu nie przytrzymuj naraz trzech przycisków: PAUSE, FEED i CANCEL. To fabryczny tryb testowy, który zużywa dużo etykiet. Żeby z niego wyjść, wyłącz drukarkę.
 
-### Czyszczenie wałka platena (drive roller)
+---
 
-**Częstotliwość:** Gdy występują problemy z jakością wydruku lub poślizg materiału
+## Drukarka zgłasza błąd
 
-**Procedura:**
-1. Otwórz pokrywę, usuń materiał
-2. Zwolnij zatrzaski po obu stronach wałka
-3. Wyjmij wałek i przekładki
-4. Oczyść wałek wacikiem z alkoholem 99,7%
-5. Poczekaj do wyschnięcia
-6. Zamontuj wałek - zębatka po lewej stronie
+### Brak etykiet (MEDIA OUT), chociaż rolka jest w środku
 
-> **Ważne dla wałków Linerless:** NIE czyść wałka linerless alkoholem! Tylko użyj kleistej strony etykiety linerless do usunięcia cząstek.
+**Objaw:** pierwsza i czwarta dioda świecą na czerwono, a na ekranie jest komunikat Media Out. Etykiety są założone, ale drukarka ich nie widzi.
 
-### Czyszczenie czujników
+1. Nie wyłączaj drukarki, bo przepadnie zaczęty wydruk. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę
+2. Sprawdź, czy na podkładzie nie brakuje etykiety. Jeśli tak, przeciągnij go dalej, aż następna przykryje wałek
+3. Ustaw czujnik, mały żółty suwak pod etykietami. Przy etykietach z przerwami ma stać **na środku**, przy czarnym znaczniku albo wycięciu **dokładnie pod nim**
+4. Przetrzyj czujnik suchym patyczkiem
+5. Dosuń prowadnice do rolki i zamknij pokrywę
+6. Skalibruj drukarkę: przytrzymaj przyciski **pauzy i anulowania** przez **2 sekundy**
 
-**Częstotliwość:** Gdy występują błędy MEDIA OUT lub problemy z kalibracją
+Komunikat wraca? Czujnik może być uszkodzony i wymaga naprawy w serwisie.
 
-**Czujnik dolny (movable sensor):**
-- Delikatnie przedmuchaj sprężonym powietrzem
-- Jeśli pozostają zabrudzenia - wacik z alkoholem
+{{film:6mOkvn7KWVI}}
 
-**Czujnik górny (gap array sensor):**
-- Przedmuchaj sprężonym powietrzem
-- Pełne czyszczenie wymaga technika serwisowego
+{{film:vc0g3grpQ-k}}
 
-> **⚠️ UWAGA:** NIE używaj sprężarki! Tylko puszki ze sprężonym powietrzem. Sprężarka wprowadza olej i wilgoć.
+{{film:nqo_vtMp6eo}}
 
-### SmartCal - automatyczna kalibracja
+{{film:zPHTQYo1PaI}}
 
-**Kiedy wykonać:**
-- Po załadowaniu nowego materiału (inny typ/rozmiar)
-- Po wymianie głowicy lub wałka
-- Gdy występują problemy z pozycjonowaniem
+### Brak taśmy barwiącej (RIBBON OUT) w ZD620t i ZD621t
 
-**Procedura:**
-1. Załaduj materiał i ribbon (jeśli TT)
-2. Zamknij pokrywę
-3. Przytrzymaj PAUSE + CANCEL przez 2 sekundy
-4. Drukarka wysunie kilka etykiet i skalibruje czujniki
-5. Gdy STATUS zaświeci na zielono - gotowe
+**Objaw:** pierwsza dioda świeci na czerwono, a czwarta miga. Na ekranie jest komunikat Ribbon Out. Koniec taśmy jest srebrny i po nim drukarka poznaje, że trzeba założyć nową.
 
-### Raport konfiguracji (test wydruku)
+1. Nie wyłączaj drukarki, bo przepadnie zaczęty wydruk. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę
+2. Zdejmij pełną rolkę **z góry**. Na jej miejsce przełóż pustą gilzę z dołu
+3. Nową taśmę załóż **na dół**. Najpierw prawa strona, potem lewa, aż wycięcia wskoczą na miejsce
+4. Przeprowadź taśmę **przed głowicą** i przyklej ją do górnej gilzy
+5. Obróć górne pokrętło do tyłu, aż taśma będzie napięta
+6. Zamknij pokrywę i raz naciśnij przycisk wysuwu. Drukarka dokończy wydruk
 
-**Do czego służy:**
-- Weryfikacja poprawności działania
-- Sprawdzenie wersji firmware
-- Diagnostyka ustawień i czujników
+Do etykiet termicznych taśmy się nie zakłada: wyjmij ją i ustaw w sterowniku druk termiczny. Taśma jest nowa, a komunikat wraca? Czujnik taśmy może być uszkodzony. Więcej: [błąd Ribbon Out mimo założonej taśmy](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie).
 
-**Procedura:**
+{{film:4l1EgecWqOY}}
 
-FEED + CANCEL → przytrzymaj 2 sekundy → wydruk raportów
+{{film:ArFf1DK-JuI}}
 
-### Aktualizacja firmware przez USB
+### Otwarta głowica (HEAD OPEN), chociaż pokrywa jest zamknięta
 
-ZD621 obsługuje aktualizacje przez **USB Host** (pendrive do 1TB):
+**Objaw:** pierwsza dioda świeci na czerwono, a druga na żółto. Na ekranie jest komunikat Head Open. Głowica jest w pokrywie, więc drukarka stoi, dopóki pokrywa się nie domknie.
 
-**Procedura:**
-1. Utwórz na pendrive strukturę folderów:
-   - Zebra/appl/ - dla firmware
-   - Zebra/commands/ - dla poleceń
-   - Zebra/files/ - dla plików
-2. Skopiuj plik firmware do Zebra/appl/
-3. Załaduj materiał do drukarki
-4. Włóż pendrive do portu USB Host
-5. Drukarka automatycznie pobierze firmware
-6. Po restarcie wydrukuje raport z nową wersją
+1. Połóż dłonie na przednich rogach pokrywy i naciśnij oba naraz. Mają kliknąć **dwa zatrzaski**
+2. Nie klika? Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę
+3. Sprawdź rolkę. Może mieć najwyżej **12,7 cm** średnicy, większa nie zmieści się pod pokrywą
+4. W ZD620d i ZD621d sprawdź, czy rolka siedzi między uchwytami, a etykiety leżą płasko. W ZD620t i ZD621t sprawdź, czy taśma i pusta gilza siedzą do końca na swoich miejscach
+5. Zamknij pokrywę i jeszcze raz dociśnij oba rogi
 
-### Reset do ustawień fabrycznych
+Komunikat zostaje? Uszkodzony może być zatrzask albo czujnik pokrywy. To naprawa w serwisie.
 
-**Przez wyświetlacz dotykowy (CTD):**
+{{film:zI_s7_5bK88}}
 
-System → Settings → Restore Defaults
+{{film:7Zfqmtk3-oQ}}
 
-**Przez Zebra Setup Utilities:**
+{{film:PHA7wAjIpvY}}
 
-Open Printer Tools → Action → Load printer defaults
+{{film:5NMsI1zB08U}}
+
+### Przegrzana głowica (PRINTHEAD OVER TEMP)
+
+**Objaw:** drukarka staje w połowie pracy, a pierwsza dioda świeci na żółto. Na ekranie ZD620 jest komunikat Printhead Over Temp, na ekranie ZD621 Head Over Temp.
+
+Nic nie wyłączaj. Gdy głowica ostygnie, drukarka **sama ruszy dalej**. Dzieje się to często?
+
+1. Podziel duże zadania na mniejsze
+2. Odsuń drukarkę od słońca. W pomieszczeniu może być najwyżej **40°C**
+3. Nie podkładaj pod drukarkę nic miękkiego i nie zdejmuj gumowych nóżek. Powietrze musi przechodzić pod spodem
+4. W sterowniku zmniejsz zaczernienie i prędkość druku
+
+> **⚠️ Uwaga:** Nie dotykaj głowicy, bo może poparzyć.
+
+Głowica jest chłodna, a komunikat wraca? Drukarka wymaga naprawy.
+
+{{film:6qCUduqiU_E}}
+
+{{film:r3l7tlR4ZUM}}
+
+{{film:7GG-qBgwwMI}}
+
+{{film:Rbso49L9-W0}}
+
+### Za zimna głowica (PRINTHEAD UNDER TEMP)
+
+**Objaw:** pierwsza dioda miga na żółto. Na ekranie ZD620 jest komunikat Printhead Under Temp, na ekranie ZD621 Head Under Temp. Drukarka potrzebuje co najmniej **5°C**.
+
+1. Wyłącz drukarkę: przytrzymaj przycisk zasilania przez 5 sekund
+2. Przenieś ją w cieplejsze miejsce i zostaw, niech ogrzeje się sama
+3. Dopiero ciepłą drukarkę włącz krótkim naciśnięciem
+
+> **⚠️ Uwaga:** Nie używaj suszarki ani grzejnika. Przy nagłym ogrzaniu w środku skrapla się woda.
+
+Jest ciepło, a komunikat wraca? Uszkodzony jest czujnik temperatury w głowicy i trzeba ją wymienić. ZD620 może to pokazać komunikatem Thermistor.
+
+{{film:GwgvXvFDjLY}}
+
+{{film:dFUx2I-NyhQ}}
+
+{{film:KEbT-5pEZQY}}
+
+{{film:sP8EjBO5e8g}}
+
+### Awaria głowicy (PRINTHEAD SHUTDOWN)
+
+**Objaw:** pierwsza i druga dioda migają naraz na czerwono. Na ekranie ZD620 jest komunikat Printhead Shutdown. Drukarka sama wyłączyła głowicę, bo jest mocno przegrzana albo zepsuło się jej zasilanie.
+
+1. Przytrzymaj przycisk zasilania przez 5 sekund i poczekaj, aż wszystko zgaśnie
+2. Daj drukarce kilka minut, żeby ostygła
+3. Włącz ją krótkim naciśnięciem
+4. Pierwsza dioda świeci na zielono? Wydrukuj jedną etykietę na próbę
+
+> **⚠️ Uwaga:** Nie dotykaj głowicy, bo może poparzyć.
+
+Te same diody wracają? Tej usterki nie da się usunąć samodzielnie. [Zgłoś drukarkę do naprawy](https://www.serwis-zebry.pl/#formularz).
+
+{{film:bhykE8vWV0g}}
+
+{{film:biSCkfqDdus}}
+
+{{film:h9Ol-jvri3k}}
+
+{{film:W_lHKckINVY}}
+
+### Czerwona dioda po wymianie głowicy
+
+**Objaw:** po wymianie głowicy drukarka świeci na czerwono i nie drukuje. Policz diody:
+
+- **Świecą trzy czerwone:** głowica nie jest oryginalna i drukarka jej nie przyjmuje
+- **Miga tylko pierwsza:** drukarka nie może odczytać, jaką ma głowicę, 203 czy 300 dpi
+
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Wyjmij kabel zasilania i otwórz pokrywę
+2. Sprawdź **dwie wtyczki** głowicy. Każda ma być wciśnięta prosto i do samego końca
+3. Dociśnij prawą stronę głowicy, aż złapie ją zatrzask. Głowica ma się lekko uginać i nie wypadać
+4. Sprawdź wersję. Nowa głowica musi mieć tyle samo dpi co stara. Czarny wałek to 203 dpi, szary to 300 dpi
+5. Zamknij pokrywę, podłącz kabel i włącz drukarkę
+
+> **⚠️ Uwaga:** Nie wpinaj głowicy przy włączonej drukarce. Zwarcie może ją uszkodzić.
+
+Dalej czerwono? Uszkodzona może być głowica, jej kabel albo płyta główna.
+
+{{film:h-67JbMalBE}}
+
+{{film:gAzeuk2uwVo}}
+
+{{film:GHPmWFo4aOY}}
+
+{{film:IqGFUoB4Q_c}}
+
+### Zacięty obcinak (CUT ERROR)
+
+Dotyczy drukarek z **obcinakiem** (gilotyną), czyli modułem z przodu. To opcja, nie ma jej każda sztuka.
+
+**Objaw:** pierwsza dioda świeci na czerwono. Na ekranie ZD620 jest komunikat Cut Error, na ekranie ZD621 Cutter Error. Nóż stanął w połowie drogi, bo zatrzymała go etykieta, klej albo coś obcego.
+
+1. Przytrzymaj przycisk zasilania przez 5 sekund i poczekaj, aż drukarka całkiem się wyłączy
+2. Włącz ją krótkim naciśnięciem. Nóż sprawdzi, czy droga jest wolna
+3. Pierwsza dioda świeci na zielono? Wydrukuj i utnij jedną etykietę na próbę
+
+> **⚠️ Uwaga:** Nie wkładaj do szczeliny palców, patyczka ani śrubokręta. Nie używaj alkoholu, bo zniszczy powłokę noża.
+
+Nóż ma ciąć **w przerwie między etykietami**, a nie przez etykietę, bo wtedy zbiera się na nim klej. Każdy odcinek ma mieć co najmniej 2,5 cm. Błąd wraca? W środku nie ma części, które wymienisz samodzielnie. Naprawa obcinaka w serwisie kosztuje 250-450 zł netto.
+
+{{film:qjZBAbfgIHo}}
+
+{{film:Rfz455neESY}}
+
+{{film:EJoHtp77Sew}}
+
+{{film:efXVr76hS1E}}
+
+### Brak pamięci (OUT OF MEMORY)
+
+**Objaw:** pierwsza dioda świeci na żółto, a trzecia miga. Na ekranie jest komunikat Out Of Memory. Drugi wiersz mówi, czego drukarka nie zapisała, na przykład grafiki albo czcionki.
+
+1. Sprawdź w sterowniku szerokość etykiety. Ma być taka jak na rolce, bo większa zajmuje pamięć na próżno
+2. Odchudź projekt etykiety: mniejsze logo, mniej zdjęć i czcionek
+3. Usuń z drukarki stare grafiki, czcionki i wzory etykiet
+4. Wyłącz drukarkę i włącz ją jeszcze raz. To opróżnia jej pamięć roboczą
+5. Wyślij etykietę jeszcze raz
+
+Komunikat wraca nawet przy prostej etykiecie? Uszkodzona może być płyta główna.
+
+{{film:_rwGvIlDgto}}
+
+{{film:3hHNx76J1X0}}
+
+{{film:Bo1kZQGqa8g}}
+
+{{film:SP6nyRXP6ks}}
+
+### Pauza: druga dioda świeci na żółto
+
+**Objaw:** drukarka nie drukuje, a druga dioda świeci na żółto. Druk jest zatrzymany, a wydruki czekają w środku.
+
+1. Naciśnij przycisk pauzy. Dioda gaśnie i drukarka rusza dalej
+2. Obok świeci też czerwona? Otwarta jest pokrywa. Dociśnij oba przednie rogi, aż klikną zatrzaski
+3. Stare wydruki są niepotrzebne? W czasie pauzy przytrzymaj przycisk anulowania przez **2 sekundy**. Skasujesz wszystkie
+4. Naciśnij pauzę, a potem przycisk wysuwu. Powinna wyjść jedna pusta etykieta
+
+Pauza włącza się bez powodu? Uszkodzony może być panel albo elektronika.
+
+{{film:KvTNipX93yo}}
+
+{{film:Hlki7X6YGnk}}
+
+{{film:syeesCRgxfA}}
+
+{{film:qRGe6oXtdb0}}
+
+> Błąd nie znika? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Drukarka nie włącza się albo nie reaguje
+
+### Nie włącza się, żadna dioda nie świeci
+
+1. Wciśnij do końca oba kable zasilacza: do gniazdka i do drukarki
+2. Sprawdź zieloną diodę na zasilaczu. Świeci? Prąd do niego dochodzi
+3. Nie świeci? Omiń listwę i przedłużacz. Podłącz zasilacz prosto do ściany, najlepiej do innego gniazdka
+4. Użyj zasilacza, który był z drukarką. Inny może być za słaby. Według Zebry zasilacza z ZD620 nie należy używać w ZD621
+5. Naciśnij przycisk zasilania i trzymaj, aż zaświecą się diody
+
+Drukarka stoi na podstawie z akumulatorem? Podłącz zasilacz do niej. Na pustym akumulatorze drukarka nie ruszy.
+
+> **⚠️ Uwaga:** Nie otwieraj zasilacza ani elektroniki. Nie ma tam bezpieczników do wymiany.
+
+Dalej nic? Uszkodzony może być zasilacz albo płyta główna.
+
+{{film:LYwVHzXxoqs}}
+
+{{film:r44ByYbSqWY}}
+
+{{film:qo4MJ8_wiX0}}
+
+{{film:yfXRHKeb4KM}}
+
+### Zawiesza się przy starcie, wszystkie diody świecą
+
+**Objaw:** po włączeniu świecą wszystkie diody i nie gasną. To błąd w pamięci drukarki.
+
+1. Przytrzymaj przycisk zasilania przez 5 sekund. Nie gaśnie? Wyjmij kabel zasilania, poczekaj pół minuty i podłącz go z powrotem
+2. Włącz drukarkę krótkim naciśnięciem. Po chwili ma świecić tylko pierwsza dioda, na zielono
+3. Zawiesza się znowu? Przywróć ustawienia fabryczne: wyłącz drukarkę, przytrzymaj przyciski **pauzy i wysuwu** i włącz ją. Trzymaj, aż zostanie tylko pierwsza dioda
+4. Skalibruj drukarkę: przytrzymaj przyciski **pauzy i anulowania** przez **2 sekundy**
+5. Nie pomogło? Wgraj oprogramowanie drukarki jeszcze raz. Opisuje to poradnik [jak zaktualizować firmware drukarki Zebra](/blog/jak-zaktualizowac-firmware-drukarki-zebra)
+
+Ustawienia fabryczne kasują Twoje ustawienia, dlatego kalibracja jest potrzebna od nowa. Dalej się zawiesza? Uszkodzona może być płyta główna.
+
+{{film:fPTUgD3wouc}}
+
+{{film:f4cKxdj2WRA}}
+
+{{film:ZuKyuxN8mo0}}
+
+{{film:eNzhWx8vXsA}}
+
+### Akumulator nie ładuje się
+
+Dotyczy drukarek na podstawie z **akumulatorem**. To opcja, taka sama w ZD620 i ZD621. Stan akumulatora pokazuje jego górna dioda:
+
+| Górna dioda na akumulatorze | Co to znaczy |
+|-----------------------------|--------------|
+| 🟡 Żółta | Ładuje się |
+| 🟢 Zielona | Naładowany |
+| 🔴 Miga na czerwono | Za gorący albo za zimny |
+| 🔴 Świeci na czerwono | Błąd wewnętrzny |
+
+1. Naciśnij przycisk na akumulatorze. Diody migną trzy razy, a potem pokażą, ile zostało prądu
+2. Podłącz zasilacz do gniazda w akumulatorze. Ładowanie od zera trwa około **2 godzin**
+3. Miga na czerwono? Zostaw akumulator w pokojowej temperaturze i sprawdź później
+4. Świeci na czerwono bez przerwy? Wyjmij akumulator, włóż go z powrotem i naładuj
+
+Ładowanie rusza dopiero poniżej 90% i zatrzymuje się, gdy drukarka drukuje. To normalne. Dalej czerwona? Akumulator jest zużyty albo uszkodzony i trzeba go wymienić.
+
+{{film:Vd8hCSGFBNU}}
+
+{{film:lUHTPR1G1SU}}
+
+{{film:wyyd7zHoSd4}}
+
+{{film:q-BlHkSl-xE}}
+
+### Ekran dotykowy nie reaguje (ZD621)
+
+Dotyczy drukarek ZD621 z ekranem. ZD620 nie ma ekranu dotykowego, jej ekran obsługuje się przyciskami.
+
+1. Przetrzyj ekran miękką, suchą ściereczką. Brud i wilgoć przeszkadzają
+2. Wyłącz drukarkę: przytrzymaj przycisk zasilania przez 5 sekund
+3. Włącz ją krótkim naciśnięciem i sprawdź ekran jeszcze raz
+4. Reaguje, ale obok palca? W menu wejdź w ustawienia systemu i wybierz kalibrację ekranu: **System → Settings → Screen Calibration**
+5. Pojawią się krzyżyki. Dotknij każdego dokładnie w środku
+
+Na czas naprawy możesz drukować dalej. Przyciski obok ekranu działają osobno, a stan pokazują diody. Ekran dalej nie reaguje? Trzeba go wymienić.
+
+{{film:OTJqCR5TjAU}}
+
+{{film:vTfNMJvrr94}}
+
+### Hasło na ekranie (ZD621)
+
+**Objaw:** ekran pyta o hasło, którego nie znasz. Hasło chroni ustawienia w menu. Drukować możesz bez niego. Ważna jest data zakupu:
+
+- **Drukarka kupiona przed 1 sierpnia 2025 roku:** wpisz hasło fabryczne **1234**
+- **Kupiona później:** hasła fabrycznego nie ma. Ustawia się je przy pierwszym uruchomieniu
+
+1. Zapytaj osobę, która konfigurowała drukarkę. Hasło to cztery cyfry
+2. Nowe hasło ustawisz w menu: system, ustawienia, hasło
+3. Zapisz hasło w bezpiecznym miejscu
+
+Jest też drugie hasło, do trybu chronionego. Blokuje ustawienia sieci i nie zmienisz ich z ekranu. Jak je ustawić, wyjaśnia wpis [Zebra wymaga hasła: tryb chroniony i dyrektywa RED](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja). Nikt nie zna hasła? [Zgłoś drukarkę do serwisu](https://www.serwis-zebry.pl/#formularz).
+
+{{film:8N_UDAQlgV4}}
+
+{{film:rezRNljvbWI}}
+
+### Nie drukuje, chociaż etykieta została wysłana
+
+**Objaw:** komputer wysłał etykietę, a drukarka stoi. Trzecia dioda pokaże, gdzie jest problem.
+
+1. Sprawdź samą drukarkę: przytrzymaj przyciski **wysuwu i anulowania** przez **2 sekundy**. Wyszła etykieta z ustawieniami? Drukarka jest sprawna
+2. Wyślij etykietę z komputera. Trzecia dioda nie miga? Dane nie docierają: sprawdź kabel i port w sterowniku
+3. Miga na zielono, a nic nie wychodzi? Drukarka nie rozumie danych. Sterownik ma być do Twojego modelu, w wersji ZPL
+4. Świeci na zielono i nie miga? Wydruk urwał się w połowie. Wyłącz drukarkę, włącz ją i wyślij etykietę jeszcze raz
+
+Sterowniki są na stronie [sterowniki Zebra](/sterowniki). Dalej nic? Uszkodzone może być gniazdo albo elektronika.
+
+{{film:SeV1oCZ2B_w}}
+
+{{film:GpDlUqEnIa0}}
+
+{{film:dwmK7EEnq9U}}
+
+{{film:wHmTLHgqiuQ}}
+
+### Gubi ustawienia po wyłączeniu
+
+Najpierw zobacz, co drukarka ma w pamięci.
+
+1. Przytrzymaj przyciski **wysuwu i anulowania** przez **2 sekundy**. Wyjdzie etykieta z ustawieniami
+2. Wyłącz drukarkę, włącz ją i wydrukuj drugą. Porównaj obie
+3. Różnią się? Program zmienił ustawienia, ale ich nie zapisał. Na końcu musi wysłać polecenie zapisu **^JUS**
+4. Są takie same, a wydruk jest inny? Sterownik nadpisuje zaczernienie i prędkość. Zmień je w sterowniku
+5. Znikają dalej? Przywróć ustawienia fabryczne: wyłącz drukarkę, przytrzymaj przyciski **pauzy i wysuwu** i włącz ją. Trzymaj, aż zostanie tylko pierwsza dioda
+6. Wgraj oprogramowanie drukarki jeszcze raz i ustaw wszystko od nowa
+
+Znikają dalej? Uszkodzona może być płyta główna.
+
+{{film:NweK7LKx_Is}}
+
+{{film:LiE0hoVK4XU}}
+
+{{film:PVCncgLshcs}}
+
+> Drukarka dalej nie reaguje? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Kłopot z połączeniem
+
+### Komputer nie widzi drukarki przez USB
+
+1. Wciśnij kabel do końca z obu stron: w drukarkę i w komputer. Omiń rozgałęziacz i spróbuj innego kabla, do 2 metrów
+2. Dalej nic? Ważna jest kolejność: najpierw sterownik, potem drukarka. Wyłącz drukarkę i odłącz kabel USB
+3. Zainstaluj na komputerze program **Zebra Setup Utilities** ze strony [sterowniki Zebra](/sterowniki)
+4. Podłącz kabel i włącz drukarkę. Powinna sama pojawić się na liście
+5. Nie ma jej? Kliknij instalację nowej drukarki (Install New Printer), wybierz swój model i port USB
+6. Wydrukuj etykietę testową. Miga trzecia dioda? Dane dochodzą do drukarki
+
+Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. Przy kłopotach z systemem pomoże poradnik [sterowniki Zebra w Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy).
+
+{{film:IE4pXtIIdRk}}
+
+{{film:4xkR-9Q1PZ4}}
+
+{{film:8fdI-UTLchs}}
+
+### Drukarki nie widać w sieci
+
+Gniazdo sieciowe Ethernet mają wszystkie ZD620 i ZD621. Stan połączenia pokazuje ostatnia, **piąta dioda**:
+
+| Piąta dioda | Co to znaczy |
+|-------------|--------------|
+| Nie świeci | Drukarka nie czuje kabla |
+| 🔴 Świeci na czerwono | Kabel jest, ale sieć nie odpowiada |
+| 🟡 Świeci na żółto | Kabel działa, połączenie 10 Mb/s |
+| 🟢 Świeci na zielono | Kabel działa, połączenie 100 Mb/s |
+
+1. Wciśnij kabel z obu stron, aż kliknie. Spróbuj innego kabla i innego gniazda w routerze
+2. Kabel działa? Sprawdź adres. Przytrzymaj przyciski **wysuwu i anulowania** przez **2 sekundy**. Adres jest na **drugiej etykiecie**
+3. Same zera? W programie Zebra Setup Utilities ustaw **DHCP**
+4. Adres zmienia się po wyłączeniu? Ustaw stały. Adres, maskę i bramę poda administrator sieci
+5. Dodaj drukarkę w komputerze pod tym adresem
+
+W ZD621 kupionej po 1 sierpnia 2025 roku część opcji sieciowych jest wyłączona. Najpierw ustaw [hasło trybu chronionego](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja). Więcej o adresach: [konfiguracja drukarki Zebra przez Ethernet](/blog/konfiguracja-drukarki-zebra-ethernet-siec). Sieć dalej nie działa? Uszkodzona może być karta sieciowa.
+
+{{film:Cwwh03yIF1U}}
+
+{{film:zxBys_WkYe0}}
+
+{{film:zR9GxFVpxdM}}
+
+### Brak połączenia z Wi-Fi
+
+Piąta dioda pokazuje, na którym etapie drukarka utknęła:
+
+| Piąta dioda | Co to znaczy | Co zrobić |
+|-------------|--------------|-----------|
+| Nie świeci | Drukarka może nie mieć Wi-Fi. To opcja | Podłącz ją kablem |
+| 🔴 Miga na czerwono | Szuka sieci | Sprawdź nazwę sieci, co do litery |
+| 🟡 Miga na żółto | Nie może się zalogować | Sprawdź hasło i rodzaj zabezpieczeń |
+| 🟢 Miga na zielono | Połączona, ale sygnał jest słaby | Przysuń drukarkę bliżej routera |
+| 🟢 Świeci na zielono | Połączona | Nic |
+| 🔴 Świeci na czerwono bez przerwy | Błąd | Karta Wi-Fi może być uszkodzona |
+
+1. Podłącz drukarkę do komputera kablem USB
+2. W programie [Zebra Setup Utilities](/sterowniki) wpisz nazwę sieci i hasło
+3. W ZD620 po każdej zmianie zrób reset sieci (Reset Network). Bez tego drukarka pamięta stare dane
+4. W ZD621 kupionej po 1 sierpnia 2025 roku najpierw ustaw [hasło trybu chronionego](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja). Bez niego nie zmienisz ustawień
+5. Sprawdź kolor piątej diody
+
+> **💡 Reset sieci to nie to samo co fabryczne ustawienia sieci.** Reset (Reset Network) zapisuje zmiany i uruchamia sieć od nowa. Przyciski PAUSE i CANCEL przy włączaniu kasują nazwę sieci i hasło.
+
+Drukarka łączy się i gubi sieć? Pomoże wpis [drukarka Zebra rozłącza się z Wi-Fi](/blog/drukarka-zebra-wifi-rozlacza-sie-offline).
+
+{{film:mF2l7vDkgpk}}
+
+{{film:upA9eiPtK2U}}
+
+{{film:NznvFP1BBFc}}
+
+> Połączenia dalej nie ma? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Drukuje, ale źle
+
+> **⚠️ Uwaga:** Głowica może być gorąca. Zanim jej dotkniesz, poczekaj, aż ostygnie.
+
+### Blady wydruk
+
+**Objaw:** wydruk jest za jasny, a kody ledwo widać. Zacznij od czyszczenia głowicy, a dopiero potem zmieniaj ustawienia.
+
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę
+2. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+3. Dalej blado? Podnieś w sterowniku zaczernienie o kilka kroków i zmniejsz prędkość druku
+4. W ZD620d i ZD621d załóż nową rolkę etykiet i porównaj wydruk. W ZD620t i ZD621t sprawdź, czy taśma barwiąca pasuje do etykiet
+5. Obejrzyj zasilacz. Ma być ten, który był z drukarką
+
+Zostaw **najniższe** zaczernienie, przy którym druk jest wyraźny. Dalej blado? Głowica może być zużyta. Wymiana w serwisie kosztuje 570-600 zł netto przy 203 dpi i 1110-1140 zł netto przy 300 dpi. Więcej: [blady wydruk, przyczyny i rozwiązania](/blog/blady-wydruk-drukarka-zebra-przyczyny-rozwiazania).
+
+{{film:gJytbnwMGY8}}
+
+{{film:6aoaJu6CRXo}}
+
+{{film:OsnlIm9nag8}}
+
+{{film:T9wl_p2mpuo}}
+
+### Białe linie na wydruku
+
+Głowica drukuje rzędem setek małych punktów. Biała linia to punkt, który nie grzeje: jest brudny albo spalony.
+
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę
+2. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+3. Wyczyść też wałek. Obracaj go i zbieraj klej
+4. W ZD620t i ZD621t obejrzyj taśmę barwiącą. Pomarszczona też zostawia białe miejsca
+5. Zamknij pokrywę i zrób test: wyłącz drukarkę, przytrzymaj **przycisk wysuwu** i włącz ją
+
+Linia jest zawsze w tym samym miejscu? Punkt jest spalony i trzeba wymienić głowicę. Oryginalną część kupisz też w sklepie, osobno do każdego modelu: [ZD620d](/sklep/glowice/drukarki-biurkowe/zebra-zd620d), [ZD620t](/sklep/glowice/drukarki-biurkowe/zebra-zd620t), [ZD621d](/sklep/glowice/drukarki-biurkowe/zebra-zd621d), [ZD621t](/sklep/glowice/drukarki-biurkowe/zebra-zd621t).
+
+{{film:VOwSPNTRW0w}}
+
+{{film:UhIpn_cy6YA}}
+
+{{film:Bau2ilrwlo4}}
+
+{{film:VQGYnhGf0lM}}
+
+### Marszczy się taśma barwiąca w ZD620t i ZD621t
+
+**Objaw:** na etykietach widać ukośne, jasne kreski. W zmarszczce farba nie dotyka etykiety.
+
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Obróć górne pokrętło do tyłu, aż taśma będzie gładka i napięta
+2. Dalej się marszczy? Wyjmij taśmę i obejrzyj wycięcia w gilzach. Wytarte ślizgają się na trzpieniu
+3. Sprawdź, czy pusta gilza na górze ma taką samą średnicę w środku jak gilza nowej taśmy
+4. Załóż taśmę prosto: prawa strona, potem lewa. Ma być **szersza niż etykiety**
+5. Zamknij pokrywę i przytrzymaj przycisk wysuwu, aż wyjdzie **20 cm** etykiet. Taśma się wyprostuje
+
+Dalej się marszczy? Głowica może dociskać nierówno i wymaga sprawdzenia w serwisie.
+
+{{film:gxh6VRhXzMI}}
+
+{{film:dTczS2zk6y4}}
+
+### Rozmazany wydruk i czarne smugi w ZD620t i ZD621t
+
+Przesuń mocno palcem po wydruku. Druk schodzi? Taśma barwiąca nie pasuje do etykiet.
+
+1. Dobierz taśmę: woskowa trzyma się papieru, do folii potrzebna jest żywiczna
+2. Taśmy żywiczne drukuj wolniej, najwyżej **10 cm na sekundę**
+3. Zmniejsz zaczernienie do najniższego, przy którym druk jest wyraźny
+4. Smugi są nawet w pustych miejscach? Otwórz pokrywę i przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz
+5. Wyczyść też wałek i odczekaj minutę
+
+Smugi zostają? Głowica albo wałek mogą być zużyte.
+
+{{film:NQPGEqNOPQ8}}
+
+{{film:YJWj3CQLYYs}}
+
+### Kody kreskowe się nie skanują
+
+Kreski grube i zlane: druk jest za ciemny. Kreski poszarpane, z dziurami: druk jest za jasny.
+
+1. Wyłącz drukarkę, przytrzymaj **przycisk wysuwu** i włącz ją. Wydrukuje serię etykiet, od jasnych do ciemnych
+2. Zeskanuj je i wybierz najlepszą
+3. Na etykiecie jest poprawka, na przykład plus dwa. O tyle zmień zaczernienie w sterowniku
+4. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+5. Zostaw wokół kodu ponad **3 milimetry** pustego miejsca z każdej strony
+
+Kod dalej się nie skanuje? Głowica może być zużyta.
+
+{{film:wUPvVDAfHSA}}
+
+{{film:RHLVJbZdq2I}}
+
+{{film:SK62s0v8CF4}}
+
+{{film:A2pm8csLpsw}}
+
+### Puste etykiety
+
+**ZD620d i ZD621d** nie używają farby. Głowica grzeje etykietę, a ona sama ciemnieje, dlatego potrzebne są etykiety termiczne.
+
+1. Szybko i mocno zarysuj etykietę paznokciem. Czarny ślad: etykieta jest dobra. Brak śladu: załóż etykiety termiczne
+2. Ślad jest, a wydruk pusty? Otwórz pokrywę i obróć rolkę. Strona do druku ma być na górze, od strony głowicy
+3. Przetrzyj głowicę patyczkiem z alkoholem izopropylowym, od środka na zewnątrz, i odczekaj minutę
+
+**W ZD620t i ZD621t** zacznij od taśmy barwiącej, bo to z niej farba przechodzi na etykietę.
+
+1. Otwórz pokrywę. Taśma się skończyła? Nowa rolka idzie na dół, a pusta gilza na górę
+2. Taśma jest? Połóż ją na kartce i zarysuj paznokciem. Ślad zostawia strona z farbą. Ma dotykać etykiety, a nie głowicy
+3. W sterowniku ustaw druk termotransferowy
+4. Etykiety są termiczne? Wyjmij taśmę i wybierz druk termiczny
+
+Na koniec zamknij pokrywę i wydrukuj test: przytrzymaj przyciski **wysuwu i anulowania** przez **2 sekundy**. Test też jest pusty? Nie działa głowica albo elektronika.
+
+{{film:bUDsmONjzoY}}
+
+{{film:752LucwFk9w}}
+
+{{film:2t5nbIlvypo}}
+
+{{film:vylvgnlvSHk}}
+
+> Wydruk dalej jest zły? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Kłopot z etykietami
+
+### Pomija co drugą etykietę
+
+Drukarka nie wie, gdzie kończy się etykieta. Trzeba jej to pokazać.
+
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Ustaw czujnik, mały żółty suwak. Przy etykietach z przerwami ma stać **na środku**
+2. Zamknij pokrywę, aż klikną oba zatrzaski
+3. Skalibruj drukarkę: przytrzymaj przyciski **pauzy i anulowania** przez **2 sekundy**. Drukarka wysunie kilka etykiet i zmierzy przerwy
+4. W sterowniku ustaw etykiety z przerwami, a nie ciągłe, i wpisz właściwą wysokość etykiety
+
+Dalej pomija? Zrób [kalibrację ręczną](#kalibracja-reczna). Nie pomaga? Czujnik może być uszkodzony.
+
+{{film:NbgOHv9S9aU}}
+
+{{film:Rb-Rsg3uEu0}}
+
+{{film:IqFnzVWPYF4}}
+
+{{film:PpuA3qt8-Qg}}
+
+### Przesunięty wydruk
+
+**Objaw:** wydruk nie zaczyna się od góry etykiety i wchodzi na następną. Winna jest zwykle rolka, czujnik albo wałek.
+
+1. Pociągnij do siebie oba żółte zatrzaski i otwórz pokrywę. Dosuń prowadnice do rolki, ale jej nie ściskaj
+2. Ustaw czujnik: przy przerwach między etykietami na środku, przy czarnym znaczniku dokładnie pod nim
+3. Wyczyść wałek patyczkiem z alkoholem izopropylowym. Brudny się ślizga, a wydruk jest ściśnięty
+4. Zamknij pokrywę i skalibruj drukarkę: przytrzymaj przyciski **pauzy i anulowania** przez **2 sekundy**
+5. Sprawdź rozmiar etykiety w sterowniku. Ma być taki jak na rolce
+
+Dalej się przesuwa? Wałek może być zużyty. [Wymiana wałka](/sklep/walki-dociskowe/drukarki-biurkowe) w serwisie kosztuje 150-200 zł netto.
+
+{{film:hbKh8jtlm8E}}
+
+{{film:gUFkllfoxOQ}}
+
+{{film:G8Syh3dtUeY}}
+
+{{film:8jQbg_jrUnM}}
+
+### Nie odkleja etykiet od podkładu
+
+Dotyczy drukarek z **odklejakiem**, czyli modułem z przodu. To opcja, nie ma jej każda sztuka.
+
+1. W sterowniku ustaw odklejanie jako sposób odbioru etykiet (Peel-Off)
+2. Naciskaj przycisk wysuwu, aż wyjdzie **10 cm** etykiet
+3. Unieś je do góry i pociągnij do siebie złoty zatrzask. Drzwiczki się otworzą
+4. Włóż podkład między drzwiczki a drukarkę, napnij go i zamknij drzwiczki
+5. Raz naciśnij przycisk wysuwu. Etykieta powinna odkleić się sama
+6. Dalej nic? Otwórz drzwiczki i wyczyść patyczkiem z alkoholem izopropylowym krawędź, wałek i okienko czujnika
+
+Każdą etykietę zabieraj od razu. Inaczej skleją się i zablokują odklejak. Dalej nie odkleja? Moduł albo jego czujnik wymaga naprawy.
+
+{{film:zaYLr1skIZQ}}
+
+{{film:vON9cyqJ0OA}}
+
+{{film:c-BlUOP4ja8}}
+
+> Etykiety dalej nie trafiają? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
+
+---
+
+## Kalibracja drukarki ZD620/ZD621
+
+### Kalibracja automatyczna SmartCal
+
+Zrób ją po zmianie etykiet na inny rodzaj, po przywróceniu ustawień fabrycznych i wtedy, gdy drukarka pomija etykiety albo ich nie widzi.
+
+1. Załóż etykiety, a w ZD620t i ZD621t także taśmę barwiącą. Zamknij pokrywę
+2. Włącz drukarkę i poczekaj, aż pierwsza dioda zaświeci na zielono
+3. Przytrzymaj przyciski **pauzy (PAUSE) i anulowania (CANCEL)** przez **2 sekundy** i puść
+4. Drukarka wysunie kilka etykiet i ustawi czujnik
+5. Pierwsza dioda znowu świeci na zielono? Gotowe
+
+### Kalibracja ręczna
+
+Przydaje się, gdy SmartCal nie rozpoznaje etykiet, na przykład mocno zadrukowanych.
+
+1. Włącz drukarkę i przytrzymaj **przycisk pauzy** przez **2 sekundy**. Wszystkie diody migną na żółto, a pierwsza zostanie żółta
+2. Naciśnij przycisk pauzy. Poczekaj, aż zacznie migać druga dioda
+3. Otwórz pokrywę i sprawdź czujnik: na środku przy przerwach, pod znacznikiem przy czarnym znaczniku
+4. Odklej etykiety z **8 cm** podkładu. Połóż pusty podkład na wałku, a pierwszą etykietę pod prowadnicami
+5. Zamknij pokrywę i naciśnij przycisk pauzy. Drukarka zmierzy sam podkład. Poczekaj, aż druga dioda znowu zacznie migać
+6. Otwórz pokrywę i przesuń etykiety tak, żeby jedna leżała nad czujnikiem
+7. Zamknij pokrywę i naciśnij przycisk pauzy. Drukarka wysunie kilka etykiet i wróci do gotowości
+
+Nie wróciła? Przesuń trochę czujnik i powtórz. W ZD621 z ekranem ta sama kalibracja jest w menu **Print → Sensors → Manual Calibration**. Inne modele opisuje [poradnik o kalibracji drukarek Zebra](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku).
+
+---
+
+## Reset do ustawień fabrycznych
+
+Pomaga, gdy nie wiadomo, co zostało zmienione. Najpierw wydrukuj raport konfiguracji (FEED i CANCEL przez 2 sekundy), żeby było do czego wrócić.
+
+| Sposób | Co zrobić |
+|--------|-----------|
+| **Przyciski** | Wyłącz drukarkę, przytrzymaj PAUSE i FEED i włącz ją. Trzymaj, aż zostanie tylko pierwsza dioda |
+| **Przycisk RESET pod spodem** | Naciśnij go spinaczem na 1-5 sekund. Drukarka wydrukuje raport |
+| **Ekran dotykowy w ZD621** | System → Settings → Restore Defaults, opcja Printer |
+| **Zebra Setup Utilities** | Open Printer Tools → Action → Load printer defaults |
+
+Żaden z tych sposobów nie rusza ustawień sieci. Resetuje się je osobno: przytrzymaj PAUSE i CANCEL przy włączaniu albo naciśnij przycisk RESET spinaczem na **6-10 sekund**. Naciśnięcie dłuższe niż 10 sekund niczego nie zmienia.
+
+Po resecie zrób kalibrację i sprawdź w sterowniku zaczernienie, prędkość i rozmiar etykiety. W ZD621 z włączonym trybem chronionym nie przywrócisz ustawień z ekranu.
+
+---
+
+## Czyszczenie i konserwacja
+
+### Co i kiedy czyścić
+
+| Element | Jak często | Czym |
+|---------|------------|------|
+| **Głowica** | Przy każdej nowej rolce etykiet, najrzadziej co pięć rolek | Nowy pisak czyszczący Zebry albo patyczek z alkoholem izopropylowym |
+| **Wałek dociskowy** | Gdy druk jest gorszy albo etykiety się ślizgają | Patyczek bez włókien z alkoholem izopropylowym |
+| **Tor etykiet** | W razie potrzeby | Patyczek z alkoholem izopropylowym |
+| **Dolny czujnik (żółty suwak)** | W razie potrzeby | Kurz: suchy patyczek albo sprężone powietrze z puszki. Klej: patyczek z alkoholem, potem suchy |
+| **Górny czujnik** | W razie potrzeby | Sprężone powietrze z puszki. W ZD620t i ZD621t tylko ono, dokładne czyszczenie robi serwis |
+| **Odklejak** | W razie potrzeby | Patyczek z alkoholem izopropylowym: krawędź, wałek i okienko czujnika |
+| **Obcinak** | Wcale | Nie czyść noża ani szczeliny |
+| **Ekran i obudowa** | W razie potrzeby | Miękka ściereczka, ekran na sucho |
+
+W instrukcji ZD620 Zebra podaje alkohol izopropylowy o czystości 99%, a w instrukcji ZD621 99,7%.
+
+> **⚠️ Uwaga:** Nie używaj sprężarki. Wprowadza do środka zanieczyszczenia, które mogą uszkodzić drukarkę. Potrzebne jest sprężone powietrze z puszki.
+
+### Czyszczenie głowicy krok po kroku
+
+1. Wyłącz drukarkę i otwórz pokrywę
+2. Poczekaj, aż głowica ostygnie
+3. Wyjmij etykiety, a w ZD620t i ZD621t także taśmę barwiącą
+4. Przetrzyj ciemny pasek głowicy **od środka na zewnątrz**
+5. Odczekaj **minutę**, aż alkohol odparuje
+6. Załóż etykiety i taśmę, zamknij pokrywę
+
+Zawsze używaj nowego pisaka albo patyczka. Stary przenosi brud z powrotem na głowicę. Więcej: [jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra).
+
+### Czyszczenie wałka krok po kroku
+
+1. Wyłącz drukarkę, otwórz pokrywę i wyjmij etykiety
+2. Pociągnij do przodu zaczepy po obu stronach wałka i obróć je do góry
+3. Wyjmij wałek i przetrzyj go całego patyczkiem z alkoholem izopropylowym, od środka na zewnątrz
+4. Włóż wałek z powrotem, **zębatką w lewo**. Obróć zaczepy w dół, aż klikną
+5. Odczekaj minutę, załóż etykiety i zamknij pokrywę
+
+> **⚠️ Uwaga:** Drukarka do etykiet bez podkładu (linerless) ma inny wałek. Nie czyść go alkoholem i nie trzyj, bo go zniszczysz. Brud zbiera się klejącą stroną etykiety linerless.
+
+---
+
+## Procedury serwisowe
+
+### Raport konfiguracji i adres IP
+
+Przytrzymaj przyciski **wysuwu (FEED) i anulowania (CANCEL)** przez **2 sekundy**. Drukarka wydrukuje dwie etykiety. Na pierwszej są ustawienia drukarki i wersja oprogramowania, na drugiej ustawienia sieci z adresem IP.
+
+### Aktualizacja oprogramowania przez USB
+
+ZD620 i ZD621 mają gniazdo **USB Host**, do którego wkłada się pendrive. Zebra dopuszcza pamięci do 1 TB.
+
+1. Pobierz plik oprogramowania do dokładnego modelu. ZD621 ma wersje zaczynające się od **V93**, ZD620 od **V84**
+2. Sformatuj pendrive w systemie FAT
+3. Utwórz na nim folder **Zebra**, a w nim folder **appl**. Skopiuj tam plik. W nazwie pliku nie może być podkreśleń, zamiast nich wpisz kropki
+4. Załóż etykiety i włóż pendrive do gniazda USB Host włączonej drukarki
+5. Drukarka sama wgra oprogramowanie, uruchomi się ponownie i wydrukuje raport. Pominie ten krok, jeśli ma już tę samą wersję
+
+> **⚠️ Uwaga:** Nie wyłączaj drukarki, dopóki wgrywanie się nie skończy. W ZD621 kupionej po 1 sierpnia 2025 roku aktualizacja z pendrive'a jest fabrycznie wyłączona i trzeba ją najpierw odblokować.
+
+Inne sposoby i kopię ustawień opisuje poradnik [jak zaktualizować firmware drukarki Zebra](/blog/jak-zaktualizowac-firmware-drukarki-zebra).
+
+### Wymiana głowicy drukującej
+
+Głowicę wymienia się bez narzędzi, ale trzeba uważać na wyładowania elektrostatyczne. Zebra każe pracować na uziemionej macie i w opasce na nadgarstku.
+
+1. Wyłącz drukarkę, wyjmij kabel zasilania i poczekaj, aż głowica ostygnie
+2. Otwórz pokrywę. W ZD620t i ZD621t wyjmij taśmę barwiącą
+3. Zwolnij zatrzask głowicy. **W ZD620d i ZD621d** odepchnij go od głowicy, **w ZD620t i ZD621t** popchnij go w stronę głowicy. Prawa strona opadnie
+4. Odchyl prawą stronę, przesuń głowicę lekko w prawo i wyjmij ją
+5. Odłącz dwie wtyczki. **W ZD620d i ZD621d** zdejmij też przewód uziemienia
+6. Podłącz nową głowicę: prawą wtyczkę, w ZD620d i ZD621d przewód uziemienia, na końcu lewą wtyczkę
+7. Wsuń lewą stronę na miejsce i dociśnij prawą, aż złapie ją zatrzask. W ZD620t i ZD621t najpierw traf środkowym zaczepem w wycięcie
+8. Przetrzyj głowicę nowym pisakiem, załóż etykiety, włącz drukarkę i wydrukuj raport konfiguracji
+
+> **⚠️ Uwaga:** Głowice ZD620 i ZD621 to **różne części**, także wersje d i t oraz 203 i 300 dpi. Przed zakupem sprawdź model na tabliczce drukarki.
+
+Wolisz zlecić wymianę? Zrobimy ją razem z kalibracją. Kiedy wymiana ma sens, wyjaśnia wpis [wymiana głowicy drukarki Zebra](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje).
+
+### Kalibracja RFID w ZD621R
+
+Zrób ją po założeniu innych etykiet RFID i wtedy, gdy drukarka źle zapisuje tagi.
+
+1. Załóż etykiety RFID i zrób [kalibrację ręczną](#kalibracja-reczna)
+2. Zamknij pokrywę i raz naciśnij przycisk wysuwu
+3. Nie odrywaj etykiet. Kawałek rolki ma wystawać z przodu, bo drukarka będzie ją cofać
+4. Na ekranie wybierz **RFID → RFID Calibrate**. Drukarka sama znajdzie położenie tagu i moc zapisu
+
+Zapis dalej się nie udaje? Uszkodzony może być moduł RFID. Jego naprawa kosztuje 400-700 zł netto.
+
+### Diagnostyka komunikacji
+
+Pokazuje, jakie dane docierają do drukarki. Przydaje się, gdy drukarka drukuje coś innego, niż wysłał komputer.
+
+1. Przytrzymaj przyciski **pauzy i wysuwu** przez **2 sekundy**. Pierwsza dioda zmienia kolor na przemian na zielony i żółty
+2. Wyślij etykietę z komputera. Drukarka wydrukuje odebrane dane zamiast gotowej etykiety
+3. Żeby wyjść, przytrzymaj te same przyciski jeszcze raz albo wyłącz drukarkę i włącz ją
 
 ---
 
@@ -33515,57 +35222,127 @@ Open Printer Tools → Action → Load printer defaults
 | **Diagnostyka** | w cenie naprawy* | - |
 | Czyszczenie + kalibracja | 100-150 zł | 30 dni |
 | Naprawa mechanizmu podawania | 200-400 zł | 6 miesięcy |
-| Naprawa gilotyny | 250-450 zł | 6 miesięcy |
+| Naprawa obcinaka (gilotyny) | 250-450 zł | 6 miesięcy |
 | Naprawa płyty głównej | 350-600 zł | 6 miesięcy |
-| **Wymiana głowicy 203dpi** | 570-600 zł | 6 miesięcy |
-| **Wymiana głowicy 300dpi** | 1110-1140 zł | 6 miesięcy |
-| [Wymiana wałka platena](/sklep/walki-dociskowe/drukarki-biurkowe) | 150-200 zł | 6 miesięcy |
+| **Wymiana głowicy 203 dpi** | 570-600 zł | 6 miesięcy |
+| **Wymiana głowicy 300 dpi** | 1110-1140 zł | 6 miesięcy |
+| [Wymiana wałka dociskowego](/sklep/walki-dociskowe/drukarki-biurkowe) | 150-200 zł | 6 miesięcy |
 | Wymiana czujnika | 120-250 zł | 6 miesięcy |
-| Naprawa modułu WiFi/BT | 200-350 zł | 6 miesięcy |
+| Naprawa modułu Wi-Fi/Bluetooth | 200-350 zł | 6 miesięcy |
 | **Naprawa modułu RFID (ZD621R)** | 400-700 zł | 6 miesięcy |
 
-*Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto.
+*Przy rezygnacji z naprawy diagnostyka kosztuje 99 zł netto. Wycenę podajemy przed naprawą.
 
-> **🛒 Kup głowicę online:** [Głowice do ZD620/ZD621](/sklep/glowice/drukarki-biurkowe/zebra-zd621t) | **Wałek?** [Wałki do drukarek biurkowych →](/sklep/walki-dociskowe/drukarki-biurkowe)
+> **🛒 Potrzebujesz tylko części?** Głowice: [ZD620d](/sklep/glowice/drukarki-biurkowe/zebra-zd620d), [ZD620t](/sklep/glowice/drukarki-biurkowe/zebra-zd620t), [ZD621d](/sklep/glowice/drukarki-biurkowe/zebra-zd621d), [ZD621t](/sklep/glowice/drukarki-biurkowe/zebra-zd621t). Wałki: [wałki do drukarek biurkowych](/sklep/walki-dociskowe/drukarki-biurkowe).
 
-> **💰 Oszczędność:** [Kontrakty serwisowe Zebra OneCare](/blog/kontrakty-serwisowe-zebra-onecare-przewodnik) obniżają koszty o 30-50% rocznie.
-
-📞 [Wyślij drukarkę do naprawy →](/zgloszenie)
+Masz kilka drukarek? Sprawdź [kontrakty serwisowe Zebra OneCare](/blog/kontrakty-serwisowe-zebra-onecare-przewodnik). Ceny dla innych modeli zbiera [cennik napraw drukarek Zebra](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu).
 
 ---
 
-## Kiedy naprawiasz sam, a kiedy serwis?
+## Kiedy oddać drukarkę ZD620 lub ZD621 do serwisu
 
-### ✅ Napraw sam:
+- Pierwsza i druga dioda migają **na czerwono**, także po ostygnięciu drukarki
+- Obcinak zgłasza błąd po wyłączeniu i włączeniu
+- Białe linie zostają mimo czyszczenia głowicy
+- Wszystkie diody świecą także po przywróceniu ustawień fabrycznych
+- Drukarka nie włącza się, chociaż zasilacz jest sprawny i podłączony
+- Komunikat Media Out, Ribbon Out albo Head Open wraca, chociaż etykiety i taśma są założone, a pokrywa zamknięta
+- Ekran dotykowy nie reaguje po wyczyszczeniu i ponownym starcie
+- ZD621R nie zapisuje tagów po kalibracji RFID
 
-- **MEDIA OUT** → SmartCal (PAUSE + CANCEL)
-- **RIBBON OUT** → Sprawdź ładowanie ribbona
-- **RIBBON IN** → Usuń ribbon lub zmień tryb
-- **HEAD OPEN** → Zamknij pokrywę do kliknięcia
-- **OVER TEMP** → Poczekaj na schłodzenie
-- **UNDER TEMP** → Rozgrzej drukarkę (nie używaj dmuchaw!)
-- **Blady wydruk** → Wyczyść głowicę, zwiększ ciemność
+Jako **autoryzowany serwis Zebra** zapewniamy:
 
-### ❌ Wyślij do serwisu:
+- **Diagnostykę w cenie naprawy** (99 zł netto przy rezygnacji)
+- **Odbiór kurierem** z całej Polski
+- **Oryginalne części** Zebra
+- **Standardowy czas naprawy 5–7 dni roboczych**. Tryb ekspresowy trwa 24–48 godzin, kosztuje 299 zł netto i wymaga wcześniejszego ustalenia
 
-- **PRINTHEAD SHUTDOWN** → Wymiana głowicy
-- **CUT ERROR** (po restarcie) → Naprawa gilotyny
-- **Białe pionowe linie** → Wymiana głowicy
-- **Brak reakcji na zasilanie** → Naprawa płyty głównej
-- **Problemy z RFID (ZD621R)** → Naprawa modułu RFID
+> **📦 Jak zlecić naprawę?** Wypełnij [formularz serwisowy](https://www.serwis-zebry.pl/#formularz) albo zadzwoń: **+48 601 619 898**. Kurier odbierze drukarkę z podanego adresu.
+
+---
+
+## Najczęściej zadawane pytania (FAQ)
+
+**Jak zresetować drukarkę Zebra ZD620 lub ZD621 do ustawień fabrycznych?**
+
+Wyłącz drukarkę. Przytrzymaj przyciski pauzy (PAUSE) i wysuwu (FEED), włącz drukarkę i trzymaj je, aż zostanie zapalona tylko pierwsza dioda. Ustawienia sieci się nie zmienią. Resetuje się je osobno: przytrzymaj przy włączaniu przyciski pauzy (PAUSE) i anulowania (CANCEL). W ZD621 z ekranem to samo zrobisz w menu System, Settings, Restore Defaults. Potem skalibruj drukarkę.
+
+**Jak skalibrować etykiety w drukarce Zebra ZD620 i ZD621?**
+
+Załóż etykiety, zamknij pokrywę i poczekaj na zieloną diodę. Przytrzymaj przyciski pauzy (PAUSE) i anulowania (CANCEL) przez 2 sekundy i puść. Drukarka wysunie kilka etykiet i sama ustawi czujnik. To kalibracja SmartCal.
+
+**Co znaczy czerwona dioda w Zebrze ZD620 lub ZD621?**
+
+Zależy, które diody świecą. Pierwsza i czwarta: brak etykiet. Pierwsza świeci, a czwarta miga: brak taśmy barwiącej. Pierwsza na czerwono, a druga na żółto: otwarta głowica. Sama pierwsza: zacięty obcinak. Pierwsza i druga migają: drukarka wyłączyła głowicę, bo jest przegrzana albo zepsuło się jej zasilanie. Czerwona piąta dioda dotyczy sieci.
+
+**Dlaczego Zebra ZD621 pokazuje Media Out, chociaż etykiety są w środku?**
+
+Drukarka ich nie widzi. Najczęściej brakuje etykiety na podkładzie albo czujnik, mały żółty suwak, stoi w złym miejscu. Przy etykietach z przerwami ma być na środku, przy czarnym znaczniku dokładnie pod nim. Popraw to, zamknij pokrywę i skalibruj drukarkę przyciskami pauzy (PAUSE) i anulowania (CANCEL).
+
+**Jak założyć taśmę barwiącą w Zebrze ZD620t i ZD621t?**
+
+Pełna rolka nowej taśmy idzie na dół, a pusta gilza na górę. Najpierw załóż prawą stronę, potem lewą, aż wycięcia wskoczą na miejsce. Przeprowadź taśmę przed głowicą, przyklej do górnej gilzy i napnij górnym pokrętłem, obracając je do tyłu. Taśma ma być szersza niż etykiety.
+
+**Jakie jest hasło do ekranu Zebra ZD621?**
+
+W drukarce kupionej przed 1 sierpnia 2025 roku hasło fabryczne to 1234. W kupionej później hasła fabrycznego nie ma i ustawia się je przy pierwszym uruchomieniu. Hasło ma cztery cyfry i chroni tylko ustawienia, a drukować można bez niego. Osobne hasło ma tryb chroniony, który blokuje między innymi ustawienia sieci.
+
+**Czym różni się Zebra ZD620 od ZD621?**
+
+ZD621 to następca ZD620. Obie drukują tak samo szybko i tak samo szeroko. W ZD621 ekran jest dotykowy, a w ZD620 obsługuje się go przyciskami, i w obu jest to opcja. Do ZD621 można dołożyć Wi-Fi po zakupie, w ZD620 montuje się je tylko w fabryce. Głowice, odklejaki i obcinaki nie pasują zamiennie, a zasilacza z ZD620 nie należy używać w ZD621.
+
+**Czy głowica z ZD620 pasuje do ZD621?**
+
+Nie. To różne części z różnymi numerami. Różnią się też wersje d i t oraz 203 i 300 dpi. Przed zakupem sprawdź pełną nazwę modelu na tabliczce drukarki i rozdzielczość na etykiecie z ustawieniami. Zamienników drukarka nie przyjmuje: świecą wtedy na czerwono trzy pierwsze diody.
+
+**Ile kosztuje wymiana głowicy w Zebrze ZD620 i ZD621?**
+
+Wymiana głowicy 203 dpi kosztuje 570-600 zł netto, a 300 dpi 1110-1140 zł netto. Cena obejmuje oryginalną część i usługę. Diagnostyka jest w cenie naprawy, a przy rezygnacji z naprawy kosztuje 99 zł netto.
+
+**Dlaczego Zebra ZD620 lub ZD621 drukuje puste etykiety?**
+
+W wersji d (ZD620d, ZD621d) potrzebne są etykiety termiczne, założone stroną do druku w stronę głowicy. Zarysuj etykietę paznokciem: czarny ślad znaczy, że jest dobra. W wersji t (ZD620t, ZD621t) sprawdź, czy taśma barwiąca się nie skończyła i czy strona z farbą dotyka etykiety. Rodzaj druku w sterowniku musi pasować do etykiet.
+
+**Czy w Zebrze ZD620t i ZD621t można drukować bez taśmy?**
+
+Tak, na etykietach termicznych. Wyjmij taśmę barwiącą i ustaw w sterowniku druk termiczny. Do zwykłych etykiet papierowych i foliowych taśma jest konieczna.
+
+**Jak sprawdzić adres IP drukarki Zebra ZD621?**
+
+Przytrzymaj przyciski wysuwu (FEED) i anulowania (CANCEL) przez 2 sekundy. Wyjdą dwie etykiety, a adres jest na drugiej. Tak samo działa to w ZD620. Same zera znaczą, że drukarka nie dostała adresu: sprawdź kabel i włącz DHCP w programie Zebra Setup Utilities.
+
+**Czy Zebra ZD620 i ZD621 mają Wi-Fi?**
+
+Nie każda, bo Wi-Fi to opcja. W standardzie jest sieć przewodowa Ethernet i USB. Żeby to sprawdzić w ZD621, przytrzymaj przez 2 sekundy przyciski wysuwu (FEED) i anulowania (CANCEL). Na końcu drugiej etykiety jest wiersz IOS: SUPPORTED znaczy, że drukarka ma kartę Wi-Fi, a NOT SUPPORTED, że jej nie ma. Do ZD621 można ją dołożyć, do ZD620 nie.
+
+**Jak zaktualizować oprogramowanie drukarki Zebra ZD620 i ZD621?**
+
+Najprościej przez program Zebra Setup Utilities albo pendrive włożony do gniazda USB Host. Plik musi być do dokładnego modelu: wersje dla ZD621 zaczynają się od V93, a dla ZD620 od V84. Nie wyłączaj drukarki, dopóki nie uruchomi się ponownie. [Instrukcja aktualizacji krok po kroku](/blog/jak-zaktualizowac-firmware-drukarki-zebra)
+
+**Czy Zebra ZD620 jest jeszcze wspierana?**
+
+Zebra zakończyła sprzedaż ZD620 30 września 2021 roku, a wsparcie w Europie 29 listopada 2024 roku. Następcą jest ZD621. ZD620 nadal naprawiamy: wymieniamy głowice i wałki, czyścimy i kalibrujemy drukarki.
+
+**Ile trwa naprawa drukarki Zebra ZD620 i ZD621?**
+
+Standardowo 5-7 dni roboczych. Tryb ekspresowy trwa 24-48 godzin, kosztuje 299 zł netto i trzeba go wcześniej ustalić. Kurier odbiera drukarkę z podanego adresu, a wycenę podajemy przed naprawą. [Zgłoś naprawę](https://www.serwis-zebry.pl/#formularz)
 
 ---
 
 ## Powiązane artykuły
 
-- [Ile kosztuje naprawa drukarki Zebra? Cennik 2026](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
-- [Jak wyczyścić głowicę drukarki Zebra - poradnik](/blog/jak-wyczyscic-glowice-drukarki-zebra)
-- [Wymiana głowicy drukarki Zebra - kiedy konieczna?](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)
-- [Serwis drukarki Zebra ZD420/ZD421](/blog/serwis-drukarki-zebra-zd420-zd421-diagnostyka-naprawa)
-- [Błąd Ribbon Out - rozwiązanie](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
+- [Ile kosztuje naprawa drukarki Zebra?](/blog/cennik-naprawy-drukarki-zebra-koszty-serwisu)
+- [Jak wyczyścić głowicę drukarki Zebra](/blog/jak-wyczyscic-glowice-drukarki-zebra)
+- [Wymiana głowicy drukarki Zebra](/blog/wymiana-glowicy-drukarki-zebra-kiedy-konieczna-ile-kosztuje)
+- [Błąd Ribbon Out mimo założonej taśmy](/blog/blad-ribbon-out-drukarka-zebra-rozwiazanie)
+- [Drukarka Zebra nie drukuje: przyczyny i rozwiązania](/blog/drukarka-zebra-nie-drukuje-przyczyny-rozwiazania)
+- [Kalibracja drukarki Zebra krok po kroku](/blog/kalibracja-drukarki-zebra-poradnik-krok-po-kroku)
+- [Zebra wymaga hasła: tryb chroniony i dyrektywa RED](/blog/zebra-wymaga-hasla-dyrektywa-red-konfiguracja)
+- [Sterowniki Zebra dla Windows 11](/blog/sterowniki-zebra-windows-11-instalacja-problemy)
+- [Serwis drukarki Zebra ZD420 i ZD421](/blog/serwis-drukarki-zebra-zd420-zd421-diagnostyka-naprawa)
 - [Kontrakty serwisowe Zebra OneCare](/blog/kontrakty-serwisowe-zebra-onecare-przewodnik)
 
-👉 **[Serwis Drukarek Zebra - naprawy, konserwacja, części](/serwis-drukarek-zebra)**
+👉 **[Serwis Drukarek Zebra: naprawy, konserwacja, części](/serwis-drukarek-zebra)**
 `
   },
 
