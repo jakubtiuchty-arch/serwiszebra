@@ -33176,7 +33176,7 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       role: 'Kierownik Serwisu TAKMA'
     },
     publishedAt: '2026-02-03',
-    updatedAt: '2026-12-30', // 101 filmów o usterkach ZD620d/ZD620t/ZD621d/ZD621t; poprawki: ekran ZD620 bez dotyku, nazwy komunikatów, kaseta i RIBBON IN/LOW usunięte, Wi-Fi i Bluetooth, wymiana głowicy
+    updatedAt: '2026-12-30', // 106 filmów o usterkach ZD620d/ZD620t/ZD621d/ZD621t; poprawki: ekran ZD620 bez dotyku, nazwy komunikatów, kaseta i RIBBON IN/LOW usunięte, Wi-Fi i Bluetooth, wymiana głowicy
     readingTime: 37,
     deviceType: 'drukarki',
     subDeviceType: 'etykiet',
@@ -33891,6 +33891,16 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       krotko: 'Zebra ZD621d: gubi ustawienia po wyłączeniu',
     },
     {
+      youtubeId: '4eer7tItgnw',
+      tytul: 'Zebra ZD621t gubi ustawienia po wyłączeniu',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t po wyłączeniu gubi ustawienia. Jak porównać dwie etykiety z ustawieniami, sprawdzić, czy winny jest program, czy sterownik, przywrócić ustawienia fabryczne i kiedy uszkodzona jest płyta główna.',
+      kadr: '/wideo/zd621t-nie-zapisuje-ustawien.jpg',
+      czas: 'PT1M1S',
+      dodano: '2026-12-31T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, gubi ustawienia po wyłączeniu (1:01).',
+      krotko: 'Zebra ZD621t: gubi ustawienia po wyłączeniu',
+    },
+    {
       youtubeId: 'IE4pXtIIdRk',
       tytul: 'Komputer nie widzi drukarki Zebra ZD620d przez USB: kabel i sterownik',
       opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZD620d podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
@@ -33919,6 +33929,16 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       dodano: '2026-12-30T10:00:00+01:00',
       podpis: 'Film: Zebra ZD621d, komputer nie widzi drukarki (1:00).',
       krotko: 'Zebra ZD621d: komputer nie widzi drukarki',
+    },
+    {
+      youtubeId: 'c-GBTcwACfQ',
+      tytul: 'Komputer nie widzi drukarki Zebra ZD621t przez USB: kabel i sterownik',
+      opis: 'Animowany poradnik serwis-zebry.pl: Komputer nie widzi drukarki Zebra ZD621t podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
+      kadr: '/wideo/zd621t-komputer-nie-widzi-drukarki.jpg',
+      czas: 'PT1M',
+      dodano: '2026-12-31T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, komputer nie widzi drukarki (1:00).',
+      krotko: 'Zebra ZD621t: komputer nie widzi drukarki',
     },
     {
       youtubeId: 'Cwwh03yIF1U',
@@ -33951,6 +33971,16 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       krotko: 'Zebra ZD621d: nie widać jej w sieci',
     },
     {
+      youtubeId: 'Qd2dDz0Wq8Q',
+      tytul: 'Zebra ZD621t niewidoczna w sieci: kabel, dioda i adres IP',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebry ZD621t nie widać w sieci. Co mówi piąta dioda, jak sprawdzić kabel, znaleźć adres na drugiej etykiecie z ustawieniami, włączyć DHCP i co zrobić, gdy opcje sieci blokuje hasło trybu chronionego.',
+      kadr: '/wideo/zd621t-brak-sieci.jpg',
+      czas: 'PT1M3S',
+      dodano: '2026-12-31T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, nie widać jej w sieci (1:03).',
+      krotko: 'Zebra ZD621t: nie widać jej w sieci',
+    },
+    {
       youtubeId: 'mF2l7vDkgpk',
       tytul: 'Zebra ZD620d nie łączy się z Wi-Fi: co pokazuje dioda sieci',
       opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD620d nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, dlaczego potrzebny jest reset sieci i kiedy winna jest karta Wi-Fi.',
@@ -33979,6 +34009,16 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       dodano: '2026-12-30T10:00:00+01:00',
       podpis: 'Film: Zebra ZD621d, nie łączy się z Wi-Fi (1:02).',
       krotko: 'Zebra ZD621d: nie łączy się z Wi-Fi',
+    },
+    {
+      youtubeId: '9sBGQ5ZrYlk',
+      tytul: 'Zebra ZD621t nie łączy się z Wi-Fi: co pokazuje dioda sieci',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, kiedy potrzebne jest hasło trybu chronionego i kiedy winna jest karta Wi-Fi.',
+      kadr: '/wideo/zd621t-wifi.jpg',
+      czas: 'PT1M2S',
+      dodano: '2026-12-31T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, nie łączy się z Wi-Fi (1:02).',
+      krotko: 'Zebra ZD621t: nie łączy się z Wi-Fi',
     },
     {
       youtubeId: 'gJytbnwMGY8',
@@ -34290,6 +34330,16 @@ Wymiana baterii PowerPrecision+ w ZQ610/ZQ620 kosztuje **180-280 zł netto**, w 
       podpis: 'Film: Zebra ZD621d, nie odkleja etykiet (0:58).',
       krotko: 'Zebra ZD621d: nie odkleja etykiet',
     },
+    {
+      youtubeId: 'HUY1mGbjeoQ',
+      tytul: 'Zebra ZD621t nie odkleja etykiet: jak przewlec podkład przez odklejak',
+      opis: 'Animowany poradnik serwis-zebry.pl: Zebra ZD621t z odklejakiem nie oddziela etykiet od podkładu. Jak ustawić odklejanie w sterowniku, otworzyć drzwiczki złotym zatrzaskiem, przeprowadzić i napiąć podkład oraz wyczyścić krawędź i czujnik.',
+      kadr: '/wideo/zd621t-nie-odkleja-etykiet.jpg',
+      czas: 'PT58S',
+      dodano: '2026-12-31T10:00:00+01:00',
+      podpis: 'Film: Zebra ZD621t, nie odkleja etykiet (0:58).',
+      krotko: 'Zebra ZD621t: nie odkleja etykiet',
+    },
     ],
     filmyWKafelkach: true, // od dwóch do czterech filmów pod usterką: ZD620d, ZD620t, ZD621d, ZD621t
     content: `
@@ -34362,7 +34412,7 @@ Diody liczymy od pierwszej: 1 stan (STATUS), 2 pauza (PAUSE), 3 dane (DATA), 4 e
 | **ZD620d** | Termiczny, bez taśmy | do 108 mm | 24 |
 | **ZD620t** | Z taśmą barwiącą i termiczny | do 118 mm | 27 |
 | **ZD621d** | Termiczny, bez taśmy | do 108 mm | 26 |
-| **ZD621t** | Z taśmą barwiącą i termiczny | do 118 mm | 24 |
+| **ZD621t** | Z taśmą barwiącą i termiczny | do 118 mm | 29 |
 
 Wszystkie cztery drukują na szerokości **104 mm** przy 203 dpi i **108 mm** przy 300 dpi. Prędkość wynosi do 203 mm/s przy 203 dpi i do 152 mm/s przy 300 dpi. Rolka etykiet może mieć najwyżej **12,7 cm** średnicy. W standardzie są gniazda USB, USB Host, RS-232 i sieciowe Ethernet.
 
@@ -34800,6 +34850,8 @@ Znikają dalej? Uszkodzona może być płyta główna.
 
 {{film:PVCncgLshcs}}
 
+{{film:4eer7tItgnw}}
+
 > Drukarka dalej nie reaguje? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
 ---
@@ -34822,6 +34874,8 @@ Komputer dalej jej nie widzi? Uszkodzone może być gniazdo w drukarce. Przy kł
 {{film:4xkR-9Q1PZ4}}
 
 {{film:8fdI-UTLchs}}
+
+{{film:c-GBTcwACfQ}}
 
 ### Drukarki nie widać w sieci
 
@@ -34847,6 +34901,8 @@ W ZD621 kupionej po 1 sierpnia 2025 roku część opcji sieciowych jest wyłącz
 {{film:zxBys_WkYe0}}
 
 {{film:zR9GxFVpxdM}}
+
+{{film:Qd2dDz0Wq8Q}}
 
 ### Brak połączenia z Wi-Fi
 
@@ -34876,6 +34932,8 @@ Drukarka łączy się i gubi sieć? Pomoże wpis [drukarka Zebra rozłącza się
 {{film:upA9eiPtK2U}}
 
 {{film:NznvFP1BBFc}}
+
+{{film:9sBGQ5ZrYlk}}
 
 > Połączenia dalej nie ma? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 
@@ -35065,6 +35123,8 @@ Każdą etykietę zabieraj od razu. Inaczej skleją się i zablokują odklejak. 
 {{film:vON9cyqJ0OA}}
 
 {{film:c-BlUOP4ja8}}
+
+{{film:HUY1mGbjeoQ}}
 
 > Etykiety dalej nie trafiają? → [Wyślij drukarkę do diagnostyki](https://www.serwis-zebry.pl/#formularz)
 

@@ -123,7 +123,7 @@ Wszystkie publiczne, język polski, kolejność ręczna (ułożona przy tworzeni
 | **Zebra ZD620d: usterki i naprawa – poradniki po polsku** (30.12.2026) | PLA5o66MnDsqY | 24 filmy serii „jedna usterka = jeden film” o ZD620d; identyfikatory w `docs/youtube/zt-youtube.json` |
 | **Zebra ZD620t: usterki i naprawa – poradniki po polsku** (30.12.2026) | PLLAMBNvOH_4k | 27 filmów serii „jedna usterka = jeden film” o ZD620t; identyfikatory w `docs/youtube/zt-youtube.json` |
 | **Zebra ZD621d: usterki i naprawa – poradniki po polsku** (30.12.2026) | PLBM14JKcsp80 | 26 filmów serii „jedna usterka = jeden film” o ZD621d; identyfikatory w `docs/youtube/zt-youtube.json` |
-| **Zebra ZD621t: usterki i naprawa – poradniki po polsku** (30.12.2026) | PLT_eU40fGWbA | 24 filmy serii „jedna usterka = jeden film” o ZD621t; identyfikatory w `docs/youtube/zt-youtube.json`. We wpisie filmy czterech modeli stoją w rzędach od dwóch do czterech (`filmyWKafelkach: true`) |
+| **Zebra ZD621t: usterki i naprawa – poradniki po polsku** (30.12.2026) | PLT_eU40fGWbA | 29 filmów serii „jedna usterka = jeden film” o ZD621t; identyfikatory w `docs/youtube/zt-youtube.json`. We wpisie filmy czterech modeli stoją w rzędach od dwóch do czterech (`filmyWKafelkach: true`) |
 | (wcześniejsze) Drukarki kart Zebra ZC100 i ZC300 / Zebra ZD220t i ZD230t / Zebra ZD220d i ZD230d | PLAZeMwgDPflA / PLNXodd--D5kE / PLKs2hoSEn3ws | 14 / 8 / 6 |
 
 Poza playlistami: dublety i stare wersje (prywatne/niepubliczne: [STARA WERSJA] ZPL, druga „Budowa ZD220t”, drugi „obcinak ZD230t”, ZQ520, stary „Serwis online”), stara kalibracja ZT411 ifLUbjE8nSw (zastąpiona przez 3/5) i Shorty reklamowe/serwisowe.

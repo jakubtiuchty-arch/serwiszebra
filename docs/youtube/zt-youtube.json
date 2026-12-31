@@ -1935,6 +1935,11 @@
     "link": "https://youtu.be/PVCncgLshcs",
     "publikacja": "2026-12-30"
   },
+  "zd621t-nie-zapisuje-ustawien": {
+    "id": "4eer7tItgnw",
+    "link": "https://youtu.be/4eer7tItgnw",
+    "publikacja": "2026-12-31"
+  },
   "zd620d-komputer-nie-widzi-drukarki": {
     "id": "IE4pXtIIdRk",
     "link": "https://youtu.be/IE4pXtIIdRk",
@@ -1949,6 +1954,11 @@
     "id": "8fdI-UTLchs",
     "link": "https://youtu.be/8fdI-UTLchs",
     "publikacja": "2026-12-30"
+  },
+  "zd621t-komputer-nie-widzi-drukarki": {
+    "id": "c-GBTcwACfQ",
+    "link": "https://youtu.be/c-GBTcwACfQ",
+    "publikacja": "2026-12-31"
   },
   "zd620d-brak-sieci": {
     "id": "Cwwh03yIF1U",
@@ -1965,6 +1975,11 @@
     "link": "https://youtu.be/zR9GxFVpxdM",
     "publikacja": "2026-12-30"
   },
+  "zd621t-brak-sieci": {
+    "id": "Qd2dDz0Wq8Q",
+    "link": "https://youtu.be/Qd2dDz0Wq8Q",
+    "publikacja": "2026-12-31"
+  },
   "zd620d-wifi": {
     "id": "mF2l7vDkgpk",
     "link": "https://youtu.be/mF2l7vDkgpk",
@@ -1979,6 +1994,11 @@
     "id": "NznvFP1BBFc",
     "link": "https://youtu.be/NznvFP1BBFc",
     "publikacja": "2026-12-30"
+  },
+  "zd621t-wifi": {
+    "id": "9sBGQ5ZrYlk",
+    "link": "https://youtu.be/9sBGQ5ZrYlk",
+    "publikacja": "2026-12-31"
   },
   "zd620d-blady-wydruk": {
     "id": "gJytbnwMGY8",
@@ -2134,5 +2154,10 @@
     "id": "c-BlUOP4ja8",
     "link": "https://youtu.be/c-BlUOP4ja8",
     "publikacja": "2026-12-30"
+  },
+  "zd621t-nie-odkleja-etykiet": {
+    "id": "HUY1mGbjeoQ",
+    "link": "https://youtu.be/HUY1mGbjeoQ",
+    "publikacja": "2026-12-31"
   }
 }

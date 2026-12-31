@@ -1161,6 +1161,61 @@ const videos: Video[] = [
     tags: ['ZD621t', 'przesunięty wydruk', 'wałek', 'kalibracja', 'rozmiar etykiety'],
     dodano: '2026-12-30'
   },
+  {
+    id: '494',
+    title: 'Zebra ZD621t gubi ustawienia po wyłączeniu',
+    description: 'Zebra ZD621t po wyłączeniu gubi ustawienia. Jak porównać dwie etykiety z ustawieniami, sprawdzić, czy winny jest program, czy sterownik, przywrócić ustawienia fabryczne i kiedy uszkodzona jest płyta główna.',
+    youtubeId: '4eer7tItgnw',
+    thumbnail: '/wideo/zd621t-nie-zapisuje-ustawien.jpg',
+    duration: '1:01',
+    category: 'drukarki',
+    tags: ['ZD621t', 'ustawienia', 'polecenie JUS', 'sterownik', 'ustawienia fabryczne'],
+    dodano: '2026-12-31'
+  },
+  {
+    id: '495',
+    title: 'Komputer nie widzi drukarki Zebra ZD621t przez USB: kabel i sterownik',
+    description: 'Komputer nie widzi drukarki Zebra ZD621t podłączonej przez USB. Jak sprawdzić kabel, zainstalować Zebra Setup Utilities we właściwej kolejności, dodać drukarkę ręcznie i wydrukować etykietę testową.',
+    youtubeId: 'c-GBTcwACfQ',
+    thumbnail: '/wideo/zd621t-komputer-nie-widzi-drukarki.jpg',
+    duration: '1:00',
+    category: 'drukarki',
+    tags: ['ZD621t', 'USB', 'sterownik', 'Zebra Setup Utilities', 'instalacja drukarki'],
+    dodano: '2026-12-31'
+  },
+  {
+    id: '496',
+    title: 'Zebra ZD621t niewidoczna w sieci: kabel, dioda i adres IP',
+    description: 'Zebry ZD621t nie widać w sieci. Co mówi piąta dioda, jak sprawdzić kabel, znaleźć adres na drugiej etykiecie z ustawieniami, włączyć DHCP i co zrobić, gdy opcje sieci blokuje hasło trybu chronionego.',
+    youtubeId: 'Qd2dDz0Wq8Q',
+    thumbnail: '/wideo/zd621t-brak-sieci.jpg',
+    duration: '1:03',
+    category: 'drukarki',
+    tags: ['ZD621t', 'Ethernet', 'adres IP', 'DHCP', 'dioda sieci'],
+    dodano: '2026-12-31'
+  },
+  {
+    id: '497',
+    title: 'Zebra ZD621t nie łączy się z Wi-Fi: co pokazuje dioda sieci',
+    description: 'Zebra ZD621t nie łączy się z Wi-Fi. Co znaczą kolory piątej diody, jak wpisać nazwę sieci i hasło w programie Zebra Setup Utilities, kiedy potrzebne jest hasło trybu chronionego i kiedy winna jest karta Wi-Fi.',
+    youtubeId: '9sBGQ5ZrYlk',
+    thumbnail: '/wideo/zd621t-wifi.jpg',
+    duration: '1:02',
+    category: 'drukarki',
+    tags: ['ZD621t', 'Wi-Fi', 'dioda sieci', 'Zebra Setup Utilities', 'nazwa sieci'],
+    dodano: '2026-12-31'
+  },
+  {
+    id: '498',
+    title: 'Zebra ZD621t nie odkleja etykiet: jak przewlec podkład przez odklejak',
+    description: 'Zebra ZD621t z odklejakiem nie oddziela etykiet od podkładu. Jak ustawić odklejanie w sterowniku, otworzyć drzwiczki złotym zatrzaskiem, przeprowadzić i napiąć podkład oraz wyczyścić krawędź i czujnik.',
+    youtubeId: 'HUY1mGbjeoQ',
+    thumbnail: '/wideo/zd621t-nie-odkleja-etykiet.jpg',
+    duration: '0:58',
+    category: 'drukarki',
+    tags: ['ZD621t', 'odklejak', 'Peel-Off', 'podkład etykiet'],
+    dodano: '2026-12-31'
+  },
   // Usterki GK420 i GC420: jeden film na usterkę i model
   {
     id: '305',
