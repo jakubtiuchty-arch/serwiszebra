@@ -477,9 +477,11 @@ const RE_BLEDNA_PROCEDURA_EU_RED = [
   /(?:zsu|setup utilities)[^.]{0,80}(?:star(?:[aąyeę]|sz)|przestarzał|nieaktualn)|najnowsz\S*\s+wersj\S*\s+(?:zsu|zebra setup)/i,
 ]
 // Opisy do zarzutu przepisanego w przepiszZarzutOBrakuHasla(), w kolejności wzorców powyżej.
+// Opis setvar na device.protected_mode obejmuje oba kierunki: 11.12.2026 czat kazał tą komendą tryb wyłączyć,
+// a mail podawał jako poprawkę operację setup, która tryb włącza. Wyłącza go operacja configure-one (punkt 7 promptu).
 const OPIS_BLEDNEJ_PROCEDURY_EU_RED = [
   'Każe ustawiać SNMPv3 komendą setvar na zmiennych ip.snmpv3, które służą tylko do odczytu; użytkownika SNMPv3 tworzy operacja JSON setup-snmpv3-user w trybie chronionym.',
-  'Każe włączać tryb chroniony komendą setvar na device.protected_mode, a ta zmienna służy tylko do odczytu; tryb chroniony włącza operacja JSON setup, która ustawia hasło administratora.',
+  'Każe włączać albo wyłączać tryb chroniony komendą setvar na device.protected_mode, a ta zmienna służy tylko do odczytu; tryb włącza operacja JSON setup z hasłem administratora, a wyłącza operacja configure-one z "protected-mode-allowed":"no".',
   'Każe włączać port lub usługi sieciowe komendą setvar, a w trybie chronionym (EU RED) setvar ich nie zmienia; robi to kreator zabezpieczeń Zebry.',
   'Obiecuje monit o hasło w Zebra Setup Utilities, a ZSU nie ustawia hasła trybu chronionego ani PIN-u panelu; ustawia je kreator zabezpieczeń Zebry (Nucleus Connector).',
   'Twierdzi, że wersja ZSU klienta jest za stara, a w trybie chronionym (EU RED) przyczyną nie jest wersja programu.',

@@ -874,13 +874,44 @@ for (const [nazwa, wzor, oczekiwane] of [
 const wzoryTrybu = [...sekcjaTryb.matchAll(/^\s*\{\}(\{"protect".*\}\})\s*$/gm)].map((m) => {
   try { return JSON.parse(m[1]).protect } catch { return null }
 })
-sprawdz('prompt tryb chroniony: dwa wzory, oba to poprawny JSON', wzoryTrybu.length === 2 && wzoryTrybu.every(Boolean), true,
+sprawdz('prompt tryb chroniony: cztery wzory, wszystkie to poprawny JSON', wzoryTrybu.length === 4 && wzoryTrybu.every(Boolean), true,
   `${wzoryTrybu.length} wzorów`)
-const [wzorSetup, wzorSet] = wzoryTrybu
+const [wzorSetup, wzorSet, wzorWylaczenia, wzorSprawdzenia] = wzoryTrybu
 sprawdz('prompt tryb chroniony: wzór setup z pustym hasłem i użytkownikiem admin',
   wzorSetup?.operation === 'setup' && wzorSetup.authentication.password === '' && wzorSetup.setup.username === 'admin', true, 'setup')
 sprawdz('prompt tryb chroniony: wzór set z hasłem administratora',
   wzorSet?.operation === 'set' && wzorSet.authentication.password !== '' && typeof wzorSet.set === 'object', true, 'set')
+
+// --- runda 16: wyłączenie trybu chronionego (alert 11.12.2026) ------------------------
+// Klient chciał wyłączyć tryb chroniony w drukarce przemysłowej Link-OS jednym poleceniem PowerShella,
+// a potem plikiem wysyłanym z systemu zarządzania urządzeniami. Produkcja nie miała jeszcze punktu 7
+// (scalony 11.12.2026 po południu), więc czat kazał wysłać setvar z wartością off na device.protected_mode,
+// odsyłał do „sesji uwierzytelnionej" w Zebra Setup Utilities, a na koniec wymyślił operację "query".
+// Według PrintSecure Printer Administration Guide (P1099957-12EN, s. 58–62 i 109) tryb wyłącza operacja
+// configure-one z "protected-mode-allowed":"no", operacja set z wartością null tylko odczytuje ustawienie,
+// a nieznaną operację drukarka odrzuca kodem 200. Operację reset-advanced-security-mode (Link-OS 7.6.1)
+// opisuje wpis zebra-wymaga-hasla-dyrektywa-red-konfiguracja w lib/blog.ts.
+const OPERACJE_PROTECT = ['setup', 'set', 'configure-one', 'setup-snmpv3-user', 'allow-next-firmware-download', 'reset-advanced-security-mode']
+sprawdz('prompt tryb chroniony: wzór wyłączenia configure-one z hasłem',
+  wzorWylaczenia?.operation === 'configure-one' && wzorWylaczenia['configure-one']?.['protected-mode-allowed'] === 'no' &&
+    wzorWylaczenia.authentication.password !== '', true, 'configure-one')
+sprawdz('prompt tryb chroniony: wzór sprawdzenia hasła to set z samymi wartościami null',
+  wzorSprawdzenia?.operation === 'set' && wzorSprawdzenia.authentication.password !== '' &&
+    Object.values(wzorSprawdzenia.set || { x: 1 }).every((v) => v === null), true, 'set z null')
+const wzoryWszystkie = [...src.slice(src.indexOf('const SYSTEM_PROMPT')).matchAll(/^\s*\{\}(\{"protect".*\}\})\s*$/gm)].map((m) => JSON.parse(m[1]).protect.operation)
+sprawdz('prompt: każdy wzór protect używa operacji opisanej przez Zebrę',
+  wzoryWszystkie.length >= 5 && wzoryWszystkie.every((o) => OPERACJE_PROTECT.includes(o)), true, wzoryWszystkie.join(', '))
+for (const [nazwa, wzor, oczekiwane] of [
+  ['nagłówek obejmuje wyłączenie trybu', /jak włączyć albo wyłączyć tryb chroniony/, true],
+  ['nagłówek obejmuje sprawdzenie hasła', /albo sprawdzić hasło administratora/, true],
+  ['zamknięta lista operacji', /Operacje "protect" opisane przez Zebrę: "setup", "set", "configure-one", "setup-snmpv3-user",\s+"allow-next-firmware-download", a od Link-OS 7\.6\.1 także "reset-advanced-security-mode"/, true],
+  ['zakaz wymyślonych operacji, w tym query', /Innych nazw operacji\s+nie podawaj, np\. "query"/, true],
+  ['nieznana operacja: kod 200', /Nieznaną operację drukarka odrzuca kodem 200/, true],
+  ['set z null tylko odczytuje', /operacja "set" z wartością null tylko odczytuje ustawienie/, true],
+  ['zły przykład: setvar off przy wyłączaniu', /❌ ŹLE: „Tryb chroniony wyłączysz komendą setvar na device\.protected_mode z wartością off"/, true],
+  ['zły przykład: logowanie w ZSU', /zaloguj się\s+w Zebra Setup Utilities hasłem administratora/, true],
+  ['dobry przykład: configure-one', /✅ DOBRZE: „Tryb chroniony wyłącza operacja configure-one z hasłem administratora"/, true],
+]) sprawdz('prompt tryb chroniony: ' + nazwa, wzor.test(sekcjaTryb), oczekiwane, nazwa)
 // Nigdzie w prompcie nie może stać gotowa komenda setvar z wartością na zmiennych tylko do odczytu
 const promptCzatu = src.slice(src.indexOf('const SYSTEM_PROMPT'))
 sprawdz('prompt: brak setvar z wartością na device.protected_mode',
